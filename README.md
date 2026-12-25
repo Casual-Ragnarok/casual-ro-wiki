@@ -54,6 +54,16 @@ node tools/verify/verify.cjs
 node tools/verify/verify_lookup.cjs
 ```
 
+### 本机 HTTP 查询
+
+在仓库根目录运行 `python -X utf8 wiki.py serve`，保持进程运行。服务仅监听本机，关闭后需重新启动。网页可独立使用。
+
+- MCP 客户端使用 Streamable HTTP 地址 `http://127.0.0.1:20812/mcp`。
+- 浏览器访问 [/api/v1/tools](http://127.0.0.1:20812/api/v1/tools) 查看参数，或[查询道具 929](http://127.0.0.1:20812/api/v1/item_lookup?query=ra:item:929)。
+- 可通过环境变量 `WIKI_HTTP_TOKEN` 启用 Bearer 认证。Bot 使用 `BOT_WIKI_URL` 指向上述 MCP 地址，认证时设置相同的 `BOT_WIKI_TOKEN`。未设置 URL 时沿用 stdio。
+- 服务运行时在另一终端执行 `python -X utf8 wiki.py verify_http` 校验接口。
+
+
 ## 收录口径
 
 GF 指官服玩法。来源身份与适用地区独立判断，地区间的数值、译名和条件会有差异。官服资料不能直接证明开发服已经启用该玩法。

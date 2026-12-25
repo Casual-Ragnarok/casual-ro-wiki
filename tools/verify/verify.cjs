@@ -17,3 +17,12 @@ assert(dom.results.children.some(el=>el.children[1].textContent==='十字军转�
 dom.mode.value='';dom.q.value='';dom.cat.value='四转';dom.cat.oninput();assert.equal(dom.results.children.length,13)
 dom.cat.value='';dom.mode.value='外链';dom.mode.oninput();dom.more.onclick();assert.equal(dom.results.children.length,Math.min(36,JSON.parse(fs.readFileSync(__dirname+'/../../data/catalog.json','utf8')).filter(r=>r.mode==='外链').length))
 console.log('Offline search smoke checks passed')
+
+dom.mode.value=dom.cat.value=dom.src.value=''
+dom.q.value='卡勒波迪药水'
+dom.q.oninput()
+const poison=dom.results.children.find(a=>a.children[1]?.textContent==='毒药瓶')
+assert.ok(poison)
+const buttons=poison.children.flatMap(e=>e.children.map(b=>b.textContent))
+for(const label of ['菠色克药水 #657','卡勒波迪药水 #972','毒魔菇芽孢 #7033'])
+ assert.ok(buttons.includes(label+' × 1'),label)

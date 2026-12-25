@@ -46,7 +46,7 @@ function show(k,id){
  }
  if(r.recipe){
   const t=r.recipe,p=block((locale.en?'Crafting · ':'技能制作 · ')+t.source)
-  add(p,'p',t.requires)
+  add(p,'p',locale.en?t.requires:t.requiresZh)
   if(t.manual)jump(p,'items',t.manual,'持有 · '+label('items',t.manual))
   add(p,'div','单次消耗')
   for(const [i,n] of Object.entries(t.ingredients))jump(p,'items',i,label('items',i)+' × '+n)

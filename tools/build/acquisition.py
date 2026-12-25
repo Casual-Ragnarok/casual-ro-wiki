@@ -136,3 +136,4 @@ def build(rows,report):
         from localize import lookup_rows
         inline=json.dumps(lookup_rows(data),ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
         (ROOT/'lookup.html').write_text(read(template).replace('/*DATA*/',inline),encoding='utf8',newline='\n')
+    return {v["recipe"]["id"]:v["recipe"] for v in items.values() if "recipe" in v}

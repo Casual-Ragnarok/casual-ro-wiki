@@ -30,9 +30,9 @@ function card(r){
  add(a,'h2',locale.en?r.en:r.zh);if(!locale.en&&r.zh!==r.title)add(a,'small',r.title)
  if(r.aliases.length)add(a,'small',r.aliases.join(' / '))
  if(r.review)add(a,'b','⚠ '+r.review)
- if(r.requires)add(a,'div',r.requires)
+ if(r.requires)add(a,'div',locale.en?r.requires:r.requiresZh||r.requires)
  if(r.start)add(a,'b',r.start.map+'　('+r.start.x+', '+r.start.y+')')
- if(r.inputs){const box=add(a,'div','单次消耗 ');box.className='tags';for(const [name,n] of Object.entries(r.inputs))quick(box,name,name+' × '+n)}
+ if(r.inputs){const box=add(a,'div','单次消耗 ');box.className='tags';for(const [id,n,zh,en] of r.inputLabels){const name=(locale.en?en:zh)+' #'+id;quick(box,locale.en?en:zh,name+' × '+n)}}
  if(r.steps){const ol=add(a,'ol','');for(const s of r.steps)add(ol,'li',s)}
  if(r.item_id)add(a,'a','查询原料和成品来源 →').href='lookup.html#items='+r.item_id
  for(const [n,grid] of (r.facts?.grids||[]).entries()){

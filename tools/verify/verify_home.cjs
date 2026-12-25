@@ -56,6 +56,20 @@ async function test(lang){
   assert(run("byKey.get('rAthena/items/990')[5].掉落魔物.some(x=>x[0]==='1001')"))
   await run('buttons.npcs.onclick()')
   assert(run("matches.some(r=>r[4].startsWith('prontera ')&&r[2]==='卡普拉职员')"))
+  await run('buttons.items.onclick()')
+  const sorted="matches.every((r,i)=>!i||Number(matches[i-1][3])<Number(r[3]))"
+  assert(run(sorted))
+  assert.equal(run('matches.length'),run('new Set(records.map(r=>r[3])).size'))
+  assert.equal(run('catalogue.total'),run('Object.values(catalogue.counts).reduce((a,b)=>a+b)-records.length+matches.length'))
+  for(const source of ['','iRO','rAthena']){
+    dom.src.value=source;dom.q.value='苹果';await run('render()')
+    assert(run(sorted))
+    assert.equal(run("matches.filter(r=>r[3]==='512').length"),1)
+    assert.equal(run("matches.find(r=>r[3]==='512')[1]"),source||'rAthena')
+  }
+  await run('reset("512")')
+  assert.equal(run("matches.filter(r=>r[0]==='items'&&r[3]==='512').length"),1)
+  assert(run("matches.some(r=>r[0]==='skills'&&r[3]==='512')"))
   await run('buttons.items.onclick()');run('$("next").onclick()')
   assert.equal(run('offset'),12)
   await run('reset("impossible-empty-result-test")')

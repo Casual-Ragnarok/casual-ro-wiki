@@ -40,10 +40,14 @@ def guide(r):
     return title,title
 
 
-def guide_rows(rows):
+def guide_rows(rows,recipes):
     prepare(rows)
     for r in rows:
         r['zh'],r['en']=guide(r)
+        if r.get('inputs'):
+            recipe=recipes[r['id']]
+            r['inputLabels']=recipe['inputLabels']
+            r['requiresZh']=recipe['requiresZh']
         for kind,items in r.get('facts',{}).get('entities',{}).items():
             names=NAMES.get({'monster':'mobs','mob':'mobs','item':'items','skill':'skills'}.get(kind),{})
             for key,name in items.items():
@@ -58,6 +62,18 @@ def lookup_rows(data):
             zh=NAMES[table].get(key)
             if zh:
                 row['zh']=zh
+    for obj in data['items'].values():
+        if not (recipe:=obj.get('recipe')):continue
+        requirement=recipe['requires']
+        for skill,key in [('Create Deadly Poison','407'),('Aqua Benedicta','31')]:
+            requirement=requirement.replace(skill,NAMES['skills'][key])
+        recipe['requiresZh']=requirement
+        labels=[]
+        for i,n in recipe['ingredients'].items():
+            item=data['items'][i]
+            alias=next(iter(item.get('aliases',[])),None)
+            labels.append([i,n,item.get('zh') or alias or item['name'],item.get('name') or alias])
+        recipe['inputLabels']=labels
     return data
 
 
@@ -85,7 +101,8 @@ def export(rows):
         if re.fullmatch('[a-z]+-[0-9]+[.]js',p.name) and p.name not in current:
             p.unlink()
     featured=[r for r in rows if r[2] in ('帝国圣卫军转职','毒药瓶','飞空艇坠落地','圣水','毕莱特','波利','十字军转职')][:12]
-    manifest=dict(files=files,counts={k:len(v) for k,v in groups.items()},featured=featured)
+    total=len(rows)-len(groups['items'])+len({r[3] for r in groups['items']})
+    manifest=dict(files=files,total=total,counts={k:len(v) for k,v in groups.items()},featured=featured)
     (ROOT/'sources/zh-pending.json').write_text(pack(missing)+'\n','utf8',newline='\n')
     print('Pending translations:',{k:len(v) for k,v in missing.items()})
     return pack(manifest).replace('<',r'\u003c')

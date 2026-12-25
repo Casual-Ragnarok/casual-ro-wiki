@@ -92,13 +92,13 @@ def build():
         if r['mode']=='外链':
             name=hashlib.sha256(r['url'].encode()).hexdigest()[:24]+'.json'
             report['no_supported_fields' if (ROOT/'database/pages'/name).exists() else 'unavailable'].append(r['url'])
-    acquisition.build(rows,report)
+    recipes=acquisition.build(rows,report)
     (ROOT/'sources/coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf8',newline='\n')
     raw=json.dumps(rows,ensure_ascii=False,indent=2)+'\n'
     (ROOT/'data/catalog.json').write_text(raw,encoding='utf-8',newline='\n')
     template=(ROOT/'web/template.html').read_text(encoding='utf-8')
     from localize import guide_rows
-    inline=json.dumps(guide_rows(rows),ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+    inline=json.dumps(guide_rows(rows,recipes),ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     (ROOT/'guides.html').write_text(template.replace('/*RECORDS*/',inline),encoding='utf-8',newline='\n')
     print(len(rows),'records,',sum(r['mode']=='摘要' for r in rows),'summaries,',sum(r['mode']=='结构数据' for r in rows),'structured',sum(r['mode']=='目录索引' for r in rows),'outlines')
     wiki_index.build()

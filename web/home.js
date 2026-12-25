@@ -93,6 +93,29 @@ function related(dl,source,key,val){
   }
   return true
 }
+// Retain source-specific records for lookup and filtering. Collapse only item IDs.
+function itemList(rows,sort){
+  const seen=new Set(),items=[],positions=[],result=[]
+  for(const row of rows){
+    const id=row[3]
+    if(row[0]!=='items'||!id){result.push(row);continue}
+    if(seen.has(id))continue
+    seen.add(id)
+    const primary=src.value?row:byKey.get('rAthena/items/'+id)||row
+    positions.push(result.length)
+    items.push(primary)
+    result.push(primary)
+  }
+  if(sort){
+    items.sort((a,b)=>Number(a[3])-Number(b[3]))
+    positions.forEach((pos,i)=>{result[pos]=items[i]})
+  }
+  return result
+}
+function subtitle(row){
+  const parts=row[4].split(' · ').filter(x=>x&&x!==titles(row))
+  return [...new Set(parts)].map(t).join(' · ')
+}
 function show(row,button){
   for(const el of list.children)el.className='entry'
   button.className='entry selected'
@@ -100,7 +123,7 @@ function show(row,button){
   const [group,source,title,id,hint,fields,url]=row
   add(detail,'span',source+'　/　'+t(groups[group][0]),'tag')
   add(detail,'h2',titles(row))
-  add(detail,'p',[id&&'#'+id,hint!==titles(row)&&hint.split(' · ').map(t).join(' · ')].filter(Boolean).join(' · '),'muted')
+  add(detail,'p',[id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '),'muted')
   const dl=add(detail,'dl','')
   for(const [key,val] of Object.entries(fields)){
     if(key==='ingredients'&&!en||key==='材料'&&en&&fields.ingredients)continue
@@ -124,8 +147,9 @@ function page(){
   list.replaceChildren();detail.replaceChildren()
   for(const row of matches.slice(offset,offset+size)){
     const [key,s,title,id,hint]=row,b=add(list,'button','','entry')
-    add(b,'b',titles(row));add(b,'span',s,'tag')
-    add(b,'small',[t(groups[key][0]),id&&'#'+id,hint!==titles(row)&&hint.split(' · ').map(t).join(' · ')].filter(Boolean).join(' · '))
+    const both=key==='items'&&!src.value&&byKey.has('rAthena/items/'+id)&&byKey.has('iRO/items/'+id)
+    add(b,'b',titles(row));add(b,'span',both?'rAthena · iRO':s,'tag')
+    add(b,'small',[t(groups[key][0]),id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '))
     b.onclick=()=>{show(row,b);if(matchMedia('(max-width:720px)').matches)detail.scrollIntoView({block:'start'})}
     if(list.children.length===1)show(row,b)
   }
@@ -164,9 +188,10 @@ async function render(){
     const hit=term?(r[2].toLowerCase()===term||r[7]?.toLowerCase()===term||r[3]===term):(!src.value&&category==='all'&&['帝国圣卫军转职','毒药瓶','飞空艇坠落地','圣水'].includes(r[2]))
     ;(hit?exact:other).push(r)
   })
-  matches=exact.concat(other)
+  // Global search preserves exact hits across categories. The item list is always numeric.
+  matches=itemList(exact.concat(other),category==='items')
   $('heading').textContent=home?(en?'Featured':'精选条目'):t(category==='all'?(term?'搜索结果':'全部资料'):groups[category][0])
-  const total=home?Object.values(catalogue.counts).reduce((a,b)=>a+b,0):matches.length
+  const total=home?catalogue.total:matches.length
   $('count').textContent=en?total.toLocaleString('en')+' entries':(home?'全站 ':'共 ')+total.toLocaleString('zh-CN')+' 条'
   offset=0;page()
 }
