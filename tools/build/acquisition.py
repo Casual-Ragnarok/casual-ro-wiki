@@ -1,0 +1,137 @@
+"""Build a read-only, source-qualified lookup. No server data is required."""
+from pathlib import Path
+from urllib.parse import urlsplit,unquote
+from collections import Counter
+import hashlib,json,re
+ROOT=Path(__file__).resolve().parents[2]
+def read(p):
+    return (ROOT/p).read_text(encoding='utf8')
+def dump(p,data):
+    (ROOT/p).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf8',newline='\n')
+from functools import lru_cache
+@lru_cache(maxsize=1)
+def iro_local(mtime):
+    return json.loads((ROOT/'sources/iro-local.json').read_text(encoding='utf8'))
+
+def media(raw):
+    manifest=ROOT/'sources/iro-local.json'
+    local=iro_local(manifest.stat().st_mtime_ns) if manifest.exists() else {}
+    for img in raw.get('images',[]):
+        src=img['src']
+        if src in local and (ROOT/local[src]['local']).is_file():
+            img.update(local[src])
+            continue
+        path='assets/maps/'+hashlib.sha256(src.encode()).hexdigest()[:32]+'.png'
+        name=unquote(urlsplit(img.get('original',src)).path.rsplit('/',1)[-1])
+        if (ROOT/path).is_file():img['local']=path
+        elif src=='http://i75.photobucket.com/albums/i309/aditya_010790/thana_boss.png':
+            variant='https://db.irowiki.org/image/map/normal/thana_boss.png'
+            alternate='assets/maps/'+hashlib.sha256(variant.encode()).hexdigest()[:32]+'.png'
+            if (ROOT/alternate).is_file():
+                img.update(local=alternate,local_source=variant,diagram='外链未存档，代用同名地图底图，不含原图标注。')
+        elif src.startswith('https://db.irowiki.org/image/map/'):
+            variant=src.rsplit('/',1)[0]+'/'+src.rsplit('/',1)[1].lower()
+            if src=='https://db.irowiki.org/image/map/normal/Lutie.png':
+                # npc/warps/cities/lutie.txt places this town on xmas.
+                variant=src.rsplit('/',1)[0]+'/xmas.png'
+            alternate='assets/maps/'+hashlib.sha256(variant.encode()).hexdigest()[:32]+'.png'
+            from map_diagrams import MAPS
+            mapped=MAPS.get(name.rsplit('.',1)[0].lower())
+            if mapped and (ROOT/'assets/diagrams'/(mapped+'.png')).is_file():
+                img['local']='assets/diagrams/'+mapped+'.png'
+                img['diagram']='原图失效，按 rAthena 地图缓存绘制通行示意图，地图 '+mapped+'。'
+                if mapped=='1@ch_t':img['diagram']='社区原图失效，仅提供本服星座之塔入口层 1@ch_t 示意图。未验证与 c_tower 对应，不可套用社区坐标。'
+                if mapped=='job_gun':img['diagram']+='社区页写作 job_dun，此处根据反叛者转职任务的自动铁砧位置推定。'
+            elif (ROOT/alternate).is_file():
+                img['local']=alternate
+                img['local_source']=variant
+        elif src.startswith('https://irowiki.org/w/images/') and re.fullmatch(r'[\w .()@-]+\.(?:png|jpg|jpeg|gif|webp)',name,re.I):
+            path='assets/manual/'+name
+            if (ROOT/path).is_file():img['local']=path
+def build(rows,report):
+    names=json.loads(read('sources/item-zh.json'))
+    ids={n:k for k,ns in names.items() for n in ns}
+    items={};shops={};mobs={};guides={}
+    def item(k,name=None):
+        if not k.isdigit():raise ValueError(k)
+        v=items.setdefault(k,{'aliases':names.get(k,[])})
+        if name and not re.fullmatch(r'\(\d+\)',name):v.setdefault('name',name)
+        return v
+    def records(kind):
+        for path in sorted((ROOT/'database/iro'/kind).glob('*.json')):
+            data=json.loads(read(path))
+            if data['url']!='https://db.irowiki.org/db/'+kind+'-info/'+path.stem+'/':
+                raise ValueError(path)
+            yield path.stem,data
+    for k,d in records('item'):
+        v=item(k,d['name'])
+        v.update(url=d['url'],fetched=d['fetched'])
+        if d['quests']:v['db_quests']=d['quests']
+    for k,d in records('monster'):
+        d['drops']=[line for line in d['drops'] if line[0]!='0']
+        mobs[k]=dict(d,aliases={'1032':['木乃伊犬','犬妖木乃伊'],'2355':['噩梦木乃伊犬'],'1055':['摩卡','魔卡'],'1041':['木乃伊']}.get(k,[]))
+        for i,name,rate in d['drops']:
+            positive=re.fullmatch(r'(?:\d+)(?:\.\d+)?%',rate) and 0<float(rate[:-1])<=100
+            key='drops' if positive and d['maps'] and not re.fullmatch(r'\(\d+\)',name) else 'drop_hints'
+            item(i,name).setdefault(key,[]).append([k,rate])
+        for i,name,rate,section in d.get('special',[]):
+            item(i,name).setdefault('special',[]).append([k,rate,section])
+    for k,d in records('shop'):
+        shops[k]=d
+        for i,name,*prices in d['stock']:
+            item(i,name).setdefault('shops',[]).append([k,*prices])
+    for r in rows:
+        if r.get('inputs'):
+            k=ids[r['title']]
+            rec={key:r[key] for key in ('id','title','requires','steps','url','region','source')}
+            rec['ingredients']={}
+            for text,count in r['inputs'].items():
+                name=text.split(' #')[0];i=ids[name]
+                if ' #' in text and i!=text.split(' #')[1]:raise ValueError(text)
+                rec['ingredients'][i]=count
+                item(i).setdefault('used_in',[]).append(k)
+            if r.get('manual'):
+                i=ids[r['manual']];rec['manual']=i
+                item(i).setdefault('guides_for',[]).append(k)
+            item(k)['recipe']=rec
+            r['item_id']=k
+        f=r.get('facts',{})
+        for i,label in f.get('entities',{}).get('item',{}).items():
+            guides[r['id']]={'url':r['url'],'title':r['title'],'revision':f['revision']}
+            item(i).setdefault('mentions',[]).append([r['id'],label])
+        for rel in f.get('relations',[]):
+            guides[r['id']]={'url':r['url'],'title':r['title'],'revision':f['revision']}
+            key='rewards' if rel['group']=='Rewards' else 'required'
+            for i,name in rel['items'].items():
+                item(i,name).setdefault(key,[]).append([r['id'],rel['table'],rel['key'],rel['condition']])
+    for v in items.values():
+        if not v.get('name') and v.get('mentions'):
+            v['display_hint']=Counter(x[1] for x in v['mentions']).most_common(1)[0][0]
+    data=dict(items=items,monsters=mobs,shops=shops,guides=guides)
+    dump('data/acquisition.json',data)
+    images=[i for r in rows for i in r.get('images',r.get('facts',{}).get('images',[]))]
+    report['map_case_variants']=sorted({i['src'] for i in images if i.get('local_source') and i.get('local','').startswith('assets/maps/')})
+    report['image_pages']=sum(bool(r.get('images',r.get('facts',{}).get('images',[]))) for r in rows)
+    report['kro_pages_missing_images']=[r['id'] for r in rows if r['source']=='韩服官方' and not r.get('images')]
+    report['kro_external']=[i['src'] for r in rows for i in r.get('images',[]) if not i.get('local')]
+    report['map_external']=sorted({i['src'] for i in images if i['src'].startswith('https://db.irowiki.org/image/map/') and 'local' not in i})
+    report['kro_screenshots']=sum(1 for r in rows for img in r.get('images',[]) if 'local' in img)
+    report['kro_unresolved']={k:[v['order'] for v in values if not v.get('src')] for k,values in json.loads(read('sources/kro-images.json')).items() if any(not v.get('src') for v in values)}
+    report['images']={'references':len(images),'unique_urls':len(set(i['src'] for i in images)),
+                      'offline_unique':len(set(i['local'] for i in images if i.get('local'))),
+                      'external_by_host':dict(Counter(urlsplit(i['src']).netloc for i in images if not i.get('local')))}
+    report['lookup']={k:len(v) for k,v in data.items()}
+    report['lookup'].update({'items_with_'+k:sum(bool(v.get(k)) for v in items.values()) for k in ('drops','drop_hints','special','shops','recipe','rewards','required')})
+    report['lookup']['mentions_only']=sum(not any(k in v for k in ('url','shops','recipe','drops','special','drop_hints','rewards','required','used_in','guides_for')) for v in items.values())
+    report['lookup']['drop_links']=sum(len(v.get('drops',[])) for v in items.values())
+    report['lookup']['spawn_records']=sum(len(v['maps']) for v in mobs.values())
+    report['lookup']['map_ids']=len({m[0] for v in mobs.values() for m in v['maps']})
+    report['lookup']['stock_rows']=sum(len(v['stock']) for v in shops.values())
+    report['lookup']['recipe_count_by_region']=dict(Counter(v['recipe']['region'] for v in items.values() if 'recipe' in v))
+    report['lookup']['missing_seed_items']=sorted(set(names)-{k for k,v in items.items() if 'url' in v})
+    report['lookup']['missing_shops']=sorted({x for _,v in records('item') for x in v['shops']}-shops.keys())
+    report['lookup']['missing_monsters']=sorted(({x for _,v in records('item') for x in v['monsters']}|{x for r in rows for x in r.get('facts',{}).get('entities',{}).get('monster',{})})-mobs.keys())
+    template=ROOT/'web/lookup.html'
+    if template.exists():
+        inline=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+        (ROOT/'lookup.html').write_text(read(template).replace('/*DATA*/',inline),encoding='utf8',newline='\n')

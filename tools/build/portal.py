@@ -1,0 +1,86 @@
+"""Export the read-only search catalogue for browsers without a local server."""
+from collections import defaultdict
+from urllib.parse import quote
+from wiki_index import ROOT, connect, closing, pack, read, source
+from casual_instances import GUIDES
+import json
+
+GROUPS = {
+    'jobs': ['职业相关', '转职', '一转', '二转', '三转', '四转', '扩展职业'],
+    'skills': ['任务技能'], 'instances': ['副本相关'], 'recipes': ['配药', '技能制作'],
+}
+
+
+def build():
+    rows = []
+    def add(group, src, title, key='', hint='', details=None, href=''):
+        rows.append([group, src, title, str(key), hint, details or {}, href])
+
+    for r in read('data/catalog.json'):
+        group = next((k for k, cats in GROUPS.items() if r['category'] in cats), 'quests')
+        title = r['title']
+        if 'event' in title.lower():
+            group = 'events'
+        elif 'episode' in title.lower():
+            group = 'episodes'
+        elif any(x in title.lower() for x in ('novice training', 'eden group', 'beginner', 'newbie')):
+            group = 'start'
+        add(group, r['region'] if r['region'] in ('kRO','iRO') else r['source'], title, '',
+            ' · '.join([r['category'],r['mode'],*r['aliases']]),
+            {'来源':r['source'], '步骤':r.get('steps'), '起点':r.get('start')},
+            'guides.html?id='+quote(r['id'],safe=''))
+    for slug, r in GUIDES.items():
+        name = {'Airship_Crash':'飞空艇坠落地','Tomb_of_Remorse':'悔恨之墓',
+                'Infinity_Space':'无限空间','Sanctuary_Purification':'圣域净化',
+                'EDDA_Fall_of_Glast_Heim':'克雷斯特汉姆的陨落'}[slug]
+        add('instances','CasualRO',name,'',r.get('npc','')+' · '+slug.replace('_',' '),
+            {'来源':r['source'],'入口':r.get('entry'),'步骤':r['steps'],'脚本':r['script']})
+    names = read('sources/item-zh.json')
+    world = defaultdict(list)
+    links = defaultdict(lambda: defaultdict(list))
+    with closing(connect()) as c:
+        for src, m, mob, detail in c.execute('SELECT src,map,mob,detail FROM spawns ORDER BY src,map,mob'):
+            world[src,m].append(mob)
+            if src == 'ra':
+                links['monster',mob]['栖息地图'].append([m, json.loads(detail)['Amount']])
+        for item, mob, rate, category in c.execute("SELECT item,mob,rate,category FROM drops WHERE src='ra' ORDER BY item,mob"):
+            label = ('MVP ' if category == 'MvpDrops' else '') + f'{int(rate)/100:g}%'
+            links['item',item]['掉落魔物'].append([mob,label])
+            links['monster',mob]['掉落道具'].append([item,label])
+        for src, k, id_, title, body in c.execute("SELECT src,kind,id,title,body FROM records WHERE kind NOT IN ('guide','guides') ORDER BY src,kind,id"):
+            d = json.loads(body)
+            if src == 'iro':
+                aliases = d.get('aliases') or []
+                add({'items':'items','monsters':'mobs','shops':'shops'}[k], 'iRO',
+                    (aliases or [title])[0], id_, ' · '.join([title,*aliases[1:]]),
+                    {'地图':[v[0] for v in d.get('maps',[])], '等级':d.get('level')},
+                    'lookup.html#'+k+'='+id_)
+                continue
+            if k == 'recipe':
+                add('recipes','rAthena',item_name(d['Item'],names),id_, '制作配方',
+                    {'材料':[item_name(i,names)+' × '+str(n) for i,n in d['Inputs']],
+                     '技能编号':d.get('Skill'),'等级':d.get('Level')})
+                continue
+            fields={'类型':'Type','买价':'Buy','卖价':'Sell','重量（十分之一）':'Weight',
+                    '等级':'Level','生命值':'Hp','基础经验':'BaseExp','职业经验':'JobExp',
+                    '最高等级':'MaxLevel','装备等级':'EquipLevelMin','攻击':'Attack','防御':'Defense'}
+            aliases = names.get(id_,[]) if k=='item' else []
+            hint = ' · '.join(dict.fromkeys(x for x in [title,d.get('AegisName'),d.get('Name'),*aliases] if x))
+            add({'item':'items','monster':'mobs','skill':'skills'}[k],'rAthena',
+                (aliases or [title])[0],id_,hint,{label:d[key] for label,key in fields.items() if key in d} | links[k,id_])
+        for name,m,x,y,file,line in c.execute("SELECT name,map,x,y,file,line FROM npc WHERE map!='' AND x>0 AND y>0 AND name NOT LIKE '#%' ORDER BY map,name,x,y"):
+            add('npcs','rAthena',name,'',f'{m}  {x}  {y}',{'地图':m,'坐标':[x,y],'脚本':f'{file}  L{line}'})
+        for (src,m), ids in world.items():
+            add('maps', 'iRO' if src=='iro' else 'rAthena',m,'',f'{len(set(ids))} 种魔物',
+                {'魔物编号':list(dict.fromkeys(ids))},
+                'lookup.html?map='+quote(m) if src=='iro' else '')
+    for q in source('quest_db'):
+        add('quests','rAthena',q.get('Title') or str(q['Id']),q['Id'],'任务记录',
+            {'时限':q.get('TimeLimit'),'目标':q.get('Targets')})
+    tpl = (ROOT/'web/home.html').read_text('utf8')
+    (ROOT/'index.html').write_text(tpl.replace('/*PORTAL*/',pack(rows).replace('<',r'\u003c')),encoding='utf8',newline='\n')
+    print(len(rows),'portal records')
+
+
+def item_name(key,names):
+    return (names.get(str(key)) or ['道具'])[0]+' #'+str(key)

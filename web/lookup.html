@@ -3,7 +3,7 @@
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1140px;color:#443144;font:15px/1.75 system-ui,"Microsoft YaHei",sans-serif;background:#fcf8f7;padding:30px 4%}a,b{color:#9d365f}h1,h2,h3,p{margin:8px 0}small{color:#7b6170}input,button,select{font:inherit;background:white;color:inherit;border:1px solid #e5d7de;border-radius:12px;padding:7px 12px;max-width:100%}input{width:72%}button{cursor:pointer;margin:3px;font-size:14px;text-align:left}button:hover,button:focus,.chosen{background:#fce4ed;border-color:#cd7c9f}main{display:grid;grid-template-columns:28% 1fr;gap:22px;margin-top:18px}article{background:white;padding:24px;border:1px solid #eddce2;border-radius:22px;min-width:0;overflow-wrap:anywhere}aside button{display:block;width:98%}aside{max-height:76vh;overflow:auto}header{padding:12px 0}section{border-top:1px solid #eee2e6;padding:10px 0;margin-top:14px}details{padding:7px}summary{cursor:pointer;color:#993d63}img{max-width:100%;height:auto} @media(max-width:720px){main{display:block}aside{max-height:180px;margin-bottom:12px}input{width:100%}}
 </style>
-<a href="index.html">← 官服攻略书</a><h1>道具与获取途径</h1>
+<a href="index.html">← 百科首页</a><h1>道具与获取途径</h1>
 <small>掉落、出售和地图来自国际服社区数据库。制作按各自来源列出。数量、掉率和售价可能与本服不同。</small>
 <header><input id="q" aria-label="查询" type="search" placeholder="名称、编号或地图，例如 929、木乃伊犬、moc_pryd03">
 <select id="type" aria-label="对象"><option value="items">道具</option><option value="monsters">魔物及分布</option><option value="shops">商店</option></select>
@@ -90,7 +90,7 @@ function show(k,id){
   add(d,'summary','相关攻略 '+r.mentions.length+' 篇 · 仅代表文中提及')
   for(const [gid,text] of r.mentions){
    const g=db.guides[gid],line=add(d,'div','')
-   const a=add(line,'a',g.title+' · '+text);a.href='index.html?q='+encodeURIComponent(g.title)
+   const a=add(line,'a',g.title+' · '+text);a.href='guides.html?q='+encodeURIComponent(g.title)
   }
  }
  if(!r.recipe&&!r.special&&!r.drops&&!r.shops&&!r.rewards&&!r.db_quests?.some(a=>a[0]==='Reward'))add(panel,'p','尚未核实获取方式。')
@@ -125,5 +125,9 @@ function openHash(){
  render()
 }
 for(const i of ['929','7136','7135','678','523','7134','952'])jump($('examples'),'items',i)
-q.oninput=render;type.onchange=render;window.onhashchange=openHash;openHash()
+q.oninput=render;type.onchange=render;window.onhashchange=openHash
+if(location.search && !location.hash){
+ const p=new URLSearchParams(location.search)
+ type.value=p.has('map')?'monsters':'items';q.value=p.get('map')||p.get('q')||'';render()
+}else openHash()
 </script></html>

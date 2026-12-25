@@ -10,7 +10,7 @@ article{background:white;border:1px solid #eee2e5;padding:22px 25px;border-radiu
 details{border-top:1px solid #f0dfe4;padding:8px 0}summary{cursor:pointer;color:#9c365b}details div{font-size:14px;margin:4px 0}
 figure{margin:10px 0;padding:8px;background:#fcf7f8}figure img{display:block;max-width:100%;margin:auto}figcaption{font-size:14px}figure a{margin-right:12px}
 </style>
-<header><main><b>✿　CASUAL RO　 /　冒险者资料馆</b><h1>官服攻略书</h1>
+<header><main><b>✿　CASUAL RO　 /　冒险者资料馆</b><h1>攻略书</h1><a href="index.html">← 百科首页</a>　
 <a href="lookup.html">查询道具获取途径、魔物分布与 NPC 商店 →</a><div>按职业、地图或材料查找。不同地区的任务条件可能有差异，外链需要联网阅读。</div>
 <nav><input type="search" id="q" aria-label="关键词" placeholder="搜索名称、别名、材料、地图或坐标…"><select id="src" aria-label="来源"><option value="">全部来源</option></select><select id="cat" aria-label="分类"><option value="">全部分类</option></select><select id="mode" aria-label="收录方式"><option value="">全部收录方式</option><option>摘要</option><option>结构数据</option><option>目录索引</option><option>外链</option></select></nav>
 <div class="tags" id="examples"></div></main></header>
@@ -71,10 +71,10 @@ function card(r){
     const caption=[n+1,i.section,i.caption||i.alt||i.src.split('/').pop()].filter(Boolean).join(' · ')
     add(fig,'figcaption',caption)
     if(i.diagram)add(fig,'small',i.diagram)
-    if(i.local_source&&i.local?.startsWith('media/maps/'))add(fig,'small',i.src.endsWith('/Lutie.png')?'原图失效，显示圣诞村对应的 xmas 地图':'原网址大小写有误，显示同名小写地图')
+    if(i.local_source&&i.local?.startsWith('assets/maps/'))add(fig,'small',i.src.endsWith('/Lutie.png')?'原图失效，显示圣诞村对应的 xmas 地图':'原网址大小写有误，显示同名小写地图')
     if(i.local){const pic=add(fig,'img','');pic.alt=caption;pic.loading='lazy';pic.src=i.local}
     for(const [label,url] of [[i.local?'本地图片':'联网查看原图',i.local||i.original||i.src],['文件页',i.link]]){
-     if(!url||! /^(https?:\/\/|media\/)/.test(url))continue
+     if(!url||! /^(https?:\/\/|assets\/)/.test(url))continue
      const link=add(fig,'a',label);link.href=url;link.target='_blank';link.rel='noopener noreferrer'
     }
    }
@@ -120,5 +120,8 @@ function render(append=false){
 }
 $('more').onclick=()=>{limit+=18;render(true)}
 for(const el of [q,cat,src,mode])el.oninput=render
-q.value=new URLSearchParams(location.search).get('q')||'';render()
+const params=new URLSearchParams(location.search)
+const exact=rows.find(r=>r.id===params.get('id'))
+q.value=exact?.title||params.get('q')||'';render()
+if(exact){results.replaceChildren();card(exact);$('more').hidden=true;$('count').textContent='已打开指定攻略'}
 </script></html>

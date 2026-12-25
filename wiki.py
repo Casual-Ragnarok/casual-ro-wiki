@@ -1,111 +1,21 @@
-"""Local, network-free catalogue builder."""
+"""Offline wiki entry point. Commands resolve relative to the checkout."""
 from pathlib import Path
-from urllib.parse import quote, urlparse
-import json,sys,hashlib,acquisition,wiki_index
-ROOT=Path(__file__).resolve().parent
-SOURCES={
- 'official/kro':('韩服官方','kRO','ro.gnjoy.com'),
- 'community/ro321':('RO321','地区待核','ro.ro321.com'),
- 'community/iro':('iRO Wiki','iRO','irowiki.org')}
-def read(path):
-    return json.loads((ROOT/path).read_text(encoding='utf-8-sig'))
-def entries(folder):
-    for path in sorted((ROOT/'content'/folder).glob('*.json')):
-        yield from read(path)
-    for path in sorted((ROOT/'content'/folder).glob('*.md')):
-        _,header,body=path.read_text(encoding='utf8').split('---\n',2)
-        meta=json.loads(header)
-        title,requires,*steps=[line.strip() for line in body.splitlines() if line.strip()]
-        if not title.startswith('# ') or not requires.startswith('条件　') or not all(line.startswith('- ') for line in steps):
-            raise ValueError(path)
-        yield dict(meta,title=title[2:],requires=requires[3:],steps=[line[2:] for line in steps])
-def records():
-    names={}
-    photos=read('sources/kro-images.json')
-    for folder,(source,region,host) in SOURCES.items():
-        for r in entries(folder):
-            u=urlparse(r['url'])
-            if u.scheme!='https' or u.netloc!=host or not r['steps'] or not r['requires']:
-                raise ValueError(r['id'])
-            if 'corroboration' in r and not r['corroboration'].startswith('https://irowiki.org/wiki/'):
-                raise ValueError(r['id'])
-            if any(type(v)!=int or v<=0 for v in r.get('inputs',{}).values()):
-                raise ValueError(r['id'])
-            if source=='韩服官方':
-                names[r['aliases'][0].lower()]=r['title'][:-2]
-                job=r['id'].split('.')[-1]
-                r['images']=[]
-                for entry in photos.get(job,[]):
-                    if not entry.get('src'):continue
-                    url=entry['src']
-                    if not url.startswith('https://imgc1.gnjoy.com/games/ro1/'):raise ValueError(url)
-                    path='media/kro/'+job+'/'+url.rsplit('/',1)[1]
-                    pic=dict(src=url,alt=r['title']+' · 原文图 '+str(entry['order']))
-                    if entry.get('note'):pic['caption']=pic['alt']+' · '+entry['note']
-                    if (ROOT/path).is_file():pic['local']=path
-                    r['images'].append(pic)
-            yield dict(r,source=source,region=region,mode='摘要',checked=r['checked'])
-    names.update({'taekwon master':'拳圣','taekwon kid':'跆拳少年','swordman':'剑士','high priest':'神官','scholar':'智者','high wizard':'超魔导师','sniper':'神射手','assassin cross':'十字刺客','lord knight':'骑士领主','novice':'初心者','summoner':'召唤师 杜兰族','rebirth':'转生','super novice':'超级初心者','eden group':'伊甸园','kagerou':'影狼','oboro':'胧'})
-    for slug,refs in sorted(read('sources/iro-links.json').items()):
-        if not slug or slug.startswith(('/', '.')) or ':' in slug or '..' in slug: raise ValueError(slug)
-        title=slug.replace('_',' ')
-        tags=[zh for en,zh in names.items() if title.lower()==en or title.lower().startswith(en+' ')]
-        if 'Job_Change' in slug: cat='转职'
-        elif 'Skill_Quest' in slug or 'Quest_Skills' in refs: cat='任务技能'
-        elif 'Instances' in refs: cat='副本相关'
-        elif 'Daily_Quest' in refs: cat='日常相关'
-        elif 'Access_Quests' in refs: cat='准入相关'
-        elif 'Classes' in refs: cat='职业相关'
-        elif 'Quests' in refs or 'Quest_Table' in refs: cat='任务相关'
-        else: cat='资料导航'
-        url='https://irowiki.org/wiki/'+quote(slug,safe="()/'")
-        path=ROOT/'facts/iro'/(hashlib.sha256(url.encode()).hexdigest()[:24]+'.json')
-        facts={}
-        if path.exists():
-            raw=read(path)
-            if raw.pop('url')!=url or not isinstance(raw['revision'],int):raise ValueError(path)
-            acquisition.media(raw)
-            if raw.get('grids') or raw.get('sections') or raw.get('topics') or raw.get('images') or raw['fields'] or raw['coordinates'] or raw['entities']:
-                for group in raw['fields']:
-                    for section,label,value in group:
-                        if not isinstance(value,str) or not value.strip():raise ValueError(path)
-                for mapname,x,y in raw['coordinates']:
-                    if not mapname or not isinstance(x,int) or not isinstance(y,int):raise ValueError(path)
-                facts['facts']=raw
-        yield dict(id='iro.link.'+slug,title=title,aliases=tags,category=cat,source='iRO Wiki',region='iRO',
-                   mode=('结构数据' if any(raw.get(k) for k in ('images','fields','coordinates','entities','grids','step_index')) else '目录索引') if facts else '外链',refs=refs,url=url,indexed='2026-12-25',**facts)
-def build():
-    rows=list(records())
-    ids=set()
-    for r in rows:
-        if not r['title'] or not r['id'] or r['id'] in ids: raise ValueError(r)
-        ids.add(r['id'])
-    rows.sort(key=lambda r: (['摘要','结构数据','目录索引','外链'].index(r['mode']),r['category']!='四转',r['id']!='kr.job.4258'))
-    from collections import Counter
-    report={'counts':dict(Counter(r['mode'] for r in rows)),
-            'tables':sum(len(r['facts']['fields']) for r in rows if 'facts' in r),
-            'coordinates':sum(len(r['facts']['coordinates']) for r in rows if 'facts' in r),
-            'entity_counts':{},'unavailable':[], 'no_supported_fields':[]}
-    for kind in sorted({k for r in rows for k in r.get('facts',{}).get('entities',{})}):
-        report['entity_counts'][kind]=len({k for r in rows for k in r.get('facts',{}).get('entities',{}).get(kind,{})})
-    for r in rows:
-        if r['mode']=='外链':
-            name=hashlib.sha256(r['url'].encode()).hexdigest()[:24]+'.json'
-            report['no_supported_fields' if (ROOT/'facts/iro'/name).exists() else 'unavailable'].append(r['url'])
-    acquisition.build(rows,report)
-    (ROOT/'sources/coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf8',newline='\n')
-    raw=json.dumps(rows,ensure_ascii=False,indent=2)+'\n'
-    (ROOT/'catalog.json').write_text(raw,encoding='utf-8',newline='\n')
-    template=(ROOT/'web/template.html').read_text(encoding='utf-8')
-    inline=json.dumps(rows,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
-    (ROOT/'index.html').write_text(template.replace('/*RECORDS*/',inline),encoding='utf-8',newline='\n')
-    print(len(rows),'records,',sum(r['mode']=='摘要' for r in rows),'summaries,',sum(r['mode']=='结构数据' for r in rows),'structured',sum(r['mode']=='目录索引' for r in rows),'outlines')
-    wiki_index.build()
-def search(query):
-    with wiki_index.closing(wiki_index.connect()) as c:
-        return wiki_index.find(c,'wiki','guide',query,-1)
-if __name__=='__main__':
-    if sys.argv[1:]==['build']: build()
-    elif len(sys.argv)>2 and sys.argv[1]=='search':
-        print(json.dumps(search(' '.join(sys.argv[2:])),ensure_ascii=False,indent=2))
-    else: raise SystemExit('python wiki.py build | python wiki.py search 关键词')
+import runpy
+import sys
+
+ROOT = Path(__file__).resolve().parent
+MODULES = ('tools/build', 'tools/import', 'tools/sync', 'tools/verify',
+           'server/api', 'server/mcp', 'content/casualro')
+
+
+def launch(name):
+    paths = [ROOT / folder for folder in MODULES]
+    candidates = [p / (name + '.py') for p in paths if name.isidentifier() and (p / (name + '.py')).is_file()]
+    if len(candidates) != 1:
+        raise SystemExit('Unknown wiki tool: ' + name)
+    sys.path[:0] = list(map(str, paths))
+    runpy.run_path(str(candidates[0]), run_name='__main__')
+
+
+if __name__ == '__main__':
+    launch(sys.argv.pop(1) if len(sys.argv) > 1 and sys.argv[1] not in ('build', 'search') else 'wiki')

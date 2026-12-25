@@ -1,6 +1,49 @@
-# 随缘仙境 · 官服攻略书
+# 随缘仙境 · 冒险者百科
 
-双击 index.html 搜索攻略，打开 lookup.html 查询道具、魔物分布和商店。网页不依赖网络字体、第三方脚本、Node 或后台服务。打开外部来源或未缓存的图片才需联网。可用 index.html?q=圣水 直达检索结果。
+双击 [index.html](index.html) 打开离线百科。保留同目录的 web 和 assets 文件夹。按名称、编号、地图或 NPC 坐标搜索，用来源筛选器对照不同版本。选择「随缘仙境特色」查看本服独立说明。
+
+- [攻略书](guides.html) 支持全文检索、步骤、原文链接和离线插图。
+- [获取途径](lookup.html) 支持逐层查看道具、掉落、配方、魔物分布和商店。
+- 网页不要求安装 Node、Python 或启动服务。外部链接及未缓存图片需要联网。
+- 首页包含不同来源的同名记录、NPC 和任务，条数与 SQLite 的 records 表口径不同。
+
+## 文件放在哪里
+
+| 目录 | 维护内容 |
+| --- | --- |
+| content/official、community | 官方与社区攻略 |
+| content/casualro | 本服实装差异与选装说明 |
+| database/rathena | 上游快照，按道具、魔物、技能、任务和 NPC 分表 |
+| database/iro、pages | 国际服数据库分表和社区页面结构数据 |
+| assets、sources | 离线图片、来源清单与覆盖报告 |
+| web | 首页、攻略页与查询页模板及交互 |
+| tools/import、sync、build、verify | 导入、采集、构建及校验 |
+| server/api、mcp | Python 查询函数及只读 MCP 服务 |
+| data | 生成的 JSON 和本地 SQLite 索引 |
+| private、runtime、local | 不参与构建与提交 |
+
+## 快速维护
+
+在仓库根目录运行。首次使用 Bot 前先构建 SQLite，MCP 依赖见下文。
+
+```powershell
+python -X utf8 wiki.py build
+python -X utf8 wiki.py search 圣水
+python -X utf8 wiki.py lookup ra:item:929
+python -X utf8 wiki_mcp.py
+```
+
+最后一条为 stdio 入口，由 MCP 客户端按需启动。构建后运行以下校验。
+
+```powershell
+python -X utf8 wiki.py verify
+python -X utf8 wiki.py verify_data
+python -X utf8 wiki.py verify_index
+python -X utf8 wiki.py verify_mcp
+node tools/verify/verify_home.cjs
+node tools/verify/verify.cjs
+node tools/verify/verify_lookup.cjs
+```
 
 ## 收录口径
 
@@ -14,27 +57,27 @@ GF 指官服玩法。来源身份与适用地区独立判断，地区间的数�
 
 ## 维护
 
-离线构建和检索使用 Python 3.10 以上，内置 SQLite 需支持 FTS5 trigram。随项目提供的 YAML 使用单行流式记录，改为多行 YAML 需要 PyYAML。修改 content 或 web/template.html 后运行以下命令。index.html 和 catalog.json 都是构建结果，不直接修改。
+离线构建和检索使用 Python 3.10 以上，内置 SQLite 需支持 FTS5 trigram。随项目提供的 YAML 使用单行流式记录，改为多行 YAML 需要 PyYAML。修改 content 或 web/template.html 后运行以下命令。index.html、guides.html 和 data/catalog.json 都是构建结果，不直接修改。
 
 ```powershell
 python -X utf8 wiki.py build
 python -X utf8 wiki.py search 仙人掌刺
 python -X utf8 wiki.py search prt_cas 181 10
-python -X utf8 verify.py
-node verify.cjs
+python -X utf8 wiki.py verify
+node tools/verify/verify.cjs
 ```
 
 韩服转职资料使用 Markdown，文件开头的分隔线内保存 JSON 格式元数据，正文分别写标题、条件和步骤。其他新增摘要可参照现有 JSON 数组。id 应长期稳定，title 为显示名，aliases 放别名，category 为分类，requires 写前提，steps 写独立概括的操作，inputs 是单次消耗清单，start 只填可验证的地图与坐标，url 指向证据。新来源须在 wiki.py 登记身份、地区和允许的域名。日期为本次核对日期，后续新记录单独标明日期。
 
-## 后续接入 Bot
+## Bot 检索
 
-catalog.json 是本地只读数据接口。先按 mode（摘要、结构数据或外链）、来源和区服筛选，外链只能提供进一步查证线索。按 inputs 反查用途，再用成品名寻找上游配方。例如火烟瓶需要酒精，酒精也有制作记录。不可把技能持有物当消耗品。
+data/catalog.json 是本地只读数据接口。先按 mode（摘要、结构数据或外链）、来源和区服筛选，外链只能提供进一步查证线索。按 inputs 反查用途，再用成品名寻找上游配方。例如火烟瓶需要酒精，酒精也有制作记录。不可把技能持有物当消耗品。
 
 后续把掉落、商店、任务、技能、兑换分别建成获取途径，记录成品、数量、概率、限制、有效版本和来源。开发服启动完成后，按启用配置输出独立快照，保留地图、坐标、脚本来源和版本。查询本服时优先使用已验证的当前快照。动态脚本无法静态确定的条件应标明待验证。不要导出账号、隐藏奖励、GM 数据或密钥。当前未连接游戏服或 MCP。
 
 ## 本地结构数据
 
-facts/iro 逐页存放公开参考数据。以来源网址的 SHA-256 前 24 位为文件名，文件内写入原网址、修订号和 UTC 抓取时间。直接看 catalog.json 可以按标题查回原始字段。自动提取不等于人工核验，页面没有可提取内容时只显示外链。国际服英文专名保留原文。
+database/pages 逐页存放公开参考数据。以来源网址的 SHA-256 前 24 位为文件名，文件内写入原网址、修订号和 UTC 抓取时间。直接看 data/catalog.json 可以按标题查回原始字段。自动提取不等于人工核验，页面没有可提取内容时只显示外链。国际服英文专名保留原文。
 
 - fields 为资料表数组。每张表保留独立分组，表内每行依次是栏目、字段、值。Requirements 与 Rewards 分开，Consumed 是消耗，Not Consumed 是持有或穿戴。保留数量、任选分支等原始表述，不能把它们直接合成采购单。字段为空可能是未提取到，不能推断无前置。
 - coordinates 中每项为地图名、X、Y。只收录带导航标记的位置，顺序按页面首次出现。可能是途经点或终点。
@@ -47,55 +90,55 @@ facts/iro 逐页存放公开参考数据。以来源网址的 SHA-256 前 24 位
 
 ```powershell
 python -m pip install --target .deps -r requirements-sync.txt
-python -X utf8 sync_iro.py 800
+python -X utf8 wiki.py sync_iro 800
 python -X utf8 wiki.py build
-python -X utf8 verify.py
-node verify.cjs
+python -X utf8 wiki.py verify
+node tools/verify/verify.cjs
 ```
 
 可用 sync_iro.py 10 --refresh 重读前十个候选。来源页面按 [iRO Wiki](https://irowiki.org/wiki/Main_Page) 页脚许可说明和单页例外处理，原页历史可查看贡献者。限定本地检索参考，不用于模型训练，正文仅提取结构和检索线索，不导入完整正文、可执行脚本或用户资料，所选攻略的配图另行缓存。RO321 和韩服官方目前为人工核对的摘要，未启用批量下载。
 
 ## 获取途径查询
 
-lookup.html 与 acquisition.json 来自同一次构建。可从编号、已收录的中文别名或英文名开始，点配方中的材料继续查询。查询出现空白时只能说明当前证据不足。地区版本差异需在启用的目标服务器再次核实。
+lookup.html 与 data/acquisition.json 来自同一次构建。可从编号、已收录的中文别名或英文名开始，点配方中的材料继续查询。查询出现空白时只能说明当前证据不足。地区版本差异需在启用的目标服务器再次核实。
 
 - 掉落只收录魔物详情表明确列出的物品、概率和该魔物的地图记录。缺少地点、掉率未知或显示为零的单列在 drop_hints 中。地图为该种魔物的分布，具体实例、事件或地图掉落限制仍需复核。
 - shops 的价格顺序为基础价、折扣价。locations 包含来源的地图名和位置文字，室内商店可能只提供建筑入口。
 - recipe 区分原料 ingredients 与持有的制作书 manual。used_in、guides_for 是反向关系。中文别名由 sources/item-zh.json 提供。
 - rewards、required 保留资料表编号、原字段和整组条件。只对表格中明确链接的道具建立编号关联，条件可能包含任选、重复任务、等级档位或多人条件。db_quests 是数据库另列的任务说明。mentions 只供查阅，display_hint 不等同于正式名称。
-- facts/db 下的 item、monster、shop 对应国际服社区数据库的事实记录。来源清单按已有攻略提及的魔物、重点材料及关联商店展开，未涵盖全部游戏内容。覆盖数字、未找到的编号、缺图在 sources/coverage.json。
+- database/iro 下的 item、monster、shop 对应国际服社区数据库的事实记录。来源清单按已有攻略提及的魔物、重点材料及关联商店展开，未涵盖全部游戏内容。覆盖数字、未找到的编号、缺图在 sources/coverage.json。
 
 ```powershell
-python -X utf8 lookup.py 强酸瓶
-python -X utf8 lookup.py item:929
-python -X utf8 lookup.py monster:1032
-python -X utf8 lookup.py map:moc_pryd05
-python -X utf8 lookup.py shop:alde_tool
+python -X utf8 wiki.py lookup 强酸瓶
+python -X utf8 wiki.py lookup item:929
+python -X utf8 wiki.py lookup monster:1032
+python -X utf8 wiki.py lookup map:moc_pryd05
+python -X utf8 wiki.py lookup shop:alde_tool
 ```
 
 ## 图片与更新
 
-韩服原图清单在 sources/kro-images.json，media/kro 按职业保留原文件。图片序号沿用原页展示顺序，不强行对应压缩后的中文步骤。国际服逐页 JSON 的 images 数组按文中位置保存网址、可识别的原图、响应式版本、章节、图注和链接。同一图片在多个位置出现时保留每个位置。失效链接可能无法在线打开。media/maps 保存地图原文件，文件名按 URL 哈希计算。大小写错误且有同名小写地图可用时会单独标注。
+韩服原图清单在 sources/kro-images.json，assets/kro 按职业保留原文件。图片序号沿用原页展示顺序，不强行对应压缩后的中文步骤。国际服逐页 JSON 的 images 数组按文中位置保存网址、可识别的原图、响应式版本、章节、图注和链接。同一图片在多个位置出现时保留每个位置。失效链接可能无法在线打开。assets/maps 保存地图原文件，文件名按 URL 哈希计算。大小写错误且有同名小写地图可用时会单独标注。
 
-iRO Wiki 的 /w/ 路径不自动下载。若已有允许使用的原图，可按原文件名放进 media/manual，再运行构建。页面仅在点击外链后访问远端。刷新已收录的 iRO 页面时，如原有图片列表改变，旧记录会归档到 sources/image-history。图片与第三方资料限本地参考，公开前逐项复核授权、署名及素材条件。
+iRO Wiki 的 /w/ 路径不自动下载。若已有允许使用的原图，可按原文件名放进 assets/manual，再运行构建。页面仅在点击外链后访问远端。刷新已收录的 iRO 页面时，如原有图片列表改变，旧记录会归档到 sources/image-history。图片与第三方资料限本地参考，公开前逐项复核授权、署名及素材条件。
 
 ```powershell
-python -X utf8 sync_iro.py 800
-python -X utf8 sync_db.py
-python -X utf8 sync_maps.py
-python -X utf8 sync_kro_images.py
+python -X utf8 wiki.py sync_iro 800
+python -X utf8 wiki.py sync_db
+python -X utf8 wiki.py sync_maps
+python -X utf8 wiki.py sync_kro_images
 python -X utf8 wiki.py build
-python -X utf8 verify.py
-python -X utf8 verify_data.py
-node verify.cjs
-node verify_lookup.cjs
+python -X utf8 wiki.py verify
+python -X utf8 wiki.py verify_data
+node tools/verify/verify.cjs
+node tools/verify/verify_lookup.cjs
 ```
 
 各下载器默认跳过已保存的目标。后三个分别支持 .pause-db、.pause-maps、.pause-kro 暂停标志。验证图片需要 Pillow。离线查询不依赖游戏服、MySQL 或网络接口。
 
 ### 复核特殊掉落
 
-special 保存单列的 MVP 奖励，使用物品编号、名称、掉率和栏目。道具侧保存魔物编号、概率和栏目。早期导入的疑似首领、超长掉落表和含占位编号的页面列于 sources/recheck-monsters.json。用 python -X utf8 sync_db.py --recheck 补读尚未分栏的候选，再重新构建。新增下载自动按来源表头区分。编号为零的行不入库，名称仅有括号编号的行只作为待核线索。
+special 保存单列的 MVP 奖励，使用物品编号、名称、掉率和栏目。道具侧保存魔物编号、概率和栏目。早期导入的疑似首领、超长掉落表和含占位编号的页面列于 sources/recheck-monsters.json。用 python -X utf8 wiki.py sync_db --recheck 补读尚未分栏的候选，再重新构建。新增下载自动按来源表头区分。编号为零的行不入库，名称仅有括号编号的行只作为待核线索。
 
 ## SQLite 索引
 
@@ -103,17 +146,17 @@ special 保存单列的 MVP 奖励，使用物品编号、名称、掉率和栏�
 
 ```powershell
 python -X utf8 wiki.py search 十字军
-python -X utf8 lookup.py item:929
-python -X utf8 lookup.py ra:item:929
-python -X utf8 lookup.py ra:monster:1032
-python -X utf8 lookup.py ra:map:moc_pryd05
-python -X utf8 lookup.py ra:skill:228
-python -X utf8 verify_index.py
+python -X utf8 wiki.py lookup item:929
+python -X utf8 wiki.py lookup ra:item:929
+python -X utf8 wiki.py lookup ra:monster:1032
+python -X utf8 wiki.py lookup ra:map:moc_pryd05
+python -X utf8 wiki.py lookup ra:skill:228
+python -X utf8 wiki.py verify_index
 ```
 
 records 存储分来源记录，aliases 和 search_idx 提供别名及全文检索。drops、spawns、recipes、stock、quests 和 images 用于关联。国际服索引沿用原有配药等社区参考，制作的实际来源看 recipe.source。ra 前缀专查 rAthena Renewal，不替换国际服资料。rAthena 原始 Rate 为万分比，国际服掉率保留百分号。配方数量 0 表示必须持有。静态刷怪行保留源文件与行号，不代表本服已启用。未解析动态刷怪、道具脚本和本服覆盖设置。
 
-content/rathena 保存从 rAthena 上游固定提交提取的数据，版本和来源路径见 source.json。遵循上游 GPL 许可并保留归属。重新导入需要 PyYAML 的 LibYAML 支持，运行 python import_ra.py <包含该提交的本地仓库路径>。导入只读上游 Git 对象，会重建该目录中的生成表。自有补充资料应单独存放。
+database/rathena 保存从 rAthena 上游固定提交提取的数据，版本和来源路径见 source.json。遵循上游 GPL 许可并保留归属。重新导入需要 PyYAML 的 LibYAML 支持，运行 python wiki.py import_ra <包含该提交的本地仓库路径>。导入只读上游 Git 对象，会重建该目录中的生成表。自有补充资料应单独存放。
 
 ## 原版 NPC 静态资料与 Python MCP
 
@@ -121,10 +164,10 @@ content/rathena 保存从 rAthena 上游固定提交提取的数据，版本和�
 
 ```powershell
 python -m pip install --target .mcp-deps -r requirements-mcp.txt
-python -X utf8 verify_mcp.py
+python -X utf8 wiki.py verify_mcp
 ```
 
-原版 NPC 来源为固定提交的 npc/re/scripts_main.conf，递归解析公共和复兴版入口，排除 scripts_custom.conf。若需从上游重新采集，运行 python import_npc.py <包含固定提交的仓库路径> 后运行 python wiki.py build。原始记录保存于 content/rathena/npc.jsonl，扫描报告为 npc-report.json。脚本中混杂的非 UTF-8 字节保留转义。标识符是本次构建的行号索引，重建后应重新查找 NPC。
+原版 NPC 来源为固定提交的 npc/re/scripts_main.conf，递归解析公共和复兴版入口，排除 scripts_custom.conf。若需从上游重新采集，运行 python wiki.py import_npc <包含固定提交的仓库路径> 后运行 python wiki.py build。原始记录保存于 database/rathena/npc.jsonl，扫描报告为 npc-report.json。脚本中混杂的非 UTF-8 字节保留转义。标识符是本次构建的行号索引，重建后应重新查找 NPC。
 
 - find_npc 用地图和名称查位置，npc_actions 查看指定 NPC 的命令及来源行。
 - item_sources 查询固定货架、打开商店的角色和脚本给予线索，-1 表示数据库默认价，特殊商店须另核对币种。same_npc_checks 只表示附近代码，可能跨越互斥分支。
@@ -134,7 +177,7 @@ python -X utf8 verify_mcp.py
 
 ## 兑换商店与箭矢制作
 
-使用与原版 NPC 相同的 rAthena Renewal 固定提交。重新采集时在 import_ra.py 和 import_npc.py 之后运行 python import_exchanges.py <上游仓库路径>，最后运行 python wiki.py build。原始来源为 npc/re/merchants/barters.yml 的导入表和 db/create_arrow_db.yml，不含自定义商店。
+使用与原版 NPC 相同的 rAthena Renewal 固定提交。重新采集时在 import_ra.py 和 import_npc.py 之后运行 python wiki.py import_exchanges <上游仓库路径>，最后运行 python wiki.py build。原始来源为 npc/re/merchants/barters.yml 的导入表和 db/create_arrow_db.yml，不含自定义商店。
 
 - MCP 的 item_lookup 查询 ra:item:580008 可查看 barters 的兑换材料、精炼门槛和 NPC 位置。barters_uses 反查用途。RequiredItems 是单次兑换要求，保留原表省略的字段。Zeny 为额外费用。
 - Openers 记录固定调用和分店，template 指向脚本模板。ConditionalOpeners 是根据店名前缀或同一脚本的变量赋值推断的候选，不能认定当前角色符合职业、菜单或任务要求。坐标仅供定位。
@@ -142,7 +185,7 @@ python -X utf8 verify_mcp.py
 
 ## 装备、礼包与职业技能
 
-使用同一固定提交的 db/re/item_*.yml。运行 python import_rewards.py <上游仓库路径> 生成 content/rathena/rewards.yml，重采 NPC 后运行 python wiki.py build。只提取静态字段和常量引用，不执行道具脚本。
+使用同一固定提交的 db/re/item_*.yml。运行 python wiki.py import_rewards <上游仓库路径> 生成 database/rathena/rewards.yml，重采 NPC 后运行 python wiki.py build。只提取静态字段和常量引用，不执行道具脚本。
 
 - item_lookup 的 ra:item:500024 返回 reward_links。用 reward_details 查询 kind=reform、item_id=500024、role=result 可以反查改造前装备和材料。其他用途包括 tool、base、material。
 - kind=packages 按自选组列出内容。kind=group_db 仅收录使用脚本直接调用 getgroupitem 常量的奖池，保留子组、算法及原始 Rate，不能直接当成百分比。role=box 查内容，role=reward 反查来源。上游示例和测试数据不代表游戏实际开放。
@@ -157,25 +200,25 @@ skill_routes.py 记录六个一转职业的 15 个任务技能。构建时从固
 
 second_routes.py 收录 20 个二转任务技能的首次学习路线。与前述一转路线共 35 个，范围仅限当前固定提交的技能任务脚本，不包含所有职业技能。按 ra:skill:KN_CHARGEATK 查询时，learning_route 是复兴版脚本路线，iro_reference 指向单独的社区参照。步骤中的 line 为 NPC 定义行，grant_line 为技能授予行。随机地点、失败消耗和重试描述须结合当前任务阶段核实。
 
-运行 python sync_iro.py 20 --refresh --skills 只更新技能任务页。通过 iro_skill_quest 查询 Knight_Skill_Quest 等页名，返回页面修订号、表格、步骤索引、坐标和图片引用。字段分别分页，顺序号仅表示页面中的顺序，不代表角色进度。图片保留来源和链接，离线覆盖范围见下文。页面和 rAthena 的职业、等级、材料条件不能混用。
+运行 python wiki.py sync_iro 20 --refresh --skills 只更新技能任务页。通过 iro_skill_quest 查询 Knight_Skill_Quest 等页名，返回页面修订号、表格、步骤索引、坐标和图片引用。字段分别分页，顺序号仅表示页面中的顺序，不代表角色进度。图片保留来源和链接，离线覆盖范围见下文。页面和 rAthena 的职业、等级、材料条件不能混用。
 
 ## 成长攻略与离线配图
 
-- 运行 python sync_iro.py 60 --refresh --growth 更新社区成长页，再运行 python sync_reference_images.py 同步已登记的插图。sources/iro-local.json 按原 URL 指向本地文件，media/iro 按内容哈希去重。保留重复出现的位置、图注和原始链接。仅供本地查阅。
-- 运行 python map_diagrams.py <本地 rAthena 仓库> 为原图失效的地图生成通行示意图。job_dun 按反叛者任务铁砧位置推定为 job_gun。伊甸园上层采用 moc_para01，机械工匠考场采用 jupe_core2。圣诞村采用 xmas 对应地图。各处替代均在页面单独说明。
-- 运行 python import_ra.py <仓库> 更新包含 db/re/quest_db.yml 的静态数据库，再运行 python import_eden.py <仓库> 提取武器候选。运行 python import_npc.py <开发服仓库> 前自动核对同坐标声明，使用原版固定提交生成资料。最后运行 python wiki.py build 与各项验证。
-- audit_growth.py 只读配置和脚本，覆盖 jobs、quests/skills、quests/eden 涉及的同坐标组合，growth_overlaps.json 记录已复核的共用情况。按实际加载参数决定是否传 --sweep。发现新冲突先复核并修正源脚本，不要直接扩大豁免范围。静态分析不能证明玩家当前可见性，亦不替代实服交互。
+- 运行 python wiki.py sync_iro 60 --refresh --growth 更新社区成长页，再运行 python wiki.py sync_reference_images 同步已登记的插图。sources/iro-local.json 按原 URL 指向本地文件，assets/iro 按内容哈希去重。保留重复出现的位置、图注和原始链接。仅供本地查阅。
+- 运行 python wiki.py map_diagrams <本地 rAthena 仓库> 为原图失效的地图生成通行示意图。job_dun 按反叛者任务铁砧位置推定为 job_gun。伊甸园上层采用 moc_para01，机械工匠考场采用 jupe_core2。圣诞村采用 xmas 对应地图。各处替代均在页面单独说明。
+- 运行 python wiki.py import_ra <仓库> 更新包含 db/re/quest_db.yml 的静态数据库，再运行 python wiki.py import_eden <仓库> 提取武器候选。运行 python wiki.py import_npc <开发服仓库> 前自动核对同坐标声明，使用原版固定提交生成资料。最后运行 python wiki.py build 与各项验证。
+- audit_growth.py 只读配置和脚本，覆盖 jobs、quests/skills、quests/eden 涉及的同坐标组合，tools/verify/growth_overlaps.json 记录已复核的共用情况。按实际加载参数决定是否传 --sweep。发现新冲突先复核并修正源脚本，不要直接扩大豁免范围。静态分析不能证明玩家当前可见性，亦不替代实服交互。
 - MCP growth_guide 的 topic=career 和 job=knight 可查一转至三转接待位置，topic=rebirth 查首次进阶。topic=eden 和 level=55 可查两块看板及装备任务。topic=weapons 和 job=Hunter 可查职业武器。quest_steps 返回任务定义及静态刷新地图，动态刷怪、临时加成、跨服差异须另行核实。
 
 ## iRO 数据表和目录
 
-用 python sync_iro.py 40 --gaps --refresh 复查外链，python sync_iro.py 4 --tables --refresh 刷新经验和属性表，然后重新构建。目录索引只保留标题和关联条目，结构数据可能只有部分坐标、图表或物品关系。收录统计以当前来源清单为分母，不能代表全站完整率。
+用 python wiki.py sync_iro 40 --gaps --refresh 复查外链，python wiki.py sync_iro 4 --tables --refresh 刷新经验和属性表，然后重新构建。目录索引只保留标题和关联条目，结构数据可能只有部分坐标、图表或物品关系。收录统计以当前来源清单为分母，不能代表全站完整率。
 
 MCP 的 iro_table 支持 Base_EXP_Chart、Job_EXP_Chart、Experience 和 Element。先以 table=0 查询带名称的表目录，再传序号和可选的行首值 row。示例为 page=Base_EXP_Chart、table=7、row=260。数字按 iRO 社区页面修订版记录，不能用于判定本服的等级上限。
 
 ### iRO 副本离线资料
 
-运行 `python sync_iro.py 41 --instances --refresh` 更新选定的 41 篇副本参考页，再运行 `python sync_reference_images.py` 和 `python wiki.py build` 更新配图与索引。已提取 439 个步骤索引、1,287 次图片引用。通过 MCP 工具 iro_instance 查询，例如 Faceworm_Nest。另有恶魔之塔的 thana_boss 外链使用同名底图代替，原图标注未核实。星座之塔 c_tower 原图失效，只提供本服 1@ch_t 入口层示意，坐标不可直接套用。社区攻略的坐标和奖励保留来源，实际玩法以本服加载脚本为准。古城入门篇的 gl_k 原图失效，按霸肋门德和海因里希两个坐标对照本服 1@gl_k，三处引用使用地图缓存示意图。
+运行 `python wiki.py sync_iro 41 --instances --refresh` 更新选定的 41 篇副本参考页，再运行 `python wiki.py sync_reference_images` 和 `python wiki.py build` 更新配图与索引。已提取 439 个步骤索引、1,287 次图片引用。通过 MCP 工具 iro_instance 查询，例如 Faceworm_Nest。另有恶魔之塔的 thana_boss 外链使用同名底图代替，原图标注未核实。星座之塔 c_tower 原图失效，只提供本服 1@ch_t 入口层示意，坐标不可直接套用。社区攻略的坐标和奖励保留来源，实际玩法以本服加载脚本为准。古城入门篇的 gl_k 原图失效，按霸肋门德和海因里希两个坐标对照本服 1@gl_k，三处引用使用地图缓存示意图。
 
 其中 36 页有步骤索引。EDDA_Fall_of_Glast_Heim、Sanctuary_Purification、Airship_Crash、Infinity_Space 和 Tomb_of_Remorse 暂仅收录可验证的来源、表格或配图，缺少步骤。原站失效的六张魔物图片使用同编号 Divine Pride 配图并标注来源。悔恨之墓的外链 YVQO715.jpeg 因限流未缓存，保留原链接。
 

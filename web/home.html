@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>随缘仙境 · 冒险者百科</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#413447;background:#faf8fa;font:15px/1.65 "Microsoft YaHei",system-ui,sans-serif}
+button,a,select,input{font:inherit;color:inherit}button,a,select{cursor:pointer}button{background:none;border:0;text-align:left}a{text-decoration:none;color:#ab476d}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d4779a}
+aside{position:fixed;inset:0 auto 0 0;width:222px;padding:26px 18px;background:#fff;border-right:1px solid #efe5ec;overflow:auto}
+.logo{display:flex;gap:11px;align-items:center;font:bold 22px Georgia;color:#67384e;padding-left:10px}.logo span{font:11px/2 system-ui;display:block;letter-spacing:3px}
+nav small{display:block;font-size:11px;letter-spacing:2px;color:#978698;margin:21px 13px 7px}
+nav button{display:flex;gap:13px;align-items:center;width:100%;padding:9px 13px;border-radius:10px;font-size:14px}
+nav svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.55;fill:none;stroke-linejoin:round;stroke-linecap:round}
+nav button:hover,nav .active,.chip:hover{background:#fcebf1;color:#b13e6e}.active{font-weight:bold}
+main{margin-left:222px;padding:0 clamp(20px,4vw,72px) 60px;max-width:1770px}
+header,.bar,.links,.search,.foot{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{padding:23px 0;font-size:13px;color:#846f81}header a:first-of-type{margin-left:auto}
+.hero{isolation:isolate;position:relative;padding:32px clamp(22px,3vw,48px);border-radius:22px;background:linear-gradient(112deg,#fff1f4,#ffe7ef 60%,#efdfea);overflow:hidden}
+.art{position:absolute;top:0;right:0;z-index:-1;width:440px;max-width:60%;opacity:.92}
+h1,h2,h3,p{margin:0}h1{font:700 clamp(27px,3vw,40px)/1.5 "Songti SC","SimSun",serif;letter-spacing:3px;color:#613650}
+.eyebrow{font:bold 10px system-ui;letter-spacing:3px;color:#a54c70}
+.search{background:white;border-radius:14px;box-shadow:0 7px 22px #9d436517;margin:16px 0 13px;padding:7px 10px;max-width:850px;flex-wrap:nowrap}
+input,select{border:0;background:white;min-width:0}input{flex:1;padding:8px}select{padding:7px;color:#93526e;border-left:1px solid #eadce3}
+.links{font-size:13px;color:#93526e;gap:10px}.chip{padding:3px 11px;border-radius:20px;background:#ffffffc7}
+.bar{margin:26px 0 14px}.bar h2{font-size:19px}.bar span,.muted,.foot{font-size:13px;color:#8c798b}.bar button{margin-left:auto;color:#ab476d}
+.grid{display:grid;grid-template-columns:minmax(305px,1fr) minmax(300px,1.13fr);gap:20px;align-items:start}
+section,article{border:1px solid #ede3e9;border-radius:18px;background:white;min-width:0;overflow:hidden}
+article{padding:26px;position:sticky;top:18px;overflow:auto;max-height:calc(100vh - 36px);overflow-wrap:anywhere}
+.entry{width:100%;display:grid;grid-template-columns:1fr auto;align-items:center;padding:14px 18px;border-bottom:1px solid #f4ecf0;gap:4px 12px}
+.entry b,.entry small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.entry small{grid-column:1/-1;color:#877486;font-size:12px}
+.entry:hover,.entry.selected{background:#fff4f7}.selected{box-shadow:inset 3px 0 #d05c89}
+.tag{font:600 11px/1.8 system-ui;color:#a74770;background:#fbe7ef;padding:1px 9px;border-radius:7px}
+article h2{margin:12px 0 4px;font-size:24px}dl{margin:18px 0}dt{font-size:12px;color:#94798a;border-top:1px solid #f3e8ee;padding-top:12px}dd{margin:4px 0 14px;white-space:pre-line}
+.primary{display:inline-block;background:#b74b78;color:white;border-radius:10px;padding:9px 17px;margin:4px 8px 5px 0}
+.foot{padding:16px;justify-content:space-between}.foot button:disabled{opacity:.45;cursor:default}
+@media(max-width:960px){aside{position:static;width:auto;padding:12px}nav{display:flex;overflow:auto;white-space:nowrap}nav small{display:none}main{margin:0}.logo span{display:inline;margin-left:12px}header{padding:13px 0}.hero{padding:20px}.art{opacity:.45}}
+@media(max-width:720px){.grid{display:block}article{position:static;margin-top:14px;max-height:none}.search{gap:2px;font-size:13px}.links{gap:5px}.entry{padding:10px 14px}header{font-size:12px}main{padding:0 12px 30px}}
+dd .chip{display:inline-block;background:#fff2f6;margin:3px 5px 3px 0;font-size:13px}dd .chip:hover{background:#f9dfeb}</style></head>
+<body>
+<aside><a class="logo" href="index.html"><svg width="38" height="38" viewBox="-24 -24 48 48"><defs>
+<g id="flower"><path id="petal" d="M0 1Q-12 -12 -3 -21L0 -17L3 -21Q12 -12 0 1"/>
+<use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="3" fill="#ffe6ac"/></g></defs><use href="#flower" fill="#d56491"/></svg><div>Casual RO<span>随缘仙境百科</span></div></a>
+<nav id="menu" aria-label="百科分类"></nav></aside>
+<main>
+<header>冒险者资料馆　/　离线版<a href="guides.html">攻略书 ↗</a><a href="lookup.html">获取途径 ↗</a></header>
+<div class="hero">
+<svg class="art" viewBox="0 0 440 250" aria-hidden="true">
+<circle cx="273" cy="120" r="102" fill="#fff5f8" opacity=".68"/>
+<path d="M455 -5 Q360 73 258 68 T70 136 M345 53 Q294 40 268 0 M186 77 Q135 73 117 38 M425 20 Q378 100 318 134" fill="none" stroke="#b77993" stroke-width="4"/>
+<g fill="#f599b9"><use href="#flower" transform="translate(378 41) scale(1.8)"/><use href="#flower" x="309" y="34"/><use href="#flower" x="160" y="73"/><use href="#flower" x="114" y="104"/><use href="#flower" x="331" y="129"/></g>
+<g fill="#fff"><use href="#flower" transform="translate(338 59) scale(1.3)"/><use href="#flower" x="271" y="16"/><use href="#flower" x="136" y="55"/><use href="#flower" x="412" y="22"/></g>
+<g fill="#f8bad0"><use href="#flower" transform="translate(240 67) scale(1.6)"/><use href="#flower" x="292" y="71"/><use href="#flower" x="372" y="96"/><use href="#flower" x="88" y="130"/><use href="#flower" x="185" y="94"/><use href="#flower" x="401" y="67"/></g>
+<path fill="#dc82a0" d="M56 70q-4 -16 14 -12q-2 10 -14 12M308 170q6 -16 18 -13q-1 12 -18 13M418 189q-14 -5 -11 -19q12 4 11 19M222 113q-10 -4 -7 -14q9 2 7 14"/>
+</svg>
+<div class="eyebrow">MIDGARD　 /　 FIELD GUIDE</div>
+<h1>冒险者百科</h1>
+<div class="search"><input id="q" type="search" aria-label="全局搜索" placeholder="搜索道具、职业、地图、NPC 或编号"><select id="src" aria-label="资料来源"><option value="">全部来源</option><option>kRO</option><option>iRO</option><option>rAthena</option><option>CasualRO</option><option>RO321</option></select></div>
+<div class="links" id="quick">常用查询</div></div>
+<div class="bar"><h2 id="heading"></h2><span id="count" role="status"></span><button id="clear">清除筛选</button></div>
+<div class="grid"><section><div id="list"></div><div class="foot"><button id="prev">‹ 上一页</button><span id="page"></span><button id="next">下一页 ›</button></div></section>
+<article id="detail" aria-live="polite"></article></div></main>
+<script>const records=/*PORTAL*/;</script>
+<script src="web/home.js"></script>
+</body></html>
