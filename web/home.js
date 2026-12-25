@@ -22,31 +22,62 @@ const params=new URLSearchParams(location.search)
 let category=Object.hasOwn(groups,params.get('group'))?params.get('group'):'all'
 let offset=0, matches=[], timer
 const size=12
-const terms=records.map(([k,s,title,id,hint,d])=>[title,id,hint,d.地图,d.入口,d.坐标,d.材料,d.步骤,d.魔物编号,d.栖息地图,d.起点&&JSON.stringify(d.起点)].join(' ').toLowerCase())
+const {en,t}=locale
+const titles=r=>en?r[7]||r[2]:r[2]
+const terms=new WeakMap(),byKey=new Map(),chunks={},pending=new Map()
+let records=[],generation=0
+function indexRows(rows){
+  for(const r of rows){
+    if(terms.has(r))continue
+    const [k,s,title,id,hint,d,,english]=r
+    terms.set(r,[title,english,id,hint,d.地图,d.入口,d.坐标,d.材料,d.步骤,d.魔物编号,d.栖息地图,d.起点&&JSON.stringify(d.起点)].join(' ').toLowerCase())
+    if(id||k==='maps')byKey.set([s,k,id||title].join('/'),r)
+  }
+}
+function register(group,start,rows){
+  const target=chunks[group]??=[]
+  rows.forEach((r,i)=>target[start+i]=r)
+  indexRows(rows)
+}
+function fetchGroup(group){
+  if(!pending.has(group)){
+    const jobs=catalogue.files[group].map(name=>new Promise((resolve,reject)=>{
+      const script=document.createElement('script')
+      script.onload=resolve
+      script.onerror=()=>reject(Error(name))
+      script.src='data/portal/'+name
+      document.head.append(script)
+    }))
+    pending.set(group,Promise.all(jobs).then(()=>{
+      if(chunks[group]?.filter(Boolean).length!==catalogue.counts[group])throw Error(group)
+    }).catch(err=>{pending.delete(group);throw err}))
+  }
+  return pending.get(group)
+}
+indexRows(catalogue.featured)
 function add(parent,tag,text,cls=''){
   const el=document.createElement(tag)
   el.className=cls
-  el.textContent=text
+  el.textContent=t(text)
   parent.append(el)
   return el
 }
 function reset(term=''){
-  category='all';src.value='';q.value=term;render()
+  category='all';src.value='';q.value=term;return render()
 }
 const buttons={}
 for(const [key,[name,path]] of Object.entries(groups)){
   const section=({items:'资料查询',quests:'冒险手册',local:'本服'})[key]
   if(section)add($('menu'),'small',section)
   const b=buttons[key]=add($('menu'),'button','')
-  b.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+path+'"/></svg>'+name
+  b.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+path+'"/></svg>'+t(name)
   b.onclick=()=>{
-    category=key;q.value='';src.value=key==='local'?'CasualRO':'';render()
+    category=key;q.value='';src.value=key==='local'?'CasualRO':'';return render()
   }
 }
-for(const name of ['帝国圣卫军','圣水','毒药瓶','木乃伊犬','飞空艇坠落地']){
-  add($('quick'),'button',name,'chip').onclick=()=>reset(name)
+for(const name of ['帝国圣卫军','圣水','毒药瓶','毕莱特','飞空艇坠落地']){
+  add($('quick'),'button',name,'chip').onclick=()=>reset(t(name))
 }
-const byKey=new Map(records.filter(r=>r[3]||r[0]==='maps').map(r=>[[r[1],r[0],r[3]||r[2]].join('/'),r]))
 function related(dl,source,key,val){
   const group=({'掉落魔物':'mobs','掉落道具':'items','栖息地图':'maps','魔物编号':'mobs'})[key]
   if(!group)return false
@@ -54,9 +85,9 @@ function related(dl,source,key,val){
   for(const pair of val){
     const [id,rate]=Array.isArray(pair)?pair:[pair,null]
     const ref=byKey.get([source,group,id].join('/'))
-    const title=ref?ref[2]:String(id)
+    const title=ref?titles(ref):String(id)
     const label=title+(rate==null?'':group==='maps'?' × '+rate:' · '+rate)
-    if(!ref){add(dd,'span',label+' ');continue}
+
     const link=add(dd,'a',label,'chip')
     link.href='?'+new URLSearchParams({group,source,q:String(id)})
   }
@@ -67,22 +98,23 @@ function show(row,button){
   button.className='entry selected'
   detail.replaceChildren()
   const [group,source,title,id,hint,fields,url]=row
-  add(detail,'span',source+'　/　'+groups[group][0],'tag')
-  add(detail,'h2',title)
-  add(detail,'p',[id&&'#'+id,hint!==title&&hint].filter(Boolean).join(' · '),'muted')
+  add(detail,'span',source+'　/　'+t(groups[group][0]),'tag')
+  add(detail,'h2',titles(row))
+  add(detail,'p',[id&&'#'+id,hint!==titles(row)&&hint.split(' · ').map(t).join(' · ')].filter(Boolean).join(' · '),'muted')
   const dl=add(detail,'dl','')
   for(const [key,val] of Object.entries(fields)){
+    if(key==='ingredients'&&!en||key==='材料'&&en&&fields.ingredients)continue
     if(val==null||val===''||Array.isArray(val)&&!val.length)continue
-    add(dl,'dt',key)
+    add(dl,'dt',key==='ingredients'?'Ingredients':key)
     if(related(dl,source,key,val))continue
-    const fmt=v=>typeof v==='object'?Object.entries(v).map(([k,x])=>k+' '+fmt(x)).join(' · '):String(v)
-    add(dl,'dd',Array.isArray(val)?val.map(fmt).join(['步骤','材料'].includes(key)?'\n':' · '):fmt(val))
+    const fmt=v=>v!=null&&typeof v==='object'?Object.entries(v).map(([k,x])=>k+' '+fmt(x)).join(' · '):t(String(v))
+    add(dl,'dd',Array.isArray(val)?val.map(fmt).join(['步骤','材料','ingredients'].includes(key)?'\n':' · '):fmt(val))
   }
   if(url)add(detail,'a',url.startsWith('guides')?'阅读攻略 →':'查看关联资料 →','primary').href=url
   if(source==='rAthena')add(detail,'p','上游静态资料，实际开放情况以服务器为准。','muted')
   if(group==='items'||group==='mobs'){
     const key=group==='items'?'items':'monsters'
-    if(source==='rAthena'&&records.some(r=>r[0]===group&&r[1]==='iRO'&&r[3]===id))
+    if(source==='rAthena'&&byKey.has(['iRO',group,id].join('/')))
       add(detail,'a','对照 iRO 同编号 →','primary').href='lookup.html#'+key+'='+id
     add(detail,'a','查关联攻略').href='guides.html?q='+({items:'item:',mobs:'monster:'})[group]+id
   }
@@ -92,8 +124,8 @@ function page(){
   list.replaceChildren();detail.replaceChildren()
   for(const row of matches.slice(offset,offset+size)){
     const [key,s,title,id,hint]=row,b=add(list,'button','','entry')
-    add(b,'b',title);add(b,'span',s,'tag')
-    add(b,'small',[groups[key][0],id&&'#'+id,hint!==title&&hint].filter(Boolean).join(' · '))
+    add(b,'b',titles(row));add(b,'span',s,'tag')
+    add(b,'small',[t(groups[key][0]),id&&'#'+id,hint!==titles(row)&&hint.split(' · ').map(t).join(' · ')].filter(Boolean).join(' · '))
     b.onclick=()=>{show(row,b);if(matchMedia('(max-width:720px)').matches)detail.scrollIntoView({block:'start'})}
     if(list.children.length===1)show(row,b)
   }
@@ -105,21 +137,37 @@ function page(){
   $('page').textContent=(matches.length?offset/size+1:0)+' / '+Math.ceil(matches.length/size)
   $('prev').disabled=!offset;$('next').disabled=offset+size>=matches.length
 }
-function render(){
+async function render(){
   clearTimeout(timer)
   const term=q.value.trim().toLowerCase().replace(/^#/,'')
   const words=term.split(/\s+/)
   for(const [k,b] of Object.entries(buttons))b.className=k===category?'active':''
+  const ticket=++generation
+  const home=category==='all'&&!src.value&&!term
+  const keys=category==='local'||(category==='all'&&src.value==='CasualRO')?['instances']:category==='all'?Object.keys(catalogue.files):[category]
+  const required=new Set(keys)
+  if(!home){
+    if(keys.includes('items')||keys.includes('maps'))required.add('mobs')
+    if(keys.includes('mobs'))required.add('items')
+    $('count').textContent=t('正在加载…')
+    try{await Promise.all([...required].map(fetchGroup))}
+    catch{
+      if(ticket===generation)$('count').textContent=t('资料文件加载失败，请确认 data/portal 目录完整。')
+      return
+    }
+    if(ticket!==generation)return
+  }
+  records=home?catalogue.featured:keys.flatMap(k=>chunks[k])
   const exact=[],other=[]
-  records.forEach((r,i)=>{
-    if(category!=='all'&&(category==='local'?r[1]!=='CasualRO':r[0]!==category))return
-    if(src.value&&src.value!==r[1]||term&&!words.every(w=>terms[i].includes(w)))return
-    const hit=term?(r[2].toLowerCase()===term||r[3]===term):(!src.value&&category==='all'&&['帝国圣卫军转职','毒药瓶','飞空艇坠落地','圣水'].includes(r[2]))
+  records.forEach(r=>{
+    if(src.value&&src.value!==r[1]||term&&!words.every(w=>terms.get(r).includes(w)))return
+    const hit=term?(r[2].toLowerCase()===term||r[7]?.toLowerCase()===term||r[3]===term):(!src.value&&category==='all'&&['帝国圣卫军转职','毒药瓶','飞空艇坠落地','圣水'].includes(r[2]))
     ;(hit?exact:other).push(r)
   })
   matches=exact.concat(other)
-  $('heading').textContent=category==='all'?(term?'搜索结果':'全部资料'):groups[category][0]
-  $('count').textContent='共 '+matches.length.toLocaleString('zh-CN')+' 条'
+  $('heading').textContent=home?(en?'Featured':'精选条目'):t(category==='all'?(term?'搜索结果':'全部资料'):groups[category][0])
+  const total=home?Object.values(catalogue.counts).reduce((a,b)=>a+b,0):matches.length
+  $('count').textContent=en?total.toLocaleString('en')+' entries':(home?'全站 ':'共 ')+total.toLocaleString('zh-CN')+' 条'
   offset=0;page()
 }
 $('clear').onclick=()=>reset()
@@ -128,5 +176,5 @@ $('prev').onclick=()=>{offset-=size;page()}
 q.oninput=()=>{clearTimeout(timer);timer=setTimeout(render,120)}
 src.onchange=()=>{if(category==='local'&&src.value!=='CasualRO')category='all';render()}
 q.value=params.get('q')||''
-src.value=params.get('source')||''
+src.value=category==='local'?'CasualRO':params.get('source')||''
 render()

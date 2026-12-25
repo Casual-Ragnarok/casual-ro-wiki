@@ -4,6 +4,7 @@ from urllib.parse import quote
 from wiki_index import ROOT, connect, closing, pack, read, source
 from casual_instances import GUIDES
 import json
+from localize import NAMES, guide, export, prepare
 
 GROUPS = {
     'jobs': ['职业相关', '转职', '一转', '二转', '三转', '四转', '扩展职业'],
@@ -13,10 +14,13 @@ GROUPS = {
 
 def build():
     rows = []
-    def add(group, src, title, key='', hint='', details=None, href=''):
-        rows.append([group, src, title, str(key), hint, details or {}, href])
+    def add(group, src, title, key='', hint='', details=None, href='', english=None):
+        zh = NAMES.get(group,{}).get(str(key),title)
+        rows.append([group, src, zh, str(key), hint, details or {}, href, english or title])
 
-    for r in read('data/catalog.json'):
+    guides=read('data/catalog.json')
+    prepare(guides)
+    for r in guides:
         group = next((k for k, cats in GROUPS.items() if r['category'] in cats), 'quests')
         title = r['title']
         if 'event' in title.lower():
@@ -25,17 +29,17 @@ def build():
             group = 'episodes'
         elif any(x in title.lower() for x in ('novice training', 'eden group', 'beginner', 'newbie')):
             group = 'start'
-        add(group, r['region'] if r['region'] in ('kRO','iRO') else r['source'], title, '',
+        add(group, r['region'] if r['region'] in ('kRO','iRO') else r['source'], guide(r)[0], '',
             ' · '.join([r['category'],r['mode'],*r['aliases']]),
             {'来源':r['source'], '步骤':r.get('steps'), '起点':r.get('start')},
-            'guides.html?id='+quote(r['id'],safe=''))
+            'guides.html?id='+quote(r['id'],safe=''),guide(r)[1])
     for slug, r in GUIDES.items():
         name = {'Airship_Crash':'飞空艇坠落地','Tomb_of_Remorse':'悔恨之墓',
                 'Infinity_Space':'无限空间','Sanctuary_Purification':'圣域净化',
                 'EDDA_Fall_of_Glast_Heim':'克雷斯特汉姆的陨落'}[slug]
         add('instances','CasualRO',name,'',r.get('npc','')+' · '+slug.replace('_',' '),
-            {'来源':r['source'],'入口':r.get('entry'),'步骤':r['steps'],'脚本':r['script']})
-    names = read('sources/item-zh.json')
+            {'来源':r['source'],'入口':r.get('entry'),'步骤':r['steps'],'脚本':r['script']},english=slug.replace('_',' '))
+    names = {**read('sources/item-zh.json'),**{k:[v] for k,v in NAMES['items'].items()}}
     world = defaultdict(list)
     links = defaultdict(lambda: defaultdict(list))
     with closing(connect()) as c:
@@ -47,19 +51,22 @@ def build():
             label = ('MVP ' if category == 'MvpDrops' else '') + f'{int(rate)/100:g}%'
             links['item',item]['掉落魔物'].append([mob,label])
             links['monster',mob]['掉落道具'].append([item,label])
+        en_items = {i:[title] for i,title in c.execute("SELECT id,title FROM records WHERE src='ra' AND kind='item'")}
         for src, k, id_, title, body in c.execute("SELECT src,kind,id,title,body FROM records WHERE kind NOT IN ('guide','guides') ORDER BY src,kind,id"):
             d = json.loads(body)
             if src == 'iro':
                 aliases = d.get('aliases') or []
                 add({'items':'items','monsters':'mobs','shops':'shops'}[k], 'iRO',
-                    (aliases or [title])[0], id_, ' · '.join([title,*aliases[1:]]),
+                    (aliases or [title])[0], id_, ' · '.join(dict.fromkeys([title,*aliases])),
                     {'地图':[v[0] for v in d.get('maps',[])], '等级':d.get('level')},
-                    'lookup.html#'+k+'='+id_)
+                    'lookup.html#'+k+'='+id_,title)
                 continue
             if k == 'recipe':
                 add('recipes','rAthena',item_name(d['Item'],names),id_, '制作配方',
                     {'材料':[item_name(i,names)+' × '+str(n) for i,n in d['Inputs']],
-                     '技能编号':d.get('Skill'),'等级':d.get('Level')})
+                     '技能编号':d.get('Skill'),'等级':d.get('Level'),
+                     'ingredients':[item_name(i,en_items)+' × '+str(n) for i,n in d['Inputs']]},
+                    english=item_name(d['Item'],en_items))
                 continue
             fields={'类型':'Type','买价':'Buy','卖价':'Sell','重量（十分之一）':'Weight',
                     '等级':'Level','生命值':'Hp','基础经验':'BaseExp','职业经验':'JobExp',
@@ -67,9 +74,11 @@ def build():
             aliases = names.get(id_,[]) if k=='item' else []
             hint = ' · '.join(dict.fromkeys(x for x in [title,d.get('AegisName'),d.get('Name'),*aliases] if x))
             add({'item':'items','monster':'mobs','skill':'skills'}[k],'rAthena',
-                (aliases or [title])[0],id_,hint,{label:d[key] for label,key in fields.items() if key in d} | links[k,id_])
-        for name,m,x,y,file,line in c.execute("SELECT name,map,x,y,file,line FROM npc WHERE map!='' AND x>0 AND y>0 AND name NOT LIKE '#%' ORDER BY map,name,x,y"):
-            add('npcs','rAthena',name,'',f'{m}  {x}  {y}',{'地图':m,'坐标':[x,y],'脚本':f'{file}  L{line}'})
+                (aliases or [title])[0],id_,hint,{label:d[key] for label,key in fields.items() if key in d} | links[k,id_],english=title)
+        for name,m,x,y,file,line,kind in c.execute("SELECT name,map,x,y,file,line,kind FROM npc WHERE map!='' AND x>0 AND y>0 AND name NOT LIKE '#%' ORDER BY map,name,x,y"):
+            zh=NAMES['npcs'].get(f'{m},{x},{y},{name}',name)
+            typ = '传送点' if kind in ('warp','warp2') else '复制节点' if kind.startswith('duplicate(') else '脚本节点'
+            add('npcs','rAthena',zh,'',f'{m}  {x}  {y} · {typ}',{'地图':m,'坐标':[x,y],'类型':typ,'脚本':f'{file}  L{line}'},english=name)
         for (src,m), ids in world.items():
             add('maps', 'iRO' if src=='iro' else 'rAthena',m,'',f'{len(set(ids))} 种魔物',
                 {'魔物编号':list(dict.fromkeys(ids))},
@@ -78,7 +87,7 @@ def build():
         add('quests','rAthena',q.get('Title') or str(q['Id']),q['Id'],'任务记录',
             {'时限':q.get('TimeLimit'),'目标':q.get('Targets')})
     tpl = (ROOT/'web/home.html').read_text('utf8')
-    (ROOT/'index.html').write_text(tpl.replace('/*PORTAL*/',pack(rows).replace('<',r'\u003c')),encoding='utf8',newline='\n')
+    (ROOT/'index.html').write_text(tpl.replace('/*PORTAL*/',export(rows)),encoding='utf8',newline='\n')
     print(len(rows),'portal records')
 
 

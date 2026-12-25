@@ -9,24 +9,25 @@ nav,.tags{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}input,select,button{
 article{background:white;border:1px solid #eee2e5;padding:22px 25px;border-radius:18px;display:flex;flex-direction:column;overflow-wrap:anywhere}article small{font-size:13px}ol{padding-left:22px;margin:10px 0}footer{margin-top:auto;padding-top:14px;border-top:1px solid #f3eaec;display:flex;justify-content:space-between}a{text-underline-offset:4px}#more{display:block;margin:auto}#more[hidden]{display:none}header main{padding-bottom:20px}header+main{padding-top:22px}
 details{border-top:1px solid #f0dfe4;padding:8px 0}summary{cursor:pointer;color:#9c365b}details div{font-size:14px;margin:4px 0}
 figure{margin:10px 0;padding:8px;background:#fcf7f8}figure img{display:block;max-width:100%;margin:auto}figcaption{font-size:14px}figure a{margin-right:12px}
-</style>
+</style><div style="float:right;position:relative;z-index:2;margin:12px"><select id="language" aria-label="语言 / Language" style="font-size:14px;color:#944366;background:white;border:1px solid #ebccda;border-radius:10px;padding:7px 12px"><option value="zh-CN">简体中文</option><option value="en">English</option></select></div>
 <header><main><b>✿　CASUAL RO　 /　冒险者资料馆</b><h1>攻略书</h1><a href="index.html">← 百科首页</a>　
 <a href="lookup.html">查询道具获取途径、魔物分布与 NPC 商店 →</a><div>按职业、地图或材料查找。不同地区的任务条件可能有差异，外链需要联网阅读。</div>
 <nav><input type="search" id="q" aria-label="关键词" placeholder="搜索名称、别名、材料、地图或坐标…"><select id="src" aria-label="来源"><option value="">全部来源</option></select><select id="cat" aria-label="分类"><option value="">全部分类</option></select><select id="mode" aria-label="收录方式"><option value="">全部收录方式</option><option>摘要</option><option>结构数据</option><option>目录索引</option><option>外链</option></select></nav>
 <div class="tags" id="examples"></div></main></header>
 <main><div id="count" role="status"></div><section id="results"></section><button id="more">查看更多</button></main>
+<script src="web/lang.js"></script>
 <script>
 const rows=/*RECORDS*/;
 const $=id=>document.getElementById(id), q=$('q'),src=$('src'),cat=$('cat'),mode=$('mode'),results=$('results');
-function add(parent,tag,text){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
+function add(parent,tag,text){const e=document.createElement(tag);e.textContent=locale.t(text);if(tag==='option')e.value=text;parent.append(e);return e}
 function quick(parent,name,label=name){add(parent,'button',label).onclick=()=>{src.value=mode.value=cat.value='';q.value=name;render();window.scrollTo(0,0)}}
 for(const [field,select] of [['source',src],['category',cat]]) for(const s of new Set(rows.map(r=>r[field])))add(select,'option',s)
 for(const word of ['帝国圣卫军','十字军','强酸瓶','仙人掌刺','圣水','四转','item:523','Eden Group',''])quick($('examples'),word,word||'清除筛选')
 const index=rows.map(({url,...r})=>JSON.stringify(r,(k,v)=>['images','relations'].includes(k)?undefined:v).toLowerCase()+' '+Object.entries(r.facts?.entities||{}).flatMap(([k,v])=>Object.keys(v).map(id=>k+':'+id)).join(' '))
 function card(r){
  const a=add(results,'article','')
- add(a,'small',[r.source,r.region,r.category,r.mode].join('　·　'))
- add(a,'h2',r.title)
+ add(a,'small',[r.source,r.region,r.category,r.mode].map(locale.t).join('　·　'))
+ add(a,'h2',locale.en?r.en:r.zh);if(!locale.en&&r.zh!==r.title)add(a,'small',r.title)
  if(r.aliases.length)add(a,'small',r.aliases.join(' / '))
  if(r.review)add(a,'b','⚠ '+r.review)
  if(r.requires)add(a,'div',r.requires)
@@ -48,16 +49,16 @@ function card(r){
    }
   })
  }
- if(r.facts?.sections?.length)add(a,'small','页面目录 · '+r.facts.sections.map(x=>x.title).join(' / '))
+ if(r.facts?.sections?.length)add(a,'small',(locale.en?'Contents · ':'页面目录 · ')+r.facts.sections.map(x=>x.title).join(' / '))
  if(r.facts?.topics?.length){
   const related=add(a,'details','')
-  add(related,'summary','相关条目 · '+r.facts.topics.length)
+  add(related,'summary',(locale.en?'Related · ':'相关条目 · ')+r.facts.topics.length)
   for(const t of r.facts.topics)quick(related,t.replaceAll('_',' '),t.replaceAll('_',' '))
  }
  const images=r.images||r.facts?.images
  if(images?.length){
   const box=add(a,'details','')
-  add(box,'summary','攻略配图 '+images.length+' 张 · 本地 '+images.filter(i=>i.local).length+' 张')
+  add(box,'summary',(locale.en?'Images ':'攻略配图 ')+images.length+(locale.en?' · Offline ':' 张 · 本地 ')+images.filter(i=>i.local).length+(locale.en?'':' 张'))
   box.ontoggle=()=>{
    if(!box.open||box.ready)return
    box.ready=true
@@ -79,7 +80,7 @@ function card(r){
     }
    }
    other.hidden=count===0
-   opt.textContent='物品、卡片和魔物图标 '+count+' 张'
+   opt.textContent=locale.en?'Item, card and monster icons · '+count:'物品、卡片和魔物图标 '+count+' 张'
   }
  }
  if(r.facts){
@@ -87,24 +88,24 @@ function card(r){
   const cn={'Requirements':'前提','Rewards':'奖励','Job Level':'职业等级','Base Level':'基础等级','Job Class':'职业','Item(s) (Consumed)':'消耗品','Item(s) (Not Consumed)':'持有或装备','Item(s)':'道具','Quest Reward(s)':'任务奖励','Quest Prerequisite(s)':'前置任务','Quest Corequisite(s)':'关联任务','Base Experience':'基础经验','Job Experience':'职业经验','Hunting':'讨伐','Party':'组队','Skill Requirements':'技能条件','Base EXP':'基础经验','Job EXP':'职业经验'}
   fields.forEach((group,i)=>{
    const box=add(a,'details','');box.open=i===0
-   add(box,'summary','资料表 '+(i+1)+' · 自动提取，未逐项校对')
-   for(const [g,k,v] of group)add(box,'div',[cn[g]||g,cn[k]||k,v].filter(Boolean).join('　'))
+   add(box,'summary',locale.en?'Table '+(i+1)+' · Extracted, unverified':'资料表 '+(i+1)+' · 自动提取，未逐项校对')
+   for(const [g,k,v] of group)add(box,'div',[locale.en?g:cn[g]||g,locale.en?k:cn[k]||k,v].filter(Boolean).join('　'))
   })
   if(coordinates.length){
    const box=add(a,'details','')
-   add(box,'summary','文中坐标 · '+coordinates.length+' 处（含途中地点）')
+   add(box,'summary',locale.en?'Coordinates including waypoints · '+coordinates.length:'文中坐标 · '+coordinates.length+' 处（含途中地点）')
    for(const [map,x,y] of coordinates)add(box,'div',map+' '+x+' '+y)
   }
   for(const [kind,items] of Object.entries(entities)){
    const box=add(a,'details','')
-   add(box,'summary','页面提及的'+({monster:'魔物',mob:'魔物',item:'道具',skill:'技能'}[kind]||kind)+' · '+Object.keys(items).length)
+   add(box,'summary',locale.en?'References · '+kind+' · '+Object.keys(items).length:'页面提及的'+({monster:'魔物',mob:'魔物',item:'道具',skill:'技能'}[kind]||kind)+' · '+Object.keys(items).length)
    const buttons=add(box,'div','');buttons.className='tags'
-   for(const [id,name] of Object.entries(items))quick(buttons,kind+':'+id,name+' #'+id)
+   for(const [id,name] of Object.entries(items))quick(buttons,kind+':'+id,(locale.en?name:r.entityNames?.[kind]?.[id]||name)+' #'+id)
   }
  }
  if(r.corroboration){const ref=add(a,'a','交叉核对 · iRO Wiki');ref.href=r.corroboration;ref.target='_blank';ref.rel='noopener noreferrer'}
  const foot=add(a,'footer','')
- add(foot,'small',r.facts?'iRO Wiki · 修订 '+r.facts.revision+' · '+r.facts.fetched.slice(0,10):r.checked?'整理于 '+r.checked:'目录收录 · 未逐页核对')
+ add(foot,'small',r.facts?(locale.en?'iRO Wiki · Rev. ':'iRO Wiki · 修订 ')+r.facts.revision+' · '+r.facts.fetched.slice(0,10):r.checked?(locale.en?'Checked ':'整理于 ')+r.checked:'目录收录 · 未逐页核对')
  const link=add(foot,'a','查看原文 ↗');link.href=r.url;link.target='_blank';link.rel='noopener noreferrer'
 }
 let limit=18;
@@ -112,16 +113,18 @@ function render(append=false){
  if(append!==true)limit=18
  const term=q.value.trim().toLowerCase(),words=term.split(/\s+/)
  const found=rows.filter((r,i)=>(!src.value||r.source===src.value)&&(!cat.value||r.category===cat.value)&&(!mode.value||r.mode===mode.value)&&words.every(w=>index[i].includes(w)))
- const rank=r=>2*Number(r.mode==='外链')+Number(![r.title,r.title.replace(/转职$/,''),...r.aliases].some(t=>t.toLowerCase()===term))
+ const rank=r=>2*Number(r.mode==='外链')+Number(![r.title,r.zh,r.en,r.title.replace(/转职$/,''),...r.aliases].some(t=>t.toLowerCase()===term))
  if(term)found.sort((a,b)=>rank(a)-rank(b))
  results.replaceChildren();found.slice(0,limit).forEach(card)
  $('count').textContent=found.length?'找到 '+found.length+' 条　·　其中 '+found.filter(r=>r.steps||r.facts).length+' 条可离线阅读':'没有匹配的记录，试试其他译名或清除筛选。'
+ if(locale.en)$('count').textContent=found.length+' results · '+found.filter(r=>r.steps||r.facts).length+' available offline'
  $('more').hidden=limit>=found.length
 }
 $('more').onclick=()=>{limit+=18;render(true)}
 for(const el of [q,cat,src,mode])el.oninput=render
 const params=new URLSearchParams(location.search)
 const exact=rows.find(r=>r.id===params.get('id'))
+for(const [el,key] of [[src,'source'],[mode,'mode'],[cat,'cat']])el.value=params.get(key)||''
 q.value=exact?.title||params.get('q')||'';render()
-if(exact){results.replaceChildren();card(exact);$('more').hidden=true;$('count').textContent='已打开指定攻略'}
+if(exact){results.replaceChildren();card(exact);$('more').hidden=true;$('count').textContent=locale.t('已打开指定攻略')}
 </script></html>

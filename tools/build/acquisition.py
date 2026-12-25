@@ -133,5 +133,6 @@ def build(rows,report):
     report['lookup']['missing_monsters']=sorted(({x for _,v in records('item') for x in v['monsters']}|{x for r in rows for x in r.get('facts',{}).get('entities',{}).get('monster',{})})-mobs.keys())
     template=ROOT/'web/lookup.html'
     if template.exists():
-        inline=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+        from localize import lookup_rows
+        inline=json.dumps(lookup_rows(data),ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
         (ROOT/'lookup.html').write_text(read(template).replace('/*DATA*/',inline),encoding='utf8',newline='\n')

@@ -44,7 +44,7 @@ dd .chip{display:inline-block;background:#fff2f6;margin:3px 5px 3px 0;font-size:
 <use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="3" fill="#ffe6ac"/></g></defs><use href="#flower" fill="#d56491"/></svg><div>Casual RO<span>随缘仙境百科</span></div></a>
 <nav id="menu" aria-label="百科分类"></nav></aside>
 <main>
-<header>冒险者资料馆　/　离线版<a href="guides.html">攻略书 ↗</a><a href="lookup.html">获取途径 ↗</a></header>
+<header>冒险者资料馆　/　离线版<a href="guides.html">攻略书 ↗</a><a href="lookup.html">获取途径 ↗</a><select id="language" aria-label="语言 / Language" style="font-size:14px;color:#944366;background:white;border:1px solid #ebccda;border-radius:10px;padding:7px 12px"><option value="zh-CN">简体中文</option><option value="en">English</option></select></header>
 <div class="hero">
 <svg class="art" viewBox="0 0 440 250" aria-hidden="true">
 <circle cx="273" cy="120" r="102" fill="#fff5f8" opacity=".68"/>
@@ -61,6 +61,7 @@ dd .chip{display:inline-block;background:#fff2f6;margin:3px 5px 3px 0;font-size:
 <div class="bar"><h2 id="heading"></h2><span id="count" role="status"></span><button id="clear">清除筛选</button></div>
 <div class="grid"><section><div id="list"></div><div class="foot"><button id="prev">‹ 上一页</button><span id="page"></span><button id="next">下一页 ›</button></div></section>
 <article id="detail" aria-live="polite"></article></div></main>
-<script>const records=/*PORTAL*/;</script>
+<script src="web/lang.js"></script>
+<script>const catalogue=/*PORTAL*/;</script>
 <script src="web/home.js"></script>
 </body></html>

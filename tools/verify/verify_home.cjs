@@ -5,25 +5,62 @@ class Element {
   append(el){this.children.push(el)}
   replaceChildren(){this.children=[]}
 }
-const dom={},document={getElementById:id=>dom[id]??=new Element(),createElement:()=>new Element()}
-const ctx=vm.createContext({document,URLSearchParams,location:{search:''},clearTimeout,setTimeout})
-const run=code=>vm.runInContext(code,ctx)
-const html=fs.readFileSync(root+'index.html','utf8')
-run(html.split('<script>')[1].split('</script>')[0])
-run(fs.readFileSync(root+'web/home.js','utf8'))
-for(const key of run('Object.keys(groups)')){
-  run('buttons.'+key+'.onclick()')
-  assert(run('matches.length')>0,key)
+async function test(lang){
+  const dom={},loaded=new Set(),events={}
+  const document={documentElement:{},addEventListener(name,cb){events[name]=cb},
+    getElementById:id=>dom[id]??=new Element(),createElement:()=>new Element(),
+    head:{append(el){
+      assert(/^data\/portal\/[a-z]+-\d+\.js$/.test(el.src))
+      assert(!loaded.has(el.src))
+      loaded.add(el.src)
+      const code=fs.readFileSync(root+el.src,'utf8')
+      assert(Buffer.byteLength(code)<600000)
+      run(code);el.onload()
+    }}}
+  const ctx=vm.createContext({document,URL,URLSearchParams,location:{href:'file:///index.html?lang='+lang,search:'?lang='+lang},clearTimeout,setTimeout})
+  const run=code=>vm.runInContext(code,ctx)
+  const html=fs.readFileSync(root+'index.html','utf8')
+  assert(Buffer.byteLength(html)<30000)
+  run(fs.readFileSync(root+'web/lang.js','utf8'))
+  run(html.split('<script>')[1].split('</script>')[0])
+  await run(fs.readFileSync(root+'web/home.js','utf8'))
+  assert.equal(loaded.size,0)
+  assert.equal(document.documentElement.lang,lang)
+  assert.equal(run("locale.t('道具数据库')"),lang==='en'?'Items':'道具数据库')
+  document.querySelectorAll=()=>[]
+  document.title='Casual RO'
+  events.DOMContentLoaded()
+  assert.equal(dom.language.value,lang)
+  const target=lang==='en'?'zh-CN':'en'
+  dom.language.value=target
+  dom.q.value='圣水'
+  ctx.location.hash=''
+  ctx.location.replace=url=>{
+    assert.equal(url.searchParams.get('lang'),target)
+    assert.equal(url.searchParams.get('q'),'圣水')
+  }
+  dom.language.onchange()
+  assert(dom.list.children.length>0)
+  await run('buttons.jobs.onclick()')
+  assert.equal(loaded.size,1)
+  for(const key of run('Object.keys(groups)')){
+    await run('buttons.'+key+'.onclick()')
+    assert(run('matches.length')>0,key)
+  }
+  for(const [term,src] of [['圣水','iRO'],['飞空艇坠落地','CasualRO'],['帝国圣卫军','kRO'],['929','rAthena'],['木乃伊犬','iRO'],['Verit','rAthena']]){
+    await run('reset()');dom.q.value=term;dom.src.value=src;await run('render()')
+    assert(run('matches.length && matches.every(r=>r[1]===src.value)'),term)
+  }
+  assert.equal(dom.list.children[0].children[0].textContent,lang==='en'?'Verit':'毕莱特')
+  assert(run("byKey.get('rAthena/mobs/1001')[5].栖息地图.some(x=>x[0]==='moc_fild11')"))
+  assert(run("byKey.get('rAthena/items/990')[5].掉落魔物.some(x=>x[0]==='1001')"))
+  await run('buttons.npcs.onclick()')
+  assert(run("matches.some(r=>r[4].startsWith('prontera ')&&r[2]==='卡普拉职员')"))
+  await run('buttons.items.onclick()');run('$("next").onclick()')
+  assert.equal(run('offset'),12)
+  await run('reset("impossible-empty-result-test")')
+  assert.equal(run('matches.length'),0)
+  assert(run('records.length===Object.values(catalogue.counts).reduce((a,b)=>a+b)'))
+  assert(run('records.every(r=>!r[6]||/^(guides|lookup)\\.html[?#]/.test(r[6]))'))
 }
-for(const [term,src] of [['圣水','iRO'],['飞空艇坠落地','CasualRO'],['帝国圣卫军','kRO'],['929','rAthena']]){
-  run('reset()');dom.q.value=term;dom.src.value=src;run('render()')
-  assert(run('matches.length && matches.every(r=>r[1]===src.value)'),term)
-}
-assert(run("byKey.get('rAthena/mobs/1001')[5].栖息地图.some(x=>x[0]==='moc_fild11')"))
-assert(run("byKey.get('rAthena/items/990')[5].掉落魔物.some(x=>x[0]==='1001')"))
-run('reset();buttons.npcs.onclick()')
-assert(run("matches.some(r=>r[4].startsWith('prontera '))"))
-run('reset();buttons.items.onclick();$("next").onclick()')
-assert.equal(run('offset'),12)
-assert(run('records.every(r=>!r[6]||/^(guides|lookup)\\.html[?#]/.test(r[6]))'))
-console.log('Portal navigation, search, source filters, links and paging passed')
+test('zh-CN').then(()=>test('en')).then(()=>console.log('Bilingual portal and lazy loading passed'))

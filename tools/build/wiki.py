@@ -97,7 +97,8 @@ def build():
     raw=json.dumps(rows,ensure_ascii=False,indent=2)+'\n'
     (ROOT/'data/catalog.json').write_text(raw,encoding='utf-8',newline='\n')
     template=(ROOT/'web/template.html').read_text(encoding='utf-8')
-    inline=json.dumps(rows,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+    from localize import guide_rows
+    inline=json.dumps(guide_rows(rows),ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     (ROOT/'guides.html').write_text(template.replace('/*RECORDS*/',inline),encoding='utf-8',newline='\n')
     print(len(rows),'records,',sum(r['mode']=='摘要' for r in rows),'summaries,',sum(r['mode']=='结构数据' for r in rows),'structured',sum(r['mode']=='目录索引' for r in rows),'outlines')
     wiki_index.build()
