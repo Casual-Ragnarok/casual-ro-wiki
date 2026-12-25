@@ -1,0 +1,90 @@
+{
+  "step_index": [
+    {
+      "section": "",
+      "order": 1,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Prontera",
+        "https://irowiki.org/wiki/Prontera",
+        "https://irowiki.org/wiki/NPC"
+      ],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 2,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Acolyte"
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_fild07.png",
+      "alt": "moc_fild07.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_fild20.png",
+      "alt": "moc_fild20.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_fild00.png",
+      "alt": "prt_fild00.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_fild03.png",
+      "alt": "prt_fild03.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Acolyte_Job_Change_Guide",
+  "revision": 56935,
+  "fetched": "2026-12-25T12:55:12+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "10"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Novice"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Jobchange to Acolyte"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "602": "Butterfly Wing"
+    },
+    "monster": {
+      "1214": "Choco"
+    }
+  }
+}

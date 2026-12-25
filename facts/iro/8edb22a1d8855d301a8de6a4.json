@@ -1,0 +1,101 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/airplane.png",
+      "alt": "airplane.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/airplane.png",
+      "alt": "airplane.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/airplane.png",
+      "alt": "airplane.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7511": "Rune of Darkness"
+      },
+      "condition": "5 Rune of Darkness"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Juno_Remedy_Quest",
+  "revision": 52720,
+  "fetched": "2026-12-25T09:19:54+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "60"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "5 Rune of Darkness"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "90,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "60,000"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "yuno",
+      111,
+      156
+    ],
+    [
+      "airplane",
+      235,
+      62
+    ],
+    [
+      "airplane",
+      33,
+      69
+    ],
+    [
+      "airplane",
+      236,
+      163
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7511": "Rune of Darkness"
+    }
+  }
+}

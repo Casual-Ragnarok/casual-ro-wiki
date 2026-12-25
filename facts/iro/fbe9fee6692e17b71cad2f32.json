@@ -1,0 +1,234 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/511.png",
+      "alt": "511.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6558.png",
+      "alt": "6558.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1097.png",
+      "alt": "1097.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7001.png",
+      "alt": "7001.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/905.png",
+      "alt": "905.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1016.png",
+      "alt": "1016.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12812.png",
+      "alt": "12812.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12815.png",
+      "alt": "12815.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12814.png",
+      "alt": "12814.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12813.png",
+      "alt": "12813.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6081.png",
+      "alt": "6081.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_in02.png",
+      "alt": "ecl_in02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_in03.png",
+      "alt": "ecl_in03.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_in01.png",
+      "alt": "ecl_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_in01.png",
+      "alt": "ecl_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_in01.png",
+      "alt": "ecl_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "511": "Green Herb",
+        "6558": "Pile of Acorn",
+        "1097": "Worn Out Page",
+        "7001": "Mould Powder",
+        "905": "Stem",
+        "1016": "Rat Tail"
+      },
+      "condition": "11 Green Herb 10 Pile of Acorn 10 Worn Out Page 10 Mould Powder 1 Stem 2 Rat Tail"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "12812": "Snow Flip",
+        "12815": "Yggdrasil Dust",
+        "12814": "Slapping Herb",
+        "12813": "Peony Mommy",
+        "6081": "Splendide Coin"
+      },
+      "condition": "1 Snow Flip 1 Yggdrasil Dust 1 Slapping Herb 1 Peony Mommy 2 Splendide Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Troublesome_Fairies",
+  "revision": 51515,
+  "fetched": "2026-12-25T09:32:05+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "11 Green Herb 10 Pile of Acorn 10 Worn Out Page 10 Mould Powder 1 Stem 2 Rat Tail"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "20 Menblatt"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "1,250,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Snow Flip 1 Yggdrasil Dust 1 Slapping Herb 1 Peony Mommy 2 Splendide Coin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "ecl_in02",
+      160,
+      37
+    ],
+    [
+      "ecl_in03",
+      174,
+      69
+    ],
+    [
+      "ecl_in01",
+      27,
+      88
+    ],
+    [
+      "ecl_in01",
+      79,
+      77
+    ],
+    [
+      "ecl_in01",
+      79,
+      85
+    ]
+  ],
+  "entities": {
+    "item": {
+      "511": "Green Herb",
+      "6558": "Pile of Acorn",
+      "1097": "Worn Out Page",
+      "7001": "Mould Powder",
+      "905": "Stem",
+      "1016": "Rat Tail",
+      "12812": "Snow Flip",
+      "12815": "Yggdrasil Dust",
+      "12814": "Slapping Herb",
+      "12813": "Peony Mommy",
+      "6081": "Splendide Coin",
+      "6562": "Tiny Mouse Tail"
+    },
+    "monster": {
+      "2363": "Menblatt"
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "step_index": [
+    {
+      "section": "Create Elemental Converter Quest",
+      "order": 1,
+      "coordinates": [
+        [
+          "yuno_in03",
+          "176",
+          "24"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Juno"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/yuno_in03.png"
+      ]
+    },
+    {
+      "section": "Create Elemental Converter Quest",
+      "order": 2,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Elemental Change Quest",
+      "order": 3,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Juno"
+      ],
+      "images": []
+    },
+    {
+      "section": "Elemental Change Quest",
+      "order": 4,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Elemental_Change"
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in03.png",
+      "alt": "yuno_in03.png",
+      "section": "Create Elemental Converter Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "904": "Scorpion Tails",
+        "1013": "Rainbow Shells",
+        "947": "Horns",
+        "946": "Snail Shells",
+        "7433": "Blank Scrolls"
+      },
+      "condition": "10 Scorpion Tails , 12 Rainbow Shells , 7 Horns , 10 Snail Shells , 4 Blank Scrolls"
+    },
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1089": "Payon Solution",
+        "1088": "Morroc Solution"
+      },
+      "condition": "20 Elemental Stones (Varies), 1 Payon Solution , 1 Morroc Solution"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Sage_Skill_Quest",
+  "revision": 61260,
+  "fetched": "2026-12-25T12:28:05+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Sage"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Scorpion Tails , 12 Rainbow Shells , 7 Horns , 10 Snail Shells , 4 Blank Scrolls"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Create Elemental Converter"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Sage"
+      ],
+      [
+        "Requirements",
+        "Skill Requirements",
+        "Level 1 of Wanted Endow"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "20 Elemental Stones (Varies), 1 Payon Solution , 1 Morroc Solution"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Elemental Change"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "yuno_in03",
+      176,
+      24
+    ]
+  ],
+  "entities": {
+    "item": {
+      "904": "Scorpion Tails",
+      "1013": "Rainbow Shells",
+      "947": "Horns",
+      "946": "Snail Shells",
+      "7433": "Blank Scrolls",
+      "1089": "Payon Solution",
+      "1088": "Morroc Solution",
+      "993": "Green Lives",
+      "992": "Wind of Verdures",
+      "990": "Red Bloods",
+      "991": "Crystal Blues"
+    }
+  }
+}

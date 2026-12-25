@@ -1,0 +1,98 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_sewb1.png",
+      "alt": "prt_sewb1.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_in.png",
+      "alt": "prt_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_fild05.png",
+      "alt": "prt_fild05.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_sewb1.png",
+      "alt": "prt_sewb1.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "501": "Red Potions",
+        "519": "Milk",
+        "502": "Orange Potion"
+      },
+      "condition": "3 Red Potions , 1 Milk , 1 Orange Potion"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Prontera_Culverts_Entrance_Quest",
+  "revision": 64312,
+  "fetched": "2026-12-25T09:20:24+00:00",
+  "fields": [
+    [
+      [
+        "Rewards",
+        "Item(s)",
+        "3 Red Potions , 1 Milk , 1 Orange Potion"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Access to the Prontera Culverts"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      45,
+      346
+    ],
+    [
+      "prt_in",
+      88,
+      105
+    ],
+    [
+      "prt_fild05",
+      270,
+      212
+    ]
+  ],
+  "entities": {
+    "item": {
+      "501": "Red Potions",
+      "519": "Milk",
+      "502": "Orange Potion"
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/6319.png",
+      "alt": "6319.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2782.png",
+      "alt": "2782.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2788.png",
+      "alt": "2788.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dicastes01.png",
+      "alt": "dicastes01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dic_in01.png",
+      "alt": "dic_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3a/Frede1.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Frede1.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dic_dun01.png",
+      "alt": "dic_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dic_dun01.png",
+      "alt": "dic_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dic_dun01.png",
+      "alt": "dic_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dic_dun01.png",
+      "alt": "dic_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dic_dun01.png",
+      "alt": "dic_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dic_dun02.png",
+      "alt": "dic_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dicastes01.png",
+      "alt": "dicastes01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dic_in01.png",
+      "alt": "dic_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6319": "Small Bradium"
+      },
+      "condition": "30 Small Bradium"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "2782": "Ring of the Ancient Wise King"
+      },
+      "condition": "Ring of the Ancient Wise King (Equipped)"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "2788": "Bradium Earring [1]"
+      },
+      "condition": "1 Bradium Earring [1]"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Frede's_Request",
+  "revision": 58449,
+  "fetched": "2026-12-25T09:27:02+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "70"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Small Bradium"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "Ring of the Ancient Wise King (Equipped)"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Sapha's Visit (Step 11) and Doha's Secret Orders (Scarab Dungeon Level 2 Access)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Bradium Earring [1]"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "dicastes01",
+      117,
+      262
+    ],
+    [
+      "dic_in01",
+      165,
+      104
+    ],
+    [
+      "dic_dun01",
+      205,
+      43
+    ],
+    [
+      "dic_dun01",
+      235,
+      243
+    ],
+    [
+      "dic_dun01",
+      153,
+      107
+    ],
+    [
+      "dic_dun01",
+      58,
+      225
+    ],
+    [
+      "dic_dun01",
+      64,
+      107
+    ],
+    [
+      "dic_dun02",
+      111,
+      127
+    ],
+    [
+      "dicastes01",
+      162,
+      295
+    ],
+    [
+      "dic_in01",
+      349,
+      129
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6319": "Small Bradium",
+      "2782": "Ring of the Ancient Wise King",
+      "2788": "Bradium Earring [1]"
+    }
+  }
+}

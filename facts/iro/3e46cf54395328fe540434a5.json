@@ -1,0 +1,132 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ein_in01.png",
+      "alt": "ein_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbroch.png",
+      "alt": "einbroch.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2b/LoversQuest_Calla.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:LoversQuest_Calla.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ein_in01.png",
+      "alt": "ein_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbech.png",
+      "alt": "einbech.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/28/LoversQuest_Klitzer.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:LoversQuest_Klitzer.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d4/LoversQuest_Kaijeta.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:LoversQuest_Kaijeta.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4b/LoversQuest_Satra.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:LoversQuest_Satra.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1003": "Coal",
+        "7170": "Tuxedo"
+      },
+      "condition": "40 Coal , 1 Tuxedo"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Lovers_Quest",
+  "revision": 58372,
+  "fetched": "2026-12-25T09:20:02+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "40 Coal , 1 Tuxedo"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "-------------------- Level 1-40 = 742 Exp Level 41-60 = 1,485 Exp Level 61-70 = 2,970 Exp Level 71-80 = 5,940 Exp Level 81-90 = 220,000 Exp Level 91-99 = 330,000 Exp [You get Exp twice]"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Random Level 4 Weapon Ore"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "ein_in01",
+      31,
+      138
+    ],
+    [
+      "einbroch",
+      126,
+      229
+    ],
+    [
+      "ein_in01",
+      200,
+      101
+    ],
+    [
+      "einbech",
+      204,
+      135
+    ]
+  ],
+  "entities": {
+    "item": {
+      "1003": "Coal",
+      "7170": "Tuxedo",
+      "1901": "Violin [3",
+      "712": "Flower"
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mal_in01.png",
+      "alt": "mal_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/f/fe/Rican.png/250px-Rican.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Rican.png",
+      "variants": "/w/images/f/fe/Rican.png 2x",
+      "original": "https://irowiki.org/w/images/f/fe/Rican.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4d/Pile-Of-Sand.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Pile-Of-Sand.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mal_in01.png",
+      "alt": "mal_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/1/1e/Brie.png/250px-Brie.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Brie.png",
+      "variants": "/w/images/1/1e/Brie.png 2x",
+      "original": "https://irowiki.org/w/images/1/1e/Brie.png"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6435": "Fresh Fruit"
+      },
+      "condition": "30 Fresh Fruit"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6422": "E Class Coin"
+      },
+      "condition": "5 E Class Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Yggdrasil_Berry_Gathering",
+  "revision": 59227,
+  "fetched": "2026-12-25T09:32:38+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Fresh Fruit"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Malangdo Island past step 6"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "5 E Class Coin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "mal_in01",
+      114,
+      169
+    ],
+    [
+      "malangdo",
+      116,
+      196
+    ],
+    [
+      "malangdo",
+      135,
+      122
+    ],
+    [
+      "malangdo",
+      141,
+      120
+    ],
+    [
+      "malangdo",
+      150,
+      195
+    ],
+    [
+      "malangdo",
+      153,
+      143
+    ],
+    [
+      "malangdo",
+      191,
+      223
+    ],
+    [
+      "malangdo",
+      207,
+      174
+    ],
+    [
+      "malangdo",
+      221,
+      139
+    ],
+    [
+      "malangdo",
+      242,
+      175
+    ],
+    [
+      "mal_in01",
+      116,
+      168
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6435": "Fresh Fruit",
+      "6422": "E Class Coin"
+    }
+  }
+}

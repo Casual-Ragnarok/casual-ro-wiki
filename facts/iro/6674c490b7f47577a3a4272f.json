@@ -1,0 +1,122 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a6/Location_of_the_pub_in_Prontera.png",
+      "alt": "",
+      "section": "",
+      "caption": "Location of the pub",
+      "link": "https://irowiki.org/wiki/File:Location_of_the_pub_in_Prontera.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alde_dun04.png",
+      "alt": "alde_dun04.png",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gef_dun00.png",
+      "alt": "gef_dun00.png",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "12135": "Green Ale"
+      },
+      "condition": "5–25 Green Ale"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/St._Patrick's_Day_Event_(2010/03/11)_~_(2010/03/25)",
+  "revision": 49909,
+  "fetched": "2026-12-25T09:31:10+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "Unknown"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "250 Bathory , 250 Poison Spore"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Premium servers: 900,000 Valkyrie server: 600,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "Premium servers: 375,000 Valkyrie server: 250,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "5–25 Green Ale"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "+3 to all stats for 20 minutes"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      44,
+      67
+    ],
+    [
+      "prontera",
+      45,
+      73
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "1102": "Bathory",
+      "1077": "Poison Spore",
+      "1035": "Hunter Flies"
+    },
+    "item": {
+      "12135": "Green Ale"
+    }
+  }
+}

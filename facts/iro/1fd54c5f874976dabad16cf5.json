@@ -1,0 +1,166 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6511.png",
+      "alt": "6511.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6510.png",
+      "alt": "6510.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6509.png",
+      "alt": "6509.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6497.png",
+      "alt": "6497.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6497.png",
+      "alt": "6497.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malaya.png",
+      "alt": "malaya.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/5/55/Malaya-PedroSailor.png/250px-Malaya-PedroSailor.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Malaya-PedroSailor.png",
+      "variants": "/w/images/5/55/Malaya-PedroSailor.png 2x",
+      "original": "https://irowiki.org/w/images/5/55/Malaya-PedroSailor.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malaya.png",
+      "alt": "malaya.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/5/54/Malaya-Mumbaki.png/250px-Malaya-Mumbaki.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Malaya-Mumbaki.png",
+      "variants": "/w/images/5/54/Malaya-Mumbaki.png 2x",
+      "original": "https://irowiki.org/w/images/5/54/Malaya-Mumbaki.png"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6511": "Beautiful Flower",
+        "6510": "Elegant Flower",
+        "6509": "Mysterious Flower"
+      },
+      "condition": "3 Beautiful Flower 3 Elegant Flower 3 Mysterious Flower"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6497": "Lesser Agimat"
+      },
+      "condition": "1 Lesser Agimat (Non- VIP ) 2 Lesser Agimat (VIP)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Ghost_on_the_Ferry_Ship",
+  "revision": 49935,
+  "fetched": "2026-12-25T09:27:10+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "100"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "3 Beautiful Flower 3 Elegant Flower 3 Mysterious Flower"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Cautious Village"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "200,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "200,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Lesser Agimat (Non- VIP ) 2 Lesser Agimat (VIP)"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "malaya",
+      326,
+      68
+    ],
+    [
+      "malaya",
+      185,
+      358
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6511": "Beautiful Flower",
+      "6510": "Elegant Flower",
+      "6509": "Mysterious Flower",
+      "6497": "Lesser Agimat",
+      "6506": "Offering Bouquet"
+    }
+  }
+}

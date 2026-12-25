@@ -1,0 +1,123 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/5738.png",
+      "alt": "5738.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/534.png",
+      "alt": "534.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/amatsu.png",
+      "alt": "amatsu.png",
+      "section": "The Hermit's Request",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_in.png",
+      "alt": "prt_in.png",
+      "section": "Prontera (Curly Sue)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_cas01.png",
+      "alt": "gl_cas01.png",
+      "section": "Prontera (Curly Sue)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen_in.png",
+      "alt": "geffen_in.png",
+      "section": "Geffen (Jasmine)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/xmas.png",
+      "alt": "xmas.png",
+      "section": "The snowman's revelation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "5738": "Snowman Hat",
+        "534": "Carrot Juice"
+      },
+      "condition": "1 Snowman Hat 1 Carrot Juice"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2018_Easter_Event",
+  "revision": 56383,
+  "fetched": "2026-12-25T09:24:21+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Grape Juice 3 Meat 3 Carrot 3 Potato 1 Star Crumb"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Snowman Hat 1 Carrot Juice"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "amatsu",
+      272,
+      241
+    ],
+    [
+      "prt_in",
+      34,
+      20
+    ],
+    [
+      "geffen_in",
+      66,
+      55
+    ],
+    [
+      "xmas",
+      147,
+      128
+    ]
+  ],
+  "entities": {
+    "item": {
+      "5738": "Snowman Hat",
+      "534": "Carrot Juice",
+      "533": "Grape Juice",
+      "517": "Meat",
+      "515": "Carrot",
+      "516": "Potato",
+      "1000": "Star Crumb",
+      "532": "Banana Juice"
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/2568.png",
+      "alt": "2568.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2858.png",
+      "alt": "2858.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bif_fild01.png",
+      "alt": "bif_fild01.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/6/66/Hazy_Forest_02.png/600px-Hazy_Forest_02.png",
+      "alt": "",
+      "section": "Map",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Hazy_Forest_02.png",
+      "variants": "/w/images/6/66/Hazy_Forest_02.png 2x",
+      "original": "https://irowiki.org/w/images/6/66/Hazy_Forest_02.png"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "2568": "Loki's Muffler",
+        "2858": "Pendant of Guardian"
+      },
+      "condition": "1 Loki's Muffler 1 Pendant of Guardian"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Wandering_Guardian_Quest",
+  "revision": 83468,
+  "fetched": "2026-12-25T09:18:31+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "99"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "400,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "400,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Loki's Muffler 1 Pendant of Guardian"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Find the Research Tools Mora Daily Quests"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "bif_fild01",
+      158,
+      340
+    ],
+    [
+      "mora",
+      48,
+      152
+    ]
+  ],
+  "entities": {
+    "item": {
+      "2568": "Loki's Muffler",
+      "2858": "Pendant of Guardian",
+      "12561": "Mysterious Seed"
+    },
+    "monster": {
+      "2131": "Lost Dragon"
+    }
+  }
+}

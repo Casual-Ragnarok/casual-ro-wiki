@@ -1,0 +1,52 @@
+{
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "521": "Aloe Leaflet",
+        "520": "Hinalle Leaflet",
+        "504": "White Potion",
+        "511": "Green Herb",
+        "506": "Green Potion",
+        "507": "Red Herb"
+      },
+      "condition": "1 Aloe Leaflet 1 Hinalle Leaflet 10 White Potion 10 Green Herb 10 Green Potion 10 Red Herb"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Thanksgiving_Event_(2007/11/20)_~_(2007/11/27)",
+  "revision": 23619,
+  "fetched": "2026-12-25T09:31:43+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Aloe Leaflet 1 Hinalle Leaflet 10 White Potion 10 Green Herb 10 Green Potion 10 Red Herb"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "420,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "150,000"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "521": "Aloe Leaflet",
+      "520": "Hinalle Leaflet",
+      "504": "White Potion",
+      "511": "Green Herb",
+      "506": "Green Potion",
+      "507": "Red Herb"
+    }
+  }
+}

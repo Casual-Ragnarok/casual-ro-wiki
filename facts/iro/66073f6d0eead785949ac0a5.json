@@ -1,0 +1,101 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/5/53/Spring_Brandos.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Spring_Brandos.jpg",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1003": "Coal",
+        "578": "Strawberry",
+        "582": "Orange",
+        "513": "Banana",
+        "522": "Mastela Fruit",
+        "949": "Feather",
+        "518": "Honey",
+        "549": "Yam",
+        "515": "Carrot",
+        "711": "Shoot",
+        "905": "Stem",
+        "511": "Green Herb"
+      },
+      "condition": "3 Coal , 10 Strawberry , 10 Orange , 10 Banana , 5 Mastela Fruit , 30 Feather , 5 Honey , 1 Yam , 30 Carrot , 3 Shoot , 10 Stem , 10 Green Herb"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "12048": "Honey Herbal Tea",
+        "12063": "Fruit Mix",
+        "12058": "Tentacle Cheese Gratin",
+        "12068": "Fried Sweet Potato",
+        "12044": "Herb Marinade Beef"
+      },
+      "condition": "1 Honey Herbal Tea , 1 Fruit Mix , 1 Tentacle Cheese Gratin , 1 Fried Sweet Potato , 1 Herb Marinade Beef"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Spring_Event_Quest_(2008/04/22)_~_(2008/04/29)",
+  "revision": 23413,
+  "fetched": "2026-12-25T09:20:40+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "None/Unknown"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "3 Coal , 10 Strawberry , 10 Orange , 10 Banana , 5 Mastela Fruit , 30 Feather , 5 Honey , 1 Yam , 30 Carrot , 3 Shoot , 10 Stem , 10 Green Herb"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "500,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "250,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Honey Herbal Tea , 1 Fruit Mix , 1 Tentacle Cheese Gratin , 1 Fried Sweet Potato , 1 Herb Marinade Beef"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1003": "Coal",
+      "578": "Strawberry",
+      "582": "Orange",
+      "513": "Banana",
+      "522": "Mastela Fruit",
+      "949": "Feather",
+      "518": "Honey",
+      "549": "Yam",
+      "515": "Carrot",
+      "711": "Shoot",
+      "905": "Stem",
+      "511": "Green Herb",
+      "12048": "Honey Herbal Tea",
+      "12063": "Fruit Mix",
+      "12058": "Tentacle Cheese Gratin",
+      "12068": "Fried Sweet Potato",
+      "12044": "Herb Marinade Beef"
+    }
+  }
+}

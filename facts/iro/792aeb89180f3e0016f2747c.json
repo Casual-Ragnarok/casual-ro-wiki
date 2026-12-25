@@ -1,0 +1,72 @@
+{
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7174": "Wrapping Lace",
+        "7175": "Wrapping Paper",
+        "644": "Gift Boxes"
+      },
+      "condition": "1 or 2 Wrapping Lace , 1 or 2 Wrapping Paper , 1 or 2 Gift Boxes"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "2236": "Santa Hat",
+        "5136": "Antonio's Santa Hat",
+        "5811": "Santa's Beard",
+        "12130": "Cookie Bags",
+        "12132": "Santa Bags",
+        "12317": "Snow Powder",
+        "2284": "Antlers",
+        "2262": "Clown Nose",
+        "594": "Sour Cream Pancake"
+      },
+      "condition": "5 Curious Snowballs, Santa Hat -OR- Antonio's Santa Hat -OR- Santa's Beard , 5 Cookie Bags , 5 Santa Bags , 20 Snow Powder , Antlers -OR- Clown Nose , Sour Cream Pancake"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Christmas_Event_(2009/12/22)_~_(2010/01/05)",
+  "revision": 22948,
+  "fetched": "2026-12-25T09:25:54+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 or 2 Wrapping Lace , 1 or 2 Wrapping Paper , 1 or 2 Gift Boxes"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "1,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "5 Curious Snowballs, Santa Hat -OR- Antonio's Santa Hat -OR- Santa's Beard , 5 Cookie Bags , 5 Santa Bags , 20 Snow Powder , Antlers -OR- Clown Nose , Sour Cream Pancake"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7174": "Wrapping Lace",
+      "7175": "Wrapping Paper",
+      "644": "Gift Boxes",
+      "2236": "Santa Hat",
+      "5136": "Antonio's Santa Hat",
+      "5811": "Santa's Beard",
+      "12130": "Cookie Bags",
+      "12132": "Santa Bags",
+      "12317": "Snow Powder",
+      "2284": "Antlers",
+      "2262": "Clown Nose",
+      "594": "Sour Cream Pancake"
+    }
+  }
+}

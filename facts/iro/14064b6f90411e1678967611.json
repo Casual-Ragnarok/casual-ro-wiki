@@ -1,0 +1,120 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dic_in01.png",
+      "alt": "dic_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dic_dun01.png",
+      "alt": "dic_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dic_dun01.png",
+      "alt": "dic_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bif_fild01.png",
+      "alt": "bif_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bif_fild01.png",
+      "alt": "bif_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6304": "Sapha Certification"
+      },
+      "condition": "1 Sapha Certification"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Chesire's_New_Day",
+  "revision": 49422,
+  "fetched": "2026-12-25T09:25:47+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "??"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Doha's Secret Orders"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "50,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "40,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Sapha Certification"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "dic_in01",
+      269,
+      193
+    ],
+    [
+      "dic_dun01",
+      276,
+      113
+    ],
+    [
+      "bif_fild01",
+      335,
+      168
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6304": "Sapha Certification",
+      "6392": "Bradium Box",
+      "6090": "Refined Bradium",
+      "12561": "Mysterious Seed"
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayothaya.png",
+      "alt": "ayothaya.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayothaya.png",
+      "alt": "ayothaya.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayo_dun01.png",
+      "alt": "ayo_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayo_dun01.png",
+      "alt": "ayo_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayo_dun01.png",
+      "alt": "ayo_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayo_dun01.png",
+      "alt": "ayo_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/12/Ayodng01.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Ayodng01.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayo_dun02.png",
+      "alt": "ayo_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayo_dun02.png",
+      "alt": "ayo_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayo_dun02.png",
+      "alt": "ayo_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayo_dun02.png",
+      "alt": "ayo_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayo_dun02.png",
+      "alt": "ayo_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3c/Ayodng02.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Ayodng02.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "528": "Monster Feed",
+        "504": "White Potion"
+      },
+      "condition": "Monster Feed , 1 White Potion"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "7285": "Holy Threads",
+        "7287": "Holier Threads"
+      },
+      "condition": "Holy Threads , Holier Threads ,"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Footprint_Quest",
+  "revision": 60761,
+  "fetched": "2026-12-25T09:19:37+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Monster Feed , 1 White Potion"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "Holy Threads , Holier Threads ,"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Ayothaya Dungeon Entrance Quest"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "10 Random Potions (There is a chance you may not receive them.)"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "ayothaya",
+      233,
+      105
+    ],
+    [
+      "ayothaya",
+      193,
+      171
+    ]
+  ],
+  "entities": {
+    "item": {
+      "528": "Monster Feed",
+      "504": "White Potion",
+      "7285": "Holy Threads",
+      "7287": "Holier Threads",
+      "7288": "Engagement Ring"
+    }
+  }
+}

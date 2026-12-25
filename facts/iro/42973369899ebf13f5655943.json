@@ -1,0 +1,100 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/tur_dun04.png",
+      "alt": "tur_dun04.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/tur_dun04.png",
+      "alt": "tur_dun04.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "970": "Alcohol",
+        "972": "Karvodailnirol",
+        "999": "Steel",
+        "984": "Oridecon",
+        "613": "Iron Hammer",
+        "1019": "Trunk",
+        "985": "Elunium",
+        "746": "Glass Bead",
+        "7317": "Rusty Screw"
+      },
+      "condition": "2 Alcohol , 2 Karvodailnirol , 30 Steel , 10 Oridecon , 1 Iron Hammer , 15 Trunk , 2 Elunium , 2 Glass Bead , 10 Rusty Screw"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "5305": "Pirate Dagger",
+        "5804": "Pirates Eye Bandage"
+      },
+      "condition": "Pirate Dagger , Pirates Eye Bandage"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/4th_Anniversary_Quest_(2007/05/29)_~_(2007/07/10)",
+  "revision": 23025,
+  "fetched": "2026-12-25T09:18:36+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "0 / 60"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "2 Alcohol , 2 Karvodailnirol , 30 Steel , 10 Oridecon , 1 Iron Hammer , 15 Trunk , 2 Elunium , 2 Glass Bead , 10 Rusty Screw"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "100,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Pirate Dagger , Pirates Eye Bandage"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "970": "Alcohol",
+      "972": "Karvodailnirol",
+      "999": "Steel",
+      "984": "Oridecon",
+      "613": "Iron Hammer",
+      "1019": "Trunk",
+      "985": "Elunium",
+      "746": "Glass Bead",
+      "7317": "Rusty Screw",
+      "5305": "Pirate Dagger",
+      "5804": "Pirates Eye Bandage"
+    }
+  }
+}

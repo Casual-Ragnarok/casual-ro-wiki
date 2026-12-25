@@ -1,0 +1,395 @@
+[
+  {
+    "id": "ro321.acid",
+    "title": "盐酸瓶",
+    "aliases": [
+      "强酸瓶",
+      "Acid Bottle"
+    ],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好盐酸瓶制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "空瓶": 1,
+      "不死心脏": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "盐酸瓶制作说明书"
+  },
+  {
+    "id": "ro321.fire",
+    "title": "火烟瓶",
+    "aliases": [
+      "火焰瓶",
+      "Bottle Grenade"
+    ],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好火烟瓶制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "空瓶": 1,
+      "酒精": 1,
+      "透明之布": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "火烟瓶制作说明书"
+  },
+  {
+    "id": "ro321.alcohol",
+    "title": "酒精",
+    "aliases": [
+      "Alcohol"
+    ],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好酒精制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "空瓶": 1,
+      "植物梗": 5,
+      "空试管": 1,
+      "毒魔菇芽孢": 5
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "酒精制作说明书"
+  },
+  {
+    "id": "ro321.plant",
+    "title": "噬人植物瓶",
+    "aliases": [
+      "植物瓶"
+    ],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好植物瓶制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "空瓶": 1,
+      "噬人树花": 2
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "植物瓶制作说明书"
+  },
+  {
+    "id": "ro321.sphere",
+    "title": "刺锤瓶",
+    "aliases": [
+      "Marine Sphere Bottle"
+    ],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好刺锤瓶制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "空瓶": 1,
+      "血管": 1,
+      "脑管": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "刺锤瓶制作说明书"
+  },
+  {
+    "id": "ro321.coat",
+    "title": "护贝药",
+    "aliases": [
+      "护贝药剂"
+    ],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好护贝药制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "空瓶": 1,
+      "人鱼之心": 1,
+      "酒精": 1,
+      "兹诺克之牙": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "护贝药制作说明书"
+  },
+  {
+    "id": "ro321.red",
+    "title": "红色药水",
+    "aliases": [],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好一般药水制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "红色药草": 1,
+      "空药瓶": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "一般药水制作说明书"
+  },
+  {
+    "id": "ro321.yellow",
+    "title": "黄色药水",
+    "aliases": [],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好一般药水制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "黄色药草": 1,
+      "空药瓶": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "一般药水制作说明书"
+  },
+  {
+    "id": "ro321.white",
+    "title": "白色药水",
+    "aliases": [],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好一般药水制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "白色药草": 1,
+      "空药瓶": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "一般药水制作说明书"
+  },
+  {
+    "id": "ro321.blue",
+    "title": "蓝色药水",
+    "aliases": [],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好一般药水制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "蓝色药草": 1,
+      "雪勒结晶": 1,
+      "空药瓶": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "一般药水制作说明书"
+  },
+  {
+    "id": "ro321.slim_red",
+    "title": "红色纤细药水",
+    "aliases": [],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好纤细药水制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "红色药水": 1,
+      "仙人掌刺": 1,
+      "空试管": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "纤细药水制作说明书"
+  },
+  {
+    "id": "ro321.slim_yellow",
+    "title": "黄色纤细药水",
+    "aliases": [],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好纤细药水制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "黄色药水": 1,
+      "鼠须": 1,
+      "空试管": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "纤细药水制作说明书"
+  },
+  {
+    "id": "ro321.slim_white",
+    "title": "白色纤细药水",
+    "aliases": [],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好纤细药水制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "白色药水": 1,
+      "魔女之星沙": 1,
+      "空试管": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "纤细药水制作说明书"
+  },
+  {
+    "id": "ro321.anodyne",
+    "title": "曼特疗伤药",
+    "aliases": [],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好一般药水制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "曼特花": 1,
+      "空瓶": 1,
+      "酒精": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "一般药水制作说明书"
+  },
+  {
+    "id": "ro321.aloe",
+    "title": "芦荟汁液",
+    "aliases": [],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好一般药水制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "蜂蜜": 1,
+      "芦荟": 1,
+      "空瓶": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "一般药水制作说明书"
+  },
+  {
+    "id": "ro321.embryo",
+    "title": "艾普理欧",
+    "aliases": [],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好一般药水制作说明书",
+    "inputs": {
+      "药钵": 1,
+      "生命的种子": 1,
+      "天地树露水": 1,
+      "生化试管": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "一般药水制作说明书"
+  },
+  {
+    "id": "ro321.resist_fire",
+    "title": "火属性抵抗药水",
+    "aliases": [],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好元素药剂说明书",
+    "inputs": {
+      "药钵": 1,
+      "红色魔力矿石": 1,
+      "伞蜥颈": 2,
+      "空药瓶": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "元素药剂说明书"
+  },
+  {
+    "id": "ro321.resist_water",
+    "title": "水属性抵抗药水",
+    "aliases": [],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好元素药剂说明书",
+    "inputs": {
+      "药钵": 1,
+      "蓝色魔力矿石": 1,
+      "人鱼之心": 3,
+      "空药瓶": 1
+    },
+    "steps": [
+      "风、水两种抗性药水均用蓝色魔力矿石，区别在于风抗用蛾蝶翅膀粉末，水抗用人鱼之心。使用配药技能选择成品。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "元素药剂说明书",
+    "corroboration": "https://irowiki.org/wiki/Potion_Books"
+  },
+  {
+    "id": "ro321.resist_earth",
+    "title": "地属性抵抗药水",
+    "aliases": [],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好元素药剂说明书",
+    "inputs": {
+      "药钵": 1,
+      "黄色魔力矿石": 1,
+      "巨大杰勒比结晶": 2,
+      "空药瓶": 1
+    },
+    "steps": [
+      "备齐单次用量，使用配药技能并选择成品。制作可能失败。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "元素药剂说明书"
+  },
+  {
+    "id": "ro321.resist_wind",
+    "title": "风属性抵抗药水",
+    "aliases": [],
+    "category": "配药",
+    "requires": "炼金术师 · 配药 Lv.1 及以上，备好元素药剂说明书",
+    "inputs": {
+      "药钵": 1,
+      "蓝色魔力矿石": 1,
+      "蛾蝶翅膀粉末": 3,
+      "空药瓶": 1
+    },
+    "steps": [
+      "风、水两种抗性药水均用蓝色魔力矿石，区别在于风抗用蛾蝶翅膀粉末，水抗用人鱼之心。使用配药技能选择成品。"
+    ],
+    "url": "https://ro.ro321.com/index.php?op=4&page=creation_db",
+    "checked": "2026-12-25",
+    "manual": "元素药剂说明书",
+    "corroboration": "https://irowiki.org/wiki/Potion_Books"
+  }
+]

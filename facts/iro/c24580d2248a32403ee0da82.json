@@ -1,0 +1,206 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6436.png",
+      "alt": "6436.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12636.png",
+      "alt": "12636.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6423.png",
+      "alt": "6423.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6418.png",
+      "alt": "6418.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6419.png",
+      "alt": "6419.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12615.png",
+      "alt": "12615.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12614.png",
+      "alt": "12614.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12617.png",
+      "alt": "12617.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12618.png",
+      "alt": "12618.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12619.png",
+      "alt": "12619.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12620.png",
+      "alt": "12620.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12621.png",
+      "alt": "12621.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "Instructions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "6436": "Seagod's Protection"
+      },
+      "condition": "Seagod's Protection or VIP"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "12636": "Malang SP Cans",
+        "6423": "Seagod's Anger",
+        "6418": "A Class Coin",
+        "6419": "B Class Coin",
+        "12615": "Poor Coin Bag",
+        "12614": "Normal Coin Bag",
+        "12617": "A grade Pocket",
+        "12618": "B grade Pocket",
+        "12619": "C grade Pocket",
+        "12620": "D grade Pocket",
+        "12621": "E grade Pocket"
+      },
+      "condition": "Malang SP Cans Seagod's Anger Varies by Mode: A Class Coin B Class Coin Poor Coin Bag Normal Coin Bag A grade Pocket B grade Pocket C grade Pocket D grade Pocket E grade Pocket"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Malangdo_Culvert",
+  "revision": 70882,
+  "fetched": "2026-12-25T09:22:15+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "140+ for Hard mode"
+      ],
+      [
+        "Requirements",
+        "Party",
+        "Must be in a party"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "Seagod's Protection or VIP"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "1 of 4 Coelacanth"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Malang SP Cans Seagod's Anger Varies by Mode: A Class Coin B Class Coin Poor Coin Bag Normal Coin Bag A grade Pocket B grade Pocket C grade Pocket D grade Pocket E grade Pocket"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to fight a Coelacanth"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "malangdo",
+      135,
+      274
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6436": "Seagod's Protection",
+      "12636": "Malang SP Cans",
+      "6423": "Seagod's Anger",
+      "6418": "A Class Coin",
+      "6419": "B Class Coin",
+      "12615": "Poor Coin Bag",
+      "12614": "Normal Coin Bag",
+      "12617": "A grade Pocket",
+      "12618": "B grade Pocket",
+      "12619": "C grade Pocket",
+      "12620": "D grade Pocket",
+      "12621": "E grade Pocket"
+    }
+  }
+}

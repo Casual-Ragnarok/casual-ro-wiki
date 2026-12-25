@@ -1,0 +1,228 @@
+{
+  "step_index": [
+    {
+      "section": "",
+      "order": 1,
+      "coordinates": [
+        [
+          "moc_fild16",
+          "205",
+          "296"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Morroc"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/moc_fild16.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 2,
+      "coordinates": [
+        [
+          "in_moc_16",
+          "19",
+          "33"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Thief"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/in_moc_16.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 3,
+      "coordinates": [
+        [
+          "in_moc_16",
+          "25",
+          "90"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/in_moc_16.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 4,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Thief"
+      ],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 5,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 6,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Hide",
+        "https://irowiki.org/wiki/Back_Slide"
+      ],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 7,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 8,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Thief"
+      ],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 9,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_fild16.png",
+      "alt": "moc_fild16.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/in_moc_16.png",
+      "alt": "in_moc_16.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/in_moc_16.png",
+      "alt": "in_moc_16.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/df/Assassin_Maze.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Assassin_Maze.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/in_moc_16.png",
+      "alt": "in_moc_16.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Assassin_Job_Change_Guide",
+  "revision": 78098,
+  "fetched": "2026-12-25T12:55:18+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Thief"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Dagger -OR- Katar (See Below)"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Job Change to Assassin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "moc_fild16",
+      205,
+      296
+    ],
+    [
+      "in_moc_16",
+      19,
+      33
+    ],
+    [
+      "in_moc_16",
+      25,
+      90
+    ],
+    [
+      "in_moc_16",
+      148,
+      76
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "1095": "Andre",
+      "1033": "Elder Willow",
+      "1106": "Desert Wolf",
+      "1145": "Martin",
+      "1012": "Roda Frog",
+      "1125": "Hammer Goblin",
+      "1120": "Ghostring",
+      "1014": "Spore",
+      "1002": "Poring",
+      "1113": "Drops",
+      "1063": "Lunatic",
+      "1031": "Poporing"
+    },
+    "item": {
+      "4102": "Whisper Card",
+      "2228": "Helm",
+      "4052": "Elder Willow card",
+      "716": "Red Gemstone",
+      "1207": "Main Gauche",
+      "1252": "Katar",
+      "1250": "Jur",
+      "1219": "Gladius",
+      "1261": "Infiltrator",
+      "4088": "Frilldora-carded",
+      "1216": "Stiletto [2]",
+      "1201": "Knife [3]",
+      "1251": "Jur [3]",
+      "1253": "Katar [2]",
+      "1208": "Main Gauche [4]",
+      "1220": "Gladius [3]"
+    }
+  }
+}

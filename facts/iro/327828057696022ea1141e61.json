@@ -1,0 +1,98 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_cas.png",
+      "alt": "prt_cas.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/54/Madeleine-Chu.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Madeleine-Chu.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/5c/Charles-Orleans.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Charles-Orleans.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/83/Servant.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Servant.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "5026": "Chef Hat"
+      },
+      "condition": "1 Chef Hat (Must be able to equip it)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Cooking_Quest",
+  "revision": 56329,
+  "fetched": "2026-12-25T09:19:02+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "50"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Food Creation Items"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "1 Chef Hat (Must be able to equip it)"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Access to level 1-5 Cookbooks Purchasable Outdoor/Home Cooking Kits"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prt_cas",
+      329,
+      206
+    ]
+  ],
+  "entities": {
+    "item": {
+      "5026": "Chef Hat",
+      "7472": "Level 1 Cookbook",
+      "12125": "Outdoor Cooking Sets",
+      "12126": "Home Cooking Sets",
+      "535": "Pumpkin",
+      "7473": "Level 2 Cookbook",
+      "538": "Well Baked Cookies",
+      "7474": "Level 3 Cookbook",
+      "551": "Sushi",
+      "7475": "Level 4 Cookbook",
+      "553": "Bao",
+      "7476": "Level 5 Cookbook",
+      "711": "Shoot"
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in01.png",
+      "alt": "yuno_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/88/Junoitemshop.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Junoitemshop.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cb/Weigon.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Weigon.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in03.png",
+      "alt": "yuno_in03.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/ad/Metohouse.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Metohouse.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in01.png",
+      "alt": "yuno_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/37/Stanglehouse.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Stanglehouse.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in01.png",
+      "alt": "yuno_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/00/Kaptohouse.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Kaptohouse.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in03.png",
+      "alt": "yuno_in03.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bc/Shishihouse.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Shishihouse.jpg",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "715": "Yellow Gemstones",
+        "717": "Blue Gemstones"
+      },
+      "condition": "10 Yellow Gemstones -OR- 5 Blue Gemstones"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Stop_Metto's_Research",
+  "revision": 83418,
+  "fetched": "2026-12-25T09:31:15+00:00",
+  "fields": [
+    [
+      [
+        "Rewards",
+        "Item(s)",
+        "10 Yellow Gemstones -OR- 5 Blue Gemstones"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "yuno_in01",
+      17,
+      30
+    ],
+    [
+      "yuno_in03",
+      26,
+      39
+    ],
+    [
+      "yuno",
+      51,
+      151
+    ],
+    [
+      "yuno_in01",
+      17,
+      95
+    ],
+    [
+      "yuno",
+      51,
+      105
+    ],
+    [
+      "yuno_in01",
+      19,
+      183
+    ],
+    [
+      "yuno",
+      323,
+      280
+    ],
+    [
+      "yuno_in03",
+      178,
+      43
+    ]
+  ],
+  "entities": {
+    "item": {
+      "715": "Yellow Gemstones",
+      "717": "Blue Gemstones"
+    }
+  }
+}

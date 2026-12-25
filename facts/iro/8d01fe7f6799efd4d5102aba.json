@@ -1,0 +1,87 @@
+{
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1097": "Worn Out Page",
+        "7347": "Research Chart",
+        "7111": "Slick Paper",
+        "7151": "Oil Paper",
+        "7112": "Sharp Paper",
+        "538": "Well-Baked Cookie",
+        "577": "Bag of Grain"
+      },
+      "condition": "1 Worn Out Page , 1 Research Chart , 1 Slick Paper , 1 Oil Paper , 1 Sharp Paper , 1 Well-Baked Cookie , 5 Bag of Grain"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "12106": "Jewelry Box"
+      },
+      "condition": "1 Jewelry Box"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Lighthalzen_Spotlight",
+  "revision": 59477,
+  "fetched": "2026-12-25T09:28:40+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "50"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Worn Out Page , 1 Research Chart , 1 Slick Paper , 1 Oil Paper , 1 Sharp Paper , 1 Well-Baked Cookie , 5 Bag of Grain"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "30 Rafflesia"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "The Lion's Roar Shadow Quest (Rekenber Job Quest)"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "2,250,000 (VIP) 1,500,000 (Non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "1,500,000 (VIP) 1,000,000 (Non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Jewelry Box"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1097": "Worn Out Page",
+      "7347": "Research Chart",
+      "7111": "Slick Paper",
+      "7151": "Oil Paper",
+      "7112": "Sharp Paper",
+      "538": "Well-Baked Cookie",
+      "577": "Bag of Grain",
+      "12106": "Jewelry Box"
+    },
+    "monster": {
+      "1162": "Rafflesia"
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/996.png",
+      "alt": "996.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1354.png",
+      "alt": "1354.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7433.png",
+      "alt": "7433.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7574.png",
+      "alt": "7574.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/f/fe/IceNecklace-Urstia.png/250px-IceNecklace-Urstia.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:IceNecklace-Urstia.png",
+      "variants": "/w/images/f/fe/IceNecklace-Urstia.png 2x",
+      "original": "https://irowiki.org/w/images/f/fe/IceNecklace-Urstia.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ice_dun02.png",
+      "alt": "ice_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/8/81/IceNecklace-Maheo-.png/250px-IceNecklace-Maheo-.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:IceNecklace-Maheo-.png",
+      "variants": "/w/images/8/81/IceNecklace-Maheo-.png 2x",
+      "original": "https://irowiki.org/w/images/8/81/IceNecklace-Maheo-.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/4/4b/IceNecklace-Hamion.png/250px-IceNecklace-Hamion.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:IceNecklace-Hamion.png",
+      "variants": "/w/images/4/4b/IceNecklace-Hamion.png 2x",
+      "original": "https://irowiki.org/w/images/4/4b/IceNecklace-Hamion.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ice_dun03.png",
+      "alt": "ice_dun03.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/rachel.png",
+      "alt": "rachel.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/1/1e/IceNecklace-Mohadian.png/250px-IceNecklace-Mohadian.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:IceNecklace-Mohadian.png",
+      "variants": "/w/images/1/1e/IceNecklace-Mohadian.png 2x",
+      "original": "https://irowiki.org/w/images/1/1e/IceNecklace-Mohadian.png"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "996": "Rough Wind",
+        "1354": "Hammer",
+        "7433": "Blank Scroll"
+      },
+      "condition": "5 Rough Wind 1 Hammer 1 Blank Scroll"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "7574": "Freezing Snow Powder"
+      },
+      "condition": "4 Freezing Snow Powder"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Ice_Necklace_Quest",
+  "revision": 60598,
+  "fetched": "2026-12-25T09:19:51+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "5 Rough Wind 1 Hammer 1 Blank Scroll"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "135,000 ( VIP ) 70,000 (Non- VIP )"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "4 Freezing Snow Powder"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to fight Ice Salamander Ktullanux"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "yuno",
+      323,
+      282
+    ],
+    [
+      "rachel",
+      113,
+      97
+    ]
+  ],
+  "entities": {
+    "item": {
+      "996": "Rough Wind",
+      "1354": "Hammer",
+      "7433": "Blank Scroll",
+      "7574": "Freezing Snow Powder",
+      "7572": "Ashy Necklace",
+      "7569": "Wind Hammer",
+      "7561": "Glacial Heart"
+    },
+    "monster": {
+      "1779": "Ktullanux"
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/517.png",
+      "alt": "517.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/531.png",
+      "alt": "531.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/532.png",
+      "alt": "532.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/534.png",
+      "alt": "534.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/533.png",
+      "alt": "533.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_in.png",
+      "alt": "prt_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/92/Location_of_the_inn_in_east_Prontera.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Location_of_the_inn_in_east_Prontera.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_in.png",
+      "alt": "prt_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/8f/Location_of_the_fruit_juice_workshop.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Location_of_the_fruit_juice_workshop.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "517": "Meat"
+      },
+      "condition": "1 Meat"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Juice_Quest",
+  "revision": 75529,
+  "fetched": "2026-12-25T09:19:52+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Meat"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to make: Apple Juice Banana Juice Carrot Juice Grape Juice"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      204,
+      188
+    ],
+    [
+      "prt_in",
+      47,
+      173
+    ],
+    [
+      "prontera",
+      64,
+      125
+    ],
+    [
+      "prt_in",
+      49,
+      172
+    ],
+    [
+      "payon",
+      155,
+      327
+    ]
+  ],
+  "entities": {
+    "item": {
+      "517": "Meat",
+      "531": "Apple Juice",
+      "532": "Banana Juice",
+      "534": "Carrot Juice",
+      "533": "Grape Juice",
+      "512": "Apples",
+      "513": "Bananas",
+      "515": "Carrots",
+      "514": "Grapes",
+      "713": "Empty Bottle"
+    }
+  }
+}

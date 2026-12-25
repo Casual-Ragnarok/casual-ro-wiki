@@ -1,0 +1,213 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/6/68/Easter_Secret_Corps.jpg",
+      "alt": "",
+      "section": "Ancient Heroes",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Easter_Secret_Corps.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_prison.png",
+      "alt": "gl_prison.png",
+      "section": "Ancient Heroes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_prison.png",
+      "alt": "gl_prison.png",
+      "section": "Ancient Heroes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/51/Easter_GH_Trace.jpg",
+      "alt": "",
+      "section": "Ancient Heroes",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Easter_GH_Trace.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mjo_dun03.png",
+      "alt": "mjo_dun03.png",
+      "section": "Ancient Heroes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/42/Easter_Mines_Trace.jpg",
+      "alt": "",
+      "section": "Ancient Heroes",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Easter_Mines_Trace.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/iz_dun02.png",
+      "alt": "iz_dun02.png",
+      "section": "Ancient Heroes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c9/Easter_Bylan_Trace.jpg",
+      "alt": "",
+      "section": "Ancient Heroes",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Easter_Bylan_Trace.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/pay_dun00.png",
+      "alt": "pay_dun00.png",
+      "section": "Ancient Heroes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a0/Easter_Payon_Trace.jpg",
+      "alt": "",
+      "section": "Ancient Heroes",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Easter_Payon_Trace.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12019.png",
+      "alt": "12019.png",
+      "section": "Holy Egg Preparation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/509.png",
+      "alt": "509.png",
+      "section": "Holy Egg Preparation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/508.png",
+      "alt": "508.png",
+      "section": "Holy Egg Preparation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/511.png",
+      "alt": "511.png",
+      "section": "Holy Egg Preparation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/523.png",
+      "alt": "523.png",
+      "section": "Holy Egg Preparation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7605.png",
+      "alt": "7605.png",
+      "section": "Holy Egg Preparation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Holy Egg Preparation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/5d/Sister_Nerlen.jpg",
+      "alt": "",
+      "section": "Holy Egg Preparation",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Sister_Nerlen.jpg",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "12019": "Holy Egg"
+      },
+      "condition": "43 Holy Egg"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "644": "Gift Box"
+      },
+      "condition": "2 Gift Box"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Easter_Event_Quest_(2008/03/18)_~_(2008/03/25)",
+  "revision": 49968,
+  "fetched": "2026-12-25T09:19:20+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "None/Unknown"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "43 Holy Egg"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "2 Gift Box"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "gl_prison",
+      157,
+      176
+    ]
+  ],
+  "entities": {
+    "item": {
+      "12019": "Holy Egg",
+      "644": "Gift Box",
+      "509": "White Herb",
+      "508": "Yellow Herb",
+      "511": "Green Herb",
+      "523": "Holy Water",
+      "7605": "Chicken Egg"
+    }
+  }
+}

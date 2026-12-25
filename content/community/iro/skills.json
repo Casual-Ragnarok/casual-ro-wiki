@@ -1,0 +1,46 @@
+[
+  {
+    "id": "iro.water",
+    "title": "圣水",
+    "category": "技能制作",
+    "aliases": [
+      "Holy Water",
+      "Aqua Benedicta",
+      "天使之泪"
+    ],
+    "requires": "服事系 · Aqua Benedicta",
+    "inputs": {
+      "空瓶": 1
+    },
+    "steps": [
+      "站在浅水中施放技能，每次将一个空瓶装成一瓶圣水。"
+    ],
+    "url": "https://irowiki.org/wiki/Aqua_Benedicta",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "iro.poison",
+    "title": "毒药瓶",
+    "category": "技能制作",
+    "aliases": [
+      "致命毒药",
+      "Poison Bottle",
+      "Create Deadly Poison"
+    ],
+    "requires": "十字刺客 · Create Deadly Poison",
+    "inputs": {
+      "空瓶": 1,
+      "狂暴药水 #657": 1,
+      "Karvodainirol #972": 1,
+      "毒蘑菇孢子 #7033": 1,
+      "蜂针 #939": 1,
+      "仙人掌刺 #952": 1,
+      "毒牙 #937": 1
+    },
+    "steps": [
+      "每次尝试制作一瓶。国际服资料注明失败时会受到最大 HP 的 20% 伤害。"
+    ],
+    "url": "https://irowiki.org/wiki/Create_Deadly_Poison",
+    "checked": "2026-12-25"
+  }
+]

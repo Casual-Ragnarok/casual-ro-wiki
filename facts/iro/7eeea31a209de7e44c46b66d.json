@@ -1,0 +1,172 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/VIP.png",
+      "alt": "VIP.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/VIP.png",
+      "alt": "VIP.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6499.png",
+      "alt": "6499.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malaya.png",
+      "alt": "malaya.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/ce/Malaya-OldLegendTeller.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Malaya-OldLegendTeller.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malaya.png",
+      "alt": "malaya.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ef/Malaya-OldMansGranddaughter.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Malaya-OldMansGranddaughter.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ma_fild02.png",
+      "alt": "ma_fild02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/96/Malaya-mf02_MalayaImmigrant.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Malaya-mf02_MalayaImmigrant.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ma_fild01.png",
+      "alt": "ma_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/13/Malaya-mf01_MalayaImmigrant.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Malaya-mf01_MalayaImmigrant.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6499": "Ancient Grudge"
+      },
+      "condition": "3 Ancient Grudge"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Rumor%2C_Time_and_Legend",
+  "revision": 49860,
+  "fetched": "2026-12-25T09:30:23+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "120"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Cautious Village"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "500,000 (VIP 750/0)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "200,000 (VIP 300/0)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "3 Ancient Grudge"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "VIP",
+      750,
+      0
+    ],
+    [
+      "VIP",
+      300,
+      0
+    ],
+    [
+      "malaya",
+      285,
+      332
+    ],
+    [
+      "malaya",
+      304,
+      100
+    ],
+    [
+      "ma_fild02",
+      40,
+      240
+    ],
+    [
+      "ma_fild01",
+      165,
+      237
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6499": "Ancient Grudge"
+    }
+  }
+}

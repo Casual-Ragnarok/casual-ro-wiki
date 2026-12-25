@@ -1,0 +1,196 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/610.png",
+      "alt": "610.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/748.png",
+      "alt": "748.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/610.png",
+      "alt": "610.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/610.png",
+      "alt": "610.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/608.png",
+      "alt": "608.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/607.png",
+      "alt": "607.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_in.png",
+      "alt": "prt_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d2/Eriuous.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Eriuous.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/umbala.png",
+      "alt": "umbala.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/0e/Billik.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Billik.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/niflheim.png",
+      "alt": "niflheim.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9e/Feylin.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Feylin.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "610": "Yggdrasil Leaf"
+      },
+      "condition": "10 Yggdrasil Leaf"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "748": "Witherless Rose"
+      },
+      "condition": "1 Witherless Rose"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "610": "Yggdrasil Leaf",
+        "608": "Yggdrasil Seed*",
+        "607": "Yggdrasil Berry"
+      },
+      "condition": "10 Yggdrasil Leaf -OR- 10 Yggdrasil Leaf 3 Yggdrasil Seed* 2 Yggdrasil Berry"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Message_Delivery_Quest",
+  "revision": 61678,
+  "fetched": "2026-12-25T09:20:06+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "80"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Yggdrasil Leaf"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "1 Witherless Rose"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "10 Yggdrasil Leaf -OR- 10 Yggdrasil Leaf 3 Yggdrasil Seed* 2 Yggdrasil Berry"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prt_in",
+      162,
+      22
+    ],
+    [
+      "prontera",
+      205,
+      157
+    ],
+    [
+      "umbala",
+      216,
+      182
+    ],
+    [
+      "niflheim",
+      157,
+      215
+    ]
+  ],
+  "entities": {
+    "item": {
+      "610": "Yggdrasil Leaf",
+      "748": "Witherless Rose",
+      "608": "Yggdrasil Seed*",
+      "607": "Yggdrasil Berry"
+    }
+  }
+}

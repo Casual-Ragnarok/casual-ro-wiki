@@ -1,0 +1,47 @@
+{
+  "name": "Yggdrasil Leaf",
+  "shops": [
+    "alde_tool",
+    "bra_tool",
+    "dic_tool",
+    "lhz_tool1",
+    "xmas_tool",
+    "ra_tool",
+    "um_tool",
+    "ve_tool",
+    "verus_4_tool"
+  ],
+  "monsters": [
+    "1388",
+    "1208",
+    "1096",
+    "2131",
+    "1211",
+    "1117",
+    "1391",
+    "1101",
+    "1303"
+  ],
+  "quests": [
+    [
+      "Requirement",
+      "Ayothaya Dungeon Entrance Quest",
+      "× 1",
+      "https://irowiki.org/wiki/Ayothaya_Dungeon_Entrance_Quest"
+    ],
+    [
+      "Requirement",
+      "Sign Quest",
+      "× 2",
+      "https://irowiki.org/wiki/Sign_Quest"
+    ],
+    [
+      "Reward",
+      "Message Delivery Quest",
+      "× 10",
+      "https://irowiki.org/wiki/Message_Delivery_Quest"
+    ]
+  ],
+  "url": "https://db.irowiki.org/db/item-info/610/",
+  "fetched": "2026-12-25T09:20:43+00:00"
+}

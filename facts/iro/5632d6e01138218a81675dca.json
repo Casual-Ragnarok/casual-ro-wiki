@@ -1,0 +1,115 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/1064.png",
+      "alt": "1064.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc.png",
+      "alt": "morocc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_castle.png",
+      "alt": "prt_castle.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/aldebaran.png",
+      "alt": "aldebaran.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1064": "Reins"
+      },
+      "condition": "2 Reins (Varies)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Successor_to_the_Throne_Quest",
+  "revision": 76101,
+  "fetched": "2026-12-25T09:20:44+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "80"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "2 Reins (Varies)"
+      ],
+      [
+        "Requirements",
+        "Quest Corequisite(s)",
+        "Continental Guard Quest (To Step 2)"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Varies (See Below)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Gift Box"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "morocc",
+      176,
+      103
+    ],
+    [
+      "prontera",
+      154,
+      353
+    ],
+    [
+      "prt_castle",
+      117,
+      163
+    ],
+    [
+      "aldebaran",
+      132,
+      184
+    ]
+  ],
+  "entities": {
+    "item": {
+      "1064": "Reins",
+      "644": "Gift Box"
+    }
+  }
+}

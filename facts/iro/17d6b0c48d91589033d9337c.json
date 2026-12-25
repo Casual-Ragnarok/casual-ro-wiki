@@ -1,0 +1,105 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "517": "Meat",
+        "549": "Yam",
+        "544": "Raw Fish",
+        "516": "Potatoes",
+        "519": "Milk",
+        "535": "Pumpkins",
+        "515": "Carrots",
+        "970": "Alcohol",
+        "1002": "Iron Ore",
+        "1019": "Trunk",
+        "613": "Iron Hammer",
+        "5037": "Nut Shell Hat",
+        "514": "Grapes",
+        "512": "Apples"
+      },
+      "condition": "10 Meat , 2 Yam , 5 Raw Fish , 20 Potatoes , 5 Milk , 5 Pumpkins , 10 Carrots , 1 Alcohol , 3+ Iron Ore , 15+ Trunk , 2+ Iron Hammer , 1 Nut Shell Hat , 5 Grapes , 3 Apples"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "607": "Yggdrasil Berry",
+        "12016": "Speed Potion"
+      },
+      "condition": "3 Yggdrasil Berry and 5 Speed Potion"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Thanksgiving_Event_(2009/11/24)_~_(2009/12/08)",
+  "revision": 49914,
+  "fetched": "2026-12-25T09:31:44+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "Unknown"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Meat , 2 Yam , 5 Raw Fish , 20 Potatoes , 5 Milk , 5 Pumpkins , 10 Carrots , 1 Alcohol , 3+ Iron Ore , 15+ Trunk , 2+ Iron Hammer , 1 Nut Shell Hat , 5 Grapes , 3 Apples"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "627,696"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "631,380"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "3 Yggdrasil Berry and 5 Speed Potion"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "payon",
+      190,
+      314
+    ]
+  ],
+  "entities": {
+    "item": {
+      "517": "Meat",
+      "549": "Yam",
+      "544": "Raw Fish",
+      "516": "Potatoes",
+      "519": "Milk",
+      "535": "Pumpkins",
+      "515": "Carrots",
+      "970": "Alcohol",
+      "1002": "Iron Ore",
+      "1019": "Trunk",
+      "613": "Iron Hammer",
+      "5037": "Nut Shell Hat",
+      "514": "Grapes",
+      "512": "Apples",
+      "607": "Yggdrasil Berry",
+      "12016": "Speed Potion"
+    }
+  }
+}

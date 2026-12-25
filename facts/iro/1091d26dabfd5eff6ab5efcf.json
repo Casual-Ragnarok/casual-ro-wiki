@@ -1,0 +1,123 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "Cooking Class",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "Valentine Delivery Quest (Daily)",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "559": "Hand-made Chocolate(Black)",
+        "560": "Handmade White Chocolate",
+        "573": "Chocolate Drink",
+        "597": "Lovely Choco-tart",
+        "596": "Cute Strawberry-Choco",
+        "994": "Flame Heart",
+        "1751": "Silver Arrow"
+      },
+      "condition": "15 Hand-made Chocolate(Black) , 15 Handmade White Chocolate , 15 Chocolate Drink , 15 Lovely Choco-tart , 15 Cute Strawberry-Choco ,1 Flame Heart , 1 Silver Arrow"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2015_Valentine's_Day_Event",
+  "revision": 48744,
+  "fetched": "2026-12-25T09:24:12+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "15 Hand-made Chocolate(Black) , 15 Handmade White Chocolate , 15 Chocolate Drink , 15 Lovely Choco-tart , 15 Cute Strawberry-Choco ,1 Flame Heart , 1 Silver Arrow"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "20"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Varies"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "Unknown"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "None (yet)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "None (yet)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Chocolate, 1 White Chocolate, 5 Cacao Beans"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "70"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "None (yet)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "None (yet)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Gift Basket"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "559": "Hand-made Chocolate(Black)",
+      "560": "Handmade White Chocolate",
+      "573": "Chocolate Drink",
+      "597": "Lovely Choco-tart",
+      "596": "Cute Strawberry-Choco",
+      "994": "Flame Heart",
+      "1751": "Silver Arrow",
+      "7182": "Cacao"
+    }
+  }
+}

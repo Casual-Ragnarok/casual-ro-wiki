@@ -1,0 +1,166 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/6691.png",
+      "alt": "6691.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6692.png",
+      "alt": "6692.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6693.png",
+      "alt": "6693.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6694.png",
+      "alt": "6694.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6695.png",
+      "alt": "6695.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6696.png",
+      "alt": "6696.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moro_vol.png",
+      "alt": "moro_vol.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/fa/Mv_BaseInvestigator.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mv_BaseInvestigator.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/07/Mv_Scout.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mv_Scout.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/75/Mv_DoomPrayerLeader.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mv_DoomPrayerLeader.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/8d/Mv_DoomPrayerSecondin.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mv_DoomPrayerSecondin.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6691": "Buning Feather",
+        "6692": "Patrol Log",
+        "6693": "Stone Of Blessing",
+        "6694": "Monster Blood",
+        "6695": "Tooth Of Flame Golem",
+        "6696": "Neck Of Flame Frilldora"
+      },
+      "condition": "15 Buning Feather 20 Patrol Log 40 Stone Of Blessing 30 Monster Blood 30 Tooth Of Flame Golem 30 Neck Of Flame Frilldora"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Flaming_Basin_and_Doom_Prayers",
+  "revision": 50004,
+  "fetched": "2026-12-25T09:26:59+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "140"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "15 Buning Feather 20 Patrol Log 40 Stone Of Blessing 30 Monster Blood 30 Tooth Of Flame Golem 30 Neck Of Flame Frilldora"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "40 Fire Sandman 20 Fire Frilldora"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Dimensional Travel"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "3,000,000 (non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "?? (non-VIP)"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "moro_vol",
+      131,
+      103
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6691": "Buning Feather",
+      "6692": "Patrol Log",
+      "6693": "Stone Of Blessing",
+      "6694": "Monster Blood",
+      "6695": "Tooth Of Flame Golem",
+      "6696": "Neck Of Flame Frilldora"
+    },
+    "monster": {
+      "3021": "Fire Sandman",
+      "3022": "Fire Frilldora"
+    }
+  }
+}

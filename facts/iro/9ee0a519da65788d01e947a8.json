@@ -1,0 +1,184 @@
+{
+  "step_index": [
+    {
+      "section": "Energy Coat Quest",
+      "order": 1,
+      "coordinates": [
+        [
+          "geffen_in",
+          "151",
+          "119"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Geffen"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/geffen_in.png"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/746.png",
+      "alt": "746.png",
+      "section": "Energy Coat Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/730.png",
+      "alt": "730.png",
+      "section": "Energy Coat Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/935.png",
+      "alt": "935.png",
+      "section": "Energy Coat Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/943.png",
+      "alt": "943.png",
+      "section": "Energy Coat Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen_in.png",
+      "alt": "geffen_in.png",
+      "section": "Energy Coat Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lighthalzen.png",
+      "alt": "lighthalzen.png",
+      "section": "Energy Coat Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Energy Coat Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/Lutie.png",
+      "alt": "Lutie.png",
+      "section": "Energy Coat Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lighthalzen.png",
+      "alt": "lighthalzen.png",
+      "section": "Energy Coat Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "Energy Coat Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "746": "Glass Bead",
+        "730": "1carat Diamond",
+        "935": "Shell",
+        "943": "Solid Shell"
+      },
+      "condition": "3 Glass Bead 1 1carat Diamond 5 Shell 1 Solid Shell"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Mage_Skill_Quest",
+  "revision": 83438,
+  "fetched": "2026-12-25T12:27:58+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "35"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Mage"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "3 Glass Bead 1 1carat Diamond 5 Shell 1 Solid Shell"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Energy Coat"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "geffen_in",
+      151,
+      119
+    ],
+    [
+      "lighthalzen",
+      204,
+      159
+    ],
+    [
+      "prontera",
+      105,
+      87
+    ],
+    [
+      "Lutie",
+      174,
+      131
+    ],
+    [
+      "lighthalzen",
+      96,
+      110
+    ],
+    [
+      "moc_ruins",
+      52,
+      85
+    ]
+  ],
+  "entities": {
+    "item": {
+      "746": "Glass Bead",
+      "730": "1carat Diamond",
+      "935": "Shell",
+      "943": "Solid Shell"
+    }
+  }
+}

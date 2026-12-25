@@ -1,0 +1,125 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Lifting the curse",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen.png",
+      "alt": "geffen.png",
+      "section": "Lifting the curse",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "Lifting the curse",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/rachel.png",
+      "alt": "rachel.png",
+      "section": "Lifting the curse",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/xmas.png",
+      "alt": "xmas.png",
+      "section": "Lifting the curse",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Easter_Event_(2010/04/01)_~_(2010/04/20)",
+  "revision": 73724,
+  "fetched": "2026-12-25T09:26:31+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "50 Deviruchi , Wraith Dead , Dullahan , or Nightmare Terror"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Easter Egg Shell"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to transform eggs"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      202,
+      297
+    ],
+    [
+      "geffen",
+      207,
+      114
+    ],
+    [
+      "yuno",
+      164,
+      46
+    ],
+    [
+      "rachel",
+      36,
+      132
+    ],
+    [
+      "xmas",
+      144,
+      51
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "1109": "Deviruchi",
+      "1291": "Wraith Dead",
+      "1504": "Dullahan",
+      "1379": "Nightmare Terror"
+    },
+    "item": {
+      "574": "Egg",
+      "1001": "Star Dust",
+      "909": "Jellopies",
+      "607": "Yggdrasil Berry",
+      "608": "Yggdrasil Seed",
+      "12093": "Special Toast"
+    }
+  }
+}

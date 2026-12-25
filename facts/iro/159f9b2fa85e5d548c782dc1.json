@@ -1,0 +1,141 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/b/b4/Clockimportant.png/30px-Clockimportant.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Clockimportant.png",
+      "variants": "/w/images/thumb/b/b4/Clockimportant.png/60px-Clockimportant.png 2x",
+      "original": "https://irowiki.org/w/images/b/b4/Clockimportant.png"
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6828.png",
+      "alt": "6828.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6827.png",
+      "alt": "6827.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/verus01.png",
+      "alt": "verus01.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/verus01.png",
+      "alt": "verus01.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/verus01.png",
+      "alt": "verus01.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/un_bunker.png",
+      "alt": "un_bunker.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/un_bunker.png",
+      "alt": "un_bunker.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6828": "Gravity Safety Device",
+        "6827": "Intact Machine Component"
+      },
+      "condition": "Gravity Safety Device Intact Machine Component"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Vestige",
+  "revision": 86986,
+  "fetched": "2026-12-25T09:32:20+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "140"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "To Phantasmagorika! Main Quest (Step 17) Looking for the Traces"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Gravity Safety Device Intact Machine Component"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Access to The Last Room"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "verus01",
+      221,
+      65
+    ],
+    [
+      "verus01",
+      151,
+      173
+    ],
+    [
+      "verus01",
+      123,
+      181
+    ],
+    [
+      "un_bunker",
+      100,
+      96
+    ],
+    [
+      "un_bunker",
+      363,
+      171
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6828": "Gravity Safety Device",
+      "6827": "Intact Machine Component"
+    }
+  }
+}

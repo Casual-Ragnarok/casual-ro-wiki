@@ -1,0 +1,59 @@
+{
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1062": "Jack o' Pumpkins"
+      },
+      "condition": "20 Jack o' Pumpkins"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "5668": "Weird Pumpkin Hat"
+      },
+      "condition": "Weird Pumpkin Hat"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Trick_or_Treat_Halloween_Celebration_(2009/10/20)_~_(2009/11/03)",
+  "revision": 46539,
+  "fetched": "2026-12-25T09:31:59+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "45"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "20 Jack o' Pumpkins"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Weird Pumpkin Hat"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1062": "Jack o' Pumpkins",
+      "5668": "Weird Pumpkin Hat",
+      "529": "Candy",
+      "530": "Candy Cane",
+      "538": "Well-Baked Cookie",
+      "1059": "Fabric",
+      "6299": "Worn Fabric",
+      "6298": "Crushed Pumpkins",
+      "12192": "Pumpkin Pie"
+    }
+  }
+}

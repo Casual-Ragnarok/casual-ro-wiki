@@ -1,0 +1,165 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/11515.png",
+      "alt": "11515.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bra_dun01.png",
+      "alt": "bra_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/brasilis.png",
+      "alt": "brasilis.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/83/Fruit-gardener.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fruit-gardener.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/brasilis.png",
+      "alt": "brasilis.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/83/Kids-brasilis.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Kids-brasilis.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/brasilis.png",
+      "alt": "brasilis.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bra_in01.png",
+      "alt": "bra_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/70/Curator-brasilis.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Curator-brasilis.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e1/Ghost-brasilis.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Ghost-brasilis.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/22/Open-manhole.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Open-manhole.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bra_dun01.png",
+      "alt": "bra_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "11515": "Coconut"
+      },
+      "condition": "1 Coconut"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Brasilis_Dungeon_Entrance_Quest",
+  "revision": 58092,
+  "fetched": "2026-12-25T09:18:54+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Coconut"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "135,000"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Access to Brasilis Dungeon"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "brasilis",
+      221,
+      128
+    ],
+    [
+      "brasilis",
+      181,
+      250
+    ],
+    [
+      "brasilis",
+      148,
+      160
+    ],
+    [
+      "bra_in01",
+      9,
+      181
+    ]
+  ],
+  "entities": {
+    "item": {
+      "11515": "Coconut"
+    }
+  }
+}

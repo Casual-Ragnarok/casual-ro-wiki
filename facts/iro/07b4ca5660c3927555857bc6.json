@@ -1,0 +1,244 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6081.png",
+      "alt": "6081.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/spl_in01.png",
+      "alt": "spl_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/splendide.png",
+      "alt": "splendide.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/splendide.png",
+      "alt": "splendide.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/splendide.png",
+      "alt": "splendide.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/splendide.png",
+      "alt": "splendide.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/splendide.png",
+      "alt": "splendide.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/splendide.png",
+      "alt": "splendide.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/splendide.png",
+      "alt": "splendide.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/splendide.png",
+      "alt": "splendide.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/splendide.png",
+      "alt": "splendide.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/splendide.png",
+      "alt": "splendide.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/splendide.png",
+      "alt": "splendide.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/splendide.png",
+      "alt": "splendide.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/splendide.png",
+      "alt": "splendide.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6081": "Splendide Coins"
+      },
+      "condition": "3 Splendide Coins"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Alfheim_Perfume",
+  "revision": 69049,
+  "fetched": "2026-12-25T09:24:57+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Ring of the Wise King"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "70,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "3 Splendide Coins"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "spl_in01",
+      30,
+      324
+    ],
+    [
+      "splendide",
+      284,
+      228
+    ],
+    [
+      "splendide",
+      262,
+      262
+    ],
+    [
+      "splendide",
+      262,
+      187
+    ],
+    [
+      "splendide",
+      164,
+      82
+    ],
+    [
+      "splendide",
+      171,
+      116
+    ],
+    [
+      "splendide",
+      160,
+      265
+    ],
+    [
+      "splendide",
+      134,
+      280
+    ],
+    [
+      "splendide",
+      205,
+      139
+    ],
+    [
+      "splendide",
+      196,
+      153
+    ],
+    [
+      "splendide",
+      181,
+      135
+    ],
+    [
+      "splendide",
+      139,
+      178
+    ],
+    [
+      "splendide",
+      164,
+      188
+    ],
+    [
+      "splendide",
+      177,
+      257
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6081": "Splendide Coins",
+      "6079": "Flower of Alfheim",
+      "6082": "Spirit of Alfheim"
+    }
+  }
+}

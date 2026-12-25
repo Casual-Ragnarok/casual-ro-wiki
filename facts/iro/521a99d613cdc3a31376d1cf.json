@@ -1,0 +1,126 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Chocolate Thieves",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/aldebaran.png",
+      "alt": "aldebaran.png",
+      "section": "Chocolate Thieves",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/aldebaran.png",
+      "alt": "aldebaran.png",
+      "section": "Chocolate Thieves",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/pay_fild01.png",
+      "alt": "pay_fild01.png",
+      "section": "Chocolate Thieves",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/izlude.png",
+      "alt": "izlude.png",
+      "section": "Chocolate Thieves",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "Chocolate Thieves",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "Holy Egg Making",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "574": "Egg",
+        "511": "Green Herb",
+        "508": "Yellow Herb",
+        "509": "White Herb",
+        "523": "Holy Water"
+      },
+      "condition": "1 Egg , 1 Green Herb , 1 Yellow Herb , 1 White Herb , 1 Holy Water"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2011_Easter_Event",
+  "revision": 31336,
+  "fetched": "2026-12-25T09:23:42+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "(10 Holy Water or 10 Milk), 1 Carrot, 1 Apple, 1 1carat Diamond, several (Milk, Holy Water, Witch Starsand, Apple Juice, or Payon Solution)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "2 White Chocolate, 3 Hand-made Chocolate, 2 Handmade White Chocolate, 2 Chocolate"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Egg , 1 Green Herb , 1 Yellow Herb , 1 White Herb , 1 Holy Water"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Holy Egg"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7182": "Cacao",
+      "523": "Holy Water",
+      "519": "Milk",
+      "531": "Apple Juice",
+      "1061": "Witch Starsand",
+      "1089": "Payon Solution",
+      "512": "apple",
+      "515": "carrot",
+      "730": "1carat diamond",
+      "561": "White Chocolate",
+      "559": "Hand-made Chocolate",
+      "560": "Handmade White Chocolate",
+      "558": "Chocolate",
+      "574": "Egg",
+      "511": "Green Herb",
+      "508": "Yellow Herb",
+      "509": "White Herb"
+    }
+  }
+}

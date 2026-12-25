@@ -1,0 +1,139 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "Order of the Knights Head",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "Order of the Knights Boss",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "Order of the Knights Boss",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6383": "Lope's Clue"
+      },
+      "condition": "30 Lope's Clue"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6380": "Mora Coins"
+      },
+      "condition": "2 Mora Coins"
+    },
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "12561": "Mysterious Seeds"
+      },
+      "condition": "200 Mysterious Seeds"
+    },
+    {
+      "table": 2,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6380": "Mora Coin"
+      },
+      "condition": "1 Mora Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Knights_of_the_Neighborhood",
+  "revision": 49865,
+  "fetched": "2026-12-25T09:28:29+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "100"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Lope's Clue"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Helping Lope and Euridi"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "1,000,000 or 1,500,000 (VIP)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "1,000,000 or 1,500,000 (VIP)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "2 Mora Coins"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "99"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "200 Mysterious Seeds"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Mora Coin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "mora",
+      114,
+      163
+    ],
+    [
+      "mora",
+      116,
+      165
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6383": "Lope's Clue",
+      "6380": "Mora Coins",
+      "12561": "Mysterious Seeds"
+    }
+  }
+}

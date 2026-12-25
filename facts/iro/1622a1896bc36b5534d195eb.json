@@ -1,0 +1,122 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/f/ff/Important.png/40px-Important.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Important.png",
+      "variants": "/w/images/thumb/f/ff/Important.png/80px-Important.png 2x",
+      "original": "https://irowiki.org/w/images/f/ff/Important.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6495.png",
+      "alt": "6495.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gef_tower.png",
+      "alt": "gef_tower.png",
+      "section": "Overview",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/6/6c/VIP_Summoner_Map.png/150px-VIP_Summoner_Map.png",
+      "alt": "",
+      "section": "Instance",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:VIP_Summoner_Map.png",
+      "variants": "/w/images/thumb/6/6c/VIP_Summoner_Map.png/300px-VIP_Summoner_Map.png 2x",
+      "original": "https://irowiki.org/w/images/6/6c/VIP_Summoner_Map.png"
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6495.png",
+      "alt": "6495.png",
+      "section": "Current MVP List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6495": "Eden Merit Badge"
+      },
+      "condition": "4-12 Eden Merit Badge"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/VIP_Summoner",
+  "revision": 70458,
+  "fetched": "2026-12-25T09:22:59+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "70"
+      ],
+      [
+        "Requirements",
+        "Party",
+        "1"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "4-12 Eden Merit Badge"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "gef_tower",
+      41,
+      16
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6495": "Eden Merit Badge",
+      "6320": "Magical Stone"
+    },
+    "monster": {
+      "1157": "Pharaoh",
+      "1159": "Phreeoni",
+      "1112": "Drake",
+      "1251": "Stormy Knight",
+      "1511": "Amon Ra",
+      "1191": "Mimic",
+      "1032": "Verit",
+      "1154": "Pasana",
+      "1037": "Side Winder",
+      "1685": "Vesper",
+      "1623": "RSX-0806",
+      "1785": "Atroce",
+      "1272": "Dark Lord",
+      "1198": "Dark Priest",
+      "1192": "Wraith",
+      "1046": "Doppelganger",
+      "1252": "Hatii",
+      "1734": "Kiel D-01",
+      "1736": "Aliot",
+      "1735": "Alicel"
+    }
+  }
+}

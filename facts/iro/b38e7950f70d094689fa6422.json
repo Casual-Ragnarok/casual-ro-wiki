@@ -1,0 +1,208 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Note",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/niflheim.png",
+      "alt": "niflheim.png",
+      "section": "Reset",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_castle.png",
+      "alt": "prt_castle.png",
+      "section": "Making the God Items (Guild Leaders Only)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "God Item Trading",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1041": "Lantern x 1",
+        "611": "Magnifier x 1",
+        "7111": "Slick Paper x 2",
+        "7151": "Oil Paper x 1",
+        "1024": "Squid Ink x 3",
+        "916": "Feather of Bird x 3",
+        "717": "Blue Gemstone x 20",
+        "970": "Alcohol",
+        "984": "Oridecon x 1",
+        "501": "Red Potions x 5 to 10",
+        "756": "Rough Oridecon x 40",
+        "757": "Rough Elunium x 40"
+      },
+      "condition": "15 Types of Fish/Water Items (9 of each Type), Lantern x 1 OR Magnifier x 1 , Slick Paper x 2 , Oil Paper x 1 , Squid Ink x 3 , Feather of Bird x 3 , Blue Gemstone x 20 , 2 Alcohol , Weapon upgraded to the server's safe limit (or higher) Level 4 Equipable Weapon , Oridecon x 1 , Red Potions x 5 to 10 , Rough Oridecon x 40 , Rough Elunium x 40"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "511": "Green Herb x 1",
+        "1005": "Hammer of Blacksmith x 1"
+      },
+      "condition": "1 Type of Doll , Green Herb x 1 , Hammer of Blacksmith x 1"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "715": "10 Yellow Gemstones",
+        "717": "5 Blue Gemstones",
+        "603": "40 KVM Badges",
+        "616": "40 KVM Badges"
+      },
+      "condition": "80 KVM Badges, 10 Yellow Gemstones or 5 Blue Gemstones , 1 Random Equipment , Old Blue Box , 40 KVM Badges , Old Card Album , 40 KVM Badges , Level 4 Weapon , 40 KVM Badges"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/God_Items_Quest",
+  "revision": 66034,
+  "fetched": "2026-12-25T09:19:40+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "70 - 60 - 70 - 70"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "15 Types of Fish/Water Items (9 of each Type), Lantern x 1 OR Magnifier x 1 , Slick Paper x 2 , Oil Paper x 1 , Squid Ink x 3 , Feather of Bird x 3 , Blue Gemstone x 20 , 2 Alcohol , Weapon upgraded to the server's safe limit (or higher) Level 4 Equipable Weapon , Oridecon x 1 , Red Potions x 5 to 10 , Rough Oridecon x 40 , Rough Elunium x 40"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "1 Type of Doll , Green Herb x 1 , Hammer of Blacksmith x 1"
+      ],
+      [
+        "Requirements",
+        "Quest Corequisite(s)",
+        "Stop Metto's Research"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "3,600,000 -OR- 5,400,000 if VIP , 900,000 -OR- 1,350,000 if VIP"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "2,700,000 -OR- 4,050,000 if VIP , 600,000 -OR- 900,000 if VIP"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "80 KVM Badges, 10 Yellow Gemstones or 5 Blue Gemstones , 1 Random Equipment , Old Blue Box , 40 KVM Badges , Old Card Album , 40 KVM Badges , Level 4 Weapon , 40 KVM Badges"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      113,
+      293
+    ],
+    [
+      "niflheim",
+      167,
+      161
+    ],
+    [
+      "prt_castle",
+      180,
+      269
+    ],
+    [
+      "prontera",
+      160,
+      326
+    ]
+  ],
+  "entities": {
+    "item": {
+      "1041": "Lantern x 1",
+      "611": "Magnifier x 1",
+      "7111": "Slick Paper x 2",
+      "7151": "Oil Paper x 1",
+      "1024": "Squid Ink x 3",
+      "916": "Feather of Bird x 3",
+      "717": "Blue Gemstone x 20",
+      "970": "Alcohol",
+      "984": "Oridecon x 1",
+      "501": "Red Potions x 5 to 10",
+      "756": "Rough Oridecon x 40",
+      "757": "Rough Elunium x 40",
+      "511": "Green Herb x 1",
+      "1005": "Hammer of Blacksmith x 1",
+      "715": "10 Yellow Gemstones",
+      "603": "Old Blue Box",
+      "616": "Old Card Album",
+      "2410": "Sleipnir",
+      "2629": "Megingjard",
+      "7058": "Gleipnir",
+      "2630": "Brisingamen",
+      "1530": "Mjolnir",
+      "7079": "Feather of Angel Wing",
+      "7080": "Cat Tread",
+      "7073": "Freya's Jewel",
+      "7074": "Thor's Gauntlets",
+      "7086": "Emblem of the Sun God",
+      "969": "Gold",
+      "7081": "Woman's Moustache",
+      "7077": "Silver Ornament",
+      "7075": "Iron Maiden",
+      "7076": "Wheel of the Unknown",
+      "726": "Sapphire",
+      "7082": "Root of Stone",
+      "7092": "Drifting Air",
+      "7078": "Wrath of Valkyrie",
+      "7087": "Breath of Spirit",
+      "7084": "Sputum of Bird",
+      "7090": "Ripple",
+      "7091": "Billow",
+      "7083": "Spirit of Fish",
+      "2627": "Belt",
+      "7085": "Sinew of Bear",
+      "7088": "Snow Crystal",
+      "7089": "Omen of Tempest",
+      "985": "Elunium",
+      "2406": "Boots",
+      "724": "Cursed Ruby",
+      "727": "Opal",
+      "1522": "Stunner",
+      "722": "Pearl",
+      "2603": "Necklace"
+    }
+  }
+}

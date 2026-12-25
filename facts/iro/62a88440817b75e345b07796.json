@@ -1,0 +1,95 @@
+{
+  "step_index": [
+    {
+      "section": "Phantasmic Arrow Quest",
+      "order": 1,
+      "coordinates": [
+        [
+          "pay_arche",
+          "109",
+          "169"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Archer_Village",
+        "https://irowiki.org/wiki/NPC"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/pay_arche.png"
+      ]
+    },
+    {
+      "section": "Phantasmic Arrow Quest",
+      "order": 2,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Phantasmic_Arrow"
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/pay_arche.png",
+      "alt": "pay_arche.png",
+      "section": "Phantasmic Arrow Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "724": "Cursed Rubies",
+        "7115": "Harpy Feathers",
+        "537": "Pet Food"
+      },
+      "condition": "5 Cursed Rubies 5 Harpy Feathers 30 Pet Food"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Hunter_Skill_Quest",
+  "revision": 66098,
+  "fetched": "2026-12-25T12:27:55+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Hunter"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "5 Cursed Rubies 5 Harpy Feathers 30 Pet Food"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Phantasmic Arrow"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "pay_arche",
+      109,
+      169
+    ]
+  ],
+  "entities": {
+    "item": {
+      "724": "Cursed Rubies",
+      "7115": "Harpy Feathers",
+      "537": "Pet Food"
+    }
+  }
+}

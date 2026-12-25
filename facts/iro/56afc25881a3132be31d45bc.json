@@ -1,0 +1,220 @@
+{
+  "step_index": [
+    {
+      "section": "",
+      "order": 1,
+      "coordinates": [
+        [
+          "prontera",
+          "234",
+          "314"
+        ],
+        [
+          "prt_church",
+          "16",
+          "41"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Priest",
+        "https://irowiki.org/wiki/Prontera"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/prontera.png",
+        "https://db.irowiki.org/image/map/normal/prt_church.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 2,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Acolyte_Job_Change_Guide",
+        "https://irowiki.org/wiki/Job_Level",
+        "https://irowiki.org/wiki/Acolyte"
+      ],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 3,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 4,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Priest"
+      ],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 5,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Heal"
+      ],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 6,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/NPC"
+      ],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 7,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 8,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 9,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Priest",
+        "https://irowiki.org/wiki/Job_Level"
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_church.png",
+      "alt": "prt_church.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_fild07.png",
+      "alt": "moc_fild07.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_fild00.png",
+      "alt": "prt_fild00.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_fild03.png",
+      "alt": "prt_fild03.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "1551": "Bible",
+        "1550": "Book"
+      },
+      "condition": "Bible (Job Level 50) -OR- Book (Job Level 40~49)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Priest_Job_Change_Guide",
+  "revision": 71831,
+  "fetched": "2026-12-25T12:55:36+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Acolyte"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Bible (Job Level 50) -OR- Book (Job Level 40~49)"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Jobchange to Priest"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      234,
+      314
+    ],
+    [
+      "prt_church",
+      16,
+      41
+    ],
+    [
+      "moc_fild07",
+      41,
+      355
+    ],
+    [
+      "prt_fild00",
+      208,
+      218
+    ],
+    [
+      "prt_fild03",
+      365,
+      255
+    ]
+  ],
+  "entities": {
+    "item": {
+      "1551": "Bible",
+      "1550": "Book",
+      "2608": "Rosary"
+    },
+    "monster": {
+      "1015": "Zombie",
+      "1109": "Deviruchi",
+      "1046": "Doppleganger",
+      "1272": "Dark Lord",
+      "1039": "Baphomet",
+      "1041": "Mummies"
+    }
+  }
+}

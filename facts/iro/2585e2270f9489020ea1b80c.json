@@ -1,0 +1,208 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/929.png",
+      "alt": "929.png",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1061.png",
+      "alt": "1061.png",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/970.png",
+      "alt": "970.png",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/972.png",
+      "alt": "972.png",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1059.png",
+      "alt": "1059.png",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/905.png",
+      "alt": "905.png",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7033.png",
+      "alt": "7033.png",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12016.png",
+      "alt": "12016.png",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/558.png",
+      "alt": "558.png",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12414.png",
+      "alt": "12414.png",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/608.png",
+      "alt": "608.png",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/603.png",
+      "alt": "603.png",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/616.png",
+      "alt": "616.png",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/617.png",
+      "alt": "617.png",
+      "section": "Repeatable Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 2,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "5475": "Gozarian Mask"
+      },
+      "condition": "Gozarian Mask"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Halloween_Event_(2013)",
+  "revision": 40986,
+  "fetched": "2026-12-25T09:27:30+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "None?"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Organic Pumpkins"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Costume: Whisper Mask, Various items"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "50"
+      ],
+      [
+        "Requirements",
+        "Party",
+        "None (Priests may want to bring a killing class)"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "1 Trap"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Gozarian Mask"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "929": "Immortal Heart",
+      "1061": "Witch Starsand",
+      "713": "Empty Bottle",
+      "970": "Alcohol",
+      "972": "Karvodailnirol",
+      "1059": "Fabric",
+      "905": "Stem",
+      "7033": "Poison Spore",
+      "12016": "Speed Potion",
+      "558": "Chocolate",
+      "12414": "Guarana Candy",
+      "608": "Yggdrasil Seed",
+      "603": "Old Blue Box",
+      "616": "Old Card Album",
+      "617": "Old Purple Box",
+      "5475": "Gozarian Mask"
+    }
+  }
+}

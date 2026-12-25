@@ -1,0 +1,101 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6497.png",
+      "alt": "6497.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6497.png",
+      "alt": "6497.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ma_fild02.png",
+      "alt": "ma_fild02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4a/Malaya-Budidai.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Malaya-Budidai.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6497": "Lesser Agimat"
+      },
+      "condition": "1 Lesser Agimat (Non- VIP ) 2 Lesser Agimat (VIP)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Can't_Look_Into_His_Eyes",
+  "revision": 46217,
+  "fetched": "2026-12-25T09:25:34+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "100"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "10 Bungisngis"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Cautious Village"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "200,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "200,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Lesser Agimat (Non- VIP ) 2 Lesser Agimat (VIP)"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "monster": {
+      "2309": "Bungisngis"
+    },
+    "item": {
+      "6497": "Lesser Agimat"
+    }
+  }
+}

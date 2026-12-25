@@ -1,0 +1,51 @@
+{
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7564": "Rotten Meat",
+        "7119": "Bacillus",
+        "7101": "Peco Feather"
+      },
+      "condition": "15 Rotten Meat 5 Bacillus 30 Peco Feather"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2013_Thanksgiving_Event",
+  "revision": 42427,
+  "fetched": "2026-12-25T09:24:04+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "15 Rotten Meat 5 Bacillus 30 Peco Feather"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "900,000 (1,800,000 VIP)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "600,000 (1,200,000 VIP)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Pizza Hat"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7564": "Rotten Meat",
+      "7119": "Bacillus",
+      "7101": "Peco Feather"
+    }
+  }
+}

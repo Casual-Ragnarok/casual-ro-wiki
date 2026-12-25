@@ -1,0 +1,213 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/567.png",
+      "alt": "567.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/568.png",
+      "alt": "568.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7286.png",
+      "alt": "7286.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/566.png",
+      "alt": "566.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayothaya.png",
+      "alt": "ayothaya.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayothoya.png",
+      "alt": "ayothoya.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/85/Einon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Einon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayo_in01.png",
+      "alt": "ayo_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/61/Cook.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Cook.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayothaya.png",
+      "alt": "ayothaya.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cd/Thongpool.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Thongpool.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayothaya.png",
+      "alt": "ayothaya.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/af/Mr-Jun.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mr-Jun.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ayothaya.png",
+      "alt": "ayothaya.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6b/Merchant-Thongdum.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Merchant-Thongdum.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "567": "Shrimp",
+        "568": "Lemons",
+        "7286": "Chilies"
+      },
+      "condition": "20 Shrimp 10 Lemons 30 Chilies"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "566": "Tom Yum Goong"
+      },
+      "condition": "10 Tom Yum Goong"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Tom_Yung_Goong_Quest",
+  "revision": 71077,
+  "fetched": "2026-12-25T09:20:56+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "50"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "20 Shrimp 10 Lemons 30 Chilies"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "13,000 Zeny (to buy ingredients)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "10 Tom Yum Goong"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "ayothaya",
+      196,
+      265
+    ],
+    [
+      "ayothoya",
+      229,
+      71
+    ],
+    [
+      "ayo_in01",
+      145,
+      163
+    ],
+    [
+      "ayothaya",
+      153,
+      86
+    ],
+    [
+      "ayothaya",
+      121,
+      240
+    ],
+    [
+      "ayothaya",
+      213,
+      102
+    ]
+  ],
+  "entities": {
+    "item": {
+      "567": "Shrimp",
+      "568": "Lemons",
+      "7286": "Chilies",
+      "566": "Tom Yum Goong"
+    }
+  }
+}

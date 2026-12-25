@@ -1,0 +1,129 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>获取途径 · 随缘仙境</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1140px;color:#443144;font:15px/1.75 system-ui,"Microsoft YaHei",sans-serif;background:#fcf8f7;padding:30px 4%}a,b{color:#9d365f}h1,h2,h3,p{margin:8px 0}small{color:#7b6170}input,button,select{font:inherit;background:white;color:inherit;border:1px solid #e5d7de;border-radius:12px;padding:7px 12px;max-width:100%}input{width:72%}button{cursor:pointer;margin:3px;font-size:14px;text-align:left}button:hover,button:focus,.chosen{background:#fce4ed;border-color:#cd7c9f}main{display:grid;grid-template-columns:28% 1fr;gap:22px;margin-top:18px}article{background:white;padding:24px;border:1px solid #eddce2;border-radius:22px;min-width:0;overflow-wrap:anywhere}aside button{display:block;width:98%}aside{max-height:76vh;overflow:auto}header{padding:12px 0}section{border-top:1px solid #eee2e6;padding:10px 0;margin-top:14px}details{padding:7px}summary{cursor:pointer;color:#993d63}img{max-width:100%;height:auto} @media(max-width:720px){main{display:block}aside{max-height:180px;margin-bottom:12px}input{width:100%}}
+</style>
+<a href="index.html">← 官服攻略书</a><h1>道具与获取途径</h1>
+<small>掉落、出售和地图来自国际服社区数据库。制作按各自来源列出。数量、掉率和售价可能与本服不同。</small>
+<header><input id="q" aria-label="查询" type="search" placeholder="名称、编号或地图，例如 929、木乃伊犬、moc_pryd03">
+<select id="type" aria-label="对象"><option value="items">道具</option><option value="monsters">魔物及分布</option><option value="shops">商店</option></select>
+<div id="examples"></div></header>
+<small id="count"></small><main><aside id="matches"></aside><article id="panel"></article></main>
+<script>
+const db=/*DATA*/;
+const $=id=>document.getElementById(id),q=$('q'),type=$('type'),panel=$('panel')
+function add(p,tag,s){const n=document.createElement(tag);n.textContent=s;p.append(n);return n}
+function link(p,s,url){if(!/^https?:\/\//.test(url))return;const a=add(p,'a',s);a.href=url;a.target='_blank';a.rel='noopener noreferrer'}
+function label(k,id){const o=db[k][id];return (o.aliases?.[0]||o.name||o.display_hint||'名称待核')+' #'+id}
+function jump(p,k,id,s){const b=add(p,'button',s||label(k,id));b.onclick=()=>{const hash=k+'='+encodeURIComponent(id);if(location.hash==='#'+hash)openHash();else location.hash=hash};return b}
+function block(title){const p=add(panel,'section','');add(p,'h3',title);return p}
+function locations(p,r){for(const [map,desc] of r.locations)add(p,'div',map+' · '+desc)}
+function maps(p,r){
+ if(!r.maps.length){add(p,'small','未收录刷怪地图');return}
+ for(const [code,name,kind,spawn] of r.maps)add(p,'div',[code,name,kind,spawn].filter(Boolean).join(' · '))
+}
+function show(k,id){
+ const r=db[k][id];panel.replaceChildren()
+ if(!r){add(panel,'p','暂无匹配数据，可尝试英文名或编号。');return}
+ add(panel,'h2',label(k,id))
+ add(panel,'small',[r.name,...(r.aliases||[]).slice(1)].filter(Boolean).join(' / ')+'　')
+ if(r.display_hint)add(panel,'small','名称取自页面链接文字，未核对正式名称。')
+ if(r.url)link(panel,'国际服数据库 ↗',r.url)
+ if(r.fetched)add(panel,'small','　'+r.fetched.slice(0,10))
+ if(k==='monsters'){
+  const m=block('地图分布 · Lv. '+(r.level||'未知'));maps(m,r)
+  const p=block('掉落表');for(const [i,n,rate] of r.drops)jump(p,'items',i,label('items',i)+' · '+rate)
+  for(const [i,n,rate,section] of r.special||[])jump(p,'items',i,(section==='MVP Rewards'?'MVP 奖励':section)+' · '+label('items',i)+' · '+rate)
+  if(!r.drops.length)add(p,'small','暂无可核实的掉落行')
+  return
+ }
+ if(k==='shops'){
+  locations(block('商店位置'),r)
+  const p=block('商品 · 原价 / 折扣价')
+  for(const [i,n,...prices] of r.stock)jump(p,'items',i,label('items',i)+' · '+prices.join(' / '))
+  return
+ }
+ if(r.recipe){
+  const t=r.recipe,p=block('技能制作 · '+t.source)
+  add(p,'p',t.requires)
+  if(t.manual)jump(p,'items',t.manual,'持有 · '+label('items',t.manual))
+  add(p,'div','单次消耗')
+  for(const [i,n] of Object.entries(t.ingredients))jump(p,'items',i,label('items',i)+' × '+n)
+  t.steps.forEach(v=>add(p,'p',v));link(p,'制作资料 ↗',t.url)
+ }
+ if(r.drops){
+  const p=block('魔物掉落 · 点击名称查看完整分布')
+  for(const [i,rate] of r.drops){
+   const m=db.monsters[i]
+   jump(p,'monsters',i,label('monsters',i)+' · Lv. '+(m.level||'?')+' · '+rate)
+   const d=add(p,'details','');add(d,'summary',m.maps.length+' 处地图记录');maps(d,m)
+  }
+ }
+ if(r.special){
+  const p=block('特殊奖励 · 需要满足领奖条件')
+  for(const [i,rate,section] of r.special)jump(p,'monsters',i,label('monsters',i)+' · '+(section==='MVP Rewards'?'MVP 奖励':section)+' · '+rate)
+ }
+ if(r.drop_hints){
+  const d=add(panel,'details','')
+  add(d,'summary','待核掉落 · 概率不明、显示为零或缺少地点')
+  for(const [i,rate] of r.drop_hints)jump(d,'monsters',i,label('monsters',i)+' · '+rate)
+ }
+ if(r.shops){
+  const p=block('NPC 商店 · 原价 / 折扣价')
+  for(const [i,...prices] of r.shops){jump(p,'shops',i,db.shops[i].name+' · '+prices.join(' / '));locations(p,db.shops[i])}
+ }
+ for(const [key,title] of [['rewards','任务奖励 · 注意条件和任选项'],['required','任务所需 · 以整组要求为准']]){
+  if(!r[key])continue
+  const p=block(title)
+  for(const [gid,idx,field,value] of r[key]){
+   const g=db.guides[gid]
+   link(p,g.title+' ↗',g.url)
+   add(p,'p','表 '+idx+' · '+field+' · '+value)
+  }
+ }
+ if(r.db_quests){
+  const p=block('道具数据库的任务记录')
+  for(const [kind,title,n,url] of r.db_quests){const line=add(p,'div',kind==='Reward'?'奖励　':'所需　');link(line,title+' '+n,url)}
+ }
+ if(r.mentions){
+  const d=add(panel,'details','')
+  add(d,'summary','相关攻略 '+r.mentions.length+' 篇 · 仅代表文中提及')
+  for(const [gid,text] of r.mentions){
+   const g=db.guides[gid],line=add(d,'div','')
+   const a=add(line,'a',g.title+' · '+text);a.href='index.html?q='+encodeURIComponent(g.title)
+  }
+ }
+ if(!r.recipe&&!r.special&&!r.drops&&!r.shops&&!r.rewards&&!r.db_quests?.some(a=>a[0]==='Reward'))add(panel,'p','尚未核实获取方式。')
+ for(const [key,title] of [['used_in','可用于制作'],['guides_for','制作书对应成品']]){
+  if(r[key]){const p=block(title);for(const i of r[key])jump(p,'items',i)}
+ }
+}
+function render(){
+ const term=q.value.toLowerCase().trim(),tag=term.match(/^(item|monster|shop|map):(.+)$/)
+ if(tag)type.value=({item:'items',monster:'monsters',shop:'shops',map:'monsters'})[tag[1]]
+ const k=type.value,t=tag?tag[2]:term.replace(/^#/,''),list=$('matches')
+ list.replaceChildren()
+ const ids=Object.keys(db[k]).filter(id=>{
+ const r=db[k][id]
+ return [id,r.name,r.display_hint,...(r.aliases||[]),...(r.maps||[]).flat(),...(r.locations||[]).flat()].some(s=>s&&s.toLowerCase().includes(t))
+ }).sort((a,b)=>Number(b===t)-Number(a===t))
+ $('count').textContent='匹配 '+ids.length+' 条'
+ let shown=0
+ function more(){
+  for(const id of ids.slice(shown,shown+30)){
+   const n=add(list,'button',label(k,id));n.onclick=()=>{show(k,id);for(const el of list.children)el.className='';n.className='chosen'}
+  }
+  shown+=30
+  if(shown<ids.length){const b=add(list,'button','更多结果');b.onclick=()=>{b.remove();more()}}
+ }
+ more();list.scrollTop=0;show(k,ids[0])
+}
+function openHash(){
+ const [k,s]=location.hash.slice(1).split('=')
+ if(['items','monsters','shops'].includes(k)&&s&&Object.hasOwn(db[k],s)){type.value=k;q.value=s}
+ else{type.value='items';q.value='929'}
+ render()
+}
+for(const i of ['929','7136','7135','678','523','7134','952'])jump($('examples'),'items',i)
+q.oninput=render;type.onchange=render;window.onhashchange=openHash;openHash()
+</script></html>

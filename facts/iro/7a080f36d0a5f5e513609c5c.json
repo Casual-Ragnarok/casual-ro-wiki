@@ -1,0 +1,259 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1026.png",
+      "alt": "1026.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2707.png",
+      "alt": "2707.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/733.png",
+      "alt": "733.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/724.png",
+      "alt": "724.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7297.png",
+      "alt": "7297.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7290.png",
+      "alt": "7290.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7291.png",
+      "alt": "7291.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7292.png",
+      "alt": "7292.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7293.png",
+      "alt": "7293.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7295.png",
+      "alt": "7295.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/719.png",
+      "alt": "719.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/721.png",
+      "alt": "721.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/722.png",
+      "alt": "722.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/723.png",
+      "alt": "723.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/725.png",
+      "alt": "725.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/727.png",
+      "alt": "727.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/728.png",
+      "alt": "728.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/731.png",
+      "alt": "731.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/732.png",
+      "alt": "732.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/720.png",
+      "alt": "720.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1026": "Acorn"
+      },
+      "condition": "20 Acorn"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "2707": "GUSLI"
+      },
+      "condition": "1 GUSLI (After Step 12 of the Finding The Moving Island Quest)"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "733": "Cracked Diamond",
+        "724": "Cursed Ruby"
+      },
+      "condition": "1 Cracked Diamond -OR- 1 Cursed Ruby -OR- 1 Random Gemstone"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Acorn_Exchange_Quest",
+  "revision": 61335,
+  "fetched": "2026-12-25T09:18:38+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "?"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "20 Acorn"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "1 GUSLI (After Step 12 of the Finding The Moving Island Quest)"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Finding The Moving Island Quest"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Cracked Diamond -OR- 1 Cursed Ruby -OR- 1 Random Gemstone"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1026": "Acorn",
+      "2707": "GUSLI",
+      "733": "Cracked Diamond",
+      "724": "Cursed Ruby",
+      "7297": "Biotite",
+      "7290": "Phlogopite",
+      "7291": "Agate",
+      "7292": "Muscovite",
+      "7293": "Rose Quartz",
+      "7295": "Citrine",
+      "719": "Amethyst",
+      "721": "Emerald",
+      "722": "Pearl",
+      "723": "Ruby",
+      "725": "Sardonyx",
+      "727": "Opal",
+      "728": "Topaz",
+      "731": "2-carat Diamond",
+      "732": "3-carat Diamondno",
+      "720": "Aquamarine"
+    }
+  }
+}

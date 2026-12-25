@@ -1,0 +1,134 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/3/35/Memorial_Lauds.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Memorial_Lauds.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/0f/Memorial_Grast.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Memorial_Grast.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/60/Memorial_plaque.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Memorial_plaque.jpg",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1059": "Fabric",
+        "914": "Fluff"
+      },
+      "condition": "30 Fabric , 20 Fluff"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "501": "Red Potion",
+        "506": "Green Potion",
+        "656": "Awakening Potion",
+        "602": "Butterfly Wing",
+        "717": "Blue Gemstone",
+        "515": "Carrot",
+        "517": "Meat",
+        "12018": "Firecracker",
+        "1065": "Trap",
+        "610": "Yggdrassil Leaf",
+        "747": "Crystal Mirror",
+        "741": "Poring Doll",
+        "745": "Wedding Bouquet",
+        "643": "Pet Incubator"
+      },
+      "condition": "1 Red Potion , 1 Green Potion , 1 Awakening Potion , 1 Butterfly Wing , 1 Blue Gemstone , 1 Carrot , 1 Meat , 1 Firecracker , 1 Trap , 1 Yggdrassil Leaf , 1 Crystal Mirror , 1 Poring Doll , 1 Wedding Bouquet , 1 Pet Incubator"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "617": "Old Purple Box",
+        "12109": "Poring Box",
+        "7126": "Large Jellopy"
+      },
+      "condition": "1 Old Purple Box - OR - 1 Poring Box - OR - 1 Large Jellopy"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Memorial_Day_Event_(2008/05/20)_~_(2008/05/27)",
+  "revision": 10932,
+  "fetched": "2026-12-25T09:29:02+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "20"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Fabric , 20 Fluff"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "1 Red Potion , 1 Green Potion , 1 Awakening Potion , 1 Butterfly Wing , 1 Blue Gemstone , 1 Carrot , 1 Meat , 1 Firecracker , 1 Trap , 1 Yggdrassil Leaf , 1 Crystal Mirror , 1 Poring Doll , 1 Wedding Bouquet , 1 Pet Incubator"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "375,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "175,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Old Purple Box - OR - 1 Poring Box - OR - 1 Large Jellopy"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1059": "Fabric",
+      "914": "Fluff",
+      "501": "Red Potion",
+      "506": "Green Potion",
+      "656": "Awakening Potion",
+      "602": "Butterfly Wing",
+      "717": "Blue Gemstone",
+      "515": "Carrot",
+      "517": "Meat",
+      "12018": "Firecracker",
+      "1065": "Trap",
+      "610": "Yggdrassil Leaf",
+      "747": "Crystal Mirror",
+      "741": "Poring Doll",
+      "745": "Wedding Bouquet",
+      "643": "Pet Incubator",
+      "617": "Old Purple Box",
+      "12109": "Poring Box",
+      "7126": "Large Jellopy"
+    }
+  }
+}

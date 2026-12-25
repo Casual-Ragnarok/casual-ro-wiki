@@ -1,0 +1,236 @@
+{
+  "sections": [
+    {
+      "title": "Instance Cooldown Quest Name",
+      "anchor": "Instance_Cooldown_Quest_Name"
+    },
+    {
+      "title": "Walkthrough",
+      "anchor": "Walkthrough"
+    },
+    {
+      "title": "Monster List",
+      "anchor": "Monster_List"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Guardian_of_Yggdrasil",
+    "Instance",
+    "Waterball",
+    "Frost_Driver",
+    "Water",
+    "Nidhoggur%27s_Dungeon",
+    "Party",
+    "Status_Effects",
+    "Bleeding",
+    "Frozen",
+    "Sleep",
+    "Chaos",
+    "Poison"
+  ],
+  "step_index": [
+    {
+      "section": "Walkthrough",
+      "order": 1,
+      "coordinates": [
+        [
+          "nyd_dun02",
+          "99",
+          "199"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Nidhoggur%27s_Dungeon",
+        "https://irowiki.org/wiki/Party"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/nyd_dun02.png"
+      ]
+    },
+    {
+      "section": "Walkthrough",
+      "order": 2,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Instance"
+      ],
+      "images": []
+    },
+    {
+      "section": "Walkthrough",
+      "order": 3,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Walkthrough",
+      "order": 4,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Walkthrough",
+      "order": 5,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Walkthrough",
+      "order": 6,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/File:2@nyd.png"
+      ],
+      "images": [
+        "https://irowiki.org/w/images/thumb/9/93/2%40nyd.png/250px-2%40nyd.png"
+      ]
+    },
+    {
+      "section": "Walkthrough",
+      "order": 7,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Walkthrough",
+      "order": 8,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Walkthrough",
+      "order": 9,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Status_Effects",
+        "https://irowiki.org/wiki/Bleeding",
+        "https://irowiki.org/wiki/Frozen",
+        "https://irowiki.org/wiki/Sleep",
+        "https://irowiki.org/wiki/Chaos",
+        "https://irowiki.org/wiki/Poison"
+      ],
+      "images": []
+    },
+    {
+      "section": "Walkthrough",
+      "order": 10,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/2554.png",
+      "alt": "2554.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/nyd_dun02.png",
+      "alt": "nyd_dun02.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2c/1nydedit.jpg",
+      "alt": "",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:1nydedit.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/9/93/2%40nyd.png/250px-2%40nyd.png",
+      "alt": "",
+      "section": "Walkthrough",
+      "caption": "Shortest path through the maze",
+      "link": "https://irowiki.org/wiki/File:2@nyd.png",
+      "variants": "/w/images/thumb/9/93/2%40nyd.png/500px-2%40nyd.png 2x",
+      "original": "https://irowiki.org/w/images/9/93/2%40nyd.png"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "2554": "Nidhoggur's Shadow Garb [1"
+      },
+      "condition": "Nidhoggur's Shadow Garb [1 ] at a chance"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Nidhoggur's_Nest",
+  "revision": 87249,
+  "fetched": "2026-12-25T13:38:16+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "70"
+      ],
+      [
+        "Requirements",
+        "Party",
+        "2+ Members"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "Nidhoggur's Shadow"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Final steps of Guardian of Yggdrasil"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Nidhoggur's Shadow Garb [1 ] at a chance"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "nyd_dun02",
+      99,
+      199
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "2022": "Nidhoggur's Shadow",
+      "2015": "Dark Pinguicula",
+      "2016": "Aqua Elemental",
+      "2021": "Phylla",
+      "2020": "Rhyncho",
+      "2019": "Ancient Tree",
+      "2023": "Dark Shadow"
+    },
+    "item": {
+      "2554": "Nidhoggur's Shadow Garb [1"
+    }
+  }
+}

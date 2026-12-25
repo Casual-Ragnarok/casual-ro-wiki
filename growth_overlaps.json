@@ -1,0 +1,525 @@
+{
+  "in_moc_16,21,165": {
+    "reason": "候场室控制器与对话 NPC 共用位置",
+    "actors": [
+      [
+        "Standby Room#ASNTEST",
+        "725",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-1/assassin.txt"
+      ],
+      [
+        "转职考试服务人员#ASN::Test Guide#ASN",
+        "725",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-1/assassin.txt"
+      ]
+    ]
+  },
+  "job_hunte,72,138": {
+    "reason": "隐藏触发或计时控制器",
+    "actors": [
+      [
+        "3-3",
+        "-1",
+        "duplicate(HntTrap)",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-1/hunter.txt"
+      ],
+      [
+        "3-4",
+        "-1",
+        "duplicate(HntTrap)",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-1/hunter.txt"
+      ]
+    ]
+  },
+  "job_hunte,52,122": {
+    "reason": "隐藏触发或计时控制器",
+    "actors": [
+      [
+        "23-1",
+        "-1",
+        "duplicate(HntTrap)",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-1/hunter.txt"
+      ],
+      [
+        "23-2",
+        "-1",
+        "duplicate(HntTrap)",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-1/hunter.txt"
+      ]
+    ]
+  },
+  "job_hunte,126,106": {
+    "reason": "隐藏触发或计时控制器",
+    "actors": [
+      [
+        "45-3",
+        "-1",
+        "duplicate(HntTrap)",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-1/hunter.txt"
+      ],
+      [
+        "45-4",
+        "-1",
+        "duplicate(HntTrap)",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-1/hunter.txt"
+      ]
+    ]
+  },
+  "job_hunte,55,80": {
+    "reason": "隐藏触发或计时控制器",
+    "actors": [
+      [
+        "73-2",
+        "-1",
+        "duplicate(HntTrap2)",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-1/hunter.txt"
+      ],
+      [
+        "73-3",
+        "-1",
+        "duplicate(HntTrap2)",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-1/hunter.txt"
+      ]
+    ]
+  },
+  "job_knt,89,106": {
+    "reason": "候场室控制器与对话 NPC 共用位置",
+    "actors": [
+      [
+        "Windsor Benedict#knt",
+        "733",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-1/knight.txt"
+      ],
+      [
+        "温莎骑士#knt::Knight Windsor#knt",
+        "733",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-1/knight.txt"
+      ]
+    ]
+  },
+  "job_cru,24,187": {
+    "reason": "候场室控制器与对话 NPC 共用位置",
+    "actors": [
+      [
+        "守护骑士#2::Patron Knight#2",
+        "751",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-2/crusader.txt"
+      ],
+      [
+        "等候室#cr1::Waiting Room#cr1",
+        "700",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-2/crusader.txt"
+      ]
+    ]
+  },
+  "job_cru,168,150": {
+    "reason": "隐藏触发或计时控制器",
+    "actors": [
+      [
+        "Monster Summon#cr4",
+        "-1",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-2/crusader.txt"
+      ],
+      [
+        "Monster Summon#cr4-a",
+        "-1",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-2/crusader.txt"
+      ]
+    ]
+  },
+  "job_duncer,32,154": {
+    "reason": "候场室控制器与对话 NPC 共用位置",
+    "actors": [
+      [
+        "等候室#click::Waiting Room#click",
+        "66",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-2/dancer.txt"
+      ],
+      [
+        "等候室#dance::Waiting Room#dance",
+        "66",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-2/dancer.txt"
+      ]
+    ]
+  },
+  "job_duncer,69,110": {
+    "reason": "隐藏触发或计时控制器",
+    "actors": [
+      [
+        "dance#cen",
+        "-1",
+        "duplicate(StepTrigger)",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-2/dancer.txt"
+      ],
+      [
+        "dance#return",
+        "-1",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-2/dancer.txt"
+      ]
+    ]
+  },
+  "job_duncer,66,110": {
+    "reason": "隐藏触发或计时控制器",
+    "actors": [
+      [
+        "dance#left",
+        "-1",
+        "duplicate(StepTrigger)",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-2/dancer.txt"
+      ],
+      [
+        "dance#return#2",
+        "-1",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-2/dancer.txt"
+      ]
+    ]
+  },
+  "job_duncer,72,110": {
+    "reason": "隐藏触发或计时控制器",
+    "actors": [
+      [
+        "dance#return#3",
+        "-1",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-2/dancer.txt"
+      ],
+      [
+        "dance#right",
+        "-1",
+        "duplicate(StepTrigger)",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-2/dancer.txt"
+      ]
+    ]
+  },
+  "job_sage,50,165": {
+    "reason": "候场室控制器与对话 NPC 共用位置",
+    "actors": [
+      [
+        "Waiting Room#sg",
+        "700",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-2/sage.txt"
+      ],
+      [
+        "考试助手#talk::Test Helper#talk",
+        "700",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/jobs/2-2/sage.txt"
+      ]
+    ]
+  },
+  "prt_are01,135,135": {
+    "reason": "隐藏触发或计时控制器",
+    "actors": [
+      [
+        "#1st5min",
+        "-1",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/quests/skills/rogue_skills.txt"
+      ],
+      [
+        "#1stmove",
+        "-1",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/quests/skills/rogue_skills.txt"
+      ]
+    ]
+  },
+  "job_gun,165,18": {
+    "reason": "隐藏触发或计时控制器",
+    "actors": [
+      [
+        "熔炉控制器#1::Furnace Controller#1",
+        "CLEAR_NPC",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/2e/rebellion.txt"
+      ],
+      [
+        "熔炉控制器#2::Furnace Controller#2",
+        "CLEAR_NPC",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/2e/rebellion.txt"
+      ]
+    ]
+  },
+  "job3_war01,29,25": {
+    "reason": "候场室控制器与对话 NPC 共用位置",
+    "actors": [
+      [
+        "The chamber of magic#1",
+        "437",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/3-1/warlock.txt"
+      ],
+      [
+        "埃贝因#WRR::Ebein#WRR",
+        "437",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/3-1/warlock.txt"
+      ]
+    ]
+  },
+  "sword_1-1,223,243": {
+    "reason": "候场室控制器与对话 NPC 共用位置",
+    "actors": [
+      [
+        "Buddy#job_shu_Salong",
+        "753",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/3-2/sura.txt"
+      ],
+      [
+        "Drawing Room",
+        "753",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/3-2/sura.txt"
+      ]
+    ]
+  },
+  "sword_2-1,223,205": {
+    "reason": "按任务阶段切换显示",
+    "actors": [
+      [
+        "#Sura_garajjom",
+        "139",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/3-2/sura.txt"
+      ],
+      [
+        "Buddy#job_shuaneh",
+        "753",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/3-2/sura.txt"
+      ]
+    ]
+  },
+  "iz_int,56,32": {
+    "reason": "按任务阶段切换显示",
+    "actors": [
+      [
+        "受伤的剑士#intro_npc01_iz_int::Wounded Swordsman#intro_npc01_iz_int",
+        "4_TOWER_01",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ],
+      [
+        "受伤的剑士#intro_npc02_iz_int::Wounded Swordsman#intro_npc02_iz_int",
+        "4_TOWER_02",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ]
+    ]
+  },
+  "iz_int01,56,32": {
+    "reason": "按任务阶段切换显示",
+    "actors": [
+      [
+        "受伤的剑士#intro_npc01_iz_int01::Wounded Swordsman#intro_npc01_iz_int01",
+        "4_TOWER_01",
+        "duplicate(Wounded Swordsman#intro_npc01_iz_int)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ],
+      [
+        "受伤的剑士#intro_npc02_iz_int01::Wounded Swordsman#intro_npc02_iz_int01",
+        "4_TOWER_02",
+        "duplicate(Wounded Swordsman#intro_npc02_iz_int)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ]
+    ]
+  },
+  "iz_int02,56,32": {
+    "reason": "按任务阶段切换显示",
+    "actors": [
+      [
+        "受伤的剑士#intro_npc01_iz_int02::Wounded Swordsman#intro_npc01_iz_int02",
+        "4_TOWER_01",
+        "duplicate(Wounded Swordsman#intro_npc01_iz_int)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ],
+      [
+        "受伤的剑士#intro_npc02_iz_int02::Wounded Swordsman#intro_npc02_iz_int02",
+        "4_TOWER_02",
+        "duplicate(Wounded Swordsman#intro_npc02_iz_int)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ]
+    ]
+  },
+  "iz_int03,56,32": {
+    "reason": "按任务阶段切换显示",
+    "actors": [
+      [
+        "受伤的剑士#intro_npc01_iz_int03::Wounded Swordsman#intro_npc01_iz_int03",
+        "4_TOWER_01",
+        "duplicate(Wounded Swordsman#intro_npc01_iz_int)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ],
+      [
+        "受伤的剑士#intro_npc02_iz_int03::Wounded Swordsman#intro_npc02_iz_int03",
+        "4_TOWER_02",
+        "duplicate(Wounded Swordsman#intro_npc02_iz_int)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ]
+    ]
+  },
+  "iz_int04,56,32": {
+    "reason": "按任务阶段切换显示",
+    "actors": [
+      [
+        "受伤的剑士#intro_npc01_iz_int04::Wounded Swordsman#intro_npc01_iz_int04",
+        "4_TOWER_01",
+        "duplicate(Wounded Swordsman#intro_npc01_iz_int)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ],
+      [
+        "受伤的剑士#intro_npc02_iz_int04::Wounded Swordsman#intro_npc02_iz_int04",
+        "4_TOWER_02",
+        "duplicate(Wounded Swordsman#intro_npc02_iz_int)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ]
+    ]
+  },
+  "iz_ac02,1,1": {
+    "reason": "隐藏触发或计时控制器",
+    "actors": [
+      [
+        "#nbacStone01",
+        "CLEAR_NPC",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ],
+      [
+        "#nbacStone02",
+        "CLEAR_NPC",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ],
+      [
+        "#nbacStone03",
+        "CLEAR_NPC",
+        "script",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ]
+    ]
+  },
+  "iz_ac02_a,1,1": {
+    "reason": "隐藏触发或计时控制器",
+    "actors": [
+      [
+        "#nbacStone01_a",
+        "CLEAR_NPC",
+        "duplicate(#nbacStone01)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ],
+      [
+        "#nbacStone02_a",
+        "CLEAR_NPC",
+        "duplicate(#nbacStone02)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ],
+      [
+        "#nbacStone03_a",
+        "CLEAR_NPC",
+        "duplicate(#nbacStone03)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ]
+    ]
+  },
+  "iz_ac02_b,1,1": {
+    "reason": "隐藏触发或计时控制器",
+    "actors": [
+      [
+        "#nbacStone01_b",
+        "CLEAR_NPC",
+        "duplicate(#nbacStone01)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ],
+      [
+        "#nbacStone02_b",
+        "CLEAR_NPC",
+        "duplicate(#nbacStone02)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ],
+      [
+        "#nbacStone03_b",
+        "CLEAR_NPC",
+        "duplicate(#nbacStone03)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ]
+    ]
+  },
+  "iz_ac02_c,1,1": {
+    "reason": "隐藏触发或计时控制器",
+    "actors": [
+      [
+        "#nbacStone01_c",
+        "CLEAR_NPC",
+        "duplicate(#nbacStone01)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ],
+      [
+        "#nbacStone02_c",
+        "CLEAR_NPC",
+        "duplicate(#nbacStone02)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ],
+      [
+        "#nbacStone03_c",
+        "CLEAR_NPC",
+        "duplicate(#nbacStone03)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ]
+    ]
+  },
+  "iz_ac02_d,1,1": {
+    "reason": "隐藏触发或计时控制器",
+    "actors": [
+      [
+        "#nbacStone01_d",
+        "CLEAR_NPC",
+        "duplicate(#nbacStone01)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ],
+      [
+        "#nbacStone02_d",
+        "CLEAR_NPC",
+        "duplicate(#nbacStone02)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ],
+      [
+        "#nbacStone03_d",
+        "CLEAR_NPC",
+        "duplicate(#nbacStone03)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/novice/academy.txt"
+      ]
+    ]
+  },
+  "pay_fild08,153,129": {
+    "reason": "按任务阶段切换显示",
+    "actors": [
+      [
+        "铁虎#JQ_SH_1::Chulho#JQ_SH_1",
+        "4_POINT_BLUE",
+        "duplicate(dummy_cloaked_npc)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/doram/spirit_handler.txt"
+      ],
+      [
+        "铁虎#JQ_SH_1_1::Chulho#JQ_SH_1_1",
+        "4_EXJOB_CHUL_HO",
+        "duplicate(dummy_cloaked_npc)",
+        "_cro/dlc/0101-zh-cn/npc/re/jobs/doram/spirit_handler.txt"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ein_fild04.png",
+      "alt": "ein_fild04.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ein_fild04.png",
+      "alt": "ein_fild04.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/5/5d/Hh_base2_skip.png/250px-Hh_base2_skip.png",
+      "alt": "",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Hh_base2_skip.png",
+      "variants": "/w/images/5/5d/Hh_base2_skip.png 2x",
+      "original": "https://irowiki.org/w/images/5/5d/Hh_base2_skip.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/9/9b/IRO_Wiki_Robot_Sentry.png/250px-IRO_Wiki_Robot_Sentry.png",
+      "alt": "A visual depiction of the area coverage of the robot sentry's range",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:IRO_Wiki_Robot_Sentry.png",
+      "variants": "/w/images/9/9b/IRO_Wiki_Robot_Sentry.png 2x",
+      "original": "https://irowiki.org/w/images/9/9b/IRO_Wiki_Robot_Sentry.png"
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Heart_Hunter_War_Base_2",
+  "revision": 79403,
+  "fetched": "2026-12-25T09:21:59+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "100"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "Heart Hunter Ebel"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Terra Gloria"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "ein_fild04",
+      281,
+      337
+    ],
+    [
+      "ein_fild04",
+      275,
+      341
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "3628": "Heart Hunter Ebel"
+    }
+  }
+}

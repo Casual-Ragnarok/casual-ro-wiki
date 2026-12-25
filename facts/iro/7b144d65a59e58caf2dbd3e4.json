@@ -1,0 +1,224 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/6405.png",
+      "alt": "6405.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18520.png",
+      "alt": "18520.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/11533.png",
+      "alt": "11533.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6406.png",
+      "alt": "6406.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dew_dun01.png",
+      "alt": "dew_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dew_fild01.png",
+      "alt": "dew_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "http://i.imgur.com/ycw3SwT.jpg",
+      "alt": "ycw3SwT.jpg",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "http://i.imgur.com/T0PDXSQ.jpg",
+      "alt": "T0PDXSQ.jpg",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dew_fild01.png",
+      "alt": "dew_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "http://i.imgur.com/nmAiBcq.jpg",
+      "alt": "nmAiBcq.jpg",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dew_fild01.png",
+      "alt": "dew_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "http://i.imgur.com/HAW7rPq.jpg",
+      "alt": "HAW7rPq.jpg",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dewata.png",
+      "alt": "dewata.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "http://i.imgur.com/S71OfmX.jpg",
+      "alt": "S71OfmX.jpg",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dewata.png",
+      "alt": "dewata.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "http://i.imgur.com/P54k6kf.jpg",
+      "alt": "P54k6kf.jpg",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "http://i.imgur.com/EMSiKMO.png",
+      "alt": "EMSiKMO.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6405": "Cendrawasih Feathers"
+      },
+      "condition": "15 Cendrawasih Feathers"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "18520": "Jaty Crown",
+        "11533": "Satay",
+        "6406": "Shining Cendrawasih Feather"
+      },
+      "condition": "1 Jaty Crown , 5 Satay , 1 Shining Cendrawasih Feather"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Dewata_Legend_Quest",
+  "revision": 86419,
+  "fetched": "2026-12-25T09:19:12+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "60"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "15 Cendrawasih Feathers"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Jaty Crown , 5 Satay , 1 Shining Cendrawasih Feather"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Access to Krakatau Volcano"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "dew_fild01",
+      60,
+      273
+    ],
+    [
+      "dew_fild01",
+      78,
+      288
+    ],
+    [
+      "dew_fild01",
+      185,
+      300
+    ],
+    [
+      "dewata",
+      235,
+      56
+    ],
+    [
+      "dewata",
+      78,
+      192
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6405": "Cendrawasih Feathers",
+      "18520": "Jaty Crown",
+      "11533": "Satay",
+      "6406": "Shining Cendrawasih Feather"
+    }
+  }
+}

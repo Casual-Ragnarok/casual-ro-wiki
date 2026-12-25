@@ -1,0 +1,157 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/611.png",
+      "alt": "611.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen.png",
+      "alt": "geffen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/04/Geffen_bard.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Geffen_bard.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e0/Geffen_bard_gunther.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Geffen_bard_gunther.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/03/Geffen_bard_representative.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Geffen_bard_representative.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc.png",
+      "alt": "morocc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/90/Geffen_bard_kino.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Geffen_bard_kino.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/dc/Geffen_bard_old_man.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Geffen_bard_old_man.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "611": "Magnifier"
+      },
+      "condition": "1 Magnifier"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Geffen_Bard_Quest",
+  "revision": 61291,
+  "fetched": "2026-12-25T09:19:39+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "N/A (50-60+?)"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Magnifier"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Varies"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "geffen",
+      132,
+      38
+    ],
+    [
+      "payon",
+      180,
+      172
+    ],
+    [
+      "yuno",
+      93,
+      180
+    ],
+    [
+      "morocc",
+      134,
+      110
+    ],
+    [
+      "yuno",
+      264,
+      87
+    ]
+  ],
+  "entities": {
+    "item": {
+      "611": "Magnifier"
+    }
+  }
+}

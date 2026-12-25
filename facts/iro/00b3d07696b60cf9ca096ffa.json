@@ -1,0 +1,166 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7d/MysteriousMan2015.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:MysteriousMan2015.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ein_fild09.png",
+      "alt": "ein_fild09.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/db/Map_of_the_VIPER_factories.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Map_of_the_VIPER_factories.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ein_fild09.png",
+      "alt": "ein_fild09.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ein_fild09.png",
+      "alt": "ein_fild09.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ein_fild09.png",
+      "alt": "ein_fild09.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/cmd_fild07.png",
+      "alt": "cmd_fild07.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/cmd_fild07.png",
+      "alt": "cmd_fild07.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7915": "Shred of Evidence"
+      },
+      "condition": "30 Shred of Evidence"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "18565": "St. Patrick's Hat"
+      },
+      "condition": "1 St. Patrick's Hat"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2015_St._Patrick's_Day_Event",
+  "revision": 73437,
+  "fetched": "2026-12-25T09:24:09+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "60"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Shred of Evidence"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 St. Patrick's Hat"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to exchange Gold Coins and Silver Coins for Green Ale"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "payon",
+      213,
+      119
+    ],
+    [
+      "ein_fild09",
+      93,
+      239
+    ],
+    [
+      "ein_fild09",
+      183,
+      57
+    ],
+    [
+      "ein_fild09",
+      266,
+      328
+    ],
+    [
+      "cmd_fild07",
+      73,
+      118
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7915": "Shred of Evidence",
+      "18565": "St. Patrick's Hat",
+      "7517": "Gold Coins",
+      "7916": "Silver Coins",
+      "12135": "Green Ale"
+    },
+    "monster": {
+      "1025": "Rocky balBOA",
+      "1030": "Sneaky Snake",
+      "1037": "Klepto Anacondaq",
+      "1029": "Plundering Isis",
+      "1418": "Evil Snake Lord"
+    }
+  }
+}

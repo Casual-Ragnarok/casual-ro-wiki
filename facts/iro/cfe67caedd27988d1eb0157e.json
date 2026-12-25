@@ -1,0 +1,275 @@
+{
+  "step_index": [
+    {
+      "section": "Arrow Crafting Quest",
+      "order": 1,
+      "coordinates": [
+        [
+          "moc_ruins",
+          "118",
+          "99"
+        ],
+        [
+          "morocc",
+          "121",
+          "109"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+        "https://db.irowiki.org/image/map/normal/morocc.png"
+      ]
+    },
+    {
+      "section": "Arrow Repel Quest",
+      "order": 2,
+      "coordinates": [
+        [
+          "payon",
+          "103",
+          "63"
+        ],
+        [
+          "payon",
+          "70",
+          "88"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Payon"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/payon.png",
+        "https://db.irowiki.org/image/map/normal/payon.png"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/921.png",
+      "alt": "921.png",
+      "section": "Arrow Crafting Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/501.png",
+      "alt": "501.png",
+      "section": "Arrow Crafting Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/907.png",
+      "alt": "907.png",
+      "section": "Arrow Crafting Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1019.png",
+      "alt": "1019.png",
+      "section": "Arrow Crafting Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/906.png",
+      "alt": "906.png",
+      "section": "Arrow Crafting Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "Arrow Crafting Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc.png",
+      "alt": "morocc.png",
+      "section": "Arrow Crafting Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/532.png",
+      "alt": "532.png",
+      "section": "Arrow Repel Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/925.png",
+      "alt": "925.png",
+      "section": "Arrow Repel Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/721.png",
+      "alt": "721.png",
+      "section": "Arrow Repel Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/962.png",
+      "alt": "962.png",
+      "section": "Arrow Repel Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/942.png",
+      "alt": "942.png",
+      "section": "Arrow Repel Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "Arrow Repel Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "Arrow Repel Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "921": "Mushroom Spore",
+        "501": "Red Potion",
+        "907": "Resin",
+        "1019": "Trunk",
+        "906": "Pointed Scale"
+      },
+      "condition": "7 Mushroom Spore 1 Red Potion 20 Resin 13 Trunk 41 Pointed Scale"
+    },
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "532": "Banana Juice",
+        "925": "Bill of Birds",
+        "721": "Emerald",
+        "962": "Tentacle",
+        "942": "Yoyo Tail"
+      },
+      "condition": "36 Banana Juice 10 Bill of Birds 2 Emerald 10 Tentacle 3 Yoyo Tail"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Archer_Skill_Quest",
+  "revision": 56013,
+  "fetched": "2026-12-25T12:27:48+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "30"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Archer"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "7 Mushroom Spore 1 Red Potion 20 Resin 13 Trunk 41 Pointed Scale"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Arrow Crafting"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "35"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Archer"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "36 Banana Juice 10 Bill of Birds 2 Emerald 10 Tentacle 3 Yoyo Tail"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Arrow Repel"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "moc_ruins",
+      118,
+      99
+    ],
+    [
+      "morocc",
+      121,
+      109
+    ],
+    [
+      "payon",
+      103,
+      63
+    ],
+    [
+      "payon",
+      70,
+      88
+    ]
+  ],
+  "entities": {
+    "item": {
+      "921": "Mushroom Spore",
+      "501": "Red Potion",
+      "907": "Resin",
+      "1019": "Trunk",
+      "906": "Pointed Scale",
+      "532": "Banana Juice",
+      "925": "Bill of Birds",
+      "721": "Emerald",
+      "962": "Tentacle",
+      "942": "Yoyo Tail"
+    }
+  }
+}

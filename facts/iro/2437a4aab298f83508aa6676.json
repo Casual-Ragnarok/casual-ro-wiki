@@ -1,0 +1,47 @@
+{
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7262": "Folding Fan of Cat Ghost",
+        "7523": "Wind Stone",
+        "717": "Blue Gemstone",
+        "7150": "Pieces of Bamboo",
+        "7151": "Oil Papers",
+        "7186": "Thin Trunk"
+      },
+      "condition": "1 Folding Fan of Cat Ghost , 1 Wind Stone , 1 Blue Gemstone -OR- 1 Wind Stone , 2 Pieces of Bamboo , 2 Oil Papers 1 Thin Trunk (Optional Per Item)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Spring_Event_(2009/05/19)_~_(2009/06/02)",
+  "revision": 17875,
+  "fetched": "2026-12-25T09:31:08+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Folding Fan of Cat Ghost , 1 Wind Stone , 1 Blue Gemstone -OR- 1 Wind Stone , 2 Pieces of Bamboo , 2 Oil Papers 1 Thin Trunk (Optional Per Item)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Spray of Flowers or Huge Spray of Flowers (Repeatable)"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7262": "Folding Fan of Cat Ghost",
+      "7523": "Wind Stone",
+      "717": "Blue Gemstone",
+      "7150": "Pieces of Bamboo",
+      "7151": "Oil Papers",
+      "7186": "Thin Trunk"
+    }
+  }
+}

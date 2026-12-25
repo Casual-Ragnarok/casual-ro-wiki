@@ -1,0 +1,47 @@
+{
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "12135": "Green Ale"
+      },
+      "condition": "30 Green Ale"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2013_April_Fools_Day_Event",
+  "revision": 38621,
+  "fetched": "2026-12-25T09:23:59+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "??"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "30 Green Ale"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "12135": "Green Ale"
+    }
+  }
+}

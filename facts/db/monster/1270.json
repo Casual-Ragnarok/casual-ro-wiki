@@ -1,0 +1,80 @@
+{
+  "name": "Tower Keeper",
+  "level": 90,
+  "drops": [
+    [
+      "1095",
+      "Needle of Alarm",
+      "53.35%"
+    ],
+    [
+      "7054",
+      "Brigan",
+      "53.35%"
+    ],
+    [
+      "999",
+      "Steel",
+      "5.00%"
+    ],
+    [
+      "520",
+      "Hinalle Leaflet",
+      "8.51%"
+    ],
+    [
+      "2109",
+      "Memory Book",
+      "0.02%"
+    ],
+    [
+      "7026",
+      "Key of Clock Tower",
+      "20.00%"
+    ],
+    [
+      "7027",
+      "Key of Underground",
+      "20.00%"
+    ],
+    [
+      "4229",
+      "Tower Keeper Card",
+      "0.02%"
+    ]
+  ],
+  "maps": [
+    [
+      "c_tower1",
+      "Clock Tower 1F",
+      "Dungeon",
+      "1, After 30 seconds"
+    ],
+    [
+      "c_tower2",
+      "Clock Tower 2F",
+      "Dungeon",
+      "1, After 30 seconds"
+    ],
+    [
+      "c_tower3",
+      "Clock Tower 3F",
+      "Dungeon",
+      "1, --"
+    ],
+    [
+      "c_tower4",
+      "Clock Tower 4F",
+      "Dungeon",
+      "2, --"
+    ],
+    [
+      "2@tower",
+      "Endless Tower 26F ~ 50F",
+      "Instance",
+      "10, --"
+    ]
+  ],
+  "url": "https://db.irowiki.org/db/monster-info/1270/",
+  "fetched": "2026-12-25T09:34:53+00:00"
+}

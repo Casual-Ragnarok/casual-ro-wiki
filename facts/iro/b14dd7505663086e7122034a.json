@@ -1,0 +1,172 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morroc.png",
+      "alt": "morroc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/niflheim.png",
+      "alt": "niflheim.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta.png",
+      "alt": "alberta.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "2612": "Flower Ring"
+      },
+      "condition": "1 Flower Ring"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "7060": "Kafra Transportation Ticket"
+      },
+      "condition": "10 Kafra Transportation Ticket"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2011_Mother's_Day_Event",
+  "revision": 50026,
+  "fetched": "2026-12-25T09:23:46+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "?"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "(15 Rainbow Shells or 15 Shining Scales or 10 Yellow Gemstones), (25 Zargons or 15 Cyfars or 10 Red Frames), (10 Glass Beads or 25 Brigans or 10 Chung Jahs), 10 Honey Optional: (1 Witherless Rose and 1 Diamond Ring)"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "1 Flower Ring"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "1,250,000 -OR- 1,875,000 if VIP"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "1,250,000 -OR- 1,875,000 if VIP"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "10 Kafra Transportation Ticket"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "morroc",
+      162,
+      225
+    ],
+    [
+      "niflheim",
+      174,
+      187
+    ],
+    [
+      "alberta",
+      204,
+      166
+    ],
+    [
+      "moc_ruins",
+      71,
+      139
+    ],
+    [
+      "yuno",
+      338,
+      203
+    ],
+    [
+      "moc_ruins",
+      52,
+      85
+    ],
+    [
+      "moc_ruins",
+      131,
+      138
+    ]
+  ],
+  "entities": {
+    "item": {
+      "2612": "Flower Ring",
+      "7060": "Kafra Transportation Ticket",
+      "1013": "Rainbow Shell",
+      "912": "Zargon",
+      "746": "Glass Bead",
+      "954": "Shining Scale",
+      "7053": "Cyfar",
+      "7054": "Brigan",
+      "715": "Yellow Gemstone",
+      "734": "Red Frame",
+      "135": "Chung Jah",
+      "518": "Honey",
+      "2613": "Diamond Ring",
+      "748": "Witherless Rose"
+    }
+  }
+}

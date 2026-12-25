@@ -1,0 +1,211 @@
+{
+  "sections": [
+    {
+      "title": "Instance Info",
+      "anchor": "Instance_Info"
+    },
+    {
+      "title": "Guide",
+      "anchor": "Guide"
+    },
+    {
+      "title": "Phase 1: Kill monsters tormenting patients",
+      "anchor": "Phase_1:_Kill_monsters_tormenting_patients"
+    },
+    {
+      "title": "Phase 2A: Eliminate Bangungot",
+      "anchor": "Phase_2A:_Eliminate_Bangungot"
+    },
+    {
+      "title": "Phase 2B: Rescue one of the patients",
+      "anchor": "Phase_2B:_Rescue_one_of_the_patients"
+    },
+    {
+      "title": "Phase 3: The Pillar of Spirit",
+      "anchor": "Phase_3:_The_Pillar_of_Spirit"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Nurse_in_Port_Malaya",
+    "Hell_Plant",
+    "ASPD",
+    "Autocast"
+  ],
+  "step_index": [
+    {
+      "section": "Phase 2B: Rescue one of the patients",
+      "order": 1,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Phase 2B: Rescue one of the patients",
+      "order": 2,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Phase 2B: Rescue one of the patients",
+      "order": 3,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Phase 2B: Rescue one of the patients",
+      "order": 4,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Phase 2B: Rescue one of the patients",
+      "order": 5,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6499.png",
+      "alt": "6499.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/1@ma_h.png",
+      "alt": "1@ma_h.png",
+      "section": "Instance Info",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ma_dun01.png",
+      "alt": "ma_dun01.png",
+      "section": "Guide",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2317.png",
+      "alt": "2317.png",
+      "section": "Phase 2A: Eliminate Bangungot",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2327.png",
+      "alt": "2327.png",
+      "section": "Phase 3: The Pillar of Spirit",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16039.png",
+      "alt": "16039.png",
+      "section": "Phase 3: The Pillar of Spirit",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6499.png",
+      "alt": "6499.png",
+      "section": "Phase 3: The Pillar of Spirit",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6499": "Ancient Grudge"
+      },
+      "condition": "5 Ancient Grudge"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Bangungot's_Instance",
+  "revision": 86818,
+  "fetched": "2026-12-25T13:50:28+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "100"
+      ],
+      [
+        "Requirements",
+        "Party",
+        "2+"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "Bangungot Pillar of Spirit"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Nurse in Port Malaya"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "500,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "5 Ancient Grudge"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "ma_dun01",
+      147,
+      10
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "2317": "Bangungot",
+      "2327": "Pillar of Spirit",
+      "2339": "Bangungot's Mangkukulam",
+      "2338": "Bangungot's Mananaggal",
+      "2318": "Bangungot (invulnerable)",
+      "2340": "Bangungot's Tiyanak"
+    },
+    "item": {
+      "6499": "Ancient Grudge",
+      "16039": "Spoon[1",
+      "18666": "CD In Mouth",
+      "5388": "Snake Head",
+      "4268": "Injustice Card"
+    }
+  }
+}

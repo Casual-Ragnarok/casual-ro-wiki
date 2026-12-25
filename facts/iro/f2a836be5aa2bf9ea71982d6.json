@@ -1,0 +1,168 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mal_in02.png",
+      "alt": "mal_in02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/8/80/CleanNyan.png/250px-CleanNyan.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:CleanNyan.png",
+      "variants": "/w/images/8/80/CleanNyan.png 2x",
+      "original": "https://irowiki.org/w/images/8/80/CleanNyan.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mal_in02.png",
+      "alt": "mal_in02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/6/69/MeetingRoom.png/250px-MeetingRoom.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:MeetingRoom.png",
+      "variants": "/w/images/6/69/MeetingRoom.png 2x",
+      "original": "https://irowiki.org/w/images/6/69/MeetingRoom.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mal_in02.png",
+      "alt": "mal_in02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/7/77/CaptainRoom.png/250px-CaptainRoom.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:CaptainRoom.png",
+      "variants": "/w/images/7/77/CaptainRoom.png 2x",
+      "original": "https://irowiki.org/w/images/7/77/CaptainRoom.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mal_in02.png",
+      "alt": "mal_in02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/3/3f/Bedroom.png/250px-Bedroom.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Bedroom.png",
+      "variants": "/w/images/3/3f/Bedroom.png 2x",
+      "original": "https://irowiki.org/w/images/3/3f/Bedroom.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mal_in02.png",
+      "alt": "mal_in02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/e/e7/ChefNyas.png/250px-ChefNyas.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:ChefNyas.png",
+      "variants": "/w/images/e/e7/ChefNyas.png 2x",
+      "original": "https://irowiki.org/w/images/e/e7/ChefNyas.png"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "577": "Bag of Grain",
+        "7454": "Savory Sauce"
+      },
+      "condition": "10 Bag of Grain , 1 Savory Sauce"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "11536": "Cat's Ship Biscuit",
+        "12636": "Malang SP Can"
+      },
+      "condition": "3 Cat's Ship Biscuit , 30 Malang SP Can"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Clean_the_Ship",
+  "revision": 59866,
+  "fetched": "2026-12-25T09:25:57+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Bag of Grain , 1 Savory Sauce"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "3 Cat's Ship Biscuit , 30 Malang SP Can"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Access to Clean the Ship (repeatable) and Help Chef Nyas quest"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "mal_in02",
+      76,
+      63
+    ],
+    [
+      "mal_in02",
+      183,
+      49
+    ],
+    [
+      "mal_in02",
+      28,
+      65
+    ],
+    [
+      "mal_in02",
+      102,
+      22
+    ],
+    [
+      "mal_in02",
+      187,
+      58
+    ]
+  ],
+  "entities": {
+    "item": {
+      "577": "Bag of Grain",
+      "7454": "Savory Sauce",
+      "11536": "Cat's Ship Biscuit",
+      "12636": "Malang SP Can"
+    }
+  }
+}

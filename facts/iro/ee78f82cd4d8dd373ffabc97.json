@@ -1,0 +1,96 @@
+{
+  "step_index": [
+    {
+      "section": "",
+      "order": 1,
+      "coordinates": [
+        [
+          "geffen",
+          "-1",
+          "-1"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Mage",
+        "https://irowiki.org/wiki/NPC",
+        "https://irowiki.org/wiki/Geffen"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/geffen.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 2,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 3,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 4,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen.png",
+      "alt": "geffen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Mage_Job_Change_Guide",
+  "revision": 56650,
+  "fetched": "2026-12-25T12:55:31+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "10"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Novice"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Varies (See Table)"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Jobchange to Mage"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "909": "Jellopy",
+      "914": "Fluff",
+      "519": "Milk",
+      "715": "Yellow Gemstone",
+      "1089": "Payon Solution",
+      "716": "Red Gemstone",
+      "717": "Blue Gemstone",
+      "730": "1carat Diamond",
+      "1088": "Morroc Solution"
+    }
+  }
+}

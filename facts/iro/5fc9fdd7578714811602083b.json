@@ -1,0 +1,156 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/999.png",
+      "alt": "999.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1036.png",
+      "alt": "1036.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1037.png",
+      "alt": "1037.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1035.png",
+      "alt": "1035.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2613.png",
+      "alt": "2613.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/amatsu.png",
+      "alt": "amatsu.png",
+      "section": "The Prince of Space",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gef_dun03.png",
+      "alt": "gef_dun03.png",
+      "section": "The Prince of Space",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/abyss_03.png",
+      "alt": "abyss_03.png",
+      "section": "The Prince of Space",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "999": "Steel",
+        "1036": "Dragon Scale",
+        "1037": "Dragon Tail",
+        "1035": "Dragon Canine",
+        "2613": "Diamond Ring"
+      },
+      "condition": "3 Steel 20 Dragon Scale 10 Dragon Tail 4 Dragon Canine 1 Diamond Ring"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "9022": "Green Petite Egg",
+        "5453": "Copper Dragonhelm"
+      },
+      "condition": "2012 - Green Petite Egg Copper Dragonhelm"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2012_Lunar_New_Year_Event",
+  "revision": 59486,
+  "fetched": "2026-12-25T09:23:54+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "60"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "3 Steel 20 Dragon Scale 10 Dragon Tail 4 Dragon Canine 1 Diamond Ring"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "1,500,000 ( VIP ) 1,000,000 (Non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "1,200,000 (VIP) 800,000 (Non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "2012 - Green Petite Egg Copper Dragonhelm"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "amatsu",
+      124,
+      119
+    ]
+  ],
+  "entities": {
+    "item": {
+      "999": "Steel",
+      "1036": "Dragon Scale",
+      "1037": "Dragon Tail",
+      "1035": "Dragon Canine",
+      "2613": "Diamond Ring",
+      "9022": "Green Petite Egg",
+      "5453": "Copper Dragonhelm",
+      "5452": "Silver Dragonhelm",
+      "5451": "Gold Dragonhelm"
+    },
+    "monster": {
+      "1203": "Mysteltainn"
+    }
+  }
+}

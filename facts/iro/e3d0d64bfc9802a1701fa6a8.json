@@ -1,0 +1,117 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/523.png",
+      "alt": "523.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6497.png",
+      "alt": "6497.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ma_fild01.png",
+      "alt": "ma_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/18/Malaya-DhongTheGuard.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Malaya-DhongTheGuard.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6a/Malaya-KikoInMumbaki.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Malaya-KikoInMumbaki.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "523": "Holy Water"
+      },
+      "condition": "10 Holy Water"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6497": "Lesser Agimat"
+      },
+      "condition": "1 Lesser Agimat"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Purified_Bones",
+  "revision": 74448,
+  "fetched": "2026-12-25T09:29:58+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "100"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Holy Water"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Cautious Village"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "200,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "200,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Lesser Agimat"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "523": "Holy Water",
+      "6497": "Lesser Agimat",
+      "6507": "Evil Spirit Bones"
+    }
+  }
+}

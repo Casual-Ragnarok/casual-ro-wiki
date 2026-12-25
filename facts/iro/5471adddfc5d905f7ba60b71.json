@@ -1,0 +1,153 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen.png",
+      "alt": "geffen.png",
+      "section": "Romero and Ghouliet",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_church.png",
+      "alt": "gl_church.png",
+      "section": "Romero and Ghouliet",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ejob_star.png",
+      "alt": "ejob_star.png",
+      "section": "Romero and Ghouliet",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "610": "Yggdrasil Leaf",
+        "608": "Yggdrasil Seed",
+        "607": "Yggdrasilberry",
+        "929": "Immortal Heart",
+        "724": "Cursed Ruby",
+        "1000": "Star Crumb"
+      },
+      "condition": "5 Yggdrasil Leaf 3 Yggdrasil Seed 3 Yggdrasilberry 44 Immortal Heart 1 Cursed Ruby 3 Star Crumb"
+    },
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "932": "Skel-Bone",
+        "934": "Memento",
+        "957": "Decayed Nail"
+      },
+      "condition": "10 Skel-Bone , 5 Memento , 20 Decayed Nail"
+    },
+    {
+      "table": 2,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "608": "Yggdrasil Seed",
+        "12373": "Boy's Pure Heart",
+        "12370": "Girl's Naivety"
+      },
+      "condition": "5 Yggdrasil Seed , 2 Boy's Pure Heart , 2 Girl's Naivety"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Valentine's_Day_Event_(2014-02-12)~(2014-03-05)",
+  "revision": 49988,
+  "fetched": "2026-12-25T09:32:16+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "5 Yggdrasil Leaf 3 Yggdrasil Seed 3 Yggdrasilberry 44 Immortal Heart 1 Cursed Ruby 3 Star Crumb"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Huge Jewelry'"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "?"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Skel-Bone , 5 Memento , 20 Decayed Nail"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "40 Gargoyle"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "300,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "300,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "5 Yggdrasil Seed , 2 Boy's Pure Heart , 2 Girl's Naivety"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "geffen",
+      35,
+      122
+    ],
+    [
+      "gl_church",
+      153,
+      95
+    ],
+    [
+      "ejob_star",
+      35,
+      31
+    ]
+  ],
+  "entities": {
+    "item": {
+      "610": "Yggdrasil Leaf",
+      "608": "Yggdrasil Seed",
+      "607": "Yggdrasilberry",
+      "929": "Immortal Heart",
+      "724": "Cursed Ruby",
+      "1000": "Star Crumb",
+      "523": "Holy Water",
+      "12020": "Cursed Water",
+      "560": "Handmade White Chocolate",
+      "932": "Skel-Bone",
+      "934": "Memento",
+      "957": "Decayed Nail",
+      "12373": "Boy's Pure Heart",
+      "12370": "Girl's Naivety"
+    },
+    "monster": {
+      "1253": "Gargoyle"
+    }
+  }
+}

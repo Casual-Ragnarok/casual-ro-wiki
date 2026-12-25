@@ -1,0 +1,150 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/8/84/O%27Reily.PNG/250px-O%27Reily.PNG",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:O%27Reily.PNG",
+      "variants": "/w/images/8/84/O%27Reily.PNG 2x",
+      "original": "https://irowiki.org/w/images/8/84/O%27Reily.PNG"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/0/0b/Dr.Azzy.png/250px-Dr.Azzy.png",
+      "alt": "",
+      "section": "Quest Path A",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Dr.Azzy.png",
+      "variants": "/w/images/0/0b/Dr.Azzy.png 2x",
+      "original": "https://irowiki.org/w/images/0/0b/Dr.Azzy.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/9/93/StrangeKnight.png/250px-StrangeKnight.png",
+      "alt": "",
+      "section": "Quest Path B",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:StrangeKnight.png",
+      "variants": "/w/images/9/93/StrangeKnight.png 2x",
+      "original": "https://irowiki.org/w/images/9/93/StrangeKnight.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/47/Bakery.png",
+      "alt": "",
+      "section": "Quest Path B",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Bakery.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/c/c0/Jorge.PNG/250px-Jorge.PNG",
+      "alt": "",
+      "section": "Quest Path B",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Jorge.PNG",
+      "variants": "/w/images/c/c0/Jorge.PNG 2x",
+      "original": "https://irowiki.org/w/images/c/c0/Jorge.PNG"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/0/0b/Dr.Azzy.png/250px-Dr.Azzy.png",
+      "alt": "",
+      "section": "Quest Path B",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Dr.Azzy.png",
+      "variants": "/w/images/0/0b/Dr.Azzy.png 2x",
+      "original": "https://irowiki.org/w/images/0/0b/Dr.Azzy.png"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1037": "Dragon Tail",
+        "1035": "Dragon Canine",
+        "509": "White Herb"
+      },
+      "condition": "1 Dragon Tail , 2 Dragon Canine , 5 White Herb"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "1907": "Guitar"
+      },
+      "condition": "1 Guitar [0]"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "18565": "St. Patrick's Hat",
+        "12135": "Green Ale"
+      },
+      "condition": "1 St. Patrick's Hat (once) 10 Green Ale"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2013_St._Patrick's_Day_Event",
+  "revision": 48214,
+  "fetched": "2026-12-25T09:24:01+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "45"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Dragon Tail , 2 Dragon Canine , 5 White Herb"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "1 Guitar [0]"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "10,000"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "15 Grain Fed Cramp"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "500,000 ( VIP ) 250,000 (Non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "500,000 ( VIP ) 250,000 (Non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 St. Patrick's Hat (once) 10 Green Ale"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1037": "Dragon Tail",
+      "1035": "Dragon Canine",
+      "509": "White Herb",
+      "1907": "Guitar",
+      "18565": "St. Patrick's Hat",
+      "12135": "Green Ale"
+    },
+    "monster": {
+      "1209": "Grain Fed Cramp"
+    }
+  }
+}

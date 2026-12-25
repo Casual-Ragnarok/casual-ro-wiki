@@ -1,0 +1,132 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/eclage.png",
+      "alt": "eclage.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/eclage.png",
+      "alt": "eclage.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_fild01.png",
+      "alt": "ecl_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_fild01.png",
+      "alt": "ecl_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/eclage.png",
+      "alt": "eclage.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6081": "Splendide Coins",
+        "607": "Yggdrasilberries",
+        "608": "Yggdrasil Seed",
+        "645": "Concentration Potions",
+        "6558": "Pile Of Acorns"
+      },
+      "condition": "2 Splendide Coins , 2 Yggdrasilberries , 1 Yggdrasil Seed , 3 Concentration Potions , 20 Pile Of Acorns"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Mysterious_Robbery",
+  "revision": 51505,
+  "fetched": "2026-12-25T09:29:15+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "120"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "10,000"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "30 Petals , 5 Menblatt"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "1,500,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "750,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "2 Splendide Coins , 2 Yggdrasilberries , 1 Yggdrasil Seed , 3 Concentration Potions , 20 Pile Of Acorns"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "eclage",
+      156,
+      54
+    ],
+    [
+      "eclage",
+      164,
+      102
+    ],
+    [
+      "ecl_fild01",
+      98,
+      299
+    ],
+    [
+      "eclage",
+      222,
+      131
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "2364": "Petals",
+      "2363": "Menblatt"
+    },
+    "item": {
+      "6081": "Splendide Coins",
+      "607": "Yggdrasilberries",
+      "608": "Yggdrasil Seed",
+      "645": "Concentration Potions",
+      "6558": "Pile Of Acorns",
+      "2916": "Fairy Wing"
+    }
+  }
+}

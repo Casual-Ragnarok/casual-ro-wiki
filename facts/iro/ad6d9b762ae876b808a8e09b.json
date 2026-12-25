@@ -1,0 +1,73 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mid_camp.png",
+      "alt": "mid_camp.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mid_camp.png",
+      "alt": "mid_camp.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "7444": "Treasure Box"
+      },
+      "condition": "1 Treasure Box"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Rin's_Request",
+  "revision": 87182,
+  "fetched": "2026-12-25T09:30:15+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "70"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Started Two Tribes (To the point where you enter the Dungeon)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Treasure Box"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "mid_camp",
+      192,
+      239
+    ],
+    [
+      "mid_camp",
+      146,
+      306
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7444": "Treasure Box"
+    },
+    "monster": {
+      "2026": "Runaway Dandelion"
+    }
+  }
+}

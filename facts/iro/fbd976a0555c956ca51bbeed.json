@@ -1,0 +1,250 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/12049.png",
+      "alt": "12049.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7098.png",
+      "alt": "7098.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/970.png",
+      "alt": "970.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7035.png",
+      "alt": "7035.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7097.png",
+      "alt": "7097.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6f/Zgang_wanted.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Zgang_wanted.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bb/Zgang_chief.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Zgang_chief.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/ca/Zgang_valdes.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Zgang_valdes.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/cmd_fild07.png",
+      "alt": "cmd_fild07.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/cmd_fild07.png",
+      "alt": "cmd_fild07.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_fild17.png",
+      "alt": "moc_fild17.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "12049": "Morroc Fruit Wine",
+        "7098": "Live Coal",
+        "970": "Alcohol",
+        "7035": "Matchstick",
+        "7097": "Burning Heart"
+      },
+      "condition": "5 Morroc Fruit Wine (INT +4 Food) 20 Live Coal 2 Alcohol 1 Matchstick 10 Burning Heart"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Z-Gang_Quest",
+  "revision": 61266,
+  "fetched": "2026-12-25T09:21:05+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "70"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "5 Morroc Fruit Wine (INT +4 Food) 20 Live Coal 2 Alcohol 1 Matchstick 10 Burning Heart"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "100,000"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      150,
+      326
+    ],
+    [
+      "prontera",
+      205,
+      157
+    ],
+    [
+      "cmd_fild07",
+      193,
+      117
+    ],
+    [
+      "payon",
+      244,
+      62
+    ],
+    [
+      "moc_ruins",
+      90,
+      67
+    ],
+    [
+      "moc_ruins",
+      75,
+      171
+    ],
+    [
+      "payon",
+      192,
+      176
+    ],
+    [
+      "moc_fild17",
+      209,
+      234
+    ]
+  ],
+  "entities": {
+    "item": {
+      "12049": "Morroc Fruit Wine",
+      "7098": "Live Coal",
+      "970": "Alcohol",
+      "7035": "Matchstick",
+      "7097": "Burning Heart"
+    },
+    "monster": {
+      "1196": "Skel Prisoners",
+      "1403": "Antique Firelock",
+      "1497": "Wooden Golems",
+      "7102": "Nightmare"
+    }
+  }
+}

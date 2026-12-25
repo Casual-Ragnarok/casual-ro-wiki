@@ -1,0 +1,127 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/504.png",
+      "alt": "504.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/603.png",
+      "alt": "603.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hu_in01.png",
+      "alt": "hu_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hu_fild06.png",
+      "alt": "hu_fild06.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hu_in.png",
+      "alt": "hu_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "504": "White Potion"
+      },
+      "condition": "1 White Potion"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "603": "Old Blue Box"
+      },
+      "condition": "1 Old Blue Box"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Medicine_Quest",
+  "revision": 70874,
+  "fetched": "2026-12-25T09:20:04+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "50"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 White Potion"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "5,000 ( VIP ) -OR- 7,500 (Non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Old Blue Box"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "hugel",
+      153,
+      153
+    ],
+    [
+      "hu_in01",
+      387,
+      245
+    ],
+    [
+      "hu_fild06",
+      34,
+      123
+    ],
+    [
+      "hu_in",
+      372,
+      254
+    ]
+  ],
+  "entities": {
+    "item": {
+      "504": "White Potion",
+      "603": "Old Blue Box"
+    }
+  }
+}

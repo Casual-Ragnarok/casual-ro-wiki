@@ -1,0 +1,63 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "Hugel Path",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "538": "Well-baked Cookies"
+      },
+      "condition": "20 Well-baked Cookies"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Valentine's_Day_Event_(2010/02/11)_~_(2010/02/25)",
+  "revision": 49902,
+  "fetched": "2026-12-25T09:32:13+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "20"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "20 Well-baked Cookies"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "90,000"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "5 Yggdrasilberry , Random Pet Egg"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "hugel",
+      102,
+      148
+    ]
+  ],
+  "entities": {
+    "item": {
+      "538": "Well-baked Cookies",
+      "607": "Yggdrasilberry"
+    }
+  }
+}

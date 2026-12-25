@@ -1,0 +1,132 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "Quest Begin:",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/71/Noyee.jpg",
+      "alt": "",
+      "section": "Quest Begin:",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Noyee.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "Quest Begin:",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a0/Cukurehouse.jpg",
+      "alt": "",
+      "section": "Quest Begin:",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Cukurehouse.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6e/Cukure.jpg",
+      "alt": "",
+      "section": "Quest Begin:",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Cukure.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "4th room (Far Top Room)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/69/Taopractitioner.jpg",
+      "alt": "",
+      "section": "4th room (Far Top Room)",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Taopractitioner.jpg",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Seal_of_Sleipnir",
+  "revision": 80582,
+  "fetched": "2026-12-25T09:30:36+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "70"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "15 Types of Fish/Water Items (9 of each Type),"
+      ],
+      [
+        "Requirements",
+        "Quest Corequisite(s)",
+        "Stop Metto's Research"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "80 KVM Badges"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "yuno",
+      164,
+      200
+    ],
+    [
+      "yuno",
+      217,
+      176
+    ],
+    [
+      "payon",
+      81,
+      171
+    ]
+  ],
+  "entities": {
+    "item": {
+      "1054": "Ancient Lips",
+      "1053": "Ancient Tooth",
+      "966": "Clam Flesh",
+      "965": "Clam Shell",
+      "961": "Conch",
+      "7013": "Coral Reef",
+      "964": "Crab Shell",
+      "1051": "Detonator",
+      "951": "Fin",
+      "1023": "Fish Tail",
+      "956": "Gill",
+      "950": "Mermaid's Heart",
+      "960": "Nipper",
+      "963": "Sharp Scale",
+      "1052": "Single Cell",
+      "1024": "Squid Ink",
+      "918": "Sticky Webfoot",
+      "959": "Stinky Scale",
+      "1050": "Tendon",
+      "962": "Tentacle",
+      "5305": "Pirate Dagger",
+      "2626": "Rosary [1",
+      "2308": "Mantle [1"
+    }
+  }
+}

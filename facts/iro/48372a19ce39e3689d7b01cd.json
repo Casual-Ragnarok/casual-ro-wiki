@@ -1,0 +1,118 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/airplane.png",
+      "alt": "airplane.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/da/Kain_Himere.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Kain_Himere.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbroch.png",
+      "alt": "einbroch.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b7/Elle_Cherno.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Elle_Cherno.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbroch.png",
+      "alt": "einbroch.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bf/Tarsha_Cherno.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Tarsha_Cherno.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbech.png",
+      "alt": "einbech.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/95/Tree_AirshipTicketQuest.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Tree_AirshipTicketQuest.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "7311": "Free Ticket for Flyship"
+      },
+      "condition": "4 Free Ticket for Flyship"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Airship_Ticket_Quest",
+  "revision": 52689,
+  "fetched": "2026-12-25T09:18:39+00:00",
+  "fields": [
+    [
+      [
+        "Rewards",
+        "Item(s)",
+        "4 Free Ticket for Flyship"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "airplane",
+      50,
+      61
+    ],
+    [
+      "einbroch",
+      252,
+      200
+    ],
+    [
+      "einbroch",
+      276,
+      233
+    ],
+    [
+      "einbech",
+      47,
+      107
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7311": "Free Ticket for Flyship"
+    }
+  }
+}

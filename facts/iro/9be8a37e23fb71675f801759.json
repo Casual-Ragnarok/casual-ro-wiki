@@ -1,0 +1,99 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/umbala.png",
+      "alt": "umbala.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/umbala.png",
+      "alt": "umbala.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "2278": "Mr. Smile"
+      },
+      "condition": "1 Mr. Smile , Various Elemental Stones"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "717": "Blue Gemstone",
+        "716": "Red Gemstone"
+      },
+      "condition": "1 Blue Gemstone , 1 Red Gemstone"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Ore_Downgrading",
+  "revision": 68181,
+  "fetched": "2026-12-25T09:29:35+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Mr. Smile , Various Elemental Stones"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "1 Blue Gemstone , 1 Red Gemstone"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Umbala Language Quest"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Elemental Stone(s)"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "umbala",
+      216,
+      190
+    ],
+    [
+      "umbala",
+      68,
+      253
+    ]
+  ],
+  "entities": {
+    "item": {
+      "2278": "Mr. Smile",
+      "717": "Blue Gemstone",
+      "716": "Red Gemstone",
+      "996": "Rough Wind",
+      "992": "Wind of Verdures",
+      "995": "Mystic Frozen",
+      "991": "Crystal Blues",
+      "994": "Flame Heart",
+      "990": "Red Blood",
+      "997": "Great Nature",
+      "993": "Green Lives",
+      "1013": "Rainbow Shells",
+      "946": "Snail's Shells",
+      "904": "Scorpion Tails",
+      "947": "Horns"
+    }
+  }
+}

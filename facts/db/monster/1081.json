@@ -1,0 +1,338 @@
+{
+  "name": "Yellow Plant",
+  "level": 1,
+  "drops": [
+    [
+      "508",
+      "Yellow Herb",
+      "55.00%"
+    ],
+    [
+      "712",
+      "Flower",
+      "10.00%"
+    ],
+    [
+      "711",
+      "Shoot",
+      "10.00%"
+    ],
+    [
+      "905",
+      "Stem",
+      "5.00%"
+    ],
+    [
+      "7937",
+      "Poison Herb Amoena",
+      "3.00%"
+    ],
+    [
+      "707",
+      "Singing Plant",
+      "0.06%"
+    ],
+    [
+      "914",
+      "Fluff",
+      "5.00%"
+    ],
+    [
+      "2269",
+      "Romantic Flower",
+      "0.03%"
+    ]
+  ],
+  "maps": [
+    [
+      "cmd_fild06",
+      "Comodo Field 06",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "cmd_fild08",
+      "Comodo Field 08",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "ein_fild03",
+      "Einbroch Field 03",
+      "Field",
+      "??, After 1 minute"
+    ],
+    [
+      "ein_fild04",
+      "Einbroch Field 04",
+      "Field",
+      "??, After 1 minute"
+    ],
+    [
+      "ein_fild06",
+      "Einbroch Field 06",
+      "Field",
+      "??, After 2 minutes"
+    ],
+    [
+      "ein_fild07",
+      "Einbroch Field 07",
+      "Field",
+      "??, After 2 minutes"
+    ],
+    [
+      "ein_fild08",
+      "Einbroch Field 08",
+      "Field",
+      "??, After 2 minutes"
+    ],
+    [
+      "ein_fild09",
+      "Einbroch Field 09",
+      "Field",
+      "??, After 2 minutes"
+    ],
+    [
+      "hu_fild04",
+      "Hugel Field 04",
+      "Field",
+      "??, --"
+    ],
+    [
+      "hu_fild06",
+      "Hugel Field 06",
+      "Field",
+      "??, After 10 minutes"
+    ],
+    [
+      "yuno_fild01",
+      "Juno Field 01",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "yuno_fild02",
+      "Juno Field 02",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "yuno_fild03",
+      "Juno Field 03",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "yuno_fild04",
+      "Juno Field 04",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "yuno_fild06",
+      "Juno Field 06",
+      "Field",
+      "??, --"
+    ],
+    [
+      "yuno_fild07",
+      "Juno Field 07",
+      "Field",
+      "??, After 3 minutes"
+    ],
+    [
+      "yuno_fild08",
+      "Juno Field 08",
+      "Field",
+      "??, After 3 minutes"
+    ],
+    [
+      "yuno_fild09",
+      "Juno Field 09",
+      "Field",
+      "??, After 3 minutes"
+    ],
+    [
+      "yuno_fild11",
+      "Juno Field 11",
+      "Field",
+      "??, After 3 minutes"
+    ],
+    [
+      "lhz_fild01",
+      "Lighthalzen Field 01",
+      "Field",
+      "??, After 1 minute"
+    ],
+    [
+      "lhz_fild02",
+      "Lighthalzen Field 02",
+      "Field",
+      "??, After 1 minute"
+    ],
+    [
+      "lou_fild01",
+      "Louyang Field",
+      "Field",
+      "??, --"
+    ],
+    [
+      "mosk_fild02",
+      "Moscovia Field",
+      "Field",
+      "??, --"
+    ],
+    [
+      "odin_tem01",
+      "Odin Shrine 01",
+      "Field",
+      "5, After 10 minutes"
+    ],
+    [
+      "prt_fild09",
+      "Prontera Field 09",
+      "Field",
+      "??, After 6 minutes"
+    ],
+    [
+      "ra_fild12",
+      "Rachel Field 12",
+      "Field",
+      "??, --"
+    ],
+    [
+      "moc_fild01",
+      "Sograt Desert 01",
+      "Field",
+      "??, After 15 minutes"
+    ],
+    [
+      "moc_fild02",
+      "Sograt Desert 02",
+      "Field",
+      "??, After 3 minutes"
+    ],
+    [
+      "moc_fild07",
+      "Sograt Desert 07",
+      "Field",
+      "??, After 6 minutes"
+    ],
+    [
+      "moc_fild12",
+      "Sograt Desert 12",
+      "Field",
+      "??, After 3 minutes"
+    ],
+    [
+      "moc_fild13",
+      "Sograt Desert 13",
+      "Field",
+      "??, After 3 minutes"
+    ],
+    [
+      "moc_fild17",
+      "Sograt Desert 17",
+      "Field",
+      "??, After 3 minutes"
+    ],
+    [
+      "moc_fild18",
+      "Sograt Desert 18",
+      "Field",
+      "??, After 3 minutes"
+    ],
+    [
+      "um_fild01",
+      "Umbala Field 01",
+      "Field",
+      "??, After 3 minutes"
+    ],
+    [
+      "um_fild02",
+      "Umbala Field 02",
+      "Field",
+      "??, After 3 minutes"
+    ],
+    [
+      "um_fild04",
+      "Umbala Field 04",
+      "Field",
+      "??, After 3 minutes"
+    ],
+    [
+      "ve_fild01",
+      "Veins Field 01",
+      "Field",
+      "??, --"
+    ],
+    [
+      "ve_fild02",
+      "Veins Field 02",
+      "Field",
+      "??, --"
+    ],
+    [
+      "ve_fild03",
+      "Veins Field 03",
+      "Field",
+      "??, --"
+    ],
+    [
+      "ve_fild04",
+      "Veins Field 04",
+      "Field",
+      "??, --"
+    ],
+    [
+      "gef_dun00",
+      "Geffen Dungeon 1",
+      "Dungeon",
+      "1, After 10 minutes"
+    ],
+    [
+      "yggdrasil01",
+      "Hvergelmir's Fountain",
+      "Dungeon",
+      "5, After 20 minutes"
+    ],
+    [
+      "gon_dun01",
+      "Kunlun Dungeon 1",
+      "Dungeon",
+      "10, --"
+    ],
+    [
+      "gon_dun02",
+      "Kunlun Dungeon 2",
+      "Dungeon",
+      "10, --"
+    ],
+    [
+      "prt_maze01",
+      "Labyrinth Forest 1",
+      "Dungeon",
+      "2, After 30 minutes"
+    ],
+    [
+      "prt_maze03",
+      "Labyrinth Forest 3",
+      "Dungeon",
+      "1, After 30 minutes"
+    ],
+    [
+      "mosk_dun03",
+      "Moscovia Dungeon 3",
+      "Dungeon",
+      "10, --"
+    ],
+    [
+      "pay_dun03",
+      "Payon Cave 4",
+      "Dungeon",
+      "1, After 10 minutes"
+    ]
+  ],
+  "url": "https://db.irowiki.org/db/monster-info/1081/",
+  "fetched": "2026-12-25T09:23:15+00:00"
+}

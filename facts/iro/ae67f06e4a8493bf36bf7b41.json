@@ -1,0 +1,169 @@
+{
+  "step_index": [
+    {
+      "section": "Shrink Skill Quest",
+      "order": 1,
+      "coordinates": [
+        [
+          "geffen",
+          "110",
+          "117"
+        ],
+        [
+          "gef_fild13",
+          "297",
+          "242"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Geffen"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/geffen.png",
+        "https://db.irowiki.org/image/map/normal/gef_fild13.png"
+      ]
+    },
+    {
+      "section": "Shrink Skill Quest",
+      "order": 2,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Shrink Skill Quest",
+      "order": 3,
+      "coordinates": [
+        [
+          "prt_church",
+          "87",
+          "125"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Prontera"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/prt_church.png"
+      ]
+    },
+    {
+      "section": "Shrink Skill Quest",
+      "order": 4,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Shrink Skill Quest",
+      "order": 5,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Shrink Skill Quest",
+      "order": 6,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Shrink"
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen.png",
+      "alt": "geffen.png",
+      "section": "Shrink Skill Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gef_fild13.png",
+      "alt": "gef_fild13.png",
+      "section": "Shrink Skill Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_church.png",
+      "alt": "prt_church.png",
+      "section": "Shrink Skill Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "501": "Red Potion",
+        "938": "Sticky Mucus",
+        "713": "Empty Bottles",
+        "909": "Jellopy",
+        "1003": "Coal",
+        "7053": "Cyfar",
+        "514": "Grape",
+        "619": "Unripe Apple"
+      },
+      "condition": "1 Red Potion , 20 Sticky Mucus , 3 Empty Bottles , 5 Jellopy , 1 Coal , 3 Cyfar , 1 Grape , 1 Unripe Apple"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Crusader_Skill_Quest",
+  "revision": 56964,
+  "fetched": "2026-12-25T12:27:53+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Crusader"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Red Potion , 20 Sticky Mucus , 3 Empty Bottles , 5 Jellopy , 1 Coal , 3 Cyfar , 1 Grape , 1 Unripe Apple"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Shrink"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "geffen",
+      110,
+      117
+    ],
+    [
+      "gef_fild13",
+      297,
+      242
+    ],
+    [
+      "prt_church",
+      87,
+      125
+    ]
+  ],
+  "entities": {
+    "item": {
+      "501": "Red Potion",
+      "938": "Sticky Mucus",
+      "713": "Empty Bottles",
+      "909": "Jellopy",
+      "1003": "Coal",
+      "7053": "Cyfar",
+      "514": "Grape",
+      "619": "Unripe Apple"
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "step_index": [
+    {
+      "section": "",
+      "order": 1,
+      "coordinates": [
+        [
+          "aldebaran",
+          "116",
+          "63"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Al_De_Baran",
+        "https://irowiki.org/wiki/File:SuperNovice-Tzerero.png"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/aldebaran.png",
+        "https://irowiki.org/w/images/thumb/1/10/SuperNovice-Tzerero.png/250px-SuperNovice-Tzerero.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 2,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 3,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Super_Novice"
+      ],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 4,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Super_Novice"
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/907.png",
+      "alt": "907.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/938.png",
+      "alt": "938.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2339.png",
+      "alt": "2339.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/aldebaran.png",
+      "alt": "aldebaran.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/1/10/SuperNovice-Tzerero.png/250px-SuperNovice-Tzerero.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:SuperNovice-Tzerero.png",
+      "variants": "/w/images/1/10/SuperNovice-Tzerero.png 2x",
+      "original": "https://irowiki.org/w/images/1/10/SuperNovice-Tzerero.png"
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/907.png",
+      "alt": "907.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/938.png",
+      "alt": "938.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "907": "Resin",
+        "938": "Sticky Mucus"
+      },
+      "condition": "30 Resin 30 Sticky Mucus"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "2339": "Pantie"
+      },
+      "condition": "Pantie"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Super_Novice_Job_Change_Guide",
+  "revision": 62075,
+  "fetched": "2026-12-25T12:55:49+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "45"
+      ],
+      [
+        "Requirements",
+        "Job Level",
+        "10"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Novice"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Resin 30 Sticky Mucus"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Pantie"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Jobchange to Super Novice"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "aldebaran",
+      116,
+      63
+    ]
+  ],
+  "entities": {
+    "item": {
+      "907": "Resin",
+      "938": "Sticky Mucus",
+      "2339": "Pantie"
+    }
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2541.png",
+      "alt": "2541.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2383.png",
+      "alt": "2383.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7839.png",
+      "alt": "7839.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7835.png",
+      "alt": "7835.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7830.png",
+      "alt": "7830.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7836.png",
+      "alt": "7836.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7831.png",
+      "alt": "7831.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7837.png",
+      "alt": "7837.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7832.png",
+      "alt": "7832.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7838.png",
+      "alt": "7838.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7833.png",
+      "alt": "7833.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2513.png",
+      "alt": "2513.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7834.png",
+      "alt": "7834.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7063.png",
+      "alt": "7063.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7510.png",
+      "alt": "7510.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7291.png",
+      "alt": "7291.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2357.png",
+      "alt": "2357.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7293.png",
+      "alt": "7293.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/969.png",
+      "alt": "969.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/985.png",
+      "alt": "985.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/985.png",
+      "alt": "985.png",
+      "section": "Ingredients",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "2541": "Asprika",
+        "2383": "Brynhild"
+      },
+      "condition": "Asprika -OR- Brynhild and 1 Valkyrie's Gift"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/God_Items_Quest_2",
+  "revision": 64021,
+  "fetched": "2026-12-25T09:19:41+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Party",
+        "16-20 Players"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Varies (See Table )"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Asprika -OR- Brynhild and 1 Valkyrie's Gift"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "2541": "Asprika",
+      "2383": "Brynhild",
+      "7839": "Crystal Key",
+      "7835": "Dusk Glow",
+      "7830": "Goddess Tear",
+      "7836": "Dawn Essence",
+      "7831": "Valkyrie's Token",
+      "7837": "Cold Moonlight",
+      "7832": "Brynhild Armor Piece",
+      "7838": "Hazy Starlight",
+      "7833": "Hero Remains",
+      "2513": "Heavenly Maiden Robe [1]",
+      "7834": "Andvari's Ring",
+      "7063": "Soft Feather",
+      "7510": "Valhala's Flower",
+      "7291": "Agate",
+      "2357": "Valkyrian Armor [1]",
+      "7293": "Rose Quartz",
+      "969": "Gold",
+      "985": "Elunium"
+    },
+    "monster": {
+      "1930": "Piamette"
+    }
+  }
+}

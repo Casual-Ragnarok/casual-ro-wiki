@@ -1,0 +1,186 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/7350.png",
+      "alt": "7350.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1201.png",
+      "alt": "1201.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lighthalzen.png",
+      "alt": "lighthalzen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lighthalzen.png",
+      "alt": "lighthalzen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/29/Maku-Friendship.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Maku-Friendship.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lhz_in02.png",
+      "alt": "lhz_in02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/19/Digotz.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Digotz.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in04.png",
+      "alt": "yuno_in04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3c/Student-Friendship.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Student-Friendship.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in04.png",
+      "alt": "yuno_in04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/95/PassionateStudent-Friendship.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:PassionateStudent-Friendship.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in04.png",
+      "alt": "yuno_in04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/ff/Book-Friendship.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Book-Friendship.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "7350": "Pass",
+        "1201": "Knife [3]"
+      },
+      "condition": "Pass Knife [3]"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Friendship_Quest",
+  "revision": 72459,
+  "fetched": "2026-12-25T09:19:38+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "50"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Varies [EXP is given in Two (2) parts]"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Pass Knife [3]"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Bruspetti Quest"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "lighthalzen",
+      337,
+      232
+    ],
+    [
+      "lighthalzen",
+      267,
+      200
+    ],
+    [
+      "lhz_in02",
+      201,
+      210
+    ],
+    [
+      "yuno_in04",
+      107,
+      14
+    ],
+    [
+      "yuno_in04",
+      96,
+      106
+    ],
+    [
+      "yuno_in04",
+      167,
+      115
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7350": "Pass",
+      "1201": "Knife [3]",
+      "7351": "Friend's Diary"
+    }
+  }
+}

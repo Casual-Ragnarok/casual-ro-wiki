@@ -1,0 +1,266 @@
+{
+  "name": "Shining Plant",
+  "level": 1,
+  "drops": [
+    [
+      "510",
+      "Blue Herb",
+      "55.00%"
+    ],
+    [
+      "508",
+      "Yellow Herb",
+      "10.00%"
+    ],
+    [
+      "509",
+      "White Herb",
+      "10.00%"
+    ],
+    [
+      "710",
+      "Illusion Flower",
+      "0.06%"
+    ],
+    [
+      "608",
+      "Yggdrasil Seed",
+      "0.21%"
+    ],
+    [
+      "7938",
+      "Light Granule",
+      "5.00%"
+    ],
+    [
+      "607",
+      "Yggdrasil Berry",
+      "0.51%"
+    ],
+    [
+      "714",
+      "Emperium",
+      "0.02%"
+    ]
+  ],
+  "maps": [
+    [
+      "cmd_fild01",
+      "Comodo Field 01",
+      "Field",
+      "1, After 30 minutes"
+    ],
+    [
+      "cmd_fild03",
+      "Comodo Field 03",
+      "Field",
+      "3, After 30 minutes"
+    ],
+    [
+      "gef_fild02",
+      "Geffen Field 02",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "gef_fild06",
+      "Geffen Field 06",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "gef_fild07",
+      "Geffen Field 07",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "glast_01",
+      "Glast Heim",
+      "Field",
+      "1, After 30 minutes"
+    ],
+    [
+      "yuno_fild01",
+      "Juno Field 01",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "yuno_fild03",
+      "Juno Field 03",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "gon_fild01",
+      "Kunlun Field",
+      "Field",
+      "??, --"
+    ],
+    [
+      "mjolnir_01",
+      "Mt. Mjolnir 01",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "mjolnir_03",
+      "Mt. Mjolnir 03",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "mjolnir_04",
+      "Mt. Mjolnir 04",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "mjolnir_05",
+      "Mt. Mjolnir 05",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "mjolnir_10",
+      "Mt. Mjolnir 10",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "odin_tem03",
+      "Odin Shrine 03",
+      "Field",
+      "10, After 30 minutes"
+    ],
+    [
+      "pay_fild04",
+      "Payon Forest 04",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "pay_fild06",
+      "Payon Forest 06",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "pay_fild08",
+      "Payon Forest 08",
+      "Field",
+      "??, After 1 hour"
+    ],
+    [
+      "pay_fild09",
+      "Payon Forest 09",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "prt_fild00",
+      "Prontera Field 00",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "prt_fild02",
+      "Prontera Field 02",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "prt_fild10",
+      "Prontera Field 10",
+      "Field",
+      "??, After 30 minutes"
+    ],
+    [
+      "moc_fild11",
+      "Sograt Desert 11",
+      "Field",
+      "1, After 30 seconds"
+    ],
+    [
+      "um_fild01",
+      "Umbala Field 01",
+      "Field",
+      "??, After 3 minutes"
+    ],
+    [
+      "um_fild03",
+      "Umbala Field 03",
+      "Field",
+      "??, After 3 minutes"
+    ],
+    [
+      "um_fild04",
+      "Umbala Field 04",
+      "Field",
+      "??, After 3 minutes"
+    ],
+    [
+      "ve_fild01",
+      "Veins Field 01",
+      "Field",
+      "??, After 16 minutes"
+    ],
+    [
+      "bra_dun02",
+      "Brasilis Dungeon 2",
+      "Dungeon",
+      "2, (Unknown)"
+    ],
+    [
+      "gef_dun00",
+      "Geffen Dungeon 1",
+      "Dungeon",
+      "1, After 50 minutes"
+    ],
+    [
+      "gef_dun02",
+      "Geffen Dungeon 3",
+      "Dungeon",
+      "2, After 30 minutes"
+    ],
+    [
+      "yggdrasil01",
+      "Hvergelmir's Fountain",
+      "Dungeon",
+      "26, (Multiple)"
+    ],
+    [
+      "prt_maze01",
+      "Labyrinth Forest 1",
+      "Dungeon",
+      "2, After 30 minutes"
+    ],
+    [
+      "prt_maze03",
+      "Labyrinth Forest 3",
+      "Dungeon",
+      "5, After 30 minutes"
+    ],
+    [
+      "lou_dun01",
+      "Louyang Dungeon 1",
+      "Dungeon",
+      "5, --"
+    ],
+    [
+      "mosk_dun03",
+      "Moscovia Dungeon 3",
+      "Dungeon",
+      "5, --"
+    ],
+    [
+      "pay_dun04",
+      "Payon Cave 5",
+      "Dungeon",
+      "2, After 30 minutes"
+    ]
+  ],
+  "url": "https://db.irowiki.org/db/monster-info/1083/",
+  "fetched": "2026-12-25T09:23:27+00:00"
+}

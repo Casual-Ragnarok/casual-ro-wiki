@@ -1,0 +1,75 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "950": "Mermaid's Heart",
+        "7172": "Leopard Claw",
+        "1054": "Ancient Lips"
+      },
+      "condition": "20 Mermaid's Heart , 10 Leopard Claw , 3 Ancient Lips"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "11517": "Purification Potion"
+      },
+      "condition": "2 Purification Potion"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/The_Song_of_Iara",
+  "revision": 62348,
+  "fetched": "2026-12-25T09:31:50+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "Unknown"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "20 Mermaid's Heart , 10 Leopard Claw , 3 Ancient Lips"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Brasilis Dungeon Entrance Quest (Optional Portion)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "2 Purification Potion"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "60 Minutes of +10 CRIT (Optional)"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "950": "Mermaid's Heart",
+      "7172": "Leopard Claw",
+      "1054": "Ancient Lips",
+      "11517": "Purification Potion"
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/aldebaran.png",
+      "alt": "aldebaran.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/3/36/SuperNovice-Esseray.png/250px-SuperNovice-Esseray.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:SuperNovice-Esseray.png",
+      "variants": "/w/images/3/36/SuperNovice-Esseray.png 2x",
+      "original": "https://irowiki.org/w/images/3/36/SuperNovice-Esseray.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/beach_dun2.png",
+      "alt": "beach_dun2.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/68/Fishingnovice.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishingnovice.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/airplane.png",
+      "alt": "airplane.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/9/9b/Nudor-Airship.png/250px-Nudor-Airship.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Nudor-Airship.png",
+      "variants": "/w/images/9/9b/Nudor-Airship.png 2x",
+      "original": "https://irowiki.org/w/images/9/9b/Nudor-Airship.png"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "2340": "Novice Breastplate",
+        "2522": "Undershirt"
+      },
+      "condition": "1 Novice Breastplate or 1 Undershirt"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Super_Novice_Expansion_Quest",
+  "revision": 80524,
+  "fetched": "2026-12-25T09:20:46+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "99"
+      ],
+      [
+        "Requirements",
+        "Job Level",
+        "99"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Super Novice"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "100,000+"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "1000 Poring , Lunatic , Fabre , or Picky"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Novice Breastplate or 1 Undershirt"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Base & Job Level Limits Raised to 200/70 Select Second Class Skills Unlocked"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "aldebaran",
+      116,
+      63
+    ],
+    [
+      "beach_dun2",
+      119,
+      92
+    ],
+    [
+      "airplane",
+      33,
+      47
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "1002": "Poring",
+      "1063": "Lunatic",
+      "1007": "Fabre",
+      "1049": "Picky"
+    },
+    "item": {
+      "2340": "Novice Breastplate",
+      "2522": "Undershirt",
+      "2416": "Shoes",
+      "2512": "Manteau",
+      "2113": "Shield",
+      "2628": "Armlet",
+      "5112": "Super Novice Hat"
+    }
+  }
+}

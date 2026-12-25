@@ -1,0 +1,82 @@
+{
+  "step_index": [
+    {
+      "section": "Charming Wink",
+      "order": 1,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Charming Wink",
+      "order": 2,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Charming Wink",
+      "order": 3,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Charming_Wink"
+      ],
+      "images": []
+    }
+  ],
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "970": "Alcohol",
+        "736": "China",
+        "512": "Apple",
+        "513": "Banana",
+        "538": "Well Baked Cookies",
+        "747": "Crystal Mirror"
+      },
+      "condition": "1 Alcohol , 1 China , 1 Apple , 3 Banana , 5 Well Baked Cookies , 1 Crystal Mirror"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Dancer_Skill_Quest",
+  "revision": 24856,
+  "fetched": "2026-12-25T12:27:54+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Dancer"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Alcohol , 1 China , 1 Apple , 3 Banana , 5 Well Baked Cookies , 1 Crystal Mirror"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Charming Wink"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "970": "Alcohol",
+      "736": "China",
+      "512": "Apple",
+      "513": "Banana",
+      "538": "Well Baked Cookies",
+      "747": "Crystal Mirror"
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1110.png",
+      "alt": "1110.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/645.png",
+      "alt": "645.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12063.png",
+      "alt": "12063.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/519.png",
+      "alt": "519.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/518.png",
+      "alt": "518.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/502.png",
+      "alt": "502.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/503.png",
+      "alt": "503.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12111.png",
+      "alt": "12111.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9c/CowMilking-Kurupe.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:CowMilking-Kurupe.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hu_fild06.png",
+      "alt": "hu_fild06.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1110.png",
+      "alt": "1110.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4a/CowMilking-Burupu.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:CowMilking-Burupu.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9e/CowMilking-Booboo.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:CowMilking-Booboo.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/645.png",
+      "alt": "645.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9a/Cowsong.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Cowsong.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12063.png",
+      "alt": "12063.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1110": "Rapier",
+        "645": "Concentration Potion"
+      },
+      "condition": "1 Rapier , 3+ Concentration Potion (3 at a Time)"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "12063": "Fruit Mix"
+      },
+      "condition": "3 Fruit Mix (Dex +3) (Non-Repeatable)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Hugel_Cow_Milking",
+  "revision": 70872,
+  "fetched": "2026-12-25T09:27:47+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "50"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Rapier , 3+ Concentration Potion (3 at a Time)"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "10,000 (Non-Repeatable)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "3 Fruit Mix (Dex +3) (Non-Repeatable)"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "(Second-Time+ Rewards) 5 Milk -OR- 3 Honey -OR- 5 Orange Potion -OR- 5 Yellow Potion -OR- 1 Bundle of Food (Repeatable)"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "hugel",
+      57,
+      104
+    ],
+    [
+      "hu_fild06",
+      217,
+      270
+    ],
+    [
+      "hugel",
+      72,
+      101
+    ],
+    [
+      "hugel",
+      68,
+      99
+    ]
+  ],
+  "entities": {
+    "item": {
+      "1110": "Rapier",
+      "645": "Concentration Potion",
+      "12063": "Fruit Mix",
+      "519": "Milk",
+      "518": "Honey",
+      "502": "Orange Potion",
+      "503": "Yellow Potion",
+      "12111": "Bundle of Food"
+    }
+  }
+}

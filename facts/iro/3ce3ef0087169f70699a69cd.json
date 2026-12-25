@@ -1,0 +1,53 @@
+{
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7053": "Cyfar",
+        "7054": "Brigan",
+        "965": "Clam Shell",
+        "964": "Crab Shell"
+      },
+      "condition": "50 Cyfar , 10 Brigan , 15 Clam Shell , 10 Crab Shell"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "603": "Old Blue Box"
+      },
+      "condition": "1 Old Blue Box (Non-Repeatable)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/OBB_Quest",
+  "revision": 37489,
+  "fetched": "2026-12-25T09:20:11+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "50 Cyfar , 10 Brigan , 15 Clam Shell , 10 Crab Shell"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Old Blue Box (Non-Repeatable)"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7053": "Cyfar",
+      "7054": "Brigan",
+      "965": "Clam Shell",
+      "964": "Crab Shell",
+      "603": "Old Blue Box"
+    }
+  }
+}

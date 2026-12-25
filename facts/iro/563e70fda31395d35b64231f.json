@@ -1,0 +1,239 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6650.png",
+      "alt": "6650.png",
+      "section": "The owner of old ring",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "The owner of old ring",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9f/P_OldWoman.png",
+      "alt": "",
+      "section": "The owner of old ring",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:P_OldWoman.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6652.png",
+      "alt": "6652.png",
+      "section": "The memory of old photo album",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "The memory of old photo album",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d5/P_ExoticMerchant.png",
+      "alt": "",
+      "section": "The memory of old photo album",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:P_ExoticMerchant.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6653.png",
+      "alt": "6653.png",
+      "section": "Dol-Seoi's Sorrow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "Dol-Seoi's Sorrow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/35/P_StrongLookingMan.png",
+      "alt": "",
+      "section": "Dol-Seoi's Sorrow",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:P_StrongLookingMan.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6651.png",
+      "alt": "6651.png",
+      "section": "Keaton's Bracelet",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "Keaton's Bracelet",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/5a/P_DrearyMan.png",
+      "alt": "",
+      "section": "Keaton's Bracelet",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:P_DrearyMan.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6650": "Old Ring"
+      },
+      "condition": "1 Old Ring"
+    },
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6652": "Old Photo Album"
+      },
+      "condition": "1 Old Photo Album"
+    },
+    {
+      "table": 3,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6653": "Old Pill"
+      },
+      "condition": "1 Old Pill"
+    },
+    {
+      "table": 4,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6651": "Rusty Bracelet"
+      },
+      "condition": "1 Rusty Bracelet"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Timeless_Item",
+  "revision": 58006,
+  "fetched": "2026-12-25T09:31:54+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "140"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Old Ring"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "140"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Old Photo Album"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "140"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Old Pill"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "random item"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "140"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Rusty Bracelet"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "random item"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "payon",
+      157,
+      54
+    ],
+    [
+      "payon",
+      161,
+      54
+    ],
+    [
+      "payon",
+      161,
+      50
+    ],
+    [
+      "payon",
+      139,
+      68
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6650": "Old Ring",
+      "6652": "Old Photo Album",
+      "6653": "Old Pill",
+      "6651": "Rusty Bracelet"
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Fantastic Pumpkin Hat Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Pumpkin Pie Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/nif_in.png",
+      "alt": "nif_in.png",
+      "section": "Familiar Warper",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/niflheim.png",
+      "alt": "niflheim.png",
+      "section": "Familiar Warper",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "5134": "Pumpkin Hat",
+        "2226": "Cap",
+        "535": "Pumpkin"
+      },
+      "condition": "1 Pumpkin Mojo, (1 Pumpkin Hat or 1 Cap and 1 Pumpkin )"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "5202": "Fantastic Pumpkin Hat"
+      },
+      "condition": "Fantastic Pumpkin Hat"
+    },
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "535": "Pumpkin",
+        "574": "Egg"
+      },
+      "condition": "1 Pumpkin Mojo, 2 Pumpkin , 2 Egg"
+    },
+    {
+      "table": 2,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "12192": "Pumpkin Pie"
+      },
+      "condition": "1 Pumpkin Pie (Repeatable)"
+    },
+    {
+      "table": 3,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "12192": "Pumpkin Pie"
+      },
+      "condition": "1 Pumpkin Pie"
+    },
+    {
+      "table": 3,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "7460": "Niflheim Express Ticket",
+        "12130": "Cookie Bag"
+      },
+      "condition": "3 Niflheim Express Ticket -OR- Cookie Bag"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Halloween_Event_(2006/10/24)_~_(2006/11/07)",
+  "revision": 49962,
+  "fetched": "2026-12-25T09:27:25+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "N/A (None?)"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Pumpkin Mojo, (1 Pumpkin Hat or 1 Cap and 1 Pumpkin )"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Fantastic Pumpkin Hat"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "N/A (None?)"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Pumpkin Mojo, 2 Pumpkin , 2 Egg"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Pumpkin Pie (Repeatable)"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "N/A (None?)"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Pumpkin Pie"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "3 Niflheim Express Ticket -OR- Cookie Bag"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      165,
+      68
+    ],
+    [
+      "prontera",
+      49,
+      58
+    ],
+    [
+      "nif_in",
+      20,
+      32
+    ],
+    [
+      "niflheim",
+      189,
+      207
+    ]
+  ],
+  "entities": {
+    "item": {
+      "5134": "Pumpkin Hat",
+      "2226": "Cap",
+      "535": "Pumpkin",
+      "5202": "Fantastic Pumpkin Hat",
+      "574": "Egg",
+      "12192": "Pumpkin Pie",
+      "7460": "Niflheim Express Ticket",
+      "12130": "Cookie Bag"
+    }
+  }
+}

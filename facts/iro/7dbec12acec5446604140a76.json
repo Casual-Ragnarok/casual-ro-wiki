@@ -1,0 +1,194 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/7151.png",
+      "alt": "7151.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7111.png",
+      "alt": "7111.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/916.png",
+      "alt": "916.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1024.png",
+      "alt": "1024.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2278.png",
+      "alt": "2278.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2297.png",
+      "alt": "2297.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2288.png",
+      "alt": "2288.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2292.png",
+      "alt": "2292.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5005.png",
+      "alt": "5005.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2281.png",
+      "alt": "2281.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5043.png",
+      "alt": "5043.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/um_in.png",
+      "alt": "um_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/umbala.png",
+      "alt": "umbala.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/23/Utan-chief.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Utan-chief.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7151": "Oil Paper",
+        "7111": "Slick Paper",
+        "916": "Feather of Birds",
+        "1024": "Squid Ink"
+      },
+      "condition": "10 Oil Paper 5 Slick Paper 1 Feather of Birds 1 Squid Ink"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "2278": "Mr. Smile",
+        "2297": "Goblin Mask",
+        "2288": "Mr. Scream",
+        "2292": "Welding Mask",
+        "5005": "Gas Mask",
+        "2281": "Opera Masque",
+        "5043": "Opera Phantom Mask"
+      },
+      "condition": "1 Mr. Smile or 1 Goblin Mask or 1 Mr. Scream or 1 Welding Mask or 1 Gas Mask or 1 Opera Masque or 1 Opera Phantom Mask (equipped)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Language_Quest",
+  "revision": 61271,
+  "fetched": "2026-12-25T09:19:58+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Oil Paper 5 Slick Paper 1 Feather of Birds 1 Squid Ink"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "1 Mr. Smile or 1 Goblin Mask or 1 Mr. Scream or 1 Welding Mask or 1 Gas Mask or 1 Opera Masque or 1 Opera Phantom Mask (equipped)"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to speak with Umbala NPCs"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "um_in",
+      39,
+      121
+    ],
+    [
+      "umbala",
+      68,
+      253
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7151": "Oil Paper",
+      "7111": "Slick Paper",
+      "916": "Feather of Birds",
+      "1024": "Squid Ink",
+      "2278": "Mr. Smile",
+      "2297": "Goblin Mask",
+      "2288": "Mr. Scream",
+      "2292": "Welding Mask",
+      "5005": "Gas Mask",
+      "2281": "Opera Masque",
+      "5043": "Opera Phantom Mask"
+    }
+  }
+}

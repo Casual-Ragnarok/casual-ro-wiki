@@ -1,0 +1,188 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c3/Airship_raid01.jpg",
+      "alt": "",
+      "section": "Locating the Instance",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Airship_raid01.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dali.png",
+      "alt": "dali.png",
+      "section": "Locating the Instance",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dali02.png",
+      "alt": "dali02.png",
+      "section": "Locating the Instance",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22046.png",
+      "alt": "22046.png",
+      "section": "Completing the Instance",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22046.png",
+      "alt": "22046.png",
+      "section": "Completing the Instance",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20743.png",
+      "alt": "20743.png",
+      "section": "Completing the Instance",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20743.png",
+      "alt": "20743.png",
+      "section": "Completing the Instance",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22046.png",
+      "alt": "22046.png",
+      "section": "Completing the Instance",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15116.png",
+      "alt": "15116.png",
+      "section": "Completing the Instance",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15116.png",
+      "alt": "15116.png",
+      "section": "Completing the Instance",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19914.png",
+      "alt": "19914.png",
+      "section": "Completing the Instance",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15117.png",
+      "alt": "15117.png",
+      "section": "Completing the Instance",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20744.png",
+      "alt": "20744.png",
+      "section": "Completing the Instance",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22047.png",
+      "alt": "22047.png",
+      "section": "Completing the Instance",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Airship_Raid",
+  "revision": 66980,
+  "fetched": "2026-12-25T09:21:20+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "125"
+      ],
+      [
+        "Requirements",
+        "Party",
+        "1"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "Captain Ferlock"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "1,000,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "650,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Airship equips Airship Part"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "dali",
+      64,
+      125
+    ],
+    [
+      "dali02",
+      140,
+      81
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "3188": "Captain Ferlock"
+    },
+    "item": {
+      "22046": "Airship's Boots",
+      "20743": "Airship's Cloak [1",
+      "15116": "Airship's Armor",
+      "19914": "Ferlock's Hat",
+      "15117": "Ferlock's Armor",
+      "20744": "Ferlock's Cloak [1",
+      "22047": "Ferlock's Boots"
+    }
+  }
+}

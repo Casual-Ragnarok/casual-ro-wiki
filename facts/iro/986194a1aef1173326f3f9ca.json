@@ -1,0 +1,65 @@
+{
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "1351": "Battle Axe",
+        "501": "Red Potions"
+      },
+      "condition": "Battle Axe , 10 Red Potions"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Merchant_Training_Quest",
+  "revision": 39095,
+  "fetched": "2026-12-25T09:20:05+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "None (at least 22 to finish)"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Merchant"
+      ],
+      [
+        "Requirements",
+        "Skill Requirements",
+        "None ( Enlarge Weight Limit 4, Discount 4, Overcharge 4, Pushcart 4, Vending 4 to finish)"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "3,900"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "6,690"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "1,732"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Battle Axe , 10 Red Potions"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1351": "Battle Axe",
+      "501": "Red Potions",
+      "569": "Novice Potions"
+    }
+  }
+}

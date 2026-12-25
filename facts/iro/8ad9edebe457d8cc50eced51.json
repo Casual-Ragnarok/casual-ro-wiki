@@ -1,0 +1,220 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Quest:",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Quest:",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/5e/Tiafli.jpg",
+      "alt": "",
+      "section": "Quest:",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Tiafli.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_gld.png",
+      "alt": "prt_gld.png",
+      "section": "Quest:",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_fild01.png",
+      "alt": "prt_fild01.png",
+      "section": "Quest:",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2d/Roskva.jpg",
+      "alt": "",
+      "section": "Quest:",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Roskva.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mjolnir_11.png",
+      "alt": "mjolnir_11.png",
+      "section": "Quest:",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a7/Austri.jpg",
+      "alt": "",
+      "section": "Quest:",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Austri.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mjolnir_09.png",
+      "alt": "mjolnir_09.png",
+      "section": "Quest:",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/ba/Sudri.jpg",
+      "alt": "",
+      "section": "Quest:",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Sudri.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mjolnir_01.png",
+      "alt": "mjolnir_01.png",
+      "section": "Quest:",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/89/Vestri.jpg",
+      "alt": "",
+      "section": "Quest:",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Vestri.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mjolnir_12.png",
+      "alt": "mjolnir_12.png",
+      "section": "Quest:",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mjolnir_12.png",
+      "alt": "mjolnir_12.png",
+      "section": "Quest:",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/40/Nordri.jpg",
+      "alt": "",
+      "section": "Quest:",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Nordri.jpg",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "984": "Oridecon x 1",
+        "501": "Red Potions x 5 to 10",
+        "756": "Rough Oridecon x 40",
+        "757": "Rough Elunium x 40"
+      },
+      "condition": "Weapon upgraded to the server's safe limit (or higher) Level 4 Equipable Weapon, Oridecon x 1 , Red Potions x 5 to 10 , Rough Oridecon x 40 , Rough Elunium x 40"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "1005": "Hammer of Blacksmith x 1"
+      },
+      "condition": "Hammer of Blacksmith x 1"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Seal_of_Mjolnir",
+  "revision": 63767,
+  "fetched": "2026-12-25T09:30:35+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "70"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Weapon upgraded to the server's safe limit (or higher) Level 4 Equipable Weapon, Oridecon x 1 , Red Potions x 5 to 10 , Rough Oridecon x 40 , Rough Elunium x 40"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "Hammer of Blacksmith x 1"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Level 4 Weapon, 40 KVM Badges"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      124,
+      297
+    ],
+    [
+      "prt_fild01",
+      195,
+      47
+    ],
+    [
+      "mjolnir_12",
+      18,
+      18
+    ]
+  ],
+  "entities": {
+    "item": {
+      "984": "Oridecon x 1",
+      "501": "Red Potions x 5 to 10",
+      "756": "Rough Oridecon x 40",
+      "757": "Rough Elunium x 40",
+      "1005": "Hammer of Blacksmith x 1",
+      "1235": "Azoth",
+      "1231": "Bazerald",
+      "1385": "Bradium Stonehammer",
+      "1470": "Brionac",
+      "1228": "Combat Knife",
+      "13167": "Gate Keeper-DD",
+      "1528": "Grand Cross",
+      "1561": "Hardcover Book",
+      "1813": "Kaiser Knuckle",
+      "1230": "Ice Pick",
+      "1141": "Immaterial Sword",
+      "2004": "Kronos",
+      "1225": "Mail Breaker",
+      "1918": "Oriental Lute",
+      "1970": "Queen's Whip",
+      "1720": "Rudra Bow",
+      "1167": "Schweizersabel",
+      "2000": "Staff of Destruction",
+      "1224": "Sword Breaker",
+      "1368": "Tomahawk"
+    }
+  }
+}

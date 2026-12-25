@@ -1,0 +1,75 @@
+{
+  "step_index": [
+    {
+      "section": "Redemptio Quest",
+      "order": 1,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/NPC",
+        "https://irowiki.org/wiki/Prontera"
+      ],
+      "images": []
+    },
+    {
+      "section": "Redemptio Quest",
+      "order": 2,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Redemptio"
+      ],
+      "images": []
+    }
+  ],
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "523": "Holy Water",
+        "717": "Blue Gemstones"
+      },
+      "condition": "30 Holy Water , 20 Blue Gemstones"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Priest_Skill_Quest",
+  "revision": 25099,
+  "fetched": "2026-12-25T12:28:03+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Priest"
+      ],
+      [
+        "Requirements",
+        "Skill Requirements",
+        "Resurrection Level 1"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Holy Water , 20 Blue Gemstones"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Redemptio"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "523": "Holy Water",
+      "717": "Blue Gemstones"
+    }
+  }
+}

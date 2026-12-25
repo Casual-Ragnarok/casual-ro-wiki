@@ -1,0 +1,59 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/cmd_fild07.png",
+      "alt": "cmd_fild07.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "668": "Red Envelope",
+        "12134": "Red Envelope",
+        "639": "Armlet of Obedience"
+      },
+      "condition": "5 Red Envelope , 5 Red Envelope , 5 Armlet of Obedience"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/The_Littlest_Isis",
+  "revision": 38493,
+  "fetched": "2026-12-25T09:31:47+00:00",
+  "fields": [
+    [
+      [
+        "Rewards",
+        "Base Experience",
+        "500,000 (Non- VIP )"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "500,000 (Non- VIP )"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "5 Red Envelope , 5 Red Envelope , 5 Armlet of Obedience"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "668": "Red Envelope",
+      "12134": "Red Envelope",
+      "639": "Armlet of Obedience"
+    },
+    "monster": {
+      "1254": "Ragglers",
+      "1073": "Crabs"
+    }
+  }
+}

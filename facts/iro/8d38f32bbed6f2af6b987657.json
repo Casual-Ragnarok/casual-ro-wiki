@@ -1,0 +1,155 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/5448.png",
+      "alt": "5448.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta.png",
+      "alt": "alberta.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/in_sphinx2.png",
+      "alt": "in_sphinx2.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/c_tower3.png",
+      "alt": "c_tower3.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alde_dun01.png",
+      "alt": "alde_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alde_dun01.png",
+      "alt": "alde_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alde_dun02.png",
+      "alt": "alde_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alde_dun01.png",
+      "alt": "alde_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alde_dun02.png",
+      "alt": "alde_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lou_dun03.png",
+      "alt": "lou_dun03.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ama_dun03.png",
+      "alt": "ama_dun03.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5448.png",
+      "alt": "5448.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "5448": "Indifferent Solo Hat [1"
+      },
+      "condition": "Indifferent Solo Hat [1 ]"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Solo_Master",
+  "revision": 52727,
+  "fetched": "2026-12-25T09:30:55+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Hunting",
+        "20 Zerom 20 Requiem 40 Arclouze 30 High Orc 20 Green Maiden 50 Mao Guai 40 Firelock Soldier 20 The Paper"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Amatsu Dungeon Entrance Quest (permission to Amatsu Dungeon)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Indifferent Solo Hat [1 ]"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "alberta",
+      120,
+      205
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "1178": "Zerom",
+      "1164": "Requiem",
+      "1194": "Arclouze",
+      "1213": "High Orc",
+      "1631": "Green Maiden",
+      "1513": "Mao Guai",
+      "1403": "Firelock Soldier",
+      "1375": "The Paper"
+    },
+    "item": {
+      "5448": "Indifferent Solo Hat [1"
+    }
+  }
+}

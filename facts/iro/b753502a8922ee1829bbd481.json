@@ -1,0 +1,232 @@
+{
+  "sections": [
+    {
+      "title": "Overview",
+      "anchor": "Overview"
+    },
+    {
+      "title": "Quest",
+      "anchor": "Quest"
+    },
+    {
+      "title": "Map",
+      "anchor": "Map"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Wandering_Guardian_Quest",
+    "Mora_Daily_Quests",
+    "Party",
+    "Steal",
+    "Nightmare_Biolabs_Headgear_Quests",
+    "Size",
+    "Element",
+    "Race"
+  ],
+  "step_index": [
+    {
+      "section": "Quest",
+      "order": 1,
+      "coordinates": [
+        [
+          "bif_fild01",
+          "158",
+          "340"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Party"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/bif_fild01.png"
+      ]
+    },
+    {
+      "section": "Quest",
+      "order": 2,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Quest",
+      "order": 3,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Quest",
+      "order": 4,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Quest",
+      "order": 5,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Quest",
+      "order": 6,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Quest",
+      "order": 7,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Quest",
+      "order": 8,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Steal",
+        "https://irowiki.org/wiki/Nightmare_Biolabs_Headgear_Quests"
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bif_fild02.png",
+      "alt": "bif_fild02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bif_fild01.png",
+      "alt": "bif_fild01.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/1@mist.png",
+      "alt": "1@mist.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2136.png",
+      "alt": "2136.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2133.png",
+      "alt": "2133.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2132.png",
+      "alt": "2132.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2134.png",
+      "alt": "2134.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2137.png",
+      "alt": "2137.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2131.png",
+      "alt": "2131.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/88/Boss_Protocol-MVP_Icon.png",
+      "alt": "",
+      "section": "Quest",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Boss_Protocol-MVP_Icon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/66/Hazy_Forest_02.png",
+      "alt": "",
+      "section": "Map",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Hazy_Forest_02.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Hazy_Forest",
+  "revision": 74400,
+  "fetched": "2026-12-25T13:38:13+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "99, (95 for reborn characters)"
+      ],
+      [
+        "Requirements",
+        "Party",
+        "1+ Player(s)"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to fight Lost Dragon , Passage to Bifrost Field 02"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "bif_fild01",
+      158,
+      340
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "2131": "Lost Dragon"
+    }
+  }
+}

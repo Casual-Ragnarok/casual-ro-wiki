@@ -1,0 +1,308 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/xmas.png",
+      "alt": "xmas.png",
+      "section": "First Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/xmas.png",
+      "alt": "xmas.png",
+      "section": "First Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/xmas.png",
+      "alt": "xmas.png",
+      "section": "First Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/xmas.png",
+      "alt": "xmas.png",
+      "section": "First Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/xmas.png",
+      "alt": "xmas.png",
+      "section": "First Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/xmas.png",
+      "alt": "xmas.png",
+      "section": "First Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/xmas.png",
+      "alt": "xmas.png",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/xmas.png",
+      "alt": "xmas.png",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/xmas.png",
+      "alt": "xmas.png",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/xmas.png",
+      "alt": "xmas.png",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/xmas.png",
+      "alt": "xmas.png",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/xmas.png",
+      "alt": "xmas.png",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/xmas_in.png",
+      "alt": "xmas_in.png",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19976.png",
+      "alt": "19976.png",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/603.png",
+      "alt": "603.png",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2784.png",
+      "alt": "2784.png",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12350.png",
+      "alt": "12350.png",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22686.png",
+      "alt": "22686.png",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12354.png",
+      "alt": "12354.png",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12200.png",
+      "alt": "12200.png",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12490.png",
+      "alt": "12490.png",
+      "section": "Repeatable Part",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7909": "Bag of Selling Goods",
+        "7910": "Stolen Candies"
+      },
+      "condition": "10 Stolen Cookies , 10 Stolen Candies , 10 Bag of Selling Goods"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6821": "Single Union Badge",
+        "22686": "Single Cookies",
+        "22685": "Single Union Christmas Gift"
+      },
+      "condition": "1 Single Union Badge , 5 Single Cookies , 1 Single Union Christmas Gift"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Christmas_Event_(2013)",
+  "revision": 50014,
+  "fetched": "2026-12-25T09:25:55+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Stolen Cookies , 10 Stolen Candies , 10 Bag of Selling Goods"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Single Union Badge , 5 Single Cookies , 1 Single Union Christmas Gift"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "xmas",
+      150,
+      134
+    ],
+    [
+      "xmas",
+      131,
+      97
+    ],
+    [
+      "xmas",
+      121,
+      127
+    ],
+    [
+      "xmas",
+      113,
+      161
+    ],
+    [
+      "xmas",
+      150,
+      169
+    ],
+    [
+      "xmas",
+      172,
+      126
+    ],
+    [
+      "xmas",
+      110,
+      149
+    ],
+    [
+      "xmas",
+      130,
+      115
+    ],
+    [
+      "xmas",
+      157,
+      109
+    ],
+    [
+      "xmas",
+      140,
+      174
+    ],
+    [
+      "xmas",
+      182,
+      150
+    ],
+    [
+      "xmas",
+      121,
+      160
+    ],
+    [
+      "xmas_in",
+      33,
+      99
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7909": "Stolen Cookies",
+      "7910": "Stolen Candies",
+      "6821": "Single Union Badge",
+      "22686": "Single Cookies",
+      "22685": "Single Union Christmas Gift",
+      "19976": "Costume: Cat Santa Hat",
+      "603": "Old Blue Box",
+      "2784": "Christmas Musicbox (Accessory)",
+      "12350": "Angeling Potions",
+      "12354": "Buche De Noels",
+      "12200": "Event Cakes",
+      "12490": "Christmas Music Boxes"
+    }
+  }
+}

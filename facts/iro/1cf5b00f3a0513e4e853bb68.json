@@ -1,0 +1,168 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta.png",
+      "alt": "alberta.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta.png",
+      "alt": "alberta.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/tur_dun01.png",
+      "alt": "tur_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/tur_dun02.png",
+      "alt": "tur_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/tur_dun02.png",
+      "alt": "tur_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/tur_dun02.png",
+      "alt": "tur_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/tur_dun01.png",
+      "alt": "tur_dun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/tur_dun02.png",
+      "alt": "tur_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/tur_dun03.png",
+      "alt": "tur_dun03.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/tur_dun04.png",
+      "alt": "tur_dun04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "532": "Banana Juice",
+        "716": "Red Gemstone",
+        "604": "Dead Branch"
+      },
+      "condition": "5 Banana Juice -OR- 1 Red Gemstone -OR- 1 Dead Branch (Non-Repeatable)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Turtle_Island_Treasure_Quest",
+  "revision": 65286,
+  "fetched": "2026-12-25T09:20:59+00:00",
+  "fields": [
+    [
+      [
+        "Rewards",
+        "Item(s)",
+        "5 Banana Juice -OR- 1 Red Gemstone -OR- 1 Dead Branch (Non-Repeatable)"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "alberta",
+      248,
+      90
+    ],
+    [
+      "alberta",
+      247,
+      93
+    ],
+    [
+      "tur_dun01",
+      160,
+      79
+    ],
+    [
+      "tur_dun02",
+      132,
+      249
+    ],
+    [
+      "tur_dun02",
+      46,
+      123
+    ],
+    [
+      "tur_dun02",
+      51,
+      155
+    ],
+    [
+      "tur_dun01",
+      203,
+      153
+    ],
+    [
+      "tur_dun02",
+      75,
+      247
+    ],
+    [
+      "tur_dun03",
+      118,
+      231
+    ],
+    [
+      "tur_dun04",
+      111,
+      178
+    ]
+  ],
+  "entities": {
+    "item": {
+      "532": "Banana Juice",
+      "716": "Red Gemstone",
+      "604": "Dead Branch"
+    }
+  }
+}

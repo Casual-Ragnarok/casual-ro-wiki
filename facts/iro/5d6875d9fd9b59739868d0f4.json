@@ -1,0 +1,77 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gonryun.png",
+      "alt": "gonryun.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gon_fild01.png",
+      "alt": "gon_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1201.png",
+      "alt": "1201.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/505.png",
+      "alt": "505.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "505": "Blue Potion"
+      },
+      "condition": "2 Blue Potion"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Dropped_Knife_Quest",
+  "revision": 62990,
+  "fetched": "2026-12-25T09:19:19+00:00",
+  "fields": [
+    [
+      [
+        "Rewards",
+        "Item(s)",
+        "2 Blue Potion"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "gonryun",
+      237,
+      226
+    ],
+    [
+      "gon_fild01",
+      245,
+      257
+    ]
+  ],
+  "entities": {
+    "item": {
+      "505": "Blue Potion",
+      "1201": "Knife"
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/7317.png",
+      "alt": "7317.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1002.png",
+      "alt": "1002.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/999.png",
+      "alt": "999.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/723.png",
+      "alt": "723.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/716.png",
+      "alt": "716.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/603.png",
+      "alt": "603.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/608.png",
+      "alt": "608.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/comodo.png",
+      "alt": "comodo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c4/Muff_loan_muff.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Muff_loan_muff.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/cmd_fild01.png",
+      "alt": "cmd_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a0/Muff_loan_heap_earth.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Muff_loan_heap_earth.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/izlude.png",
+      "alt": "izlude.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/izlude.png",
+      "alt": "izlude.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7d/Muff_loan_dorian.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Muff_loan_dorian.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7317.png",
+      "alt": "7317.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1002.png",
+      "alt": "1002.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/999.png",
+      "alt": "999.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/723.png",
+      "alt": "723.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/716.png",
+      "alt": "716.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7722.png",
+      "alt": "7722.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/603.png",
+      "alt": "603.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/608.png",
+      "alt": "608.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7317": "Rusty Screw",
+        "1002": "Iron Ore",
+        "999": "Steel",
+        "723": "Ruby",
+        "716": "Red Gemstone"
+      },
+      "condition": "20 Rusty Screw 10 Iron Ore 5 Steel 2 Ruby 5 Red Gemstone"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "603": "Old Blue Box",
+        "608": "Yggdrasil Seed"
+      },
+      "condition": "1 Old Blue Box 4 Yggdrasil Seed"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Muff's_Loan_Quest",
+  "revision": 62959,
+  "fetched": "2026-12-25T09:20:08+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "60"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "20 Rusty Screw 10 Iron Ore 5 Steel 2 Ruby 5 Red Gemstone"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Old Blue Box 4 Yggdrasil Seed"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "comodo",
+      224,
+      187
+    ],
+    [
+      "cmd_fild01",
+      55,
+      160
+    ],
+    [
+      "izlude",
+      146,
+      145
+    ],
+    [
+      "izlude",
+      113,
+      147
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7317": "Rusty Screw",
+      "1002": "Iron Ore",
+      "999": "Steel",
+      "723": "Ruby",
+      "716": "Red Gemstone",
+      "603": "Old Blue Box",
+      "608": "Yggdrasil Seed",
+      "7722": "Debt Note"
+    }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "step_index": [
+    {
+      "section": "",
+      "order": 1,
+      "coordinates": [
+        [
+          "morocc",
+          "55",
+          "259"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Morroc",
+        "https://irowiki.org/wiki/File:SL-Kids.png"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/morocc.png",
+        "https://irowiki.org/w/images/thumb/8/8f/SL-Kids.png/250px-SL-Kids.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 2,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 3,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 4,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/NPC",
+        "https://irowiki.org/wiki/Monk_Spirit",
+        "https://irowiki.org/wiki/Alchemist_Spirit",
+        "https://irowiki.org/wiki/Sage_Spirit"
+      ],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 5,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 6,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc.png",
+      "alt": "morocc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/8/8f/SL-Kids.png/250px-SL-Kids.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:SL-Kids.png",
+      "variants": "/w/images/8/8f/SL-Kids.png 2x",
+      "original": "https://irowiki.org/w/images/8/8f/SL-Kids.png"
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/732.png",
+      "alt": "732.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mjolnir_02.png",
+      "alt": "mjolnir_02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mjolnir_02.png",
+      "alt": "mjolnir_02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/929.png",
+      "alt": "929.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/748.png",
+      "alt": "748.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "732": "3carat Diamond",
+        "929": "Immortal Heart",
+        "748": "Witherless Rose"
+      },
+      "condition": "1 3carat Diamond , 1 Immortal Heart , 1 Witherless Rose"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Soul_Linker_Job_Change_Guide",
+  "revision": 79516,
+  "fetched": "2026-12-25T12:55:48+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "TaeKwon Kid"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 3carat Diamond , 1 Immortal Heart , 1 Witherless Rose"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Jobchange to Soul Linker"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "morocc",
+      55,
+      259
+    ],
+    [
+      "mjolnir_02",
+      85,
+      362
+    ],
+    [
+      "moc_ruins",
+      131,
+      138
+    ]
+  ],
+  "entities": {
+    "item": {
+      "732": "3carat Diamond",
+      "929": "Immortal Heart",
+      "748": "Witherless Rose"
+    },
+    "monster": {
+      "1032": "Verits"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "step_index": [
+    {
+      "section": "Dubious Salesmanship Quest",
+      "order": 1,
+      "coordinates": [
+        [
+          "geffen",
+          "178",
+          "72"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Geffen",
+        "https://irowiki.org/wiki/NPC"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/geffen.png"
+      ]
+    },
+    {
+      "section": "Dubious Salesmanship Quest",
+      "order": 2,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Dubious Salesmanship Quest",
+      "order": 3,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Dubious_Salesmanship"
+      ],
+      "images": []
+    },
+    {
+      "section": "Greed Quest",
+      "order": 4,
+      "coordinates": [
+        [
+          "geffen",
+          "172",
+          "52"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Geffen",
+        "https://irowiki.org/wiki/Weight"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/geffen.png"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen.png",
+      "alt": "geffen.png",
+      "section": "Dubious Salesmanship Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen_in.png",
+      "alt": "geffen_in.png",
+      "section": "Dubious Salesmanship Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen.png",
+      "alt": "geffen.png",
+      "section": "Greed Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "999": "Steel",
+        "1003": "Coal",
+        "613": "Iron Hammer",
+        "971": "Detrimindexta"
+      },
+      "condition": "2 Steel , 8 Coal , 2 Iron Hammer , 1 Detrimindexta"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Blacksmith_Skill_Quest",
+  "revision": 80685,
+  "fetched": "2026-12-25T12:27:51+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "30"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Blacksmith"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "2 Steel , 8 Coal , 2 Iron Hammer , 1 Detrimindexta"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "500"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Dubious Salesmanship"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Blacksmith"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Greed"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "geffen",
+      178,
+      72
+    ],
+    [
+      "geffen_in",
+      107,
+      174
+    ],
+    [
+      "geffen",
+      172,
+      52
+    ]
+  ],
+  "entities": {
+    "item": {
+      "999": "Steel",
+      "1003": "Coal",
+      "613": "Iron Hammer",
+      "971": "Detrimindexta"
+    }
+  }
+}

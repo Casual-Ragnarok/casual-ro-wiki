@@ -1,0 +1,272 @@
+{
+  "step_index": [
+    {
+      "section": "",
+      "order": 1,
+      "coordinates": [
+        [
+          "prt_cas",
+          "172",
+          "275"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/prt_cas.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 2,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 3,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 4,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 5,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 6,
+      "coordinates": [
+        [
+          "gl_church",
+          "-1",
+          "-1"
+        ],
+        [
+          "gl_church",
+          "158",
+          "100"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/File:RG_Trace.jpg"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/gl_church.png",
+        "https://db.irowiki.org/image/map/normal/gl_church.png",
+        "https://irowiki.org/w/images/8/85/RG_Trace.jpg"
+      ]
+    },
+    {
+      "section": "",
+      "order": 7,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 8,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 9,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 10,
+      "coordinates": [
+        [
+          "glast_01",
+          "-1",
+          "-1"
+        ],
+        [
+          "glast_01",
+          "240",
+          "366"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/File:RG_Thought.jpg"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/glast_01.png",
+        "https://db.irowiki.org/image/map/normal/glast_01.png",
+        "https://irowiki.org/w/images/5/52/RG_Thought.jpg"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/5757.png",
+      "alt": "5757.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2795.png",
+      "alt": "2795.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_cas.png",
+      "alt": "prt_cas.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_church.png",
+      "alt": "gl_church.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_church.png",
+      "alt": "gl_church.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/85/RG_Trace.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:RG_Trace.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/glast_01.png",
+      "alt": "glast_01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/glast_01.png",
+      "alt": "glast_01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/52/RG_Thought.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:RG_Thought.jpg",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7097": "Burning Hearts"
+      },
+      "condition": "100 Burning Hearts"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "5757": "Dip Schmidt Helm",
+        "2795": "Green Apple Ring"
+      },
+      "condition": "Dip Schmidt Helm Green Apple Ring"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Royal_Guard_Job_Change_Guide",
+  "revision": 76329,
+  "fetched": "2026-12-25T12:55:41+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "99"
+      ],
+      [
+        "Requirements",
+        "Job Level",
+        "50 (70 strongly recommended , will never recover lost skill points otherwise)"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Paladin"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "100 Burning Hearts"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Dip Schmidt Helm Green Apple Ring"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Job Change to Royal Guard"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prt_cas",
+      172,
+      275
+    ],
+    [
+      "gl_church",
+      158,
+      100
+    ],
+    [
+      "glast_01",
+      240,
+      366
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7097": "Burning Hearts",
+      "5757": "Dip Schmidt Helm",
+      "2795": "Green Apple Ring"
+    }
+  }
+}

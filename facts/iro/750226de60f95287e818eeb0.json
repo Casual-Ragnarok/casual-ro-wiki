@@ -1,0 +1,247 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "Delivering the mulled wine",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_para01.png",
+      "alt": "moc_para01.png",
+      "section": "Delivering the mulled wine",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Delivering the mulled wine",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen.png",
+      "alt": "geffen.png",
+      "section": "Delivering the mulled wine",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Delivering the mulled wine",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc.png",
+      "alt": "morocc.png",
+      "section": "Delivering the mulled wine",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "Delivering the mulled wine",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta.png",
+      "alt": "alberta.png",
+      "section": "Delivering the mulled wine",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/aldebaran.png",
+      "alt": "aldebaran.png",
+      "section": "Delivering the mulled wine",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_fild08.png",
+      "alt": "prt_fild08.png",
+      "section": "Delivering the mulled wine",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_fild08.png",
+      "alt": "prt_fild08.png",
+      "section": "Delivering the mulled wine",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/izlude.png",
+      "alt": "izlude.png",
+      "section": "Delivering the mulled wine",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/izlude.png",
+      "alt": "izlude.png",
+      "section": "Exchanging the holly",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "25251": "Fermented Grape Juice",
+        "25254": "Firewood"
+      },
+      "condition": "6 Fermented Grape Juice 12 Firewood"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "22550": "Cookie Bag",
+        "594": "Sour-Cream Pancake"
+      },
+      "condition": "13 Cookie Bag 7 Mulled Wine 1 Sprig of Holly 3 Sour-Cream Pancake"
+    },
+    {
+      "table": 2,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "594": "Sour-Cream Pancake",
+        "31132": "Costume: Christmas Wreath",
+        "538": "Well-baked Cookie"
+      },
+      "condition": "3 Mulled Wine and 3 Sour-Cream Pancake -- OR -- Costume: Christmas Wreath and 5 Well-baked Cookie"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2016_Christmas_Event",
+  "revision": 70805,
+  "fetched": "2026-12-25T09:24:13+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "6 Fermented Grape Juice 12 Firewood"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "3 Santa Poring"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "13 Cookie Bag 7 Mulled Wine 1 Sprig of Holly 3 Sour-Cream Pancake"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to purchase additional Firewood"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 or 10 Sprig of Holly"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Delivering the mulled wine"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "3 Mulled Wine and 3 Sour-Cream Pancake -- OR -- Costume: Christmas Wreath and 5 Well-baked Cookie"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "moc_para01",
+      37,
+      20
+    ],
+    [
+      "prontera",
+      213,
+      316
+    ],
+    [
+      "geffen",
+      45,
+      154
+    ],
+    [
+      "prontera",
+      218,
+      310
+    ],
+    [
+      "morocc",
+      89,
+      246
+    ],
+    [
+      "payon",
+      243,
+      240
+    ],
+    [
+      "alberta",
+      234,
+      119
+    ],
+    [
+      "aldebaran",
+      183,
+      170
+    ],
+    [
+      "prt_fild08",
+      164,
+      367
+    ],
+    [
+      "izlude",
+      108,
+      131
+    ]
+  ],
+  "entities": {
+    "item": {
+      "25251": "Fermented Grape Juice",
+      "25254": "Firewood",
+      "22550": "Cookie Bag",
+      "594": "Sour-Cream Pancake",
+      "31132": "Costume: Christmas Wreath",
+      "538": "Well-baked Cookie"
+    }
+  }
+}

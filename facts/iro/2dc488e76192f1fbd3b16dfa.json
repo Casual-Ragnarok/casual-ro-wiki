@@ -1,0 +1,79 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/6080.png",
+      "alt": "6080.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/manuk.png",
+      "alt": "manuk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6080": "Manuk Coins"
+      },
+      "condition": "10 Manuk Coins"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Manuk's_Monster_Suppression",
+  "revision": 60509,
+  "fetched": "2026-12-25T09:28:53+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "70"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Two Tribes"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "50,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "30,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "10 Manuk Coins"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "manuk",
+      252,
+      116
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6080": "Manuk Coins"
+    },
+    "monster": {
+      "2017": "Rata",
+      "2018": "Duneyrr"
+    }
+  }
+}

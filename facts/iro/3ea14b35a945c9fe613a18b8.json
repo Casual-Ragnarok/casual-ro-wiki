@@ -1,0 +1,383 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moro_vol.png",
+      "alt": "moro_vol.png",
+      "section": "Eliminating Risks",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/71/Mv_InstructorIgrid.png",
+      "alt": "",
+      "section": "Eliminating Risks",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mv_InstructorIgrid.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6708.png",
+      "alt": "6708.png",
+      "section": "Collecting Mana",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moro_vol.png",
+      "alt": "moro_vol.png",
+      "section": "Collecting Mana",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/95/Mv_MagicScholarAvant.png",
+      "alt": "",
+      "section": "Collecting Mana",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mv_MagicScholarAvant.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6392.png",
+      "alt": "6392.png",
+      "section": "Rampaging Box",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6304.png",
+      "alt": "6304.png",
+      "section": "Rampaging Box",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moro_vol.png",
+      "alt": "moro_vol.png",
+      "section": "Rampaging Box",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c6/Mv_JeruthHesranta.png",
+      "alt": "",
+      "section": "Rampaging Box",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mv_JeruthHesranta.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22567.png",
+      "alt": "22567.png",
+      "section": "Promising Tomorrow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moro_vol.png",
+      "alt": "moro_vol.png",
+      "section": "Promising Tomorrow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/19/Mv_Hishieh.png",
+      "alt": "",
+      "section": "Promising Tomorrow",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mv_Hishieh.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22567.png",
+      "alt": "22567.png",
+      "section": "Unending Hunt",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moro_vol.png",
+      "alt": "moro_vol.png",
+      "section": "Unending Hunt",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/ff/Mv_AdjutantAbidal.png",
+      "alt": "",
+      "section": "Unending Hunt",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mv_AdjutantAbidal.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moro_vol.png",
+      "alt": "moro_vol.png",
+      "section": "Caged God",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6708": "Mana crystal"
+      },
+      "condition": "3 Mana crystal"
+    },
+    {
+      "table": 3,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6392": "Bradium Box"
+      },
+      "condition": "10 Bradium Box"
+    },
+    {
+      "table": 3,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6304": "Sapha Certification"
+      },
+      "condition": "1 Sapha Certification"
+    },
+    {
+      "table": 4,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "22567": "Squad Prize"
+      },
+      "condition": "1 Squad Prize"
+    },
+    {
+      "table": 5,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "22567": "Squad Prize"
+      },
+      "condition": "1 Squad Prize"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Flame_Basin_Daily_Quests",
+  "revision": 76483,
+  "fetched": "2026-12-25T09:19:35+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "140"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "1 Fire Morroc Loyal vassa 1 Twisted Morroc Loyal vassa 1 Cold Morroc Loyal vassa"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Dimensional Travel"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "1,000,000 (non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "800,000 (non-VIP)"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "140"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "3 Mana crystal"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Encounter in a Strange Land Receive Eliminating Risks"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "350,000 (non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "350,000 (non-VIP)"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "140"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Bradium Box"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "11 Angry Mimic (1st run) 10 Angry Mimic (later 2nd)"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Doha's Secret Orders"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "800,000 (non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "800,000 (non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Sapha Certification"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "160"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Encounter in a Strange Land Receive Temple of Demon God"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Squad Prize"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "160"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Receive Temple of Demon God"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Squad Prize"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "moro_vol",
+      111,
+      87
+    ],
+    [
+      "moro_vol",
+      98,
+      107
+    ],
+    [
+      "moro_vol",
+      136,
+      84
+    ],
+    [
+      "moro_vol",
+      95,
+      108
+    ],
+    [
+      "moro_vol",
+      109,
+      91
+    ],
+    [
+      "moro_vol",
+      107,
+      89
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "3039": "Fire Morroc Loyal vassa",
+      "3040": "Twisted Morroc Loyal vassa",
+      "3041": "Cold Morroc Loyal vassa",
+      "3061": "Angry Mimic"
+    },
+    "item": {
+      "6708": "Mana crystal",
+      "6392": "Bradium Box",
+      "6304": "Sapha Certification",
+      "22567": "Squad Prize"
+    }
+  }
+}

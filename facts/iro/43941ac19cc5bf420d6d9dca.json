@@ -1,0 +1,303 @@
+{
+  "step_index": [
+    {
+      "section": "Back Slide Quest",
+      "order": 1,
+      "coordinates": [
+        [
+          "moc_prydb1",
+          "154",
+          "128"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/moc_prydb1.png"
+      ]
+    },
+    {
+      "section": "Find Stone Quest",
+      "order": 2,
+      "coordinates": [
+        [
+          "moc_prydb1",
+          "154",
+          "128"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/moc_prydb1.png"
+      ]
+    },
+    {
+      "section": "Sand Attack Quest",
+      "order": 3,
+      "coordinates": [
+        [
+          "moc_prydb1",
+          "154",
+          "128"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Payon"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/moc_prydb1.png"
+      ]
+    },
+    {
+      "section": "Sand Attack Quest",
+      "order": 4,
+      "coordinates": [
+        [
+          "payon",
+          "91",
+          "77"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Payon"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/payon.png"
+      ]
+    },
+    {
+      "section": "Sand Attack Quest",
+      "order": 5,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Sand Attack Quest",
+      "order": 6,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Stone Fling Quest",
+      "order": 7,
+      "coordinates": [
+        [
+          "moc_prydb1",
+          "154",
+          "128"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/moc_prydb1.png"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_prydb1.png",
+      "alt": "moc_prydb1.png",
+      "section": "Back Slide Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_prydb1.png",
+      "alt": "moc_prydb1.png",
+      "section": "Find Stone Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_prydb1.png",
+      "alt": "moc_prydb1.png",
+      "section": "Sand Attack Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "Sand Attack Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_prydb1.png",
+      "alt": "moc_prydb1.png",
+      "section": "Stone Fling Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "940": "Grasshopper's Leg"
+      },
+      "condition": "20 Grasshopper's Leg"
+    },
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "948": "Bear's Footskin",
+        "912": "Zargon",
+        "908": "Spawn"
+      },
+      "condition": "1 Bear's Footskin , 1 Zargon and 5 Spawn"
+    },
+    {
+      "table": 3,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7041": "Fine Grit",
+        "1055": "Earthworm Peeling",
+        "1025": "Cobweb",
+        "952": "Cactus Needle"
+      },
+      "condition": "5 Fine Grit , 1 Earthworm Peeling , 1 Cobweb and 1 Cactus Needle"
+    },
+    {
+      "table": 4,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "910": "Garlet",
+        "911": "Scell"
+      },
+      "condition": "2 Garlet and 2 Scell"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Thief_Skill_Quest",
+  "revision": 74249,
+  "fetched": "2026-12-25T12:28:08+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "35"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Thief"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "20 Grasshopper's Leg"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Back Slide"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "20"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Thief"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Bear's Footskin , 1 Zargon and 5 Spawn"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Find Stone"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "25"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Thief"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "5 Fine Grit , 1 Earthworm Peeling , 1 Cobweb and 1 Cactus Needle"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Sand Attack"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "15"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Thief"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "2 Garlet and 2 Scell"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Stone Fling"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "moc_prydb1",
+      154,
+      128
+    ],
+    [
+      "payon",
+      91,
+      77
+    ]
+  ],
+  "entities": {
+    "item": {
+      "940": "Grasshopper's Leg",
+      "948": "Bear's Footskin",
+      "912": "Zargon",
+      "908": "Spawn",
+      "7041": "Fine Grit",
+      "1055": "Earthworm Peeling",
+      "1025": "Cobweb",
+      "952": "Cactus Needle",
+      "7042": "Leather Bag of Infinity",
+      "910": "Garlet",
+      "911": "Scell"
+    }
+  }
+}

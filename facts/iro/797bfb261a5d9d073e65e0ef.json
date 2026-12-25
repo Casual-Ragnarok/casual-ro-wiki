@@ -1,0 +1,161 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_monk.png",
+      "alt": "prt_monk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_monk.png",
+      "alt": "prt_monk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_monk.png",
+      "alt": "prt_monk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_monk.png",
+      "alt": "prt_monk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_monk.png",
+      "alt": "prt_monk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_monk.png",
+      "alt": "prt_monk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/monk_in.png",
+      "alt": "monk_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_monk.png",
+      "alt": "prt_monk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "957": "Decayed Nails"
+      },
+      "condition": "5 Decayed Nails"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "1510": "Flail",
+        "1604": "Wand"
+      },
+      "condition": "Flail -OR- Wand"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Acolyte_Training_Quest",
+  "revision": 66219,
+  "fetched": "2026-12-25T09:18:37+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "5 Decayed Nails"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "10,500 (VIP) / 7,000 (non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "9,000 (VIP) / 6,000 (non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Flail -OR- Wand"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prt_monk",
+      230,
+      106
+    ],
+    [
+      "prt_monk",
+      235,
+      245
+    ],
+    [
+      "prt_monk",
+      226,
+      257
+    ],
+    [
+      "prt_monk",
+      197,
+      228
+    ],
+    [
+      "prt_monk",
+      28,
+      260
+    ],
+    [
+      "prt_monk",
+      135,
+      263
+    ],
+    [
+      "prt_monk",
+      245,
+      139
+    ]
+  ],
+  "entities": {
+    "item": {
+      "957": "Decayed Nails",
+      "1510": "Flail",
+      "1604": "Wand",
+      "1504": "Mace"
+    }
+  }
+}

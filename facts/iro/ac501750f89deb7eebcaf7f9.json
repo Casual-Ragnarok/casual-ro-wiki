@@ -1,0 +1,89 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/amatsu.png",
+      "alt": "amatsu.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "529": "Candy",
+        "964": "Crab Shell",
+        "961": "Conch",
+        "1023": "Fish Tail",
+        "736": "China",
+        "950": "Mermaid's Heart"
+      },
+      "condition": "Candy (varies), Crab Shell (varies), Conch (varies), Fish Tail (varies), China (varies), 300 Mermaid's Heart"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "551": "Sushi",
+        "544": "Raw Fish",
+        "1144": "Sashimi Knife"
+      },
+      "condition": "Sushi (varies), Raw Fish (varies), 1 Sashimi Knife"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Sashimi_Knife_Quest",
+  "revision": 62349,
+  "fetched": "2026-12-25T09:20:34+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Candy (varies), Crab Shell (varies), Conch (varies), Fish Tail (varies), China (varies), 300 Mermaid's Heart"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "600,000 (VIP) [150,000x4] 400,000 (non-VIP) [100,000x4]"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Sushi (varies), Raw Fish (varies), 1 Sashimi Knife"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "amatsu",
+      217,
+      116
+    ]
+  ],
+  "entities": {
+    "item": {
+      "529": "Candy",
+      "964": "Crab Shell",
+      "961": "Conch",
+      "1023": "Fish Tail",
+      "736": "China",
+      "950": "Mermaid's Heart",
+      "551": "Sushi",
+      "544": "Raw Fish",
+      "1144": "Sashimi Knife"
+    }
+  }
+}

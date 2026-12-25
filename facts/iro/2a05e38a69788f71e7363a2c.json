@@ -1,0 +1,82 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/13067.png",
+      "alt": "13067.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6403": "Comodo Leather",
+        "999": "Steel",
+        "984": "Oridecon",
+        "7201": "Log"
+      },
+      "condition": "200+ Comodo Leather , 20+ Steel , 10+ Oridecon , 1+ Log"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13067": "Keris [1]"
+      },
+      "condition": "1 Keris [1]"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Traditional_Weapon_Quest",
+  "revision": 83850,
+  "fetched": "2026-12-25T09:20:57+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "??"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "200+ Comodo Leather , 20+ Steel , 10+ Oridecon , 1+ Log"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "100,000"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Step 7 of Dewata Legend Quest"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Keris [1]"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to enchant the weapon and create more"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "6403": "Comodo Leather",
+      "999": "Steel",
+      "984": "Oridecon",
+      "7201": "Log",
+      "13067": "Keris [1]"
+    }
+  }
+}

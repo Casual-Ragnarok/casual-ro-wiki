@@ -1,0 +1,103 @@
+{
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "608": "Yggdrasil Seed"
+      },
+      "condition": "5 Yggdrasil Seed per tribute (Level 99)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Story_of_the_Stone_Cutters_Event_(2008/08/05)_~_(2008/09/02)",
+  "revision": 12367,
+  "fetched": "2026-12-25T09:31:17+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "20"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Varies (See Table)"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "1000*base level per tribute (20~59) 220,000 per tribute (60~85) 330,000 per tribute (85~98)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "700*base level per tribute (20~59) 110,000 per tribute (60~85) 175,000 per tribute (85~98)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "5 Yggdrasil Seed per tribute (Level 99)"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "+3 to all Stats for 10 minutes"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "608": "Yggdrasil Seed",
+      "938": "Sticky Mucus",
+      "7033": "Poison Spore",
+      "712": "Flower",
+      "1027": "Porcupine Quill",
+      "948": "Bear's Footskin",
+      "748": "Witherless Rose",
+      "7126": "Large Jellopy",
+      "705": "Clover",
+      "937": "Venom Canine",
+      "952": "Cactus Needle",
+      "906": "Pointed Scale",
+      "921": "Mushroom Spore",
+      "7171": "Leopard Skin",
+      "7150": "Piece of Bamboo",
+      "1026": "Acorn",
+      "513": "Banana",
+      "7298": "Fig Leaf",
+      "958": "Horrendous Mouth",
+      "1062": "Jack O'Pumpkin",
+      "7267": "Tiger Panty",
+      "7264": "Dry Sand",
+      "7565": "Sticky Poison",
+      "7564": "Rotten Meat",
+      "919": "Animal Skin",
+      "1032": "Maneater Blossom",
+      "516": "Potato",
+      "907": "Resin",
+      "521": "Aloe Leaflet",
+      "7161": "Black Bear Skin",
+      "7202": "Pincher of Beetle",
+      "7196": "Shoulder Protector",
+      "944": "Horseshoe",
+      "1038": "Little Evil Horn",
+      "901": "Daenggie",
+      "7262": "Folding Fan of Cat Ghost",
+      "749": "Frozen Rose",
+      "7561": "Glacial Heart",
+      "7066": "Ice Cubic",
+      "997": "Great Nature",
+      "7097": "Burning Heart",
+      "1022": "Ninetails",
+      "7054": "Brigan",
+      "7163": "Hard Feeler",
+      "7164": "Solid Peach",
+      "1059": "Fabric",
+      "7301": "Tassel"
+    }
+  }
+}

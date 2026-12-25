@@ -1,0 +1,173 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/7356.png",
+      "alt": "7356.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7357.png",
+      "alt": "7357.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7358.png",
+      "alt": "7358.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7359.png",
+      "alt": "7359.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/jupe_core.png",
+      "alt": "jupe_core.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/juperos_02.png",
+      "alt": "juperos_02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/juperos_02.png",
+      "alt": "juperos_02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/juperos_02.png",
+      "alt": "juperos_02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/juperos_02.png",
+      "alt": "juperos_02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "http://db.irowiki.org/image/item/7356.png",
+      "alt": "7356.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "http://db.irowiki.org/image/item/7357.png",
+      "alt": "7357.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "http://db.irowiki.org/image/item/7358.png",
+      "alt": "7358.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "http://db.irowiki.org/image/item/7359.png",
+      "alt": "7359.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7356": "Crest Piece (Purple)",
+        "7357": "Crest Piece (Green)",
+        "7358": "Crest Piece (Orange)",
+        "7359": "Crest Piece (Blue)"
+      },
+      "condition": "1 Crest Piece (Purple) 1 Crest Piece (Green) 1 Crest Piece (Orange) 1 Crest Piece (Blue)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Juperos_Quest",
+  "revision": 87018,
+  "fetched": "2026-12-25T09:19:55+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Crest Piece (Purple) 1 Crest Piece (Green) 1 Crest Piece (Orange) 1 Crest Piece (Blue)"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Access to Juperos Level 3"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "juperos_02",
+      24,
+      275
+    ],
+    [
+      "juperos_02",
+      240,
+      29
+    ],
+    [
+      "juperos_02",
+      282,
+      183
+    ],
+    [
+      "juperos_02",
+      130,
+      149
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7356": "Crest Piece (Purple)",
+      "7357": "Crest Piece (Green)",
+      "7358": "Crest Piece (Orange)",
+      "7359": "Crest Piece (Blue)"
+    },
+    "monster": {
+      "1668": "Archdam",
+      "1685": "Vesper"
+    }
+  }
+}

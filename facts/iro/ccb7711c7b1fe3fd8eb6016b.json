@@ -1,0 +1,136 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/VIP.png",
+      "alt": "VIP.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/VIP.png",
+      "alt": "VIP.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "519": "Milk",
+        "538": "Well-baked Cookie",
+        "7213": "Needle Packet",
+        "6535": "Piece of Red Fabric"
+      },
+      "condition": "1 Milk , 5 Well-baked Cookie , 1 Needle Packet and 50 Piece of Red Fabric"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "5742": "Rudolf Santa Hat"
+      },
+      "condition": "Rudolf Santa Hat"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2012_Christmas_Event",
+  "revision": 49888,
+  "fetched": "2026-12-25T09:23:51+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "?"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Milk , 5 Well-baked Cookie , 1 Needle Packet and 50 Piece of Red Fabric"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "1 Antonio"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "500,000 (VIP 750/0)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "400,000 (VIP 600/0)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Rudolf Santa Hat"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "?"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10+ Stolen Candy, 10+ Stolen Cookie, 10 Bags of Selling Goods, 50+ XMAS Cookie"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "Gift Stealing Raccoons, Sock Stealing Raccoons"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Polar Bear Cap , Cookie Bag s, X-mas Cakes, Xmas Fireworks"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "VIP",
+      750,
+      0
+    ],
+    [
+      "VIP",
+      600,
+      0
+    ]
+  ],
+  "entities": {
+    "item": {
+      "519": "Milk",
+      "538": "Well-baked Cookie",
+      "7213": "Needle Packet",
+      "6535": "Piece of Red Fabric",
+      "5742": "Rudolf Santa Hat",
+      "18850": "Polar Bear Cap",
+      "12130": "Cookie Bag"
+    },
+    "monster": {
+      "1247": "Antonio"
+    }
+  }
+}

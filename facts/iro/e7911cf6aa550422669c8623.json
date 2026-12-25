@@ -1,0 +1,177 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12700.png",
+      "alt": "12700.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6497.png",
+      "alt": "6497.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6497.png",
+      "alt": "6497.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ma_fild01.png",
+      "alt": "ma_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6f/Malaya-Marie.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Malaya-Marie.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/36/Malaya-child.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Malaya-child.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6c/Malaya-LostChild.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Malaya-LostChild.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ma_fild01.png",
+      "alt": "ma_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ma_fild01.png",
+      "alt": "ma_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ma_fild01.png",
+      "alt": "ma_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "12700": "Inside-Out Shirt"
+      },
+      "condition": "1 Inside-Out Shirt"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6497": "Lesser Agimat"
+      },
+      "condition": "1 Lesser Agimat (Non- VIP ) 2 Lesser Agimat (VIP)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Marie's_Child",
+  "revision": 49682,
+  "fetched": "2026-12-25T09:28:56+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "100"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Inside-Out Shirt"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Cautious Village"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "200,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "200,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Lesser Agimat (Non- VIP ) 2 Lesser Agimat (VIP)"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "ma_fild01",
+      199,
+      190
+    ],
+    [
+      "ma_fild01",
+      128,
+      313
+    ],
+    [
+      "ma_fild01",
+      116,
+      140
+    ],
+    [
+      "ma_fild01",
+      251,
+      99
+    ]
+  ],
+  "entities": {
+    "item": {
+      "12700": "Inside-Out Shirt",
+      "6497": "Lesser Agimat"
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gef_tower.png",
+      "alt": "gef_tower.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/iz_dun02.png",
+      "alt": "iz_dun02.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/abyss02.png",
+      "alt": "abyss02.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/c_tower1.png",
+      "alt": "c_tower1.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/glast_01.png",
+      "alt": "glast_01.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_knt01.png",
+      "alt": "gl_knt01.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_prison.png",
+      "alt": "gl_prison.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_sew02.png",
+      "alt": "gl_sew02.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_chyard.png",
+      "alt": "gl_chyard.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_chyard.png",
+      "alt": "gl_chyard.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/f/fe/Ann09books.jpg/160px-Ann09books.jpg",
+      "alt": "",
+      "section": "Quest",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Ann09books.jpg",
+      "variants": "/w/images/f/fe/Ann09books.jpg 2x",
+      "original": "https://irowiki.org/w/images/f/fe/Ann09books.jpg"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/7/70/Payon_mallet.PNG/180px-Payon_mallet.PNG",
+      "alt": "",
+      "section": "Quest",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Payon_mallet.PNG",
+      "variants": "/w/images/7/70/Payon_mallet.PNG 2x",
+      "original": "https://irowiki.org/w/images/7/70/Payon_mallet.PNG"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "5410": "Brown Paper Bag Hat",
+        "5409": "Purple Cowboy Hat",
+        "5305": "Pirate Dagger",
+        "5147": "Baseball Cap",
+        "5564": "Crown of Deceit"
+      },
+      "condition": "1 Brown Paper Bag Hat , 1 Purple Cowboy Hat , 1 Pirate Dagger , 1 Baseball Cap & 1 Crown of Deceit"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/IRO_6th_Anniversary_Event_(2009/06/02)_~_(2009/07/07)",
+  "revision": 50007,
+  "fetched": "2026-12-25T09:28:05+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "30"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Varies (See Table)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "Varies (See Table)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Brown Paper Bag Hat , 1 Purple Cowboy Hat , 1 Pirate Dagger , 1 Baseball Cap & 1 Crown of Deceit"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "gef_tower",
+      146,
+      36
+    ]
+  ],
+  "entities": {
+    "item": {
+      "5410": "Brown Paper Bag Hat",
+      "5409": "Purple Cowboy Hat",
+      "5305": "Pirate Dagger",
+      "5147": "Baseball Cap",
+      "5564": "Crown of Deceit"
+    },
+    "monster": {
+      "1114": "Dustiness",
+      "1031": "Poporing",
+      "1077": "Poison Spore",
+      "1036": "Ghoul",
+      "1111": "Drainliar",
+      "1130": "Jakk",
+      "1061": "Nightmare",
+      "1067": "Cornutus",
+      "1068": "Hydra",
+      "1069": "Swordfish",
+      "1045": "Marc",
+      "1264": "Merman",
+      "1065": "Strouf",
+      "1716": "Acidus (Blue)",
+      "1713": "Acidus (Gold)",
+      "1002": "Poring",
+      "1269": "Clock",
+      "1199": "Punk",
+      "1211": "Brilight",
+      "1209": "Cramp",
+      "1242": "Marin",
+      "1243": "Sasquatch",
+      "1193": "Alarm",
+      "1016": "Archer Skeleton",
+      "1216": "Penomena",
+      "1613": "Metaling",
+      "1215": "Stem Worm",
+      "1212": "Iron Fist",
+      "1213": "High Orc",
+      "1189": "Orc Archer",
+      "1179": "Whisper",
+      "1117": "Evil Druid",
+      "1198": "Dark Priest",
+      "1195": "Rideword",
+      "1163": "Raydric",
+      "1132": "Khalitzburg",
+      "1197": "Zombie Prisoner",
+      "1196": "Skel Prisoner",
+      "1257": "Injustice",
+      "1201": "Rybio",
+      "1206": "Anolian",
+      "1263": "Wind Ghost",
+      "1837": "Imp",
+      "1310": "Majorous",
+      "1192": "Wraith"
+    }
+  }
+}

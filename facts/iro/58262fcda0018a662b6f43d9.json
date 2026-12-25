@@ -1,0 +1,129 @@
+{
+  "step_index": [
+    {
+      "section": "",
+      "order": 1,
+      "coordinates": [
+        [
+          "pay_arche",
+          "145",
+          "164"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Archer",
+        "https://irowiki.org/wiki/Payon"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/pay_arche.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 2,
+      "coordinates": [
+        [
+          "payon_in02",
+          "64",
+          "71"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/payon_in02.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 3,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Archer"
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/pay_arche.png",
+      "alt": "pay_arche.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon_in02.png",
+      "alt": "payon_in02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "1702": "Bow",
+        "1750": "Arrows"
+      },
+      "condition": "Bow , Arrows"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Archer_Job_Change_Guide",
+  "revision": 77784,
+  "fetched": "2026-12-25T12:55:16+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "10"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Bow , Arrows"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Jobchange to Archer"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "pay_arche",
+      145,
+      164
+    ],
+    [
+      "payon_in02",
+      64,
+      71
+    ]
+  ],
+  "entities": {
+    "item": {
+      "1702": "Bow",
+      "1750": "Arrows",
+      "1019": "Trunk",
+      "1068": "Barren Trunk",
+      "1067": "Solid Trunk",
+      "1066": "Fine-grained Trunk"
+    },
+    "monster": {
+      "1010": "Willow",
+      "1033": "Elder Willows"
+    }
+  }
+}

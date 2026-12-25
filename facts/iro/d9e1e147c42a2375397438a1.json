@@ -1,0 +1,92 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/25250.png",
+      "alt": "25250.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/rockrdg2.png",
+      "alt": "rockrdg2.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/8/87/Gas%21_Gas%21-Start_Location.jpg/250px-Gas%21_Gas%21-Start_Location.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Gas!_Gas!-Start_Location.jpg",
+      "variants": "/w/images/8/87/Gas%21_Gas%21-Start_Location.jpg 2x",
+      "original": "https://irowiki.org/w/images/8/87/Gas%21_Gas%21-Start_Location.jpg"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "25250": "Rock Ridge Coin"
+      },
+      "condition": "3 Rock Ridge Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Gas%21_Gas%21",
+  "revision": 67695,
+  "fetched": "2026-12-25T09:27:03+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "??"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Fistful of Zeny"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "101,600 Base EXP"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "94,320 Job EXP"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "3 Rock Ridge Coin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "rockrdg2",
+      297,
+      328
+    ]
+  ],
+  "entities": {
+    "item": {
+      "25250": "Rock Ridge Coin"
+    }
+  }
+}

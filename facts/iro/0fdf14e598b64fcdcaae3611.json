@@ -1,0 +1,54 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "Zombie Chase",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Halloween_Event_(2008/10/28)_~_(2008/11/04)",
+  "revision": 49905,
+  "fetched": "2026-12-25T09:27:26+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "Unknown"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Character @ 0 Weight"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Halloween Ticket"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "payon",
+      162,
+      176
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "1015": "Zombies",
+      "1036": "Ghouls"
+    },
+    "item": {
+      "5134": "Pumpkin-Head",
+      "603": "Old Blue Box",
+      "617": "Old Purple Box",
+      "616": "Old Card Album"
+    }
+  }
+}

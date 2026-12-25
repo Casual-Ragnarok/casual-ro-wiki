@@ -1,0 +1,74 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/umbala.png",
+      "alt": "umbala.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "517": "Meat"
+      },
+      "condition": "1 Meat"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "909": "Jellopy",
+        "914": "Fluff",
+        "705": "Clover"
+      },
+      "condition": "3 Jellopy -or- 3 Fluff -or 3 Clover"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Meat_Exchange",
+  "revision": 52710,
+  "fetched": "2026-12-25T09:28:58+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Meat"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "3 Jellopy -or- 3 Fluff -or 3 Clover"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "umbala",
+      59,
+      243
+    ]
+  ],
+  "entities": {
+    "item": {
+      "517": "Meat",
+      "909": "Jellopy",
+      "914": "Fluff",
+      "705": "Clover"
+    }
+  }
+}

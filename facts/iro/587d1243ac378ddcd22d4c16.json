@@ -1,0 +1,105 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/splendide.png",
+      "alt": "splendide.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/spl_in01.png",
+      "alt": "spl_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6075": "Crystalized Teardrop",
+        "7326": "Fluorescent Liquid"
+      },
+      "condition": "15 Crystalized Teardrop , 15 Fluorescent Liquid"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6081": "Splendide Coin"
+      },
+      "condition": "3 Splendide Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Laphine_Craftsman",
+  "revision": 53451,
+  "fetched": "2026-12-25T09:28:33+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "70"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "15 Crystalized Teardrop , 15 Fluorescent Liquid"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Started Two Tribes (access to Yggdrasil Dungeon)"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "30,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "30,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "3 Splendide Coin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "splendide",
+      198,
+      238
+    ],
+    [
+      "spl_in01",
+      97,
+      313
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6075": "Crystalized Teardrop",
+      "7326": "Fluorescent Liquid",
+      "6081": "Splendide Coin"
+    }
+  }
+}

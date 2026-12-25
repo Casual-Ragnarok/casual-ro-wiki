@@ -1,0 +1,80 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/9/9b/Holy_Light.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Holy_Light.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/8b/Holy_Light_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Holy_Light_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Holy_Light",
+  "revision": 64385,
+  "fetched": "2026-12-25T09:27:44+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "1"
+      ],
+      [
+        "",
+        "SP Cost",
+        "15"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "0.2 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "0.8 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "ASPD"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Range",
+        "Magic"
+      ],
+      [
+        "",
+        "Property",
+        "Holy"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "24252": "Acolyte Shadow Pendant",
+      "1631": "Holy Stick"
+    }
+  }
+}

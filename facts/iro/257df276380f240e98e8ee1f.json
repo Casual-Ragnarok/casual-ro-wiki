@@ -1,0 +1,145 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/Geffen.png",
+      "alt": "Geffen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/Geffen.png",
+      "alt": "Geffen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/Geffen.png",
+      "alt": "Geffen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lutie.png",
+      "alt": "lutie.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lutie.png",
+      "alt": "lutie.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6535": "Piece of Red Fabric"
+      },
+      "condition": "10 Piece of Red Fabric"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "18671": "Rudolf Hairband",
+        "12130": "Cookie Bag",
+        "12490": "Christmas Music Boxes"
+      },
+      "condition": "1 Rudolf Hairband , 3 Cookie Bag , 5 Christmas Music Boxes"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2011_Christmas_Event",
+  "revision": 49866,
+  "fetched": "2026-12-25T09:23:41+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "30"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Piece of Red Fabric"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Rudolf Hairband , 3 Cookie Bag , 5 Christmas Music Boxes"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      149,
+      176
+    ],
+    [
+      "Geffen",
+      204,
+      173
+    ],
+    [
+      "Geffen",
+      27,
+      156
+    ],
+    [
+      "Geffen",
+      98,
+      196
+    ],
+    [
+      "lutie",
+      146,
+      238
+    ],
+    [
+      "lutie",
+      144,
+      217
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6535": "Piece of Red Fabric",
+      "18671": "Rudolf Hairband",
+      "12130": "Cookie Bag",
+      "12490": "Christmas Music Boxes",
+      "549": "Yam",
+      "12356": "Louise Costume Box",
+      "2301": "Cotton Shirt",
+      "501": "Red Potion",
+      "523": "Holy Water",
+      "7175": "Wrapping Paper",
+      "7174": "Wrapping Lace",
+      "12132": "Santa's Bag",
+      "12260": "Cool Summer Outfit"
+    }
+  }
+}

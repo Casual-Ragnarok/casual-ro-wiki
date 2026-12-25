@@ -1,0 +1,226 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/12414.png",
+      "alt": "12414.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/brasilis.png",
+      "alt": "brasilis.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/8/87/CandyMaker.png/250px-CandyMaker.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:CandyMaker.png",
+      "variants": "/w/images/8/87/CandyMaker.png 2x",
+      "original": "https://irowiki.org/w/images/8/87/CandyMaker.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bra_in01.png",
+      "alt": "bra_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/5/5b/Chetro.png/250px-Chetro.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Chetro.png",
+      "variants": "/w/images/5/5b/Chetro.png 2x",
+      "original": "https://irowiki.org/w/images/5/5b/Chetro.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/brasilis.png",
+      "alt": "brasilis.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/2/21/StrangeKid-Brasilis.png/250px-StrangeKid-Brasilis.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:StrangeKid-Brasilis.png",
+      "variants": "/w/images/2/21/StrangeKid-Brasilis.png 2x",
+      "original": "https://irowiki.org/w/images/2/21/StrangeKid-Brasilis.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/brasilis.png",
+      "alt": "brasilis.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/4/4f/Mage-Paje.png/250px-Mage-Paje.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mage-Paje.png",
+      "variants": "/w/images/4/4f/Mage-Paje.png 2x",
+      "original": "https://irowiki.org/w/images/4/4f/Mage-Paje.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bra_fild01.png",
+      "alt": "bra_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/8/80/Toucan-NPC.png/250px-Toucan-NPC.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Toucan-NPC.png",
+      "variants": "/w/images/8/80/Toucan-NPC.png 2x",
+      "original": "https://irowiki.org/w/images/8/80/Toucan-NPC.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bra_fild01.png",
+      "alt": "bra_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/e/eb/Jaguar-NPC.png/250px-Jaguar-NPC.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Jaguar-NPC.png",
+      "variants": "/w/images/e/eb/Jaguar-NPC.png 2x",
+      "original": "https://irowiki.org/w/images/e/eb/Jaguar-NPC.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bra_fild01.png",
+      "alt": "bra_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/7/7a/Monkey-NPC.png/250px-Monkey-NPC.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Monkey-NPC.png",
+      "variants": "/w/images/7/7a/Monkey-NPC.png 2x",
+      "original": "https://irowiki.org/w/images/7/7a/Monkey-NPC.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/8/87/CandyMaker.png/250px-CandyMaker.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:CandyMaker.png",
+      "variants": "/w/images/8/87/CandyMaker.png 2x",
+      "original": "https://irowiki.org/w/images/8/87/CandyMaker.png"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "12414": "Guarana Candy"
+      },
+      "condition": "1 Guarana Candy"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Guarana_Quest",
+  "revision": 67723,
+  "fetched": "2026-12-25T09:19:44+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "1"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "70,000 (Non- VIP ) 157,500 (VIP)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "10,000 (Non-VIP) 22,500 (VIP)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Guarana Candy"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to buy Guarana Candy"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "brasilis",
+      187,
+      162
+    ],
+    [
+      "bra_in01",
+      95,
+      178
+    ],
+    [
+      "brasilis",
+      204,
+      64
+    ],
+    [
+      "brasilis",
+      57,
+      224
+    ],
+    [
+      "bra_fild01",
+      75,
+      83
+    ],
+    [
+      "bra_fild01",
+      33,
+      184
+    ],
+    [
+      "bra_fild01",
+      243,
+      51
+    ]
+  ],
+  "entities": {
+    "item": {
+      "12414": "Guarana Candy",
+      "6237": "Guarana Fruit"
+    }
+  }
+}

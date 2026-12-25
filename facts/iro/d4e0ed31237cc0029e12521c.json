@@ -1,0 +1,274 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/7098.png",
+      "alt": "7098.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7561.png",
+      "alt": "7561.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2730.png",
+      "alt": "2730.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2732.png",
+      "alt": "2732.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2731.png",
+      "alt": "2731.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dali02.png",
+      "alt": "dali02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen.png",
+      "alt": "geffen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta.png",
+      "alt": "alberta.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/aldebaran.png",
+      "alt": "aldebaran.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc.png",
+      "alt": "morocc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc.png",
+      "alt": "morocc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_fild20.png",
+      "alt": "moc_fild20.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_fild21.png",
+      "alt": "moc_fild21.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2730.png",
+      "alt": "2730.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2732.png",
+      "alt": "2732.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2731.png",
+      "alt": "2731.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7098": "Live Coal",
+        "7561": "Glacial Heart"
+      },
+      "condition": "30 Live Coal 50 Glacial Heart"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "2730": "Seal of Continental Guard [1]",
+        "2732": "Death Loop [1]",
+        "2731": "Rune Spellstone [1]"
+      },
+      "condition": "1 Seal of Continental Guard [1] -OR- 1 Death Loop [1] -OR- 1 Rune Spellstone [1]"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Continental_Guard_Quest",
+  "revision": 87238,
+  "fetched": "2026-12-25T09:19:00+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "80"
+      ],
+      [
+        "Requirements",
+        "Party",
+        "2 People"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Live Coal 50 Glacial Heart"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "200,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Seal of Continental Guard [1] -OR- 1 Death Loop [1] -OR- 1 Rune Spellstone [1]"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Access to fight Injured Satan Morroc"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "dali02",
+      45,
+      96
+    ],
+    [
+      "prontera",
+      164,
+      304
+    ],
+    [
+      "geffen",
+      128,
+      90
+    ],
+    [
+      "payon",
+      200,
+      113
+    ],
+    [
+      "alberta",
+      127,
+      64
+    ],
+    [
+      "aldebaran",
+      135,
+      128
+    ],
+    [
+      "morocc",
+      176,
+      102
+    ],
+    [
+      "morocc",
+      159,
+      113
+    ],
+    [
+      "moc_fild20",
+      354,
+      183
+    ],
+    [
+      "moc_fild21",
+      171,
+      227
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7098": "Live Coal",
+      "7561": "Glacial Heart",
+      "2730": "Seal of Continental Guard [1]",
+      "2732": "Death Loop [1]",
+      "2731": "Rune Spellstone [1]",
+      "7826": "Continental Guard Paper",
+      "7820": "Piece of Morocc Skin"
+    },
+    "monster": {
+      "1916": "Satan Morroc"
+    }
+  }
+}

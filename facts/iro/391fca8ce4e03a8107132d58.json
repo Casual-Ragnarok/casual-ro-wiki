@@ -1,0 +1,51 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "11502": "Light Blue Potions"
+      },
+      "condition": "Light Blue Potions"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Strange_Hydra_Quest",
+  "revision": 50772,
+  "fetched": "2026-12-25T09:20:43+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "Unknown"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Light Blue Potions"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "+5 DEX , LUK , & VIT for 20 minutes"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "11502": "Light Blue Potions"
+    }
+  }
+}

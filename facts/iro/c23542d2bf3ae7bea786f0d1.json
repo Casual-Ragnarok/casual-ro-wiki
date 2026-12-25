@@ -1,0 +1,101 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6080.png",
+      "alt": "6080.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mid_camp.png",
+      "alt": "mid_camp.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/manuk.png",
+      "alt": "manuk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6032": "Horn of Hillslion"
+      },
+      "condition": "30 Horn of Hillslion"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6080": "Manuk Coin"
+      },
+      "condition": "1 Manuk Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Tribe_Investigation",
+  "revision": 52467,
+  "fetched": "2026-12-25T09:31:58+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "70"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Horn of Hillslion"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Ring of the Wise King"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Manuk Coin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "mid_camp",
+      283,
+      198
+    ],
+    [
+      "manuk",
+      194,
+      135
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6032": "Horn of Hillslion",
+      "6080": "Manuk Coin"
+    }
+  }
+}

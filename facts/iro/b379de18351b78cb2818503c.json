@@ -1,0 +1,203 @@
+{
+  "sections": [
+    {
+      "title": "Rewards",
+      "anchor": "Rewards"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Vestige",
+    "Instance",
+    "Demon",
+    "Shadow",
+    "Wide_Stone_Curse",
+    "Wide_Soul_Drain",
+    "Critical_Wounds",
+    "Undead"
+  ],
+  "step_index": [
+    {
+      "section": "",
+      "order": 1,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 2,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 3,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 4,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 5,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 6,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 7,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 8,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 9,
+      "coordinates": [
+        [
+          "verus01",
+          "151",
+          "173"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/verus01.png"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/verus01.png",
+      "alt": "verus01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/verus01.png",
+      "alt": "verus01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/verus01.png",
+      "alt": "verus01.png",
+      "section": "Rewards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6828": "Gravity Safety Device"
+      },
+      "condition": "Gravity Safety Device"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6827": "Intact Machine Components"
+      },
+      "condition": "1 Intact Machine Components which can be traded for several equipments"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/The_Last_Room",
+  "revision": 70991,
+  "fetched": "2026-12-25T13:38:20+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "150"
+      ],
+      [
+        "Requirements",
+        "Party",
+        "1+, need to be in party"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Gravity Safety Device"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Vestige"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Intact Machine Components which can be traded for several equipments"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "verus01",
+      123,
+      181
+    ],
+    [
+      "verus01",
+      151,
+      173
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6828": "Gravity Safety Device",
+      "6827": "Intact Machine Components",
+      "18997": "Runaway Chip",
+      "28326": "Broken Chip 01",
+      "28327": "Broken Chip 02"
+    },
+    "monster": {
+      "3254": "T_W_O"
+    }
+  }
+}

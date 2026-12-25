@@ -1,0 +1,201 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/6380.png",
+      "alt": "6380.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5792.png",
+      "alt": "5792.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bif_fild02.png",
+      "alt": "bif_fild02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e8/East.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "East ponds",
+      "link": "https://irowiki.org/wiki/File:East.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bif_fild02.png",
+      "alt": "bif_fild02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ec/West.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "West ponds",
+      "link": "https://irowiki.org/wiki/File:West.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bif_fild02.png",
+      "alt": "bif_fild02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/17/South.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "South ponds",
+      "link": "https://irowiki.org/wiki/File:South.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bif_fild02.png",
+      "alt": "bif_fild02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/25/North.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "North ponds",
+      "link": "https://irowiki.org/wiki/File:North.jpg",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6380": "Mora Coin",
+        "5792": "Fish Pin"
+      },
+      "condition": "37 Mora Coin , 1 Fish Pin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Find_the_Research_Tools",
+  "revision": 74401,
+  "fetched": "2026-12-25T09:26:53+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "100"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Wandering Guardian Quest"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "1,000,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "4,000,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "37 Mora Coin , 1 Fish Pin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "mora",
+      31,
+      138
+    ],
+    [
+      "mora",
+      114,
+      82
+    ],
+    [
+      "mora",
+      116,
+      82
+    ],
+    [
+      "bif_fild02",
+      312,
+      285
+    ],
+    [
+      "bif_fild02",
+      68,
+      108
+    ],
+    [
+      "bif_fild02",
+      223,
+      63
+    ],
+    [
+      "bif_fild02",
+      115,
+      347
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6380": "Mora Coin",
+      "5792": "Fish Pin",
+      "6385": "Research Tool Bag",
+      "1092": "Test Tube",
+      "6386": "Bath Water Sample",
+      "6388": "Scale Sample",
+      "6387": "Teeth Sample",
+      "6389": "Sample of Puddle Research"
+    }
+  }
+}

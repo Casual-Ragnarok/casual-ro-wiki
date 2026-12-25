@@ -1,0 +1,158 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "St Patrick's Day Event",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "St Patrick's Day Event",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "St Patrick's Day Event",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "St Patrick's Day Event",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "St Patrick's Day Event",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "St Patrick's Day Event",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "18565": "St Patrick's Hat [1"
+      },
+      "condition": "1 St Patrick's Hat [1 ]"
+    },
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "18565": "Wizard Hat",
+        "705": "Clover",
+        "943": "Solid Shell",
+        "1054": "Ancient Lips"
+      },
+      "condition": "1 Wizard Hat , 400 Clover , 300 Solid Shell , 200 Ancient Lips"
+    },
+    {
+      "table": 2,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "18565": "St Patrick's Hat [1"
+      },
+      "condition": "1 St Patrick's Hat [1 ]"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2012_St_Patrick's_Day_Event",
+  "revision": 49931,
+  "fetched": "2026-12-25T09:23:56+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "45"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 St Patrick's Hat [1 ]"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "45"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Wizard Hat , 400 Clover , 300 Solid Shell , 200 Ancient Lips"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "St Patrick's Day Event"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 St Patrick's Hat [1 ]"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "hugel",
+      97,
+      163
+    ],
+    [
+      "hugel",
+      123,
+      181
+    ],
+    [
+      "hugel",
+      147,
+      190
+    ],
+    [
+      "hugel",
+      176,
+      221
+    ],
+    [
+      "hugel",
+      153,
+      153
+    ]
+  ],
+  "entities": {
+    "item": {
+      "18565": "St Patrick's Hat [1",
+      "705": "Clover",
+      "943": "Solid Shell",
+      "1054": "Ancient Lips"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/louyang.png",
+      "alt": "louyang.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/louyang.png",
+      "alt": "louyang.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "668": "Red Envelope"
+      },
+      "condition": "1 Red Envelope /Person"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Revolution_Quest",
+  "revision": 52704,
+  "fetched": "2026-12-25T09:20:30+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Party",
+        "8 Characters, including 1 with a Pushcart"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Red Envelope /Person"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "louyang",
+      130,
+      60
+    ],
+    [
+      "louyang",
+      218,
+      252
+    ]
+  ],
+  "entities": {
+    "item": {
+      "668": "Red Envelope"
+    }
+  }
+}

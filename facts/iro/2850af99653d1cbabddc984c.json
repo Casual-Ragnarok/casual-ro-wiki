@@ -1,0 +1,152 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/f/ff/Important.png/40px-Important.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Important.png",
+      "variants": "/w/images/thumb/f/ff/Important.png/80px-Important.png 2x",
+      "original": "https://irowiki.org/w/images/f/ff/Important.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/iz_dun00.png",
+      "alt": "iz_dun00.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/0c/OverlookSign.png",
+      "alt": "Dungeon Entrance",
+      "section": "Access",
+      "caption": "Dungeon Entrance",
+      "link": "https://irowiki.org/wiki/File:OverlookSign.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gef_fild07.png",
+      "alt": "gef_fild07.png",
+      "section": "Access",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/iz_dun00t.png",
+      "alt": "iz_dun00t.png",
+      "section": "Quests",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/iz_dun01t.png",
+      "alt": "iz_dun01t.png",
+      "section": "Quests",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/iz_dun02t.png",
+      "alt": "iz_dun02t.png",
+      "section": "Quests",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/iz_dun03t.png",
+      "alt": "iz_dun03t.png",
+      "section": "Quests",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/iz_dun04t.png",
+      "alt": "iz_dun04t.png",
+      "section": "Quests",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Overlook_Water_Dungeon_Quests",
+  "revision": 70471,
+  "fetched": "2026-12-25T09:20:16+00:00",
+  "fields": [],
+  "coordinates": [
+    [
+      "gef_fild07",
+      264,
+      286
+    ],
+    [
+      "iz_dun00t",
+      174,
+      169
+    ],
+    [
+      "iz_dun01t",
+      122,
+      147
+    ],
+    [
+      "iz_dun02t",
+      236,
+      214
+    ],
+    [
+      "iz_dun03t",
+      42,
+      59
+    ],
+    [
+      "iz_dun04t",
+      25,
+      37
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6320": "Magical Stone",
+      "2102": "Guard [1",
+      "2104": "Buckler [1",
+      "2504": "Muffler [1",
+      "2506": "Manteau [1",
+      "985": "Elunium",
+      "2608": "Rosary",
+      "4027": "Kukre Card",
+      "4049": "Vadon Card",
+      "4024": "Plankton Card",
+      "4035": "Hydra Card",
+      "4055": "Marina Card",
+      "4061": "Cornutus Card",
+      "4095": "Marse Card",
+      "4093": "Obeaune Card",
+      "4199": "Merman Card",
+      "4105": "Marc Card",
+      "4077": "Phen Card",
+      "4089": "Swordfish Card",
+      "4084": "Marine Sphere Card",
+      "4111": "Strouf Card",
+      "4125": "Deviace Card"
+    },
+    "monster": {
+      "2512": "Aged Plankton",
+      "2506": "Aged Marina",
+      "2515": "Aged Vadon",
+      "2504": "Aged Kukre",
+      "2510": "Aged Obeaune",
+      "2508": "Aged Marse",
+      "2505": "Aged Marc",
+      "2511": "Aged Phen",
+      "2513": "Aged Strouf",
+      "2509": "Aged Mermen"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/31263.png",
+      "alt": "31263.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/31262.png",
+      "alt": "31262.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/31261.png",
+      "alt": "31261.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "31263": "Costume Disposable Popcorn Hat",
+        "31262": "Costume Disposable 3D Glasses",
+        "31261": "Costume Soda In Mouth"
+      },
+      "condition": "Costume Disposable Popcorn Hat Costume Disposable 3D Glasses Costume Soda In Mouth"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2021_Popcorn_Festa_Event",
+  "revision": 66194,
+  "fetched": "2026-12-25T09:24:31+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "30"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Costume Disposable Popcorn Hat Costume Disposable 3D Glasses Costume Soda In Mouth"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "31263": "Costume Disposable Popcorn Hat",
+      "31262": "Costume Disposable 3D Glasses",
+      "31261": "Costume Soda In Mouth"
+    }
+  }
+}

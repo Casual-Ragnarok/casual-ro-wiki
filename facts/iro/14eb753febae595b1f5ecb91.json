@@ -1,0 +1,212 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d9/ProfessorWorm.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:ProfessorWorm.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_tdun04.png",
+      "alt": "ecl_tdun04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_tdun04.png",
+      "alt": "ecl_tdun04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_tdun04.png",
+      "alt": "ecl_tdun04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_tdun04.png",
+      "alt": "ecl_tdun04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_tdun04.png",
+      "alt": "ecl_tdun04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_tdun04.png",
+      "alt": "ecl_tdun04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/72/DiaryFrogNo3.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:DiaryFrogNo3.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_tdun03.png",
+      "alt": "ecl_tdun03.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/66/DiaryFrogNo6.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:DiaryFrogNo6.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_tdun01.png",
+      "alt": "ecl_tdun01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9d/DiaryFrogNo30.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:DiaryFrogNo30.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_fild01.png",
+      "alt": "ecl_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6081": "Splendide Coin"
+      },
+      "condition": "1 Splendide Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Memory_of_Professor_Worm",
+  "revision": 84885,
+  "fetched": "2026-12-25T09:29:03+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "120"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Star Shape Mushrooms (Quest item)"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "Variable Count Petals , 15 Lichterns (Blue)"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "1,100,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "700,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Splendide Coin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "ecl_tdun04",
+      26,
+      39
+    ],
+    [
+      "ecl_tdun04",
+      39,
+      26
+    ],
+    [
+      "ecl_tdun04",
+      34,
+      31
+    ],
+    [
+      "ecl_tdun04",
+      30,
+      41
+    ],
+    [
+      "ecl_tdun04",
+      39,
+      33
+    ],
+    [
+      "ecl_tdun04",
+      25,
+      32
+    ],
+    [
+      "ecl_tdun03",
+      21,
+      69
+    ],
+    [
+      "ecl_tdun01",
+      23,
+      79
+    ],
+    [
+      "ecl_fild01",
+      173,
+      95
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "2364": "Petals",
+      "2367": "Lichterns (Blue)"
+    },
+    "item": {
+      "6081": "Splendide Coin"
+    }
+  }
+}

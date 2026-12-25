@@ -1,0 +1,110 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lighthalzen.png",
+      "alt": "lighthalzen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b3/Pickpocket_A.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Pickpocket_A.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lighthalzen.png",
+      "alt": "lighthalzen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a6/Pickpocket_B.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Pickpocket_B.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lighthalzen.png",
+      "alt": "lighthalzen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/18/Pickpocket_C.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Pickpocket_C.jpg",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "12016": "Speed Potion"
+      },
+      "condition": "Purchasable Speed Potion"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Pickpocket_Quest",
+  "revision": 49947,
+  "fetched": "2026-12-25T09:20:20+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "60"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Purchasable Speed Potion"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "lighthalzen",
+      240,
+      216
+    ],
+    [
+      "lighthalzen",
+      220,
+      169
+    ],
+    [
+      "lighthalzen",
+      164,
+      127
+    ]
+  ],
+  "entities": {
+    "item": {
+      "12016": "Speed Potion"
+    }
+  }
+}

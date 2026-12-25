@@ -1,0 +1,268 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "Octopus Festival",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/11538.png",
+      "alt": "11538.png",
+      "section": "Octopus Festival",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12646.png",
+      "alt": "12646.png",
+      "section": "Octopus Festival",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "Octopus Festival",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "Octopus Festival",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6834.png",
+      "alt": "6834.png",
+      "section": "Horse King Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6835.png",
+      "alt": "6835.png",
+      "section": "Horse King Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "Horse King Quest",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "Horse King Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22538.png",
+      "alt": "22538.png",
+      "section": "Legendary Blue Unicorn",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/668.png",
+      "alt": "668.png",
+      "section": "Legendary Blue Unicorn",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "Legendary Blue Unicorn",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "Legendary Blue Unicorn",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "Legendary Blue Unicorn",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "11538": "Fresh Octopus Leg"
+      },
+      "condition": "Fresh Octopus Leg"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "12646": "Takoyaki"
+      },
+      "condition": "10 Takoyaki"
+    },
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6834": "Legendary Fur",
+        "6835": "Legendary Mane"
+      },
+      "condition": "107 Legendary Fur 107 Legendary Mane"
+    },
+    {
+      "table": 2,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "19996": "Costume: Horse King"
+      },
+      "condition": "2014 - Costume: Horse King"
+    },
+    {
+      "table": 3,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "22538": "Hanbok Bag",
+        "668": "Red Envelope"
+      },
+      "condition": "2 Hanbok Bag 1 Red Envelope"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Lunar_New_Year_Event_(2014)",
+  "revision": 59488,
+  "fetched": "2026-12-25T09:28:47+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Fresh Octopus Leg"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "10 Takoyaki"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "?"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "107 Legendary Fur 107 Legendary Mane"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "2014 - Costume: Horse King"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "80"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "1 Fantastic Blue Unicorn"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "100,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "50,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "2 Hanbok Bag 1 Red Envelope"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "malangdo",
+      206,
+      145
+    ],
+    [
+      "malangdo",
+      165,
+      131
+    ],
+    [
+      "malangdo",
+      158,
+      134
+    ],
+    [
+      "payon",
+      178,
+      104
+    ],
+    [
+      "payon",
+      204,
+      110
+    ]
+  ],
+  "entities": {
+    "item": {
+      "11538": "Fresh Octopus Leg",
+      "12646": "Takoyaki",
+      "6834": "Legendary Fur",
+      "6835": "Legendary Mane",
+      "19996": "Costume: Horse King",
+      "22538": "Hanbok Bag",
+      "668": "Red Envelope"
+    },
+    "monster": {
+      "3260": "Little Blue Unicorns",
+      "3259": "Fantastic Blue Unicorn"
+    }
+  }
+}

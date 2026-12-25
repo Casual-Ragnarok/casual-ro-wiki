@@ -1,0 +1,98 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_evt.png",
+      "alt": "prt_evt.png",
+      "section": "Full Anniversary Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_evt.png",
+      "alt": "prt_evt.png",
+      "section": "Full Anniversary Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lhz_cu_evt.png",
+      "alt": "lhz_cu_evt.png",
+      "section": "Full Anniversary Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_ch_evt.png",
+      "alt": "gl_ch_evt.png",
+      "section": "Full Anniversary Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/IRO_10th_Anniversary_Event",
+  "revision": 50040,
+  "fetched": "2026-12-25T09:27:57+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "??"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "??"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "??"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Varies"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prt_evt",
+      45,
+      52
+    ],
+    [
+      "prt_evt",
+      245,
+      47
+    ],
+    [
+      "lhz_cu_evt",
+      71,
+      80
+    ],
+    [
+      "gl_ch_evt",
+      114,
+      188
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "1087": "Orc Hero",
+      "1190": "Orc Lord",
+      "1189": "Orc Archers"
+    }
+  }
+}

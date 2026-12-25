@@ -1,0 +1,345 @@
+{
+  "step_index": [
+    {
+      "section": "",
+      "order": 1,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Prontera"
+      ],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 2,
+      "coordinates": [
+        [
+          "prt_monk",
+          "59",
+          "247"
+        ],
+        [
+          "prt_monk",
+          "245",
+          "106"
+        ],
+        [
+          "monk_in",
+          "99",
+          "58"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/prt_monk.png",
+        "https://db.irowiki.org/image/map/normal/prt_monk.png",
+        "https://db.irowiki.org/image/map/normal/monk_in.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 3,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 4,
+      "coordinates": [
+        [
+          "prt_monk",
+          "251",
+          "255"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/prt_monk.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 5,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 6,
+      "coordinates": [
+        [
+          "prt_monk",
+          "57",
+          "179"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/prt_monk.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 7,
+      "coordinates": [
+        [
+          "monk_test",
+          "319",
+          "139"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/monk_test.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 8,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_monk.png",
+      "alt": "prt_monk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_monk.png",
+      "alt": "prt_monk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/monk_in.png",
+      "alt": "monk_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_monk.png",
+      "alt": "prt_monk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_monk.png",
+      "alt": "prt_monk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/66/Monkmaze.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Monkmaze.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_monk.png",
+      "alt": "prt_monk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/monk_test.png",
+      "alt": "monk_test.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/monk_test.png",
+      "alt": "monk_test.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/monk_test.png",
+      "alt": "monk_test.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_monk.png",
+      "alt": "prt_monk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/monk_test.png",
+      "alt": "monk_test.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_monk.png",
+      "alt": "prt_monk.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "1801": "Waghnak",
+        "1804": "Knuckle Duster"
+      },
+      "condition": "Waghnak or Knuckle Duster"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Monk_Job_Change_Guide",
+  "revision": 86919,
+  "fetched": "2026-12-25T12:55:35+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Acolyte"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Varies (See Table)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Waghnak or Knuckle Duster"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Jobchange to Monk"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prt_monk",
+      59,
+      247
+    ],
+    [
+      "prt_monk",
+      245,
+      106
+    ],
+    [
+      "monk_in",
+      99,
+      58
+    ],
+    [
+      "prt_monk",
+      251,
+      255
+    ],
+    [
+      "prt_monk",
+      57,
+      179
+    ],
+    [
+      "prt_monk",
+      192,
+      170
+    ],
+    [
+      "monk_test",
+      166,
+      278
+    ],
+    [
+      "monk_test",
+      166,
+      178
+    ],
+    [
+      "monk_test",
+      270,
+      278
+    ],
+    [
+      "prt_monk",
+      192,
+      169
+    ],
+    [
+      "monk_test",
+      319,
+      139
+    ],
+    [
+      "prt_monk",
+      196,
+      168
+    ]
+  ],
+  "entities": {
+    "item": {
+      "1801": "Waghnak",
+      "1804": "Knuckle Duster",
+      "7053": "Cyfar",
+      "508": "Yellow Herb",
+      "509": "White Herb",
+      "943": "Solid Shell",
+      "935": "Shell",
+      "912": "Zargon",
+      "1027": "Porcupine Quill",
+      "1042": "Bug Leg",
+      "1025": "Cobweb",
+      "938": "Sticky Mucus",
+      "1055": "Earthworm Peeling",
+      "511": "Green Herb",
+      "913": "Tooth of Bat",
+      "948": "Bear's Footskin",
+      "7033": "Poison Spore",
+      "905": "Stem",
+      "909": "Jellopy",
+      "955": "Insect Peeling",
+      "942": "Monkey Tail",
+      "1002": "Iron Ore",
+      "510": "Blue Herb"
+    }
+  }
+}

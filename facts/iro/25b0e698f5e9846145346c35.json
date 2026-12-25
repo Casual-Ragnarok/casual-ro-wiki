@@ -1,0 +1,223 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/1093.png",
+      "alt": "1093.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/939.png",
+      "alt": "939.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/506.png",
+      "alt": "506.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/937.png",
+      "alt": "937.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7126.png",
+      "alt": "7126.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/938.png",
+      "alt": "938.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/678.png",
+      "alt": "678.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/603.png",
+      "alt": "603.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/louyang.png",
+      "alt": "louyang.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cf/Poison_king_employee.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Poison_king_employee.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/louyang.png",
+      "alt": "louyang.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c5/Poison_king_poison_king.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Poison_king_poison_king.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/louyang.png",
+      "alt": "louyang.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/louyang.png",
+      "alt": "louyang.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1093": "Empty Potion Bottles",
+        "939": "Bee Stingers",
+        "506": "Green Potions",
+        "937": "Venom Canines",
+        "7126": "Large Jellopy",
+        "713": "Empty Bottle",
+        "938": "Sticky Mucus"
+      },
+      "condition": "10 Empty Potion Bottles 4 Bee Stingers 31 Green Potions 10 Venom Canines 1 Large Jellopy 1 Empty Bottle 1 Sticky Mucus"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "678": "Poison Bottles",
+        "603": "Old Blue Box"
+      },
+      "condition": "5 Poison Bottles 1 Old Blue Box"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Poison_King_Quest",
+  "revision": 61308,
+  "fetched": "2026-12-25T09:20:21+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "40 (Prerequisite)"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Empty Potion Bottles 4 Bee Stingers 31 Green Potions 10 Venom Canines 1 Large Jellopy 1 Empty Bottle 1 Sticky Mucus"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "1,000 Zeny"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Doctor Quest"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "5 Poison Bottles 1 Old Blue Box"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "louyang",
+      260,
+      93
+    ],
+    [
+      "louyang",
+      317,
+      174
+    ],
+    [
+      "louyang",
+      225,
+      348
+    ],
+    [
+      "louyang",
+      217,
+      278
+    ]
+  ],
+  "entities": {
+    "item": {
+      "1093": "Empty Potion Bottles",
+      "939": "Bee Stingers",
+      "506": "Green Potions",
+      "937": "Venom Canines",
+      "7126": "Large Jellopy",
+      "713": "Empty Bottle",
+      "938": "Sticky Mucus",
+      "678": "Poison Bottles",
+      "603": "Old Blue Box"
+    }
+  }
+}

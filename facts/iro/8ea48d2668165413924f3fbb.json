@@ -1,0 +1,69 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/1/1e/Warp_Portal.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Warp_Portal.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bb/Warp_Portal_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Warp_Portal_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Warp_Portal",
+  "revision": 63074,
+  "fetched": "2026-12-25T09:32:27+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "4, fixed"
+      ],
+      [
+        "",
+        "SP Cost",
+        "38 − (Skill level × 3)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "[5 + (Skill Level × 5)] seconds Until cap. is reached"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Catalyst",
+        "Blue Gemstone"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "717": "Blue Gemstone"
+    }
+  }
+}

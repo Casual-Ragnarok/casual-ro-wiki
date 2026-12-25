@@ -1,0 +1,215 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/513.png",
+      "alt": "513.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/11515.png",
+      "alt": "11515.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5302.png",
+      "alt": "5302.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/03/Jasi_Coord.png",
+      "alt": "",
+      "section": "",
+      "caption": "(67, 205)",
+      "link": "https://irowiki.org/wiki/File:Jasi_Coord.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/brasilis.png",
+      "alt": "brasilis.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f7/Botanist-karmen.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Botanist-karmen.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/brasilis.png",
+      "alt": "brasilis.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/02/Marta.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Marta.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/10/Jasira.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Jasira.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bra_dun02.png",
+      "alt": "bra_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/1b/Reculce.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Reculce.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/brasilis.png",
+      "alt": "brasilis.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bra_dun02.png",
+      "alt": "bra_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/21/Water-lily.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Water-lily.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "513": "Banana",
+        "11515": "Coconut"
+      },
+      "condition": "10 Banana 5 Coconut"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "5302": "Water Lily Hat",
+        "4188": "Red Stone",
+        "4177": "Green Stone",
+        "4195": "Blue Stone"
+      },
+      "condition": "1 Water Lily Hat of Red Stone , Green Stone , or Blue Stone"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Brasilis_Water_Lily_Quest",
+  "revision": 52823,
+  "fetched": "2026-12-25T09:18:55+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "Unknown"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Banana 5 Coconut"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Brasilis Dungeon Entrance Quest"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "50,000 ~ 112,500"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "10,000 ~ 22,500"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Water Lily Hat of Red Stone , Green Stone , or Blue Stone"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "brasilis",
+      203,
+      286
+    ],
+    [
+      "brasilis",
+      274,
+      151
+    ],
+    [
+      "bra_dun02",
+      67,
+      205
+    ],
+    [
+      "brasilis",
+      221,
+      128
+    ],
+    [
+      "bra_dun02",
+      71,
+      200
+    ]
+  ],
+  "entities": {
+    "item": {
+      "513": "Banana",
+      "11515": "Coconut",
+      "5302": "Water Lily Hat",
+      "4188": "Red Stone",
+      "4177": "Green Stone",
+      "4195": "Blue Stone",
+      "7553": "Water Lily"
+    }
+  }
+}

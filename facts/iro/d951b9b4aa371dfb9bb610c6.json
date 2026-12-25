@@ -1,0 +1,156 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/airplane.png",
+      "alt": "airplane.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/airplane.png",
+      "alt": "airplane.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d5/Hallen.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Hallen.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d0/Kaci_HeartFragmentQuest.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Kaci_HeartFragmentQuest.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbroch.png",
+      "alt": "einbroch.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ein_in01.png",
+      "alt": "ein_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ein_in01.png",
+      "alt": "ein_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/68/Ferlock_HeartFragmentQuest.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Ferlock_HeartFragmentQuest.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/airplane.png",
+      "alt": "airplane.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "501": "Red Potions"
+      },
+      "condition": "1 or 2 Red Potions"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Heart_Fragment_Quest",
+  "revision": 53581,
+  "fetched": "2026-12-25T09:19:46+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "60"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "How the Airship Works Quest"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "70,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "40,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 or 2 Red Potions"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "airplane",
+      236,
+      63
+    ],
+    [
+      "airplane",
+      36,
+      70
+    ],
+    [
+      "einbroch",
+      54,
+      52
+    ],
+    [
+      "ein_in01",
+      264,
+      16
+    ],
+    [
+      "ein_in01",
+      261,
+      35
+    ],
+    [
+      "airplane",
+      236,
+      163
+    ]
+  ],
+  "entities": {
+    "item": {
+      "501": "Red Potions"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/izlude_in.png",
+      "alt": "izlude_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen.png",
+      "alt": "geffen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc.png",
+      "alt": "morocc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc_in.png",
+      "alt": "morocc_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc.png",
+      "alt": "morocc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc_in.png",
+      "alt": "morocc_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morroc.png",
+      "alt": "morroc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morroc.png",
+      "alt": "morroc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "2503": "Muffler",
+        "1113": "Scimiter"
+      },
+      "condition": "Muffler , Scimiter"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Swordman_Training_Quest",
+  "revision": 79147,
+  "fetched": "2026-12-25T09:20:47+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Swordman"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "?"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "?"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Muffler , Scimiter"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "izlude_in",
+      81,
+      163
+    ],
+    [
+      "geffen",
+      154,
+      143
+    ],
+    [
+      "morocc_in",
+      51,
+      100
+    ],
+    [
+      "morocc",
+      98,
+      68
+    ],
+    [
+      "morocc_in",
+      11,
+      156
+    ],
+    [
+      "morroc",
+      82,
+      292
+    ],
+    [
+      "morroc",
+      240,
+      72
+    ]
+  ],
+  "entities": {
+    "item": {
+      "2503": "Muffler",
+      "1113": "Scimiter"
+    }
+  }
+}

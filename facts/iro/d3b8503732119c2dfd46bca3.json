@@ -1,0 +1,102 @@
+{
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1019": "Wooden Block (Trunk)",
+        "1005": "Hammer of Blacksmith",
+        "7312": "Jubilee",
+        "938": "Sticky Mucus",
+        "732": "3-carat Diamond",
+        "6092": "Piece of Singing Crystal"
+      },
+      "condition": "10 Wooden Block (Trunk) , 1 Hammer of Blacksmith , 1 Jubilee , 10 Sticky Mucus , 1 3-carat Diamond (1st time); 6 Piece of Singing Crystal"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "2784": "Christmas Musicbox",
+        "12354": "Buche De Noel"
+      },
+      "condition": "Christmas Musicbox (1st time) and Buche De Noel"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Christmas_Event_(2008/12/16)_~_(2009/01/06)",
+  "revision": 23234,
+  "fetched": "2026-12-25T09:25:52+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "Unknown"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Wooden Block (Trunk) , 1 Hammer of Blacksmith , 1 Jubilee , 10 Sticky Mucus , 1 3-carat Diamond (1st time); 6 Piece of Singing Crystal"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Christmas Musicbox (1st time) and Buche De Noel"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1019": "Wooden Block (Trunk)",
+      "1005": "Hammer of Blacksmith",
+      "7312": "Jubilee",
+      "938": "Sticky Mucus",
+      "732": "3-carat Diamond",
+      "6092": "Piece of Singing Crystal",
+      "2784": "Christmas Musicbox",
+      "12354": "Buche De Noel",
+      "595": "Mushroom Pancake",
+      "593": "Honey Pancake",
+      "12236": "Chocolate Tart",
+      "538": "Well-baked Cookie",
+      "14546": "I Love You Firecracker",
+      "5136": "Antonio's Santa Hat",
+      "603": "Old Blue Box",
+      "12130": "Cookie Bag",
+      "14550": "Merry Christmas Firecracker",
+      "12132": "Santa's Bag",
+      "594": "Sour-Cream Pancake",
+      "591": "Caviar Pancake",
+      "5811": "Santa's Beard",
+      "2613": "Diamond Ring",
+      "7170": "Tuxedo",
+      "2338": "Wedding Dress",
+      "12356": "Louise Costume Box",
+      "2301": "Cotton Shirt",
+      "501": "Red Potion",
+      "523": "Holy Water",
+      "7175": "Wrapping Paper",
+      "7174": "Wrapping Lace",
+      "12260": "Cool Summer Outfit",
+      "529": "Candy",
+      "530": "Candy Cane",
+      "12355": "Xmas Gift",
+      "573": "Chocolate Drink",
+      "12110": "First Aid Kit",
+      "12702": "Old Navy Box",
+      "12105": "Taming Gift Set",
+      "644": "Gift Box",
+      "12108": "Scroll Package",
+      "12016": "Speed Potion",
+      "12017": "Slow Potion",
+      "12107": "Wrapped Mask",
+      "560": "Handmade White Chocolate",
+      "604": "Dead Branch",
+      "12225": "Sweet Candy Cane"
+    }
+  }
+}

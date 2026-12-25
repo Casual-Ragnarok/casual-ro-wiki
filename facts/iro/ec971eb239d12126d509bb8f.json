@@ -1,0 +1,181 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/725.png",
+      "alt": "725.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/0a/Forein_trader.JPG",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Forein_trader.JPG",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/27/Npc.JPG",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Npc.JPG",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ra_temin.png",
+      "alt": "ra_temin.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ra_temin.png",
+      "alt": "ra_temin.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ra_temple.png",
+      "alt": "ra_temple.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ra_temin.png",
+      "alt": "ra_temin.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ra_fild03.png",
+      "alt": "ra_fild03.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/725.png",
+      "alt": "725.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7343.png",
+      "alt": "7343.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "725": "Sardonyx"
+      },
+      "condition": "1 Sardonyx"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Peace_for_Arunafeltz_Quest",
+  "revision": 58385,
+  "fetched": "2026-12-25T09:20:18+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "60"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Sardonyx"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Thor Volcano Base Quest"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "250,000 (375,000 if VIP)"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "moc_ruins",
+      77,
+      167
+    ],
+    [
+      "moc_ruins",
+      101,
+      133
+    ],
+    [
+      "ra_temin",
+      277,
+      159
+    ],
+    [
+      "ra_temin",
+      103,
+      151
+    ],
+    [
+      "ra_temple",
+      165,
+      57
+    ],
+    [
+      "ra_temin",
+      132,
+      131
+    ],
+    [
+      "ra_fild03",
+      139,
+      355
+    ]
+  ],
+  "entities": {
+    "item": {
+      "725": "Sardonyx",
+      "7343": "Sealed File Folder"
+    }
+  }
+}

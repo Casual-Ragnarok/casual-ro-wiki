@@ -1,0 +1,52 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "2501": "Hood [0"
+      },
+      "condition": "1 Hood [0 ]"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Hood_Quest",
+  "revision": 52772,
+  "fetched": "2026-12-25T09:19:48+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Novice"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Hood [0 ]"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      216,
+      70
+    ]
+  ],
+  "entities": {
+    "item": {
+      "2501": "Hood [0"
+    }
+  }
+}

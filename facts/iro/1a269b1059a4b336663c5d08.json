@@ -1,0 +1,80 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/4/4f/Stone_Fling.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Stone_Fling.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e5/Stone_Fling_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Stone_Fling_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Stone_Fling",
+  "revision": 47237,
+  "fetched": "2026-12-25T09:31:13+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "1"
+      ],
+      [
+        "",
+        "SP Cost",
+        "2"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "ASPD"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Range",
+        "7 cells"
+      ],
+      [
+        "",
+        "Property",
+        "Neutral"
+      ],
+      [
+        "",
+        "Status",
+        "Stun, Blind"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Stone"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7049": "Stone",
+      "4424": "Stapo Card"
+    }
+  }
+}

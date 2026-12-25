@@ -1,0 +1,181 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/f/f4/Novice.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Novice.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/d/d5/Novice_class_art.png/250px-Novice_class_art.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Novice_class_art.png",
+      "variants": "/w/images/thumb/d/d5/Novice_class_art.png/500px-Novice_class_art.png 2x",
+      "original": "https://irowiki.org/w/images/d/d5/Novice_class_art.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a7/Academy_receptionist.png",
+      "alt": "",
+      "section": "Criatura Academy Training",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Academy_receptionist.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/iz_ac01.png",
+      "alt": "iz_ac01.png",
+      "section": "Criatura Academy Training",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22508.png",
+      "alt": "22508.png",
+      "section": "Criatura Academy Training",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_para01.png",
+      "alt": "moc_para01.png",
+      "section": "Criatura Academy Training",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/79/Eden-tele-officer.png",
+      "alt": "",
+      "section": "Criatura Academy Training",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Eden-tele-officer.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4084.png",
+      "alt": "4084.png",
+      "section": "Play Dead & Auto-Attack",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ed/Basic_Skill.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/11/First_Aid.png",
+      "alt": "",
+      "section": "Quest Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e3/Play_Dead.png",
+      "alt": "",
+      "section": "Quest Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/645.png",
+      "alt": "645.png",
+      "section": "ASPD",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/656.png",
+      "alt": "656.png",
+      "section": "ASPD",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/657.png",
+      "alt": "657.png",
+      "section": "ASPD",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Novice",
+  "revision": 86344,
+  "fetched": "2026-12-25T09:29:28+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Job Type",
+        "Novice"
+      ],
+      [
+        "",
+        "Job Level",
+        "10"
+      ],
+      [
+        "",
+        "Race",
+        "Human"
+      ],
+      [
+        "",
+        "Changes At",
+        "Criatura Academy"
+      ],
+      [
+        "",
+        "Number of Skills",
+        "1"
+      ],
+      [
+        "",
+        "Total Skill Points",
+        "9"
+      ],
+      [
+        "",
+        "Total Quest Skills",
+        "2"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "iz_ac01",
+      102,
+      43
+    ],
+    [
+      "moc_para01",
+      27,
+      30
+    ]
+  ],
+  "entities": {
+    "item": {
+      "22508": "Eden Group Mark",
+      "4084": "Marine Sphere Card",
+      "645": "Concentration",
+      "656": "Awakening",
+      "657": "Berserk"
+    }
+  }
+}

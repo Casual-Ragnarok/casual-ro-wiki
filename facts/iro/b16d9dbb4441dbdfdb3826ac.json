@@ -1,0 +1,313 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/12112.png",
+      "alt": "12112.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12113.png",
+      "alt": "12113.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7138.png",
+      "alt": "7138.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2243.png",
+      "alt": "2243.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2241.png",
+      "alt": "2241.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hu_fild06.png",
+      "alt": "hu_fild06.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hu_fild06.png",
+      "alt": "hu_fild06.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hu_in01.png",
+      "alt": "hu_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lighthalzen.png",
+      "alt": "lighthalzen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morroc_in.png",
+      "alt": "morroc_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc.png",
+      "alt": "morocc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lhz_in01.png",
+      "alt": "lhz_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbech.png",
+      "alt": "einbech.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lhz_dun02.png",
+      "alt": "lhz_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "12112": "Tropical Sograt",
+        "12113": "Vermilion on the Beach",
+        "7138": "Marine Sphere Bottle"
+      },
+      "condition": "1 Tropical Sograt 1 Vermilion on the Beach 1 Marine Sphere Bottle"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "2243": "Geek Glasses",
+        "2241": "Grampa Beard"
+      },
+      "condition": "1 Geek Glasses & 1 Grampa Beard"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "617": "Old Purple Box"
+      },
+      "condition": "1 Old Purple Box"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Rebellion_Quest",
+  "revision": 73499,
+  "fetched": "2026-12-25T09:20:27+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Tropical Sograt 1 Vermilion on the Beach 1 Marine Sphere Bottle"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "1 Geek Glasses & 1 Grampa Beard"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "3,000"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Biolabs Entrance Quest , President Quest , Cursed Spirit Quest , Odin's Temple Excavation Quest"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "200,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Old Purple Box"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Exchanging 100 Handcuffs for a Level 4 Food Item (Repeatable)"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "hugel",
+      70,
+      137
+    ],
+    [
+      "hugel",
+      216,
+      158
+    ],
+    [
+      "hu_fild06",
+      169,
+      359
+    ],
+    [
+      "hu_fild06",
+      218,
+      373
+    ],
+    [
+      "hugel",
+      104,
+      77
+    ],
+    [
+      "hu_in01",
+      255,
+      40
+    ],
+    [
+      "lighthalzen",
+      52,
+      87
+    ],
+    [
+      "morroc_in",
+      165,
+      76
+    ],
+    [
+      "morocc",
+      55,
+      259
+    ],
+    [
+      "hugel",
+      150,
+      216
+    ],
+    [
+      "lhz_in01",
+      213,
+      130
+    ],
+    [
+      "einbech",
+      208,
+      123
+    ],
+    [
+      "lhz_dun02",
+      247,
+      226
+    ],
+    [
+      "yuno",
+      157,
+      317
+    ]
+  ],
+  "entities": {
+    "item": {
+      "12112": "Tropical Sograt",
+      "12113": "Vermilion on the Beach",
+      "7138": "Marine Sphere Bottle",
+      "2243": "Geek Glasses",
+      "2241": "Grampa Beard",
+      "617": "Old Purple Box",
+      "7345": "Handcuffs"
+    }
+  }
+}

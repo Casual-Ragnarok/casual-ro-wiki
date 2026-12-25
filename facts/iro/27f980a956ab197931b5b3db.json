@@ -1,0 +1,136 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Holy Eggs",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/iz_dun02.png",
+      "alt": "iz_dun02.png",
+      "section": "Holy Eggs",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Holy Eggs",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Monster Extermination",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/izlu2dun.png",
+      "alt": "izlu2dun.png",
+      "section": "Monster Extermination",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "12019": "Holy Egg"
+      },
+      "condition": "2 Holy Egg"
+    },
+    {
+      "table": 2,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "603": "Old Blue Box"
+      },
+      "condition": "Old Blue Box (Varies by Level)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Easter_Event_Quest_(2009/04/07)_~_(2009/04/21)",
+  "revision": 49821,
+  "fetched": "2026-12-25T09:19:21+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "None/Unknown"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "2 Holy Egg"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to make Holy Eggs"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "None/Unknown"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Varies by Level"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Old Blue Box (Varies by Level)"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      160,
+      266
+    ],
+    [
+      "prontera",
+      163,
+      267
+    ],
+    [
+      "prontera",
+      147,
+      283
+    ]
+  ],
+  "entities": {
+    "item": {
+      "12019": "Holy Egg",
+      "574": "Egg",
+      "523": "Holy Water",
+      "656": "Awakening Potion",
+      "603": "Old Blue Box"
+    },
+    "monster": {
+      "1158": "Phen",
+      "1069": "Swordfish",
+      "1045": "Marc",
+      "1065": "Strouf",
+      "1264": "Merman"
+    }
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/7172.png",
+      "alt": "7172.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7164.png",
+      "alt": "7164.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7155.png",
+      "alt": "7155.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7188.png",
+      "alt": "7188.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7193.png",
+      "alt": "7193.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7121.png",
+      "alt": "7121.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/679.png",
+      "alt": "679.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/679.png",
+      "alt": "679.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/louyang.png",
+      "alt": "louyang.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/74/Doctor_doctor.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Doctor_doctor.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/louyang.png",
+      "alt": "louyang.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/louyang.png",
+      "alt": "louyang.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/26/Doctor_shop_master.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Doctor_shop_master.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e8/Doctor_storage_keeper.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Doctor_storage_keeper.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/louyang.png",
+      "alt": "louyang.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/27/Doctor_city_hall_officer.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Doctor_city_hall_officer.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/5e/Doctor_studing_officer.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Doctor_studing_officer.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/louyang.png",
+      "alt": "louyang.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7172": "Leopard Claw",
+        "7164": "Solid Peach",
+        "7155": "Poisonous Toad Skin",
+        "7188": "Brown Root",
+        "7193": "Sprout",
+        "7121": "Honey Pot"
+      },
+      "condition": "2 Leopard Claw 10 Solid Peach 5 Poisonous Toad Skin 20 Brown Root 10 Sprout 5 Honey Pot"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "679": "Pilule"
+      },
+      "condition": "2 Pilule -OR- 5 Pilule"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Doctor_Quest",
+  "revision": 61304,
+  "fetched": "2026-12-25T09:19:13+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "2 Leopard Claw 10 Solid Peach 5 Poisonous Toad Skin 20 Brown Root 10 Sprout 5 Honey Pot"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "10,000"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "1,000 -OR- 10,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "2 Pilule -OR- 5 Pilule"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "louyang",
+      261,
+      93
+    ],
+    [
+      "louyang",
+      138,
+      99
+    ],
+    [
+      "louyang",
+      127,
+      118
+    ],
+    [
+      "louyang",
+      309,
+      78
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7172": "Leopard Claw",
+      "7164": "Solid Peach",
+      "7155": "Poisonous Toad Skin",
+      "7188": "Brown Root",
+      "7193": "Sprout",
+      "7121": "Honey Pot",
+      "679": "Pilule"
+    }
+  }
+}

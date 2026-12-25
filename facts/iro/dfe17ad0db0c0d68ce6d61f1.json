@@ -1,0 +1,68 @@
+{
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7613": "Small Rice Dough"
+      },
+      "condition": "40 Small Rice Dough , 1 Hot Rice Cake"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "5457": "Moon Rabbit Hat"
+      },
+      "condition": "Moon Rabbit Hat"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Harvest_Moon_Festival_Event_(2009/09/29)_~_(2009/10/13)",
+  "revision": 22950,
+  "fetched": "2026-12-25T09:27:35+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "40 Small Rice Dough , 1 Hot Rice Cake"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Moon Rabbit Hat"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7613": "Small Rice Dough",
+      "5457": "Moon Rabbit Hat",
+      "12340": "Chewy Rice Powder",
+      "643": "Pet Incubators",
+      "663": "Korean Rice Cake",
+      "509": "White Herb",
+      "511": "Green Herb",
+      "12124": "Rainbow Cake",
+      "507": "Red Herb",
+      "12122": "Sesame Pastry",
+      "518": "Honey",
+      "508": "Yellow Herb",
+      "12123": "Honey Pastry",
+      "577": "Bag of Grain",
+      "7453": "Sweet Sauce"
+    },
+    "monster": {
+      "1815": "Hot Rice Cakes"
+    }
+  }
+}

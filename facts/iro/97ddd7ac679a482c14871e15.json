@@ -1,0 +1,196 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moscovia.png",
+      "alt": "moscovia.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moscovia.png",
+      "alt": "moscovia.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moscovia.png",
+      "alt": "moscovia.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moscovia.png",
+      "alt": "moscovia.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mosk_dun02.png",
+      "alt": "mosk_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mosk_in.png",
+      "alt": "mosk_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mosk_in.png",
+      "alt": "mosk_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mosk_in.png",
+      "alt": "mosk_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moscovia.png",
+      "alt": "moscovia.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7762": "Yaga's Pestle",
+        "940": "Grasshopper's Leg",
+        "908": "Spawn",
+        "7006": "Wing of Red Bat",
+        "938": "Sticky Mucus",
+        "1061": "Witch Starsand",
+        "7041": "Fine Grit",
+        "1051": "Detonator",
+        "990": "Red Blood",
+        "7097": "Burning Heart",
+        "730": "1carat Diamond"
+      },
+      "condition": "1 Gusli (From Whale Island quest), 40 Yaga's Pestle , 20 Grasshopper's Leg , 5 Spawn , 20 Wing of Red Bat , 10 Sticky Mucus , 10 Witch Starsand , 10 Fine Grit , 1 Detonator , 5 Red Blood , 10 Burning Heart , 1 1carat Diamond"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "603": "Old Blue Box"
+      },
+      "condition": "1 Old Blue Box"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Banish_Winter_Quest",
+  "revision": 68395,
+  "fetched": "2026-12-25T09:18:49+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "60"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Gusli (From Whale Island quest), 40 Yaga's Pestle , 20 Grasshopper's Leg , 5 Spawn , 20 Wing of Red Bat , 10 Sticky Mucus , 10 Witch Starsand , 10 Fine Grit , 1 Detonator , 5 Red Blood , 10 Burning Heart , 1 1carat Diamond"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Finding The Moving Island Quest"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Old Blue Box"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "moscovia",
+      202,
+      102
+    ],
+    [
+      "moscovia",
+      233,
+      204
+    ],
+    [
+      "moscovia",
+      253,
+      175
+    ],
+    [
+      "moscovia",
+      205,
+      187
+    ],
+    [
+      "mosk_dun02",
+      53,
+      217
+    ],
+    [
+      "mosk_in",
+      131,
+      92
+    ],
+    [
+      "mosk_in",
+      217,
+      45
+    ],
+    [
+      "mosk_in",
+      221,
+      43
+    ],
+    [
+      "moscovia",
+      224,
+      190
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7762": "Yaga's Pestle",
+      "940": "Grasshopper's Leg",
+      "908": "Spawn",
+      "7006": "Wing of Red Bat",
+      "938": "Sticky Mucus",
+      "1061": "Witch Starsand",
+      "7041": "Fine Grit",
+      "1051": "Detonator",
+      "990": "Red Blood",
+      "7097": "Burning Heart",
+      "730": "1carat Diamond",
+      "603": "Old Blue Box"
+    }
+  }
+}

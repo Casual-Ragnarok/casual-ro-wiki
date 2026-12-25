@@ -1,0 +1,145 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/izlude_in.png",
+      "alt": "izlude_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_in.png",
+      "alt": "prt_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "717": "Blue Gemstone",
+        "726": "Sapphire",
+        "721": "Emerald",
+        "640": "Shining Stone",
+        "757": "Rough Elunium",
+        "1025": "Cobweb",
+        "926": "Snake Scales",
+        "954": "Shining Scale",
+        "959": "Stinky Scale",
+        "936": "Scale Shell",
+        "7030": "Claw of Desert Wolf",
+        "913": "Tooth of Bat",
+        "7032": "Piece of Egg Shell",
+        "507": "Red Herbs",
+        "7049": "Stones",
+        "953": "Stone Heart",
+        "1002": "Iron Ore",
+        "1026": "Acorn",
+        "957": "Decayed Nail",
+        "7054": "Brigan",
+        "1010": "Phracon",
+        "714": "Emperium",
+        "962": "Tentacles",
+        "1003": "Coal",
+        "609": "Amulet",
+        "1008": "Necklace of Oblivion",
+        "7022": "Old Hilt",
+        "7850": "Wooden Blocks",
+        "7021": "Foolishness of the Blind",
+        "7002": "Ogre Tooth",
+        "7024": "Bloody Edge",
+        "7023": "Blade Lost in Darkness",
+        "723": "Ruby",
+        "7019": "Loki's Whispers"
+      },
+      "condition": "1 Blue Gemstone , 1 Sapphire , 1 Emerald , 1 Shining Stone , 1 Rough Elunium , 1 Cobweb , 2 Snake Scales , 1 Shining Scale , 1 Stinky Scale , 1 Scale Shell , 3 Claw of Desert Wolf , 10 Tooth of Bat , 1 Piece of Egg Shell , 20 Red Herbs , 5 Stones , 1 Stone Heart , 2 Iron Ore , 10 Acorn , 5 Decayed Nail , 2 Brigan , 1 Phracon , 1 Emperium , 3 Tentacles , 2 Coal , 25 Amulet , 1 Necklace of Oblivion , 3 Old Hilt , 3 Wooden Blocks , 3 Foolishness of the Blind , 50 Ogre Tooth , 9 Bloody Edge , 6 Blade Lost in Darkness , 9 Ruby , 1 Loki's Whispers"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "1138": "Mysteltainn",
+        "1237": "Grimtooth",
+        "1169": "Executioner"
+      },
+      "condition": "1 Mysteltainn -OR- 1 Grimtooth -OR- 1 Executioner"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Doomed_Swords_and_Comodo_Cheese_Quest",
+  "revision": 52709,
+  "fetched": "2026-12-25T09:19:16+00:00",
+  "fields": [
+    [
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Mysteltainn -OR- 1 Grimtooth -OR- 1 Executioner"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "izlude_in",
+      173,
+      89
+    ],
+    [
+      "prt_in",
+      162,
+      11
+    ]
+  ],
+  "entities": {
+    "item": {
+      "717": "Blue Gemstone",
+      "726": "Sapphire",
+      "721": "Emerald",
+      "640": "Shining Stone",
+      "757": "Rough Elunium",
+      "1025": "Cobweb",
+      "926": "Snake Scales",
+      "954": "Shining Scale",
+      "959": "Stinky Scale",
+      "936": "Scale Shell",
+      "7030": "Claw of Desert Wolf",
+      "913": "Tooth of Bat",
+      "7032": "Piece of Egg Shell",
+      "507": "Red Herbs",
+      "7049": "Stones",
+      "953": "Stone Heart",
+      "1002": "Iron Ore",
+      "1026": "Acorn",
+      "957": "Decayed Nail",
+      "7054": "Brigan",
+      "1010": "Phracon",
+      "714": "Emperium",
+      "962": "Tentacles",
+      "1003": "Coal",
+      "609": "Amulet",
+      "1008": "Necklace of Oblivion",
+      "7022": "Old Hilt",
+      "7850": "Wooden Blocks",
+      "7021": "Foolishness of the Blind",
+      "7002": "Ogre Tooth",
+      "7024": "Bloody Edge",
+      "7023": "Blade Lost in Darkness",
+      "723": "Ruby",
+      "7019": "Loki's Whispers",
+      "1138": "Mysteltainn",
+      "1237": "Grimtooth",
+      "1169": "Executioner",
+      "7018": "Young Twig",
+      "7020": "Mother's Nightmare",
+      "724": "Cursed Ruby",
+      "7017": "Executioner's Mitten",
+      "1019": "Trunks"
+    }
+  }
+}

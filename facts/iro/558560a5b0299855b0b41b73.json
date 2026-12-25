@@ -1,0 +1,216 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mid_camp.png",
+      "alt": "mid_camp.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mid_campin.png",
+      "alt": "mid_campin.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mid_camp.png",
+      "alt": "mid_camp.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/spl_fild02.png",
+      "alt": "spl_fild02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b7/Soldier-spl_fild02.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Soldier-spl_fild02.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/spl_fild03.png",
+      "alt": "spl_fild03.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9e/Soldier-spl_fild03.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Soldier-spl_fild03.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/man_fild01.png",
+      "alt": "man_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/20/Soldier-man_fild01.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Soldier-man_fild01.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/man_fild03.png",
+      "alt": "man_fild03.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/97/Soldier-man_fild03.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Soldier-man_fild03.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_cas.png",
+      "alt": "prt_cas.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ra_temple.png",
+      "alt": "ra_temple.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lhz_in01.png",
+      "alt": "lhz_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "12110": "First Aid Kits"
+      },
+      "condition": "3 First Aid Kits"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Report_from_the_New_World",
+  "revision": 71070,
+  "fetched": "2026-12-25T09:30:12+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "70"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "3 of the following 4 quests: Attitude to the New World New Surroundings Tripatriate Union's Feud Pursuing Rayan Moore"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "2,500,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "3 First Aid Kits"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Guardian of Yggdrasil"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "mid_camp",
+      215,
+      248
+    ],
+    [
+      "mid_campin",
+      90,
+      114
+    ],
+    [
+      "mid_camp",
+      206,
+      286
+    ],
+    [
+      "spl_fild02",
+      296,
+      369
+    ],
+    [
+      "spl_fild03",
+      172,
+      71
+    ],
+    [
+      "man_fild01",
+      316,
+      92
+    ],
+    [
+      "man_fild03",
+      202,
+      251
+    ],
+    [
+      "prt_cas",
+      107,
+      265
+    ],
+    [
+      "ra_temple",
+      122,
+      174
+    ],
+    [
+      "lhz_in01",
+      110,
+      174
+    ]
+  ],
+  "entities": {
+    "item": {
+      "12110": "First Aid Kits"
+    }
+  }
+}

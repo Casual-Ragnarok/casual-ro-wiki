@@ -1,0 +1,195 @@
+{
+  "step_index": [
+    {
+      "section": "Charge Attack Quest",
+      "order": 1,
+      "coordinates": [
+        [
+          "prontera",
+          "48",
+          "343"
+        ],
+        [
+          "prt_in",
+          "85",
+          "99"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Prontera"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/prontera.png",
+        "https://db.irowiki.org/image/map/normal/prt_in.png"
+      ]
+    },
+    {
+      "section": "Charge Attack Quest",
+      "order": 2,
+      "coordinates": [
+        [
+          "prontera",
+          "75",
+          "355"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/prontera.png"
+      ]
+    },
+    {
+      "section": "Charge Attack Quest",
+      "order": 3,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Charge Attack Quest",
+      "order": 4,
+      "coordinates": [
+        [
+          "prontera",
+          "66",
+          "358"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/prontera.png"
+      ]
+    },
+    {
+      "section": "Charge Attack Quest",
+      "order": 5,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Charge Attack Quest",
+      "order": 6,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/530.png",
+      "alt": "530.png",
+      "section": "Charge Attack Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/748.png",
+      "alt": "748.png",
+      "section": "Charge Attack Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Charge Attack Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_in.png",
+      "alt": "prt_in.png",
+      "section": "Charge Attack Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Charge Attack Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Charge Attack Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "530": "Candy Cane",
+        "748": "Witherless Rose"
+      },
+      "condition": "5 Candy Cane 3 Witherless Rose"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Knight_Skill_Quest",
+  "revision": 61837,
+  "fetched": "2026-12-25T12:27:57+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Knight"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "5 Candy Cane 3 Witherless Rose"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Charge Attack"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      48,
+      343
+    ],
+    [
+      "prt_in",
+      85,
+      99
+    ],
+    [
+      "prontera",
+      75,
+      355
+    ],
+    [
+      "prontera",
+      66,
+      358
+    ]
+  ],
+  "entities": {
+    "item": {
+      "530": "Candy Cane",
+      "748": "Witherless Rose"
+    }
+  }
+}

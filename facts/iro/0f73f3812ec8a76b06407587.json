@@ -1,0 +1,177 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in04.png",
+      "alt": "yuno_in04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a6/LibraryScholar1.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:LibraryScholar1.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in04.png",
+      "alt": "yuno_in04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6f/FileBundle1.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:FileBundle1.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in04.png",
+      "alt": "yuno_in04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in04.png",
+      "alt": "yuno_in04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in04.png",
+      "alt": "yuno_in04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in04.png",
+      "alt": "yuno_in04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in04.png",
+      "alt": "yuno_in04.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/8e/BronzeStatue1.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:BronzeStatue1.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/af/Transparentplate.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Transparentplate.jpg",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7355": "Transparent Plate"
+      },
+      "condition": "4 Transparent Plate (1 of each color)"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "666": "Gift Box"
+      },
+      "condition": "1 or more Gift Box"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Juperos_Ruins_History_Quest",
+  "revision": 52719,
+  "fetched": "2026-12-25T09:19:56+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "4 Transparent Plate (1 of each color)"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "40,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 or more Gift Box"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "yuno_in04",
+      190,
+      125
+    ],
+    [
+      "yuno_in04",
+      186,
+      125
+    ],
+    [
+      "yuno_in04",
+      167,
+      127
+    ],
+    [
+      "yuno_in04",
+      188,
+      117
+    ],
+    [
+      "yuno_in04",
+      188,
+      116
+    ],
+    [
+      "yuno_in04",
+      187,
+      109
+    ],
+    [
+      "yuno_in04",
+      186,
+      104
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7355": "Transparent Plate",
+      "666": "Gift Box"
+    }
+  }
+}

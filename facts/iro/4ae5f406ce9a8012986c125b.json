@@ -1,0 +1,58 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/18810.png",
+      "alt": "18810.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/4/42/JorgeGnomero.png/250px-JorgeGnomero.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:JorgeGnomero.png",
+      "variants": "/w/images/4/42/JorgeGnomero.png 2x",
+      "original": "https://irowiki.org/w/images/4/42/JorgeGnomero.png"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "18810": "Shadowmancer's Helm"
+      },
+      "condition": "Shadowmancer's Helm"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2016_Ferus_and_Bewler_Day_Off",
+  "revision": 48362,
+  "fetched": "2026-12-25T09:24:14+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "50"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Shadowmancer's Helm"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "18810": "Shadowmancer's Helm"
+    },
+    "monster": {
+      "1719": "Detardeurus"
+    }
+  }
+}

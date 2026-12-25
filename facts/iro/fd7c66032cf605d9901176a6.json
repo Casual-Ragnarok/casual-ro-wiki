@@ -1,0 +1,86 @@
+{
+  "step_index": [
+    {
+      "section": "Sight Blaster Quest",
+      "order": 1,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Geffen",
+        "https://irowiki.org/wiki/Prontera"
+      ],
+      "images": []
+    },
+    {
+      "section": "Sight Blaster Quest",
+      "order": 2,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Sight Blaster Quest",
+      "order": 3,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Sight Blaster Quest",
+      "order": 4,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "991": "Crystal Blue",
+        "993": "Green Live",
+        "990": "Red Blood",
+        "992": "Wind of Verdure"
+      },
+      "condition": "10 Crystal Blue , 10 Green Live , 10 Red Blood , 10 Wind of Verdure"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Wizard_Skill_Quest",
+  "revision": 64101,
+  "fetched": "2026-12-25T12:28:09+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "30"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Wizard"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Crystal Blue , 10 Green Live , 10 Red Blood , 10 Wind of Verdure"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Sight Blaster"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "991": "Crystal Blue",
+      "993": "Green Live",
+      "990": "Red Blood",
+      "992": "Wind of Verdure"
+    }
+  }
+}

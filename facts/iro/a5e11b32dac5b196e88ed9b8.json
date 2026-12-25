@@ -1,0 +1,198 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/6958.png",
+      "alt": "6958.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6957.png",
+      "alt": "6957.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9d/LunarNewYear2015-ShepherdBori-Payon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:LunarNewYear2015-ShepherdBori-Payon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2d/LunarNewYear2015-FancyShepherdBoy-Payon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:LunarNewYear2015-FancyShepherdBoy-Payon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19996.png",
+      "alt": "19996.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/31172.png",
+      "alt": "31172.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18930.png",
+      "alt": "18930.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20234.png",
+      "alt": "20234.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20468.png",
+      "alt": "20468.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/31455.png",
+      "alt": "31455.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18851.png",
+      "alt": "18851.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6958": "Lamb Horn",
+        "6957": "Soft Wool"
+      },
+      "condition": "100 Lamb Horn 25 Soft Wool"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2015_Lunar_New_Year_Event",
+  "revision": 56010,
+  "fetched": "2026-12-25T09:24:08+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "30"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "100 Lamb Horn 25 Soft Wool"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "5000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "4000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "List below"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "payon",
+      233,
+      90
+    ],
+    [
+      "payon",
+      240,
+      90
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6958": "Lamb Horn",
+      "6957": "Soft Wool",
+      "22881": "Hunting Rope",
+      "6956": "Captured Sheep",
+      "19996": "Horse King",
+      "31172": "Costume Los Pollos Locos",
+      "18930": "Gorilla Model Hat [1]",
+      "20234": "Costume: Baphomet Hat",
+      "20468": "Costume Harum Beret",
+      "31455": "Costume Super Cute Dog",
+      "18851": "Valentine Heart Hairband"
+    },
+    "monster": {
+      "345": "Lost Lamb"
+    }
+  }
+}

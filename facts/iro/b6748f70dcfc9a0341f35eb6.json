@@ -1,0 +1,96 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "914": "Fluff",
+        "949": "Feather",
+        "999": "Steel",
+        "905": "Stem"
+      },
+      "condition": "300 Fluff , 300 Feather , 10 Steel , 25 Stem"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "5520": "Rabbit Earmuffs"
+      },
+      "condition": "1 Rabbit Earmuffs"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2011_Lunar_New_Year_Event",
+  "revision": 49900,
+  "fetched": "2026-12-25T09:23:45+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "300 Fluff , 300 Feather , 10 Steel , 25 Stem"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "10,000 (Travel to Turtle Island )"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "50 Spring Rabbit"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "1,000,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "1,000,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Rabbit Earmuffs"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      162,
+      190
+    ]
+  ],
+  "entities": {
+    "item": {
+      "914": "Fluff",
+      "949": "Feather",
+      "999": "Steel",
+      "905": "Stem",
+      "5520": "Rabbit Earmuffs"
+    },
+    "monster": {
+      "1322": "Spring Rabbit"
+    }
+  }
+}

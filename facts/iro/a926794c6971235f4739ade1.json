@@ -1,0 +1,122 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "607": "Yggdrasil Berry"
+      },
+      "condition": "1 Bandit Mask, 1 Doctor Hairband, 2 Gift Box?, 1 Yggdrasil Berry"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/April_Fools_Event_(2010/04/01)_~_(2010/04/20)",
+  "revision": 49899,
+  "fetched": "2026-12-25T09:25:00+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "40"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Varies (By Level and Server)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "Varies (By Level and Server)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Bandit Mask, 1 Doctor Hairband, 2 Gift Box?, 1 Yggdrasil Berry"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      142,
+      169
+    ],
+    [
+      "prontera",
+      268,
+      211
+    ],
+    [
+      "prontera",
+      45,
+      211
+    ],
+    [
+      "prontera",
+      152,
+      284
+    ],
+    [
+      "prontera",
+      204,
+      188
+    ]
+  ],
+  "entities": {
+    "item": {
+      "607": "Yggdrasil Berry"
+    }
+  }
+}

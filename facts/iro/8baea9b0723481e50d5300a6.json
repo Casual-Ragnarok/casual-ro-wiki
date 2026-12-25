@@ -1,0 +1,248 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hu_in01.png",
+      "alt": "hu_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hu_in01.png",
+      "alt": "hu_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hu_in01.png",
+      "alt": "hu_in01.png",
+      "section": "Alex Path",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "Alex Path",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hu_in01.png",
+      "alt": "hu_in01.png",
+      "section": "Laura Path",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "Laura Path",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/odin_tem03.png",
+      "alt": "odin_tem03.png",
+      "section": "Continuing from Either Path",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/odin_tem03.png",
+      "alt": "odin_tem03.png",
+      "section": "Continuing from Either Path",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/odin_tem03.png",
+      "alt": "odin_tem03.png",
+      "section": "Continuing from Either Path",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/odin_tem03.png",
+      "alt": "odin_tem03.png",
+      "section": "Continuing from Either Path",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/odin_tem03.png",
+      "alt": "odin_tem03.png",
+      "section": "Continuing from Either Path",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/odin_tem03.png",
+      "alt": "odin_tem03.png",
+      "section": "Continuing from Either Path",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/9/9b/Hugel_temple_quest.png/250px-Hugel_temple_quest.png",
+      "alt": "",
+      "section": "Continuing from Either Path",
+      "caption": "Click for larger version.",
+      "link": "https://irowiki.org/wiki/File:Hugel_temple_quest.png",
+      "variants": "/w/images/thumb/9/9b/Hugel_temple_quest.png/500px-Hugel_temple_quest.png 2x",
+      "original": "https://irowiki.org/w/images/9/9b/Hugel_temple_quest.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_fild12.png",
+      "alt": "moc_fild12.png",
+      "section": "Continuing from Either Path",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7511": "Rune of Darkness"
+      },
+      "condition": "5 Rune of Darkness"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "603": "Old Blue Box"
+      },
+      "condition": "1 Old Blue Box"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Odin's_Temple_Excavation_Quest",
+  "revision": 71263,
+  "fetched": "2026-12-25T09:20:12+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "60"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "5 Rune of Darkness"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "2,400"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "70,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Old Blue Box"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "hugel",
+      91,
+      152
+    ],
+    [
+      "hugel",
+      52,
+      95
+    ],
+    [
+      "hu_in01",
+      13,
+      11
+    ],
+    [
+      "hu_in01",
+      19,
+      160
+    ],
+    [
+      "hugel",
+      209,
+      109
+    ],
+    [
+      "odin_tem03",
+      288,
+      271
+    ],
+    [
+      "odin_tem03",
+      266,
+      302
+    ],
+    [
+      "odin_tem03",
+      321,
+      263
+    ],
+    [
+      "odin_tem03",
+      179,
+      275
+    ],
+    [
+      "odin_tem03",
+      283,
+      241
+    ],
+    [
+      "moc_fild12",
+      159,
+      359
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7511": "Rune of Darkness",
+      "603": "Old Blue Box"
+    }
+  }
+}

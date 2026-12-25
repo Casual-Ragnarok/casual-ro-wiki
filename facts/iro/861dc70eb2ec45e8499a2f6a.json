@@ -1,0 +1,138 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/612.png",
+      "alt": "612.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1003.png",
+      "alt": "1003.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7068.png",
+      "alt": "7068.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/756.png",
+      "alt": "756.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/757.png",
+      "alt": "757.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/974.png",
+      "alt": "974.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7043.png",
+      "alt": "7043.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno_in01.png",
+      "alt": "yuno_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "612": "Mini Furnace",
+        "1003": "Coal",
+        "7068": "Burnt Tree",
+        "756": "Rough Oridecon",
+        "757": "Rough Elunium",
+        "974": "Mixture",
+        "7043": "Fine Sand"
+      },
+      "condition": "5 Mini Furnace 5 Coal 5 Burnt Tree 3 Rough Oridecon 3 Rough Elunium 1 Mixture 5 Fine Sand"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Alchemist_Item_Gathering",
+  "revision": 61284,
+  "fetched": "2026-12-25T09:24:56+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "5 Mini Furnace 5 Coal 5 Burnt Tree 3 Rough Oridecon 3 Rough Elunium 1 Mixture 5 Fine Sand"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "2,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Random Ore"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "yuno",
+      48,
+      105
+    ],
+    [
+      "yuno_in01",
+      103,
+      157
+    ]
+  ],
+  "entities": {
+    "item": {
+      "612": "Mini Furnace",
+      "1003": "Coal",
+      "7068": "Burnt Tree",
+      "756": "Rough Oridecon",
+      "757": "Rough Elunium",
+      "974": "Mixture",
+      "7043": "Fine Sand"
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/1901.png",
+      "alt": "1901.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12066.png",
+      "alt": "12066.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/603.png",
+      "alt": "603.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12106.png",
+      "alt": "12106.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_church.png",
+      "alt": "prt_church.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc.png",
+      "alt": "morocc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc.png",
+      "alt": "morocc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc_in.png",
+      "alt": "morocc_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/job_dancer.png",
+      "alt": "job_dancer.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/job_dancer.png",
+      "alt": "job_dancer.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen.png",
+      "alt": "geffen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/comodo.png",
+      "alt": "comodo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc.png",
+      "alt": "morocc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1901": "Violin [3]",
+        "12066": "Fried Monkey Tails"
+      },
+      "condition": "1 Violin [3] 1 Fried Monkey Tails"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "603": "Old Blue Box",
+        "12106": "Jewelry Box"
+      },
+      "condition": "1 Old Blue Box 1 Jewelry Box"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Spy_Quest",
+  "revision": 61272,
+  "fetched": "2026-12-25T09:20:41+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "48"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Violin [3] 1 Fried Monkey Tails"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "500,000"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "600,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Old Blue Box 1 Jewelry Box"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prt_church",
+      89,
+      108
+    ],
+    [
+      "morocc",
+      53,
+      87
+    ],
+    [
+      "morocc",
+      82,
+      52
+    ],
+    [
+      "morocc_in",
+      79,
+      163
+    ],
+    [
+      "job_dancer",
+      93,
+      107
+    ],
+    [
+      "job_dancer",
+      83,
+      52
+    ],
+    [
+      "prontera",
+      109,
+      161
+    ],
+    [
+      "geffen",
+      196,
+      167
+    ],
+    [
+      "comodo",
+      135,
+      299
+    ],
+    [
+      "morocc",
+      297,
+      154
+    ]
+  ],
+  "entities": {
+    "item": {
+      "1901": "Violin [3]",
+      "12066": "Fried Monkey Tails",
+      "603": "Old Blue Box",
+      "12106": "Jewelry Box",
+      "7040": "Megaphone"
+    }
+  }
+}

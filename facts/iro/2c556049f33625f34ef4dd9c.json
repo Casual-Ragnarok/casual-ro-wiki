@@ -1,0 +1,326 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/6561.png",
+      "alt": "6561.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6558.png",
+      "alt": "6558.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19543.png",
+      "alt": "19543.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/eclage.png",
+      "alt": "eclage.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_fild01.png",
+      "alt": "ecl_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_fild01.png",
+      "alt": "ecl_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6553.png",
+      "alt": "6553.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/eclage.png",
+      "alt": "eclage.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/eclage.png",
+      "alt": "eclage.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/eclage.png",
+      "alt": "eclage.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_in01.png",
+      "alt": "ecl_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/eclage.png",
+      "alt": "eclage.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/eclage.png",
+      "alt": "eclage.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6561.png",
+      "alt": "6561.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_fild01.png",
+      "alt": "ecl_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/eclage.png",
+      "alt": "eclage.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_in01.png",
+      "alt": "ecl_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_fild01.png",
+      "alt": "ecl_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_in01.png",
+      "alt": "ecl_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/eclage.png",
+      "alt": "eclage.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ecl_in01.png",
+      "alt": "ecl_in01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6558.png",
+      "alt": "6558.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19543.png",
+      "alt": "19543.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6561": "Dustballs",
+        "6558": "Pile of Acorn"
+      },
+      "condition": "128 Dustballs 1 Pile of Acorn"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "19543": "Costume: Oliver Wolf Hood"
+      },
+      "condition": "Costume: Oliver Wolf Hood"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Oliver_Wolf_Hood_Quest",
+  "revision": 74841,
+  "fetched": "2026-12-25T09:20:14+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "120"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "128 Dustballs 1 Pile of Acorn"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Eclage Entrance Quest"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Costume: Oliver Wolf Hood"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "eclage",
+      102,
+      32
+    ],
+    [
+      "ecl_fild01",
+      192,
+      94
+    ],
+    [
+      "eclage",
+      283,
+      275
+    ],
+    [
+      "eclage",
+      191,
+      200
+    ],
+    [
+      "eclage",
+      299,
+      309
+    ],
+    [
+      "ecl_in01",
+      73,
+      51
+    ],
+    [
+      "eclage",
+      265,
+      166
+    ],
+    [
+      "eclage",
+      136,
+      169
+    ],
+    [
+      "ecl_fild01",
+      182,
+      82
+    ],
+    [
+      "eclage",
+      266,
+      216
+    ],
+    [
+      "ecl_in01",
+      60,
+      71
+    ],
+    [
+      "ecl_fild01",
+      97,
+      315
+    ],
+    [
+      "ecl_in01",
+      70,
+      88
+    ],
+    [
+      "eclage",
+      292,
+      265
+    ],
+    [
+      "ecl_in01",
+      44,
+      53
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6561": "Dustballs",
+      "6558": "Pile of Acorn",
+      "19543": "Costume: Oliver Wolf Hood",
+      "6553": "Leaf Made Wood",
+      "6555": "Birthday Candles"
+    },
+    "monster": {
+      "2365": "Cenere",
+      "2364": "Petal"
+    }
+  }
+}

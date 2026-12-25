@@ -1,0 +1,77 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Ring Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Ring Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7175": "Wrapping Paper",
+        "7174": "Wrapping Lace"
+      },
+      "condition": "1 Wrapping Paper , 1 Wrapping Lace , 1 Box"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/2009_Valentine's_Day_Event_(2009/02/10)_~_(2009/02/24)",
+  "revision": 49941,
+  "fetched": "2026-12-25T09:23:40+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "75"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Wrapping Paper , 1 Wrapping Lace , 1 Box"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "1000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Silver or Gold Ring of Valentine"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      154,
+      185
+    ],
+    [
+      "prontera",
+      157,
+      185
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7175": "Wrapping Paper",
+      "7174": "Wrapping Lace"
+    }
+  }
+}

@@ -1,0 +1,573 @@
+{
+  "sections": [
+    {
+      "title": "Mechanics",
+      "anchor": "Mechanics"
+    },
+    {
+      "title": "Level Differences",
+      "anchor": "Level_Differences"
+    },
+    {
+      "title": "In-Game",
+      "anchor": "In-Game"
+    },
+    {
+      "title": "Party Sharing",
+      "anchor": "Party_Sharing"
+    },
+    {
+      "title": "Quest Experience Reward",
+      "anchor": "Quest_Experience_Reward"
+    },
+    {
+      "title": "Modifiers",
+      "anchor": "Modifiers"
+    },
+    {
+      "title": "Modifier Stacking",
+      "anchor": "Modifier_Stacking"
+    },
+    {
+      "title": "Comparison for iRO servers",
+      "anchor": "Comparison_for_iRO_servers"
+    }
+  ],
+  "grids": [
+    [
+      [
+        "Level Difference",
+        "EXP Yield"
+      ],
+      [
+        "Monster level above player"
+      ],
+      [
+        "+16>",
+        "40%"
+      ],
+      [
+        "+15",
+        "115%"
+      ],
+      [
+        "+14",
+        "120%"
+      ],
+      [
+        "+13",
+        "125%"
+      ],
+      [
+        "+12",
+        "130%"
+      ],
+      [
+        "+11",
+        "135%"
+      ],
+      [
+        "+10",
+        "140%"
+      ],
+      [
+        "+9",
+        "135%"
+      ],
+      [
+        "+8",
+        "130%"
+      ],
+      [
+        "+7",
+        "125%"
+      ],
+      [
+        "+6",
+        "120%"
+      ],
+      [
+        "+5",
+        "115%"
+      ],
+      [
+        "+4",
+        "110%"
+      ],
+      [
+        "+3",
+        "105%"
+      ],
+      [
+        "+2",
+        "100%"
+      ],
+      [
+        "+1",
+        "100%"
+      ],
+      [
+        "Equal",
+        "100%"
+      ],
+      [
+        "-1",
+        "100%"
+      ],
+      [
+        "-2",
+        "100%"
+      ],
+      [
+        "-3",
+        "100%"
+      ],
+      [
+        "-4",
+        "100%"
+      ],
+      [
+        "-5",
+        "100%"
+      ],
+      [
+        "-6",
+        "95%"
+      ],
+      [
+        "-7",
+        "95%"
+      ],
+      [
+        "-8",
+        "95%"
+      ],
+      [
+        "-9",
+        "95%"
+      ],
+      [
+        "-10",
+        "95%"
+      ],
+      [
+        "-11",
+        "90%"
+      ],
+      [
+        "-12",
+        "90%"
+      ],
+      [
+        "-13",
+        "90%"
+      ],
+      [
+        "-14",
+        "90%"
+      ],
+      [
+        "-15",
+        "90%"
+      ],
+      [
+        "-16",
+        "85%"
+      ],
+      [
+        "-17",
+        "85%"
+      ],
+      [
+        "-18",
+        "85%"
+      ],
+      [
+        "-19",
+        "85%"
+      ],
+      [
+        "-20",
+        "85%"
+      ],
+      [
+        "-21",
+        "60%"
+      ],
+      [
+        "-22",
+        "60%"
+      ],
+      [
+        "-23",
+        "60%"
+      ],
+      [
+        "-24",
+        "60%"
+      ],
+      [
+        "-25",
+        "60%"
+      ],
+      [
+        "-26",
+        "35%"
+      ],
+      [
+        "-27",
+        "35%"
+      ],
+      [
+        "-28",
+        "35%"
+      ],
+      [
+        "-29",
+        "35%"
+      ],
+      [
+        "-30",
+        "35%"
+      ],
+      [
+        "-31<",
+        "10%"
+      ],
+      [
+        "Monster level below player"
+      ]
+    ],
+    [
+      [
+        "Monster Level",
+        "Name Color"
+      ],
+      [
+        "Above 10 of Player",
+        ""
+      ],
+      [
+        "Within range of Player",
+        ""
+      ],
+      [
+        "Below 15 of Player",
+        ""
+      ]
+    ],
+    [
+      [
+        "Characters",
+        "Total EXP",
+        "Per Person"
+      ],
+      [
+        "2",
+        "120%",
+        "60%"
+      ],
+      [
+        "3",
+        "140%",
+        "47%"
+      ],
+      [
+        "4",
+        "160%",
+        "40%"
+      ],
+      [
+        "5",
+        "180%",
+        "36%"
+      ],
+      [
+        "6",
+        "200%",
+        "33%"
+      ],
+      [
+        "7",
+        "220%",
+        "31%"
+      ],
+      [
+        "8",
+        "240%",
+        "30%"
+      ],
+      [
+        "9",
+        "260%",
+        "29%"
+      ],
+      [
+        "10",
+        "280%",
+        "28%"
+      ],
+      [
+        "11",
+        "300%",
+        "27%"
+      ],
+      [
+        "12",
+        "320%",
+        "27%"
+      ]
+    ],
+    [
+      [
+        "\\",
+        "VIP",
+        "Non-VIP"
+      ],
+      [
+        "Base Monster EXP",
+        "10,000"
+      ],
+      [
+        "EXP Event",
+        "+100%"
+      ],
+      [
+        "VIP Bonus",
+        "+50%",
+        "+0%"
+      ],
+      [
+        "Manual Modifier",
+        "+300% Original Value",
+        "+200% Original Value"
+      ],
+      [
+        "Total EXP Yield",
+        "55,000",
+        "40,000"
+      ],
+      [
+        "Effective EXP Rate",
+        "5.5x",
+        "4x"
+      ]
+    ]
+  ],
+  "grid_titles": [
+    "Level Differences",
+    "In-Game",
+    "Party Sharing",
+    "Comparison for iRO servers"
+  ],
+  "topics": [
+    "Base_EXP_Chart",
+    "Job_EXP_Chart",
+    "Classes",
+    "Monster",
+    "Quests",
+    "Minigames",
+    "Levels",
+    "Party",
+    "MVP",
+    "Wizard",
+    "Priest",
+    "Monk",
+    "Quest_Table",
+    "Transcendent",
+    "Lost_Child_Quest",
+    "Lunar_Blessings",
+    "Stellar_Blessings",
+    "Solar_Blessings",
+    "Mental_Sensing",
+    "Card_System",
+    "Demi_Human",
+    "Demon",
+    "Angel",
+    "Dragon",
+    "Plant",
+    "Fish",
+    "Formless",
+    "Brute",
+    "Archer",
+    "Insect",
+    "Undead",
+    "VIP",
+    "Equipment_Sets",
+    "Norman_Enchanter",
+    "Shadow_Equipment",
+    "Spotlight",
+    "TaeKwon_Master"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/2/21/Leveldifference.png/250px-Leveldifference.png",
+      "alt": "",
+      "section": "Level Differences",
+      "caption": "EXP adjustment on Level difference between monster and player",
+      "link": "https://irowiki.org/wiki/File:Leveldifference.png",
+      "variants": "/w/images/thumb/2/21/Leveldifference.png/500px-Leveldifference.png 2x",
+      "original": "https://irowiki.org/w/images/2/21/Leveldifference.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/76/BelowLevel.png",
+      "alt": "",
+      "section": "In-Game",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:BelowLevel.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/af/EqualLevel.png",
+      "alt": "",
+      "section": "In-Game",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:EqualLevel.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f2/AboveLevel.png",
+      "alt": "",
+      "section": "In-Game",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:AboveLevel.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19117.png",
+      "alt": "19117.png",
+      "section": "Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19118.png",
+      "alt": "19118.png",
+      "section": "Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/420239.png",
+      "alt": "420239.png",
+      "section": "Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24770.png",
+      "alt": "24770.png",
+      "section": "Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24683.png",
+      "alt": "24683.png",
+      "section": "Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/100913.png",
+      "alt": "100913.png",
+      "section": "Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Experience",
+  "revision": 81182,
+  "fetched": "2026-12-25T13:12:13+00:00",
+  "fields": [],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7515": "Prize Medals",
+      "4245": "Am Mut Card",
+      "4249": "Ancient Worm Card",
+      "4235": "Christmas Cookie Card",
+      "4267": "Explosion Card",
+      "4151": "Gajomart Card",
+      "4164": "Gullinbursti Card",
+      "4239": "Iron Fist Card",
+      "4204": "Mini Demon Card",
+      "4199": "Merman Card",
+      "4221": "Skeleton General Card",
+      "4275": "Zombie Prisoner Card",
+      "5531": "Baby Dragon Hat",
+      "5254": "Deviling Hat",
+      "5555": "Leaf Cat Hat",
+      "19117": "Poring Sunglasses",
+      "19118": "Poring Sunglasses+ [1]",
+      "420239": "Adventure Clover",
+      "19095": "Happy Balloon",
+      "19143": "Poring Balloon",
+      "19146": "Marin Balloon",
+      "19147": "Drops Balloon",
+      "19148": "Santa Poring Balloon",
+      "19149": "Poporing Balloon",
+      "19150": "Metalring Balloon",
+      "19151": "Devilring Balloon",
+      "19152": "Angelring Balloon",
+      "19153": "Ghostring Balloon",
+      "19154": "Arch Angelring Balloon",
+      "420342": "Wireless Security Drone",
+      "420422": "Bat Von Blood",
+      "13001": "Dragon Killer",
+      "13030": "slotted",
+      "1526": "Slash",
+      "2158": "Lamor Shield",
+      "2195": "Lian Shield",
+      "2165": "Sol Shield",
+      "20706": "Amistr Bag",
+      "22016": "Assassin's Shoes",
+      "22032": "Exorcist's Shoes",
+      "22093": "Exorcist's Shoes [1",
+      "22096": "Fallen Angel Shoes [1",
+      "22052": "Gravekeeper Shoes",
+      "22058": "Dragon Trainer Shoes",
+      "22097": "Dragon Trainer Shoes [1",
+      "22050": "Gardener Shoes",
+      "22094": "Gardener Shoes [1",
+      "22017": "Fisherman's Shoes",
+      "22091": "Fisherman's Shoes [1",
+      "22062": "Mechanic's Shoes",
+      "22099": "Mechanic's Shoes [1",
+      "22060": "Hunter Shoes",
+      "28374": "Foxtail Ring",
+      "2984": "Saehrimnir Gloves",
+      "28324": "Steam Starter Ring",
+      "5451": "Costume Gold Dragonhelm",
+      "19502": "Costume Goggles",
+      "19630": "Costume Crown",
+      "19627": "Costume Satellite Hairband",
+      "19629": "Costume Tiara",
+      "5430": "Costume Promethean Crown",
+      "25171": "EXP Stone(Upper)",
+      "25141": "EXP Stone(Middle)",
+      "25015": "EXP Stone(Lower)",
+      "24211": "Beginner's Shadow Shield",
+      "24210": "Beginner's Shadow Shoes",
+      "24213": "Rookie's Shadow Shield",
+      "24212": "Rookie's Shadow Shoes",
+      "24215": "Advanced Shadow Shield",
+      "24214": "Advanced Shadow Shoes",
+      "2781": "Aumdura's Benefit",
+      "6072": "Bijofnil Feather",
+      "12208": "Battle Manual",
+      "12439": "Old Battle Manual",
+      "12312": "Thick Battle Manual",
+      "12411": "HE Battle Manual",
+      "14545": "Battle Manual X3",
+      "14592": "Job Battle Manual"
+    }
+  }
+}

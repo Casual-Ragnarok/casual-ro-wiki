@@ -1,0 +1,282 @@
+{
+  "step_index": [
+    {
+      "section": "",
+      "order": 1,
+      "coordinates": [
+        [
+          "gef_tower",
+          "111",
+          "34"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Geffen"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/gef_tower.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 2,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Mage"
+      ],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 3,
+      "coordinates": [
+        [
+          "gef_tower",
+          "103",
+          "26"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/gef_tower.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 4,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 5,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 6,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 7,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 8,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 9,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 10,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 11,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/716.png",
+      "alt": "716.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/717.png",
+      "alt": "717.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/715.png",
+      "alt": "715.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/991.png",
+      "alt": "991.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/993.png",
+      "alt": "993.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/990.png",
+      "alt": "990.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/992.png",
+      "alt": "992.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/618.png",
+      "alt": "618.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gef_tower.png",
+      "alt": "gef_tower.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gef_tower.png",
+      "alt": "gef_tower.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "716": "Red Gemstone",
+        "717": "Blue Gemstone",
+        "715": "Yellow Gemstone",
+        "991": "Crystal Blue",
+        "993": "Green Live",
+        "990": "Red Blood",
+        "992": "Wind of Verdure",
+        "618": "Worn Out Scroll"
+      },
+      "condition": "10 Red Gemstone 10 Blue Gemstone 10 Yellow Gemstone -OR- 5 Crystal Blue 5 Green Live 5 Red Blood 5 Wind of Verdure ; Worn Out Scroll (Optional)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Wizard_Job_Change_Guide",
+  "revision": 75554,
+  "fetched": "2026-12-25T12:55:59+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Mage"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Red Gemstone 10 Blue Gemstone 10 Yellow Gemstone -OR- 5 Crystal Blue 5 Green Live 5 Red Blood 5 Wind of Verdure ; Worn Out Scroll (Optional)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "6 Blue Potions"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Jobchange to Wizard"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "gef_tower",
+      111,
+      34
+    ],
+    [
+      "gef_tower",
+      103,
+      26
+    ]
+  ],
+  "entities": {
+    "item": {
+      "716": "Red Gemstone",
+      "717": "Blue Gemstone",
+      "715": "Yellow Gemstone",
+      "991": "Crystal Blue",
+      "993": "Green Live",
+      "990": "Red Blood",
+      "992": "Wind of Verdure",
+      "618": "Worn Out Scroll"
+    },
+    "monster": {
+      "1068": "Hydra",
+      "1067": "Cornutus",
+      "1158": "Phen",
+      "1074": "Shellfish",
+      "1066": "Vadon",
+      "1138": "Magnolia",
+      "1242": "Marin",
+      "1141": "Marina",
+      "1142": "Marine Sphere",
+      "1023": "Orc Warrior",
+      "1020": "Mandragora",
+      "1060": "Bigfoot",
+      "1103": "Caramel",
+      "1121": "Giearth",
+      "1176": "Vitata",
+      "1105": "Deniro",
+      "1123": "Goblin",
+      "1033": "Elder Willow",
+      "1119": "Frilldora",
+      "1001": "Scorpion",
+      "1277": "Greatest General",
+      "1019": "Pecopeco",
+      "1058": "Metaller"
+    }
+  }
+}

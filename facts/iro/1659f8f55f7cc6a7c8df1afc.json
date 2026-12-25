@@ -1,0 +1,334 @@
+{
+  "step_index": [
+    {
+      "section": "HP Recovery While Moving Quest",
+      "order": 1,
+      "coordinates": [
+        [
+          "izlude_in",
+          "117",
+          "172"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/HP_Recovery_While_Moving"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/izlude_in.png"
+      ]
+    },
+    {
+      "section": "Fatal Blow Quest",
+      "order": 2,
+      "coordinates": [
+        [
+          "prt_in",
+          "75",
+          "88"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Prontera",
+        "https://irowiki.org/wiki/Fatal_Blow"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/prt_in.png"
+      ]
+    },
+    {
+      "section": "Berserk Quest",
+      "order": 3,
+      "coordinates": [
+        [
+          "prt_in",
+          "94",
+          "57"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Prontera",
+        "https://irowiki.org/wiki/Berserk"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/prt_in.png"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "HP Recovery While Moving Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1058.png",
+      "alt": "1058.png",
+      "section": "HP Recovery While Moving Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2312.png",
+      "alt": "2312.png",
+      "section": "HP Recovery While Moving Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/izlude_in.png",
+      "alt": "izlude_in.png",
+      "section": "HP Recovery While Moving Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/532.png",
+      "alt": "532.png",
+      "section": "Fatal Blow Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1752.png",
+      "alt": "1752.png",
+      "section": "Fatal Blow Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1751.png",
+      "alt": "1751.png",
+      "section": "Fatal Blow Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/962.png",
+      "alt": "962.png",
+      "section": "Fatal Blow Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/526.png",
+      "alt": "526.png",
+      "section": "Fatal Blow Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_in.png",
+      "alt": "prt_in.png",
+      "section": "Fatal Blow Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/957.png",
+      "alt": "957.png",
+      "section": "Berserk Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/518.png",
+      "alt": "518.png",
+      "section": "Berserk Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/958.png",
+      "alt": "958.png",
+      "section": "Berserk Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/924.png",
+      "alt": "924.png",
+      "section": "Berserk Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_in.png",
+      "alt": "prt_in.png",
+      "section": "Berserk Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "713": "Empty Bottles",
+        "1058": "Moth Wing"
+      },
+      "condition": "200 Empty Bottles 1 Moth Wing"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "2312": "Padded Armor"
+      },
+      "condition": "1 Padded Armor"
+    },
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "532": "Banana Juice",
+        "1752": "Fire Arrows",
+        "1751": "Silver Arrows",
+        "962": "Tentacles",
+        "526": "Royal Jelly"
+      },
+      "condition": "1 Banana Juice 10 Fire Arrows 10 Silver Arrows 30 Tentacles 5 Royal Jelly"
+    },
+    {
+      "table": 3,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "957": "Decayed Nails",
+        "518": "Honey",
+        "958": "Horrendous Mouths",
+        "924": "Butterfly Powder"
+      },
+      "condition": "10 Decayed Nails 10 Honey 10 Horrendous Mouths 35 Butterfly Powder"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Swordman_Skill_Quest",
+  "revision": 67500,
+  "fetched": "2026-12-25T12:28:06+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "35"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Swordman"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "200 Empty Bottles 1 Moth Wing"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "1 Padded Armor"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use HP Recovery While Moving"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "30"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Swordman"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Banana Juice 10 Fire Arrows 10 Silver Arrows 30 Tentacles 5 Royal Jelly"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Fatal Blow"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "30"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Swordman"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Decayed Nails 10 Honey 10 Horrendous Mouths 35 Butterfly Powder"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Berserk"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "izlude_in",
+      117,
+      172
+    ],
+    [
+      "prt_in",
+      75,
+      88
+    ],
+    [
+      "prt_in",
+      94,
+      57
+    ]
+  ],
+  "entities": {
+    "item": {
+      "713": "Empty Bottles",
+      "1058": "Moth Wing",
+      "2312": "Padded Armor",
+      "532": "Banana Juice",
+      "1752": "Fire Arrows",
+      "1751": "Silver Arrows",
+      "962": "Tentacles",
+      "526": "Royal Jelly",
+      "957": "Decayed Nails",
+      "518": "Honey",
+      "958": "Horrendous Mouths",
+      "924": "Butterfly Powder"
+    }
+  }
+}

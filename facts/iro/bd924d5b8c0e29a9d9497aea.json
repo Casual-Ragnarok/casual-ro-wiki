@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hu_fild05.png",
+      "alt": "hu_fild05.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6c/Abysscolumn.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Abysscolumn.jpg",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1035": "Dragon Canine",
+        "1036": "Dragon Scale",
+        "1037": "Dragon Tail"
+      },
+      "condition": "1 Dragon Canine , 1 Dragon Scale , 1 Dragon Tail"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Abyss_Lake_Entrance_Guide",
+  "revision": 61478,
+  "fetched": "2026-12-25T09:24:47+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Dragon Canine , 1 Dragon Scale , 1 Dragon Tail"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Access to Abyss Lake"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "hu_fild05",
+      168,
+      303
+    ]
+  ],
+  "entities": {
+    "item": {
+      "1035": "Dragon Canine",
+      "1036": "Dragon Scale",
+      "1037": "Dragon Tail"
+    }
+  }
+}

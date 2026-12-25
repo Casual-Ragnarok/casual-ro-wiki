@@ -1,0 +1,242 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/1062.png",
+      "alt": "1062.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1060.png",
+      "alt": "1060.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/944.png",
+      "alt": "944.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1038.png",
+      "alt": "1038.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1059.png",
+      "alt": "1059.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/511.png",
+      "alt": "511.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/970.png",
+      "alt": "970.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/644.png",
+      "alt": "644.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/05/Roug_invest_man.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Roug_invest_man.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/cmd_fild07.png",
+      "alt": "cmd_fild07.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/aldebaran.png",
+      "alt": "aldebaran.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen.png",
+      "alt": "geffen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/comodo.png",
+      "alt": "comodo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morroc.png",
+      "alt": "morroc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/644.png",
+      "alt": "644.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1062": "Jack o' Pumpkin",
+        "1060": "Golden Hair",
+        "944": "Horseshoe",
+        "1038": "Little Evil Horn",
+        "1059": "Fabric",
+        "511": "Green Herb",
+        "970": "Alcohol"
+      },
+      "condition": "1 Jack o' Pumpkin 1 Golden Hair 1 Horseshoe 1 Little Evil Horn 1 Fabric 1 Green Herb 2 Alcohol"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "644": "Gift Box"
+      },
+      "condition": "1 Random Level 4 Food, 1 Gift Box"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Rogue_Guild_Investigation_Quest",
+  "revision": 61268,
+  "fetched": "2026-12-25T09:20:31+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Jack o' Pumpkin 1 Golden Hair 1 Horseshoe 1 Little Evil Horn 1 Fabric 1 Green Herb 2 Alcohol"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "1 Mask"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Z-Gang Quest"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Random Level 4 Food, 1 Gift Box"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      163,
+      204
+    ],
+    [
+      "cmd_fild07",
+      193,
+      117
+    ],
+    [
+      "aldebaran",
+      114,
+      56
+    ],
+    [
+      "geffen",
+      91,
+      36
+    ],
+    [
+      "payon",
+      209,
+      44
+    ],
+    [
+      "comodo",
+      233,
+      199
+    ],
+    [
+      "morroc",
+      116,
+      39
+    ]
+  ],
+  "entities": {
+    "item": {
+      "1062": "Jack o' Pumpkin",
+      "1060": "Golden Hair",
+      "944": "Horseshoe",
+      "1038": "Little Evil Horn",
+      "1059": "Fabric",
+      "511": "Green Herb",
+      "970": "Alcohol",
+      "644": "Gift Box"
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "Return the Diaries",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "Return the Diaries",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "Making the Christmas Hat",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "Ice Titan Hunting",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ice_dun03.png",
+      "alt": "ice_dun03.png",
+      "section": "Ice Titan Hunting",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "2613": "Diamond Ring",
+        "539": "Piece of Cake"
+      },
+      "condition": "1 Diamond Ring , 3 Piece of Cake"
+    },
+    {
+      "table": 2,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "5256": "Valkyrie Feather Band",
+        "664": "Gift Box"
+      },
+      "condition": "Valkyrie Feather Band , Gift Box"
+    },
+    {
+      "table": 3,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "5136": "Antonio's Santa Hat"
+      },
+      "condition": "Antonio's Santa Hat , Varies (See Table)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Holiday_Event_(2010/12/16)_~_(2011/01/06)",
+  "revision": 29691,
+  "fetched": "2026-12-25T09:27:42+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "20"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Christmas Snow Rabbit Egg"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "20"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Diamond Ring , 3 Piece of Cake"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "See table"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "1,000,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "800,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Valkyrie Feather Band , Gift Box"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "20"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "10 Cruiser, 10 Myst Case, 1 Stormy Knight"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Varies (See Table)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "Varies (See Table)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Antonio's Santa Hat , Varies (See Table)"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "12354": "Buche de Noel",
+      "12130": "Cookie Bag",
+      "11503": "WoE White Potion",
+      "11504": "WoE Blue Potion",
+      "617": "Old Purple Box",
+      "607": "Yggdrasil Berry",
+      "511": "Green Herb",
+      "507": "Red Herb",
+      "508": "Yellow Herb",
+      "510": "Blue Herb",
+      "509": "White Herb",
+      "1025": "Cobweb",
+      "746": "Glass Bead",
+      "1041": "Lantern",
+      "1019": "Trunk",
+      "2613": "Diamond Ring",
+      "539": "Piece of Cake",
+      "5256": "Valkyrie Feather Band",
+      "664": "Gift Box",
+      "5136": "Antonio's Santa Hat",
+      "667": "Gift Box",
+      "12356": "Louise Costume Box",
+      "616": "Old Card Album"
+    },
+    "monster": {
+      "1777": "Ice Titan"
+    }
+  }
+}

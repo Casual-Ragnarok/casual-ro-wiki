@@ -1,0 +1,120 @@
+{
+  "step_index": [
+    {
+      "section": "Holy Light Quest",
+      "order": 1,
+      "coordinates": [
+        [
+          "prontera",
+          "234",
+          "314"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Prontera"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/prontera.png"
+      ]
+    },
+    {
+      "section": "Holy Light Quest",
+      "order": 2,
+      "coordinates": [
+        [
+          "prt_church",
+          "173",
+          "21"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/prt_church.png"
+      ]
+    },
+    {
+      "section": "Holy Light Quest",
+      "order": 3,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Holy Light Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_church.png",
+      "alt": "prt_church.png",
+      "section": "Holy Light Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "2608": "Rosary",
+        "727": "Opal",
+        "991": "Crystal Blue"
+      },
+      "condition": "1 Rosary , 1 Opal , 1 Crystal Blue"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Acolyte_Skill_Quest",
+  "revision": 67355,
+  "fetched": "2026-12-25T12:27:45+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "30"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Acolyte"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Rosary , 1 Opal , 1 Crystal Blue"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Holy Light"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      234,
+      314
+    ],
+    [
+      "prt_church",
+      173,
+      21
+    ]
+  ],
+  "entities": {
+    "item": {
+      "2608": "Rosary",
+      "727": "Opal",
+      "991": "Crystal Blue"
+    }
+  }
+}

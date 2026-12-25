@@ -1,0 +1,192 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/f/f3/MeowTeamRoku.png/250px-MeowTeamRoku.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:MeowTeamRoku.png",
+      "variants": "/w/images/f/f3/MeowTeamRoku.png 2x",
+      "original": "https://irowiki.org/w/images/f/f3/MeowTeamRoku.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/1/18/StartCompass.png/250px-StartCompass.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:StartCompass.png",
+      "variants": "/w/images/1/18/StartCompass.png 2x",
+      "original": "https://irowiki.org/w/images/1/18/StartCompass.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4a/Compass%21.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Compass!.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/3/3d/Yellow-Gold.png/250px-Yellow-Gold.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Yellow-Gold.png",
+      "variants": "/w/images/3/3d/Yellow-Gold.png 2x",
+      "original": "https://irowiki.org/w/images/3/3d/Yellow-Gold.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/8/80/White.png/250px-White.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:White.png",
+      "variants": "/w/images/8/80/White.png 2x",
+      "original": "https://irowiki.org/w/images/8/80/White.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/7/72/Green.png/250px-Green.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Green.png",
+      "variants": "/w/images/7/72/Green.png 2x",
+      "original": "https://irowiki.org/w/images/7/72/Green.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/1/16/Blue.png/250px-Blue.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Blue.png",
+      "variants": "/w/images/1/16/Blue.png 2x",
+      "original": "https://irowiki.org/w/images/1/16/Blue.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/3/31/Red.png/250px-Red.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Red.png",
+      "variants": "/w/images/3/31/Red.png 2x",
+      "original": "https://irowiki.org/w/images/3/31/Red.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/7/74/MeowBell.png/250px-MeowBell.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:MeowBell.png",
+      "variants": "/w/images/7/74/MeowBell.png 2x",
+      "original": "https://irowiki.org/w/images/7/74/MeowBell.png"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "12636": "Malang SP Can"
+      },
+      "condition": "1 Malang SP Can"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6422": "E Class Coin"
+      },
+      "condition": "3 E Class Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Compass_Game",
+  "revision": 49433,
+  "fetched": "2026-12-25T09:26:07+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Malang SP Can"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Play with Baby Cats past step 5"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "40,000 ( VIP )"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "40,000 (VIP)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "3 E Class Coin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "malangdo",
+      215,
+      211
+    ],
+    [
+      "malangdo",
+      212,
+      204
+    ],
+    [
+      "malangdo",
+      177,
+      162
+    ]
+  ],
+  "entities": {
+    "item": {
+      "12636": "Malang SP Can",
+      "6422": "E Class Coin",
+      "6428": "Adventure Card A"
+    }
+  }
+}

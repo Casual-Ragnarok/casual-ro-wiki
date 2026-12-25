@@ -1,0 +1,42 @@
+{
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "603": "Old Blue Box"
+      },
+      "condition": "1 Old Blue Box"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Hugel_Memory_Quest",
+  "revision": 44393,
+  "fetched": "2026-12-25T09:19:50+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "50"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "8,000, 12,000 VIP"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Old Blue Box"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "603": "Old Blue Box"
+    }
+  }
+}

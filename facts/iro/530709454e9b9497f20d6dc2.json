@@ -1,0 +1,135 @@
+{
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/thor_v02.png",
+      "alt": "thor_v02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3e/Quest1.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Quest1.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mag_dun02.png",
+      "alt": "mag_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mag_dun02.png",
+      "alt": "mag_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/04/Magma2.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Magma2.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mag_dun02.png",
+      "alt": "mag_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/thor_v02.png",
+      "alt": "thor_v02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7066": "Ice Cubic",
+        "536": "Ice Cream"
+      },
+      "condition": "20 Ice Cubic , 5 Ice Cream"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Thor_Volcano_Level_2_Access_Quest",
+  "revision": 71035,
+  "fetched": "2026-12-25T09:20:55+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "60"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "20 Ice Cubic , 5 Ice Cream"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "150,000 (VIP) 100,000 (Non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "112,500 (VIP) 75,000 (Non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Instant Access to Thor Volcano 2"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "yuno",
+      176,
+      186
+    ],
+    [
+      "mag_dun02",
+      247,
+      62
+    ],
+    [
+      "mag_dun02",
+      244,
+      75
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7066": "Ice Cubic",
+      "536": "Ice Cream"
+    }
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/2782.png",
+      "alt": "2782.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen_in.png",
+      "alt": "geffen_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mid_camp.png",
+      "alt": "mid_camp.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mid_camp.png",
+      "alt": "mid_camp.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dicastes02.png",
+      "alt": "dicastes02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/thor_v02.png",
+      "alt": "thor_v02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/thor_v02.png",
+      "alt": "thor_v02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b8/Spellbookthor.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Spellbookthor.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ein_dun02.png",
+      "alt": "ein_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ein_dun02.png",
+      "alt": "ein_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/26/Spellbookein2f.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Spellbookein2f.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ice_dun03.png",
+      "alt": "ice_dun03.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ice_dun03.png",
+      "alt": "ice_dun03.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9f/Spellbookid3.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Spellbookid3.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gon_dun02.png",
+      "alt": "gon_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gon_dun02.png",
+      "alt": "gon_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/40/Spellbookkunlun.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Spellbookkunlun.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/thor_v01.png",
+      "alt": "thor_v01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/thor_v01.png",
+      "alt": "thor_v01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4c/Spellbookthor1f.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Spellbookthor1f.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7097": "Burning Hearts",
+        "7312": "Jubilee",
+        "7098": "Live Coals",
+        "7561": "Glacial Hearts",
+        "6266": "Denture from Dragon Mask"
+      },
+      "condition": "40+ Burning Hearts and/or (10+ Jubilee , 10+ Live Coals , 10+ Glacial Hearts , 10+ Denture from Dragon Mask )"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "2782": "Ring of the Ancient Wise King"
+      },
+      "condition": "Ring of the Ancient Wise King (Equipped)"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6195": "Spellbook (Comet)",
+        "6196": "Spellbook (Tetra Vortex)"
+      },
+      "condition": "Spellbook (Comet) and/or Spellbook (Tetra Vortex)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Ultimate_Spellbooks_Quest",
+  "revision": 73391,
+  "fetched": "2026-12-25T09:21:00+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "140"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Warlock"
+      ],
+      [
+        "Requirements",
+        "Skill Requirements",
+        "( Comet and/or Tetra Vortex ), Release , and Reading Spellbook"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "40+ Burning Hearts and/or (10+ Jubilee , 10+ Live Coals , 10+ Glacial Hearts , 10+ Denture from Dragon Mask )"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "Ring of the Ancient Wise King (Equipped)"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "1,000,000 per Spellbook"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Sapha's Visit"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Spellbook (Comet) and/or Spellbook (Tetra Vortex)"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "geffen_in",
+      175,
+      112
+    ],
+    [
+      "mid_camp",
+      255,
+      244
+    ],
+    [
+      "dicastes02",
+      120,
+      235
+    ],
+    [
+      "thor_v02",
+      163,
+      105
+    ],
+    [
+      "ein_dun02",
+      178,
+      124
+    ],
+    [
+      "ice_dun03",
+      137,
+      149
+    ],
+    [
+      "gon_dun02",
+      252,
+      198
+    ],
+    [
+      "thor_v01",
+      185,
+      91
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7097": "Burning Hearts",
+      "7312": "Jubilee",
+      "7098": "Live Coals",
+      "7561": "Glacial Hearts",
+      "6266": "Denture from Dragon Mask",
+      "2782": "Ring of the Ancient Wise King",
+      "6195": "Spellbook (Comet)",
+      "6196": "Spellbook (Tetra Vortex)",
+      "7266": "Denture from Dragon Mask"
+    }
+  }
+}
