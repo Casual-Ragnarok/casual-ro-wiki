@@ -7,6 +7,20 @@
 - 网页不要求安装 Node、Python 或启动服务。外部链接及未缓存图片需要联网。
 - 首页包含不同来源的同名记录、NPC 和任务，条数与 SQLite 的 records 表口径不同。
 
+## 离线流程和 Bot 查询
+
+Bot 可以按任务脚本与 NPC 坐标查询。例如调用 `guide_search(keywords="npc/jobs/2-1/assassin.txt in_moc_16 21,165", limit=1, step=4)` 可查候场室。脚本名和坐标用于定位攻略，同一 NPC 可能涉及多个步骤，实际进度需要结合角色任务和当前菜单判断。
+
+在 [攻略书](guides.html?mode=离线流程) 选择「离线流程」可以只看附有操作步骤的页面。韩服、国际服的摘要、图片和表格保留原始来源。本服脚本和 rAthena 复兴版步骤单独署名，按对应版本使用。页面有本服攻略时优先展示本服步骤。只有原站资料的页面会明确标注缺少流程。
+
+- [吟游诗人转职](guides.html?id=kr.job.19) 包含本服十二步和韩服图注。已完成雪人支线可跳到跟唱。
+- [进阶转生](guides.html?id=iro.link.Rebirth_Walkthrough) 包含捐款、伊美乐之书、随机传送区和女武神殿。
+- [四转](guides.html?cat=四转) 汇总本服职业任务。召唤师的深邃森林路线单独核对。
+- 来源文件在 `content/casualro/job-walkthroughs.json` 和 `content/casualro/fourth-job-walkthroughs.json`。任务技能从已核对的 `skill_routes` 生成。更新脚本后需复核坐标、扣除、分支、过关和领奖条件。执行 `python -X utf8 wiki.py build` 和 `python -X utf8 wiki.py verify`。后者对照网页数据和每一页查询结果。
+- `data/catalog.json` 的 `walkthroughs` 是操作步骤，`relatedRoute` 指向另一页的对应路线。原站 `mode` 单独保留。`sources/coverage.json` 统计独立流程和待核对条目，图和表本身不计入流程。
+- MCP 工具 `guide_search` 用 `keywords` 指定转职或技能名称，`step` 从 1 开始，每次最多返回 3 步。按 `nextStep` 续读。0301 可用 `guide:吟游诗人转职@6`。同页有多个技能时指定技能名。
+- 道具说明保存在 `sources/item-descriptions.json`，网页按编号读取 `data/item-details`。SQLite 索引保存从固定版本 rAthena 脚本提取的条件和数值。通过 `wiki.py import_equipment <服务器仓库路径>` 刷新提取数据，再运行 build。MCP 的 `item_lookup` 可传 `query=ra:item:480001`、`view=gear` 和 `refine=9`，套装用 `view=sets`。0301 支持 `gear:480001@9` 和 `sets:2518`。卡片使用宿主精炼值。复杂或未解析脚本标注 unresolved，不能据此推断没有效果。
+
 ## 语言与离线加载
 
 右上角可在简体中文和 English 之间切换。默认简体中文，支持 ?lang=en 和 ?lang=zh-CN。术语优先使用项目 Excel 对照表，缺项再比对 0101-zh-cn 下的数据库、NPC 显示名和职业消息。未核实的名字、原始攻略段落和程序标识保留原文。语言切换不修改数据库编号、地图代码或原始记录。

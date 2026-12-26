@@ -24,6 +24,9 @@ def ra(c,term):
     else:record=json.loads(row[0])
     i=record['Id']
     out=dict(source='rAthena Renewal',revision=json.loads(c.execute("SELECT value FROM metadata WHERE name='rathena'").fetchone()[0])['revision'],record=record)
+    if kind=='item':
+        from equipment import preview
+        out['use']=preview(c,record)
     if kind=='skill':
         guide=c.execute('SELECT body FROM skill_routes WHERE skill=?',(record['Name'],)).fetchone()
         if guide:

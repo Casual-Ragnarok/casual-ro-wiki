@@ -72,8 +72,8 @@ def recipe(item_id:int,offset:int=0):
         JOIN records t ON t.src='ra' AND t.kind='recipe' AND t.id=r.recipe
         LEFT JOIN records i ON i.src='ra' AND i.kind='item' AND i.id=r.ingredient
         WHERE r.src='ra' AND r.item=? ORDER BY r.recipe,r.rowid""",(str(item_id),),40,offset)
-def guide_search(keywords:str,limit:int=5):
-    """查攻略摘要、前提、表格及原文网址。国际服和韩服规则可能不同。"""
+def guide_search(keywords:str,limit:int=5,step:int=1):
+    """查攻略。walkthrough 为可离线查询的独立流程，step 从 1 开始，每页最多 3 步。按技能名或转职名精确查询。国际服和韩服规则可能不同。"""
     from wiki_index import find
     with closing(connect()) as c:
         rows=find(c,'wiki','guide',keywords,min(max(limit,1),10))
@@ -83,6 +83,27 @@ def guide_search(keywords:str,limit:int=5):
         facts=r.get('facts',{})
         out={k:r[k] for k in ('id','title','source','region','requires','steps','start','url','mode') if k in r}
         out['fields']=facts.get('fields',[])[:2]
+        walks=r.get('walkthroughs',[])
+        script,_,point=keywords.partition(' ')
+        if script.startswith('npc/') and script.endswith('.txt'):
+            # A file lookup must not silently substitute a fuzzy match from another script.
+            walks=[w for w in walks if script in (w['file'],*w.get('relatedFiles',[]))
+                   and w['source'].startswith('本服流程')
+                   and (not point or any(point in step_text for step_text in w['steps']))]
+            if not walks:continue
+        if walks:
+            chosen=next((w for w in walks if keywords.strip().casefold() in
+                         (w['title'].casefold(),w.get('skill','').casefold())),None)
+            if chosen is None and len(walks)==1:chosen=walks[0]
+            if chosen:
+                start=max(1,step)
+                total=len(chosen['steps'])
+                walk=dict(title=chosen['title'],source=chosen['source'],requires=chosen['requires'],
+                          stepStart=start,total=total,steps=chosen['steps'][start-1:start+2])
+                if start+2<total:walk['nextStep']=start+3
+                results.append(dict(id=r['id'],title=r['title'],walkthrough=walk))
+                continue
+            out['availableRoutes']=[w['title'] for w in walks]
         page=r['id'].removeprefix('iro.link.')
         if r['id'].startswith('iro.link.') and page in INSTANCES:
             out.update(instance_page=page,reference_coordinates=facts.get('coordinates',[])[:4],
@@ -91,8 +112,11 @@ def guide_search(keywords:str,limit:int=5):
         if page in GUIDES:out['casualro_reference']=GUIDES[page]
         results.append(out)
     return results
-def item_lookup(query:str,offset:int=0):
-    """按编号或别名查询资料，如 ra:item:929、ra:monster:1032、ra:skill:228、item:523。ra 为上游基础表，掉率万分比。无前缀走国际服社区索引。"""
+def item_lookup(query:str,offset:int=0,view:str="sources",refine:int=-1):
+    """按编号或别名查询资料，如 ra:item:929、ra:monster:1032、ra:skill:228、item:523。ra 为上游基础表，掉率万分比。无前缀走国际服社区索引。ra:item:编号 可选 view=gear 查装备、卡片或附魔，refine 指定精炼值（卡片填宿主精炼），省略时 per 为每 N 级，refine 为生效条件。view=sets 查询完整套装编号和额外效果。unresolved 表示未知，禁止当作无加成。blocked 仅为原版道具限制，实际以本服为准。"""
+    if view!='sources':
+        from equipment import lookup_equipment
+        return lookup_equipment(query,view,refine,offset)
     from indexed_lookup import lookup
     result=lookup(query)
     start=max(0,offset)

@@ -23,7 +23,7 @@ def source(name):
 def connect():
     if not DB.exists():raise RuntimeError('请先执行 python wiki.py build')
     return sqlite3.connect(DB.as_uri()+'?mode=ro',uri=True)
-def populate(c):
+def populate(c,guides=None):
     c.executescript("""
     CREATE TABLE records(src TEXT,kind TEXT,id TEXT,title TEXT,body TEXT,PRIMARY KEY(src,kind,id));
     CREATE TABLE aliases(src TEXT,kind TEXT,id TEXT,name TEXT);
@@ -50,13 +50,6 @@ def populate(c):
         rid=c.execute('INSERT INTO records VALUES(?,?,?,?,?)',(src,kind,key,title,pack(r))).lastrowid
         c.executemany('INSERT INTO aliases VALUES(?,?,?,?)',[(src,kind,key,n) for n in names])
         c.execute('INSERT INTO search_idx(rowid,terms) VALUES(?,?)',(rid,' '.join([str(key),*sorted(names),terms]).casefold()))
-    for r in read('data/catalog.json'):
-        facts=r.get('facts',{})
-        terms=pack({k:v for k,v in r.items() if k not in ('facts','images','url')})+pack({k:v for k,v in facts.items() if k not in ('images','relations')})
-        terms+=' '+' '.join(f'{kind}:{num}' for kind,items in facts.get('entities',{}).items() for num in items)
-        add('wiki','guide',r['id'],r['title'],r['aliases']+[r['title'].removesuffix('转职')],r,terms)
-        for n,img in enumerate(r.get('images',facts.get('images',[])),1):
-            c.execute('INSERT INTO images VALUES(?,?,?,?)',(r['id'],n,img['src'],img.get('local')))
     data=read('data/acquisition.json')
     for kind,group in data.items():
         for key,r in group.items():
@@ -95,12 +88,31 @@ def populate(c):
         add('ra','recipe',row['Id'],str(row['Item']),[],row)
         for material,n in row['Inputs']:
             if material:c.execute('INSERT INTO recipes VALUES(?,?,?,?,?)',('ra',row['Item'],material,n,row['Id']))
+    from equipment import index_rules
+    index_rules(c)
     from npc_tools import index_npcs
     index_npcs(c)
     from skill_routes import index_routes
     index_routes(c)
     from second_routes import index_second
     index_second(c)
+    from walkthroughs import add_walkthroughs
+    if guides is None:guides=read('data/catalog.json')
+    add_walkthroughs(c,guides)
+    by_id={r['id']:r for r in guides}
+    for r in guides:
+        if 'relatedRoute' in r:
+            r=dict(r,walkthroughs=by_id[r['relatedRoute']]['walkthroughs'])
+        facts=r.get('facts',{})
+        terms=pack({k:v for k,v in r.items() if k not in ('facts','images','url')})+pack({k:v for k,v in facts.items() if k not in ('images','relations')})
+        terms+=' '+' '.join(f'{kind}:{num}' for kind,items in facts.get('entities',{}).items() for num in items)
+        aliases=r['aliases']+[r['title'].removesuffix('转职')]
+        for route in r.get('walkthroughs',[]):
+            if route['source'].startswith('本服流程'):
+                aliases.extend([route['file'],*route.get('relatedFiles',[])])
+        add('wiki','guide',r['id'],r['title'],aliases,r,terms)
+        for n,img in enumerate(r.get('images',facts.get('images',[])),1):
+            c.execute('INSERT INTO images VALUES(?,?,?,?)',(r['id'],n,img['src'],img.get('local')))
     from growth import index_growth
     index_growth(c)
     c.executescript("""
@@ -146,13 +158,13 @@ def populate(c):
     c.execute("INSERT INTO search_idx(search_idx) VALUES('optimize')")
     c.commit()
     if c.execute('pragma integrity_check').fetchone()[0]!='ok':raise ValueError('integrity check')
-def build():
+def build(guides=None):
     DB.parent.mkdir(exist_ok=True)
     temp=DB.with_suffix('.building')
     temp.unlink(missing_ok=True)
     try:
         with closing(sqlite3.connect(temp)) as c:
-            populate(c)
+            populate(c,guides)
             print('SQLite',c.execute('select count(*) from records').fetchone()[0],'records')
         os.replace(temp,DB)
     finally:temp.unlink(missing_ok=True)

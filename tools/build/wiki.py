@@ -41,6 +41,8 @@ def records():
                     if not url.startswith('https://imgc1.gnjoy.com/games/ro1/'):raise ValueError(url)
                     path='assets/kro/'+job+'/'+url.rsplit('/',1)[1]
                     pic=dict(src=url,alt=r['title']+' · 原文图 '+str(entry['order']))
+                    if r.get('captions'):
+                        pic['alt']=r['captions'][int(entry['order'])-1]
                     if entry.get('note'):pic['caption']=pic['alt']+' · '+entry['note']
                     if (ROOT/path).is_file():pic['local']=path
                     r['images'].append(pic)
@@ -93,6 +95,15 @@ def build():
             name=hashlib.sha256(r['url'].encode()).hexdigest()[:24]+'.json'
             report['no_supported_fields' if (ROOT/'database/pages'/name).exists() else 'unavailable'].append(r['url'])
     recipes=acquisition.build(rows,report)
+    wiki_index.build(rows)
+    walks=[w for r in rows for w in r.get('walkthroughs',[])]
+    report['walkthroughs']={'pages':sum(bool(r.get('walkthroughs')) for r in rows),
+                            'routes':len(walks),'steps':sum(len(w['steps']) for w in walks),
+                            'by_source':dict(Counter(w['source'] for w in walks)),
+                            'missing_job_guides':[r['id'] for r in rows if r['id'].startswith('kr.job.') and not r.get('walkthroughs')]}
+    missing=[r for r in rows if not r.get('walkthroughs') and not r.get('relatedRoute') and
+             r['category'] in ('一转','二转','三转','四转','转职','扩展职业','副本相关','任务相关','日常相关','准入相关','任务技能')]
+    report['walkthroughs']['pending_by_category']=dict(Counter(r['category'] for r in missing))
     (ROOT/'sources/coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf8',newline='\n')
     raw=json.dumps(rows,ensure_ascii=False,indent=2)+'\n'
     (ROOT/'data/catalog.json').write_text(raw,encoding='utf-8',newline='\n')
@@ -101,7 +112,6 @@ def build():
     inline=json.dumps(guide_rows(rows,recipes),ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     (ROOT/'guides.html').write_text(template.replace('/*RECORDS*/',inline),encoding='utf-8',newline='\n')
     print(len(rows),'records,',sum(r['mode']=='摘要' for r in rows),'summaries,',sum(r['mode']=='结构数据' for r in rows),'structured',sum(r['mode']=='目录索引' for r in rows),'outlines')
-    wiki_index.build()
     import portal
     portal.build()
 def search(query):

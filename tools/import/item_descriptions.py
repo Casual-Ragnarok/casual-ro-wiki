@@ -226,6 +226,23 @@ def process(client,rows,apply):
                 lines[0]='加入红豆、鲜奶和年糕的刨冰，清凉爽口。'
                 lines[2]='^ffffff_^000000'
                 changed.add('effect')
+            # Verified against Renewal item_db_equip.yml and item_combos.yml.
+            corrected={
+                5366:{'AllStats +1.':'六项基本属性各 +5。'},
+                5553:{'MDEF +3.':'MDEF +4。'},
+                22234:{'当精炼 +7 时:':'长靴精炼达到 +9 时，额外获得以下加成：'},
+                2527:{'当和龙牙剑、天龙短剑、加野矛一起装备时, 对龙族+5%的伤害。':'与龙牙剑、天龙短剑、加野矛任一件搭配时，对龙族的物理伤害 +5%。再装备卢恩龙爵头盔时，额外增加 25%。'},
+                5126:{'把摩菲斯的套装全部装备时, 增加 INT+5,MDEF+11,MSP20%':'同时装备摩菲斯披肩、戒指、臂环及头巾时，INT +5、MDEF +11、MaxSP +20%。',
+                      '使用魔法时不会中间停止, 魔法使用延迟时间+25%':'咏唱不会被打断，变动咏唱时间增加 25%。'},
+            }
+            for j,line in enumerate(lines):
+                visible=plain(line)
+                if row.get('Type') in ('Weapon','Armor') and row.get('Refineable') and re.fullmatch(r'(不可|无法)精[练炼][。.]?',visible):
+                    lines[j]='可精炼。'
+                    changed.add('refine')
+                if visible in corrected.get(key,{}):
+                    lines[j]=corrected[key][visible]
+                    changed.add('equip')
             correct_bonus(lines,bonus,changed)
             script=row.get('Script') or ''
             extra=[]
@@ -266,7 +283,9 @@ def process(client,rows,apply):
                 assert last<=a and (a==b or '"' not in v)
                 buf.extend([text[last:a],v]);last=b
             buf.append(text[last:])
-            pending[f]=''.join(buf).encode('gbk')
+            result=''.join(buf)
+            assert ENTRY.findall(result)==ENTRY.findall(text) and text==f.read_bytes().decode('gbk')
+            pending[f]=result.encode('gbk')
     print('simple stat records',sum('bonus' in d for d in out.values()))
     print(len(seen),'client',len(out),'matched',len(set(rows)-seen),'missing',len(edits),'edits',len(review),'review',summary)
     print([(f.name,len(v)) for f,v in pending.items()])

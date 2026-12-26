@@ -21,6 +21,7 @@ def build():
 
     guides=read('data/catalog.json')
     prepare(guides)
+    by_id={r['id']:r for r in guides}
     for r in guides:
         group = next((k for k, cats in GROUPS.items() if r['category'] in cats), 'quests')
         title = r['title']
@@ -30,9 +31,11 @@ def build():
             group = 'episodes'
         elif any(x in title.lower() for x in ('novice training', 'eden group', 'beginner', 'newbie')):
             group = 'start'
+        routes = by_id.get(r.get('relatedRoute'),r).get('walkthroughs',[])
+        steps = [text for w in routes for text in [w['source']+' · '+w['title'],w['requires'],*(f'{n}. {s}' for n,s in enumerate(w['steps'],1))]]
         add(group, r['region'] if r['region'] in ('kRO','iRO') else r['source'], guide(r)[0], '',
-            ' · '.join([r['category'],r['mode'],*r['aliases']]),
-            {'来源':r['source'], '步骤':r.get('steps'), '起点':r.get('start')},
+            ' · '.join([r['category'],'离线流程' if routes else r['mode'],*r['aliases']]),
+            {'来源':routes[0]['source'] if routes else r['source'], '步骤':steps or r.get('steps'), '起点':None if routes else r.get('start')},
             'guides.html?id='+quote(r['id'],safe=''),guide(r)[1])
     for slug, r in GUIDES.items():
         name = {'Airship_Crash':'飞空艇坠落地','Tomb_of_Remorse':'悔恨之墓',

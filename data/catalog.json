@@ -4,7 +4,9 @@
     "category": "四转",
     "aliases": [
       "Imperial Guard",
-      "임페리얼 가드"
+      "임페리얼 가드",
+      "皇家禁卫军",
+      "皇家禁卫军转职"
     ],
     "start": {
       "map": "prt_cas",
@@ -50,14 +52,32 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "帝国圣卫军转职",
+        "alias": "皇家禁卫军",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "进阶路线的皇家卫队，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "进王宫找 国王骑士（prt_cas 179,28），选择接受职业任务。",
+          "依次找西北的 虔诚骑士（prontera 58,364） 和东北的 武装骑士（prontera 276,355）。两次都回答“信仰与忠诚”。",
+          "返回 国王骑士（prt_cas 179,28），选择建立个人考场。在中央先打虔诚骑士，回报后再打武装骑士。击败第二人后再点考点完成考核。",
+          "找 国王骑士（prt_cas 179,28） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "kr.job.4260",
     "category": "四转",
     "aliases": [
       "Abyss Chaser",
-      "어비스 체이서"
+      "어비스 체이서",
+      "深渊追迹者",
+      "深渊追迹者转职"
     ],
     "start": {
       "map": "s_atelier",
@@ -120,14 +140,31 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "深渊追踪者转职",
+        "alias": "深渊追迹者",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "进阶路线的逐影，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "找 维森特（s_atelier 122,59） 接任务，问 茱莉（rachel 54,48），再去 穆里（ve_fild02 53,189），调查一旁的 石旁淡影（ve_fild02 54,187）。",
+          "返回 维森特（s_atelier 122,59） 报告，再交黑暗之结晶体 #7799 × 5、神秘黑珠 #6089 × 20，去 顿克（ve_fild05 299,67） 建立考场。",
+          "到 10 号点调查西面阴影，8 号点解开锁链，在 6 号点击败受控制的贝尔卡塞并回报。",
+          "找 顿克（ve_fild05 299,67） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "kr.job.4255",
     "category": "四转",
     "aliases": [
       "Arch Mage",
-      "아크 메이지"
+      "아크 메이지",
+      "禁咒魔导士"
     ],
     "start": {
       "map": "ba_maison",
@@ -210,14 +247,33 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "禁咒魔导士转职",
+        "alias": "禁咒魔导士",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "进阶路线的大法师，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "调查 奇妙的草（ba_maison 200,256） 进入魔法场所，先找 儒（job4_mag 113,113），再找 米奇（job4_mag 115,113）。每轮先听米奇布置任务，再去讨伐。",
+          "在 thor_v03 击杀 10 只魔物，带燃烧的心脏 #7097 × 1 回 奇妙的草（ba_maison 200,256） 交付。回到米奇处接第二轮。",
+          "在 ba_bath 击杀 10 只魔物，交人鱼之心 #950 × 1 给同一处草，再找米奇。",
+          "击杀光芒草 #1083 一只，向草交天地树芽 #608 × 1。找米奇确认三个媒介就绪，再次与他交谈开考。",
+          "到 4 号桶子击败 3 只火灵，再到 2 号锅子击败 3 只水灵。两场各限 120 秒，限时内点考点回报。最后到 1 号土壤播种。",
+          "找 米奇（job4_mag 115,113） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "kr.job.4259",
     "category": "四转",
     "aliases": [
       "Biolo",
-      "바이올로"
+      "바이올로",
+      "生命缔造者"
     ],
     "start": {
       "map": "verus04",
@@ -280,14 +336,33 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "生命缔造者转职",
+        "alias": "生命缔造者",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "进阶路线的基因学者，Base 200、Job 70。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "从 阿尔迪纳（verus04 157,165） 接任务，到 垃圾堆（verus04 43,110） 选择“制作防护口罩”“紧密的布”“绣针包”“备长炭”。",
+          "再次调查垃圾堆，交黑色布条 #7205 × 20、绣针包 #7213 × 1、备长炭 #6251 × 10。为面具留空位，再点垃圾堆读箱盖。",
+          "回 阿尔迪纳（verus04 157,165），去 研究室门（verus04 53,263），找 克蕾儿（job4_bio 33,28） 输入“曼陀罗魔花培养机”。",
+          "再找克蕾儿交纠缠铁链 #7221 和珊瑚 #7013 各 10 个，另按菜单三选一。第一组 #604 × 1、#6511 × 10，第二组 #7939 × 10、#6509 × 1，第三组 #711 × 10、#6510 × 10。",
+          "从 研究笔记（job4_bio 31,29）、研究笔记（job4_bio 27,27）、研究笔记（job4_bio 30,33）、研究笔记（job4_bio 36,32）、研究笔记（job4_bio 37,24） 里任选三本不同的笔记，再到 干净的书桌（job4_bio 27,35） 组装。此路线无需战斗考场。",
+          "找 克蕾儿（job4_bio 33,28） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "kr.job.4256",
     "category": "四转",
     "aliases": [
       "Cardinal",
-      "카디날"
+      "카디날",
+      "枢机主教"
     ],
     "start": {
       "map": "prt_church",
@@ -340,14 +415,32 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "枢机主教转职",
+        "alias": "枢机主教",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "进阶路线的大主教，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "从 祭司艾勒格思（prt_church 184,101） 接任务。依次阅读 幻影之书一（pay_dun00 35,35）、幻影之书二（orcsdun01 108,172） 和 幻影之书三（gl_church 273,273）。",
+          "读完第三册后，在 gl_church 亲自击杀 30 只魔物。确保队伍只有自己，回第三册书建立考场。",
+          "在中央开始对战黑暗幻影，撑过 30 秒后点击考点，等提示幻影衰弱，再补一次攻击并回报。",
+          "找 幻影之书三（gl_church 273,273） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "kr.job.4252",
     "category": "四转",
     "aliases": [
       "Dragon Knight",
-      "드래곤 나이트"
+      "드래곤 나이트",
+      "卢恩龙爵",
+      "卢恩龙爵转职"
     ],
     "start": {
       "map": "gef_fild08",
@@ -400,14 +493,32 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "龙骑士转职",
+        "alias": "卢恩龙爵",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "进阶路线的卢恩骑士，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "在 奥斯卡（gef_fild08 54,101） 接受任务，准备好单人队伍后再次交谈，建立个人考场。",
+          "按考点 1 至 7 的顺序与龙蛋共鸣。若提示心跳不同步，重试当前点。到中央唤醒俄希托斯。",
+          "依次到 8、9、10、11、12、13、1、2、3、4 号水晶，等俄希托斯距离水晶不超过 6 格再点。不要攻击它，若它倒下就回中央重新引导。",
+          "回中央消灭 6 只骷髅贝勒斯，再挑战龙女王。削掉她至少一成生命后就能向考点回报，不用击杀。",
+          "找 奥斯卡（gef_fild08 54,101） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "kr.job.4261",
     "category": "四转",
     "aliases": [
       "Elemental Master",
-      "엘레멘탈 마스터"
+      "엘레멘탈 마스터",
+      "元素支配者"
     ],
     "start": {
       "map": "gef_tower",
@@ -480,14 +591,32 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "元素支配者转职",
+        "alias": "元素支配者",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "进阶路线的妖术师，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "找 艾玛（gef_tower 119,29） 接任务，问 基蓝（gef_tower 116,29），回艾玛处确认前往发电厂。",
+          "调查 魔力石（ba_pw01 87,88），在 ba_pw01 击杀魔瘾朵洛尔 #20689 和释放魔力 #20690 各 10 只，回魔力石确认。",
+          "点 魔力书柜（ba_lib 68,56），在 ba_lib 击杀流浪魔法书 #20684 共 10 只。回书柜交任务，再点一次传送。",
+          "找 儒（job4_mag 117,113） 建立考场。4 号点先打 5 个水的碎片再打水的精气，11 号点同样打 5 个地的碎片再打地的精气。每波清完都要回报。",
+          "找 儒（job4_mag 117,113） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "kr.job.4262",
     "category": "四转",
     "aliases": [
       "Inquisitor",
-      "인퀴지터"
+      "인퀴지터",
+      "圣裁者"
     ],
     "start": {
       "map": "prt_in",
@@ -550,14 +679,33 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "圣裁者转职",
+        "alias": "圣裁者",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "进阶路线的修罗，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "从 旅馆服务员（prt_in 249,129） 开始，找 世良（prt_in 247,108），再去 艾恩哈尔（prt_fild03 360,272），选择“回到奥丁身边”。",
+          "在 艾恩哈尔（prt_monk 97,214） 开考。三道结界分三场，每场结束都要回来再对话。",
+          "第一场按 2、5、8、11 号解除封印，回中央击杀结界魔物并回报。",
+          "第二场按 8、2、11、5 号解封，第三场按 11、8、5、2 号解封。两场同样都要击杀中央魔物并回报。",
+          "找 艾恩哈尔（prt_monk 97,214） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "kr.job.4253",
     "category": "四转",
     "aliases": [
       "Meister",
-      "마이스터"
+      "마이스터",
+      "机甲神匠",
+      "机甲神匠转职"
     ],
     "start": {
       "map": "yuno",
@@ -600,14 +748,31 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "机械神匠转职",
+        "alias": "机甲神匠",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "进阶路线的机械工匠，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "在 鲁迪（yuno 113,205） 接任务，前往 玛拉（verus04 214,251） 连谈三次，听到进入机甲的指示。",
+          "在旁边的 E型机甲（verus04 216,250） 建立考场，先清掉中央的 4 台迪靡克。",
+          "按 1、9、5 号考点依次调查鬼火，到 4 号启动真理之门，回中央听分析，再回 4 号重新启动。",
+          "找 玛拉（verus04 214,251） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "kr.job.4254",
     "category": "四转",
     "aliases": [
       "Shadow Cross",
-      "쉐도우 크로스"
+      "쉐도우 크로스",
+      "十字影武"
     ],
     "start": {
       "map": "job3_guil01",
@@ -670,14 +835,31 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "十字影武转职",
+        "alias": "十字影武",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "进阶路线的十字切割者，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "在 鲁敏（job3_guil01 74,92） 受理委托，再找 贝尔卡塞（ve_in 230,125）。调查 栈桥淡影（veins 99,141），去 诺亚（veins 87,158） 输入“托里”。",
+          "再查 栈桥淡影（veins 99,141），返回 贝尔卡塞（ve_in 230,125）。带黑暗之结晶体 #7799 × 5 和神秘黑珠 #6089 × 20 到 贝尔卡塞（ve_fild05 317,235），交材料开考。",
+          "考点 4 追查东面淡影，考点 6 拨开帘幕，考点 8 击败受控制的顿克后回报。",
+          "找 贝尔卡塞（ve_fild05 317,235） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "kr.job.4263",
     "category": "四转",
     "aliases": [
       "Troubadour",
-      "트루바두르"
+      "트루바두르",
+      "天籁颂者"
     ],
     "start": {
       "map": "lighthalzen",
@@ -775,14 +957,33 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "天籁颂者转职",
+        "alias": "天籁颂者",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "进阶路线的宫廷乐师，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "从 派单员（lighthalzen 186,124） 接任务，去 历史学者（odin_tem03 193,301），进入室内依次找 乐团团长（job4_tro 51,48）、历史学者（job4_tro 53,50）、乐团团长（job4_tro 51,48）。",
+          "按顺序收集三枚灵感。每处先点碎片接讨伐，亲自击杀达标后再回原碎片确认。依次是 灵感碎片（niflheim 331,267） 讨伐 105 级以上暗属性 20 只，灵感碎片（thor_v01 281,233） 讨伐 130 级以上火属性 15 只，灵感碎片（abyss_03 107,114） 讨伐 180 级以上龙族 10 只。",
+          "三枚感动按 教堂信徒（prt_church 90,83）、望夫石（cmd_fild02 47,85）、歌手（payon 62,157） 顺序交谈收集。两组任务可以交替做，六枚集齐后回 历史学者（odin_tem03 193,301）。",
+          "找室内的 历史学者（job4_tro 53,50） 建立考场。在中央清理 4 个失律音符，然后按 1 到 12 号顺序逐个击败守护石幻影，每次打完点击考点回报。",
+          "找 历史学者（odin_tem03 193,301） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "kr.job.4264",
     "category": "四转",
     "aliases": [
       "Trouvere",
-      "트루베르"
+      "트루베르",
+      "霓虹舞者",
+      "霓虹舞者转职"
     ],
     "start": {
       "map": "comodo",
@@ -880,14 +1081,32 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "乐之舞灵转职",
+        "alias": "霓虹舞者",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "进阶路线的漫游舞者，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "从 金苹果首席（comodo 142,165） 接任务，去 历史学者（odin_tem03 193,301），进入室内依次找 乐团团长（job4_tro 51,48）、历史学者（job4_tro 53,50）、乐团团长（job4_tro 51,48）。",
+          "按顺序收集三枚灵感。每处先点碎片接讨伐，亲自击杀达标后再回原碎片确认。依次是 灵感碎片（ra_fild05 50,308） 讨伐 105 级以上风属性 20 只，灵感碎片（lasa_dun02 180,172） 讨伐 130 级以上地属性 15 只，灵感碎片（tha_t11 13,84） 讨伐 180 级以上天使族 10 只。",
+          "三枚感动按 冰雕师（xmas 82,146）、修行者（morocc 100,31）、矿工（ein_dun01 43,271） 顺序交谈收集。两组任务可以交替做，六枚集齐后回 历史学者（odin_tem03 193,301）。",
+          "找室内的 历史学者（job4_tro 53,50） 建立考场。在中央清理 4 个失律音符，然后按 1 到 12 号顺序逐个击败守护石幻影，每次打完点击考点回报。",
+          "找 历史学者（odin_tem03 193,301） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "kr.job.4257",
     "category": "四转",
     "aliases": [
       "Wind Hawk",
-      "윈드 호크"
+      "윈드 호크",
+      "风鹰狩猎者"
     ],
     "start": {
       "map": "payon",
@@ -950,7 +1169,24 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "风鹰狩猎者转职",
+        "alias": "风鹰狩猎者",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "进阶路线的游侠，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "在 醉酒老人（payon 100,177） 接任务，依次回答“噜噜卡森林”“青蛙”“东边”。到 青蛙石像（um_fild01 47,345） 选择“石像转向东”开考。",
+          "到 2 号找钥匙，1 号进屋检查床铺，7 号查看山路，然后回中央开始十天生存。",
+          "每天先去 2、3 号设陷阱，选做成食物可得 80。4 号采草加 15 食物，5 号每次取 10 水，6 号生火，备好后去 1 号睡觉。若带回小动物，点中央考官用炉火和 10 食物喂养。",
+          "从第三晚开始每晚须备 40 食物、30 饮水并生火。两晚不足要重来。坚持十天后到 4 号选“放开弦”，射偏就再次尝试。",
+          "找 青蛙石像（um_fild01 47,345） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "kr.job.4",
@@ -985,14 +1221,28 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "服事转职",
+        "file": "npc/re/jobs/1-1/acolyte.txt",
+        "steps": [
+          "在普隆德拉 prontera 237,317 进入教堂，走到 prt_church 109,81 的房间入口。",
+          "进入侧室后到 prt_church 184,41 找马瑞西斯神父，选择“转职为服事。”。",
+          "听完授职说明，检查职业和初学者用铁锤 #1545。复兴版普通初心者直接转职，不需要先去野外找修行者。"
+        ],
+        "requires": "普通初心者，默认 Job 10、基本技能 9 级。",
+        "source": "本服流程 · CasualRO 0101"
+      }
+    ]
   },
   {
     "id": "kr.job.18",
     "category": "二转",
     "aliases": [
       "Alchemist",
-      "알케미스트"
+      "알케미스트",
+      "炼金术士转职"
     ],
     "url": "https://ro.gnjoy.com/guide/runemidgarts/popup/jobChangeQuest.asp?jobgamecode=18",
     "checked": "2026-12-25",
@@ -1085,7 +1335,34 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "炼金术师转职",
+        "file": "npc/jobs/2-2/alchemist.txt",
+        "requires": "普通商人，Job 40 起，报名费 50,000 Zeny。常规支线的朱诺实验另需 2,000 Zeny。分配完技能点，朱诺任务前留出至少 137 负重及空位。",
+        "steps": [
+          "在艾尔帕兰 alde_alche 27,185 找炼金术师组合员，报名缴费。按抽中的清单交菠色克药水 #657 × 7、携带用熔矿炉 #612 × 100 或火灵箭矢 #1752 × 7500 三者之一。也可用古魔法书 #1006 和高级铁砧 #1005 各一个代替。",
+          "到 alde_alche 175,107 找怪癖的炼金术师。Job 50 免算术考试，仍要交谈。其余按题输入数字，首次最多错一题，重试可错两题。",
+          "找 alde_alche 13,15 的研究者。接下实验后，若携带幻想花 #710，可选送花，用一朵直接进入最后转职步骤。普通路线带药钵 #7134 和空瓶 #713 各 3 个，红、黄、白色药草 #507、#508、#509 各 1 个。",
+          "在 alde_alche 13,15 走药草路线先扣材料。依次准备药钵、放入药草、捣碎、倒入清水、继续捣碎、倒入空瓶。失败要重新备料。成功后去 alde_alche 79,19 找实验专家，说明转职来意，选“教我些东西吧。”。",
+          "若还没学过中和剂和混合剂，携带帝特立米药水 #971 或卡勒波迪药水 #972 其中任意一种到 alberta_in 133,55 找雷赐。选聊药水，若两种都有就选“聊聊溶液”。此处只查持有，不消耗。",
+          "到 geffen 181,114 问阿欧鲁风有关摩肯修塔尹的事，再到 geffen_in 141,140 找摩肯修塔尹了解研究。只需学过原理，不用付费制作两瓶药。已学过可跳过两地调查。",
+          "回 alde_alche 79,19 找实验专家。问的是不属于配方的材料，中和剂选“卡勒波迪药水”，混合剂选“帝特立米药水”。",
+          "找 alde_alche 145,19 首席研究员参加字谜。按题组选出四个词。第一组依次选 Brigan?、vendor、party、partizan。第二组依次选 packman、ragnarok、opening、potionmerchant。第三组依次选 tiger、endure、evergreen、potionmerchant。全对后再次交谈领取实验材料。",
+          "带上刚领的混合剂 #974 × 1、#7068 和 #7043 各 5 个、#756 和 #757 各 3 个。另备携带用熔矿炉 #612 和煤矿 #1003 各 5 个及 2,000 Zeny。在 yuno_in01 103,157 找发仁或 yuno_in01 100,153 找发镇协助实验。",
+          "回 alde_alche 145,19 向首席研究员报告。送幻想花走捷径的角色无需这次报告，直接去下一步。",
+          "到 alde_alche 101,184 找精通炼金术师，确认转职。Job 50 获得 #7133，其他合格等级随机得到一本制作书。"
+        ],
+        "aliases": [
+          "炼金术士转职"
+        ],
+        "relatedFiles": [
+          "npc/quests/counteragent_mixture.txt"
+        ],
+        "source": "本服流程 · CasualRO 0101"
+      }
+    ]
   },
   {
     "id": "kr.job.4057",
@@ -1200,7 +1477,20 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "弓箭手转职",
+        "file": "npc/re/jobs/1-1/archer.txt",
+        "steps": [
+          "到斐扬弓箭手村 pay_arche 145,165 进入公会。",
+          "从室内入口向北走至 payon_in02 64,71，找弓箭手公会人员选择“我想成为弓箭手。”。复兴版不需要收集树枝。",
+          "检查背包中的初学者用坎普兹弓 #1742、普通箭筒 #12004、银箭筒 #12009、火箭筒 #12008。打开箭筒并装备箭矢再出门练级。"
+        ],
+        "requires": "普通初心者，默认 Job 10、基本技能 9 级。",
+        "source": "本服流程 · CasualRO 0101"
+      }
+    ]
   },
   {
     "id": "kr.job.12",
@@ -1285,7 +1575,25 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "刺客转职",
+        "requires": "普通盗贼，Job 40 起。分完技能点，预留证物和武器的背包空间。",
+        "file": "npc/jobs/2-1/assassin.txt",
+        "steps": [
+          "进入梦罗克刺客公会，在 in_moc_16 19,33 找公会会员。选择“好。我不再扒钱包了。”，传到同图 19,76。若已在后续考区，按所在位置继续，不必重新报名。",
+          "走近 in_moc_16 25,90 的公会相关人员，向他表明想成为刺客。注意问句不同，选项顺序也会改变。成功后会到 19,144。",
+          "向北走到 in_moc_16 19,154 触发无名者的问答。先了解技能、素质，再选“哼，我全都知道。”。笔试要超过 80 分，恰好 80 分也得重考。若被送回 19,76，先重新找 in_moc_16 25,90 的考官。",
+          "通过笔试到 in_moc_16 21,165。重试时选“继续！”保留笔试进度，关掉对话后加入同坐标的候场聊天室，等候传送。“暂时退出转职考试。”会清空报名和笔试进度，送回入口。光选“继续！”不会进入考场。",
+          "进入考场后有 3 分钟，只打名字完全相同的 6 只“转职目标”。初始位置是 62,161、85,169、88,152、90,143、74,167 和 77,173。避开地洞，别用范围攻击误杀名字相似的干扰怪。",
+          "清完后去 in_moc_16 87,137 的出口，走到 in_moc_16 89,98 找丹驖。下一段禁止杀怪，先停自动反击，靠隐匿和走位躲过木乃伊，抵达 in_moc_16 87,48 的巴尔卡帝。",
+          "传到 181,183 后走到 in_moc_16 182,169。前两次会被送回附近，继续触发同一位置，直到进入 167,113 的迷宫。靠近 in_moc_16 167,110 听提示，沿通路走到 in_moc_16 149,80 的公会长。",
+          "完成公会长面谈后，确认拿到任务信物 #1008，带回 in_moc_16 19,33 的公会会员处。交出信物后正式转职。"
+        ],
+        "source": "本服流程 · CasualRO 0101"
+      }
+    ]
   },
   {
     "id": "kr.job.19",
@@ -1296,96 +1604,140 @@
     ],
     "url": "https://ro.gnjoy.com/guide/runemidgarts/popup/jobChangeQuest.asp?jobgamecode=19",
     "checked": "2026-12-25",
+    "captions": [
+      "在克魔岛中央找到流浪诗人",
+      "确认诗人接受的花材",
+      "从艾尔帕兰前往姜饼城郊外",
+      "在屋内打听雪人的事情",
+      "询问圣诞老人",
+      "与雪人交谈",
+      "向青年打听线索",
+      "为大叔备齐墨汁和粘稠液体",
+      "拜访屋内的老太太",
+      "回去询问雪人",
+      "再次拜访老太太",
+      "问小丑有关雪人的事",
+      "找到小女孩",
+      "与旁边的男孩交谈",
+      "返回雪人身边领取礼物",
+      "回克魔岛找诗人参加跟唱考试"
+    ],
     "title": "吟游诗人转职",
     "requires": "弓箭手，等级请以当地规则为准",
     "steps": [
-      "克魔岛中央找流浪诗人询问花卉请求，已完成雪人相关任务可缩短流程"
+      "在克魔岛中央向流浪诗人学唱歌，按他列出的花材任选一份送给他。已完成雪人任务的弓箭手可直接回到诗人处参加考试。",
+      "去艾尔帕兰东北方向找圣诞老人，传送至姜饼城郊外，向北进入城镇。",
+      "先在屋里找女孩，再询问圣诞老人和雪人。循线索找到青年和毛茸茸的大叔，交给大叔墨汁、粘稠液体各一份。",
+      "拜访老太太，回去和雪人谈话，然后再去找一次老太太。向小丑询问雪人，再找女孩和男孩了解情况。",
+      "回雪人处领取礼物。回到克魔岛，再次与流浪诗人交谈，跟着提示逐句输入，注意标点与空格。"
     ],
     "images": [
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_1.jpg",
-        "alt": "吟游诗人转职 · 原文图 1",
+        "alt": "在克魔岛中央找到流浪诗人",
         "local": "assets/kro/19/img_jobInfo2_10_1.jpg"
       },
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_2.jpg",
-        "alt": "吟游诗人转职 · 原文图 2",
+        "alt": "确认诗人接受的花材",
         "local": "assets/kro/19/img_jobInfo2_10_2.jpg"
       },
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_3.jpg",
-        "alt": "吟游诗人转职 · 原文图 3",
+        "alt": "从艾尔帕兰前往姜饼城郊外",
         "local": "assets/kro/19/img_jobInfo2_10_3.jpg"
       },
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_4.jpg",
-        "alt": "吟游诗人转职 · 原文图 4",
+        "alt": "在屋内打听雪人的事情",
         "local": "assets/kro/19/img_jobInfo2_10_4.jpg"
       },
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_5.jpg",
-        "alt": "吟游诗人转职 · 原文图 5",
+        "alt": "询问圣诞老人",
         "local": "assets/kro/19/img_jobInfo2_10_5.jpg"
       },
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_6.jpg",
-        "alt": "吟游诗人转职 · 原文图 6",
+        "alt": "与雪人交谈",
         "local": "assets/kro/19/img_jobInfo2_10_6.jpg"
       },
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_7.jpg",
-        "alt": "吟游诗人转职 · 原文图 7",
+        "alt": "向青年打听线索",
         "local": "assets/kro/19/img_jobInfo2_10_7.jpg"
       },
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_8.jpg",
-        "alt": "吟游诗人转职 · 原文图 8",
+        "alt": "为大叔备齐墨汁和粘稠液体",
         "local": "assets/kro/19/img_jobInfo2_10_8.jpg"
       },
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_9.jpg",
-        "alt": "吟游诗人转职 · 原文图 9",
+        "alt": "拜访屋内的老太太",
         "local": "assets/kro/19/img_jobInfo2_10_9.jpg"
       },
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_10.jpg",
-        "alt": "吟游诗人转职 · 原文图 10",
+        "alt": "回去询问雪人",
         "local": "assets/kro/19/img_jobInfo2_10_10.jpg"
       },
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_11.jpg",
-        "alt": "吟游诗人转职 · 原文图 11",
+        "alt": "再次拜访老太太",
         "local": "assets/kro/19/img_jobInfo2_10_11.jpg"
       },
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_12.jpg",
-        "alt": "吟游诗人转职 · 原文图 12",
+        "alt": "问小丑有关雪人的事",
         "local": "assets/kro/19/img_jobInfo2_10_12.jpg"
       },
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_13.jpg",
-        "alt": "吟游诗人转职 · 原文图 13",
+        "alt": "找到小女孩",
         "local": "assets/kro/19/img_jobInfo2_10_13.jpg"
       },
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_14.jpg",
-        "alt": "吟游诗人转职 · 原文图 14",
+        "alt": "与旁边的男孩交谈",
         "local": "assets/kro/19/img_jobInfo2_10_14.jpg"
       },
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_15.jpg",
-        "alt": "吟游诗人转职 · 原文图 15",
+        "alt": "返回雪人身边领取礼物",
         "local": "assets/kro/19/img_jobInfo2_10_15.jpg"
       },
       {
         "src": "https://imgc1.gnjoy.com/games/ro1/2013_ro1/images/guide/img_jobInfo2_10_16.jpg",
-        "alt": "吟游诗人转职 · 原文图 16",
+        "alt": "回克魔岛找诗人参加跟唱考试",
         "local": "assets/kro/19/img_jobInfo2_10_16.jpg"
       }
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "吟游诗人转职",
+        "requires": "普通男性弓箭手，Job 40 起。先分配完技能点，背包预留一个空位和负重。",
+        "file": "npc/jobs/2-2/bard.txt",
+        "steps": [
+          "准备一份花材。呢喃花 #629、西纳雷花 #703、芦荟 #704、曼特花 #708、迷幻药 #709、永恒玫瑰 #748、冰雕玫瑰 #749、幻想花 #710 八选一。若未完成雪人任务，另备墨汁 #1024 和粘稠液体 #938 各 1 个。",
+          "克魔岛 comodo 226,123 找流浪诗人拉洛，选择“请为我唱首歌，好吗？”听完后选择“是，真好听。”这次对话结束后要再次点击他。",
+          "选择“你的歌声真好听。”再选“当然！”。重新交谈交出一份花材。若已从雪人处领过礼物，直接进行第 11 步。已在做雪人任务的角色从上次进度继续。",
+          "到艾尔帕兰 aldebaran 168,168 找圣诞老人，选择“前往姜饼城”。落在 xmas_fild01 后向北，在 69,252 或 90,252 进城。",
+          "从 xmas 189,278 进入房屋，在 xmas_in 167,173 找德璞。出门后去 xmas 134,112 找雪人杰克，选“雪人？”，听完对话。",
+          "到 xmas 117,304 找耶诞青年，再到 xmas 176,236 找毛茸茸的大叔，交墨汁和粘稠液体各 1 个。材料不齐时直接回来找大叔即可。",
+          "从 xmas 119,162 进屋，找 xmas_in 27,103 的大方的老太太。回 xmas 134,112 问雪人，再进同一间屋找老太太。两次拜访中间不能省掉雪人。",
+          "去 xmas 146,136 找耶诞小丑，选“关于雪人”。",
+          "到 xmas 208,168 找小女孩。旁边 206,168 的男孩也能交谈，推动本服任务的是女孩。",
+          "回 xmas 134,112 再选“雪人？”，收到随机点心即完成。若没有奖励，检查上一步是否点到了女孩，并清理背包。无需将点心交给诗人。",
+          "回 comodo 226,123 参加跟唱。诗人随机出一首歌，共六次输入。每次只输入本次新标出的那一句，保留中文标点，不输入颜色代码或之前的句子。答错重新对话再试，不必再交花。",
+          "考过后在 comodo 226,123 选择直接转职，不消耗树枝。若选纪念乐器，要有同一种树枝 60 根。玛哪树枝 #1019 换小提琴，世界树枝 #1068 或智慧树枝 #1067 换曼陀林，天地树枝 #1066 在 Job 40～49 换鲁特琴、Job 50 换竖琴。按上述顺序检查，确认材料和乐器后再制作。"
+        ],
+        "source": "本服流程 · CasualRO 0101"
+      }
+    ]
   },
   {
     "id": "kr.job.10",
@@ -1518,7 +1870,24 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "十字军转职",
+        "file": "npc/jobs/2-2/crusader.txt",
+        "requires": "普通剑士，Job 40 起。先用完技能点，准备幸运珠链 #2608 和圣水 #523 一瓶。复兴版王宫坐标以本服为准。",
+        "steps": [
+          "到普隆德拉王宫 prt_cas 251,75 找高级十字军申请，选“我愿意。”。有忠诚之证 #1004 和神之手 #1009 各 1 个可以直接交出，免去随机收集。",
+          "没有两件信物时，在 prt_cas 251,75 按 NPC 指定的那一组收集，每种 10 个。第一组为亡者指甲 #957、腐烂鳞片 #959、老旧犯人服 #1099、辫子 #901。第二组为死人遗骨 #932、兽人指甲 #1043、手铐 #1098、短辫子 #1094。第三组为亡者牙齿 #958、腐烂绷带 #930、手提灯 #1041、南瓜头 #1062。回申请人处一次交齐。",
+          "把幸运珠链 #2608 装备在任一饰品栏，在 prt_cas 238,94 找苦恼中的男子。进入 job_cru 98,40，关闭自动反击，忍耐魔物攻击，走到北端 98,105 触发传送，途中不要杀怪。",
+          "在普隆德拉教堂 prt_church 95,127 找圣堂骑士参加笔试。首次至少 90 分，失败后再考至少 80 分。题组会变化，按实际内容选。",
+          "继续戴着幸运珠链，在 prt_cas 261,101 找守护骑士。交一瓶圣水净化，进入 job_cru 24,169。去 job_cru 24,187 加入等候室。",
+          "战斗区从 job_cru 168,21 向北推进，依次经过 168,45、168,80、165,115、168,150 附近，前三段至少消灭 10 只，再打倒名字和自己相同的最后一只魔物。完成后走到 168,180 的出口。与上一次的忍耐关不同，这一关需要清怪。",
+          "回 prt_cas 251,75 再找高级十字军转职。Job 50 时领 12 瓶白色药水 #504，其他合格等级领 6 瓶。"
+        ],
+        "source": "本服流程 · CasualRO 0101"
+      }
+    ]
   },
   {
     "id": "kr.job.20",
@@ -1893,14 +2262,33 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "猎人转职",
+        "file": "npc/jobs/2-1/hunter.txt",
+        "requires": "普通弓箭手，Job 40 起。分完技能点，带弓、箭和补给，为考试证明和奖励武器留出背包位置。",
+        "steps": [
+          "在毁葛 hu_in01 386,373 找猎人公会员报名，按题意选择合适的行为，至少取得 90 分。通过后到同屋 382,382 找考试报名人员。",
+          "在 hu_in01 382,382 按报名人员指定的组别交一组材料。第 1 组 #928 × 5、#1019 × 5、#509 × 3。第 2 组 #925 × 3、#932 × 5、#511 × 3。第 3 组 #1013 × 3、#919 × 3、#507 × 5。第 4 组 #947 × 3、#7033 × 3、#914 × 10。",
+          "若抽到后面三组，第 5 组为 #935、#955、#508 各 9 个。第 6 组 #913 × 3、#938 × 1、#948 × 1。第 7 组 #1027 × 2、#942 × 1、#1026 × 1。交给 hu_in01 382,382 的报名人员。",
+          "去斐扬找指定的猎人。前四组对应 payon_in03 131,7，后三组对应 payon_in02 21,31。听取考试说明后进入 job_hunte，去 job_hunte 178,32 听引导，再加入 job_hunte 178,38 的等候室。",
+          "开考后 3 分钟内只打名称完全为“转职考试魔物”的目标。场上有 6 只，击杀 4 只即可。躲开陷阱，别误伤干扰怪。看到开关提示后，去 job_hunte 93,101 启动开关，从北端 job_hunte 89,139 离开。",
+          "系统随机传回斐扬两位考官之一。找落点旁边的猎人（payon_in03 131,7 或 payon_in02 21,31）领取合格证明慧眼 #1007。证明要留在背包，若已经存仓就先向卡普拉取回，无需重新狩猎。",
+          "带着慧眼 #1007（已存仓就先找卡普拉取回）回 hu_in01 386,373，交出一颗后转职。Job 50 领猎人之弓 #1718，否则领十字弓 #1710。"
+        ],
+        "source": "本服流程 · CasualRO 0101"
+      }
+    ]
   },
   {
     "id": "kr.job.4211",
     "category": "扩展职业",
     "aliases": [
       "Kagerou and Oboro",
-      "카게로우/오보로"
+      "카게로우/오보로",
+      "影狼转职",
+      "胧转职"
     ],
     "url": "https://ro.gnjoy.com/guide/runemidgarts/popup/jobChangeQuest.asp?jobgamecode=4211",
     "checked": "2026-12-25",
@@ -1964,7 +2352,32 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "影狼与胧转职",
+        "requires": "忍者 Base 99、Job 70。分完技能点、解除坐骑，预留 100 负重和背包空位。武器试炼开始前可备钢铁 #999 × 17，另备一组供失败重做。",
+        "file": "npc/re/jobs/2e/kagerou_oboro.txt",
+        "steps": [
+          "到天津町忍者公会，走到 que_ng 28,156 触发开场。前往 que_ng 21,76 的绘有图画的墙壁，选择“用手触摸画作”。已有进度的忍者可选“进入”。",
+          "与 job_ko 25,115 的老人交谈，选“跟他说话”“我是忍者”。继续对话，选“我需要你的教导”。分别听完知识、生存、武器、战斗四项说明，再找他选试炼。前三项顺序可自选，每过一项都要回老人处。",
+          "知识试炼（5136）找 job_ko 81,124 空我·凯。登记后再点一次，选“好了”。随机 10 题，每题 10 分，至少答对 9 道才通过。失败在原处重考。",
+          "生存试炼（5137）从 job_ko 57,16 的告示牌选“开始测试”。起始 100 LP，按掷骰结果移动并点落脚处的告示牌。途中尽量省 LP，抵达第 40 格 job_ko 46,41 才算完成。途中耗尽要从起点重来。",
+          "武器试炼（5138）先找 job_ko 127,125 红豹乔，听完说明接到 5142。缺料可点 job_ko 117,128 的抽屉，选“尝试操作”回天津町。补好材料经墙壁回去，找老人选“我想返回试炼场地”。",
+          "在 job_ko 131,124、job_ko 129,129 或 job_ko 116,124 点制造工具。一次操作内只熔同一组金属直到累计至少 50 分。可用 17 个钢铁 #999、25 个铁 #998 或 50 个铁矿石 #1002。另一组可用 17 个神之金属原石 #756、25 个强化武器金属 2 级 #1011 或 50 个 1 级 #1010。混组会抵扣，铝原石会减分。",
+          "在同一制造工具（job_ko 131,124、job_ko 129,129 或 job_ko 116,124）选择匕首或风魔飞镖模具，交替打磨和淬火共 25 次，再选“最后加工”。交替每次加 2 分，重复同一动作只加 1 分。两阶段合计达到 100 分时成功率 99%，否则仅 1%。失败须重新熔料。",
+          "拿到匕首 #13074 或飞镖 #13312 后先给 job_ko 127,125 的红豹乔看，接下 5145。将试作武器装备到右手，再到 job_ko 121,121 或 job_ko 127,121 的精炼工具开始精炼。到 +5 必成，+5 到 +6 为 40%，+6 到 +7 为 30%，失败退一级。",
+          "右手装备至少 +7 的试作武器，找 job_ko 127,125 的红豹乔选“在这里”。+7 或 +8 选“满意”，+9 至 +12 选“我想停在这里”。确认后交出试作武器。回老人处继续，三项全过后听完故事再交谈进入战斗试炼。",
+          "战斗试炼（5146）在 job_ko 的 120,30 到 160,70 范围寻找名称恰为“族之秘”的目标。外观随机，击杀同外观的“记忆”“遗产”“过失”等不计入目标。",
+          "本人击杀后找 job_ko 148,46 首领吉恩，分完技能点并解除坐骑。男忍者转影狼，女忍者转胧，同时获得与试作武器种类对应的署名武器。"
+        ],
+        "aliases": [
+          "影狼转职",
+          "胧转职"
+        ],
+        "source": "本服流程 · CasualRO 0101"
+      }
+    ]
   },
   {
     "id": "kr.job.7",
@@ -2186,7 +2599,20 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "魔法师转职",
+        "file": "npc/re/jobs/1-1/mage.txt",
+        "steps": [
+          "到吉芬 geffen 61,180 进入公会，从室内入口向北走到 geffen_in 164,124。",
+          "找魔法师公会人员，选择“我想成为魔法师。”，听完说明后再次选择同名选项确认。",
+          "转职后领取初学者用手杖 #1639。此复兴版分支无需调配溶液。"
+        ],
+        "requires": "普通初心者，默认 Job 10、基本技能 9 级。",
+        "source": "本服流程 · CasualRO 0101"
+      }
+    ]
   },
   {
     "id": "kr.job.4058",
@@ -2281,7 +2707,20 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "商人转职",
+        "file": "npc/re/jobs/1-1/merchant.txt",
+        "steps": [
+          "前往艾尔贝塔 alberta 33,42 的商人公会，落点在 alberta_in 74,44 附近。",
+          "往西走至 alberta_in 53,43 找商人，选“我想成为商人。”。",
+          "完成对话后确认转成商人，领取初学者用巨斧 #1381。此复兴版入会分支不收运费，也没有送货考试。"
+        ],
+        "requires": "普通初心者，默认 Job 10、基本技能 9 级。",
+        "source": "本服流程 · CasualRO 0101"
+      }
+    ]
   },
   {
     "id": "kr.job.15",
@@ -3244,7 +3683,23 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "拳圣转职",
+        "file": "npc/jobs/2-1e/StarGladiator.txt",
+        "requires": "跆拳少年，Job 40 起。先分配完技能点。四种属性原石与两种星辰材料各准备 1 个。",
+        "steps": [
+          "在斐扬 payon 215,102 找武贤接任务，再到克魔岛 comodo 172,230 找流浪武道家，听完委托后再次对话。",
+          "在 comodo 172,230 一次交出火灵原石 #994、水灵原石 #995、风灵原石 #996、土灵原石 #997 各 1 个。神之金属原石和铝原石不能代替。准备好后由武道家送入太阳之房。",
+          "在 job_star 29,33 找达鲁。依次选“太阳。”“温暖”“4日、沙漠、沙粒”。未通过时向达鲁重新挑战。",
+          "在 job_star 95,33 找百柳，依次选“蓝月”“正义”“5日、沼泽、群狼”。若被送回斐扬，找武贤谈过后回克魔岛找流浪武道家再次进入。",
+          "在 job_star 161,33 找琪希，连续交谈领到星辰材料委托。交出星星的角 #1000 和星星的粉末 #1001 各 1 个。若中途离开，找流浪武道家回星辰之房。",
+          "在 job_star 161,33 回答星辰问题，选“25日、深邃洞窟、骑士”。完成对话后返回克魔岛 comodo 172,230，找流浪武道家办理转职。"
+        ],
+        "source": "本服流程 · CasualRO 0101"
+      }
+    ]
   },
   {
     "id": "kr.job.23",
@@ -3399,7 +3854,20 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "剑士转职",
+        "file": "npc/re/jobs/1-1/swordman.txt",
+        "steps": [
+          "从依斯鲁得 izlude 52,172 进入剑士公会。",
+          "在 izlude_in 74,172 找剑士，选择“我想成为剑士。”，听完介绍后选择“是的，我想。”。",
+          "确认职业变为剑士，领取初学者用圆月弯刀 #13415。若被要求继续练习，检查基本技能等级后再申请。"
+        ],
+        "requires": "普通初心者，默认 Job 10、基本技能 9 级。",
+        "source": "本服流程 · CasualRO 0101"
+      }
+    ]
   },
   {
     "id": "kr.job.4046",
@@ -3474,7 +3942,21 @@
     ],
     "source": "韩服官方",
     "region": "kRO",
-    "mode": "摘要"
+    "mode": "摘要",
+    "walkthroughs": [
+      {
+        "title": "盗贼转职",
+        "file": "npc/re/jobs/1-1/thief.txt",
+        "steps": [
+          "从梦罗克遗迹 moc_ruins 54,161 进入金字塔，在 moc_pryd01 90,109 下到地下公会区。",
+          "走到 moc_prydb1 87,115，穿过传送点进入西侧房间。",
+          "先找 moc_prydb1 39,129 的公会服务人员，选“我想当盗贼”，接着确认“是的”，选择“我要申请”。",
+          "登记后改找旁边 moc_prydb1 42,133 的第二名服务人员完成转职，领取初学者用笨拙短剑 #13041。反复点第一人不会完成转职。"
+        ],
+        "requires": "普通初心者，默认 Job 10、基本技能 9 级。",
+        "source": "本服流程 · CasualRO 0101"
+      }
+    ]
   },
   {
     "id": "kr.job.4069",
@@ -30882,13 +31364,17 @@
           "1214": "Choco"
         }
       }
-    }
+    },
+    "relatedRoute": "kr.job.4",
+    "relatedTitle": "服事转职"
   },
   {
     "id": "iro.link.Acolyte_Skill_Quest",
     "title": "Acolyte Skill Quest",
     "aliases": [
-      "服事"
+      "服事",
+      "神圣之光",
+      "AL_HOLYLIGHT"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -31019,7 +31505,19 @@
           "991": "Crystal Blue"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "神圣之光",
+        "skill": "AL_HOLYLIGHT",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/acolyte_skills.txt",
+        "requires": "服事，Job 30 起，牧师、武僧免职业等级要求。选择第二项，询问神圣之光。",
+        "steps": [
+          "Cleric（prt_church 173,23） 与 NPC 交谈。 所需材料为白宝石 #727 × 1、水灵矿石 #991 × 1、幸运珠链 #2608 × 1。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Acolyte_Training_Quest",
@@ -36429,13 +36927,17 @@
           "7133": "Condensed Potion Creation Guide"
         }
       }
-    }
+    },
+    "relatedRoute": "kr.job.18",
+    "relatedTitle": "炼金术师转职"
   },
   {
     "id": "iro.link.Alchemist_Skill_Quest",
     "title": "Alchemist Skill Quest",
     "aliases": [
-      "炼金术师"
+      "炼金术师",
+      "生命伦理",
+      "AM_BIOETHICS"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -37078,7 +37580,25 @@
           "7434": "Elemental Potion Manual"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "生命伦理",
+        "skill": "AM_BIOETHICS",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/alchemist_skills.txt",
+        "requires": "炼金术士。生物伦理与朱诺的药剂任务各用一套进度。答案区分大小写。",
+        "steps": [
+          "Kellasus（lhz_in01 224,140） 反复交谈到 bioeth 为 4。",
+          "Skrajjad（lhz_in01 225,122） 了解基础知识。",
+          "Keshibien（lhz_in01 204,138） 学习胚胎知识。",
+          "Broncher（lhz_in02 278,273） 了解复活方法。",
+          "Kellasus（lhz_in01 224,140） 依次输入三个答案。 依次回答 Vaporize → Embryo → Homunculus Resurrection。",
+          "Koring（lhz_in03 106,34） 拜访 Koring。",
+          "Kellasus（lhz_in01 224,140） 回去交谈直到授予技能。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Alfheim_Perfume",
@@ -43464,13 +43984,19 @@
           "1033": "Elder Willows"
         }
       }
-    }
+    },
+    "relatedRoute": "kr.job.3",
+    "relatedTitle": "弓箭手转职"
   },
   {
     "id": "iro.link.Archer_Skill_Quest",
     "title": "Archer Skill Quest",
     "aliases": [
-      "弓箭手"
+      "弓箭手",
+      "制作箭",
+      "AC_MAKINGARROW",
+      "冲锋箭",
+      "AC_CHARGEARROW"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -43778,7 +44304,29 @@
           "942": "Yoyo Tail"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "制作箭",
+        "skill": "AC_MAKINGARROW",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/archer_skills.txt",
+        "requires": "弓箭手，Job 30 起，猎人、诗人、舞娘免职业等级要求。向 Roberto 交付材料。",
+        "steps": [
+          "Roberto（moc_ruins 118,99） 与 NPC 交谈。 所需材料为枯木汁 #907 × 20、香菇芽孢 #921 × 7、鳞片梗 #906 × 41、玛哪树枝 #1019 × 13、红色药水 #501 × 1。"
+        ]
+      },
+      {
+        "title": "冲锋箭",
+        "skill": "AC_CHARGEARROW",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/archer_skills.txt",
+        "requires": "弓箭手，Job 35 起，猎人、诗人、舞娘免职业等级要求。向 Jason 选择第二项，请他传授技能。",
+        "steps": [
+          "Jason（payon 103,63） 与 NPC 交谈。 所需材料为绿宝石 #721 × 2、猴子尾巴 #942 × 3、触须 #962 × 10、鸟嘴 #925 × 10、香蕉汁 #532 × 36。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Archer_Training_Quest",
@@ -47063,13 +47611,19 @@
           "1220": "Gladius [3]"
         }
       }
-    }
+    },
+    "relatedRoute": "kr.job.12",
+    "relatedTitle": "刺客转职"
   },
   {
     "id": "iro.link.Assassin_Skill_Quest",
     "title": "Assassin Skill Quest",
     "aliases": [
-      "刺客"
+      "刺客",
+      "毒刃",
+      "AS_VENOMKNIFE",
+      "音速强化",
+      "AS_SONICACCEL"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -47353,7 +47907,31 @@
           "720": "Aquamarine"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "毒刃",
+        "skill": "AS_VENOMKNIFE",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/assassin_skills.txt",
+        "requires": "刺客。先学毒刃才能推进音速强化。",
+        "steps": [
+          "Assassin（in_moc_16 14,27） 选择第二项毒刃，再确认学习。"
+        ]
+      },
+      {
+        "title": "音速强化",
+        "skill": "AS_SONICACCEL",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/assassin_skills.txt",
+        "requires": "刺客，前置技能 AS_VENOMKNIFE、AS_SONICBLOW。按任务随机指定的地点调查，每次成功率 1/3，失败可能中陷阱。只需一个地点。",
+        "steps": [
+          "Assassin（in_moc_16 23,27） 申请强化，记下任务阶段。",
+          "Old Coffin（in_sphinx2 212,267） 阶段 2 选第一项伸手入棺，阶段 3 挖石像，阶段 4 捡取闪光物。 其他候选地点有Stone Statue（in_sphinx2 13,163）、闪光物（moc_pryd04 85,96）。 按指定地点取得其中一种物品，分别为蓝宝石 #726、红宝石 #723、天蓝宝石 #720。",
+          "Assassin（in_moc_16 23,27） 带找到的宝石回来，完成对话。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Attitude_to_the_New_World",
@@ -51516,13 +52094,17 @@
           "1910": "Harp"
         }
       }
-    }
+    },
+    "relatedRoute": "kr.job.19",
+    "relatedTitle": "吟游诗人转职"
   },
   {
     "id": "iro.link.Bard_Skill_Quest",
     "title": "Bard Skill Quest",
     "aliases": [
-      "吟游诗人"
+      "吟游诗人",
+      "惊声尖叫",
+      "BA_PANGVOICE"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -51732,7 +52314,22 @@
         ]
       ],
       "entities": {}
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "惊声尖叫",
+        "skill": "BA_PANGVOICE",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/bard_skills.txt",
+        "requires": "诗人，Job 40 起。先达到 Job 40 再交饮料。酒保在 morocc_in 166,76，售价 1000 Zeny。捉鸡需要至少 2000 内部单位的剩余负重。",
+        "steps": [
+          "Young Man（prontera 174,328） 交饮料。 所需材料为热带苏格拉特饮料 #12112 × 1。",
+          "Spiteful-Looking Bard（morocc_in 169,72） 前往酒馆接受委托。",
+          "Yhelle（niflheim 239,70） 在五个地点寻找移动的鸡，每次有 1/3 概率取得蛋，取得五次。 其他候选地点有Yhelle（niflheim 185,205）、Yhelle（niflheim 85,203）、Yhelle（niflheim 149,81）、Yhelle（niflheim 209,144）。",
+          "Spiteful-Looking Bard（morocc_in 169,72） 阶段 7 交五颗蛋。数量不够可能收走现有蛋并进入阶段 8，改交 7277 一个。 所需材料为蛋 #574 × 5。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Base_EXP_Chart",
@@ -64473,7 +65070,11 @@
     "id": "iro.link.Blacksmith_Skill_Quest",
     "title": "Blacksmith Skill Quest",
     "aliases": [
-      "铁匠"
+      "铁匠",
+      "不公平交易",
+      "BS_UNFAIRLYTRICK",
+      "贪婪",
+      "BS_GREED"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -64650,7 +65251,31 @@
           "971": "Detrimindexta"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "不公平交易",
+        "skill": "BS_UNFAIRLYTRICK",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/blacksmith_skills.txt",
+        "requires": "铁匠，Job 30 起。分三次交付，每次交付后继续与 Akkie 交谈。",
+        "steps": [
+          "Akkie（geffen 178,72） 接受教学并支付 500 Zeny。 所需材料为钢铁 #999 × 1、煤矿 #1003 × 5、帝特立米药水 #971 × 1、钢铁锤子 #613 × 1。 准备 500 Zeny。",
+          "Akkie（geffen 178,72） 补交材料。 所需材料为钢铁 #999 × 1、煤矿 #1003 × 3。",
+          "Akkie（geffen 178,72） 最后交付并继续交谈。 所需材料为钢铁锤子 #613 × 1。"
+        ]
+      },
+      {
+        "title": "贪婪",
+        "skill": "BS_GREED",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/blacksmith_skills.txt",
+        "requires": "铁匠。上游检查剩余负重小于 5000 内部单位，等于 5000 仍不通过。",
+        "steps": [
+          "Goodman（geffen 172,52） 接任务后调整负重，再次交谈。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Bounty_Board_Quests",
@@ -84006,13 +84631,17 @@
           "1016": "Archer Skeleton"
         }
       }
-    }
+    },
+    "relatedRoute": "kr.job.14",
+    "relatedTitle": "十字军转职"
   },
   {
     "id": "iro.link.Crusader_Skill_Quest",
     "title": "Crusader Skill Quest",
     "aliases": [
-      "十字军"
+      "十字军",
+      "退缩",
+      "CR_SHRINK"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -84193,7 +84822,23 @@
           "619": "Unripe Apple"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "退缩",
+        "skill": "CR_SHRINK",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/crusader_skills.txt",
+        "requires": "十字军。救援成功率 40%。失败进入阶段 9，回教堂找牧师恢复阶段 7，不重复交全部材料。",
+        "steps": [
+          "Ford（geffen 110,117） 接受救援。",
+          "Soldier（gef_fild13 297,242） 先问伤情，再给药。 所需材料为红色药水 #501 × 1。",
+          "Ford（geffen 110,117） 汇报伤情。",
+          "Pastor（prt_church 87,127） 了解配方、交材料，再谈话领取救援指示。 所需材料为粘稠液体 #938 × 20、青涩苹果 #619 × 1、杰勒比结晶 #909 × 5、葡萄 #514 × 1、煤矿 #1003 × 1、赛依伐 #7053 × 3、空瓶 #713 × 3。",
+          "Soldier（gef_fild13 297,242） 尝试救援。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Curse_of_Gaebolg_(Founding_of_the_Nation_Myth_Quest)",
@@ -91731,7 +92376,9 @@
     "id": "iro.link.Dancer_Skill_Quest",
     "title": "Dancer Skill Quest",
     "aliases": [
-      "舞娘"
+      "舞娘",
+      "诱惑之眼",
+      "DC_WINKCHARM"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -91822,7 +92469,21 @@
           "747": "Crystal Mirror"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "诱惑之眼",
+        "skill": "DC_WINKCHARM",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/dancer_skills.txt",
+        "requires": "舞娘，Job 40 起。分阶段对话，完成普隆德拉教学后返回克魔岛。",
+        "steps": [
+          "Canell（comodo 204,172） 接受教学，交付后再对话。 所需材料为水晶镜子 #747 × 1。",
+          "Aelle（prontera 183,333） 交谈至阶段 5，交材料后继续到传送。 所需材料为酒精 #970 × 1、苹果 #512 × 1、香蕉 #513 × 3、姜饼 #538 × 5、白色盘子 #736 × 1。",
+          "Canell（comodo 204,172） 继续交谈直至掌握技能。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Dandelion's_Request",
@@ -160931,13 +161592,17 @@
           "1041": "Mummies"
         }
       }
-    }
+    },
+    "relatedRoute": "kr.job.11",
+    "relatedTitle": "猎人转职"
   },
   {
     "id": "iro.link.Hunter_Skill_Quest",
     "title": "Hunter Skill Quest",
     "aliases": [
-      "猎人"
+      "猎人",
+      "幻箭",
+      "HT_PHANTASMIC"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -161042,12 +161707,27 @@
           "537": "Pet Food"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "幻箭",
+        "skill": "HT_PHANTASMIC",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/hunter_skills.txt",
+        "requires": "猎人，Job 40 起。先接任务再交材料。",
+        "steps": [
+          "Arpesto（pay_arche 109,169） 选第一项接受指导，再次对话交付。 所需材料为诅咒红宝石 #724 × 5、哈比的羽毛 #7115 × 5、宠物饲料 #537 × 30。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Hyper_Novice",
     "title": "Hyper Novice",
-    "aliases": [],
+    "aliases": [
+      "究极初心者",
+      "究极初心者转职"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -161314,7 +161994,23 @@
           "657": "Berserk"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "究极初心者转职",
+        "alias": "究极初心者",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "扩展超级初心者，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "在 克雷普（aldebaran 77,75） 接任务，再对话开考。依次与考点 1 到 10 交谈，到 11 号启动记忆装置。",
+          "依次调查 1 至 8 号记忆，记住颜色对应的名字。绿为克雷普，橙为霍莉，紫为文强，黄为卡翠亚，蓝为狄波萝太，白为特杰雷诺，黑为杰宜德，红为此奴比。",
+          "回中央按所问颜色输入名字。最后问谁挨训最多，输入“卡翠亚”。答错可再试或重看记忆。",
+          "找 克雷普（aldebaran 77,75） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "iro.link.IRO_10th_Anniversary_Event",
@@ -189157,7 +189853,9 @@
     "id": "iro.link.Knight_Skill_Quest",
     "title": "Knight Skill Quest",
     "aliases": [
-      "骑士"
+      "骑士",
+      "冲锋攻击",
+      "KN_CHARGEATK"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -189369,7 +190067,25 @@
           "748": "Witherless Rose"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "冲锋攻击",
+        "skill": "KN_CHARGEATK",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/knight_skills.txt",
+        "requires": "骑士。按顺序见习。上游脚本没有 Job 40 检查。",
+        "steps": [
+          "Knight（prt_in 85,99） 与骑士交谈。",
+          "（prontera 69,351） 走近触发训练。",
+          "Grand Master（prontera 72,352） 听取指导。",
+          "Knight（prontera 78,354） 交谈。",
+          "Knight（prontera 73,357） 交谈。",
+          "Knight（prontera 78,357） 交谈。",
+          "Knight（prt_in 85,99） 回来交谈，再选第一项交礼物，然后再次交谈。 所需材料为拐杖糖 #530 × 5、永恒玫瑰 #748 × 3。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Knights_of_the_Neighborhood",
@@ -204156,13 +204872,17 @@
           "1088": "Morroc Solution"
         }
       }
-    }
+    },
+    "relatedRoute": "kr.job.2",
+    "relatedTitle": "魔法师转职"
   },
   {
     "id": "iro.link.Mage_Skill_Quest",
     "title": "Mage Skill Quest",
     "aliases": [
-      "魔法师"
+      "魔法师",
+      "能量外套",
+      "MG_ENERGYCOAT"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -204370,7 +205090,19 @@
           "943": "Solid Shell"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "能量外套",
+        "skill": "MG_ENERGYCOAT",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/mage_skills.txt",
+        "requires": "魔法师，Job 35 起，巫师、贤者免职业等级要求。选择第二项，询问能量外套。",
+        "steps": [
+          "Great Wizard（geffen_in 151,119） 与 NPC 交谈。 所需材料为玻璃珠 #746 × 3、1克拉钻石 #730 × 1、坚硬外壳 #935 × 5、坚硬外皮 #943 × 1。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Mage_Training_Quest",
@@ -213374,13 +214106,23 @@
         ]
       ],
       "entities": {}
-    }
+    },
+    "relatedRoute": "kr.job.5",
+    "relatedTitle": "商人转职"
   },
   {
     "id": "iro.link.Merchant_Skill_Quest",
     "title": "Merchant Skill Quest",
     "aliases": [
-      "商人"
+      "商人",
+      "大声呐喊",
+      "MC_LOUD",
+      "改装手推车",
+      "MC_CHANGECART",
+      "手推车攻击",
+      "MC_CARTREVOLUTION",
+      "手推车装饰",
+      "MC_CARTDECORATE"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -213851,7 +214593,49 @@
           "6377": "Bulk Buyer Shop Licenses"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "大声呐喊",
+        "skill": "MC_LOUD",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/merchant_skills.txt",
+        "requires": "商人，Job 15 起，铁匠、炼金术士免职业等级要求。向 Necko 选择第一项确认学习。",
+        "steps": [
+          "Necko（alberta 83,96） 与 NPC 交谈。 所需材料为珍珠 #722 × 7、香蕉汁 #532 × 1、香菇芽孢 #921 × 50。"
+        ]
+      },
+      {
+        "title": "改装手推车",
+        "skill": "MC_CHANGECART",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/merchant_skills.txt",
+        "requires": "商人，Job 30 起，铁匠、炼金术士免职业等级要求。向 Charlron 选择第一项确认学习。",
+        "steps": [
+          "Charlron（alberta 119,221） 与 NPC 交谈。 所需材料为玛哪树枝 #1019 × 50、铁 #998 × 10、动物外皮 #919 × 20。"
+        ]
+      },
+      {
+        "title": "手推车攻击",
+        "skill": "MC_CARTREVOLUTION",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/merchant_skills.txt",
+        "requires": "商人，Job 35 起，铁匠、炼金术士免职业等级要求。选择第一项申请学习。每次随机抽一套，三套不用累加。缺材料时可能另扣一杯香蕉汁。",
+        "steps": [
+          "Gershaun（alberta 232,103） 与 NPC 交谈。 以 NPC 随机指定的一组为准。第1组为葡萄汁 #533 × 2、铁 #998 × 20、粘稠液体 #938 × 30、苍蝇翅膀 #601 × 20、触须 #962 × 5。 第2组为葡萄汁 #533 × 2、铁 #998 × 15、粘稠液体 #938 × 25、苍蝇翅膀 #601 × 15、触须 #962 × 5。 第3组为葡萄汁 #533 × 2、铁 #998 × 23、粘稠液体 #938 × 32、苍蝇翅膀 #601 × 23、触须 #962 × 6。"
+        ]
+      },
+      {
+        "title": "手推车装饰",
+        "skill": "MC_CARTDECORATE",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/re/quests/skills/merchant_skills.txt",
+        "requires": "商人。首次学习选第二项并确认。已有学习记录时可选遗忘后恢复，恢复不扣材料。",
+        "steps": [
+          "Cart Remodel Expert（alberta 47,37） 与 NPC 交谈。 所需材料为萌手推车改良券 #6606 × 1。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Merchant_Training_Quest",
@@ -215754,7 +216538,11 @@
     "id": "iro.link.Monk_Skill_Quest",
     "title": "Monk Skill Quest",
     "aliases": [
-      "武僧"
+      "武僧",
+      "移气功",
+      "MO_KITRANSLATION",
+      "寸劲",
+      "MO_BALKYOUNG"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -216055,7 +216843,30 @@
           "1020": "Mandragoras"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "移气功",
+        "skill": "MO_KITRANSLATION",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/monk_skills.txt",
+        "requires": "武僧。检查的是当前负重等于零。",
+        "steps": [
+          "Monk（monk_test 316,69） 听取修行要求。",
+          "Apprentice Monk（prt_monk 270,198） 与见习武僧交谈，清空负重后再谈。"
+        ]
+      },
+      {
+        "title": "寸劲",
+        "skill": "MO_BALKYOUNG",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/monk_skills.txt",
+        "requires": "武僧，前置技能 MO_KITRANSLATION。先完成移气功，再备料。",
+        "steps": [
+          "Monk（monk_test 316,69） 交谈开启下一阶段，交付后再交谈。 所需材料为植物梗 #905 × 20、芽苗 #711 × 3。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Monster",
@@ -221968,7 +222779,10 @@
   {
     "id": "iro.link.Night_Watch",
     "title": "Night Watch",
-    "aliases": [],
+    "aliases": [
+      "夜行使",
+      "夜行使转职"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -224532,7 +225346,23 @@
           "490545": "Overdrive Rampage [1]"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "夜行使转职",
+        "alias": "夜行使",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "反叛者，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "在 雅娜（einbroch 313,324） 接任务，向 伊尔莉亚（einbroch 316,324） 登记，到 埃琳娜（einbech 237,79） 报到开考。",
+          "连续三轮只射带圆心的目标，每轮 45 秒内点考点确认。击中其他靶或超时会重置三轮成绩。",
+          "在中央依次清理 3、4、5 名突袭者，每波均须在 120 秒内击败并点击考点回报。",
+          "找 埃琳娜（einbech 237,79） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "iro.link.Nightmare_Mode_Scaraba_Hall",
@@ -238354,7 +239184,9 @@
     "id": "iro.link.Priest_Skill_Quest",
     "title": "Priest Skill Quest",
     "aliases": [
-      "牧师"
+      "牧师",
+      "救赎",
+      "PR_REDEMPTIO"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -238438,7 +239270,20 @@
           "717": "Blue Gemstones"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "救赎",
+        "skill": "PR_REDEMPTIO",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/priest_skills.txt",
+        "requires": "牧师，前置技能 ALL_RESURRECTION。Job 等级加复活术等级之和不超过 30、31 至 40、超过 40 时，成功率依次为 20%、30%、40%。",
+        "steps": [
+          "Sister Linus（prt_church 111,112） 听完说明后再次交谈，选第一项请求传授。",
+          "Sister Linus（prt_church 111,112） 成功扣全部，失败只扣各 1 个，补齐再试。 所需材料为圣水 #523 × 30、蓝色魔力矿石 #717 × 20。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Prontera",
@@ -246597,13 +247442,16 @@
           "12622": "Halter Lead"
         }
       }
-    }
+    },
+    "relatedRoute": "iro.link.Rebirth_Walkthrough",
+    "relatedTitle": "伊美乐之书转生"
   },
   {
     "id": "iro.link.Rebirth_Walkthrough",
     "title": "Rebirth Walkthrough",
     "aliases": [
-      "转生"
+      "转生",
+      "伊美乐之书转生"
     ],
     "category": "任务相关",
     "source": "iRO Wiki",
@@ -247340,7 +248188,24 @@
           "1129": "Horong"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "伊美乐之书转生",
+        "file": "npc/jobs/valkyrie.txt",
+        "requires": "普通二转，Base 99、Job 50 起。首次捐款准备 1,285,000 Zeny，已捐款不用再付。",
+        "steps": [
+          "先分配完技能点，卸下手推车、猎鹰和坐骑，寄存有重量的物品。身上只留捐款所需的 Zeny，若已捐款就清空现金。",
+          "从朱诺 yuno 87,321 进图书馆，在 yuno_in02 88,164 找玫泰武司 西芙选择“捐款”。已付费可直接去书架。",
+          "到 yuno_in02 93,207 点击伊美乐之书，读完所有页。再往南，在 yuno_in02 82,14 下到地下迷宫。",
+          "从 yuno_in05 192,194 出发，经 153,141 进入随机传送区。设法走到 136,71 这个传送点，它能随机送到 16,185。若落点不对，绕回再试。",
+          "到达 16,185 后走向 31,167，传到 50,85。不要踩 50,88 的返回点。到 49,43 点击伊美乐心脏，若无法传送，回图书馆确认已捐款并读完书。",
+          "在女武神殿 valkyrie 48,86 找巴琪莉。负重和现金都要为零，仍有剩余技能点也会被送回。交谈到最后转为进阶初心者。",
+          "重新练到一转条件后找原职业导师。准备进阶二转时，再读伊美乐之书选“继续阅读”，进入女武神殿找原路线的进阶导师。"
+        ],
+        "source": "本服流程 · CasualRO 0101"
+      }
+    ]
   },
   {
     "id": "iro.link.Rebuilding_the_Destroyed_Morroc",
@@ -253502,7 +254367,9 @@
     "id": "iro.link.Rogue_Skill_Quest",
     "title": "Rogue Skill Quest",
     "aliases": [
-      "流氓"
+      "流氓",
+      "紧密约束",
+      "RG_CLOSECONFINE"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -253746,7 +254613,31 @@
       ],
       "coordinates": [],
       "entities": {}
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "紧密约束",
+        "skill": "RG_CLOSECONFINE",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/rogue_skills.txt",
+        "requires": "流氓。训练十次中需成功拦截至少六次，方向随机。失败重新排队。",
+        "steps": [
+          "Louis Greg（in_rogue 152,29） 询问家族。",
+          "Haijara Greg（in_rogue 355,179） 说明没有恶意并愿意帮忙，同意请求。",
+          "Louis Greg（in_rogue 152,29） 找 Louis。",
+          "Thor Greg（in_rogue 268,125） 找 Thor。",
+          "Jay Greg（in_rogue 181,114） 找 Jay。",
+          "Haijara Greg（in_rogue 355,179） 汇报。",
+          "Thor Greg（in_rogue 268,125） 接受训练传送。",
+          "Waiting Room（in_rogue 88,119） 进入候场室。",
+          "Kienna（prt_are01 149,162） 拦截 Kienna。",
+          "Thor Greg（in_rogue 268,125） 汇报训练结果。",
+          "Haijara Greg（in_rogue 355,179） 返回家族。",
+          "Killer（in_rogue 357,174） 拦截袭击者。",
+          "Haijara Greg（in_rogue 355,179） 完成教学。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Room_of_Consciousness",
@@ -267640,7 +268531,17 @@
     "id": "iro.link.Sage_Skill_Quest",
     "title": "Sage Skill Quest",
     "aliases": [
-      "贤者"
+      "贤者",
+      "制作属性转换器",
+      "SA_CREATECON",
+      "火属性转换",
+      "SA_ELEMENTFIRE",
+      "地属性转换",
+      "SA_ELEMENTGROUND",
+      "风属性转换",
+      "SA_ELEMENTWIND",
+      "水属性转换",
+      "SA_ELEMENTWATER"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -267802,7 +268703,59 @@
           "991": "Crystal Blues"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "制作属性转换器",
+        "skill": "SA_CREATECON",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/sage_skills.txt",
+        "requires": "贤者。先找 Mischna 学制作，再选择一种属性转换。",
+        "steps": [
+          "Mischna（yuno_in03 176,24） 听取要求，再交材料。 所需材料为蝎子尾巴 #904 × 10、硬角 #947 × 7、彩色昆虫外壳 #1013 × 12、蜗牛壳 #946 × 10、大卷轴 #7433 × 4。"
+        ]
+      },
+      {
+        "title": "火属性转换",
+        "skill": "SA_ELEMENTFIRE",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/sage_skills.txt",
+        "requires": "贤者，前置技能 SA_CREATECON、280。四种属性只能选一种。先学习对应属性附加技能。",
+        "steps": [
+          "Mischna（yuno_in03 176,24） 选择火属性，核对选择后交材料。 所需材料为火灵矿石 #990 × 20、斐扬水溶液试管 #1089 × 1、梦罗克水溶液试管 #1088 × 1。"
+        ]
+      },
+      {
+        "title": "地属性转换",
+        "skill": "SA_ELEMENTGROUND",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/sage_skills.txt",
+        "requires": "贤者，前置技能 SA_CREATECON、283。四种属性只能选一种。先学习对应属性附加技能。",
+        "steps": [
+          "Mischna（yuno_in03 176,24） 选择地属性，核对选择后交材料。 所需材料为地灵矿石 #993 × 20、斐扬水溶液试管 #1089 × 1、梦罗克水溶液试管 #1088 × 1。"
+        ]
+      },
+      {
+        "title": "风属性转换",
+        "skill": "SA_ELEMENTWIND",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/sage_skills.txt",
+        "requires": "贤者，前置技能 SA_CREATECON、282。四种属性只能选一种。先学习对应属性附加技能。",
+        "steps": [
+          "Mischna（yuno_in03 176,24） 选择风属性，核对选择后交材料。 所需材料为风灵矿石 #992 × 20、斐扬水溶液试管 #1089 × 1、梦罗克水溶液试管 #1088 × 1。"
+        ]
+      },
+      {
+        "title": "水属性转换",
+        "skill": "SA_ELEMENTWATER",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/sage_skills.txt",
+        "requires": "贤者，前置技能 SA_CREATECON、281。四种属性只能选一种。先学习对应属性附加技能。",
+        "steps": [
+          "Mischna（yuno_in03 176,24） 选择水属性，核对选择后交材料。 所需材料为水灵矿石 #991 × 20、斐扬水溶液试管 #1089 × 1、梦罗克水溶液试管 #1088 × 1。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Sanctuary_Purification",
@@ -282804,7 +283757,10 @@
   {
     "id": "iro.link.Shinkiro",
     "title": "Shinkiro",
-    "aliases": [],
+    "aliases": [
+      "蜃气楼",
+      "蜃气楼转职"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -283111,7 +284067,23 @@
           "657": "Berserk"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "蜃气楼转职",
+        "alias": "蜃气楼",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "影狼，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "找 徐妍（amatsu 82,118） 接受委托。在 ama_dun01、ama_dun02、ama_dun03 每层各击杀 100 只，然后返回徐妍处确认。",
+          "在地下二层查齐五处痕迹。分别是 燕口的痕迹（ama_dun02 60,54）、燕口的痕迹（ama_dun02 174,58）、燕口的痕迹（ama_dun02 155,163）、燕口的痕迹（ama_dun02 68,179） 和 燕口的痕迹（ama_dun02 124,123）。重复调查同一处不计数。",
+          "仅自己一人组队，在 燕口（ama_dun02 124,121） 建立个人考场。前往 4 号点击败古代忍者的灵魂，再点 4 号接受传承。",
+          "找 徐妍（amatsu 82,118） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "iro.link.Shiny_Blade",
@@ -283266,7 +284238,10 @@
   {
     "id": "iro.link.Shiranui",
     "title": "Shiranui",
-    "aliases": [],
+    "aliases": [
+      "不知火",
+      "不知火转职"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -283573,7 +284548,23 @@
           "657": "Berserk"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "不知火转职",
+        "alias": "不知火",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "胧，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "找 徐妍（amatsu 82,118） 接受委托。在 ama_dun01、ama_dun02、ama_dun03 每层各击杀 100 只，然后返回徐妍处确认。",
+          "在地下二层查齐五处痕迹。分别是 燕口的痕迹（ama_dun02 60,54）、燕口的痕迹（ama_dun02 174,58）、燕口的痕迹（ama_dun02 155,163）、燕口的痕迹（ama_dun02 68,179） 和 燕口的痕迹（ama_dun02 124,123）。重复调查同一处不计数。",
+          "仅自己一人组队，在 燕口（ama_dun02 124,121） 建立个人考场。前往 4 号点击败古代忍者的灵魂，再点 4 号接受传承。",
+          "找 徐妍（amatsu 82,118） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "iro.link.Shout_Mountain_Quest",
@@ -287066,7 +288057,10 @@
   {
     "id": "iro.link.Sky_Emperor",
     "title": "Sky Emperor",
-    "aliases": [],
+    "aliases": [
+      "天帝",
+      "天帝转职"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -289395,7 +290389,24 @@
           "20596": "White Mineral"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "天帝转职",
+        "alias": "天帝",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "拳皇，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "从 天帝告示牌（payon 213,202） 接任务，在 银河（mjolnir_03 280,252） 找银河，再向 采药人（veins 220,162） 交 #7565 × 3、#1032 × 20、#1033 × 3。",
+          "和 求助的矿工（einbech 138,249） 交谈后击杀 10 只白色矿石魔 #20596，回矿工处报告，去找 沙漠旅人（morocc 236,72）。",
+          "黑衣人随机出现在 标示的场所（moc_fild12 232,228）、标示的场所（moc_fild12 234,59）、标示的场所（moc_fild18 125,222）、标示的场所（moc_fild18 314,192）、标示的场所（moc_fild17 219,258） 中的一处。看到风沙提示就换下一处，拿到信后回 沙漠旅人（morocc 236,72），再找 疲倦的旅人（payon 215,202）。",
+          "回 银河（mjolnir_03 280,252） 开考。到 1 号点报到，在中央击败辉恩并回报。",
+          "找 银河（mjolnir_03 280,252） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "iro.link.Sky_Fortress",
@@ -295074,7 +296085,10 @@
   {
     "id": "iro.link.Soul_Ascetic",
     "title": "Soul Ascetic",
-    "aliases": [],
+    "aliases": [
+      "灵魂贤者",
+      "灵魂贤者转职"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -296969,7 +297983,23 @@
           "490545": "Overdrive Rampage [1]"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "灵魂贤者转职",
+        "alias": "灵魂贤者",
+        "source": "本服流程 · CasualRO 0204",
+        "file": "npc/re/jobs/fourth_job_quests.txt",
+        "requires": "猎灵士，Base 200、Job 70。建议自己建单人队伍，先结束其他个人副本。战斗后点击考点回报。忘记进度可查普隆德拉四转指引（prontera 153,189）。",
+        "steps": [
+          "从 店员（payon 197,119） 接任务，和 莱恩（payon 199,119） 谈话，进屋调查 山水画（payon_in01 183,22）。回莱恩身边听完线索，再次交谈开考。",
+          "每轮可直接切磋，也可以先修炼削弱对手。第一轮按考点 7、4、1 打扫生火，回中央击败松。",
+          "第二轮按 1、4、7 捉影，再战狐狸。第三轮按 10、4、7 辨认树木，再战山君。第四轮按 7、10、1 凝神，挑战绪老师。每轮击败对手后点击考点回报。",
+          "找 莱恩（payon 199,119） 确认转职。先用完技能点，解除骑乘、机甲、手推车，收回猎鹰或狼。首次领取项链 #490087 需留背包空间。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "iro.link.Soul_Linker",
@@ -299378,7 +300408,10 @@
   {
     "id": "iro.link.Spirit_Handler",
     "title": "Spirit Handler",
-    "aliases": [],
+    "aliases": [
+      "魂灵师",
+      "魂灵师转职"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -300065,7 +301098,28 @@
           "657": "Berserk"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "魂灵师转职",
+        "alias": "魂灵师",
+        "source": "本服流程 · CasualRO 0101",
+        "file": "npc/re/jobs/doram/spirit_handler.txt",
+        "instance": "npc/re/instances/DeepForest.txt",
+        "requires": "杜兰族召唤师，Base 200、Job 60 起。准备草莓 #578 一颗。进入深邃森林时由本人担任队长，建议单人组队。",
+        "steps": [
+          "在斐扬 payon 165,116 读委托公告栏，接下委托。去 payon 252,297 问木工厂职员，选择张木柴的委托。",
+          "进入 pay_fild08，找 157,129 的木匠张木柴接洽。调查 155,128 的坏掉的工具，开始追踪。",
+          "依次检查 pay_fild08 的四处杂乱的痕迹（153,116）、（137,88）、（165,68）、（214,89），再去 pay_fild09 31,87 查第五处。听到声音后返回木匠身边。",
+          "再与 pay_fild08 157,129 的张木柴谈话，回到 155,128 调查工具，选择给他一颗草莓，消耗 #578 × 1。",
+          "走近 payon 233,159 的食物堆触发剧情，等待对话结束。去 pay_fild09 108,346 找可疑的晃动，交谈后由队长选择“打开门。”，再点一次选“进入。”。",
+          "在深邃森林 1@exsh 92,38 找铁虎并击败出现的敌人。向北到 86,83 找守卫，请求放行，击败四名深林守护者。",
+          "继续向北到 90,148 与玄鹿交谈，击败三只敌人。等剧情结束并传回野外，确认收到读信任务 11769。",
+          "用完所有技能点，留出领取项链 #490087 的空间。回 pay_fild09 108,346 阅读信件，选择“把信给他看。”，完成转职。"
+        ]
+      }
+    ],
+    "routeCategory": "四转"
   },
   {
     "id": "iro.link.Spiritual_Bestowment",
@@ -314169,13 +315223,21 @@
       ],
       "coordinates": [],
       "entities": {}
-    }
+    },
+    "relatedRoute": "kr.job.1",
+    "relatedTitle": "剑士转职"
   },
   {
     "id": "iro.link.Swordman_Skill_Quest",
     "title": "Swordman Skill Quest",
     "aliases": [
-      "剑士"
+      "剑士",
+      "移动时恢复 HP",
+      "SM_MOVINGRECOVERY",
+      "攻击弱点",
+      "SM_FATALBLOW",
+      "狂暴状态",
+      "SM_AUTOBERSERK"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -314545,7 +315607,39 @@
           "924": "Butterfly Powder"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "移动时恢复 HP",
+        "skill": "SM_MOVINGRECOVERY",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/swordman_skills.txt",
+        "requires": "剑士，Job 35 起，骑士、十字军免职业等级要求。点击骑士交付材料，路过触发的说明不会授予技能。",
+        "steps": [
+          "Knight De Thomas（izlude_in 118,175） 与 NPC 交谈。 所需材料为空瓶 #713 × 200、蛾蝶翅膀 #1058 × 1。"
+        ]
+      },
+      {
+        "title": "攻击弱点",
+        "skill": "SM_FATALBLOW",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/swordman_skills.txt",
+        "requires": "剑士，Job 25 起，骑士、十字军免职业等级要求。带齐材料，选择第一项确认学习。",
+        "steps": [
+          "Leon Von Frich（prt_in 75,88） 与 NPC 交谈。 所需材料为火灵箭矢 #1752 × 10、银箭矢 #1751 × 10、香蕉汁 #532 × 1、触须 #962 × 30、蜂胶 #526 × 5。"
+        ]
+      },
+      {
+        "title": "狂暴状态",
+        "skill": "SM_AUTOBERSERK",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/swordman_skills.txt",
+        "requires": "剑士，Job 10 起，骑士、十字军免职业等级要求。向 Juan 申请学习。",
+        "steps": [
+          "Juan（prt_in 94,57） 与 NPC 交谈。 所需材料为蝴蝶翅膀粉末 #924 × 35、亡者牙齿 #958 × 10、亡者指甲 #957 × 10、蜂蜜 #518 × 10。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Swordman_Training_Quest",
@@ -317415,7 +318509,9 @@
           "1001": "Star Dust"
         }
       }
-    }
+    },
+    "relatedRoute": "kr.job.4047",
+    "relatedTitle": "拳圣转职"
   },
   {
     "id": "iro.link.Taekwon_Kid",
@@ -330875,13 +331971,23 @@
         ]
       ],
       "entities": {}
-    }
+    },
+    "relatedRoute": "kr.job.6",
+    "relatedTitle": "盗贼转职"
   },
   {
     "id": "iro.link.Thief_Skill_Quest",
     "title": "Thief Skill Quest",
     "aliases": [
-      "盗贼"
+      "盗贼",
+      "后退回避",
+      "TF_BACKSLIDING",
+      "捡石头",
+      "TF_PICKSTONE",
+      "投掷石头",
+      "TF_THROWSTONE",
+      "撒沙",
+      "TF_SPRINKLESAND"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -331198,7 +332304,51 @@
           "911": "Scell"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "后退回避",
+        "skill": "TF_BACKSLIDING",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/thief_skills.txt",
+        "requires": "盗贼，Job 35 起，刺客、流氓免职业等级要求。选第二项。",
+        "steps": [
+          "Alcouskou（moc_prydb1 154,128） 与 NPC 交谈。 所需材料为蝗虫后腿 #940 × 20。"
+        ]
+      },
+      {
+        "title": "捡石头",
+        "skill": "TF_PICKSTONE",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/thief_skills.txt",
+        "requires": "盗贼，Job 20 起，刺客、流氓免职业等级要求。选第三项。",
+        "steps": [
+          "Alcouskou（moc_prydb1 154,128） 与 NPC 交谈。 所需材料为刹勒空结晶 #912 × 1、熊掌 #948 × 1、青蛙蛋 #908 × 5。"
+        ]
+      },
+      {
+        "title": "投掷石头",
+        "skill": "TF_THROWSTONE",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/thief_skills.txt",
+        "requires": "盗贼，Job 15 起，刺客、流氓免职业等级要求。选第四项。",
+        "steps": [
+          "Alcouskou（moc_prydb1 154,128） 与 NPC 交谈。 所需材料为加勒结晶 #910 × 2、雪勒结晶 #911 × 2。"
+        ]
+      },
+      {
+        "title": "撒沙",
+        "skill": "TF_SPRINKLESAND",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/thief_skills.txt",
+        "requires": "盗贼，Job 25 起，刺客、流氓免职业等级要求。选第一项。按角色进度依次交沙、制袋、交袋，不要重复备料。",
+        "steps": [
+          "Alcouskou（moc_prydb1 154,128） 与 NPC 交谈。 所需材料为黄晶沙的一角 #7041 × 5。",
+          "Bag Seller（payon 91,77） 与 NPC 交谈。 所需材料为仙人掌刺 #952 × 1、蚯蚓皮 #1055 × 1、蜘蛛丝 #1025 × 1。 取得神奇皮革袋子 #7042。",
+          "Alcouskou（moc_prydb1 154,128） 与 NPC 交谈。 所需材料为神奇皮革袋子 #7042 × 1。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.Thief_Training_Quest",
@@ -359416,7 +360566,9 @@
     "id": "iro.link.Wizard_Skill_Quest",
     "title": "Wizard Skill Quest",
     "aliases": [
-      "巫师"
+      "巫师",
+      "火狩冲击",
+      "WZ_SIGHTBLASTER"
     ],
     "category": "任务技能",
     "source": "iRO Wiki",
@@ -359511,7 +360663,21 @@
           "992": "Wind of Verdure"
         }
       }
-    }
+    },
+    "walkthroughs": [
+      {
+        "title": "火狩冲击",
+        "skill": "WZ_SIGHTBLASTER",
+        "source": "rAthena 复兴版 · 任务技能",
+        "file": "npc/quests/skills/wizard_skills.txt",
+        "requires": "巫师。先听完击退技巧的说明。",
+        "steps": [
+          "Meow（gef_tower 115,36） 询问猫，选择愿意学习。",
+          "Simon Mayace（prt_in 82,98） 选第二项询问击退。",
+          "Meow（gef_tower 115,36） 报告后再交四种矿石。 所需材料为水灵矿石 #991 × 10、地灵矿石 #993 × 10、火灵矿石 #990 × 10、风灵矿石 #992 × 10。"
+        ]
+      }
+    ]
   },
   {
     "id": "iro.link.WoE_2_Guild_Dungeon_Event",
