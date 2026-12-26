@@ -8,7 +8,7 @@ const locale = (() => {
     '随缘仙境百科':'RO Encyclopedia','随缘仙境 · 冒险者百科':'Casual RO · Encyclopedia','冒险者百科':'Adventurer’s Encyclopedia',
     '冒险者资料馆　/　离线版':'Field Guide / Offline','资料查询':'Database','冒险手册':'Adventures','本服':'Our server','常用查询':'Popular',
     '攻略书 ↗':'Guides ↗','获取途径 ↗':'Item sources ↗','百科首页':'Home','新手指南':'Getting started','职业与转职':'Jobs & promotion',
-    '技能百科':'Skills','道具数据库':'Items','魔物数据库':'Monsters','世界地图':'Maps','NPC 百科':'NPCs','商店':'Shops','任务攻略':'Quests',
+    '技能百科':'Skills','道具数据库':'Items','魔物数据库':'Monsters','商店编号':'Shops','世界地图':'Maps','NPC 百科':'NPCs','商店':'Shops','任务攻略':'Quests',
     '副本攻略':'Instances','制作与合成':'Crafting','活动攻略':'Events','EP 章节':'Episodes','随缘仙境特色':'CasualRO',
     '全部来源':'All sources','全部资料':'All entries','搜索结果':'Search results','清除筛选':'Reset','‹ 上一页':'‹ Previous','下一页 ›':'Next ›',
     '搜索道具、职业、地图、NPC 或编号':'Search items, jobs, maps, NPCs or IDs','全局搜索':'Search','资料来源':'Source','百科分类':'Categories',

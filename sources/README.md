@@ -1,6 +1,8 @@
 # 外部资料收录记录
 
-2026-12-26 更新。资料仅供本地查阅，按来源分别记录正文、原页图和人工整理的流程。
+2026-12-27 更新。资料仅供本地查阅，按来源分别记录正文、原页图和人工整理的流程。
+
+地图按代码关联 rAthena 刷怪、NPC、传送目标和 iRO 刷怪、商店记录。中文显示名见 `sources/zh-CN/maps.json`，检索别名见 `sources/map-aliases.json`。本地运行 `python wiki.py import_maps` 读取当前索引中的地图代码和客户端补丁的 `System/_/mis/base/mapInfo.lua`、`data/mapnametable.txt`、`navi_map_krpri.lub`，补充经核对的常用地名及 0101 任务地图名，再运行 `python wiki.py build`。中文名仅供显示与检索，不能据此认定地图在开发服开放。
 
 - ro-docs 转职转生资料共 96 份 PDF、713 页。保留文件名、哈希、页码和可提取的来源网址。截图中的关键操作另作图注，空白或广告页不进入 Bot 的流程。原始文件仍在 ro-docs。
 - 本服准入流程见 `content/casualro/entrance-walkthroughs.json`。同一页面分别列出 0101 脚本与 iRO 社区的步骤。MCP 查询时可在标题前加「本服」或「国际服」，也可按本服脚本路径与坐标定位。

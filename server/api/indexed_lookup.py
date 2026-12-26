@@ -1,6 +1,7 @@
 """Read only matching records. No catalogue deserialization or running daemon."""
 import json
 from wiki_index import connect,closing,find
+from map_names import resolve
 class Group:
     def __init__(self,c,kind):
         self.c,self.kind=c,kind
@@ -14,7 +15,10 @@ def ra(c,term):
     kind,sep,key=term.partition(':')
     if not sep:kind,key='item',term
     if kind=='map':
-        return dict(source='rAthena Renewal',map=key,spawns=[json.loads(s) for s, in c.execute("SELECT detail FROM spawns WHERE src='ra' AND map=?",(key,))])
+        key=resolve(c,key)
+        label=c.execute('SELECT zh FROM map_label WHERE code=?',(key,)).fetchone()
+        count=c.execute("SELECT count(*) FROM npc WHERE map=? AND x>0 AND y>0 AND name NOT LIKE '#%'",(key,)).fetchone()[0]
+        return dict(source='rAthena Renewal',map=key,map_zh=label[0] if label else '',npc_and_portal_count=count,spawns=[json.loads(s) for s, in c.execute("SELECT detail FROM spawns WHERE src='ra' AND map=?",(key,))])
     if kind not in ('item','monster','skill','recipe'):raise ValueError(kind)
     row=c.execute("SELECT body FROM records WHERE src='ra' AND kind=? AND id=?",(kind,key)).fetchone()
     if not row:
@@ -83,6 +87,8 @@ def lookup(term):
         if not key:raise ValueError('empty query')
         data={k:Group(c,k) for k in ['items','monsters','shops','guides']}
         if kind=='maps':
+            key=resolve(c,key,'iro')
+            term='map:'+key
             data['monsters']={m:data['monsters'][m] for m, in c.execute("SELECT DISTINCT mob FROM spawns WHERE src='iro' AND map=?",(key,))}
             data['shops']={k:json.loads(v) for k,v in c.execute("SELECT id,body FROM records WHERE src='iro' AND kind='shops'")}
         else:

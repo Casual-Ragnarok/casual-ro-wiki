@@ -92,6 +92,8 @@ def populate(c,guides=None):
     index_rules(c)
     from npc_tools import index_npcs
     index_npcs(c)
+    from map_names import index_maps
+    index_maps(c)
     from skill_routes import index_routes
     index_routes(c)
     from second_routes import index_second

@@ -45,6 +45,7 @@ def build():
             {'来源':r['source'],'入口':r.get('entry'),'步骤':r['steps'],'脚本':r['script']},english=slug.replace('_',' '))
     names = {**read('sources/item-zh.json'),**{k:[v] for k,v in NAMES['items'].items()}}
     world = defaultdict(list)
+    shop_maps = defaultdict(list)
     links = defaultdict(lambda: defaultdict(list))
     with closing(connect()) as c:
         export_items(c)
@@ -61,6 +62,9 @@ def build():
             d = json.loads(body)
             if src == 'iro':
                 aliases = d.get('aliases') or []
+                if k=='shops':
+                    for loc in d.get('locations',[]):
+                        shop_maps[loc[0]].append(id_)
                 add({'items':'items','monsters':'mobs','shops':'shops'}[k], 'iRO',
                     (aliases or [title])[0], id_, ' · '.join(dict.fromkeys([title,*aliases])),
                     {'地图':[v[0] for v in d.get('maps',[])], '等级':d.get('level')},
@@ -86,10 +90,17 @@ def build():
             zh=NAMES['npcs'].get(f'{m},{x},{y},{name}',name)
             typ = '传送点' if kind in ('warp','warp2') else '复制节点' if kind.startswith('duplicate(') else '脚本节点'
             add('npcs','rAthena',zh,'',f'{m}  {x}  {y} · {typ}',{'地图':m,'坐标':[x,y],'类型':typ,'脚本':f'{file}  L{line}'},english=name)
-        for (src,m), ids in world.items():
-            add('maps', 'iRO' if src=='iro' else 'rAthena',m,'',f'{len(set(ids))} 种魔物',
-                {'魔物编号':list(dict.fromkeys(ids))},
-                'lookup.html?map='+quote(m) if src=='iro' else '')
+        counts=dict(c.execute("""SELECT map,count(*) FROM npc WHERE map!='' AND x>0 AND y>0
+            AND name NOT LIKE '#%' GROUP BY map"""))
+        for src,m,aliases in c.execute("""SELECT w.src,w.code,l.aliases FROM world_map w
+                JOIN map_label l ON w.code=l.code ORDER BY w.src DESC,w.code"""):
+            ids=list(dict.fromkeys(world[src,m]))
+            shops=list(dict.fromkeys(shop_maps[m])) if src=='iro' else []
+            details={'mapAliases':json.loads(aliases),'魔物编号':ids}
+            if shops:details['商店编号']=shops
+            if src=='ra' and counts.get(m):details['NPC 与传送点']=counts[m]
+            add('maps','iRO' if src=='iro' else 'rAthena',m,m,'',details,
+                'lookup.html?map='+quote(m) if src=='iro' and ids else '')
     for q in source('quest_db'):
         add('quests','rAthena',q.get('Title') or str(q['Id']),q['Id'],'任务记录',
             {'时限':q.get('TimeLimit'),'目标':q.get('Targets')})

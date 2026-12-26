@@ -11,6 +11,9 @@ async def run():
             tools=(await client.list_tools()).tools
             assert len(tools)==13 and all(t.annotations.readOnlyHint for t in tools)
             for name,args,expected in [
+                ('item_lookup',dict(query='ra:map:普隆德拉'),'prontera'),
+                ('find_npc',dict(name='卡普拉',map_name='普隆德拉'),'prontera'),
+                ('transfers',dict(map_name='普隆德拉'),'prontera'),
                 ('reward_details',dict(kind='group_db',item_id=603,role='box'),'BLUEBOX'),
                 ('reward_details',dict(kind='packages',item_id=101471),'Fire_Bottle'),
                 ('reward_details',dict(kind='reform',item_id=500024,role='result'),'Thanos_Sword'),

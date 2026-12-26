@@ -3,6 +3,7 @@ from pathlib import Path
 from contextlib import closing
 import json,sqlite3
 from wiki_index import connect,RA,read
+from map_names import map_code
 def index_npcs(c):
     c.executescript("""
     CREATE TABLE npc(id INTEGER PRIMARY KEY,name TEXT,kind TEXT,map TEXT,x INTEGER,y INTEGER,file TEXT,line INTEGER,name_zh TEXT);
@@ -41,7 +42,8 @@ def select(sql,args,limit,offset):
                 row['server_source_override']={'x':218,'y':138,'source':'CasualRO 0101 脚本，运行位置待确认'}
         return dict(source='rAthena Renewal · static',rows=data[:size],next_offset=offset+size if len(data)>size else None)
 def find_npc(name:str='',map_name:str='',limit:int=12,offset:int=0):
-    """按中文译名、原名片段或地图查询原版 NPC。空地图表示隐藏控制器或函数，不能直接前往。"""
+    """按中文译名、原名片段或地图中文名、代码查询原版 NPC。空地图表示隐藏控制器或函数，不能直接前往。"""
+    map_name=map_code(map_name)
     if not name and not map_name:raise ValueError('请提供地图或名称')
     return select("""SELECT * FROM npc WHERE (?='' OR map=?) AND (instr(lower(name),lower(?))>0 OR instr(name_zh,?)>0)
         ORDER BY map='',id""",(map_name,map_name,name,name),limit,offset)
@@ -52,6 +54,7 @@ JOIN="""SELECT n.id,n.name,n.map,n.x,n.y,n.kind,a.op,a.target,a.value,a.extra,a.
         FROM actions a JOIN npc n ON n.id=a.npc """
 def item_sources(item_id:int,map_name:str='',limit:int=15,offset:int=0):
     """道具出售和脚本给予线索。stock 的 -1 表示使用数据库价格，其他币种看 kind。dialogue_sale 是核实过的对话商品，value 为 Zeny 单价，dialogue 提供 0101 菜单和每次上限。getitem 仅代表可能获得。"""
+    map_name=map_code(map_name)
     out=select(JOIN+"""WHERE a.op IN ('stock','dialogue_sale','getitem','getitem2') AND a.target=? AND (?='' OR n.map=?)
         ORDER BY n.map='',a.op NOT IN ('stock','dialogue_sale'),n.id,a.line""",(str(item_id),map_name,map_name),limit,offset)
     out['shop_callers']=select("""SELECT DISTINCT n.id,n.name,n.map,n.x,n.y,c.target AS shop,c.file,c.line
@@ -76,6 +79,7 @@ def quest_steps(quest_id:int,limit:int=15,offset:int=0):
     return result
 def transfers(map_name:str,destination:str='',limit:int=20,offset:int=0):
     """查地图传送点和脚本传送线索。portal 是传送点，warp 受脚本条件限制，value 为目的坐标。"""
+    map_name,destination=map_code(map_name),map_code(destination)
     return select(JOIN+"""WHERE n.map=? AND a.op IN ('portal','warp') AND (?='' OR a.target=?)
         ORDER BY a.op,n.id,a.line""",(map_name,destination,destination),limit,offset)
 def recipe(item_id:int,offset:int=0):
@@ -183,7 +187,7 @@ def guide_search(keywords:str,limit:int=5,step:int=1):
         results.append(out)
     return results
 def item_lookup(query:str,offset:int=0,view:str="sources",refine:int=-1):
-    """按编号或别名查询资料，如 ra:item:929、ra:monster:1032、ra:skill:228、item:523。ra 为上游基础表，掉率万分比。无前缀走国际服社区索引。ra:item:编号 可选 view=gear 查装备、卡片或附魔，refine 指定精炼值（卡片填宿主精炼），省略时 per 为每 N 级，refine 为生效条件。view=sets 查询完整套装编号和额外效果。unresolved 表示未知，禁止当作无加成。blocked 仅为原版道具限制，实际以本服为准。"""
+    """按编号或别名查询资料，如 ra:map:普隆德拉、ra:item:929、ra:monster:1032、ra:skill:228、item:523。ra 为上游基础表，掉率万分比。无前缀走国际服社区索引。ra:item:编号 可选 view=gear 查装备、卡片或附魔，refine 指定精炼值（卡片填宿主精炼），省略时 per 为每 N 级，refine 为生效条件。view=sets 查询完整套装编号和额外效果。unresolved 表示未知，禁止当作无加成。blocked 仅为原版道具限制，实际以本服为准。"""
     if view!='sources':
         from equipment import lookup_equipment
         return lookup_equipment(query,view,refine,offset)

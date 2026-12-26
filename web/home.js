@@ -30,7 +30,7 @@ function indexRows(rows){
   for(const r of rows){
     if(terms.has(r))continue
     const [k,s,title,id,hint,d,,english]=r
-    terms.set(r,[title,english,id,hint,d.地图,d.入口,d.坐标,d.材料,d.步骤,d.魔物编号,d.栖息地图,d.起点&&JSON.stringify(d.起点)].join(' ').toLowerCase())
+    terms.set(r,[title,english,id,hint,d.mapAliases,d.地图,d.入口,d.坐标,d.材料,d.步骤,d.魔物编号,d.栖息地图,d.起点&&JSON.stringify(d.起点)].join(' ').toLowerCase())
     if(id||k==='maps')byKey.set([s,k,id||title].join('/'),r)
   }
 }
@@ -79,7 +79,7 @@ for(const name of ['帝国圣卫军','圣水','毒药瓶','毕莱特','飞空艇
   add($('quick'),'button',name,'chip').onclick=()=>reset(t(name))
 }
 function related(dl,source,key,val){
-  const group=({'掉落魔物':'mobs','掉落道具':'items','栖息地图':'maps','魔物编号':'mobs'})[key]
+  const group=({'掉落魔物':'mobs','掉落道具':'items','栖息地图':'maps','魔物编号':'mobs','商店编号':'shops'})[key]
   if(!group)return false
   const dd=add(dl,'dd','')
   for(const pair of val){
@@ -92,12 +92,12 @@ function related(dl,source,key,val){
   }
   return true
 }
-// Retain source-specific records for lookup and filtering. Merge item and monster IDs within each category.
+// Retain source-specific records for lookup and filtering. Merge item IDs, monster IDs and map codes within each category.
 function itemList(rows,sort){
   const seen=new Set(),items=[],positions=[],result=[]
   for(const row of rows){
     const id=row[3]
-    if(!['items','mobs'].includes(row[0])||!id){result.push(row);continue}
+    if(!['items','mobs','maps'].includes(row[0])||!id){result.push(row);continue}
     const identity=row[0]+"/"+id
     if(seen.has(identity))continue
     seen.add(identity)
@@ -113,6 +113,11 @@ function itemList(rows,sort){
   return result
 }
 function subtitle(row){
+  if(row[0]==='maps'){
+    const data=row[5],mobs=data.魔物编号.length,npcs=data['NPC 与传送点'],shops=data.商店编号?.length
+    return [!en&&row[3],mobs&&(en?mobs+' monster species':mobs+' 种魔物'),
+      npcs&&(en?npcs+' NPCs and portals':npcs+' 个 NPC 与传送点'),shops&&(en?shops+' shops':shops+' 家商店')].filter(Boolean).join(' · ')
+  }
   const parts=row[4].split(' · ').filter(x=>x&&x!==titles(row))
   return [...new Set(parts)].map(t).join(' · ')
 }
@@ -133,14 +138,15 @@ function show(row,button){
  if(group!=='maps')illustrate(head,row,false)
  add(head,'span',source+'　/　'+t(groups[group][0]),'tag')
  add(head,'h2',titles(row))
- add(head,'p',[id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '),'muted')
+ add(head,'p',[group!=='maps'&&id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '),'muted')
  if(group==='maps')illustrate(detail,row,false)
  if(group==='items'&&source==='rAthena')globalThis.wikiItems?.show(detail,id,fields.类型,en)
  const sets=new Map(),links=[]
  for(const [key,val] of Object.entries(fields)){
+  if(key==='mapAliases'||key==='NPC 与传送点')continue
   if(key==='ingredients'&&!en||key==='材料'&&en&&fields.ingredients)continue
   if(val==null||val===''||Array.isArray(val)&&!val.length)continue
-  if(['掉落魔物','掉落道具','栖息地图','魔物编号'].includes(key)){links.push([key,val]);continue}
+  if(['掉落魔物','掉落道具','栖息地图','魔物编号','商店编号'].includes(key)){links.push([key,val]);continue}
   const section=['基础经验','职业经验'].includes(key)?(en?'Experience':'经验奖励'):
     ['攻击','防御','生命值'].includes(key)?(en?'Combat stats':'战斗属性'):
     ['买价','卖价'].includes(key)?(en?'NPC prices · Zeny':'NPC 价格 · Zeny'):
@@ -155,6 +161,12 @@ function show(row,button){
   for(const [key,val] of entries){
    const cell=add(dl,'div','')
    add(cell,'dt',key==='ingredients'?'Ingredients':key==='重量'&&en?'Weight':key)
+   if(key==='地图'&&typeof val==='string'&&byKey.has(source+'/maps/'+val)){
+     const location=byKey.get(source+'/maps/'+val)
+     const link=add(add(cell,'dd',''),'a',en?val:titles(location)+' · '+val)
+     link.href='?'+new URLSearchParams({group:'maps',source,q:val})
+     continue
+   }
    const display=key==='类型'&&!en?({Healing:'恢复道具',Usable:'消耗品',Etc:'材料及其他',Armor:'防具',Weapon:'武器',Ammo:'弹药',Card:'卡片',PetEgg:'宠物蛋',PetArmor:'宠物装备',Delayconsume:'延迟消耗品',DelayConsume:'延迟消耗品',ShadowGear:'影子装备',Shadowgear:'影子装备',Petegg:'宠物蛋',Petarmor:'宠物装备',Cash:'商城道具'}[val]||val):val
    add(cell,'dd',Array.isArray(val)?val.map(fmt).join(['步骤','材料','ingredients'].includes(key)?'\n':key==='坐标'?', ':' · '):fmt(display))
   }
@@ -170,6 +182,17 @@ function show(row,button){
   }
  }
  const resources=add(detail,'div','','resources')
+  if(group==='maps'&&fields['NPC 与传送点']){
+    const link=add(resources,'a',en?'NPCs and portals →':'查看本图 NPC 和传送点 →','primary')
+    link.href='?'+new URLSearchParams({group:'npcs',source,q:id,map:id})
+  }
+  if(group==='maps'){
+    const other=source==='rAthena'?'iRO':'rAthena'
+    if(byKey.has(other+'/maps/'+id)){
+      const link=add(resources,'a',(en?'Compare ':'对照 ')+other+' →')
+      link.href='?'+new URLSearchParams({group:'maps',source:other,q:id})
+    }
+  }
   if(url)add(resources,'a',url.startsWith('guides')?'阅读攻略 →':'查看关联资料 →','primary').href=url
   if(source==='rAthena')add(detail,'p','上游静态资料，实际开放情况以服务器为准。','muted')
   if(group==='items'||group==='mobs'){
@@ -184,10 +207,10 @@ function page(){
   list.replaceChildren();detail.replaceChildren()
   for(const row of matches.slice(offset,offset+size)){
     const [key,s,title,id,hint]=row,b=add(list,'button','','entry')
-    const both=['items','mobs'].includes(key)&&!src.value&&byKey.has('rAthena/'+row[0]+'/'+id)&&byKey.has('iRO/'+key+'/'+id)
+    const both=['items','mobs','maps'].includes(key)&&!src.value&&byKey.has('rAthena/'+row[0]+'/'+id)&&byKey.has('iRO/'+key+'/'+id)
     illustrate(b,row,true)
     add(b,'b',titles(row));add(b,'span',both?'rAthena · iRO':s,'tag')
-    add(b,'small',[t(groups[key][0]),id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '))
+    add(b,'small',[t(groups[key][0]),key!=='maps'&&id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '))
     b.onclick=()=>{show(row,b);if(matchMedia('(max-width:720px)').matches)detail.scrollIntoView({block:'start'})}
     if(list.children.length===1)show(row,b)
   }
@@ -211,6 +234,8 @@ async function render(){
   if(!home){
     if(keys.includes('items')||keys.includes('maps'))required.add('mobs')
     if(keys.includes('mobs'))required.add('items')
+    if(keys.includes('mobs')||keys.includes('npcs'))required.add('maps')
+    if(keys.includes('maps'))required.add('shops')
     $('count').textContent=t('正在加载…')
     try{await Promise.all([...required].map(fetchGroup))}
     catch{
@@ -222,8 +247,11 @@ async function render(){
   records=home?catalogue.featured:keys.flatMap(k=>chunks[k])
   const exact=[],other=[]
   records.forEach(r=>{
-    if(src.value&&src.value!==r[1]||term&&!words.every(w=>terms.get(r).includes(w)))return
-    const hit=term?(r[2].toLowerCase()===term||r[7]?.toLowerCase()===term||r[3]===term):(!src.value&&category==='all'&&['帝国圣卫军转职','毒药瓶','飞空艇坠落地','圣水'].includes(r[2]))
+    if(src.value&&src.value!==r[1])return
+    if(category==='npcs'&&term&&term===params.get('map')&&r[5].地图!==term)return
+    const onMap=r[0]==='npcs'?byKey.get(r[1]+'/maps/'+r[5].地图):null
+    if(term&&!words.every(w=>terms.get(r).includes(w)||(onMap&&terms.get(onMap).includes(w))))return
+    const hit=term?(r[2].toLowerCase()===term||r[7]?.toLowerCase()===term||r[3]===term||category==='npcs'&&onMap&&(onMap[2]===term||onMap[3]===term)):(!src.value&&category==='all'&&['帝国圣卫军转职','毒药瓶','飞空艇坠落地','圣水'].includes(r[2]))
     ;(hit?exact:other).push(r)
   })
   // Global search preserves exact hits across categories. The item list is always numeric.

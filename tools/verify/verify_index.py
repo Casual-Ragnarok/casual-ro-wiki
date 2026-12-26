@@ -12,6 +12,17 @@ with closing(connect()) as c:
     assert find(c,'wiki','guide','十字军')[0]['title']=='十字军转职'
     assert find(c,'wiki','guide','强酸瓶')[0]['title']=='盐酸瓶'
     assert not c.execute("select distinct mob from spawns where src='ra' except select id from records where src='ra' and kind='monster'").fetchall()
+    assert not c.execute("SELECT DISTINCT code FROM world_map EXCEPT SELECT code FROM map_label WHERE zh<>''").fetchall()
+from npc_tools import find_npc, transfers, item_sources
+assert lookup('ra:map:普隆德拉')==lookup('ra:map:Prontera.rsw')
+assert lookup('ra:map:普隆德拉')['npc_and_portal_count']>100
+assert lookup('map:普隆德拉')['shops']==lookup('map:prontera')['shops']
+assert find_npc('卡普拉','普隆德拉')==find_npc('卡普拉','prontera')
+assert item_sources(501,'普隆德拉')==item_sources(501,'prontera')
+assert transfers('普隆德拉','普隆德拉南门')==transfers('prontera','prt_fild08')
+try:lookup('ra:map:吉芬旷野')
+except ValueError as e:assert 'gef_fild' in str(e)
+else:raise AssertionError('Ambiguous map resolved silently')
 d=read('data/acquisition.json')
 for i,v in d['items'].items():
     if 'recipe' in v:
