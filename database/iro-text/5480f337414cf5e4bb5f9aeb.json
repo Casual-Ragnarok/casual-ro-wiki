@@ -1,0 +1,1317 @@
+{
+  "url": "https://irowiki.org/wiki/Sunken_Tower",
+  "revision": 86864,
+  "history": "https://irowiki.org/wiki/Sunken_Tower?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "Overview"
+    ],
+    [
+      "p",
+      "There's a meteor that has crashed directly into the Endless Tower, leaving it sunken into the sea. However, the monsters that were inside are still around and Leticia needs our help to clear them from the newly fallen Sunken Tower, as it could be dangerous if these creatures reach civilization."
+    ],
+    [
+      "h2",
+      "Quest"
+    ],
+    [
+      "div",
+      "This quest or instance can be repeated. This quest or instance has a 3 day cooldown period."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "tr",
+      "Sunken Tower"
+    ],
+    [
+      "tr",
+      "Requirements"
+    ],
+    [
+      "tr",
+      "Base Level: | 40-250"
+    ],
+    [
+      "tr",
+      "Party: | 1"
+    ],
+    [
+      "tr",
+      "Rewards"
+    ],
+    [
+      "tr",
+      "Quest Reward(s): | Access to the Sunken Tower"
+    ],
+    [
+      "tr",
+      "Event Notice"
+    ],
+    [
+      "p",
+      "In Alberta, the leader of a Party can talk to Leticia (alberta 214/74) alberta.png to gain access to the Sunken Tower Instance. Talking to her again will produce the instance and set the Tower Ranking based on the Party's Leader's Base Level. Talking to her once more allows entrance to the Sunken Tower."
+    ],
+    [
+      "p",
+      "Once inside, the 30 minute (observed to actually be around 29 minutes) time limit begins. The Party Leader must talk to Leiticia to either start the instance immediately or to increase the Tower Difficulty for better EXP rewards before starting."
+    ],
+    [
+      "p",
+      "After 30 minutes have passed, all players in the instance will be warped out and sent back to Leticia in Alberta."
+    ],
+    [
+      "h3",
+      "Tower Ranking"
+    ],
+    [
+      "p",
+      "Leticia will create an instance based on the Party Leader's Base Level, which will decide the instance's \"Rank\". This Rank System is automatically selected for the player and cannot be modified. Level Range per Base Level below:"
+    ],
+    [
+      "tr",
+      "Rank | Level Range"
+    ],
+    [
+      "tr",
+      "0 | 40 - 59"
+    ],
+    [
+      "tr",
+      "1 | 60 - 79"
+    ],
+    [
+      "tr",
+      "2 | 80 - 99"
+    ],
+    [
+      "tr",
+      "3 | 100 - 119"
+    ],
+    [
+      "tr",
+      "4 | 120 - 139"
+    ],
+    [
+      "tr",
+      "5 | 140 - 159"
+    ],
+    [
+      "tr",
+      "6 | 160 - 179"
+    ],
+    [
+      "tr",
+      "7 | 180 - 199"
+    ],
+    [
+      "tr",
+      "8 | 200 - 219"
+    ],
+    [
+      "tr",
+      "9 | 220 - 239"
+    ],
+    [
+      "tr",
+      "10 | 240 - 249"
+    ],
+    [
+      "p",
+      "Consequently, the Party Leader must ensure all Party Members are within the Rank's level range."
+    ],
+    [
+      "li",
+      "Any members outside this range will be denied entry to the instance by Leticia."
+    ],
+    [
+      "h3",
+      "Tower Difficulty"
+    ],
+    [
+      "p",
+      "Increasing the Tower's Difficulty before beginning the instance will not only make it more challenging but also offer up greater EXP rewards per monster and as a reward every 5 Tower Levels."
+    ],
+    [
+      "p",
+      "The default Difficulty Level is set to 1. To change the difficulty, Leticia requires 1000372.png 10 Meteorite Dust, then the party leader can select a difficulty from 1 through 5. You only required to adjust difficuly and pay Meteorite Dust once at the start. You will not be able to change the difficulty again until the instance duration is over."
+    ],
+    [
+      "p",
+      "Increasing the Tower Difficulty will also increase the following:"
+    ],
+    [
+      "li",
+      "Number of monsters per floor."
+    ],
+    [
+      "li",
+      "Monster's overall damage is increased."
+    ],
+    [
+      "li",
+      "Observed: monsters hit 2x harder on Difficulty 5 compared to Difficulty 1."
+    ],
+    [
+      "li",
+      "Monster's health is increased."
+    ],
+    [
+      "li",
+      "Observed: monsters HP on Difficulty 5 is 2x compared to Difficulty 1."
+    ],
+    [
+      "li",
+      "Monster's defense is increased."
+    ],
+    [
+      "li",
+      "Observed: Difficulty 1 has 10% damage reduction while Difficulty 5 has 50% damage reduction."
+    ],
+    [
+      "li",
+      "Experience granted from monsters is increased. See Rewards section for details."
+    ],
+    [
+      "li",
+      "Bonus Experience granted from every 5th Floor Rewards are increased. See Rewards section for details."
+    ],
+    [
+      "p",
+      "After the Party Leader selects the difficulty and initiates instance, monsters will spawn immediately. Players must clear all monsters on the floor before they can proceed to the next floor."
+    ],
+    [
+      "h3",
+      "Tower Progress"
+    ],
+    [
+      "p",
+      "The instance has an endless amount of floors, even beyond floor 100, and progress is only limited by the 30 minute timer."
+    ],
+    [
+      "p",
+      "When all monsters are defeated, the Dimensional Device at the end of the floor will allow the Party Leader to send all members to the next floor. However, every 5 floors, the Dimensional Device will grant bonus Experience and a chance to acquire 1000372.png 1 Meteorite Dust. See Rewards section for details."
+    ],
+    [
+      "li",
+      "All party members must talk to the Dimensional Device to be rewarded. Only the Party Leader can forcibly proceed the party to the next floor and doing so will ignore the unrewarded members requirement to click the Device at the cost of gaining no bonus Experience. This option is in place to avoid time loss for players utilizing multiple characters/clients at the same time."
+    ],
+    [
+      "p",
+      "Leticia will announce the final 10 minutes of the instance in 1 minute increments. When the time ends, all party members will be kicked back to Alberta."
+    ],
+    [
+      "li",
+      "There are no NPCs or Portals to exit this instance. You must use a Butterfly Wing-type item or die to respawn to town."
+    ],
+    [
+      "li",
+      "When a party member dies, Leticia won't allow you to keep advancing floors until you revive them."
+    ],
+    [
+      "li",
+      "You are unable to progress floors unless all the party members are online and in the same map."
+    ],
+    [
+      "h2",
+      "Monsters"
+    ],
+    [
+      "li",
+      "Monsters will not drop any items in this instance."
+    ],
+    [
+      "li",
+      "Monsters do not use any skills, only normal Neutral property attacks."
+    ],
+    [
+      "li",
+      "There are no Boss Monsters in this instance."
+    ],
+    [
+      "li",
+      "Monsters per floor are completely random in race / size / elemental property."
+    ],
+    [
+      "li",
+      "Monsters will also change their natural element upon spawn through a NPC skill."
+    ],
+    [
+      "li",
+      "For example, File:NPC CHANGEWATER.png NPC_CHANGEWATER will change the element to Water."
+    ],
+    [
+      "li",
+      "All monsters have File:NPC RELIEVE ON.png NPC_RELIEVE_ON which reduces damage they take by a percentage. This percentage increases based on the Tower Difficulty level."
+    ],
+    [
+      "li",
+      "A Monster's name will be based on the current floor, such as “Basement Floor 11 Variant ”."
+    ],
+    [
+      "li",
+      "Upon entering and initiating the Sunken Tower instance, Leticia will give a hint about which element the majority of monsters will become when they spawn. The element she mentions means that there will be more enemies with that element present throughout the entire dungeon."
+    ],
+    [
+      "tr",
+      "Image | Name | Level | HP | Def | Mdef | Base Exp | Job Exp | 100% HIT | 95% Flee | Size | Element | Race | Spawn"
+    ],
+    [
+      "tr",
+      "1013.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1016.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1023.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1026.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1029.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1032.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1034.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1035.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1036.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1037.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1040.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1041.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1042.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1044.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1045.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1058.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1061.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1064.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1065.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1066.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1067.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1069.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1070.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1071.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1073.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1074.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1099.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1100.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1101.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1108.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1013.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1016.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1023.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1026.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1029.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1032.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1034.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1035.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1036.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1037.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1040.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1041.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1042.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1044.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1045.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1058.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1061.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1064.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1065.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1066.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1067.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1069.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1070.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1071.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1073.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1074.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1099.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1100.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1101.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1108.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1110.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1111.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1114.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1116.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1119.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1121.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1122.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1123.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1124.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1125.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1126.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1127.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1129.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1130.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1138.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1139.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1140.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1141.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1144.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1146.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1149.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1151.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1152.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1153.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1154.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1156.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1158.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1164.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1165.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1166.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1169.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1170.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1177.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1178.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1179.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1180.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1186.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1188.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1189.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1191.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1192.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1195.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1211.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1212.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1214.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1243.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1244.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1248.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1250.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1254.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1258.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1260.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1261.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1264.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1266.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1271.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1273.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1274.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1277.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1278.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1279.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1280.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1281.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1308.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1313.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1317.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1323.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1369.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1380.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1381.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1391.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1392.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1400.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1409.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1415.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1493.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1494.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1495.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1497.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1498.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1499.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1500.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1584.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1586.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1587.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1629.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1664.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1665.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1666.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1667.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1686.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1687.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1214.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1322.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1836.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "2069.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "2070.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "2072.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "2073.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "2074.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1777.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1029.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1494.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1060.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "tr",
+      "1104.png | Basement Floor X Variant | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 0ou1@ch_u"
+    ],
+    [
+      "h2",
+      "Rewards"
+    ],
+    [
+      "p",
+      "The rank and difficulty of Sunken Tower scales experience from monsters and dimensional device."
+    ],
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "h3",
+      "Rank 0 (Lv 40 ~ 59)"
+    ],
+    [
+      "tr",
+      "Difficulty Level | Approx Health (each Mob) | Experience per Monster | 5th Floor Bonus Experience | 5th Floor Chance for 1 1000372.png Meteorite Dust | No. of Meteorite Dusts"
+    ],
+    [
+      "tr",
+      "Base EXP | Job EXP | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "1 | 1,800 | ? | ? | 15,120 | 12,060 | 0% | 1"
+    ],
+    [
+      "tr",
+      "2 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "3 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "4 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "5 | 3,600 | ? | ? | 75,600 | 60,480 | 0%"
+    ],
+    [
+      "h3",
+      "Rank 1 (Lv 60 ~ 79)"
+    ],
+    [
+      "tr",
+      "Difficulty Level | Approx Health (each Mob) | Experience per Monster | 5th Floor Bonus Experience | 5th Floor Chance for 1 1000372.png Meteorite Dust | No. of Meteorite Dusts"
+    ],
+    [
+      "tr",
+      "Base EXP | Job EXP | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "1 | 3,300 | ? | ? | 22,320 | 17,820 | 0% | 1"
+    ],
+    [
+      "tr",
+      "2 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "3 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "4 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "5 | 6,600 | ? | ? | 111,600 | 89,280 | 0%"
+    ],
+    [
+      "h3",
+      "Rank 2 (Lv 80 ~ 99)"
+    ],
+    [
+      "tr",
+      "Difficulty Level | Approx Health (each Mob) | Experience per Monster | 5th Floor Bonus Experience | 5th Floor Chance for 1 1000372.png Meteorite Dust | No. of Meteorite Dusts"
+    ],
+    [
+      "tr",
+      "Base EXP | Job EXP | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "1 | 6,500 | ? | ? | 48,600 | 38,880 | 0% | 1"
+    ],
+    [
+      "tr",
+      "2 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "3 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "4 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "5 | 13,000 | ? | ? | 243,000 | 194,400 | 0%"
+    ],
+    [
+      "h3",
+      "Rank 3 (Lv 100 ~ 119)"
+    ],
+    [
+      "tr",
+      "Difficulty Level | Approx Health (each Mob) | Experience per Monster | 5th Floor Bonus Experience | 5th Floor Chance for 1 1000372.png Meteorite Dust | No. of Meteorite Dusts"
+    ],
+    [
+      "tr",
+      "Base EXP | Job EXP | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "1 | 14,000 | ? | ? | 93,600 | 74,880 | 0% | 1"
+    ],
+    [
+      "tr",
+      "2 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "3 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "4 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "5 | 28,000 | ? | ? | 468,000 | 374,400 | 0%"
+    ],
+    [
+      "h3",
+      "Rank 4 (Lv 120 ~ 139)"
+    ],
+    [
+      "tr",
+      "Difficulty Level | Approx Health (each Mob) | Experience per Monster | 5th Floor Bonus Experience | 5th Floor Chance for 1 1000372.png Meteorite Dust | No. of Meteorite Dusts"
+    ],
+    [
+      "tr",
+      "Base EXP | Job EXP | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "1 | 37,500 | ? | ? | 243,000 | 194,400 | 0% | 1"
+    ],
+    [
+      "tr",
+      "2 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "3 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "4 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "5 | 75,000 | ? | ? | 1,215,000 | 972,000 | 0%"
+    ],
+    [
+      "h3",
+      "Rank 5 (Lv 140 ~ 159)"
+    ],
+    [
+      "tr",
+      "Difficulty Level | Approx Health (each Mob) | Experience per Monster | 5th Floor Bonus Experience | 5th Floor Chance for 1 1000372.png Meteorite Dust | No. of Meteorite Dusts"
+    ],
+    [
+      "tr",
+      "Base EXP | Job EXP | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "1 | 160,000 | ? | ? | 810,000 | 648,800 | 0% | 1"
+    ],
+    [
+      "tr",
+      "2 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "3 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "4 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "5 | 320,000 | ? | ? | 4,050,000 | 3,240,000 | 0%"
+    ],
+    [
+      "h3",
+      "Rank 6 (Lv 160 ~ 179)"
+    ],
+    [
+      "tr",
+      "Difficulty Level | Approx Health (each Mob) | Experience per Monster | 5th Floor Bonus Experience | 5th Floor Chance for 1 1000372.png Meteorite Dust | No. of Meteorite Dusts"
+    ],
+    [
+      "tr",
+      "Base EXP | Job EXP | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "1 | 650,000 | ? | ? | 2,070,000 | 1,656,000 | 0% | 1"
+    ],
+    [
+      "tr",
+      "2 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "3 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "4 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "5 | 1,300,000 | ? | ? | 10,350,000 | 8,280,000 | 0%"
+    ],
+    [
+      "h3",
+      "Rank 7 (Lv 180 ~ 199)"
+    ],
+    [
+      "tr",
+      "Difficulty Level | Approx Health (each Mob) | Experience per Monster | 5th Floor Bonus Experience | 5th Floor Chance for 1 1000372.png Meteorite Dust | No. of Meteorite Dusts"
+    ],
+    [
+      "tr",
+      "Base EXP | Job EXP | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "1 | 2,300,000 | ? | ? | 4,320,000 | 3,456,000 | 0% | 1"
+    ],
+    [
+      "tr",
+      "2 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "3 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "4 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "5 | 4,600,000 | ? | ? | 21,600,000 | 17,280,000 | 0%"
+    ],
+    [
+      "h3",
+      "Rank 8 (Lv 200 ~ 219)"
+    ],
+    [
+      "tr",
+      "Difficulty Level | Approx Health (each Mob) | Experience per Monster | 5th Floor Bonus Experience | 5th Floor Chance for 1 1000372.png Meteorite Dust | No. of Meteorite Dusts"
+    ],
+    [
+      "tr",
+      "Base EXP | Job EXP | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "1 | 3,350,000 | 274,092 | 191,100 | 7,380,000 | 5,904,000 | ? | 1"
+    ],
+    [
+      "tr",
+      "2 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "3 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "4 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "5 | 6,700,000 | ? | ? | 36,900,000 | 29,520,000 | 30%"
+    ],
+    [
+      "h3",
+      "Rank 9 (Lv 220 ~ 239)"
+    ],
+    [
+      "tr",
+      "Difficulty Level | Approx Health (each Mob) | Experience per Monster | 5th Floor Bonus Experience | 5th Floor Chance for 1000372.png Meteorite Dust | No. of Meteorite Dusts"
+    ],
+    [
+      "tr",
+      "Base EXP | Job EXP | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "1 | 7,000,000 | 480,000 | 384,000 | 9,000,000 | 7,200,000 | 60% | 1"
+    ],
+    [
+      "tr",
+      "2 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "3 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "4 | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "5 | 14,000,000 | 800,000 | 640,000 | 45,000,000 | 36,000,000 | 60%"
+    ],
+    [
+      "h3",
+      "Rank 10 (Lv 240 ~ 249)"
+    ],
+    [
+      "tr",
+      "Difficulty Level | Approx Health (each Mob) | Experience per Monster | 5th Floor Bonus Experience | 5th Floor Chance for 1000372.png Meteorite Dust | No. of Meteorite Dusts"
+    ],
+    [
+      "tr",
+      "Base EXP | Job EXP | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "1 | 14,000,000 | 525,000 | 420,000 | 10,800,000 | 8,640,000 | 80% | 1"
+    ],
+    [
+      "tr",
+      "2 | 17,500,000 | 600,000 | 480,000 | 16,200,000 | 12,960,000"
+    ],
+    [
+      "tr",
+      "3 | ? | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "4 | ? | ? | ? | ? | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "5 | 28,000,000 | 1,000,000 | 800,000 | 54,000,000 | 43,200,000 | 80% | 3"
+    ],
+    [
+      "h2",
+      "Tips & Tricks"
+    ],
+    [
+      "h3",
+      "Monster Hunting"
+    ],
+    [
+      "li",
+      "Monsters do not use any skills, only normal attacks, so Neutral reduction (like from a Raydric Card) works here. Also, high Perfect Dodge will help evade those attacks too."
+    ],
+    [
+      "li",
+      "Monsters per floor are completely random in race / size / elemental property but no Neutral level 4 elemental monsters appear. That means using Ghost elemental damage will be able to hit all monsters in the instance without missing due to elemental disadvantage. Either way, it is important to make sure to bring/utilize some means to change your skill's elemental property to ensure you can kill all monsters that appear."
+    ],
+    [
+      "h3",
+      "Resetting the Cooldown"
+    ],
+    [
+      "p",
+      "Sunken Tower normally has a 3-day cooldown period but this can be circumvented via the Memorial Dungeon Reset Event 2025 for Silvervine and Ether Dust to run repeatedly."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

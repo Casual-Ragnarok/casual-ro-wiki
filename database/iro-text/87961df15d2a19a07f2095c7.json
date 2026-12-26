@@ -1,0 +1,949 @@
+{
+  "url": "https://irowiki.org/wiki/Sura",
+  "revision": 87334,
+  "history": "https://irowiki.org/wiki/Sura?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Sura"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Champion"
+    ],
+    [
+      "tr",
+      "Job Type: | 3-2"
+    ],
+    [
+      "tr",
+      "Job Level: | 70"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Veins"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 22"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 127"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 0"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +9 +9 +6 +7 +8 +1"
+    ],
+    [
+      "p",
+      "When Satan Morocc re-emerged, some Monks abandoned their duty as loyal servants of God and chose to seclude themselves to further develop their physical prowess. They were looked down upon as \"Power Mongers,\" but these Monks offered no excuses for their actions. In order to control their newfound power, they lost their humanity in the process. But they never forgot their roots and continue to use their power for righteous deeds calling themselves Suras - also known as Gods of War."
+    ],
+    [
+      "p",
+      "Sura is the third job for Champions. Suras gain skills that Monks and Champions have been lacking: Area of Effect attacks. Suras also gain a number of new skills and perks, including the ability to begin a combo at will; unique HP/ATK buffs and recovery skills; a maximum Spirit Sphere limit of 15 and two powerful skills based on HP: Tiger Cannon and Gates of Hell. Their ability to completely incapacitate up to 14 enemies for up to 8 seconds through the use of Cursed Circle proves formidable, especially in WoE where Suras are regarded as a core disabling class and necessary in every guild."
+    ],
+    [
+      "h2",
+      "Job Change Guide"
+    ],
+    [
+      "p",
+      "The Sura Job Change quest is fairly simple and very short. Applicants must:"
+    ],
+    [
+      "li",
+      "Kill 100 Desert Wolves"
+    ],
+    [
+      "li",
+      "Survive a room filled with Monsters for 5 minutes."
+    ],
+    [
+      "p",
+      "See Sura Job Change Guide for detailed information."
+    ],
+    [
+      "h3",
+      "Job Change Quest Skip"
+    ],
+    [
+      "p",
+      "Note that you can now skip this quest (for a fee) by following the instructions here: Job Change Quest Skip"
+    ],
+    [
+      "h2",
+      "Alternate Job Sprite"
+    ],
+    [
+      "p",
+      "At Base Level 170, you can change your Job Sprite to the alternative jRO version by following the instructions found here."
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "p",
+      "See Monk Skills or Champion Skills for 2nd class Skills."
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Debuff Skills"
+    ],
+    [
+      "tr",
+      "Cursed Circle | Immobilizes and silences enemies in a 3x3~7x7 area around the caster. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Windmill | Deals melee physical damage in a 5x5 area around the caster, forcing players to sit or stunning monsters for 1~4 seconds. | 1 | Offensive"
+    ],
+    [
+      "tr",
+      "Supportive Skills"
+    ],
+    [
+      "tr",
+      "Power Absorb | Absorbs all spirit spheres in a 5x5 area and recovers SP accordingly. | 1 | Supportive"
+    ],
+    [
+      "tr",
+      "Power Implantation | Transfers all spirit spheres owned to a target. | 1 | Supportive"
+    ],
+    [
+      "tr",
+      "Rising Dragon | Increases maximum spirit spheres, instantly summoning the maximum amount and entering Fury status. Also increases Max HP and SP . Lasts 30~165 seconds. | 10 | Supportive"
+    ],
+    [
+      "tr",
+      "Lightning Walk | When targeted by a ranged or magic attack, blocks the damage and moves instantly to the opponent's position by chance. Buff lasts 5~9 seconds or until activated once. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Melee Skills"
+    ],
+    [
+      "tr",
+      "Dragon Combo | Deals damage to the target, allowing Fallen Empire to be chained afterward. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Fallen Empire | Deals large damage to an opponent, only usable after Dragon Combo . The target cannot move for 0.5~2.5 seconds. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Tiger Cannon | Requires Fury status. Consumes 2 spirit spheres to deal AoE melee physical damage around the target, while consuming the caster's own HP and SP. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Sky Blow | Deals melee physical damage in a 5x5 area around the caster. AGI increases the damage. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Flash Combo | Autocasts Dragon Combo , Fallen Empire , and Tiger Cannon in rapid succession. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Earth Shaker | Deals damage in a 11x11 area, revealing and dealing additional damage to any hidden opponents. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Crescent Elbow | Places self-buff for 3~7 seconds, granting chance to reflect one melee attack from non-boss enemies. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Ranged Skills"
+    ],
+    [
+      "tr",
+      "Lightning Ride | Uses 2 spirit spheres to deal ranged physical damage in an area. Damage increases with a Knuckle type weapon equipped. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Lion's Howl | Creates a Lion's Howl that inflicts Ranged Physical Damage all targets in an area around you, and remove buffs from Maestro or Wanderer songs. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Rampage Blast | Requires Fury status. Consumes 3 spirit spheres to deal ranged physical damage in a 7x7 area around the caster. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Knuckle Arrow | Consumes 1~0 spirit sphere to attack a target from long distance, moving instantly to the target and knocking them back. Additional damage is dealt if the target hits an obstacle. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Gates of Hell | Consumes 2 spirit spheres to deal large damage. Damage increases when used with lower HP. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Gentle Touch Skills"
+    ],
+    [
+      "tr",
+      "Gentle Touch-Silence | Deals damage with a high chance of inflicting Silence . | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Gentle Touch-Cure | Cures abnormal status effects and heals the target. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Gentle Touch-Energy Gain | Allows the gain of spirit spheres when dealing or receiving damage. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Gentle Touch-Convert | Increases the ATK and ASPD of the target at the cost of reducing Max HP . | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Gentle Touch-Revitalize | Increases Max HP , HP regen and reduces a flat amount of damage. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Other Skills"
+    ],
+    [
+      "tr",
+      "Full Throttle | Fully restores HP when cast and increases movement speed the skill's duration. All stats +20%. | 1 | Active"
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8"
+    ],
+    [
+      "tr",
+      "STR | 4 | 5 | 9 | 16 | 20 | 30 | 51 | 59"
+    ],
+    [
+      "tr",
+      "AGI | 1 | 10 | 23 | 24 | 35 | 43 | 44 | 53"
+    ],
+    [
+      "tr",
+      "VIT | 14 | 15 | 19 | 31 | 42 | 56 |  | "
+    ],
+    [
+      "tr",
+      "INT | 28 | 29 | 41 | 48 | 54 | 60 |  | "
+    ],
+    [
+      "tr",
+      "DEX | 2 | 11 | 25 | 36 | 37 | 49 | 50 | 58"
+    ],
+    [
+      "tr",
+      "LUK | 55 |  |  |  |  |  |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From 2nd Class Bare Handed 158 +2 Shield -5 0 Mace -5 −2 Rod (One Handed) -10 +10 Rod (Two Handed) -12 +6 Knuckle -1 −1 | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✘"
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "p",
+      "It is recommended to use a leveling skill/stat build first, and resetting after maxing out your level or when intending to build the Sura differently at a higher level. Sura skill trees are somewhat different from other classes in that certain AoE skills are most effective at just certain level ranges, due to HP / SP, Base Level, and number of spheres available from Rising Dragon, which requires many job levels. Suras are very effective single target killers, so many of their end-game builds are specialized for killing single targets. This is also why Suras opt for a leveling build that is more AoE oriented, and reset for an endgame single target oriented build once they are 175/60."
+    ],
+    [
+      "h3",
+      "Sky Blow Build (Leveling Build)"
+    ],
+    [
+      "li",
+      "STR: 80+"
+    ],
+    [
+      "li",
+      "AGI: 80-100"
+    ],
+    [
+      "li",
+      "VIT: 95+"
+    ],
+    [
+      "li",
+      "INT: 40-80"
+    ],
+    [
+      "li",
+      "DEX: 60+"
+    ],
+    [
+      "li",
+      "LUK: 20-40"
+    ],
+    [
+      "p",
+      "Sky Blow is usually best used for leveling around the levels 100-120 range. However, some players may opt for getting other leveling skills while still having Sky Blow, but this means five skill points from Sky Blow and two extra skill points from Dragon Combo would be used up."
+    ],
+    [
+      "p",
+      "This build focuses on using Sky Blow as your main leveling skill, accompanied by Rampage Blast and Gentle Touch Convert/Revitalize at later levels. After acquiring Sky Blow Level 5, it is recommended to max out Rising Dragon, Rampage Blast, and the Gentle Touch skill branch in that order. However, it is also plausible to max out the Gentle Touch skill branch instead of the Rising Dragon skill branch first, allowing for cheaper leveling with Revitalize."
+    ],
+    [
+      "h3",
+      "Rampage Blast / Lightning Ride Build (Leveling Build)"
+    ],
+    [
+      "li",
+      "STR: 80-120"
+    ],
+    [
+      "li",
+      "AGI: 1"
+    ],
+    [
+      "li",
+      "VIT: 95+"
+    ],
+    [
+      "li",
+      "INT: 20-40"
+    ],
+    [
+      "li",
+      "DEX: 80-100"
+    ],
+    [
+      "li",
+      "LUK: 20-40"
+    ],
+    [
+      "p",
+      "Rampage Blast is a powerful AoE skill that has a long cooldown, which is best used for leveling around levels 115-150."
+    ],
+    [
+      "p",
+      "This skill is most effectively used to level when it is able to one-shot the targeted monsters. It is also possible to use a weaker spammable AoE (such as Lightning Ride) to finish them off if Rampage Blast falls short. Because of its long cooldown, it is best to group up many monsters during the downtime, one-shot them and repeat, while using Zen and Power Absorb to regenerate SP in the meantime. Rampage Blast absolutely requires a high level of Rising Dragon (maxed preferably) because the number of spheres multiplies directly into the final damage. Rising Dragon in conjunction with Power Absorb is also great for recovering SP, as Rampage Blast does have quite a high SP cost. This is also the reason why it is not an option for newer Suras, as Rising Dragon sits very deep within the skill tree and requires a very high job level to max out."
+    ],
+    [
+      "h3",
+      "Tiger Cannon Build (Leveling / End-game Build)"
+    ],
+    [
+      "li",
+      "STR: 90+"
+    ],
+    [
+      "li",
+      "AGI: 1+ for leveling purposes; 60+ for end-game purposes"
+    ],
+    [
+      "li",
+      "VIT: 100-120"
+    ],
+    [
+      "li",
+      "INT: 80-100"
+    ],
+    [
+      "li",
+      "DEX: 90+"
+    ],
+    [
+      "li",
+      "LUK: 20-40"
+    ],
+    [
+      "p",
+      "Tiger Cannon is a powerful AoE that doubles its damage when used in a combo. This is generally the most powerful AoE skill a Sura has, and is best for leveling from 130-150+. Some players who are more experienced or have more funds for supplies and equipment may even opt for this build when starting off as a Sura, and can use it to level up all the way to 150."
+    ],
+    [
+      "p",
+      "Most Tiger Cannon builds will opt to level with Flash Combo, which is a much easier and more efficient way for a Sura to level with Tiger Cannon especially at lower levels as it has the added benefit of not consuming copious amounts of HP and SP. Suras who do not wish to reset from a leveling build to an end-game build will find this build a viable leveling option starting from as early as level 100."
+    ],
+    [
+      "p",
+      "Note that using Tiger Cannon manually also consumes the Sura's HP and SP so it can get quite costly. It is highly recommended to have a high level of Rising Dragon to quickly regenerate SP back by using Power Absorb with it. Also, the combo timing can be tricky to pull off and requires some practice. High VIT particularly is necessary to boost Max HP, as well as +VIT or +HP% gear. Base Level contributes to damage both directly in the formula as well as providing a higher HP and SP pool."
+    ],
+    [
+      "p",
+      "When playing a Tiger Cannon Sura during WoE, you should always attempt to target the character with the lowest demi-human reduction, since the damage that Tiger Cannon inflicts is only calculated based on this target and is then applied to all enemies within range. While a 4302.png Tao Gunka Card may be necessary to push damage into one-shot territory, a more support-like role can still be played without one through contributing area damage and draining SP (particularly relevant against a Mechanic, as sapping their SP will reduce Suicidal Destruction damage)."
+    ],
+    [
+      "h3",
+      "Tank Build (Leveling / End-game Build)"
+    ],
+    [
+      "li",
+      "STR: 80+"
+    ],
+    [
+      "li",
+      "AGI: 1+"
+    ],
+    [
+      "li",
+      "VIT: 94-120"
+    ],
+    [
+      "li",
+      "INT: 60-96"
+    ],
+    [
+      "li",
+      "DEX: 60-80"
+    ],
+    [
+      "li",
+      "LUK: 20-40"
+    ],
+    [
+      "p",
+      "A Sura is the best class for tanking in the game in terms of pure reductions, as they have the Monk skill, Mental Strength. A Sura is often used for tanking end-game MVPs, and can also act as a tank for parties during the PVM phase (while having the sacrifice of slower movement speed). Gentle Touch-Energy Gain is helpful for regaining spheres while tanking. Suras can even cast Gentle Touch-Revitalize onto themselves, for more damage reduction and Max HP, and this does stack with Mental Strength. Rising Dragon also increases the Sura's HP and is also helpful for regaining SP with Power Absorb."
+    ],
+    [
+      "p",
+      "Because of how good a Sura is at tanking, some players make their Sura purely for the purpose of tanking. However, increasing VIT beyond 100 is somewhat a waste, as the extra HP is not very significant defensively. 100 total VIT (94 base + 6 job bonus at Job Level 60) is already adequate for all tanking purposes as it grants Stun immunity. Tanking becomes more related to gear rather than purely stats at that point, and stacking more % reduction gear on the Sura is what will help tanking efficiency more so than anything else. Healing Items are also key to staying alive when tanking very hard hitting MVPs. Note that MVPs or monsters that use Dispel are usually a tanking Sura's worst enemy as it will remove Mental Strength."
+    ],
+    [
+      "p",
+      "Because a Tank build only has the stat requirement of 94 VIT (6 from job bonuses), often even a Sura that mostly tanks will opt for skills from other builds, with at least one AoE skill for some situations they may want to kill a group of monsters in. Thus it is almost pointless to make a \"pure tank\" build and it is completely fine to use any regular Sura build for tanking, provided they have 100 total VIT for stun immunity."
+    ],
+    [
+      "p",
+      "Please see the Sura Tactics (Tanking Tips) section for more strategies related to tanking."
+    ],
+    [
+      "h3",
+      "Gates of Hell Build (End-game Build)"
+    ],
+    [
+      "li",
+      "STR: 100+"
+    ],
+    [
+      "li",
+      "AGI: 60+"
+    ],
+    [
+      "li",
+      "VIT: 94-120"
+    ],
+    [
+      "li",
+      "INT: 90+"
+    ],
+    [
+      "li",
+      "DEX: 80-100"
+    ],
+    [
+      "li",
+      "LUK: 20-40"
+    ],
+    [
+      "p",
+      "This stat build is for dealing maximum damage with Gates of Hell. Damage from Gates of Hell is largely based on four factors: Amount of HP missing, Max SP, Base Level, and ATK. Some players choose to invest in more STR, while others choose to invest in more VIT for HP. Choosing to invest in STR helps Gates of Hell do more reliable damage at Max HP, while investing in more VIT or HP equipment requires players to take the risk of being at low HP to deal amazing damage. Generally, unless the Sura is equipped with a 4302.png Tao Gunka Card, Guillotine Fist is still the most reliable killing skill (albeit with much longer downtime)."
+    ],
+    [
+      "p",
+      "94 VIT is the minimum for Stun immunity (as at Job Level 60 the Sura will gain a bonus +6 VIT for 100 total) but many Suras opt for up to 120 VIT for the added maximum HP (especially effective when using 22003.png Temporal Vit Boots)."
+    ],
+    [
+      "p",
+      "If one instead seeks higher DPS with Gates of Hell as opposed to burst damage, an option is to increase AGI at the cost of other stats to reduce the animation delay (ASPD reduces animation delay) of Gates of Hell when under Magic Strings and Sacrament. With the removal of both aftercast delay and animation delay along with an almost instant cast time, the only limitation faced by this build is the need for the Sura to Zen after every three Gates of Hell casts."
+    ],
+    [
+      "h3",
+      "Pure Guillotine Fist Build (End-game Build)"
+    ],
+    [
+      "li",
+      "STR: 120"
+    ],
+    [
+      "li",
+      "AGI: 1"
+    ],
+    [
+      "li",
+      "VIT: 80+"
+    ],
+    [
+      "li",
+      "INT: 100-120"
+    ],
+    [
+      "li",
+      "DEX: 40-60"
+    ],
+    [
+      "li",
+      "LUK: 20-40"
+    ],
+    [
+      "p",
+      "Guillotine Fist, although a Monk skill, is still a very powerful single target skill, or perhaps even the single most powerful burst damage skill in the game. A high level Sura benefits from this skill even further due to the higher SP pool, more stats available for STR and INT, and more weapons and equipment available. 120 STR is recommended for more ATK and synergy with 2894.png Sura Gauntlets, and also if the player has access to 2629.png Megingjard accessories."
+    ],
+    [
+      "h3",
+      "Knuckle Arrow Build (End-game Build)"
+    ],
+    [
+      "li",
+      "STR: 80+"
+    ],
+    [
+      "li",
+      "AGI: 80+"
+    ],
+    [
+      "li",
+      "VIT: 95+"
+    ],
+    [
+      "li",
+      "INT: 86-90"
+    ],
+    [
+      "li",
+      "DEX: 60+"
+    ],
+    [
+      "li",
+      "LUK: 20-40"
+    ],
+    [
+      "p",
+      "Note: This build is not recommended for the majority of players as Gates of Hell provides much higher DPS now. However, if one possesses enough aftercast delay reduction (i.e. two 4403.png Kiel-D-01 Cards) this build provides the highest single target DPS of any Sura build by far."
+    ],
+    [
+      "p",
+      "This build is based on abusing Knuckle Arrow's most defining qualities: Range, Damage, and DPS. By itself, Knuckle Arrow deals decent burst damage. When accompanied by Magic Strings, Knuckle Arrow becomes spammable based on the Sura's ASPD, so high AGI is recommended for this purpose. Its 12 cell range makes it a great skill for interrupting skills with long cast times in WoE, such as Urgent Call. ATK increasing equipment is recommended for more damage."
+    ],
+    [
+      "h2",
+      "Tactics"
+    ],
+    [
+      "h3",
+      "Tanking Tips:"
+    ],
+    [
+      "h4",
+      "Reflect"
+    ],
+    [
+      "p",
+      "High level monsters tend to change target after they are hit for the first time. Because of this, a tanker Sura is not effective if the killer is not one-shotting the mob. The mob will change targets and will target the killer. Note that this is based on the first hit on the monster. To counter this, a Sura can wear equipment that will reflect damage back to the attacker (the monster). Some examples include:"
+    ],
+    [
+      "li",
+      "High Orc Card"
+    ],
+    [
+      "li",
+      "Bison Horn & Thorny Buckler Set"
+    ],
+    [
+      "li",
+      "Sheep Hat"
+    ],
+    [
+      "li",
+      "Filir Hat"
+    ],
+    [
+      "li",
+      "Mask of Hero"
+    ],
+    [
+      "li",
+      "Strawberry Mouth Guard"
+    ],
+    [
+      "p",
+      "With reflect equipment on, once any monster hits the Sura, the Sura will reflect a small amount of damage back to the monster, which does register as the \"first hit\". Therefore, the monster will not change target to anybody attacking it afterwards, and is \"latched\" onto the Sura. Boss protocol monsters however do not change target, unless the Sura is moving. This includes MVPs, and also non-MVP monsters that are still boss protocol such as Salamanders."
+    ],
+    [
+      "h4",
+      "Knockback"
+    ],
+    [
+      "p",
+      "When tanking an MVP with knockback abilities in Mental Strength without a 2383.png Brynhild (or any other means of knockback prevention), to avoid the risk of being knocked around and having the monster change focus to the rest of the party it is recommended to stand against a wall."
+    ],
+    [
+      "h2",
+      "Equipment"
+    ],
+    [
+      "h3",
+      "Headgear"
+    ],
+    [
+      "h4",
+      "Upper Headgear"
+    ],
+    [
+      "li",
+      "5778.png Turkey on Your Head [1]"
+    ],
+    [
+      "p",
+      "The HP/SP boost per refine on this headgear makes it very useful for both MVP/Guillotine Fist builds as well as Tiger Cannon and Gates of Hell builds. The two most popular card options for this headgear are a 4288.png Carat card and a 4582.png Bungnisngis card."
+    ],
+    [
+      "li",
+      "5208.png Rideword Hat [1]"
+    ],
+    [
+      "p",
+      "Typically used at +9 for maximum HP and SP leech while leveling. Good for any physical damage based leveling build to save spending on consumables."
+    ],
+    [
+      "li",
+      "18600.png Cat Ear Beret [1]"
+    ],
+    [
+      "p",
+      "The best headgear to use when fighting Demi Human monsters or other players in PVP and WoE. Card options include 4288.png Carat card for Guillotine Fist damage, 4582.png Bungnisngis card for Tiger Cannon/ Gates of Hell damage and a 4366.png Kathryne Keyron card for TC/GoH cast time reduction."
+    ],
+    [
+      "li",
+      "18522.png Evil Marching Hat [1]"
+    ],
+    [
+      "p",
+      "The current best headgear to use Rampage Blast and Lightning Ride, at +9 for 7% Atk and 5% ranged atk. One slot to card it with Atk+ card."
+    ],
+    [
+      "h4",
+      "Middle Headgear"
+    ],
+    [
+      "li",
+      "18611.png Black Frame Glasses [1]"
+    ],
+    [
+      "p",
+      "Although expensive, this midgear is useful for the INT+1 and 2 Mdef it provides. Usually slotted with an 4269.png Incubus card for Guillotine Fist damage or 4198.png Maya Purple card to detect hidden characters primarily during PVP/WoE."
+    ],
+    [
+      "li",
+      "2202.png Sunglasses [1]"
+    ],
+    [
+      "p",
+      "A cheaper slotted midgear than the option above."
+    ],
+    [
+      "li",
+      "18603.png Black Devil's Mask [1]"
+    ],
+    [
+      "p",
+      "Another popular midgear option, useful for its bonus +1 to all stats."
+    ],
+    [
+      "h4",
+      "Lower Headgear"
+    ],
+    [
+      "li",
+      "5305.png Pirate Dagger and 5361.png Gangster Scarf"
+    ],
+    [
+      "p",
+      "Useful for the +5 ATK."
+    ],
+    [
+      "li",
+      "18670.png Handkerchief in Mouth"
+    ],
+    [
+      "p",
+      "3% reduction against Demi-human monsters."
+    ],
+    [
+      "li",
+      "18918.png Long Octopus Balloon"
+    ],
+    [
+      "p",
+      "+30 SP boost."
+    ],
+    [
+      "h3",
+      "Armour"
+    ],
+    [
+      "li",
+      "2394.png Glorious Suit"
+    ],
+    [
+      "p",
+      "Excellent for Tiger Cannon and Gates of Hell damage due to the +20% HP. Obtained via the Battlegrounds."
+    ],
+    [
+      "li",
+      "2374.png Diabolus Robe [1]"
+    ],
+    [
+      "p",
+      "Set bonus with 2729.png Diabolus Ring for ATK and SP boosts for Guillotine Fist. Useful cards for this purpose include 4337.png Porcellio card and 4585.png Mangkukulam card."
+    ],
+    [
+      "li",
+      "15048.png WoE Robe [1]"
+    ],
+    [
+      "p",
+      "One part of the WoE set along with 2485.png WoE Shoes [1] and 2587.png WoE Muffler [1] for maximum Demi-human reductions during PVP/WoE. Carded with an 4054.png Angeling card or 4047.png Ghostring card for further damage reduction, 4105.png Marc card for Freeze immunity, or 4302.png Tao Gunka Card (luxury card)"
+    ],
+    [
+      "h3",
+      "Weapons"
+    ],
+    [
+      "li",
+      "16003.png Carga Mace [2]"
+    ],
+    [
+      "p",
+      "High ATK, two slots, level 3 weapon. Good for melee skills like Sky Blow, Tiger Cannon, and Guillotine Fist. Carded with 4115.png Hunter Fly cards for leveling or 4140.png Abysmal Knight cards for MVPing."
+    ],
+    [
+      "li",
+      "16000.png Erde [2]"
+    ],
+    [
+      "p",
+      "Lower ATK than Carga Mace, but can be enchanted at Malangdo for Expert Archer enchants. With Expert Archer enchants, it is generally stronger than a Carga Mace for ranged skills like Rampage Blast and Lightning Ride. Alternatively, the player can choose to enchant with Spell Enchants for reducing variable cast time for certain skills."
+    ],
+    [
+      "li",
+      "1546.png Glorious Morning Star"
+    ],
+    [
+      "p",
+      "The weapon of choice against Demi-human targets for highest damage. Obtained via the Battlegrounds."
+    ],
+    [
+      "li",
+      "1827.png Glorious Fist"
+    ],
+    [
+      "p",
+      "Mostly used for its Sacrament-like effect. Obtained via the Battlegrounds."
+    ],
+    [
+      "li",
+      "1525.png Long Mace"
+    ],
+    [
+      "p",
+      "A purely defensive weapon for its 10% ranged damage reduction, can also be enchanted at Malangdo for Mdef enchants."
+    ],
+    [
+      "li",
+      "16024.png Quadrille [2]"
+    ],
+    [
+      "p",
+      "A superior Carga Mace for MVP purposes. It is a high attack Level 4 weapon and has two slots for 4140.png Abysmal Knight cards."
+    ],
+    [
+      "li",
+      "16040.png Crimson Mace [2]"
+    ],
+    [
+      "p",
+      "A new replacement for Carga Mace for MVP/Leveling purposes. Best used at +15 due its high equip atk bonus and has two slots for 4140.png Abysmal Knight cards."
+    ],
+    [
+      "li",
+      "16033.png Robot's Arm [2]"
+    ],
+    [
+      "p",
+      "A very superior mace for MVP purposes. At high refine level, this mace is able to beat 16040.png Crimson Mace [2] in the term of performance. It is a high attack Level 4 weapon and offers two slots for 4140.png Abysmal Knight cards."
+    ],
+    [
+      "h3",
+      "Shields"
+    ],
+    [
+      "li",
+      "2115.png Valkyrja's Shield [1]"
+    ],
+    [
+      "p",
+      "Most useful all round shield for its 20% reduction from Fire, Water, Shadow, and Undead element attacks. To be carded with an appropriate racial reduction card."
+    ],
+    [
+      "li",
+      "2114.png Stone Buckler [1]"
+    ],
+    [
+      "p",
+      "A cheaper option for some races where a Valkyrja's Shield is not necessary."
+    ],
+    [
+      "li",
+      "2168.png Immune Shield [1]"
+    ],
+    [
+      "p",
+      "Good for neutral reduction and some minor elemental reduction, although its effects require the item to be at +12 to utilise its full potential."
+    ],
+    [
+      "h3",
+      "Garments"
+    ],
+    [
+      "li",
+      "20718.png Giant Faceworm Snake Skin [1]"
+    ],
+    [
+      "p",
+      "Usually used with high VIT enchants and combined with 22007.png Temporal Vit Boots [1] at 120 VIT to boost maximum HP. Can be carded with a 4303.png Giant Whisper card for more damage, 4589.png Jejeling card for more HP or 4133.png Raydric card/ 4334.png Noxious card for reductions. Wealthier players may use a 4174.png Deviling card for higher neutral reduction at the expense of elemental vulnerability."
+    ],
+    [
+      "li",
+      "2554.png Nidhoggur's Shadow Garb [1]"
+    ],
+    [
+      "p",
+      "An affordable all round PVM garment, with some elemental resistance, SP increase and SP leech for leveling purposes."
+    ],
+    [
+      "li",
+      "2589.png Fallen Angel Wings [1]"
+    ],
+    [
+      "p",
+      "Can be enchanted for a total of 250 SP and carded with an 4402.png Aliot card to become the best garment for Guillotine Fist damage, enchanted for a total of 20% Ranged atk and carded with an 4593.png Menblatt card to become the best garment for Rampage Blast and Lightning Ride skills."
+    ],
+    [
+      "li",
+      "2576.png Heroic Backpack [1]"
+    ],
+    [
+      "p",
+      "With an even stat spread this garment provides a number of useful bonuses, and at +9 provides more neutral reduction than any other garment. 4133.png Raydric card is a popular card choice, or 4174.png Deviling card to stack further neutral resistances."
+    ],
+    [
+      "li",
+      "2587.png WoE Muffler [1]"
+    ],
+    [
+      "p",
+      "One part of the WoE set along with 15048.png WoE Robe [1] and 2485.png WoE Shoes [1] for maximum Demi-human reductions during PVP/WoE. Recommended cards include either a 4133.png Raydric card or 4334.png Noxious card."
+    ],
+    [
+      "h3",
+      "Footgear"
+    ],
+    [
+      "li",
+      "22014.png Enhanced Variant Shoes [1]"
+    ],
+    [
+      "p",
+      "When at +9 and carded with a 4160.png Firelock Soldier card yields the highest max HP and SP value of any footgear. May also be carded with a 4100.png Sohee card for more SP for Guillotine Fist."
+    ],
+    [
+      "li",
+      "22007.png Temporal Vit Boots [1]"
+    ],
+    [
+      "p",
+      "These boots are used in conjunction with a VIT enchanted 20718.png Giant Faceworm Snake Skin [1] at 120 VIT for highest maximum HP possible. They may be carded with either a 4160.png Firelock Soldier card for a more general use or 4381.png Green Ferus card for highly VIT focused builds."
+    ],
+    [
+      "li",
+      "22006.png Temporal Str Boots [1]"
+    ],
+    [
+      "p",
+      "These boots are used in conjunction with a STR enchanted 20718.png Giant Faceworm Snake Skin [1] at 120 STR for highest atk power possible. They may be carded with either a 4160.png Firelock Soldier card for a more general use or 4100.png Sohee card for Guillotine Fist focused builds."
+    ],
+    [
+      "li",
+      "2485.png WoE Shoes [1]"
+    ],
+    [
+      "p",
+      "One part of the WoE set along with 15048.png WoE Robe [1] and 2587.png WoE Muffler [1] for maximum Demi-human reductions during PVP/WoE. Usually slotted with a 4160.png Firelock Soldier card."
+    ],
+    [
+      "h3",
+      "Accessories"
+    ],
+    [
+      "li",
+      "2873.png Cat Hand Glove [1]"
+    ],
+    [
+      "p",
+      "Cheap accessory option for carding lower valued cards in. May also be carded with a 4077.png Phen card for uninterruptible cast."
+    ],
+    [
+      "li",
+      "2729.png Diabolus Ring [1]"
+    ],
+    [
+      "p",
+      "Set bonus with a 2374.png Diabolus Robe [1] for ATK and SP for Guillotine Fist."
+    ],
+    [
+      "li",
+      "2772.png Glorious Ring"
+    ],
+    [
+      "p",
+      "Useful for its 10% reduction from Fire, Earth, Wind, and Water element attacks. Obtained via the Battlegrounds."
+    ],
+    [
+      "li",
+      "2722.png Medal of Honor (Acolyte)"
+    ],
+    [
+      "p",
+      "Provides max HP and ATK, with a further physical damage bonus when used with the 2772.png Glorious Ring. Obtained via the Battlegrounds."
+    ],
+    [
+      "li",
+      "2967.png Chambered RWC 2012 Ring [1] and 2969.png Chambered RWC 2012 Pendant [1]"
+    ],
+    [
+      "p",
+      "Both may be enchanted with useful attributes such as Fighting Spirit and Spell. For WoE and PVP purposes, these are typically carded with a 4044.png Smokie card, 4991.png Kafra Blossom card for elemental reduction or 4145.png Beelzebub Card (luxury card)."
+    ]
+  ]
+}

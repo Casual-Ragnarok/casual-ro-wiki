@@ -1,0 +1,153 @@
+{
+  "url": "https://irowiki.org/wiki/Falcon_Assault",
+  "revision": 71144,
+  "history": "https://irowiki.org/wiki/Falcon_Assault?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Falcon Assault"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 26 + (Skill Level x 4)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.5 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Archer ) Vulture's Eye Lv. 5, ( Hunter ) Steel Crow Lv. 3"
+    ],
+    [
+      "p",
+      "Falcon Assault (Alt: Falcon Assault) is a Transcendent 2nd class supportive skill available as Sniper."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Command the Falcon to deliver numerous blows to a target."
+    ],
+    [
+      "tr",
+      "Level | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 30"
+    ],
+    [
+      "tr",
+      "2 | 34"
+    ],
+    [
+      "tr",
+      "3 | 38"
+    ],
+    [
+      "tr",
+      "4 | 42"
+    ],
+    [
+      "tr",
+      "5 | 46"
+    ],
+    [
+      "pre",
+      "Damage = ((Floor(AGI ÷ 2) x 2 + Floor(DEX ÷ 10) x 2 + Blitz_Beat_Lvl x 20 + Steel_Crow_Lv x 6) x Skill Level + Steel_Crow_Lvl x 6) x (Steel_Crow_Lvl ÷ 20 + Skill Level + Base Lvl ÷ 50)"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Requires a Falcon."
+    ],
+    [
+      "li",
+      "The Falcon only delivers 1 actual hit."
+    ],
+    [
+      "li",
+      "The damage is calculated the same way as Blitz Beat, based on DEX and AGI."
+    ],
+    [
+      "li",
+      "Falcon Assault bypasses Guard and Defending Aura (not to be confused with the monster variation, NPC DEFENDER)."
+    ],
+    [
+      "li",
+      "Falcon Assault is unaffected by damage reduction gears."
+    ],
+    [
+      "li",
+      "This skill will also bypass Raydric garments if the user has an enchant, endow, or elemental arrows."
+    ],
+    [
+      "li",
+      "Sniping Suit is a good armor for those who often use this skill, as this skill has a long reuse delay."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Damage formula changed"
+    ],
+    [
+      "li",
+      "Old: [150 + (Skill Level x 70)]% Blitz Beat"
+    ],
+    [
+      "li",
+      "New: ((Floor(AGI ÷ 2) x 2 + Floor(DEX ÷ 10) x 2 + Blitz_Beat_Lvl x 20 + Steel_Crow_Lv x 6) x Skill Level + Steel_Crow_Lvl x 6) x (Steel_Crow_Lvl ÷ 20 + Skill Level + Base Lvl ÷ 50)"
+    ]
+  ]
+}

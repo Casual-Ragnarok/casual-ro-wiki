@@ -21,6 +21,18 @@ Bot 可以按任务脚本与 NPC 坐标查询。例如调用 `guide_search(keywo
 - MCP 工具 `guide_search` 用 `keywords` 指定转职或技能名称，`step` 从 1 开始，每次最多返回 3 步。按 `nextStep` 续读。0301 可用 `guide:吟游诗人转职@6`。同页有多个技能时指定技能名。
 - 道具说明保存在 `sources/item-descriptions.json`，网页按编号读取 `data/item-details`。SQLite 索引保存从固定版本 rAthena 脚本提取的条件和数值。通过 `wiki.py import_equipment <服务器仓库路径>` 刷新提取数据，再运行 build。MCP 的 `item_lookup` 可传 `query=ra:item:480001`、`view=gear` 和 `refine=9`，套装用 `view=sets`。0301 支持 `gear:480001@9` 和 `sets:2518`。卡片使用宿主精炼值。复杂或未解析脚本标注 unresolved，不能据此推断没有效果。
 
+### 转职图文与国际服正文
+
+攻略按一转、二转、转生与进阶、三转、四转排列。打开职业条目中的「社区图文」可按页对照简体文本和原页截图。ro-docs 资料单独标注，遇到版本差异时以本服已核实的流程为准。图注可在 `sources/job-page-notes.json` 按 PDF 内容哈希前 16 位和原页序号维护。
+
+- 查本服用 `guide:本服租车`、`guide:本服猎鹰`、`guide:本服装死` 或 `guide:本服伊甸园高级装备@5`。本服前缀仅返回与脚本核对过的本服路线，没有记录就返回空列表。指定 `guide:国际服帝国圣卫军转职` 可对照国际服版本。两服的坐标、材料和试炼条件可能不同。
+- `content/casualro/career-services.json` 存放职业服务和装备训练流程。`sources/iro-careers.json` 记录相关国际服页面、阶段和同一修订号的别名。运行 `python -X utf8 wiki.py sync_career_links` 可沿职业页面的实际链接查找新条目，随后用 `python -X utf8 wiki.py sync_reference_images --career` 补齐插图。新条目应按原页内容核对职业和前置任务后再加入分步流程。
+- 0301 用 `guide:图文 牧师@2` 查图文，`guide:国际服游侠转职@5` 查分步攻略。序号是返回片段的起点，图文查询另附原页码。
+- iRO 条目可打开离线中英对照。用 `guide:正文 Bard Job Change Guide` 查询机译，`guide:原文 Bard Job Change Guide` 复查英文。机译只供参考，短条目和失效链接不视为完整攻略。
+- 重新提取用 `python -X utf8 wiki.py import_job_pdfs "D:\99_workspace\github\ro-docs\docs\03-players\副本攻略\RO各职业转职任务"`，需 PyMuPDF、Pillow 和 opencc-python-reimplemented。简体文本在 `database/job-pdfs.json`，原页渲染图在 `assets/job-pages`。
+- 用 `python -X utf8 wiki.py sync_iro_text 20` 续传目录中缺失的正文，随后运行 `python -X utf8 wiki.py translate_iro`。离线翻译使用 ctranslate2、sentencepiece 和解压到 `.deps/translate-en_zh-1_9` 的 Argos 英译中模型。下载和翻译分别写入 `database/iro-text` 和 `database/iro-zh`。
+- 更新以上资料后运行 `python -X utf8 wiki.py build`，生成 `data/job-reading`、`data/iro-reading` 并更新 SQLite。若社区修订号变化，先复核 `content/community/iro/zh-CN/walkthroughs.json` 对应流程。
+
 ## 语言与离线加载
 
 右上角可在简体中文和 English 之间切换。默认简体中文，支持 ?lang=en 和 ?lang=zh-CN。术语优先使用项目 Excel 对照表，缺项再比对 0101-zh-cn 下的数据库、NPC 显示名和职业消息。未核实的名字、原始攻略段落和程序标识保留原文。语言切换不修改数据库编号、地图代码或原始记录。
@@ -106,7 +118,7 @@ node tools/verify/verify.cjs
 
 data/catalog.json 是本地只读数据接口。先按 mode（摘要、结构数据或外链）、来源和区服筛选，外链只能提供进一步查证线索。按 inputs 反查用途，再用成品名寻找上游配方。例如火烟瓶需要酒精，酒精也有制作记录。不可把技能持有物当消耗品。
 
-后续把掉落、商店、任务、技能、兑换分别建成获取途径，记录成品、数量、概率、限制、有效版本和来源。开发服启动完成后，按启用配置输出独立快照，保留地图、坐标、脚本来源和版本。查询本服时优先使用已验证的当前快照。动态脚本无法静态确定的条件应标明待验证。不要导出账号、隐藏奖励、GM 数据或密钥。当前未连接游戏服或 MCP。
+后续把掉落、商店、任务、技能、兑换分别建成获取途径，记录成品、数量、概率、限制、有效版本和来源。开发服启动完成后，按启用配置输出独立快照，保留地图、坐标、脚本来源和版本。查询本服时优先使用已验证的当前快照。动态脚本无法静态确定的条件应标明待验证。不要导出账号、隐藏奖励、GM 数据或密钥。MCP 只读查询本地索引，不直接操作游戏角色。
 
 ## 本地结构数据
 
@@ -129,7 +141,7 @@ python -X utf8 wiki.py verify
 node tools/verify/verify.cjs
 ```
 
-可用 sync_iro.py 10 --refresh 重读前十个候选。来源页面按 [iRO Wiki](https://irowiki.org/wiki/Main_Page) 页脚许可说明和单页例外处理，原页历史可查看贡献者。限定本地检索参考，不用于模型训练，正文仅提取结构和检索线索，不导入完整正文、可执行脚本或用户资料，所选攻略的配图另行缓存。RO321 和韩服官方目前为人工核对的摘要，未启用批量下载。
+可用 sync_iro.py 10 --refresh 重读前十个候选。来源页面按 [iRO Wiki](https://irowiki.org/wiki/Main_Page) 页脚许可说明和单页例外处理，原页历史可查看贡献者。限定本地检索参考，不用于模型训练，sync_iro 只提取结构和检索线索，sync_iro_text 另存正文和表格，不导入可执行脚本或用户资料。所选攻略的配图另行缓存。RO321 和韩服官方目前为人工核对的摘要，未启用批量下载。
 
 ## 获取途径查询
 
@@ -253,7 +265,7 @@ MCP 的 iro_table 支持 Base_EXP_Chart、Job_EXP_Chart、Experience 和 Element
 
 运行 `python wiki.py sync_iro 41 --instances --refresh` 更新选定的 41 篇副本参考页，再运行 `python wiki.py sync_reference_images` 和 `python wiki.py build` 更新配图与索引。已提取 439 个步骤索引、1,287 次图片引用。通过 MCP 工具 iro_instance 查询，例如 Faceworm_Nest。另有恶魔之塔的 thana_boss 外链使用同名底图代替，原图标注未核实。星座之塔 c_tower 原图失效，只提供本服 1@ch_t 入口层示意，坐标不可直接套用。社区攻略的坐标和奖励保留来源，实际玩法以本服加载脚本为准。古城入门篇的 gl_k 原图失效，按霸肋门德和海因里希两个坐标对照本服 1@gl_k，三处引用使用地图缓存示意图。
 
-其中 36 页有步骤索引。EDDA_Fall_of_Glast_Heim、Sanctuary_Purification、Airship_Crash、Infinity_Space 和 Tomb_of_Remorse 暂仅收录可验证的来源、表格或配图，缺少步骤。原站失效的六张魔物图片使用同编号 Divine Pride 配图并标注来源。悔恨之墓的外链 YVQO715.jpeg 因限流未缓存，保留原链接。
+其中 36 页有步骤索引。EDDA_Fall_of_Glast_Heim、Sanctuary_Purification、Airship_Crash、Infinity_Space 和 Tomb_of_Remorse 暂仅收录可验证的来源、表格或配图，缺少步骤。原站失效的六张魔物图片使用同编号 Divine Pride 配图并标注来源。德瓦他传说的 7 张任务图、兽人的记忆宣传图和悔恨之墓长图已从互联网档案馆的 Imgur 快照恢复。原始链接和快照来源见 `sources/iro-local.json`。离线正文中点击图片可查看本地原图。
 
 这五页的 iRO 步骤仍为空。除 Airship_Crash 外，其余四页另提供 casualro_reference，单列本服脚本路径、接待坐标和玩法，需核实相应 DLC 是否启用。Airship_Crash 已补充选装脚本说明，开发服联测标为 development，提供本服入口与强度提示。
 

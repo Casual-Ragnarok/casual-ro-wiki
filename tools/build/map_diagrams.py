@@ -2,7 +2,11 @@
 from pathlib import Path
 import struct,subprocess,sys,zlib
 ROOT=Path(__file__).resolve().parents[2]
-MAPS={'c_tower':'1@ch_t','gl_k':'1@gl_k','job_dun':'job_gun','moc_paraup':'moc_para01','jupe_core2':'jupe_core2'}
+MAPS={'abyss03':'abyss_03','airplane_01':'airplane_01','c_tower':'1@ch_t','gl_k':'1@gl_k','job_dun':'job_gun','moc_paraup':'moc_para01','jupe_core2':'jupe_core2'}
+
+# Match exact map names in the pinned Renewal cache before using any alias.
+for name in ('dic_dun03','ecl_tdun04','himinn','lhz_airport','que_dan02','te_aldecas1','te_prtcas01'):
+    MAPS[name]=name
 
 def render(repo):
     from import_ra import REV

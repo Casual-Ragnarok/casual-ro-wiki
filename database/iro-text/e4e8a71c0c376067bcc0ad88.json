@@ -1,0 +1,121 @@
+{
+  "url": "https://irowiki.org/wiki/Replay_System",
+  "revision": 61120,
+  "history": "https://irowiki.org/wiki/Replay_System?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "Overview"
+    ],
+    [
+      "p",
+      "The Replay system is a function built into the Ragnarok client which allows game data to be saved as a replayable \"movie\" the user can then view within a Replay version of the game client."
+    ],
+    [
+      "h2",
+      "Recording"
+    ],
+    [
+      "li",
+      "To record a game session, click on the \"Replay\" button in the upper left below the character information window."
+    ],
+    [
+      "li",
+      "A recording control panel will appear."
+    ],
+    [
+      "li",
+      "Select what information you wish to include in your recording by clicking the middle Option button. The following pieces of information can be captured:"
+    ],
+    [
+      "li",
+      "Basic Info"
+    ],
+    [
+      "li",
+      "Equipment"
+    ],
+    [
+      "li",
+      "Items"
+    ],
+    [
+      "li",
+      "Skills"
+    ],
+    [
+      "li",
+      "All chat"
+    ],
+    [
+      "li",
+      "Party chat"
+    ],
+    [
+      "li",
+      "Guild chat"
+    ],
+    [
+      "li",
+      "Shortcuts"
+    ],
+    [
+      "li",
+      "You can also choose to specify the name of the replay file yourself, and you want whether the client to prevent a duplicate file from being created, overwriting an older recording."
+    ],
+    [
+      "li",
+      "Once satisfied with the recording options, hit the Start button and your game session will be recorded. Map changes are recorded, and the recording will only end when the user selects Stop."
+    ],
+    [
+      "li",
+      "The file will be saved as a .rrf in the user's game directory in the Replay folder. The exact location will appear in the general message window in orange. Replays can be sent to others, copied, and shared."
+    ],
+    [
+      "h2",
+      "Replaying"
+    ],
+    [
+      "li",
+      "To replay a recorded session, launch the normal patch client for your server, and choose the \"Replay\" option. This will launch a special Replay version of the game client."
+    ],
+    [
+      "dd",
+      "Note: If your background music, sound effects and/or skill effects have been disabled in your normal game client, they will also be disabled while in the replay client. You must re-enable them in your normal client first before they will work in replay mode."
+    ],
+    [
+      "li",
+      "A list of replay files will appear, which the user can select from."
+    ],
+    [
+      "li",
+      "Select a replay file, and the replay session will begin. A control interface will appear in the bottom right corner. The box includes the following functions:"
+    ],
+    [
+      "li",
+      "Begin/Pause replay"
+    ],
+    [
+      "li",
+      "Increase/Decrease Speed (X1/4, X1/2, X1, X2, X4)"
+    ],
+    [
+      "li",
+      "Reset replay"
+    ],
+    [
+      "li",
+      "Return to file section screen (Exit)"
+    ],
+    [
+      "h2",
+      "Limitations"
+    ],
+    [
+      "p",
+      "To watch a recorded game session, your Ragnarok client must be updated with the same assets (sprites, maps, sounds, etc.) that were used when the replay was originally recorded. Unlike a \"normal\" video, the visual and audio content is not saved in the replay file, resulting in its very small size. Attempting to watch a replay file in a client with modified or outdated assets may fail to play correctly/accurately. A good rule of thumb is that clients are backwards-compatible with older (asset-wise) replays, and replay files are forwards-compatible with more updated clients, but not vice-versa."
+    ]
+  ]
+}

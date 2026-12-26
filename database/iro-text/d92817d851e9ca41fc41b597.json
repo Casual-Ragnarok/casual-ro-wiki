@@ -1,0 +1,833 @@
+{
+  "url": "https://irowiki.org/wiki/Gunslinger",
+  "revision": 86078,
+  "history": "https://irowiki.org/wiki/Gunslinger?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Gunslinger"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Novice"
+    ],
+    [
+      "tr",
+      "Job Type: | First (Expanded)"
+    ],
+    [
+      "tr",
+      "Job Level: | 70"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Einbroch"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 22"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 133"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 0"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +4 +1 +1 +2 +9 +7"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "Entrusted with the most dangerous weapons of their time, Gunslingers must learn how to use, maintain, and master the powerful tool known as \"firearms\". Propelling a projectile at high speeds using explosive gunpowder, they are able to fire at their enemies with unerring accuracy. Growing up in the polluted city of Einbroch in the Republic of Schwartzvald, they persevere through a difficult political climate and are able to become all the stronger for it. As they hunt down monsters with their powerful firearms, they wonder if change is possible in their lifetime."
+    ],
+    [
+      "p",
+      "Gunslingers are known for their high Ranged Physical Damage and HIT using various Guns, such as Revolvers, Shotguns, Rifles, and Gatling Guns. Gunslingers rely on high DEX to deal damage to monsters with high accuracy and they can either aim for high AGI for ASPD to snipe monsters quickly or high VIT to boost survivability as they decimate monsters with a hail of bullets. LUK may also be viable for critical hit snipers using Rifles."
+    ],
+    [
+      "p",
+      "Much like the Archer, Gunslingers have various kinds of elemental Bullets (like Fire, Wind, or Holy) that deal even more damage to monsters based on their element's weakness. Ammunition, and the ability to create Bullet Cases, can be bought from the Ammunition Dealer located in the Prontera Weapon Shop (prt_in 162/137) prt_in.png ."
+    ],
+    [
+      "h2",
+      "Job Change Guide"
+    ],
+    [
+      "dd",
+      "See Gunslinger Job Change Guide for a full guide."
+    ],
+    [
+      "p",
+      "Once you are a Job Level 10 Novice, you have 2 methods of changing into a Gunslinger:"
+    ],
+    [
+      "li",
+      "Go to the Gunslinger Classroom on the 2nd Floor of Criatura Academy and speak to the NPC named Lusa (iz_ac02 142/84) iz_ac02.png . Select \"Becoming a Gunslinger\" and she will teleport you to the Gunslinger's Guild in Einbroch. Then, follow the Gunslinger Job Change Guide for information."
+    ],
+    [
+      "li",
+      "Alternatively, go to Einbroch Tower at the middle of Einbroch (Einbroch 134/199) Einbroch.png to find the Gunslinger's Guild. Then, follow the Gunslinger Job Change Guide for information."
+    ],
+    [
+      "p",
+      "Regardless of how you Job Change, Master Millar will reward you with a 13180.png Novice Rifle [3], 2 x 12149.png Cartridge, and a 22738.png Silver Bullet Case."
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "h3",
+      "I. Pistol: Desperado"
+    ],
+    [
+      "p",
+      "Recommended stats by Base Level 99:"
+    ],
+    [
+      "li",
+      "STR: 1"
+    ],
+    [
+      "li",
+      "AGI: 1"
+    ],
+    [
+      "li",
+      "VIT: 90"
+    ],
+    [
+      "li",
+      "INT: 60"
+    ],
+    [
+      "li",
+      "DEX: 90"
+    ],
+    [
+      "li",
+      "LUK: 1"
+    ],
+    [
+      "p",
+      "Desperado is a strong and fast AOE skill, only usable with a Pistol-type weapon, that explodes in a 7x7 area around the player for the cost of 10 Bullets per use. You do not need to target a monster to cast this so you can simply move around the map into mobs and spam this skill to kill groups of monsters at a time. You will not need Coins from Coin Flip to use this skill. Trigger Happy Shot and Tracking can also be used to save ammo on single monsters."
+    ],
+    [
+      "p",
+      "Due to all of this and needing no pre-cast time reduction, this is a great newbie-friendly build as long as you can afford ammo as you are even given a Pistol for free when changing to this job from Novice."
+    ],
+    [
+      "p",
+      "DEX remains the primary stat for this build, for damage and accuracy, with VIT for survivability and INT for a larger SP Pool and regen."
+    ],
+    [
+      "p",
+      "Primary Skills: Desperado, Trigger Happy Shot, Tracking"
+    ],
+    [
+      "p",
+      "Complementary Skills: Coin Flip, Increase Accuracy"
+    ],
+    [
+      "h3",
+      "II. Shotgun/Grenade Launcher: Spread Shot"
+    ],
+    [
+      "p",
+      "Recommended stats by Base Level 99:"
+    ],
+    [
+      "li",
+      "STR: 1"
+    ],
+    [
+      "li",
+      "AGI: 1"
+    ],
+    [
+      "li",
+      "VIT: 90"
+    ],
+    [
+      "li",
+      "INT: 60"
+    ],
+    [
+      "li",
+      "DEX: 90"
+    ],
+    [
+      "li",
+      "LUK: 1"
+    ],
+    [
+      "p",
+      "Spread Shot is a strong and fast AOE skill, only usable with Shotgun or Grenade Launcher-type weapons, that explodes in a 9x9 area around the monster targeted for the cost of 5 Bullets per use. You will not need Coins from Coin Flip to use this skill. Crowd Control Shot can be used to keep a single monster at bay by knocking it backwards, and Full Blast can be used to finish off single monsters. The Last Stand buff may be useful for this build if you are on a mobby enough map."
+    ],
+    [
+      "p",
+      "Due to all of this and needing no pre-cast time reduction, this is a great newbie-friendly build as long as you can afford ammo and can get a Shotgun/Grenade Launcher."
+    ],
+    [
+      "p",
+      "DEX remains the primary stat for this build, for damage and accuracy, with VIT for survivability and INT for a larger SP Pool and regen."
+    ],
+    [
+      "p",
+      "Primary Skills: Spread Shot, Crowd Control Shot, Full Blast"
+    ],
+    [
+      "p",
+      "Complementary Skills: Coin Flip, Increase Accuracy, Last Stand"
+    ],
+    [
+      "h3",
+      "III. Critical Auto-Attack"
+    ],
+    [
+      "p",
+      "Recommended stats by Base Level 99:"
+    ],
+    [
+      "li",
+      "STR: 1"
+    ],
+    [
+      "li",
+      "AGI: 90"
+    ],
+    [
+      "li",
+      "VIT: 1"
+    ],
+    [
+      "li",
+      "INT: 1"
+    ],
+    [
+      "li",
+      "DEX: 90"
+    ],
+    [
+      "li",
+      "LUK: 60"
+    ],
+    [
+      "p",
+      "This build is not recommended for leveling due to having to slowly kill monsters one-by-one, but it may be the cheapest build for a new player or chosen by players as a 'for fun' build. While it can be used with any Gun type, it is recommended to use a Pistol or Gatling Gun (with a special mention to Rifles for the increased Crit rate at the cost of ASPD if you have better gear). Pistols can utilize Chain Action (which acts like the Thief class's Double Attack for Guns) for more DPS, while Gatling Guns have access to Gatling Fever for a large boost to ATK and ASPD at the cost of Movement Speed and FLEE."
+    ],
+    [
+      "p",
+      "This build focuses on getting as much DEX, for ranged damage and HIT, and AGI, for ASPD and FLEE, to level by auto-attacking single monsters quickly. LUK will primarily be for increasing the Crit rate and adding small amounts of ATK, but you can forgo this for VIT if desired."
+    ],
+    [
+      "p",
+      "Primary Skills: Chain Action or Gatling Fever"
+    ],
+    [
+      "p",
+      "Complementary Skills: Coin Flip, Increase Accuracy"
+    ],
+    [
+      "h2",
+      "Tips & Tactics"
+    ],
+    [
+      "h3",
+      "General Leveling Strategy"
+    ],
+    [
+      "p",
+      "Below are three suggestions to efficiently level a new character:"
+    ],
+    [
+      "li",
+      "First, get gear and experience for your new character by following this Izlude tutorial guide from the forums (this guide is also listed down below in the Archer equipment section with additional details). Note that you do not need to complete all of these quests, and simply joining the Academy and getting some gear may be all that you need to start. Using the Job Classrooms on the 2nd Floor to more easily reach your Job Change NPC is helpful as well."
+    ],
+    [
+      "li",
+      "Using 19163.png Catherina Von Blood [1], you can level as soon as base level 3-56 in Sunken Ship. Talk to Fisk (alberta 189/151) alberta.png and pay 250z to go to the Sunken Ship alb2trea.png . As an archer, you will be using Arrow Shower."
+    ],
+    [
+      "li",
+      "Without using 19163.png Catherina Von Blood [1], using the Geffen Bounty Board Quests kill Roda Frogs until level 21(they drop sticky webfeet that you can sell to players or turn in for the level 56-71 Eden Group Leveling Quests) , then using the Payon Bounty Board Quests kill Bigfoots until level 41. Then, using the Eden Group Leveling Quests and Geffen Bounty Board Quests, kill Orc Warriors, Orc Ladies, and Orc Babies until level 60. / You can accept multiple quests at one time, however when turning in do note that you cannot gain more than 1 full level from a single quest, so do try to turn the quests in when you have a low exp percentage or after you've job changed if you're job level 49."
+    ],
+    [
+      "h3",
+      "Bullets, Bullet Cases, and Hotkeys"
+    ],
+    [
+      "p",
+      "Placing both your Bullets and Bullet Cases on the hotkey bar will allow players to monitor how many Bullets they have left, open new Bullet Cases with a single key-press, and equip Bullets if you accidentally run out. This can be a life saver in emergency situations."
+    ],
+    [
+      "h3",
+      "Affordable HP Recovery"
+    ],
+    [
+      "p",
+      "When mobbing or tanking groups of monsters, especially for AOE leveling, Healing Items WILL need to be consumed and often even spammed."
+    ],
+    [
+      "p",
+      "Two popular and cheap healing items are Nepeta Cataria and Fresh Fish due to their cheap cost and low weight:"
+    ],
+    [
+      "li",
+      "11602.png Nepeta Cataria can be purchased from Cat Paw Shrimp Merchant in Izlude (izlude 117/165) izlude.png or Prontera (prontera 137/223) prontera.png (or in Lasagna (lasagna 166/117) lasagna.png if starting as a Doram) for only 15z each (11z with max Discount)."
+    ],
+    [
+      "li",
+      "579.png Fresh Fish can be purchased from Cooking Merchant (payon 167/134) payon.png in Payon or Chef's Assistant (alberta 167/134) alberta.png at the docks of Alberta, as well as other cities, for only 250z each (190z with max Discount)."
+    ],
+    [
+      "p",
+      "For a list of Healing Items, a comparison, and a list of a couple popular Healing Items, please see the main article: Healing Items."
+    ],
+    [
+      "h3",
+      "Other Suggestions"
+    ],
+    [
+      "li",
+      "Your next class is a Rebel; you may have to adjust your build accordingly. /"
+    ],
+    [
+      "li",
+      "Use Eden Group Leveling Quests and Bounty Board Quests to find monsters to kill around your level. /"
+    ],
+    [
+      "li",
+      "Use Stat Reset to reset your stats to maximize your damage. /"
+    ],
+    [
+      "li",
+      "Use Skill Reset to rest your skills to maximize your damage. /"
+    ],
+    [
+      "li",
+      "Use Elemental Converters to increase your damage by changing your weapons element that is strong against the monster's element. /"
+    ],
+    [
+      "li",
+      "Use ASPD Potions to greatly increase your killing speed at lower levels. /"
+    ],
+    [
+      "li",
+      "Use the Archer/Mage/Ninja Sniping Maps in Leveling Spots to kill monsters from far away /"
+    ],
+    [
+      "li",
+      "Useful recovery items."
+    ],
+    [
+      "li",
+      "517.png Meat /"
+    ],
+    [
+      "li",
+      "519.png Milk /"
+    ],
+    [
+      "li",
+      "579.png Fresh Fish /"
+    ],
+    [
+      "li",
+      "11602.png Nepeta Cataria /"
+    ],
+    [
+      "li",
+      "579.png Strawberry /"
+    ],
+    [
+      "li",
+      "518.png Honey /"
+    ],
+    [
+      "li",
+      "522.png Mastela Fruit /"
+    ],
+    [
+      "li",
+      "521.png Aloe Leaflet /"
+    ],
+    [
+      "li",
+      "576.png Prickly Fruit /"
+    ],
+    [
+      "li",
+      "526.png Royal Jelly /"
+    ],
+    [
+      "li",
+      "Useful DEX or ATK cards:"
+    ],
+    [
+      "li",
+      "4506.png Dolomedes Card /"
+    ],
+    [
+      "li",
+      "4004.png Drops Card /"
+    ],
+    [
+      "li",
+      "4064.png Zerom Card /"
+    ],
+    [
+      "li",
+      "4043.png Andre Card /"
+    ],
+    [
+      "li",
+      "4281.png Zipper Bear Card /"
+    ],
+    [
+      "li",
+      "Useful long-ranged damage increase card:"
+    ],
+    [
+      "li",
+      "4094.png Archer Skeleton Card /"
+    ],
+    [
+      "li",
+      "Useful cards HP cards:"
+    ],
+    [
+      "li",
+      "4242.png Arc Angeling Card /"
+    ],
+    [
+      "li",
+      "4003.png Pupa Card /"
+    ],
+    [
+      "li",
+      "4382.png Yellow Novus Card /"
+    ],
+    [
+      "li",
+      "Useful Utility cards:"
+    ],
+    [
+      "li",
+      "4053.png Vitata Card /"
+    ],
+    [
+      "li",
+      "4040.png Creamy Card /"
+    ],
+    [
+      "li",
+      "4133.png Raydric Card /"
+    ],
+    [
+      "li",
+      "4279.png Earth Deleter Card /"
+    ],
+    [
+      "li",
+      "4158.png Sky Deleter Card /"
+    ],
+    [
+      "li",
+      "4435.png Zombie Slaughter Card /"
+    ],
+    [
+      "li",
+      "May use any of the following gear based on your budget:"
+    ],
+    [
+      "li",
+      "2873.png Cat Hand Glove [1] /"
+    ],
+    [
+      "li",
+      "5649.png Apple of Archer [1] /"
+    ],
+    [
+      "li",
+      "5293.png Ramen Hat [0] /"
+    ],
+    [
+      "li",
+      "5208.png Rideword Hat [1] /"
+    ],
+    [
+      "li",
+      "18652.png Vanargand Helm [1] /"
+    ],
+    [
+      "li",
+      "5592.png Sigrun's Wings [0] /"
+    ],
+    [
+      "li",
+      "2576.png Heroic Backpack [1]"
+    ],
+    [
+      "h3",
+      "Stat Descriptions"
+    ],
+    [
+      "p",
+      "It is vital that you understand how each status affects your character to play the game well. Below is a summary but go to the Primary Stats page for detailed information. /"
+    ],
+    [
+      "li",
+      "STR - increases ATK of melee weapons, increases Weight Limit, and slightly increases ATK of \"ranged-type\" weapons. /"
+    ],
+    [
+      "li",
+      "AGI - increases Flee, ASPD, and provides resistance to Bleeding and Sleep status effects. /"
+    ],
+    [
+      "li",
+      "VIT - increases Max HP, effectiveness of Healing potions, and resistance to Stun, Poison, Deadly Poison, Burning, and Freezing status effects. /"
+    ],
+    [
+      "li",
+      "INT - increases MATK, Max SP, SP Recovery, and effectiveness of SP potions, decreases Variable Cast Time (VCT), provides resistance to Blind, Silence, and Chaos status effects. /"
+    ],
+    [
+      "li",
+      "DEX - decreases Variable Cast Time (VCT), increases HIT, MATK, ATK of \"ranged-type\" weapons, and slightly increases ATK of \"melee-type\" weapons."
+    ],
+    [
+      "li",
+      "LUK - increases ATK, MATK, CRIT, HIT, Flee, Perfect Dodge, Forging, Potion Creation, Cooking, and provides resistance to Blind, Curse, Frozen, Poison, Silence, Sleep, Stone Curse, and Stun."
+    ],
+    [
+      "p",
+      "Melee Weapons - (Axes, Books, Daggers, Katars, Knuckles, Maces, and Spears) / Ranged Weapons - (Bows, Guns, Instruments, and Whips)"
+    ],
+    [
+      "h2",
+      "Equipment"
+    ],
+    [
+      "h3",
+      "I. Eden Group Equipments Quests"
+    ],
+    [
+      "p",
+      "Complete the Eden Group Equipments Quests to obtain free equipment for your class. These equipment are sufficient to get you to level 99."
+    ],
+    [
+      "h3",
+      "II. Enchanter Mounds Quest"
+    ],
+    [
+      "p",
+      "After creating a Novice character, follow the Enchanter Mounds Quest guide. This will allow you to enchant a 2302.png Cotton Shirt that you get the moment you created your Novice character with Max HP + 100, Max SP +50. You will be talking to Almond J in Izlude (Izlude 108/139) Izlude.png . /"
+    ],
+    [
+      "h3",
+      "III. General Weapon Recommendations"
+    ],
+    [
+      "p",
+      "Gunslingers can use five different types of guns in order to attack and defeat their enemies. While any Gunslinger can use any type of gun, only certain skills can be used with each type of gun available. All guns are two-handed, so Gunslingers can't make use of shields unless they remove their weapon."
+    ],
+    [
+      "h3",
+      "Weapons"
+    ],
+    [
+      "p",
+      "See the Gun page for more detailed info."
+    ],
+    [
+      "h4",
+      "­ Pistols"
+    ],
+    [
+      "p",
+      "Normally the defacto weapon for Gunslingers, the pistol allows for faster base attack speed at a cost of lower HIT and ATK."
+    ],
+    [
+      "h4",
+      "Rifles"
+    ],
+    [
+      "p",
+      "Rifles are stronger than pistols and can come with HIT and CRIT bonuses. However, they are slower (ranking behind Gatling Guns) and are limited in the skills they can work with. To make up for this, the skills that can be performed with a Rifle deal extra damage, compared to when using a Pistol."
+    ],
+    [
+      "h4",
+      "Gatling Guns"
+    ],
+    [
+      "p",
+      "These electro-mechanical weapons are nearly the same in comparison to pistols, slightly slower but offering no loss of Attack Speed. Gatling Guns are centered around auto attacking, its specialized skills focusing on raising attack and attack speed."
+    ],
+    [
+      "h4",
+      "Shotguns"
+    ],
+    [
+      "p",
+      "Shotguns are powerful, pump action weapons that provide splash damage on normal attacks, but at the cost of a very slow attack speed."
+    ],
+    [
+      "h4",
+      "Grenade Launchers"
+    ],
+    [
+      "p",
+      "These monsters pack some of the highest base attack in the game, and allow the use of elemental bullets called \"spheres\". They have the slowest attack speed of all guns, but they have a chance to break armor at close range."
+    ],
+    [
+      "h3",
+      "Armor"
+    ],
+    [
+      "p",
+      "Gunslingers can only wear armor that states that it can be worn by all, or all except Novice. With Battlegrounds, Gunslingers also get exclusive use of the following:"
+    ],
+    [
+      "li",
+      "Elite Shooter's Suit[1]"
+    ],
+    [
+      "h3",
+      "Headgear"
+    ],
+    [
+      "p",
+      "Currently, Gunslingers can wear any headgear that is wearable by non-transcendent Archer class characters, with the exception of caps, goggles, and binoculars."
+    ],
+    [
+      "h3",
+      "Shields"
+    ],
+    [
+      "p",
+      "Gunslingers cannot use shields while equipped with guns, but if they wish, they can remove the weapon and wear a guard."
+    ],
+    [
+      "h3",
+      "Footwear"
+    ],
+    [
+      "p",
+      "Gunslingers can use any footwear equippable by non-transcendent Archer class characters. With Battlegrounds, Gunslingers also get exclusive use of the following:"
+    ],
+    [
+      "li",
+      "Battle Boots[1]"
+    ],
+    [
+      "h3",
+      "Garments"
+    ],
+    [
+      "p",
+      "Gunslingers can use any garment that can be worn by non-transcendent Archer characters. With Battlegrounds, Gunslingers also get exclusive use of the following:"
+    ],
+    [
+      "li",
+      "Sheriff's Manteau[1]"
+    ],
+    [
+      "h3",
+      "Accessories"
+    ],
+    [
+      "p",
+      "Gunslingers can use any accessory that can be worn by non-trans characters. With Battlegrounds, Gunslingers also get exclusive use of the following:"
+    ],
+    [
+      "li",
+      "Sheriff's Badge"
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "dd",
+      "See Skill Reset for information about free skill resets."
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type | Weapon"
+    ],
+    [
+      "tr",
+      "Single Action | The most basic Gunslinger skill. Increases HIT and ASPD when equipped with a gun. | 10 | Passive | -"
+    ],
+    [
+      "tr",
+      "Snake Eyes | Increases HIT and attack range when using guns. | 10 | Passive | -"
+    ],
+    [
+      "tr",
+      "Coin Flip | Flips a coin, and upon success, the user will gain a coin. Upon failure, the user loses a coin. | 5 | Supportive | -"
+    ],
+    [
+      "tr",
+      "Increase Accuracy | Consumes 4 coins to boost the caster's HIT by 20, as well as DEX and AGI by 4 for one minute. | 1 | Supportive | -"
+    ],
+    [
+      "tr",
+      "Last Stand | Consumes 1 coin to increase the caster's ATK by 100, and ASPD by 15% for 15 seconds. | 1 | Supportive | -"
+    ],
+    [
+      "tr",
+      "Gunslinger's Panic | A buff skill that consumes 2 coins. Reduces HIT by 30, damage dealt by long-range attacks by 20% and increases FLEE by 30. Lasts 30 seconds. | 1 | Supportive | -"
+    ],
+    [
+      "tr",
+      "Bull's Eye | Uses 1 Coin to deal 500% damage to Demi Human and Brute enemies. Has a 0.1% chance to inflict Coma status. | 1 | Offensive | -"
+    ],
+    [
+      "tr",
+      "Triple Action | Uses 1 coin to shoot an enemy three times, dealing 450% total damage. | 1 | Offensive | -"
+    ],
+    [
+      "tr",
+      "Magical Bullet | Uses 1 coin to launch a Ghost-property attack that does not consume any bullets. | 1 | Offensive | -"
+    ],
+    [
+      "tr",
+      "Cracker | Uses a single coin to Stun an enemy. The closer the enemy, the higher the success rate. | 1 | Supportive | -"
+    ],
+    [
+      "tr",
+      "Coin Fling | Use up to 5 coins to deal damage to an enemy while reducing the target's DEF stat. | 1 | Supportive | -"
+    ],
+    [
+      "tr",
+      "Chain Action | When normally attacking, adds the chance of dealing double damage. | 10 | Passive | Pistols"
+    ],
+    [
+      "tr",
+      "Trigger Happy Shot | Rapidly fires 5 bullets at an enemy. | 10 | Offensive | Pistols"
+    ],
+    [
+      "tr",
+      "Desperado | Sprays a surrounding area full of lead, hitting enemies anywhere from 0 to 10 times. | 10 | Offensive | Pistols"
+    ],
+    [
+      "tr",
+      "Gatling Fever | Greatly boosts ASPD when casted, at the cost of movement speed and Flee. Must be used with a Gatling-type weapon. | 10 | Supportive | Gatling Guns"
+    ],
+    [
+      "tr",
+      "Tracking | Take aim with a Pistol or Rifle on a target to deal significant damage to a target. | 10 | Offensive | Pistols or Rifles"
+    ],
+    [
+      "tr",
+      "Disarm | Aim at an enemy's appendages to reduce their offensive capabilities. | 5 | Supportive | Pistols or Rifles"
+    ],
+    [
+      "tr",
+      "Wounding Shot | Fires a bullet that is capable of piercing defenses while causing the Bleeding status. | 5 | Offensive | Pistols or Rifles"
+    ],
+    [
+      "tr",
+      "Crowd Control Shot | Fires a blast strong enough to knock back a target 5 cells. | 10 | Offensive | Shotguns"
+    ],
+    [
+      "tr",
+      "Full Blast | Sprays a round of 10 bullets at a single target. | 10 | Offensive | Shotguns"
+    ],
+    [
+      "tr",
+      "Spread Shot | Cover an area with intense fire. Uses 5 bullets. | 10 | Offensive | Shotguns or Grenade Launchers"
+    ],
+    [
+      "tr",
+      "Gunslinger Mine | Launches a grenade onto the ground that acts like a mine. | 10 | Offensive | Grenade Launchers"
+    ],
+    [
+      "h3",
+      "Skill Tree"
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "p",
+      "The bonus to stats given for each job level are listen in the below table."
+    ],
+    [
+      "table",
+      "Job Bonus"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 | +9"
+    ],
+    [
+      "tr",
+      "STR | 32 | 41 | 50 | 64 |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "AGI | 59 |  |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "VIT | 60 |  |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "INT | 52 | 61 |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "DEX | 1 | 6 | 11 | 17 | 25 | 36 | 45 | 55 | 62"
+    ],
+    [
+      "tr",
+      "LUK | 2 | 4 | 12 | 21 | 31 | 51 | 63 |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From Novice Bare Handed 146 −10 Shield -6 +4 Pistol +5 N/A Rifle -5 N/A Shotgun -40 N/A Gatling Gun 0 N/A Grenade Launcher -50 N/A | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✔"
+    ],
+    [
+      "h3",
+      "HP (With 1 VIT)"
+    ],
+    [
+      "tr",
+      "Level HP 1 40 2 47 3 54 4 61 5 69 6 77 7 85 8 94 9 103 10 202 11 212 12 222 13 232 14 243 15 254 16 265 17 277 18 289 19 301 20 316 | Level HP 21 331 22 346 23 364 24 382 25 400 26 420 27 440 28 460 29 490 30 520 31 550 32 580 33 610 34 650 35 680 36 710 37 740 38 770 39 800 40 830 | Level HP 41 865 42 890 43 925 44 955 45 990 46 1,025 47 1,050 48 1,080 49 1,110 50 1,145 51 1,180 52 1,215 53 1,275 54 1,335 55 1,395 56 1,455 57 1,515 58 1,575 59 1,635 60 1,695 | Level HP 61 1,760 62 1,820 63 1,885 64 1,950 65 2,015 66 2,080 67 2,145 68 2,210 69 2,275 70 2,340 71 2,410 72 2,480 73 2,550 74 2,620 75 2,690 76 2,760 77 2,830 78 2,900 79 2,970 80 3,040 | Level HP 81 3,115 82 3,190 83 3,265 84 3,340 85 3,415 86 3,490 87 3,565 88 3,640 89 3,715 90 3,790 91 3,870 92 3,950 93 4,030 94 4,110 95 4,190 96 4,270 97 4,350 98 4,430 99 4,510"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "url": "https://irowiki.org/wiki/Party",
+  "revision": 60408,
+  "history": "https://irowiki.org/wiki/Party?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "Overview"
+    ],
+    [
+      "p",
+      "Parties are groups of up to 12 players made for the purpose of easier leveling and companionship."
+    ],
+    [
+      "p",
+      "To create a party, type /organize \"name of party\". Another way would be to click the \"Party formed\" button in the party window interface and typing the party name in the \"Party Name Registration\" box. You must have level 7 Basic Skill to create a party, and level 5 Basic Skill to join a party."
+    ],
+    [
+      "p",
+      "The player who creates the party is the leader. The leader can remotely invite people to the party by typing /invite \"name of player\" or clicking the \"Party Invitation\" in the party window interface and typing the character name to be invited."
+    ],
+    [
+      "p",
+      "To change the party leader:"
+    ],
+    [
+      "li",
+      "Open the party window (alt-z for shortcut)."
+    ],
+    [
+      "li",
+      "If the party window is locked, unlock it by clicking the button with a padlock icon."
+    ],
+    [
+      "li",
+      "Right-click on the player who you want to make the leader, then choose 'party represent delegation' from the menu."
+    ],
+    [
+      "p",
+      "To leave the party, type /leave or click the \"Party withdrew\" option in the party window interface."
+    ],
+    [
+      "h2",
+      "Setup Options"
+    ],
+    [
+      "h3",
+      "PM Option"
+    ],
+    [
+      "p",
+      "The lock icon on the bottom of the party window will toggle targeting of player names using skills without opening a PM window. When locked, this option is enabled. Each player is able to change this feature for themselves."
+    ],
+    [
+      "h3",
+      "Item Setup"
+    ],
+    [
+      "p",
+      "How to share items:"
+    ],
+    [
+      "li",
+      "Each take: The acquisition of items is restricted based on drop priority."
+    ],
+    [
+      "li",
+      "Party share: Any party member can immediately acquire items, regardless of drop priority."
+    ],
+    [
+      "p",
+      "Item sharing type:"
+    ],
+    [
+      "li",
+      "Individual: The player who acquires the item keeps it."
+    ],
+    [
+      "li",
+      "Shared: Acquired items are shared between party members."
+    ],
+    [
+      "h3",
+      "Experience Setup"
+    ],
+    [
+      "div",
+      "This quest/feature is only available or customized on iRO.Players on other servers should note that some of the following information may not be applicable to their server."
+    ],
+    [
+      "p",
+      "Experience setup can be changed at any time (as long as the party leader is on and all online members are within 15 Base Levels)."
+    ],
+    [
+      "li",
+      "Each Take: Party members only gain EXP for monsters they do damage to."
+    ],
+    [
+      "li",
+      "Even Share: EXP is split between party members. For example, if a Wizard is sharing with a Priest and Monk, the experience gained by the monsters killed by all three will be equally distributed between the three of them. In a party of more than 2 characters, there is a 20% EXP bonus per character beyond 2. Only people within 15 Base Levels of each other can share."
+    ],
+    [
+      "tr",
+      "Characters | Total EXP | Per Person"
+    ],
+    [
+      "tr",
+      "2 | 120% | 60%"
+    ],
+    [
+      "tr",
+      "3 | 140% | 47%"
+    ],
+    [
+      "tr",
+      "4 | 160% | 40%"
+    ],
+    [
+      "tr",
+      "5 | 180% | 36%"
+    ],
+    [
+      "tr",
+      "6 | 200% | 33%"
+    ],
+    [
+      "tr",
+      "7 | 220% | 31%"
+    ],
+    [
+      "tr",
+      "8 | 240% | 30%"
+    ],
+    [
+      "tr",
+      "9 | 260% | 29%"
+    ],
+    [
+      "tr",
+      "10 | 280% | 28%"
+    ],
+    [
+      "tr",
+      "11 | 300% | 27%"
+    ],
+    [
+      "tr",
+      "12 | 320% | 27%"
+    ],
+    [
+      "h2",
+      "Search System"
+    ],
+    [
+      "h3",
+      "Making a Listing"
+    ],
+    [
+      "li",
+      "Use the \"/recruit\" command to bring up the party booking creation window."
+    ],
+    [
+      "li",
+      "Choose desired classes, level, leveling area and roles. A maximum of 6 different classes can be selected at once."
+    ],
+    [
+      "li",
+      "After hitting OK, a new \"Searching\" window will appear. To modify your listing, hit the modify button."
+    ],
+    [
+      "li",
+      "Once you are finished putting together your party, hit the cancel button to close the listing."
+    ],
+    [
+      "h3",
+      "Finding a Party"
+    ],
+    [
+      "li",
+      "Click on the \"Booking\" button underneath the character infobox or use the \"/booking\" command."
+    ],
+    [
+      "li",
+      "Input desired parameters and hit \"Search\"."
+    ],
+    [
+      "li",
+      "A list of available parties will appear, and you can contact the person who created the listing."
+    ]
+  ]
+}

@@ -1,0 +1,825 @@
+{
+  "url": "https://irowiki.org/wiki/Biolo",
+  "revision": 87307,
+  "history": "https://irowiki.org/wiki/Biolo?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Biolo"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Geneticist"
+    ],
+    [
+      "tr",
+      "Job Type: | 4-2"
+    ],
+    [
+      "tr",
+      "Job Level: | 55"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Verus"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 15"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 80"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 0"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +5 +6 +7 +13 +8 +4"
+    ],
+    [
+      "tr",
+      "Talent Bonuses"
+    ],
+    [
+      "tr",
+      "POW STA WIS SPL CON CRT +4 +3 +4 +4 +6 +10"
+    ],
+    [
+      "p",
+      "Biolo, the advanced class for Geneticist, is an expert in Biotechnology. They can summon various plant-based creatures to help them in battle. In addition, Biolo is capable of supporting allies with various potions and skills."
+    ],
+    [
+      "h2",
+      "Job Change Guide"
+    ],
+    [
+      "p",
+      "See Biolo Job Change Guide for detailed information."
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "pre",
+      "NOTE: While all listed gears in this section are viable for usage, it is encouraged to test the item combinations you desire for your character first by going to the iRO Wiki Calculator, consult any knowledgeable players in your group or in iRO Wiki Discord, or read forum/watch video guides before purchasing any item included in this list."
+    ],
+    [
+      "pre",
+      "Until this page is actually updated, you can refer to Jefuu's Guide to Geneticist > Biolo for a current idea of builds and equipment."
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "p",
+      "See Alchemist Skills or Biochemist for 2nd class Skills. See Geneticist Skills for 3rd class Skills."
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Crafting Skills"
+    ],
+    [
+      "tr",
+      "Bionic Pharmacy | Create medicines and catalysts used for 4th job skills. Each cast consumes a 1000275.png Beaker . | 1 | Active"
+    ],
+    [
+      "tr",
+      "Bionics Mastery | Increased stats of summoned creatures such as Create Creeper , Create Wooden Warrior , Create Wooden Fairy and Create Hell Tree . | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Equipment Protection Skills"
+    ],
+    [
+      "tr",
+      "Group Protection | Protects weapons and equipment of the caster and nearby party members from being stripped or destroyed. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Full Shadow Protection | Protects shadow equipment of the target from being stripped or destroyed. | 4 | Supportive"
+    ],
+    [
+      "tr",
+      "Summon Skills"
+    ],
+    [
+      "tr",
+      "Create Creeper | Summons a tough vine monster to aid you in combat. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Create Wooden Warrior | Summons a large warrior golem made of hardy wood to aid you in combat. Enhances Cart Cannon and Cart Tornado when summoned. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Create Wooden Fairy | Summons a whimsical fairy golem made of hardy wood to aid you in combat. Enhances Spore Explosion when summoned. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Create Hell Tree | Summons a massive tree from hell, which can attack with an AOE skill and buffs their master every 40 seconds. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Combat Science Skills"
+    ],
+    [
+      "tr",
+      "Acidified Zone Earth | Throw an 1000277.png Earth Acid Bottle at an enemy, inflicting a 7 hit Earth element ranged physical damage to the target and its surrounding area. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Acidified Zone Wind | Throw a 1000278.png Gale Acid Bottle at an enemy, inflicting a 7 hit Wind element ranged physical damage to the target and its surrounding area. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Acidified Zone Water | Throw an 1000279.png Icicle Acid Bottle at an enemy, inflicting a 7 hit Water element ranged physical damage to the target and its surrounding area. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Acidified Zone Fire | Throw a 1000276.png Flame Acid Bottle at an enemy, inflicting a 7 hit Fire element ranged physical damage to the target and its surrounding area. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Explosive Powder | Scatters a volatile powder that explodes on contact, dealing Melee Physical damage to enemies surrounding the user for 3 hits. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Mayhemic Thorns | Summons a giant, thorny plant to attack a target and the surrounding area, dealing Ranged Physical damage within range for 3 hits. Has a chance to critical hit. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Buff Skills"
+    ],
+    [
+      "tr",
+      "Research Report | Prepares and presents a report of the caster's research. Improves Acidified Zone Skills and increases damage against Formless and Plant race monsters when using them. Also increases the number of times Explosive Powder and Mayhemic Thorns hit. | 1 | Supportive"
+    ],
+    [
+      "h3",
+      "Skill Tree"
+    ],
+    [
+      "h3",
+      "Job & Talent Bonuses"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 | +9 | +10 | +11 | +12"
+    ],
+    [
+      "tr",
+      "STR | 18 | 35 | 36 | 41 | 50 |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "AGI | 9 | 21 | 30 | 40 | 41 | 48 |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "VIT | 5 | 8 | 11 | 16 | 19 | 25 | 26 | 42 |  |  |  | "
+    ],
+    [
+      "tr",
+      "INT | 1 | 2 | 8 | 13 | 24 | 35 | 36 | 37 | 42 | 45 | 46 | 48"
+    ],
+    [
+      "tr",
+      "DEX | 3 | 7 | 14 | 20 | 29 | 37 | 40 | 44 |  |  |  | "
+    ],
+    [
+      "tr",
+      "LUK | 17 | 32 | 44 | 49 |  |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "POW | 18 | 21 | 25 | 27 | 33 | 38 |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "STA | 4 | 23 | 49 | 45 | 52 |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "WIS | 10 | 27 | 39 | 43 |  |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "SPL | 4 | 15 | 34 |  |  |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "CON | 6 | 11 | 19 | 22 | 31 | 47 |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "CRT | 2 | 12 | 15 | 24 | 28 | 29 | 32 | 39 | 44 | 50 |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From 2nd Class Bare Handed 156 0 Shield -4 0 Dagger -10 0 Sword (One Handed) -4 +1 Axe (One Handed) -11 −6 Axe (Two Handed) -11 +1 Mace -5 0 | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✔"
+    ],
+    [
+      "h3",
+      "Mayhemic Thorns (2026)"
+    ],
+    [
+      "p",
+      "Summons the giant thorn plant to the target and strike the surrounding area, deals long ranged physical damage to target and surrounding enemies around the target with the range for 3 hits."
+    ],
+    [
+      "p",
+      "Deals higher damage for 4 hits when using under Research Report buff."
+    ],
+    [
+      "p",
+      "Damage is additionally increased according to the user's base level and POW, and critical damage is applied according to the user's critical probability."
+    ],
+    [
+      "p",
+      "In the case of critical damage, half of the total critical damage increase options are applied."
+    ],
+    [
+      "h4",
+      "Talent / Stats"
+    ],
+    [
+      "tr",
+      "Talent / Stat | Amount | Notes"
+    ],
+    [
+      "tr",
+      "Stats"
+    ],
+    [
+      "tr",
+      "STR | 125-130 | Base ATK source and damage."
+    ],
+    [
+      "tr",
+      "AGI | 30-90 | Increases Aspd, to reuse skill faster in combination with cooldown reduction gears.However, easily reachable with current gears."
+    ],
+    [
+      "tr",
+      "VIT | 70-80 | Freely adjust according to your playstyle"
+    ],
+    [
+      "tr",
+      "INT | 30-40 | This build requires a lot of SP use but can be remedied with SP leech effects/potions."
+    ],
+    [
+      "tr",
+      "DEX | 100-110 | Long Range Damage source"
+    ],
+    [
+      "tr",
+      "LUK | 125-130 | Increases Crit Rate and gives various bonuses in combination with Cards / Equips."
+    ],
+    [
+      "tr",
+      "Talents"
+    ],
+    [
+      "tr",
+      "POW | 100 | Main source of damage post 200."
+    ],
+    [
+      "tr",
+      "STA | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "WIS | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "SPL | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "CON | 35 | Extra P.ATK."
+    ],
+    [
+      "tr",
+      "CRT | 100 | Boosts crit damage modifier."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h4",
+      "Equipments"
+    ],
+    [
+      "tr",
+      "Equip | Best in Slot? | Card Options | Comments"
+    ],
+    [
+      "tr",
+      "Headgear (Upper)"
+    ],
+    [
+      "tr",
+      "401290.png +14 (A) Bankrupt Headgear [1] | ❌ | Card Zipper Bear Car 4281.png Card Holden Card 4343.png 314680.png S2 Vellgunde Resonance (Melee) Lv2 | Good early headgear for merchant class"
+    ],
+    [
+      "tr",
+      "400381.png +14 (A) Crown of Good and Evil (Biolo) [1] | ❌ | Card Abysmal King Dramoh Card 300150.png 314680.png S2 Vellgunde Resonance (Melee) Lv2 | Combo with 500065.png Blood Rapier [2] Enchant with 312021.png Evil Spell [Slot 3] Enchant with 29081.png Acute Lv. 1 to 29083.png Acute Lv. 3 [Slot 4]"
+    ],
+    [
+      "tr",
+      "400974.png +14 (A) Future Yoyo King Hat [1] | ✅ | Card Abysmal King Dramoh Card 300150.png 314680.png S2 Vellgunde Resonance (Melee) Lv2 | Set bonus with 9016.png Yoyo Egg"
+    ],
+    [
+      "tr",
+      "401043.png +14 (A) Kiel Successor Doll [1] | ✅ | 314680.png S2 Vellgunde Resonance (Melee) Lv2 Card Kiel-D-01 Card 4403.png Card Sealed Kiel Card 4480.png | Set bonus with 9118.png Aliot Egg"
+    ],
+    [
+      "tr",
+      "401002.png +14 (A) Boitata Cap [1] | ✅ | Card Abysmal King Dramoh Card 300150.png 314680.png S2 Vellgunde Resonance (Melee) Lv2 | Enable Level 5 Venom Impression"
+    ],
+    [
+      "tr",
+      "Headgear (Middle)"
+    ],
+    [
+      "tr",
+      "19437.png Little Garden or 410615.png Little Garden-LT | ❌ | None | Good source of ATK and critical damage based on base LUK ."
+    ],
+    [
+      "tr",
+      "410254.png Ancient Morocc Noble Jewelry [1] or 410553.png Ancient Morocc Noble Jewelry-LT [1] | ✅ | Card Marduk Card 4112.png 314680.png S2 Vellgunde Resonance (Melee) Lv2 Card Pharaoh Card 4148.png | Good source of ATK. Also increases damage and helps with ACD reduction if paired with Marduk or Pharaoh card."
+    ],
+    [
+      "tr",
+      "410531.png Hero Follower Mask [1] | ✅ | 314680.png S2 Vellgunde Resonance (Melee) Lv2 | Provide lot of stats. Set bonus with 500039.png Red Lotus Sword-LT"
+    ],
+    [
+      "tr",
+      "410345.png Smiling Eyes [1] | ✅ | 314680.png S2 Vellgunde Resonance (Melee) Lv2 | Good source of ATK % and physical damage based on base LUK ."
+    ],
+    [
+      "tr",
+      "Headgear (Lower)"
+    ],
+    [
+      "tr",
+      "420388.png Grey Wolf Cub in Mouth | ❌ | None | Some talent stats and MHP. For every 10 base levels , increases physical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "420605.png True Gangster Scarf | ❌ | None | Provide great amount of raw ATK. Include with 15% drop rate chance, good for farming build."
+    ],
+    [
+      "tr",
+      "420438.png Constellation Orb | ❌ | None | Set bonus with 450169.png Nebula Armor of Power [1]"
+    ],
+    [
+      "tr",
+      "420569.png Cosmic Star Blessing | ✅ | None | Set bonus with 310676.png Star Clust POW Lv.3 Set bonus with 310685.png Star Clust CRT Lv.3"
+    ],
+    [
+      "tr",
+      "420390.png Khon (Rock) | ✅ | 27421.png Shard of Strength Jewel 27423.png Shard of Dexterity Jewel or any | Enchant with 313579.png Diamond of Fatality Lv1 to 314020.png Diamond of Fatality Lv2 [Slot 2] [Slot 3] and [Slot 4]"
+    ],
+    [
+      "tr",
+      "Armor"
+    ],
+    [
+      "tr",
+      "450356.png +13 Abyss Lake Roaring Armor [1] | ❌ | Card Angry Nine Tail Card 27082.png Card Detardeurus Card 4386.png Card Boitata Card 27126.png if use 401002.png Boitata Cap [1] Card Simulation Juncea Card 300378.png if use 480681.png Juncea Follower Wing [1] | Good source of damage and All Stats increase for VCT."
+    ],
+    [
+      "tr",
+      "450338.png +13 Screaming Ghost Party [1] | ❌ | Card Angry Nine Tail Card 27082.png Card Boitata Card 27126.png if use 401002.png Boitata Cap [1] Card Simulation Juncea Card 300378.png if use 480681.png Juncea Follower Wing [1] | Good source of damage and All Stats increase for VCT."
+    ],
+    [
+      "tr",
+      "450169.png +14 (A) Nebula Armor of Power [1] | ❌ | Card Angry Nine Tail Card 27082.png Card Boitata Card 27126.png if use 401002.png Boitata Cap [1] Card Simulation Juncea Card 300378.png if use 480681.png Juncea Follower Wing [1] | Enchant with 29006.png Rune of Luck Lv 1 to 29008.png Rune of Luck Lv 3 [Slot 4] Enchant with 310733.png Nebula Sharp Lv.1 to 310735.png Nebula Sharp Lv.3 [Slot 3] Enchant with 310674.png Star Clust POW Lv.1 to 310676.png Star Clust POW Lv.3 [Slot 2] or Enchant with 310683.png Star Clust CRT Lv.1 to 310685.png Star Clust CRT Lv.3 [Slot 2]"
+    ],
+    [
+      "tr",
+      "450358.png +14 (A) or more Abyss Lake Roaring Armor-LT [1] | ✅ | Card Angry Nine Tail Card 27082.png Card Detardeurus Card 4386.png Card Boitata Card 27126.png if use 401002.png Boitata Cap [1] Card Simulation Juncea Card 300378.png if use 480681.png Juncea Follower Wing [1] | Enchant with 29006.png Rune of Luck Lv 1 to 29008.png Rune of Luck Lv 3 [Slot 4] Enchant with 310733.png Nebula Sharp Lv.1 to 310735.png Nebula Sharp Lv.3 [Slot 3] Enchant with 310674.png Star Clust POW Lv.1 to 310676.png Star Clust POW Lv.3 [Slot 2] or Enchant with 310683.png Star Clust CRT Lv.1 to 310685.png Star Clust CRT Lv.3 [Slot 2]"
+    ],
+    [
+      "tr",
+      "450516.png +14 (A) Thorn Armor [1] | ✅ | Card Angry Nine Tail Card 27082.png Card Rotten Wood Card 300170.png Card Boitata Card 27126.png if use 401002.png Boitata Cap [1] Card Simulation Juncea Card 300378.png if use 480681.png Juncea Follower Wing [1] | BIS armor, reduce the cooldown of Mayhemic Thorns Provide a lot of talent stats and boost damage of Mayhemic Thorns ."
+    ],
+    [
+      "tr",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "500039.png +14 (A) Red Lotus Sword-LT [2] | ❌ | Card White Knight Card 4608.png Card Polluted Wander Man Card 27361.png Card Baphomet Card 4147.png if use 480479.png Royal Prontera Cape [1] Card Gan Ceann Card 300240.png Card Abysmal Knight Card 4140.png for MVPing. | Combo with 490787.png Dragon Thorns Plant Hero [1] for cooldown reduction."
+    ],
+    [
+      "tr",
+      "500065.png +14 (A) Blood Rapier [2] | ❌ | Card White Knight Card 4608.png Card Polluted Wander Man Card 27361.png Card Baphomet Card 4147.png if use 480479.png Royal Prontera Cape [1] Card Gan Ceann Card 300240.png Card Abysmal Knight Card 4140.png for MVPing. | Enchant with 4818.png Sharp 1 to 4844.png Sharp 5 [Slot 4] Enchant with 4832.png Expert Archer 1Lv to 4836.png Expert Archer 5Lv [Slot 3]"
+    ],
+    [
+      "tr",
+      "500054.png +14 (A) Dim Glacier Sword [1] or 590047.png +14 (A) Dim Glacier Mace [1] | ❌ | Card White Knight Card 4608.png Card Polluted Wander Man Card 27361.png Card Baphomet Card 4147.png if use 480479.png Royal Prontera Cape [1] Card Gan Ceann Card 300240.png Card Abysmal Knight Card 4140.png for MVPing. | Enchant with: 311448.png Glacier Flower Spell (Mayhemic Thorns) [Slot 4] 311448.png Glacier Flower Spell (Mayhemic Thorns) [Slot 3] 311449.png Glacier Power (Physical) Lv1 to 311453.png Glacier Power (Physical) Lv5 [Slot 2] Combo with 491010.png Dim Glacier Ring of Resonance (Biolo) [1]"
+    ],
+    [
+      "tr",
+      "520062.png +14/15 (A) Thorn Breaker [3] | ✅ | Card Tendrillion Card 4463.png Card Greater Special Alnoldi Card 300086.png Card Nepenthes Card 4470.png Card Gan Ceann Card 300240.png Card White Knight Card 4608.png Card Polluted Wander Man Card 27361.png Card Baphomet Card 4147.png if use 480479.png Royal Prontera Cape [1] Card Abysmal Knight Card 4140.png for MVPing. | Crucial set to eliminate Mayhemic Thorns cooldown. Provide huge skill damage for skill and give HP leech."
+    ],
+    [
+      "tr",
+      "Shield"
+    ],
+    [
+      "tr",
+      "460066.png +14 (A) Fake Alloy Pot-LT [1] | ❌ | Card Khalitzburg Knight Card 4609.png Card Jormungandr Sanctum Guardian Card 300465.png Card Silva Papilia Card 300099.png if use 450516.png Thorn Armor [1] | Combo with 490628.png Fake Alloy G for Mayhemic Thorn skill damage."
+    ],
+    [
+      "tr",
+      "460138.png +14 (A) Trap Follower Shield [1] | ✅ | Card Scout Basilisk Card 4660.png Card Khalitzburg Knight Card 4609.png Card Jormungandr Sanctum Guardian Card 300465.png Card Silva Papilia Card 300099.png if use 450516.png Thorn Armor [1] | Provide great amount of raw ATK . Enchant using 105820.png Follower Enchant Rune for Long Range Damage or Critical Damage."
+    ],
+    [
+      "tr",
+      "460117.png +14 (A) Dragonic Shield [1] | ✅ | Card Khalitzburg Knight Card 4609.png Card Jormungandr Sanctum Guardian Card 300465.png Card Silva Papilia Card 300099.png if use 450516.png Thorn Armor [1] | Provide great amount of long range damage."
+    ],
+    [
+      "tr",
+      "Garment"
+    ],
+    [
+      "tr",
+      "480023.png +11 or more Arabian Manteau [1] | ❌ | Card Happiness Giver Card 300271.png Card Galensis Card 300261.png Card A-ji and Geffen Card 300551.png | Good source of crit and critical damage."
+    ],
+    [
+      "tr",
+      "480479.png +14 (A) or more Royal Prontera Cape [1] | ❌ | Card Happiness Giver Card 300271.png Card Galensis Card 300261.png Card A-ji and Geffen Card 300551.png | Good source of ATK and other talent stats. Increases physical damage by a LOT. Provides All Stats + 15 and ACD reduction."
+    ],
+    [
+      "tr",
+      "480557.png +14 (A) Black Cat Backpack [1] | ❌ | Card Happiness Giver Card 300271.png Card Galensis Card 300261.png Card A-ji and Geffen Card 300551.png | Good source of ATK , CRI and other talent stats. Increases critical damage by a LOT."
+    ],
+    [
+      "tr",
+      "480540.png +14 (A) Royal Alberta Cape [1] | ❌ | Card Happiness Giver Card 300271.png Card Galensis Card 300261.png Card A-ji and Geffen Card 300551.png | Good source of long range damage Combo with 490927.png Royal Necklace [1] Enchantable with 106104.png Royal Medal Enchant Rune"
+    ],
+    [
+      "tr",
+      "480681.png +15 (A) Juncea Follower Wing [1] | ✅ | Card Happiness Giver Card 300271.png Card Galensis Card 300261.png Card A-ji and Geffen Card 300551.png | High damage output from huge amount of property modifier. Provide high amount of talent stats."
+    ],
+    [
+      "tr",
+      "Shoes"
+    ],
+    [
+      "tr",
+      "470097.png +14 Demon Hunter Shoes [1] | ❌ | Card Abysmal Merman Card 300144.png Card Entangled Intermediate Rgan Card 300380.png Card Chaotic Baphomet Junior Card 27335.png (If use 480479.png Royal Prontera Cape [1] ). Card Lady Tanee Card 4376.png (If use 520062.png Thorn Breaker [3] and 400974.png Future Yoyo King Hat [1] ). Card Faceworm Queen Card 27164.png (If use 490791.png Faceworm Queen Scale [1] ). | Provides MoT Effect - Penetrates physical defense and increases damage depending on enemies' defense. Also provides some ATK %."
+    ],
+    [
+      "tr",
+      "470289.png +12 (B) or more Ancient Mechanic Greaves [1] | ❌ | Card Abysmal Merman Card 300144.png Card Entangled Intermediate Rgan Card 300380.png Card Chaotic Baphomet Junior Card 27335.png (If use 480479.png Royal Prontera Cape [1] ). Card Lady Tanee Card 4376.png (If use 520062.png Thorn Breaker [3] and 400974.png Future Yoyo King Hat [1] ). Card Faceworm Queen Card 27164.png (If use 490791.png Faceworm Queen Scale [1] ). | Good source of ATK , POW and other talent stats. Increases physical damage by a LOT and reduces fixed casting time by 0.7 second."
+    ],
+    [
+      "tr",
+      "470355.png +14 (A) Pantheon Boots [1] | ✅ | Card Abysmal Merman Card 300144.png Card Entangled Intermediate Rgan Card 300380.png Card Chaotic Baphomet Junior Card 27335.png (If use 480479.png Royal Prontera Cape [1] ). Card Lady Tanee Card 4376.png (If use 520062.png Thorn Breaker [3] and 400974.png Future Yoyo King Hat [1] ). Card Faceworm Queen Card 27164.png (If use 490791.png Faceworm Queen Scale [1] ). | Good source of ATK , POW and other talent stats. Increases physical damage by a LOT and reduces fixed casting time by 0.5 second."
+    ],
+    [
+      "tr",
+      "470345.png +14 (A) Legendary Dragon Shoes [1] | ✅ | Card Abysmal Merman Card 300144.png Card Entangled Intermediate Rgan Card 300380.png Card Chaotic Baphomet Junior Card 27335.png (If use 480479.png Royal Prontera Cape [1] ). Card Lady Tanee Card 4376.png (If use 520062.png Thorn Breaker [3] and 400974.png Future Yoyo King Hat [1] ). Card Faceworm Queen Card 27164.png (If use 490791.png Faceworm Queen's Scale [1] ). | Combo with 450358.png Abyss Lake Roaring Armor-LT [1] Provide a lot of ATK and POW . Increases physical damage by a LOT and reduces fixed casting time by 1 second."
+    ],
+    [
+      "tr",
+      "470414.png +14 (A) Cycle Follower Greaves [1] | ✅ | Card Abysmal Merman Card 300144.png Card Entangled Intermediate Rgan Card 300380.png Card Chaotic Baphomet Junior Card 27335.png (If use 480479.png Royal Prontera Cape [1] ). Card Lady Tanee Card 4376.png (If use 520062.png Thorn Breaker [3] and 400974.png Future Yoyo King Hat [1] ). Card Faceworm Queen Card 27164.png (If use 490791.png Faceworm Queen's Scale [1] ). | Provide a lot of damage modifier such as critical damage, long range damage and size modifier."
+    ],
+    [
+      "tr",
+      "Accessories"
+    ],
+    [
+      "tr",
+      "490243.png Ring of Silver Claw [1] | ❌ | Card Void Mimic Card 300278.png Card Midrange Rgan Card 300368.png Card Lowest Rgan Card 300366.png | Crit + 50 and increases critical damage."
+    ],
+    [
+      "tr",
+      "490545.png Overdrive Rampage [1] | ❌ | Card Void Mimic Card 300278.png Card Midrange Rgan Card 300368.png | Good source of physical damage and ATK ."
+    ],
+    [
+      "tr",
+      "490628.png Fake Alloy G Module [1] | ❌ | Card Void Mimic Card 300278.png Card Midrange Rgan Card 300368.png | Combo with 460066.png Fake Alloy Pot-LT [1]"
+    ],
+    [
+      "tr",
+      "490927.png Royal Necklace [1] | ❌ | Card Void Mimic Card 300278.png Card Midrange Rgan Card 300368.png | Combo with 480540.png Royal Alberta Cape [1]"
+    ],
+    [
+      "tr",
+      "490787.png Dragon Thorns Plant Hero [1] | ✅ | Card Void Mimic Card 300278.png Card Midrange Rgan Card 300368.png | Combo with 500039.png Red Lotus-LT [1] MUST enchant with 314204.png Heroic Geneticist [1] for Mayhemic Thorns' cooldown reduction. Enchant with 314205.png Biolo Spirit [1]"
+    ],
+    [
+      "tr",
+      "491010.png Dim Glacier Ring of Resonance (Biolo) [1] | ✅ | Card Void Mimic Card 300278.png Card Midrange Rgan Card 300368.png Card Lowest Rgan Card 300366.png | Combo with 500054.png Dim Glacier Sword [1] or 590047.png Dim Glacier Mace [1] Enchant with 315162.png Biolo Dim Crystal [Slot 2] Enchant with 310706.png Star Sharp Lv5 or Enchant with 310701.png Star M.Archer Lv5 or [Slot 3] Enchant with 4836.png Expert Archer Lv5 [Slot 4]"
+    ],
+    [
+      "tr",
+      "490857.png Ring of Evil (Biolo) [1] | ✅ | Card Void Mimic Card 300278.png Card Midrange Rgan Card 300368.png Card Lowest Rgan Card 300366.png | Increase Talent Stats and physical damage greatly. Combo with 500065.png Blood Rapier [2] Combo set to eliminate Mayhemic Thorns cooldown. Combo with 312021.png Evil Spell When using Mayhemic Thorns , 30% chance to autocast Storm Slash level 1 or learned level ."
+    ],
+    [
+      "tr",
+      "490791.png Faceworm Queen's Scale [1] | ✅ | Card Faceworm Card 27163.png Card Lowest Rgan Card 300366.png Card Void Mimic Card 300278.png | Increase POW, CON, critical damage and physical damage greatly."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "p",
+      "Armor"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24679.png Maximum Mammoth Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24663.png Full Penetration Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24872.png Full Power Shadow Armor | 200 | 10"
+    ],
+    [
+      "tr",
+      "24828.png M. Biolo Shadow Armor [Enchant with 312228.png BO Soul (Mayhemic Thorns) ] | 200 | 10"
+    ],
+    [
+      "tr",
+      "1270009.png Bow Master Shadow Armor | 200 | 10"
+    ],
+    [
+      "tr",
+      "1270013.png Fatal Master Shadow Armor | 200 | 10"
+    ],
+    [
+      "p",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24755.png Concentration Shadow Weapon | 1 | 10"
+    ],
+    [
+      "tr",
+      "24751.png Physical Power Shadow Weapon | 1 | 10"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | 200 | 10"
+    ],
+    [
+      "tr",
+      "24881.png Corrupted Shadow Weapon | 1 | 10"
+    ],
+    [
+      "p",
+      "Shield"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24756.png Concentration Shadow Shield | 1 | 10"
+    ],
+    [
+      "tr",
+      "24752.png Physical Power Shadow Shield | 1 | 10"
+    ],
+    [
+      "tr",
+      "24793.png Master Shadow Shield | 200 | 10"
+    ],
+    [
+      "tr",
+      "1270048.png Corrupted Shadow Shield | 1 | 10"
+    ],
+    [
+      "p",
+      "Shoes"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24680.png Maximum Mammoth Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24664.png Full Penetration Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24873.png Full Power Shadow Shoes | 200 | 10"
+    ],
+    [
+      "tr",
+      "24829.png M. Biolo Shadow Shoes [Enchant with 312228.png BO Soul (Mayhemic Thorns) ] | 200 | 10"
+    ],
+    [
+      "tr",
+      "1270010.png Bow Master Shadow Shoes | 200 | 10"
+    ],
+    [
+      "tr",
+      "1270014.png Fatal Master Shadow Shoes | 200 | 10"
+    ],
+    [
+      "p",
+      "Pendant"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24682.png Maximum Mammoth Shadow Pendant | 1 | 10"
+    ],
+    [
+      "tr",
+      "24662.png Full Penetration Shadow Pendant | 1 | 10"
+    ],
+    [
+      "tr",
+      "24876.png Focusing Shadow Pendant | 200 | 10"
+    ],
+    [
+      "tr",
+      "24803.png M. Biolo Shadow Pendant [Enchant with 312228.png BO Soul (Mayhemic Thorns) ] | 200 | 10"
+    ],
+    [
+      "tr",
+      "1270012.png Bow Master Shadow Pendant | 200 | 10"
+    ],
+    [
+      "tr",
+      "1270016.png Fatal Master Shadow Pendant | 200 | 10"
+    ],
+    [
+      "p",
+      "Earring"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24681.png Maximum Mammoth Shadow Earring | 1 | 10"
+    ],
+    [
+      "tr",
+      "24661.png Full Penetration Shadow Earring | 1 | 10"
+    ],
+    [
+      "tr",
+      "24877.png Focusing Shadow Earring | 200 | 10"
+    ],
+    [
+      "tr",
+      "24830.png M. Biolo Shadow Earring [Enchant with 312228.png BO Soul (Mayhemic Thorns) ] | 200 | 10"
+    ],
+    [
+      "tr",
+      "1270011.png Bow Master Shadow Earring | 200 | 10"
+    ],
+    [
+      "tr",
+      "1270015.png Fatal Master Shadow Earring | 200 | 10"
+    ],
+    [
+      "h4",
+      "Costume"
+    ],
+    [
+      "li",
+      "313324.png Biolo Stone (Garment)"
+    ],
+    [
+      "li",
+      "Set with 311008.png Geneticist Stone (Upper) , 311009.png Geneticist Stone (Middle) and 311010.png Geneticist Stone (Lower)."
+    ],
+    [
+      "li",
+      "311354.png Critical Stone (Dual) [OPTIONAL]"
+    ],
+    [
+      "h3",
+      "Explosive Powder (2026)"
+    ],
+    [
+      "p",
+      "Coming soon."
+    ],
+    [
+      "h3",
+      "Acidified Zone (2026)"
+    ],
+    [
+      "p",
+      "Coming soon."
+    ],
+    [
+      "h2",
+      "Homunculus S"
+    ],
+    [
+      "dd",
+      "Main article: Homunculus S"
+    ],
+    [
+      "pre",
+      "NOTE: The section below may be outdated due to numerous changes since it was originally written. Do not be surprised if some of the descriptions differ from the other reputable website contents or current in-game descriptions and/or functions of this system."
+    ],
+    [
+      "p",
+      "Here is a quick breakdown of the homunculus and their uses:"
+    ],
+    [
+      "li",
+      "Eira (Scope: PvM, PvP and MVP) - Being one of the unfavorite Homunculi S that doesn't get enough attention, Eira should by no means be ignored. She has Overed Boost, which temporarily provides her owner with ludicrous amounts of Flee Rate (sets Flee Rate to 500 when mastered), which can make a big difference in dire situations. And in case of a defeat, Eira can be a great backup. With Light of Regenerate, she'll bring her owner back to life. On the other hand, Eira is the fastest Loyalty farming Homunculus S ever due to how Overed Boost can make her hungry really fast. Some of Eira's skills also need certain Loyalty levels, so it's best to breed it from a basic Homunculus that has \"Loyalty consuming skills\" like Self-Destruction or S.B.R.44."
+    ],
+    [
+      "li",
+      "Bayeri (Scope: PvM) - A sturdy unicorn with attitude. Bayeri uses Stein Wand to protect his owner and provides Holy property area damage. However, its biggest weakness is that Heilage Stange is interruptable, which makes it an unpopular choice of Homunculus S amongst most Geneticists. Its skills, when not interrupted, can be useful for leveling, but not so useful for much else. Although Stahl Horn could be useful for PvP, there are better options availble to go with."
+    ],
+    [
+      "li",
+      "Sera (Scope: PvM, PvP, WoE and MVP) - The ultimate all purpose Homunculus S. Sera provides her owner with Pain Killer, a massive damage reduction boost that buys her owner a window of opportunity to defeat an MVP (or another player) without being barraged with massive damage. Very useful for solo PvM as well due to Poison Mist and Needle of Paralysis."
+    ],
+    [
+      "li",
+      "Best if mutated from Filir for PvM. Vanilmirth is a good alternative."
+    ],
+    [
+      "li",
+      "Dieter (Scope: PvM, PvP, WoE and MVP) - The most popular of the Homunculi S. Dieter provides his owner with Pyroclastic, a significant damage boost, as well as Lava Slide and Magma Flow against monsters. Dieter is very sturdy, which combined with his area ability, makes him possibly the best Homunculus S. Dieter excels at PvM and MVP, which is why it is a big favorite amongst most Geneticists."
+    ],
+    [
+      "li",
+      "Best if mutated from Vanilmirth or Amistr."
+    ],
+    [
+      "li",
+      "Eleanor (Scope: PvM and PvP) - Probably one of the least loved Homunculi S, brings the damage but not much else. Eleanor will slaughter any target in sight, by chaining Sonic Claw, Silvervein Rush and Midnight Frenzy for big damage. However, she does not perform well as support, which makes her one of the least used Homunculi S. May have a place in PvP, but then again, some of the other Homuncunuli S skills will prove more useful. She has no area attacks, which makes her fairly useless in PvM except for picking off single targets."
+    ],
+    [
+      "li",
+      "Best if mutated from Filir."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

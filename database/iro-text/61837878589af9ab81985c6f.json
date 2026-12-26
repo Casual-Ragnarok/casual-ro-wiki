@@ -1,0 +1,813 @@
+{
+  "url": "https://irowiki.org/wiki/Cute_Pet_System",
+  "revision": 86902,
+  "history": "https://irowiki.org/wiki/Cute_Pet_System?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "The Cute Pet System is a system which allows players to tame monsters to become pets. They give special stat bonuses to the player when they are Cordial and Loyal. There are several types of pets with varying levels of difficulty to obtain and to keep fed."
+    ],
+    [
+      "p",
+      "On iRO, the Cordial/Loyal requirement for the unevolved pet bonuses was removed on November 12, 2014 patch Notes."
+    ],
+    [
+      "h2",
+      "Taming"
+    ],
+    [
+      "p",
+      "To tame a pet, a Cute Pet Taming Item must be used. These items are obtained through monster drops or special quests. To use one, double click on it in the Item Window. When the desired monster to tame is on the screen, click on the monster. A slot machine will appear and it must be clicked to get a chance at taming the monster. In case of failure, the taming item is lost and no pet is gotten. In case of success, the taming item will be used and a Cute Pet Egg will be received. The success rate is unaffected by stats and Provoke, but does increase as target monster health decreased. When the target is at 1% HP the base rate appears to increase by at most 67% (two thirds) multiplicatively (tested on iRO - see Discussion page)."
+    ],
+    [
+      "li",
+      "For example, a Rocker has a base tame success rate of 15%. If Rocker is down to 1% HP, the success rate is increased to 25% (15 * 1.67)."
+    ],
+    [
+      "li",
+      "Having /skillsnap enabled makes targeting the monster easier."
+    ],
+    [
+      "li",
+      "Inflicting Bleeding on the monster is a great way to reduce hp to 1 without killing them (e.g. Skogul Card)."
+    ],
+    [
+      "h3",
+      "Hocus Pocus"
+    ],
+    [
+      "p",
+      "Cute Pets can also be tamed through the Sage skill Hocus Pocus (The implementation of this skill varies by server). This allows pets whose tames are currently unobtainable in the game to be tamed, with the risk that their food item may also be unavailable and thus must remain inside their egg. On iRO, this skill is no longer able to tame monsters into pets"
+    ],
+    [
+      "h2",
+      "Raising"
+    ],
+    [
+      "p",
+      "Once a Cute Pet egg has been obtained, use a Pet Incubator to hatch it. To hatch the egg, click on the Incubator. Click on the desired egg to hatch and it will appear."
+    ],
+    [
+      "p",
+      "The first thing that should be done is to feed the pet. To feed a pet, right-click on it and choose \"Feed Pet.\" For cost savings when working towards Loyal, only feed it when its hunger is at Hungry. To tame it faster, feed it when its hunger is at Neutral, but do not feed it any earlier than that. The pet will then make an emote, letting the owner know it has eaten. It should give the /ok emote. If it is repeatedly fed, it will give the /hmm or /pif emote. Feed it again and it will use the /omg emote and leave."
+    ],
+    [
+      "p",
+      "A pet can also be renamed through the Cute Pet Window (Alt+J). This can be done only once."
+    ],
+    [
+      "p",
+      "To return the pet into its egg, simply right-click on the pet and choose the selection. Another Incubator is needed to hatch the pet again. It is not necessary to take accessories off the pet prior to put it into its egg."
+    ],
+    [
+      "h2",
+      "Mechanics"
+    ],
+    [
+      "tr",
+      "Intimacy | Characteristics"
+    ],
+    [
+      "tr",
+      "Status | Rate"
+    ],
+    [
+      "tr",
+      "Awkward | Below 100 | Ready to abandon its owner"
+    ],
+    [
+      "tr",
+      "Shy | 100 ~ 249 | Uses unhappy emotes such as /pif and /wah"
+    ],
+    [
+      "tr",
+      "Neutral | 250 ~ 749 | Uses friendly emotes such as /no1 and /ok"
+    ],
+    [
+      "tr",
+      "Cordial | 750 ~ 909 | Uses affectionate emotes such as /lv and /kis"
+    ],
+    [
+      "tr",
+      "Loyal | 910 ~ 1,000 | Talks often and uses affectionate emotes"
+    ],
+    [
+      "p",
+      "A pet is given a random number of intimacy points between 100 and 399 when it's first hatched. The higher level the pet is, the less intimacy it will begin with. Feeding a pet increases its intimacy relative to its level and hunger; higher level pets get less intimacy per feeding, and vice versa."
+    ],
+    [
+      "p",
+      "A pet's hunger level is classified using the following terms"
+    ],
+    [
+      "tr",
+      "Status | Rate"
+    ],
+    [
+      "tr",
+      "Stuffed | 100 ~ 91"
+    ],
+    [
+      "tr",
+      "Satisfied | 90 ~ 76"
+    ],
+    [
+      "tr",
+      "Neutral | 75 ~ 26"
+    ],
+    [
+      "tr",
+      "Hungry | 25 ~ 11"
+    ],
+    [
+      "tr",
+      "Very Hungry | 10 ~ 0"
+    ],
+    [
+      "li",
+      "Hunger rate for every pet is different, the chart below shows the hunger rate for every pet."
+    ],
+    [
+      "li",
+      "Each feeding will increase pet's hunger level by 20."
+    ],
+    [
+      "li",
+      "Each feeding will decrease pet's intimacy by 100 when overfed."
+    ],
+    [
+      "li",
+      "Auto-feeding will continue to raise intimacy."
+    ],
+    [
+      "li",
+      "Warning: Auto-feeding will fail if RODEX window is open when trying to auto-feed at that moment."
+    ],
+    [
+      "li",
+      "Auto-feeding is disabled once pet is returned to its egg."
+    ],
+    [
+      "li",
+      "An unevolved pet’s intimacy decreases by 20 points when its owner dies."
+    ],
+    [
+      "li",
+      "An evolved pet’s intimacy decreases by 1 points when its owner dies."
+    ],
+    [
+      "li",
+      "If a pet is starving, its intimacy decreases by 20 every 20 seconds. The exception is the Little Poring, the intimacy of which decreases by 1 every 20 seconds instead."
+    ],
+    [
+      "li",
+      "Intimacy doesn't decrease when a pet is returned to its egg."
+    ],
+    [
+      "h2",
+      "Comparison Chart"
+    ],
+    [
+      "tr",
+      "Monster | Level | Taming Item | Obtain from | Food | Accessory | Bonuses | Hunger Level Decrease per Minute | Intimacy Increase per Feed | Capture Rate"
+    ],
+    [
+      "tr",
+      "9027.png Alice | 100 | 661.png Soft Apron | Evil Snake Lord / Aliza | 504.png White Potion | None | MDEF +1, Demi Human Resistance +1% | 2 | 20 | 8%"
+    ],
+    [
+      "tr",
+      "9010.png Baby Desert Wolf | 14 | 628.png Well-Dried Bone | Hellhound / Pirate Skeleton | 537.png Pet Food | 10003.png Transparent Head Protector | INT +1, Max SP +20 | 6 | 40 | 10%"
+    ],
+    [
+      "tr",
+      "N/A"
+    ],
+    [
+      "tr",
+      "9024.png Baphomet Jr. | 57 | 642.png Book of Devil | Marduk | 518.png Honey | 10001.png Skull Helmet | (Cordial) DEF & MDEF +1, Stun Resistance -1% | 2 | 10 | 2%"
+    ],
+    [
+      "tr",
+      "(Loyal) DEF & MDEF +2, Stun Resistance -2%"
+    ],
+    [
+      "tr",
+      "9025.png Bongun | 59 | 659.png Her Heart | Munak's Grandma (Comodo) | 537.png Pet Food | 10020.png Grave Keeper's Sword | VIT +1, Stun Resistance +1% | 4 | 30 | 5%"
+    ],
+    [
+      "tr",
+      "9006.png Chonchon | 5 | 624.png Rotten Fish | Megalodon / Wild Rose | 537.png Pet Food | 10002.png Monster Oxygen Mask | AGI +1, FLEE +2 | 6 | 30 | 15%"
+    ],
+    [
+      "tr",
+      "9058.png Christmas Snow Rabbit | 3 | None | - | 529.png Candy | None | During Christmas: EXP +2%, MATK +2% | 3 | 10 | None"
+    ],
+    [
+      "tr",
+      "9035.png Deleter (Ground) | 105 | 14572.png Holy Marble | - | 7822.png Whole Barbeque | None | None | 4 | 20 | 8%"
+    ],
+    [
+      "tr",
+      "9023.png Deviruchi | 93 | 641.png Contract in Shadow | - | 711.png Shoot | 10004.png Pacifier | ATK & MATK +1%, Max HP & Max SP -3% | 2 | 10 | 5%"
+    ],
+    [
+      "tr",
+      "9036.png Diabolic | 104 | 14573.png Red Burning Stone | - | 7823.png Meat Skewer | None | None | 2 | 10 | 8%"
+    ],
+    [
+      "tr",
+      "9019.png Dokebi | 68 | 637.png Old Broom | Alice / Bathory | 537.png Pet Food | 10005.png Wig | MATK +1%, ATK -1% | 4 | 20 | 5%"
+    ],
+    [
+      "tr",
+      "9002.png Drops | 2 | 620.png Orange Juice | Drops | 508.png Yellow Herb | 10013.png Poring Pet Backpack | HIT +3, ATK +3 | 4 | 40 | 15%"
+    ],
+    [
+      "tr",
+      "9049.png Dullahan | 108 | 12367.png Luxury Whisky Bottle | - | 6107.png Sunset On The Rock | 10031.png Ring of Death | CRIT +5 | 3 | 10 | 10%"
+    ],
+    [
+      "tr",
+      "9031.png Eclipse | 6 | None | Event Quest | 7766.png Bok Choy | None | None | 3 | 50 | 20%"
+    ],
+    [
+      "tr",
+      "9047.png Evil Nymph | 97 | 12365.png Charming Lotus | - | 6105.png Morning Dew | 10029.png Jade Trinket | Max SP +30, Increases SP Recovery by 5% | 3 | 15 | 10%"
+    ],
+    [
+      "tr",
+      "9183.png Fei-Chai Egg | 1 | None | Event Quest | 537.png Pet Food | None | (Cordial) ATK +15, LUK +1 | ? | ? | None"
+    ],
+    [
+      "tr",
+      "(Loyal) ATK +25, LUK +3"
+    ],
+    [
+      "tr",
+      "9032.png Goblin (Dagger) | 48 | 14569.png Knife Goblin Ring | - | 7821.png Green Apple | None | None | 3 | 50 | 8%"
+    ],
+    [
+      "tr",
+      "9033.png Goblin (Flail) | 44 | 14570.png Flail Goblin Ring | - | None | None | 3 | 50 | 8%"
+    ],
+    [
+      "tr",
+      "9034.png Goblin (Hammer) | 45 | 14571.png Hammer Goblin Ring | - | None | None | 3 | 50 | 8%"
+    ],
+    [
+      "tr",
+      "9046.png Goblin Leader | 55 | 12364.png Staff of Leader | - | 6104.png Big Cell | 10028.png Nice Badge | Increases damage to Demi-Human monsters by 3%. | 7 | 10 | 10%"
+    ],
+    [
+      "tr",
+      "9053.png Golem | 61 | 12371.png Magical Lithography | - | 6111.png Mystic Stone | 10035.png Windup Ring | FLEE +5, Max HP +100 | 7 | 20 | 10%"
+    ],
+    [
+      "tr",
+      "9030.png Green Maiden | 82 | 12395.png Tantan Noodle | Green Maiden / White Lady | 6115.png Bun | None | DEF +1, Demi Human Resistance +1% | 3 | 50 | 20%"
+    ],
+    [
+      "tr",
+      "9100.png Gremlin | 118 | 23188.png Airship Part | Airship Raid | 25232.png Cheap Lubricant | None | (Cordial) DEX +1 HIT +1 | (-) | 50 | (-)"
+    ],
+    [
+      "tr",
+      "(Loyal) DEX +2 HIT +1"
+    ],
+    [
+      "tr",
+      "9028.png Hard Rice Cake | 12 | 12340.png Chewy Rice Powder | - | 511.png Green Herb | None | Neutral Resistance +1%, Max HP -1% | 3 | 50 | 20%"
+    ],
+    [
+      "tr",
+      "9008.png Hunter Fly | 63 | 626.png Monster Juice | Monster Tamer / Vagabond Wolf | 716.png Red Gemstone | 10002.png Monster Oxygen Mask | FLEE -5, Perfect Dodge +2 | 5 | 12 | 5%"
+    ],
+    [
+      "tr",
+      "9056.png Imp | 129 | 12374.png Ice Fireworks | Imp | 6114.png Flame Gemstone | 10038.png Horn Barrier | Fire Resistance +2%, Physical damage to Fire monster +1% | 3 | 10 | 3%"
+    ],
+    [
+      "tr",
+      "9052.png Incubus | 120 | 12370.png Girl's Naivety | Incubus | 6110.png Yellow Vital Flower | 10031.png Ball Mask | Max SP +5%, adds a 2% chance of restoring 1% of damage as SP when performing a physical attack. | 3 | 10 | 10%"
+    ],
+    [
+      "tr",
+      "9021.png Isis | 59 | 639.png Armlet of Obedience | Maya / Verit | 537.png Pet Food | 10006.png Queen's Hair Ornament | ATK +1%, MATK -1%, | 3 | 10 | 3%"
+    ],
+    [
+      "tr",
+      "9041.png Leaf Cat | 64 | 12359.png Very Soft Plant | - | 6096.png Fish With Blue Back | 10023.png Green Lucky Bag | Increases Brute Resistance by 3% | 7 | 20 | 10%"
+    ],
+    [
+      "tr",
+      "9062.png Little Poring | 1 | 12846.png Little Unripe Apple | Izlude Academy's Pet Instructor | 531.png Apple Juice | None | HP Recovery +50% | 3 | 1000 | 90%"
+    ],
+    [
+      "tr",
+      "9042.png Loli Ruri | 109 | 12360.png Very Red Juice | - | 6097.png Pumpkin Pie | 10024.png Fashionable Glasses | Max HP +3%, may autocast Heal Lv. 1 when physically attacked | 3 | 15 | 10%"
+    ],
+    [
+      "tr",
+      "9004.png Lunatic | 3 | 622.png Rainbow Carrot | Lunatic / Eclipse | 534.png Carrot Juice | 10007.png Silk Ribbon | ATK +2, CRIT +2 | 4 | 40 | 15%"
+    ],
+    [
+      "tr",
+      "9040.png Mao Guai | 89 | 12358.png Fan Of Wind | - | 6095.png Flavored Alcohol | 10022.png Golden Earring | Max SP +10 | 3 | 10 | 10%"
+    ],
+    [
+      "tr",
+      "9043.png Marionette | 90 | 12361.png Delicious Shaved Ice | - | 6098.png Small Snow Flower | 10025.png Star Hairband | May activate ( Neutral Resistance +20%, 100 HP Regen/2 sec) for 3 seconds when physically attacked | 3 | 10 | 10%"
+    ],
+    [
+      "tr",
+      "9050.png Medusa | 102 | 12368.png Splendid Mirror | - | 6108.png Apple Pudding | 10032.png Queen's Coronet | VIT +1, Stone Resistance +5% | 3 | 10 | 10%"
+    ],
+    [
+      "tr",
+      "9048.png Miyabi Doll | 85 | 12366.png Girl's Doll | - | 6106.png Well Ripened Berry | 10030.png Summer Fan | INT +1, Var Cast Time -3% | 3 | 15 | 10%"
+    ],
+    [
+      "tr",
+      "9102.png Mummy | 55 | 23256.png Spiritual Bandage | - | 934.png Memento | None | (Cordial) HIT +4 | (-) | 50 | (-)"
+    ],
+    [
+      "tr",
+      "(Loyal) HIT +5"
+    ],
+    [
+      "tr",
+      "9018.png Munak | 58 | 636.png No Recipient | Monster Tamer | 537.png Pet Food | 10008.png Punisher | INT +1, DEF +1 | 3 | 20 | 5%"
+    ],
+    [
+      "tr",
+      "9133.png Mutated White Knight Egg | ? | None | Event Quest | 537.png Pet Food | None | (Cordial) ATK & MATK +1% | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "(Loyal) ATK & MATK +2%"
+    ],
+    [
+      "tr",
+      "9038.png New Year Doll | ?? | None | Event Quest | 554.png Mojji | None | None | 3 | 30 | None"
+    ],
+    [
+      "tr",
+      "9054.png Nightmare Terror | 107 | 12372.png Hell Contract | - | 6112.png Fresh Salad | 10036.png Hell Horn | Int + 1, Sleep Resistance +100% | 3 | 10 | 3%"
+    ],
+    [
+      "tr",
+      "9095.png Nine Tail | 72 | 23187.png Sap Jelly | Enchanted Peach Tree | 25231.png Suspicious Bottle | None | (Cordial) HIT +2 CRIT +2 | (-) | 8 | (-)"
+    ],
+    [
+      "tr",
+      "(Loyal) HIT +3 CRIT +2"
+    ],
+    [
+      "tr",
+      "9017.png Orc Warrior | 44 | 635.png Orc Trophy | Monster Tamer | 537.png Pet Food | 10009.png Wild Flower | ATK +10, DEF -3 | 5 | 20 | 5%"
+    ],
+    [
+      "tr",
+      "9014.png Peco Peco | 25 | 632.png Fatty Chubby Earthworm | Hode | 537.png Pet Food | 10010.png Battered Pot | Max HP +150, Max SP -10 | 4 | 30 | 10%"
+    ],
+    [
+      "tr",
+      "9022.png Petite (Ground) | 86 | 640.png Shining Stone | Zenorc | 537.png Pet Food | 10011.png Stellar Hairpin | DEF & MDEF -2, ASPD +1% | 4 | 20 | 5%"
+    ],
+    [
+      "tr",
+      "9005.png Picky | 9 | 623.png Earthworm the Dude | Aged Kukre / Kukre | 507.png Red Herb | 10012.png Tiny Egg Shell | STR +1, ATK +5 | 4 | 40 | 20%"
+    ],
+    [
+      "tr",
+      "9013.png Poison Spore | 26 | 631.png Deadly Noxious Herb | - | 537.png Pet Food | 10017.png Bark Shorts | STR +1, INT +1 | 3 | 20 | 10%"
+    ],
+    [
+      "tr",
+      "9003.png Poporing | 30 | 621.png Bitter Herb | - | 511.png Green Herb | 10013.png Poring Pet Backpack | LUK +2, Poison Resistance +10% | 5 | 30 | 10%"
+    ],
+    [
+      "tr",
+      "9001.png Poring | 1 | 619.png Unripe Apple | - | 531.png Apple Juice | 10013.png Poring Pet Backpack | LUK +2, CRIT +1 | 3 | 50 | 20%"
+    ],
+    [
+      "tr",
+      "9011.png Rocker | 15 | 629.png Singing Flower | - | 537.png Pet Food | 10014.png Rocker Glasses | HP Recovery +5%, Max HP +25 | 1 | 30 | 15%"
+    ],
+    [
+      "tr",
+      "9104.png Roween | 95 | 23258.png Stinky Rotten Meat | - | 7564.png Rotten Meat | None | (Cordial) Wind Magic Damage 2% | (-) | 50 | (-)"
+    ],
+    [
+      "tr",
+      "(Loyal) Wind Magic Damage 3%"
+    ],
+    [
+      "tr",
+      "9029.png Santa Goblin | 25 | 12225.png Sweet Candy Cane | - | 911.png Scell | None | Max HP +30, Water Resistance +1% | 3 | 50 | 20%"
+    ],
+    [
+      "tr",
+      "9009.png Savage Bebe | 14 | 627.png Sweet Milk | - | 537.png Pet Food | 10015.png Green Lace | VIT +1, Max HP +50 | 7 | 40 | 15%"
+    ],
+    [
+      "tr",
+      "9101.png Skeleton Transfer Station | 14 | None | Event Quest | 579.png Fresh Fish | 10040.png Red Bell Necklace | ? | 4 | ? | None"
+    ],
+    [
+      "tr",
+      "9113.png Roost of Skelion | 1 | None | Event Quest | 11616.png Yummy Meat | 10042.png Dark Mane | ? | 4 | ? | None"
+    ],
+    [
+      "tr",
+      "9044.png Shinobi | 95 | 12362.png Kuloren | - | 6099.png Grilled Rice Cake | 10026.png Wine on Sleeve | AGI +2 | 7 | 20 | 10%"
+    ],
+    [
+      "tr",
+      "9015.png Smokie | 29 | 633.png Sweet Potato | - | 537.png Pet Food | 10019.png Red Scarf | AGI +1, Perfect Dodge +1 | 4 | 30 | 10%"
+    ],
+    [
+      "tr",
+      "9020.png Sohee | 64 | 638.png Silver Knife of Chastity | - | 537.png Pet Food | 10016.png Golden Bell | STR +1, DEX +1 | 3 | 10 | 5%"
+    ],
+    [
+      "tr",
+      "9012.png Spore | 18 | 630.png Dew Laden Moss | - | 537.png Pet Food | 10017.png Bark Shorts | HIT +5, ATK -2 | 3 | 30 | 15%"
+    ],
+    [
+      "tr",
+      "9007.png Steel Chonchon | 48 | 625.png Rusty Iron | Dancing Marionette / Dragon Fly / Waste Stove / Scorpion | 1002.png Iron Ore | 10002.png Monster Oxygen Mask | FLEE +6, AGI -1 | 5 | 20 | 10%"
+    ],
+    [
+      "tr",
+      "9051.png Stone Shooter | 64 | 12369.png Oilpalm Coconut | - | 6109.png Plant Neutrient | 10033.png Afro Hair | Fire skill resistance +3% | 7 | 20 | 10%"
+    ],
+    [
+      "tr",
+      "9055.png Succubus | 119 | 12373.png Boy's Pure Heart | Succubus | 6113.png Blue Vital Flower | 10037.png Black Butterfly Mask | 2% chance to leech 5% of the damage as HP when performing a physical attack. | 3 | 10 | 3%"
+    ],
+    [
+      "tr",
+      "9184.png Tai-Zi Egg | 1 | None | Event Quest | 537.png Pet Food | None | (Cordial) MATK +15, INT +1 | ? | ? | None"
+    ],
+    [
+      "tr",
+      "(Loyal) MATK +25, INT +3"
+    ],
+    [
+      "tr",
+      "9099.png Teddy Bear | 91 | 23189.png Small Doll Needle | Zipper Bear | 25233.png Cotton Tufts | None | (Cordial) Max SP + 50 | 3 | 10 | 10%"
+    ],
+    [
+      "tr",
+      "(Loyal) Max SP + 100"
+    ],
+    [
+      "tr",
+      "9059.png Tikbalang | 115 | 12699.png Tikbalang Harness | Quest Reward | 528.png Monster's Feed | None | Damage to Bakonawa , Bangungot , and Buwaya +10% | 8 | 10 | 10%"
+    ],
+    [
+      "tr",
+      "9037.png Wanderer | 120 | 14574.png Vagabond's Skull | - | 7824.png Spirit Liquor | None | None | 2 | 20 | 8%"
+    ],
+    [
+      "tr",
+      "9125.png Wandering Duck | 10 | 9897.png Shiny Doll Button | 2023 Summer Noodle Festival | 25233.png Cotton Tufts | 10045.png Twinkle Star Button | (Cordial) Perfect Hit +5 | 3 | 50 | ?"
+    ],
+    [
+      "tr",
+      "(Loyal) Perfect Hit +10"
+    ],
+    [
+      "tr",
+      "9045.png Whisper | 46 | 12363.png Ghost Coffin | - | 6100.png Damp Darkness | 10027.png Spirit Chain | FLEE + 7, Enables the use of Hiding Lv.1 | 7 | 20 | 10%"
+    ],
+    [
+      "tr",
+      "9039.png White Lady | 97 | 12357.png Gingerbread Cookie | - | 6094.png Traditional Cookie | ?? | None | 7 | 10 | 3%"
+    ],
+    [
+      "tr",
+      "9103.png Willow | 8 | 23257.png Old Tree's Dew | Ancient Tree | 1066.png Fine-grained Trunk | None | (Cordial) INT +2 | (-) | 50 | (-)"
+    ],
+    [
+      "tr",
+      "(Loyal) INT +3"
+    ],
+    [
+      "tr",
+      "9016.png Yoyo | 38 | 634.png Tropical Banana | Choco / Lady Tanee | 532.png Banana Juice | 10018.png Monkey Circlet | CRIT +3, LUK -1 | 5 | 20 | 10%"
+    ],
+    [
+      "tr",
+      "9026.png Zealotus | 105 | 660.png Forbidden Red Candle | Furious Injustice / Injustice | 929.png Immortal Heart | None | Damage & Magic Damage to Demi Human +2% | 7 | 10 | 3%"
+    ],
+    [
+      "h2",
+      "Pet Evolution"
+    ],
+    [
+      "h3",
+      "Evolution"
+    ],
+    [
+      "p",
+      "To evolve a pet, it must be in Loyal intimacy state and require the following items below:"
+    ],
+    [
+      "tr",
+      "Evolved Form | Required Items"
+    ],
+    [
+      "tr",
+      "9108.png Abandoned Teddy Bear | 9099.png Teddy Bear | 23189.png 3 Small Doll Needle | 7442.png 300 Cursed Seal | 724.png 50 Cursed Ruby | 4340.png Teddy Bear Card"
+    ],
+    [
+      "tr",
+      "9119.png Alicel | 9099.png Teddy Bear | 7449.png 50 Bloody Page | 518.png 100 Honey | 7317.png 500 Rusty Screw | 4340.png Teddy Bear Card"
+    ],
+    [
+      "tr",
+      "9118.png Aliot | 9099.png Teddy Bear | 727.png 10 Opal | 518.png 100 Honey | 7317.png 500 Rusty Screw | 4340.png Teddy Bear Card"
+    ],
+    [
+      "tr",
+      "9089.png Am Mut | 9019.png Dokebi | 637.png 3 Old Broom | 981.png 3 Violet Dyestuffs | 1021.png 300 Dokebi Horn | 969.png 3 Gold"
+    ],
+    [
+      "tr",
+      "9107.png Ancient Mummy | 9102.png Mummy | 23256.png 3 Spiritual Bandage | 7511.png 200 Rune of the Darkness | 969.png 30 Gold | 4248.png Ancient Mummy Card"
+    ],
+    [
+      "tr",
+      "9088.png Angeling | 9069.png Mastering | 909.png 200 Jellopy | 509.png 50 White Herb | 503.png 20 Yellow Potion | 2282.png Halo"
+    ],
+    [
+      "tr",
+      "9115.png BaekSoJin | 9047.png Evil Nymph | 4202.png 10 Mao Guai Card | 4265.png 10 Jing Guai Card | 4272.png 10 Zhu Po Long Card | 25375.png 30 Essence of Powerful Soul"
+    ],
+    [
+      "tr",
+      "9096.png Cat o' Nine Tails | 9095.png Nine Tail | 23187.png 3 Sap Jelly | 1022.png 999 Nine Tails | 10008.png Punisher | 4159.png Nine Tail Card"
+    ],
+    [
+      "tr",
+      "9091.png Choco | 9016.png Yoyo | 7182.png 300 Cacao | 634.png 3 Tropical Banana | 753.png 2 Yoyo Doll | 4051.png Yoyo Card"
+    ],
+    [
+      "tr",
+      "9098.png Earth Deleter | 9022.png Ground Petite | 640.png 3 Shining Stone | 6260.png 100 Petite's Tail | 606.png 150 Aloevera | 4279.png Earth Deleter Card"
+    ],
+    [
+      "tr",
+      "9092.png Eggring | 9002.png Drops | 7032.png 20 Piece of Egg Shell | 7031.png 10 Old Frying Pan | 531.png 3 Apple Juice | 4659.png Eggring Card"
+    ],
+    [
+      "tr",
+      "9097.png Evolved Diabolic | 9023.png Deviruchi | 641.png 3 Contract in Shadow | 1039.png 250 Little Evil Wing | 1009.png 30 Hand of God | 4122.png Deviruchi Card"
+    ],
+    [
+      "tr",
+      "9071.png Grand Peco | 9014.png Pecopeco | 7101.png 300 PecoPeco Feather | 522.png 10 Mastela Fruit | 537.png 10 Pet Food | 632.png 3 Fatty Chubby Earthworm | 4031.png PecoPeco Card"
+    ],
+    [
+      "tr",
+      "9087.png High Orc | 9017.png Orc Warrior | 931.png 500 Orcish Voucher | 635.png 3 Orc Trophy | 1124.png Orcish Sword | 2267.png Cigarette | 4066.png Orc Warrior Card"
+    ],
+    [
+      "tr",
+      "9105.png Hodremlin | 9100.png Gremlin | 23188.png 3 Airship Part | 6100.png 50 Damp Darkness | 7340.png 200 Will of the Darkness | 4413.png Hodremlin Card"
+    ],
+    [
+      "tr",
+      "9094.png Leaf Lunatic | 9094.png Lunatic | 7198.png 100 Huge Leaf | 705.png 250 Clover | 706.png 30 Four-Leaf Clover | 4663.png Leaf Lunatic Card"
+    ],
+    [
+      "tr",
+      "9090.png Little Isis | 9021.png Isis | 954.png 300 Shining Scale | 639.png 3 Armlet of Obedience | 732.png 6 3carat Diamond | 10006.png Queen's Hair Ornament"
+    ],
+    [
+      "tr",
+      "9069.png Mastering | 9001.png Poring | 610.png 10 Yggdrasil Leaf | 619.png 3 Unripe Apple"
+    ],
+    [
+      "tr",
+      "9106.png Metaller | 9011.png Rocker | 707.png 3 Singing Plant | 940.png 777 Grasshopper's Leg | 508.png 200 Yellow Herb | 4057.png Metaller Card"
+    ],
+    [
+      "tr",
+      "9112.png Moonlight Flower | 9096.png Cat o' Nine Tails | 4159.png 10 Nine Tail Card | 4100.png 10 Sohee Card | 4090.png 10 Munak Card | 25375.png 30 Essence of Powerful Soul"
+    ],
+    [
+      "tr",
+      "9070.png Savage | 9009.png Savage Babe | 517.png 100 Meat | 537.png 10 Pet Food | 627.png 3 Sweet Milk | 949.png 50 Feather"
+    ],
+    [
+      "tr",
+      "9113.png Skelion | 9101.png Scatleton | 11605.png 100 Cookie Bats | 11616.png 100 Yummy Meat | 25408.png 2 Memory of Gyol"
+    ],
+    [
+      "tr",
+      "9109.png Sweet Drops | 9002.png Drops | 529.png 50 Candy | 530.png 50 Candy Cane | 25290.png 500 Sweets Festival Coin | 4004.png Drops Card"
+    ],
+    [
+      "tr",
+      "9093.png Yao Jun | 9025.png Bongun | 7277.png 100 Munak Doll | 609.png 100 Amulet | 5367.png Yao Jun Hat [1 ] | 4328.png Yao Jun Card"
+    ],
+    [
+      "p",
+      "* Ingredients may vary on different servers."
+    ],
+    [
+      "h3",
+      "Evolved Bonus"
+    ],
+    [
+      "tr",
+      "This article or section is in need of attention from an expert on the subject . / Please help recruit one or improve this article yourself. See the talk page for details. /"
+    ],
+    [
+      "li",
+      "Note that some \"evolved\" pets can be caught with certain items. The stats listed here are from evolution ONLY."
+    ],
+    [
+      "li",
+      "Be warned, evolved pets take 1-2 months of autofeeding to reach Loyal intimacy!"
+    ],
+    [
+      "tr",
+      "Monster | Level | Food | Intimacy Bonus | Hunger Level Decrease per Minute | Intimacy Increase per Feed"
+    ],
+    [
+      "tr",
+      "Awkward/Shy | Neutral | Cordial | Loyal"
+    ],
+    [
+      "tr",
+      "9108.png Abandoned Bear Doll | 148 | 537.png Pet Food | Max SP + 50 | Max SP + 100 | Max SP + 150 / Chance to restore 30 SP per 5 seconds for dealing magic damage | Max SP + 150 / Chance to restore 40 SP per 5 seconds for dealing magic damage | 1 | 1"
+    ],
+    [
+      "tr",
+      "9119.png Alicel | ? | Reduces Variable Cast Time by 2% | Reduces Variable Cast Time by 3% | Reduces Variable Cast Time by 4% / Increases Neutral Magic Damage by 3% | Reduces Variable Cast Time by 5% / Increases Neutral Magic Damage by 5% | 1 | 1"
+    ],
+    [
+      "tr",
+      "9118.png Aliot | ? | ASPD +2% | ASPD +3% / HIT +6 | ASPD +4% / HIT +9 | ASPD +5% / HIT +12 | 1 | 1"
+    ],
+    [
+      "tr",
+      "9089.png Am Mut | 141 | MATK + 1% | MATK + 2% | MATK + 3% | MATK + 4% | 2 | 1"
+    ],
+    [
+      "tr",
+      "9107.png Ancient Mummy | 114 | HIT + 4 | HIT + 5 | HIT + 6 / Damage (physical and magical) against dragon race monsters increased by 3%. | HIT + 6 / Damage (physical and magical) against dragon race monsters increased by 6%. | 2 | 1"
+    ],
+    [
+      "tr",
+      "9088.png Angeling | 77 | MaxHP + 1% / Heal effectiveness + 2% | MaxHP + 1% / Heal effectiveness + 4% | MaxHP + 2% / Heal effectiveness + 6% | MaxHP + 2% / Heal effectiveness + 8% | 1 | 1"
+    ],
+    [
+      "tr",
+      "9115.png BaekSoJin | 97 | 25377.png Luxurious Pet Food | SP +2% | SP +3% / After Cast Delay -1% | SP +4% / After Cast Delay -2% | SP +5% / After Cast Delay -3% | 1 | 1"
+    ],
+    [
+      "tr",
+      "9096.png Cat o’ Nine Tails | 79 | 537.png Pet Food | CRI + 2 / HIT + 2 | CRI + 3 / HIT + 3 | CRI + 4 / HIT + 4 / Chance to recover 300 HP per second for 5 seconds when dealing physical damage. | CRI + 5 / HIT + 5 / Chance to recover 400 HP per second for 5 seconds when dealing physical damage. | 2 | 1"
+    ],
+    [
+      "tr",
+      "9091.png Choco | 48 | CRIT + 3 | CRIT + 5 / Increases long-ranged physical damage + 1% | CRIT + 7 / Increases long-ranged physical damage + 2% | CRIT + 9 / Increases long-ranged physical damage + 3% | 2 | 1"
+    ],
+    [
+      "tr",
+      "9098.png Earth Deleter | 105 | Increases ASPD by 1% | Increases ASPD by 1% / AGI + 1 | Increases ASPD by 2% / AGI + 2 | Increases ASPD by 3% / AGI + 3 | 2 | 1"
+    ],
+    [
+      "tr",
+      "9097.png Evolved Diabolic | 104 | ATK + 1% / MATK + 1% | ATK + 1% / MATK + 1% / MaxHP + 1% / MaxSP + 1% | ATK + 2% / MATK + 2% / MaxHP + 1% / MaxSP + 1% | ATK + 2% / MATK + 2% / MaxHP + 1% / MaxSP + 1% / Autocast Fire Bolt lv. 3 when attacking. | 2 | 1"
+    ],
+    [
+      "tr",
+      "9092.png Eggring | 1 | 537.png Pet Food | HIT + 3 / ATK + 3 | HIT + 5 / ATK + 5 | HIT + 7 / ATK + 7 | HIT + 9 / ATK + 9 | 2 | 1"
+    ],
+    [
+      "tr",
+      "9071.png Grand Peco Peco | 75 | MaxHP + 150 | MaxHP + 200 | MaxHP + 300 | MaxHP + 400 | 2 | 1"
+    ],
+    [
+      "tr",
+      "9087.png High Orc | 81 | ATK + 10 / DEF - 3 | ATK + 15 | ATK + 20 | ATK + 25 | 2 | 1"
+    ],
+    [
+      "tr",
+      "9105.png Hodremlin | 122 | HIT + 1 / DEX + 1 | HIT + 1 / DEX + 2 | CRIT DMG + %7 / HIT + 2 / DEX + 2 | CRIT DMG + %9 / HIT + 2 / DEX + 2 | 2 | 1"
+    ],
+    [
+      "tr",
+      "9094.png Leaf Lunatic | 3 | 537.png Pet Food | CRIT + 2 ATK + 2 | CRIT + 3 ATK + 3 | CRIT + 4 ATK + 4 / Damage (physical and magical) against formless race monsters increased by 3%. | CRIT + 5 ATK + 5 / Damage (physical and magical) against formless race monsters increased by 6%. | 2 | 1"
+    ],
+    [
+      "tr",
+      "9090.png Little Isis | 59 | ATK + 1% | ATK + 2% | ATK + 3% | ATK + 4% | 2 | 1"
+    ],
+    [
+      "tr",
+      "9069.png Mastering | 42 | CRIT + 1 / LUK + 2 | CRIT + 1 / LUK + 3 | CRIT + 2 / LUK + 3 | CRIT + 3 / LUK + 3 | 2 | 1"
+    ],
+    [
+      "tr",
+      "9106.png Metaller | 55 | HP Recovery + %5 / Max HP + 25 | HP Recovery + %10 / Max HP +38 | HP Recovery + %15 / Max HP +55 / Damage (physical and magical) against plant race monsters increased by 3%. | HP Recovery + %20 / Max HP +70 / Damage (physical and magical) against plant race monsters increased by 6%. | 2 | 1"
+    ],
+    [
+      "tr",
+      "9112.png Moonlight | 79 | 25377.png Luxurious Pet Food | CRIT + 3 / HIT + 3 | CRIT + 4 / HIT + 4 / 1% chance to recover 300 HP per second for 5 seconds when dealing physical attack. | CRIT + 5 / HIT + 6 / 2% chance to recover 400 HP and 10 SP per second for 5 seconds when dealing physical attack. | CRIT + 6 / HIT + 6 / 3% chance to recover 500 HP and 20 SP per second for 5 seconds when dealing physical attack. | ? | ?"
+    ],
+    [
+      "tr",
+      "9070.png Savage | 59 | 537.png Pet Food | VIT + 1 / MaxHP + 50 | VIT + 1 / MaxHP + 50 | VIT + 1 / MaxHP + 100 | VIT + 2 / MaxHP + 200 | 2 | 1"
+    ],
+    [
+      "tr",
+      "9109.png Sweet Drops | 1 | 529.png Candy | Effects active only during February: / If Loyal : EXP +3% from monsters. / Set Bonus: Sweet Drops Egg , Costume Sweet Bonbon : / EXP +3% from monsters. | ? | ?"
+    ],
+    [
+      "tr",
+      "9093.png Yao Jun | 87 | 537.png Pet Food | VIT + 1 / Increases tolerance to Stun by 1%. | VIT + 2 / Increases tolerance to Stun by 2%. | VIT + 3 / Increases tolerance to Stun by 3%. / Add 1% chance of restoring 1% of damage as SP when performing physical attack | VIT + 4 / Increases tolerance to Stun by 4%. / Add 1% chance of restoring 1% of damage as SP when performing physical attack | 2 | 1"
+    ],
+    [
+      "h2",
+      "Notable Events"
+    ],
+    [
+      "p",
+      "On iRO, some events offer tames for its rewards and adds a Vending Machine NPC to exchange Essence of Powerful Soul. After collecting 30 Essences (Mostly from Kachua Keys from the cash shop) you can use the vending machine to receive a: / Events:"
+    ],
+    [
+      "li",
+      "Crack of Dimension (2022) - BaekSoJin Egg"
+    ],
+    [
+      "li",
+      "Crack of Dimension (2021) - Phreeoni Pet Egg"
+    ],
+    [
+      "li",
+      "Once More Unto the Breach (2020) - Phreeoni Pet Egg"
+    ],
+    [
+      "li",
+      "Prontera Night Market (2025) - Gloom Under Night Egg, Mutated White Knight Egg, Giant Hornet Egg"
+    ],
+    [
+      "tr",
+      "Monster | Level | Food | Accessory | Intimacy Bonus | Hunger Level Decrease per Minute | Intimacy Increase per Feed"
+    ],
+    [
+      "tr",
+      "Awkward/Shy | Neutral | Cordial | Loyal"
+    ],
+    [
+      "tr",
+      "9111.png Phreeoni | 71 | 25377.png Luxurious Pet Food | None | HIT +6 | HIT +10 / Perfect Hit +5 | HIT +14 / Perfect Hit +10 | HIT +18 / Perfect Hit +15 | ? | ?"
+    ],
+    [
+      "tr",
+      "9193.png Mistress | 78 | 25377.png Luxurious Pet Food | None | Physical damage to Normal monsters +1% | Physical damage to Normal monsters +3% | Physical damage to Normal monsters +5% | Physical damage to Normal monsters +7%; / Nullify weapon size penalty | ? | ?"
+    ],
+    [
+      "tr",
+      "9122.png Gloom Under Night | 139 | 25377.png Luxurious Pet Food | None | MATK +10 | MATK +20 | MATK +30; / Fire and Ghost magic damage +5% | MATK +40; / Fire and Ghost magic damage +7% | ? | ?"
+    ],
+    [
+      "tr",
+      "9137.png Baphomet | 81 | 25377.png Luxurious Pet Food | None | FLEE +8; / MSP +1% | FLEE +12; / MSP +3%; / Long-Ranged Damage +1% | FLEE +16; / MSP +5%; / Long-Ranged Damage +3% | FLEE +20; / MSP +7%; / Long-Ranged Damage +5% | ? | ?"
+    ],
+    [
+      "h2",
+      "See Also"
+    ],
+    [
+      "li",
+      "Homunculus System"
+    ],
+    [
+      "li",
+      "Tame Ingredients"
+    ],
+    [
+      "h2",
+      "References"
+    ],
+    [
+      "p",
+      "<references/>"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "url": "https://irowiki.org/wiki/Create_Deadly_Poison",
+  "revision": 64064,
+  "history": "https://irowiki.org/wiki/Create_Deadly_Poison?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Create Deadly Poison"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 1"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50"
+    ],
+    [
+      "tr",
+      "Cast Delay | 5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( High Thief ) Envenom Lv. 10, Detoxify Lv. 1, ( Assassin Cross ) Enchant Poison Lv. 5"
+    ],
+    [
+      "p",
+      "Create Deadly Poison (Alt: Create Deadly Poison) is a transcendent 2nd class active skill available as Assassin Cross."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Attempts to brew a single Poison Bottle. If this skill fails, the user will take damage equal to 20% of its Max HP."
+    ],
+    [
+      "h3",
+      "Formula"
+    ],
+    [
+      "pre",
+      "Success Rate (%) = 20 + (DEX × 0.4) + (LUK × 0.2)"
+    ],
+    [
+      "h3",
+      "Materials"
+    ],
+    [
+      "li",
+      "713.png Empty Bottle"
+    ],
+    [
+      "li",
+      "657.png Berserk Potion"
+    ],
+    [
+      "li",
+      "972.png Karvodainirol"
+    ],
+    [
+      "li",
+      "7033.png Poison Spore"
+    ],
+    [
+      "li",
+      "939.png Bee Stinger"
+    ],
+    [
+      "li",
+      "952.png Cactus Needle"
+    ],
+    [
+      "li",
+      "937.png Venom Canine"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

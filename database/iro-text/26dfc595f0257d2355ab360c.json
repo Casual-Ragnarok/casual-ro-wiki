@@ -1,0 +1,1809 @@
+{
+  "url": "https://irowiki.org/wiki/Geneticist",
+  "revision": 86198,
+  "history": "https://irowiki.org/wiki/Geneticist?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Geneticist"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Biochemist"
+    ],
+    [
+      "tr",
+      "Job Type: | 3-2"
+    ],
+    [
+      "tr",
+      "Job Level: | 70"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Lighthalzen"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 19"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 108"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 0"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +4 +6 +7 +12 +8 +3"
+    ],
+    [
+      "p",
+      "Geneticists are a rather complex class that require a lot of hard work and dedication to master, but pays off greatly in the end with the ability to solo MVPs with ease and excel in performance at PvP. Geneticists are essentially the best MVP class in the game in terms of versatility and damage per second, but they're also the most expensive class to maintain. Everything about the Geneticist has improved from its former Biochemist self, including good Area skills and the ability to hit Ghost property monsters with Cart Cannon, much better plant summons, the ability to make even more powerful potions and bombs, and a new evolution of Homunculus that will grant powerful support abilities to its owner."
+    ],
+    [
+      "p",
+      "Mastersmiths already brought cart skills beyond the level of a Merchant class with Cart Boost and High Speed Cart Ram, but Geneticists go even further. Improving the Mastersmith's Cart Boost by giving it attack boost, even better Movement Speed boost and adding new skills that allow Geneticists to battle using their cart as a weapon. the Geneticist has become a powerful class capable of destroying any object in its way."
+    ],
+    [
+      "h2",
+      "Job Change Guide"
+    ],
+    [
+      "p",
+      "See Geneticist Job Change Guide for detailed information."
+    ],
+    [
+      "p",
+      "Changing into a Geneticist from an Biochemist requires the player to complete 2 tasks:"
+    ],
+    [
+      "li",
+      "Gaining knowledge about plants"
+    ],
+    [
+      "li",
+      "Learning more about carts"
+    ],
+    [
+      "p",
+      "After completing these tests, the player will be transformed into a Geneticist. The test mostly takes place inside of the Geneticist's Lab in Lighthalzen."
+    ],
+    [
+      "h3",
+      "Job Change Quest Skip"
+    ],
+    [
+      "p",
+      "Note that you can now skip this quest (for a fee) by following the instructions here: Job Change Quest Skip"
+    ],
+    [
+      "h2",
+      "Alternate Job Sprite"
+    ],
+    [
+      "p",
+      "At Base Level 170, you can change your Job Sprite to the alternative jRO version by following the instructions found here."
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Blood Sucker | Attaches a blood sucking plant that absorbs HP from a target to recover caster's HP. Requires a Blood Sucker Plant Seed . | 5 | Active"
+    ],
+    [
+      "tr",
+      "Cart Boost (Geneticist) | Increases Movement Speed by 50~100 % and ATK by 10~50 . | 5 | Active"
+    ],
+    [
+      "tr",
+      "Cart Cannon | Shoots a Cannon Ball from the Cart to deal damage to all enemies in a 3x3~7x7 area around the target. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Cart Remodeling | Increases the Cart Weight by 500~2500 and Hit rate of Cart Tornado by 4~20 . Also increases the damage with Cart Skills. | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Cart Tornado | Spins the Cart to deal damage to all enemies in a 5x5 area around the user. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Change Material | Changes ingredients used for Potion Creation skills into another ingredient at random. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Crazy Vines | Summons a huge plant mass that deals Earth property damage to all targets nearby and cancels any ground skills in the area. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Demonic Fire | Throws a Bottle Grenade at the ground to create a sea of fire to continually deal Fire property damage to all enemies in a 5x5 area and causing Burning status by chance. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Fire Expansion | Throws an item on an area with Demonic Fire active, which causes various effects depending on the thrown item. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Full Throttle | Fully restores HP when cast and increases movement speed increases for the skill's duration. All stats +20%. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Hallucination Drug | HIT -50 and Hallucination status in a 9x9~29x29 area. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Hell Plant | Summons a plant from hell onto the ground, which deals damage in contact and causes Stun and Bleeding statuses by chance. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Mandragora Howling | Pulls a live Mandragora from the ground which releases a wild scream in a 11x11~15x15 around the user that, by chance, decreases INT by 4~20 , drains SP by 30~50 and increases their Fixed Cast Time by 0.5~2.5 seconds of all targets nearby. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Mixed Cooking | Mixes various ingredients to create incredibly delicious food. | 2 | Active"
+    ],
+    [
+      "tr",
+      "Special Pharmacy | Creates a new variety of potions and drinks. | 10 | Active"
+    ],
+    [
+      "tr",
+      "Spore Explosion | Attaches an explosive mushroom spore to a target which explodes afterwards, dealing damage to all enemies in a 5x5~9x9 area around the target. Requires a Bomb Mushroom Spore . | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Sword Training | Increases ATK by 10~50 and Hit rate by 3~15 with swords . | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Thorn Trap | Throws a thorny trap onto a cell which binds the enemy's feet, dealing damage over time. Requires a Thorn Plant Seed . | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Thorn Wall | Creates a barrier of thorns around a target location that deals damage in contact. | 5 | Offensive"
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 | +9 | +10 | +11 | +12"
+    ],
+    [
+      "tr",
+      "STR | 34 | 51 | 56 |  |  |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "AGI | 8 | 20 | 29 | 40 | 47 | 55 |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "VIT | 15 | 18 | 24 | 25 | 52 | 57 |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "INT | 1 | 2 | 7 | 12 | 23 | 35 | 36 | 41 | 44 | 45 | 50 | 60"
+    ],
+    [
+      "tr",
+      "DEX | 3 | 6 | 13 | 19 | 28 | 39 | 53 | 59 |  |  |  | "
+    ],
+    [
+      "tr",
+      "LUK | 31 | 58 |  |  |  |  |  |  |  |  |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From 2nd Class Bare Handed 156 0 Shield -4 0 Dagger -10 0 Sword (One Handed) -4 +1 Axe (One Handed) -11 −6 Axe (Two Handed) -11 +1 Mace -5 0 | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✔"
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "pre",
+      "NOTE: While all listed gears in this section are viable for usage, it is encouraged to test the item combinations you desire for your character first by going to the iRO Wiki Calculator, consult any knowledgeable players in your group or in iRO Wiki Discord, or read forum/watch video guides before purchasing any item included in this list."
+    ],
+    [
+      "pre",
+      "Until this page is actually updated, you can refer to Jefuu's Guide to Geneticist > Biolo for a current idea of builds and equipment."
+    ],
+    [
+      "h3",
+      "Cart Cannon (2025)"
+    ],
+    [
+      "p",
+      "Coming soon."
+    ],
+    [
+      "h3",
+      "Cart Tornado (2025)"
+    ],
+    [
+      "p",
+      "Coming soon."
+    ],
+    [
+      "h3",
+      "Spore Explosion (2025)"
+    ],
+    [
+      "p",
+      "Coming soon."
+    ],
+    [
+      "h3",
+      "Potion Brewer / Cook"
+    ],
+    [
+      "p",
+      "The previous Stat/Skill Recommendations and Equipment Recommendations for this build are outdated, but may still be used as reference until someone updates this section. It would be wise to consult more knowledgeable players in the iRO Wiki Discord if you decide you want to try this build."
+    ],
+    [
+      "h2",
+      "OUTDATED: Builds and Equipment"
+    ],
+    [
+      "pre",
+      "The folllowing sections are out of date. Until this page is actually updated, you can refer to Jefuu's Guide to Geneticist > Biolo for a current idea of builds and equipment."
+    ],
+    [
+      "h3",
+      "BUILDS"
+    ],
+    [
+      "h3",
+      "Cart Cannon Build"
+    ],
+    [
+      "li",
+      "STR: 90~125 OR multiple of 8 (if using 410254.png Ancient Morocc Noble Jewelry [1])"
+    ],
+    [
+      "li",
+      "AGI: 60~100+ OR multiple of 8 (if using 410254.png Ancient Morocc Noble Jewelry [1])"
+    ],
+    [
+      "li",
+      "VIT: 60~100+"
+    ],
+    [
+      "li",
+      "INT: 100-120 (for Cart Cannon damage and 19138.png Seraphim Coronet)"
+    ],
+    [
+      "li",
+      "DEX: 90-125 (mainly for reducing the cast time of Cart Cannon)"
+    ],
+    [
+      "li",
+      "LUK: 1~60+"
+    ],
+    [
+      "li",
+      "POW: 100 (Dump it!)"
+    ],
+    [
+      "li",
+      "CON: rest of the talent points, after you done with POW"
+    ],
+    [
+      "p",
+      "Mandatory Skills: / Full Chemical Protection Cart Remodeling Cart Cannon Cart Boost (Geneticist)"
+    ],
+    [
+      "p",
+      "Optional Skills: / Blood Sucker Fire Expansion Thorn Wall Crazy Vines Hell Plant Acid Bomb"
+    ],
+    [
+      "h3",
+      "PvP/WoE Mad Scientist"
+    ],
+    [
+      "li",
+      "STR: 90"
+    ],
+    [
+      "li",
+      "AGI: 1"
+    ],
+    [
+      "li",
+      "VIT: 96 (100 with job bonus)"
+    ],
+    [
+      "li",
+      "INT: 100~120"
+    ],
+    [
+      "li",
+      "DEX: 90"
+    ],
+    [
+      "li",
+      "LUK: 39+"
+    ],
+    [
+      "p",
+      "Skills: / Acid Bomb Hell Plant Crazy Vines Mandragora Howling Blood Sucker Full Chemical Protection Summon Flora"
+    ],
+    [
+      "h3",
+      "Pure Potter/Cook"
+    ],
+    [
+      "li",
+      "STR: 1"
+    ],
+    [
+      "li",
+      "AGI: 1"
+    ],
+    [
+      "li",
+      "VIT: 1"
+    ],
+    [
+      "li",
+      "INT: 104"
+    ],
+    [
+      "li",
+      "DEX: 124"
+    ],
+    [
+      "li",
+      "LUK: 130"
+    ],
+    [
+      "p",
+      "This build gives you the highest possible overall success rate with Prepare Potion and a decent success rate with Special Pharmacy."
+    ],
+    [
+      "p",
+      "-OR-"
+    ],
+    [
+      "li",
+      "STR: 1"
+    ],
+    [
+      "li",
+      "AGI: 1"
+    ],
+    [
+      "li",
+      "VIT: 1"
+    ],
+    [
+      "li",
+      "INT: 124"
+    ],
+    [
+      "li",
+      "DEX: 104"
+    ],
+    [
+      "li",
+      "LUK: 130"
+    ],
+    [
+      "p",
+      "This build gives you the highest possible overall success rate with Special Pharmacy and a decent success rate with Prepare Potion."
+    ],
+    [
+      "p",
+      "NOTE: The first one is recommended since INT has no influence on the Mixed Cooking formulas)."
+    ],
+    [
+      "p",
+      "Skills: / Special Pharmacy Mixed Cooking Change Material Full Chemical Protection (Only if you want to increase your Special Pharmacy success rate)"
+    ],
+    [
+      "p",
+      "Base Homunculus: / Vanilmirth"
+    ],
+    [
+      "p",
+      "Hybrid PvM and brewing builds can still have decent Acid Bomb and Cart Cannon damage, while still retaining good brewing/cooking success rates."
+    ],
+    [
+      "h3",
+      "EQUIPMENT"
+    ],
+    [
+      "h3",
+      "Cart Cannon Build"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "p",
+      "Upper:"
+    ],
+    [
+      "li",
+      "400566.png Awaking Bloom [1]"
+    ],
+    [
+      "li",
+      "19125.png Cylinder Hairband [1]"
+    ],
+    [
+      "li",
+      "400738.png Disciple of Bijou"
+    ],
+    [
+      "li",
+      "5902.png Harvester Hat [1]"
+    ],
+    [
+      "li",
+      "400233.png Helm of Faith (Geneticist) [1]"
+    ],
+    [
+      "li",
+      "400022.png Ignis Cap Type K [1]"
+    ],
+    [
+      "li",
+      "18977.png Old Midas Whisper [1] with Master Archer or Mettle or high Int enchant."
+    ],
+    [
+      "li",
+      "400447.png Poenitentia Courage Crown [1]"
+    ],
+    [
+      "li",
+      "400718.png Rekenber's Celestial Hat [1]"
+    ],
+    [
+      "li",
+      "400710.png Snake Queen Crown [1]"
+    ],
+    [
+      "li",
+      "400142.png Thanos Shooter Helmet-LT [1]"
+    ],
+    [
+      "p",
+      "Middle:"
+    ],
+    [
+      "li",
+      "410254.png Ancient Morocc Noble Jewelry [1]"
+    ],
+    [
+      "li",
+      "410333.png Crow Tengu Mask [1]"
+    ],
+    [
+      "li",
+      "19495.png Diabolus Wing [1]"
+    ],
+    [
+      "li",
+      "410342.png Purified Pigeon [1]"
+    ],
+    [
+      "li",
+      "19138.png Seraphim Coronet"
+    ],
+    [
+      "li",
+      "Mob Scarf Set"
+    ],
+    [
+      "p",
+      "Lower:"
+    ],
+    [
+      "li",
+      "420422.png Bat Von Blood"
+    ],
+    [
+      "li",
+      "420388.png Grey Wolf Cub in Mouth"
+    ],
+    [
+      "li",
+      "420068.png Lord of Royals"
+    ],
+    [
+      "li",
+      "28502.png Mob Scarf"
+    ],
+    [
+      "li",
+      "420110.png Old Camouflage Scarf"
+    ],
+    [
+      "li",
+      "420160.png Tyrant of Earth"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "Card Cruel Coelacanth Card 4529.png"
+    ],
+    [
+      "li",
+      "Card Engkanto Card 4583.png"
+    ],
+    [
+      "li",
+      "Card Evil Snake Lord Card 4330.png (only with 400710.png Snake Queen Crown [1])"
+    ],
+    [
+      "li",
+      "Card Evil Nymph Card 4258.png (only with 400710.png Snake Queen Crown [1])"
+    ],
+    [
+      "li",
+      "Card Fury Hero Card 27088.png"
+    ],
+    [
+      "li",
+      "Card Grim Reaper Ankou Card 27327.png"
+    ],
+    [
+      "li",
+      "Card Kiel-D-01 Card 4403.png"
+    ],
+    [
+      "li",
+      "Card Marduk Card 4112.png (only with 410254.png Ancient Morocc Noble Jewelry [1])"
+    ],
+    [
+      "li",
+      "Card Pharaoh Card 4148.png (only with 410254.png Ancient Morocc Noble Jewelry [1])"
+    ],
+    [
+      "li",
+      "Card Purple Ferus Card 300015.png"
+    ],
+    [
+      "li",
+      "Card Sealed Kiel Card 4480.png"
+    ],
+    [
+      "li",
+      "Any combination of the above with any of the elemental resistance or status resistance cards based on the resist needed."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "Free armor from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 16.1 450030.png Noblesse Cart Cannon Suit [1]"
+    ],
+    [
+      "li",
+      "Episode 16.2 450066.png Imperial Cart Cannon Suit [1]"
+    ],
+    [
+      "li",
+      "Episode 17.1 450100.png Grace Cart Cannon Suit [1]"
+    ],
+    [
+      "li",
+      "Armor from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 16.1 15147.png Abusive Robe [1]"
+    ],
+    [
+      "li",
+      "Episode 16.2 15164.png Consultation Robe [1]"
+    ],
+    [
+      "li",
+      "Episode 17.1 15376.png Illusion Armor Type A [1] with ATK enchant"
+    ],
+    [
+      "li",
+      "Episode 17.2 450127.png Automatic Armor Type A [1] with 310101.png Automatic Modification Orb (Sharpshooter) or 310107.png Automatic Modification Orb (Ranged Force) enchant"
+    ],
+    [
+      "li",
+      "Episode 18 450177.png Gray Wolf Suit [1] with 310526.png Wolf Orb (Crazy Cannon) and Wolf Orb (Ranger) enchant"
+    ],
+    [
+      "li",
+      "15204.png Abyss Dress / 15352.png Nature Dress / 15420.png Icefall Dress / 450143.png Samael Dress"
+    ],
+    [
+      "li",
+      "450356.png Abyss Lake Roaring Armor [1] / 450358.png Abyss Lake Roaring Armor-LT [1]"
+    ],
+    [
+      "li",
+      "15175.png Fire Dragon Armor [1]"
+    ],
+    [
+      "li",
+      "450205.png Orc Lord's Armor [1]"
+    ],
+    [
+      "li",
+      "15278.png Overwelm Str Armor [1]"
+    ],
+    [
+      "li",
+      "15354.png Overwelm Dex Armor [1]"
+    ],
+    [
+      "li",
+      "450208.png Paracelsus Coat [1]"
+    ],
+    [
+      "li",
+      "450215.png Revelation of Aramazd [1]"
+    ],
+    [
+      "li",
+      "450338.png Screaming Ghost Party [1]"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "Card Amdarais Card 4601.png / Card Amdarais H Card 4602.png"
+    ],
+    [
+      "li",
+      "Card Boitata Card 27126.png / Card Bone Detardeurus Card 300021.png / Card Gloom Under Night Card 4408.png / Card Jewel Ungoliant Card 300007.png / Card R48-85-BESTIA Card 27319.png"
+    ],
+    [
+      "li",
+      "Card Chaotic Baphomet Card 27334.png"
+    ],
+    [
+      "li",
+      "Card Dame of Sentinel Card 4392.png (only with Card Empathizer Card 300270.png )"
+    ],
+    [
+      "li",
+      "Card Detardeurus Card 4386.png"
+    ],
+    [
+      "li",
+      "Card Marc Card 4105.png"
+    ],
+    [
+      "li",
+      "Card Morocc's Minion Card 27326.png"
+    ],
+    [
+      "li",
+      "Card Orc Lord Card 4135.png (only with 450205.png Orc Lord's Armor [1])"
+    ],
+    [
+      "li",
+      "Card Polluted Raydric Card 27354.png"
+    ],
+    [
+      "li",
+      "Card Restless Dead Card 27103.png"
+    ],
+    [
+      "li",
+      "Card Reginleif Card 300013.png"
+    ],
+    [
+      "li",
+      "Elemental resist cards"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "500026.png Adulter Fides Rapier [2] / 500028.png Vivatus Fides Rapier [2]"
+    ],
+    [
+      "li",
+      "16093.png Coolant Injection [2]"
+    ],
+    [
+      "li",
+      "16040.png Crimson Mace [2]"
+    ],
+    [
+      "li",
+      "500009.png Dragon Slayer's Longsword [1]"
+    ],
+    [
+      "li",
+      "1530.png Mjolnir / 16007.png Ephemeral Mjolnir"
+    ],
+    [
+      "li",
+      "13485.png Red Lotus Sword [2] / 500013.png Awakened Red Lotus Sword [2] / 500039.png Red Lotus Sword-LT [2]"
+    ],
+    [
+      "li",
+      "32402.png Royal Syringe [2]"
+    ],
+    [
+      "li",
+      "16088.png Saphir Hall-OS [2] / 590043.png Saphir Mace-OSAD [2]"
+    ],
+    [
+      "li",
+      "520003.png Scythe of Ice Flame [1]"
+    ],
+    [
+      "li",
+      "16028.png Thanatos Hammer [1]"
+    ],
+    [
+      "li",
+      "500024.png Thanatos Sword-AD [2]"
+    ],
+    [
+      "li",
+      "13413.png Twin Edge of Naght Sieger [3] (Must be enchanted with Expert Archer)"
+    ],
+    [
+      "li",
+      "16041.png Vicious Mind Mace [1]"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "Card Abysmal Knight Card 4140.png"
+    ],
+    [
+      "li",
+      "Card Abysmal Kraken Card 300151.png"
+    ],
+    [
+      "li",
+      "Card Archer Skeleton Card 4094.png"
+    ],
+    [
+      "li",
+      "Card Hunter Fly Card 4115.png"
+    ],
+    [
+      "li",
+      "Card Polluted Wander Man Card 27361.png"
+    ],
+    [
+      "li",
+      "Card Powerful Archer Skeleton Card 4633.png"
+    ],
+    [
+      "li",
+      "Card Turtle General Card 4305.png"
+    ],
+    [
+      "li",
+      "Card White Knight Card 4608.png"
+    ],
+    [
+      "h4",
+      "Shield"
+    ],
+    [
+      "li",
+      "460084.png Alice Body Pillow [1]"
+    ],
+    [
+      "li",
+      "28982.png Angel's Shield [1]"
+    ],
+    [
+      "li",
+      "28941.png Excelion Shield [1]"
+    ],
+    [
+      "li",
+      "460030.png Fake Alloy Pot [1] / 460066.png Fake Alloy Pot-LT [1]"
+    ],
+    [
+      "li",
+      "460077.png God-Devouring Demonic Shield [1] / 460078.png God-Devouring Demonic Shield-LT [1]"
+    ],
+    [
+      "li",
+      "460096.png High-tech Shield [1]"
+    ],
+    [
+      "li",
+      "28902.png Mad Bunny Special [1] / 460020.png Mad Bunny-LT [1]"
+    ],
+    [
+      "li",
+      "28946.png Purified Knight's Shield [1]"
+    ],
+    [
+      "li",
+      "460052.png Striking Armguard [1]"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "dd",
+      "Damage reduction cards."
+    ],
+    [
+      "li",
+      "Card Alice Card 4253.png"
+    ],
+    [
+      "li",
+      "Card Bijou Card 4636.png"
+    ],
+    [
+      "li",
+      "Card Khalitzburg Knight Card 4609.png"
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "Free garment from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 16.1 480012.png Noblesse Attack Manteau [1]"
+    ],
+    [
+      "li",
+      "Episode 16.2 480016.png Imperial Attack Manteau [1]"
+    ],
+    [
+      "li",
+      "Episode 17.1 480018.png Grace Attack Manteau [1]"
+    ],
+    [
+      "li",
+      "Garment from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 17.1 20933.png Illusion Engine Wing Type A [1]"
+    ],
+    [
+      "li",
+      "Episode 17.2 480020.png Automatic Engine Wing Type A [1]"
+    ],
+    [
+      "li",
+      "Episode 18 480091.png Gray Wolf Manteau [1] with Wolf Orb (Powerful) and Wolf Orb (STR) / Wolf Orb (INT) enchants"
+    ],
+    [
+      "li",
+      "480451.png Automatic Engine Wing Type C [1]"
+    ],
+    [
+      "li",
+      "480094.png Erymanthian Skin [1]"
+    ],
+    [
+      "li",
+      "2589.png Fallen Angel Wing [1] with Expert Archer enchants for more damage."
+    ],
+    [
+      "li",
+      "480341.png Kiel Hyre's Darkness [1]"
+    ],
+    [
+      "li",
+      "480446.png Moonlight Bell [1]"
+    ],
+    [
+      "li",
+      "480540.png Royal Alberta Cape [1]"
+    ],
+    [
+      "li",
+      "480504.png Royal Payon Cape [1]"
+    ],
+    [
+      "li",
+      "480479.png Royal Prontera Cape [1]"
+    ],
+    [
+      "li",
+      "20986.png Scientists Mantle [1]"
+    ],
+    [
+      "li",
+      "480114.png Striking Mikoshi [1]"
+    ],
+    [
+      "li",
+      "20963.png Temporal Str Manteau [1] / 20967.png Temporal Dex Manteau [1]"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "Card A-Ji and Geffen Card 300551.png"
+    ],
+    [
+      "li",
+      "Card Deviling Card 4174.png"
+    ],
+    [
+      "li",
+      "Card Empathizer Card 300270.png"
+    ],
+    [
+      "li",
+      "Card Menblatt Card 4593.png"
+    ],
+    [
+      "li",
+      "Card Raydric Card 4133.png"
+    ],
+    [
+      "li",
+      "Card Rockridge Cramp Card 27176.png"
+    ],
+    [
+      "li",
+      "Card Wakwak Card 4588.png"
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "Free shoes from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 16.1 470016.png Noblesse Attack Boots [1]"
+    ],
+    [
+      "li",
+      "Episode 16.2 470018.png Imperial Attack Boots [1]"
+    ],
+    [
+      "li",
+      "Episode 17.1 470020.png Grace Attack Boots [1]"
+    ],
+    [
+      "li",
+      "Shoes from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 17.1 22196.png Illusion Leg Type A [1] with Modification Orb (Overpower) or Modification Module (Fatal Flash) enchant"
+    ],
+    [
+      "li",
+      "Episode 17.2 470022.png Automatic Leg Type A [1]"
+    ],
+    [
+      "li",
+      "Episode 18 470087.png Gray Wolf Boots [1]"
+    ],
+    [
+      "li",
+      "470289.png Ancient Mechanic Greaves [1]"
+    ],
+    [
+      "li",
+      "22195.png Booster Shoes"
+    ],
+    [
+      "li",
+      "470210.png Boots of Good and Evil (Biolo) [1]"
+    ],
+    [
+      "li",
+      "470061.png Cylinder Boots [1]"
+    ],
+    [
+      "li",
+      "470292.png Evil Hermit Shoes [1]"
+    ],
+    [
+      "li",
+      "470254.png Kenzen Ichinyo [1]"
+    ],
+    [
+      "li",
+      "470247.png Midgard Knight Shoes [1]"
+    ],
+    [
+      "li",
+      "470075.png Peep Toe Sandals [1]"
+    ],
+    [
+      "li",
+      "470120.png Scrap Remodel Shoes [1]"
+    ],
+    [
+      "li",
+      "470180.png Starry Sky Twin Prime [1]"
+    ],
+    [
+      "li",
+      "470048.png Striking Shoes"
+    ],
+    [
+      "li",
+      "22244.png Stylish Silent Shoes [1]"
+    ],
+    [
+      "li",
+      "22000.png Temporal Str Boots / 22004.png Temporal Dex Boots with Expert Archer and Bear's Power, Lucky Day, Runaway Magic, or Hawkeye enchant"
+    ],
+    [
+      "li",
+      "470267.png Zodiac Boots(Merchant) [1]"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "Card Abysmal Merman Card 300144.png"
+    ],
+    [
+      "li",
+      "Card Blut Hase Card 27256.png"
+    ],
+    [
+      "li",
+      "Card Boss Egnigem Card 4352.png"
+    ],
+    [
+      "li",
+      "Card Broken Memory of Thanatos Card 300280.png"
+    ],
+    [
+      "li",
+      "Card Chaotic Baphomet Junior Card 27335.png (only with 480479.png Royal Prontera Cape [1])"
+    ],
+    [
+      "li",
+      "Card Despair God Morocc Card 27321.png"
+    ],
+    [
+      "li",
+      "Card Firelock Soldier Card 4160.png"
+    ],
+    [
+      "li",
+      "Card Hyper Death Card 27258.png"
+    ],
+    [
+      "li",
+      "Card Midnight Arhi Card 300177.png"
+    ],
+    [
+      "li",
+      "Card Midnight Blut Hase Card 300184.png"
+    ],
+    [
+      "li",
+      "Card Midnight Odoric Card 300187.png"
+    ],
+    [
+      "li",
+      "Card Odorico Card 27260.png"
+    ],
+    [
+      "li",
+      "Card Vicious Cookie Card 31017.png"
+    ],
+    [
+      "h4",
+      "Accessories"
+    ],
+    [
+      "p",
+      "Both Slot"
+    ],
+    [
+      "li",
+      "32259.png Cannon Converter [1]"
+    ],
+    [
+      "li",
+      "28533.png Chemical Glove [1]"
+    ],
+    [
+      "li",
+      "490428.png Chemical Resistance Glove [1]"
+    ],
+    [
+      "li",
+      "28438.png Fairy Leaf Powder [1]"
+    ],
+    [
+      "li",
+      "490167.png Heroic Token (Biolo) [1]"
+    ],
+    [
+      "li",
+      "490264.png Infinity Chip MAX [1]"
+    ],
+    [
+      "li",
+      "490381.png Majesty of Yggdrasil [1]"
+    ],
+    [
+      "li",
+      "490207.png Memento Mori [1]"
+    ],
+    [
+      "li",
+      "490146.png Paracelsus Glove [1]"
+    ],
+    [
+      "li",
+      "490218.png Pure Heart [1]"
+    ],
+    [
+      "li",
+      "28594.png Temporal Ring [1]"
+    ],
+    [
+      "p",
+      "Left Slot Only"
+    ],
+    [
+      "li",
+      "Accessory from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 17.1 32208.png Illusion Booster L [1] with ASPD or Expert Archer enchants"
+    ],
+    [
+      "li",
+      "Episode 17.2 490025.png Automatic Booster L [1]"
+    ],
+    [
+      "li",
+      "Episode 18 490107.png Gray Wolf Ring [1]"
+    ],
+    [
+      "li",
+      "490586.png Black Eagle Ring [1]"
+    ],
+    [
+      "li",
+      "32228.png King Schmidt's Insignia (Str) [1]"
+    ],
+    [
+      "li",
+      "490545.png Overdrive Rampage [1]"
+    ],
+    [
+      "li",
+      "28565.png Perverse Demon Mask [1]"
+    ],
+    [
+      "p",
+      "Right Slot Only"
+    ],
+    [
+      "li",
+      "Free accessory from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 16.1 490014.png Noblesse Attack Ring [1]"
+    ],
+    [
+      "li",
+      "Episode 16.2 490017.png Imperial Attack Ring [1]"
+    ],
+    [
+      "li",
+      "Episode 17.1 490019.png Grace Attack Ring [1]"
+    ],
+    [
+      "li",
+      "Accessory from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 17.1 32207.png Illusion Booster R [1] with ASPD or Expert Archer enchants"
+    ],
+    [
+      "li",
+      "Episode 17.2 490024.png Automatic Booster R [1]"
+    ],
+    [
+      "li",
+      "Episode 18 490106.png Gray Wolf Pendant [1]"
+    ],
+    [
+      "li",
+      "490337.png Amulet of Asteria [1]"
+    ],
+    [
+      "li",
+      "490607.png Document Merchant [1]"
+    ],
+    [
+      "li",
+      "490340.png Illegal Chip [1]"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "Card Demon God's Apostle Ahat Card 27322.png (only with 420236.png Loyal Servant of Morroc)"
+    ],
+    [
+      "li",
+      "Card Demon God's Apostle Shnaim Card 27323.png (only with 420236.png Loyal Servant of Morroc)"
+    ],
+    [
+      "li",
+      "Card Dolor Card 27312.png"
+    ],
+    [
+      "li",
+      "Card Gold Scaraba Card 4508.png"
+    ],
+    [
+      "li",
+      "Card Kafra Blossom Card 4991.png"
+    ],
+    [
+      "li",
+      "Card Phen Card 4077.png"
+    ],
+    [
+      "h3",
+      "Costume/Shadow Equipment"
+    ],
+    [
+      "li",
+      "19538.png Costume: Full Moon"
+    ],
+    [
+      "li",
+      "18921.png Costume: Tarnished Lamp"
+    ],
+    [
+      "li",
+      "24563.png Cart Cannon Shadow Weapon"
+    ],
+    [
+      "li",
+      "24564.png Cart Cannon Shadow Pendant"
+    ],
+    [
+      "li",
+      "24565.png Cart Cannon Shadow Earrings"
+    ],
+    [
+      "li",
+      "24768.png Mega Blitz Shadow Weapon"
+    ],
+    [
+      "li",
+      "24767.png Mega Blitz Shadow Shield"
+    ],
+    [
+      "li",
+      "24751.png Physical Power Shadow Weapon"
+    ],
+    [
+      "li",
+      "24752.png Physical Power Shadow Shield"
+    ],
+    [
+      "li",
+      "24872.png Full Power Shadow Armor"
+    ],
+    [
+      "li",
+      "24873.png Full Power Shadow Shoes"
+    ],
+    [
+      "li",
+      "24340.png Almighty Shadow Pendant"
+    ],
+    [
+      "li",
+      "24339.png Almighty Shadow Earring"
+    ],
+    [
+      "li",
+      "24876.png Focusing Shadow Pendant"
+    ],
+    [
+      "li",
+      "24877.png Focusing Shadow Earring"
+    ],
+    [
+      "h4",
+      "Pets"
+    ],
+    [
+      "li",
+      "9091.png Choco Egg"
+    ],
+    [
+      "li",
+      "9183.png Fei-Chai Egg"
+    ],
+    [
+      "li",
+      "9087.png High Orc Egg"
+    ],
+    [
+      "li",
+      "9105.png Hodremlin Egg"
+    ],
+    [
+      "li",
+      "9052.png Incubus Egg"
+    ],
+    [
+      "li",
+      "9090.png Little Isis Egg"
+    ],
+    [
+      "li",
+      "9055.png Succubus Egg"
+    ],
+    [
+      "h3",
+      "Cart Tornado Build"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "p",
+      "Upper:"
+    ],
+    [
+      "li",
+      "19125.png Cylinder Hairband [1]"
+    ],
+    [
+      "li",
+      "19477.png Circlet of Time(Genetic) [1]"
+    ],
+    [
+      "li",
+      "400234.png Helm of Faith II (Geneticist) [1]"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "590022.png Adulter Fides Scepter [2]"
+    ],
+    [
+      "li",
+      "1326.png Illusion War Axe [2]"
+    ],
+    [
+      "li",
+      "500008.png Invidia Bundle [2]"
+    ],
+    [
+      "li",
+      "500004.png Slate Sword [2]"
+    ],
+    [
+      "li",
+      "590024.png Vivatus Fides Scepter [2]"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "Card True Flamel Emure Card 4691.png"
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450208.png Paracelsus Coat [1]"
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470061.png Cylinder Boots [1]"
+    ],
+    [
+      "h4",
+      "Accessories"
+    ],
+    [
+      "li",
+      "28533.png Chemical Glove [1]"
+    ],
+    [
+      "li",
+      "490146.png Paracelsus Glove [1]"
+    ],
+    [
+      "li",
+      "490428.png Chemical Resistance Glove [1]"
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "24291.png Geneticist Shadow Weapon"
+    ],
+    [
+      "li",
+      "24560.png Cart Tornado Shadow Armor"
+    ],
+    [
+      "li",
+      "24561.png Cart Tornado Shadow Shield"
+    ],
+    [
+      "li",
+      "24562.png Cart Tornado Shadow Shoes"
+    ],
+    [
+      "h3",
+      "Potion Brewer Set"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "18565.png St. Patrick's Hat"
+    ],
+    [
+      "li",
+      "18785.png King Poring Hat [1]"
+    ],
+    [
+      "li",
+      "18851.png Valentine Heart Hairband"
+    ],
+    [
+      "li",
+      "18977.png Old Midas Whisper [1] with high stats enchant."
+    ],
+    [
+      "li",
+      "400307.png Ally of the Demons [1]"
+    ],
+    [
+      "li",
+      "18599.png Black Devil's Mask"
+    ],
+    [
+      "li",
+      "19495.png Diabolus Wing [1]"
+    ],
+    [
+      "li",
+      "410071.png Demon's Familiar [1]"
+    ],
+    [
+      "li",
+      "5596.png Four Leaf Clover"
+    ],
+    [
+      "li",
+      "410342.png Purified Pigeon [1]"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "1137.png Excalibur"
+    ],
+    [
+      "li",
+      "1223.png Fortune Sword"
+    ],
+    [
+      "li",
+      "1530.png Mjolnir"
+    ],
+    [
+      "li",
+      "500009.png Dragon Slayer's Longsword [1]"
+    ],
+    [
+      "h4",
+      "Shield"
+    ],
+    [
+      "li",
+      "460052.png Striking Armguard [1]"
+    ],
+    [
+      "li",
+      "460050.png Symbol of Eden [1]"
+    ],
+    [
+      "li",
+      "Card Zealotus Card 4277.png"
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450356.png Abyss Lake Roaring Armor [1] / 450358.png Abyss Lake Roaring Armor-LT [1]"
+    ],
+    [
+      "li",
+      "15096.png Hero Trade Mail [1]"
+    ],
+    [
+      "li",
+      "450338.png Screaming Ghost Party [1]"
+    ],
+    [
+      "li",
+      "15401.png Soutane of intelligence [1] / 15402.png Soutane of Luck [1]"
+    ],
+    [
+      "li",
+      "450165.png Striking Mail [1]"
+    ],
+    [
+      "li",
+      "450355.png Violent Dragon Shadow Armor [1] / 450357.png Violent Dragon Shadow Armor -LT [1]"
+    ],
+    [
+      "li",
+      "Card Baby Leopard Card 4233.png"
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "2589.png Fallen Angel Wing [1]"
+    ],
+    [
+      "li",
+      "20718.png Giant Faceworm Snake Skin [1]"
+    ],
+    [
+      "li",
+      "480114.png Striking Mikoshi [1]"
+    ],
+    [
+      "li",
+      "480094.png Erymanthian Skin [1]"
+    ],
+    [
+      "li",
+      "Card Green Maiden Card 4373.png"
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "22071.png Applause Sandals [1] + Card Amon Ra Card 4236.png"
+    ],
+    [
+      "li",
+      "2407.png Crystal Pumps"
+    ],
+    [
+      "li",
+      "470292.png Evil Hermit Shoes [1] (only with Card Evil Snake Lord Card 4330.png and/or Card Cloud Hermit Card 4262.png )"
+    ],
+    [
+      "li",
+      "470206.png Prana Boots [1]"
+    ],
+    [
+      "li",
+      "470048.png Striking Shoes"
+    ],
+    [
+      "li",
+      "22004.png Temporal Dex Boots"
+    ],
+    [
+      "li",
+      "470274.png Twinhead Dragon Boots [1]"
+    ],
+    [
+      "h4",
+      "Accessories"
+    ],
+    [
+      "li",
+      "32222.png Brooch of Hero [1]"
+    ],
+    [
+      "li",
+      "490607.png Document Merchant [1]"
+    ],
+    [
+      "li",
+      "28565.png Perverse Demon Mask [1]"
+    ],
+    [
+      "li",
+      "490207.png Memento Mori [1]"
+    ],
+    [
+      "li",
+      "490206.png Noblesse Oblige [1]"
+    ],
+    [
+      "li",
+      "Card Green Pitaya Card 300125.png"
+    ],
+    [
+      "li",
+      "Card Zerom Card 4064.png"
+    ],
+    [
+      "h4",
+      "Shadow Equipments"
+    ],
+    [
+      "li",
+      "24339.png Almighty Shadow Earring"
+    ],
+    [
+      "li",
+      "24340.png Almighty Shadow Pendant"
+    ],
+    [
+      "h3",
+      "Potion Hunting Set"
+    ],
+    [
+      "p",
+      "Alchemist Card Set"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "16001.png | Red Square Bag [2]"
+    ],
+    [
+      "tr",
+      "13027.png | Scalpel [3]"
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "tr",
+      "15044.png | Green Operation Coat [1]"
+    ],
+    [
+      "h4",
+      "Accessories"
+    ],
+    [
+      "p",
+      "Card Plasma Card 4389.png"
+    ],
+    [
+      "h2",
+      "Homunculus S"
+    ],
+    [
+      "dd",
+      "Main article: Homunculus System"
+    ],
+    [
+      "pre",
+      "NOTE: The section below may be outdated due to numerous changes since it was originally written. Do not be surprised if some of the descriptions differ from the other reputable website contents or current in-game descriptions and/or functions of this system."
+    ],
+    [
+      "p",
+      "Here is a quick breakdown of the homunculus and their uses:"
+    ],
+    [
+      "li",
+      "Lif: more of a novelty character. Its skills are fairly worthless and offer nothing to the player other than a walking speed boost that will be replaced anyways as a Geneticist with Cart Boost. Its attack is low, has no burst attacks, and its healing skill, Healing Hands, does not heal much and is generally not worth using. It is strongly advised NOT to use it as a base, as it generally has no practical use."
+    ],
+    [
+      "li",
+      "Amistr: generally the best base for a Homunculus S. Its Amistr Bulwark skill is very valuable for MVPing later on as it boosts VIT and even offer some defense that can be useful for PvP. Castling can be very useful to rapidly move around and escape dire situations. Its high base HP can help Homunculus S reach over 200 thousand HP due to scaling."
+    ],
+    [
+      "li",
+      "Filir: can get high flee which doesn't get reduced by mob amount. The big downside is the lack of VIT, which carries over to Homunculus S. Offensive skills are mostly useless cause not enough hit at the effective levels, Its loyal evolved skill, S.B.R.44, is usually skipped as it is not terribly useful (could be used by spending homunculus tablets, although not recommended)."
+    ],
+    [
+      "li",
+      "Vanilmirth: Best for brewing and possibly leveling before 3rd class. It offers the high VIT and Max HP, has a decent offensive skill. Its Caprice skill can be unreliable, as it picks a random property to use, but one of the only ways to hit higher level monsters. It is a solid choice though for all players to use as a base, and many players skip the loyal evolved skill, Self-Destruction, as it is not used very often. It is also desirable as a base for a Homunculus S, for players who plan on becoming pure brewers, because Instruction Change increases the brewing success rate."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

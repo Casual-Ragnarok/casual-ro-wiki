@@ -1,0 +1,258 @@
+{
+  "sections": [
+    {
+      "title": "Starting the Quest",
+      "anchor": "Starting_the_Quest"
+    },
+    {
+      "title": "Test of Knowledge",
+      "anchor": "Test_of_Knowledge"
+    },
+    {
+      "title": "Test of Survival",
+      "anchor": "Test_of_Survival"
+    },
+    {
+      "title": "Test of Weaponry",
+      "anchor": "Test_of_Weaponry"
+    },
+    {
+      "title": "Test of Battle (Final Test)",
+      "anchor": "Test_of_Battle_(Final_Test)"
+    },
+    {
+      "title": "Related Links",
+      "anchor": "Related_Links"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Ninja",
+    "Kagerou",
+    "Oboro",
+    "Amatsu",
+    "Haze_Slasher",
+    "Throw_Kunai",
+    "Throw_Shuriken",
+    "STR",
+    "AGI",
+    "VIT",
+    "INT",
+    "DEX",
+    "LUK",
+    "Throw_Coins",
+    "Kunai",
+    "Watery_Evasion",
+    "Flip_Tatami",
+    "Shadow_Leap",
+    "Dagger_Throwing_Practice",
+    "Lightning_Jolt",
+    "Ninja_Aura",
+    "Blaze_Shield",
+    "First_Wind",
+    "MATK",
+    "Exploding_Dragon",
+    "ATK",
+    "NPC",
+    "Cicada_Skin_Shed",
+    "Mirror_Image",
+    "Killing_Strike"
+  ],
+  "step_index": [
+    {
+      "section": "Starting the Quest",
+      "order": 1,
+      "coordinates": [
+        [
+          "amatsu",
+          "147",
+          "136"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Amatsu"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/amatsu.png"
+      ]
+    },
+    {
+      "section": "Starting the Quest",
+      "order": 2,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/File:Wall-with-a-Drawing.jpg"
+      ],
+      "images": [
+        "https://irowiki.org/w/images/thumb/6/67/Wall-with-a-Drawing.jpg/250px-Wall-with-a-Drawing.jpg"
+      ]
+    },
+    {
+      "section": "Starting the Quest",
+      "order": 3,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/File:OldMan-KageObo.jpg"
+      ],
+      "images": [
+        "https://irowiki.org/w/images/thumb/5/50/OldMan-KageObo.jpg/250px-OldMan-KageObo.jpg"
+      ]
+    },
+    {
+      "section": "Starting the Quest",
+      "order": 4,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Starting the Quest",
+      "order": 5,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Starting the Quest",
+      "order": 6,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/amatsu.png",
+      "alt": "amatsu.png",
+      "section": "Starting the Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/6/67/Wall-with-a-Drawing.jpg/250px-Wall-with-a-Drawing.jpg",
+      "alt": "",
+      "section": "Starting the Quest",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Wall-with-a-Drawing.jpg",
+      "variants": "/w/images/6/67/Wall-with-a-Drawing.jpg 2x",
+      "original": "https://irowiki.org/w/images/6/67/Wall-with-a-Drawing.jpg"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/5/50/OldMan-KageObo.jpg/250px-OldMan-KageObo.jpg",
+      "alt": "",
+      "section": "Starting the Quest",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:OldMan-KageObo.jpg",
+      "variants": "/w/images/5/50/OldMan-KageObo.jpg 2x",
+      "original": "https://irowiki.org/w/images/5/50/OldMan-KageObo.jpg"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/d/d2/Cougar-Ninja2ndClass.jpg/250px-Cougar-Ninja2ndClass.jpg",
+      "alt": "",
+      "section": "Test of Knowledge",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Cougar-Ninja2ndClass.jpg",
+      "variants": "/w/images/d/d2/Cougar-Ninja2ndClass.jpg 2x",
+      "original": "https://irowiki.org/w/images/d/d2/Cougar-Ninja2ndClass.jpg"
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13075.png",
+      "alt": "13075.png",
+      "section": "Test of Weaponry",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13311.png",
+      "alt": "13311.png",
+      "section": "Test of Weaponry",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1002": "Iron Ore",
+        "998": "Iron",
+        "999": "Steel",
+        "756": "Rough Oridecon",
+        "757": "Rough Elunium"
+      },
+      "condition": "?? Iron Ore , ?? Iron , ?? Steel , ?? Rough Oridecon , ?? Rough Elunium"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13075": "Kurenai",
+        "13311": "Huuma Shadow"
+      },
+      "condition": "Kurenai -OR- Huuma Shadow"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Kagerou_Job_Change_Guide",
+  "revision": 86683,
+  "fetched": "2026-12-26T13:45:13+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "99"
+      ],
+      [
+        "Requirements",
+        "Job Level",
+        "70"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "?? Iron Ore , ?? Iron , ?? Steel , ?? Rough Oridecon , ?? Rough Elunium"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Kurenai -OR- Huuma Shadow"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Job Change to Kagerou -OR- Oboro"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "amatsu",
+      147,
+      136
+    ]
+  ],
+  "entities": {
+    "item": {
+      "1002": "Iron Ore",
+      "998": "Iron",
+      "999": "Steel",
+      "756": "Rough Oridecon",
+      "757": "Rough Elunium",
+      "13075": "Kurenai",
+      "13311": "Huuma Shadow",
+      "1010": "Phracon"
+    }
+  }
+}

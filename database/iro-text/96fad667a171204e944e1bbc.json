@@ -1,0 +1,629 @@
+{
+  "url": "https://irowiki.org/wiki/Archer",
+  "revision": 86103,
+  "history": "https://irowiki.org/wiki/Archer?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Archer"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Novice"
+    ],
+    [
+      "tr",
+      "Job Type: | First (Primary)"
+    ],
+    [
+      "tr",
+      "Job Level: | 50"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Payon"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 5"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 50"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 2"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +3 +3 +1 +2 +7 +2"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "Archers are masters of increasing their focus and concentration to hunt monsters while wielding a bow and arrow. Though they prefer sniping monsters from a safe distance, in close combat they can easily loose several arrows in quick succession to ensure their target never even reaches them. Archers have a closeness with nature and their understanding of local flora and fauna, learned within the lush forests of Payon, encourages them to further enhance their knowledge about the animals that may become their companions someday."
+    ],
+    [
+      "p",
+      "Archers are known for their high Ranged Physical Damage and HIT using Bows. Archers rely on high DEX to deal damage to monsters with high accuracy and they can either aim for high AGI for ASPD to snipe monsters quickly or high VIT to boost survivability as they decimate monsters with a shower of arrows. LUK may also be viable for those aiming to become a Falcon-oriented Hunter or a critical hit Sniper after changing jobs."
+    ],
+    [
+      "p",
+      "Archers excel in using a bow and various kinds of arrows, including those imbued with different elements (like Fire, Wind, or Holy) that deal even more damage to monsters based on their element's weakness. Regular and Elemental Arrow Quivers can be bought from the Quivering Merchant (Moc_paraup 41/161) Moc_paraup.png on the 2nd floor of the Eden Group."
+    ],
+    [
+      "h2",
+      "Job Changing"
+    ],
+    [
+      "p",
+      "Once you are a Job Level 10 Novice, you have 2 methods of changing into an Archer:"
+    ],
+    [
+      "li",
+      "Go to the Archer Guild in northeast Payon (pay_arche 145/164) pay_arche.png and talk to the Archer Guildsman (payon_in02 64/71) payon_in02.png who is standing behind the desk. They will change your job to Archer and reward you with a 1742.png Novice Composite Bow [3], and 1 Normal, Fire, and Silver Arrow Quiver each."
+    ],
+    [
+      "li",
+      "Pursuing this method also unlocks both Arrow Repel and Arrow Crafting Skills for free right as you change."
+    ],
+    [
+      "li",
+      "Alternatively, go to the Archer Classroom on the 2nd Floor of Criatura Academy and speak to the NPC named Archer Teacher located at (iz_ac02 65/109) iz_ac02.png . He will warn you that you will not receive the bonus Job Skills listed above if you use this method and thus it is not recommended."
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "h3",
+      "I. Arrow Shower"
+    ],
+    [
+      "p",
+      "a. GAMEPLAY: / This build takes advantage of the archer's ability to kill groups of monsters from afar using Arrow Shower. It also takes advantage of using specific elemental arrows to kill monsters weak to a specific element, allowing you to more damage than other 1st Jobs more easily and safely. /"
+    ],
+    [
+      "p",
+      "b. STATS: / You may allocate certain status points depending on your preference but the idea is to focus on increasing DEX to increase your ATK & HIT and VIT to increase survivability. Some stat points can be put in INT for a larger SP pool as well."
+    ],
+    [
+      "p",
+      "Base Level 40 base stat distribution suggestion:"
+    ],
+    [
+      "li",
+      "STR: 1 /"
+    ],
+    [
+      "li",
+      "AGI: 1 /"
+    ],
+    [
+      "li",
+      "VIT: 20 /"
+    ],
+    [
+      "li",
+      "INT: 20 /"
+    ],
+    [
+      "li",
+      "DEX: 52 /"
+    ],
+    [
+      "li",
+      "LUK: 1 /"
+    ],
+    [
+      "h3",
+      "II. Double Strafe & Auto-Attack"
+    ],
+    [
+      "p",
+      "a. GAMEPLAY: / This build focuses on killing monsters quickly, one at a time, using 1-2 hits of Double Strafe or finishing them off with auto-attack to conserve SP. Ideal monsters to kill for this build are passive monsters such as Willow or Bigfoot so you do not get mobbed. As with all builds, this one takes advantage of using specific elemental arrows to kill monsters weak to a specific element, allowing you to more damage than other 1st Jobs more easily and safely. /"
+    ],
+    [
+      "p",
+      "b. STATS: / You may allocate certain status points depending on your preference but the idea is to focus on increasing DEX to increase your ATK & HIT and AGI to increase ASPD & FLEE. Some stat points can put in INT for higher SP pool if needed."
+    ],
+    [
+      "p",
+      "Base Level 40 base stat distribution suggestion:"
+    ],
+    [
+      "li",
+      "STR: 1 /"
+    ],
+    [
+      "li",
+      "AGI: 30 /"
+    ],
+    [
+      "li",
+      "VIT: 1 /"
+    ],
+    [
+      "li",
+      "INT: 1 /"
+    ],
+    [
+      "li",
+      "DEX: 53 /"
+    ],
+    [
+      "li",
+      "LUK: 1 /"
+    ],
+    [
+      "h2",
+      "Tips & Tactics"
+    ],
+    [
+      "h3",
+      "General Leveling Strategy"
+    ],
+    [
+      "p",
+      "Below are three suggestions to efficiently level a new character:"
+    ],
+    [
+      "li",
+      "First, get gear and experience for your new character by following this Izlude tutorial guide from the forums (this guide is also listed down below in the Archer equipment section with additional details). Note that you do not need to complete all of these quests, and simply joining the Academy and getting some gear may be all that you need to start. Using the Job Classrooms on the 2nd Floor to more easily reach your Job Change NPC is helpful as well."
+    ],
+    [
+      "li",
+      "Using 19163.png Catherina Von Blood [1], you can level as soon as base level 3-56 in Sunken Ship. Talk to Fisk (alberta 189/151) alberta.png and pay 250z to go to the Sunken Ship alb2trea.png . As an archer, you will be using Arrow Shower."
+    ],
+    [
+      "li",
+      "Without using 19163.png Catherina Von Blood [1], using the Geffen Bounty Board Quests kill Roda Frogs until level 21(they drop sticky webfeet that you can sell to players or turn in for the level 56-71 Eden Group Leveling Quests) , then using the Payon Bounty Board Quests kill Bigfoots until level 41. Then, using the Eden Group Leveling Quests and Geffen Bounty Board Quests, kill Orc Warriors, Orc Ladies, and Orc Babies until level 60. / You can accept multiple quests at one time, however when turning in do note that you cannot gain more than 1 full level from a single quest, so do try to turn the quests in when you have a low exp percentage or after you've job changed if you're job level 49."
+    ],
+    [
+      "h3",
+      "Arrows, Quivers, and Hotkeys"
+    ],
+    [
+      "p",
+      "Placing both your Arrows and Quivers on the hotkey bar will allow players to monitor how many Arrows they have left, open new Quivers with a single key-press, and equip Arrows if you accidentally run out. This can be a life saver in emergency situations."
+    ],
+    [
+      "h3",
+      "Affordable HP Recovery"
+    ],
+    [
+      "p",
+      "When mobbing or tanking groups of monsters, especially for AOE leveling, Healing Items WILL need to be consumed and often even spammed."
+    ],
+    [
+      "p",
+      "Two popular and cheap healing items are Nepeta Cataria and Fresh Fish due to their cheap cost and low weight:"
+    ],
+    [
+      "li",
+      "11602.png Nepeta Cataria can be purchased from Cat Paw Shrimp Merchant in Izlude (izlude 117/165) izlude.png or Prontera (prontera 137/223) prontera.png (or in Lasagna (lasagna 166/117) lasagna.png if starting as a Doram) for only 15z each (11z with max Discount)."
+    ],
+    [
+      "li",
+      "579.png Fresh Fish can be purchased from Cooking Merchant (payon 167/134) payon.png in Payon or Chef's Assistant (alberta 167/134) alberta.png at the docks of Alberta, as well as other cities, for only 250z each (190z with max Discount)."
+    ],
+    [
+      "p",
+      "For a list of Healing Items, a comparison, and a list of a couple popular Healing Items, please see the main article: Healing Items."
+    ],
+    [
+      "h3",
+      "Card Sets"
+    ],
+    [
+      "p",
+      "The Archer Card Set is a decent boost for early leveling, even possibly viable until 99. When this set is assembled, the following effects are bestowed alongside the bonuses each individual card offers:"
+    ],
+    [
+      "li",
+      "AGI +5."
+    ],
+    [
+      "li",
+      "DEX +3."
+    ],
+    [
+      "li",
+      "Increases ranged damage by 20%."
+    ],
+    [
+      "li",
+      "Perfect Hit +20"
+    ],
+    [
+      "li",
+      "If used by an Archer job type"
+    ],
+    [
+      "li",
+      "Adds a 1% chance of inflicting Coma on Brute race targets when doing a physical attack"
+    ],
+    [
+      "li",
+      "Increases the experience given from Brute race monsters by 5%."
+    ],
+    [
+      "h3",
+      "Other Suggestions"
+    ],
+    [
+      "li",
+      "Your next class is either a Hunter or a Bard/Dancer; you may have to adjust your build accordingly. /"
+    ],
+    [
+      "li",
+      "Use Eden Group Leveling Quests and Bounty Board Quests to find monsters to kill around your level. /"
+    ],
+    [
+      "li",
+      "Use Stat Reset to reset your stats as needed to maximize your damage. /"
+    ],
+    [
+      "li",
+      "Use Skill Reset to reset your skills as needed to maximize your damage. /"
+    ],
+    [
+      "li",
+      "Use Elemental Converters to increase your damage by changing your weapons element that is strong against the monster's element. /"
+    ],
+    [
+      "li",
+      "Use ASPD Potions to greatly increase your killing speed at lower levels. /"
+    ],
+    [
+      "li",
+      "Elemental Arrow Quivers can be bought from the Quivering Merchant in Eden 2F (second floor of the Eden Building) at (Moc_paraup 41/161) Moc_paraup.png . /"
+    ],
+    [
+      "li",
+      "Use the Archer/Mage/Ninja Sniping Maps in Leveling Spots to kill monsters from far away /"
+    ],
+    [
+      "li",
+      "Useful recovery items for HP/SP (if using heavier items like Meat/Honey, it is advised to RODEX separate amounts to yourself in smaller portions to keep within your weight limit):"
+    ],
+    [
+      "li",
+      "517.png Meat /"
+    ],
+    [
+      "li",
+      "579.png Fresh Fish /"
+    ],
+    [
+      "li",
+      "11602.png Nepeta Cataria /"
+    ],
+    [
+      "li",
+      "578.png Strawberry /"
+    ],
+    [
+      "li",
+      "518.png Honey /"
+    ],
+    [
+      "li",
+      "522.png Mastela Fruit /"
+    ],
+    [
+      "li",
+      "526.png Royal Jelly /"
+    ],
+    [
+      "li",
+      "Useful DEX or ATK cards:"
+    ],
+    [
+      "li",
+      "4506.png Dolomedes Card /"
+    ],
+    [
+      "li",
+      "4004.png Drops Card /"
+    ],
+    [
+      "li",
+      "4064.png Zerom Card /"
+    ],
+    [
+      "li",
+      "4043.png Andre Card /"
+    ],
+    [
+      "li",
+      "4281.png Zipper Bear Card /"
+    ],
+    [
+      "li",
+      "Useful long-ranged damage increase card:"
+    ],
+    [
+      "li",
+      "4094.png Archer Skeleton Card /"
+    ],
+    [
+      "li",
+      "Useful HP cards:"
+    ],
+    [
+      "li",
+      "4003.png Pupa Card /"
+    ],
+    [
+      "li",
+      "4382.png Yellow Novus Card /"
+    ],
+    [
+      "li",
+      "4381.png Green Ferus Card /"
+    ],
+    [
+      "li",
+      "4003.png Pupa Card /"
+    ],
+    [
+      "li",
+      "Useful Utility cards:"
+    ],
+    [
+      "li",
+      "4053.png Vitata Card /"
+    ],
+    [
+      "li",
+      "4040.png Creamy Card /"
+    ],
+    [
+      "li",
+      "4133.png Raydric Card /"
+    ],
+    [
+      "li",
+      "May use any of the following gear at lower levels based on your budget:"
+    ],
+    [
+      "li",
+      "2873.png Cat Hand Glove [1] /"
+    ],
+    [
+      "li",
+      "5649.png Apple of Archer [1] /"
+    ],
+    [
+      "li",
+      "5293.png Ramen Hat [0] /"
+    ],
+    [
+      "li",
+      "5208.png Rideword Hat [1] /"
+    ],
+    [
+      "li",
+      "2331.png Tights [1] /"
+    ],
+    [
+      "li",
+      "28902.png Mad Bunny Special [1] /"
+    ],
+    [
+      "li",
+      "2576.png Heroic Backpack [1] /"
+    ],
+    [
+      "h3",
+      "Stat Descriptions"
+    ],
+    [
+      "p",
+      "It is vital that you understand how each status affects your character to play the game well. Below is a summary but go to the Primary Stats page for detailed information. /"
+    ],
+    [
+      "li",
+      "STR - increases ATK of melee weapons, increases Weight Limit, and slightly increases ATK of \"ranged-type\" weapons. /"
+    ],
+    [
+      "li",
+      "AGI - increases Flee, ASPD, and provides resistance to Bleeding and Sleep status effects. /"
+    ],
+    [
+      "li",
+      "VIT - increases Max HP, effectiveness of Healing potions, and resistance to Stun, Poison, Deadly Poison, Burning, and Freezing status effects. /"
+    ],
+    [
+      "li",
+      "INT - increases MATK, Max SP, SP Recovery, and effectiveness of SP potions, decreases Variable Cast Time (VCT), provides resistance to Blind, Silence, and Chaos status effects. /"
+    ],
+    [
+      "li",
+      "DEX - decreases Variable Cast Time (VCT), increases HIT, MATK, ATK of \"ranged-type\" weapons, and slightly increases ATK of \"melee-type\" weapons."
+    ],
+    [
+      "li",
+      "LUK - increases ATK, MATK, CRIT, HIT, Flee, Perfect Dodge, Forging, Potion Creation, Cooking, and provides resistance to Blind, Curse, Frozen, Poison, Silence, Sleep, Stone Curse, and Stun."
+    ],
+    [
+      "p",
+      "Melee Weapons - (Axes, Books, Daggers, Katars, Knuckles, Maces, and Spears) / Ranged Weapons - (Bows, Guns, Instruments, and Whips)"
+    ],
+    [
+      "h2",
+      "Equipment"
+    ],
+    [
+      "h3",
+      "I. Enchanter Mounds Quest"
+    ],
+    [
+      "p",
+      "After creating a Novice character, follow the section of this Izlude tutorial guide titled \"Enchanter Mounds Quest\" which involves NPC Enchanter Mounds in Izlude at (izlude 96/125) izlude.png . This quest will allow you to enchant the 2302.png Cotton Shirt that you get the moment you created your Novice character with the enchantments Max HP+100 and Max SP+50, provided that you complete the step that requires you to speak with NPC Enchanter Almond J in Izlude at (izlude 108/139) izlude.png . This cotton shirt proves itself useful once you change your class and can no longer equip most of the novice gear provided to you when you register at the academy. It is recommended to card this cotton shirt with cards that increase HP and/or SP such as 31016.png Decorated Evil Tree Card or 4003.png Pupa Card."
+    ],
+    [
+      "p",
+      "After providing Enchanter Mounds in Izlude at (izlude 96/125) izlude.png with a review of the service they provided during the enchanting quest, you can talk to Enchanter Almond J in Izlude at (izlude 108/139) izlude.png to enchant the novice weapon you receive after you change your class from Novice to Archer. The two enchantments provided are random and if you aren’t happy with the result you can enchant it again endlessly. You will likely use this enchanted weapon until you can do the level 26 Eden group equipment quest which is the first part of that questline which rewards a weapon. Keep in mind Enchanter Almond J won’t enchant the Novice Main Gauche that you get for registering at the academy despite it being a novice weapon."
+    ],
+    [
+      "h3",
+      "II. Eden Group Equipments Quests"
+    ],
+    [
+      "p",
+      "Starting at level 12 you can complete the Eden Group Equipments Quests to obtain free equipment for your class. This equipment is sufficient to get you to level 99."
+    ],
+    [
+      "h3",
+      "III. General Weapon Recommendations"
+    ],
+    [
+      "p",
+      "Archers can use various Bows (and they can also use Daggers). Here is a short list to get you started."
+    ],
+    [
+      "li",
+      "1705.png Composite Bow [4] /"
+    ],
+    [
+      "li",
+      "1715.png Arbalest [2] /"
+    ],
+    [
+      "li",
+      "1716.png Gakkung [2] /"
+    ],
+    [
+      "li",
+      "1727.png Ballista [4] /"
+    ],
+    [
+      "li",
+      "1734.png Orc Archer Bow [4] /"
+    ],
+    [
+      "li",
+      "1705.png Composite Bow [4] /"
+    ],
+    [
+      "li",
+      "18130.png Crimson Bow [2] /"
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "p",
+      "Skills can be rest any time, go to Skill Reset for the guide. /"
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Arrow Shower | Deal up to 250% damage to targets in a 5*5 area around target. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Double Strafe | Deal up to 380% damage to a single target. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Improve Concentration | Increase DEX and AGI by up to 12% for a duration. Uncovers hidden enemies in a 3*3 area when activated. | 10 | Supportive"
+    ],
+    [
+      "tr",
+      "Owl's Eye | Increases DEX by up to 10. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Vulture's Eye | Increases range and HIT when using bows. | 10 | Passive"
+    ],
+    [
+      "h4",
+      "Quest Skills"
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type | Job Level / Requirement | Quest"
+    ],
+    [
+      "tr",
+      "Arrow Crafting | Create arrows from various items. | 1 | Active | 30 | Arrow Crafting Quest"
+    ],
+    [
+      "tr",
+      "Arrow Repel | Shoot a target to inflict 150% damage and push it back 6 cells. | 1 | Offensive | 35 | Arrow Repel Quest"
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "table",
+      "Job Bonus"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7"
+    ],
+    [
+      "tr",
+      "STR | 6 | 38 | 40 |  |  |  | "
+    ],
+    [
+      "tr",
+      "AGI | 26 | 33 | 49 |  |  |  | "
+    ],
+    [
+      "tr",
+      "VIT | 46 |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "INT | 10 | 47 |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "DEX | 2 | 14 | 18 | 30 | 36 | 42 | 50"
+    ],
+    [
+      "tr",
+      "LUK | 22 | 44 |  |  |  |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From Novice Bare Handed 156 0 Shield -9 +1 Dagger -15 0 Bow -10 N/A | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✘"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

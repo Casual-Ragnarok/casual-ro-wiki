@@ -16,7 +16,7 @@ def prepare(rows):
     JOBS.clear()
     for r in rows:
         if r['title'].endswith(' Job Change Guide') and r.get('aliases') and han(r['aliases'][0]):
-            JOBS[r['title'].removesuffix(' Job Change Guide').casefold()]=r['aliases'][0]
+            JOBS[r['title'].removesuffix(' Job Change Guide').casefold()]=r['aliases'][0].removesuffix('转职')
     JOBS.update(NAMES['jobs'])
 
 
@@ -24,8 +24,12 @@ def guide(r):
     title=r['title']
     aliases=r.get('aliases',[])
     en=next((x for x in aliases if x.isascii() and re.search('[a-zA-Z]',x)),title) if han(title) else title
+    if r.get('careerTitle'):return r['careerTitle'],title
     if han(title):
         return title,en+(' Job Change' if title.endswith('转职') and en!=title else '')
+    for w in r.get('walkthroughs',[]):
+        if w['source'].startswith(('iRO Wiki','ro-docs')):
+            return w['title'].removeprefix('国际服'),title
     if r['category']=='职业相关' and title.casefold() in JOBS:
         return JOBS[title.casefold()],title
     alias=next((x for x in aliases if han(x)),None)
@@ -101,7 +105,7 @@ def export(rows):
     for p in out.glob('*.js'):
         if re.fullmatch('[a-z]+-[0-9]+[.]js',p.name) and p.name not in current:
             p.unlink()
-    featured=[r for r in rows if r[2] in ('帝国圣卫军转职','毒药瓶','飞空艇坠落地','圣水','毕莱特','波利','十字军转职')][:12]
+    featured=[r for r in rows if r[2] in ('剑士转职','帝国圣卫军转职','毒药瓶','飞空艇坠落地','圣水','毕莱特','波利','十字军转职')][:12]
     total=len(rows)-sum(len(groups[k])-len({r[3] for r in groups[k]}) for k in ('items','mobs'))
     manifest=dict(files=files,total=total,counts={k:len(v) for k,v in groups.items()},featured=featured)
     (ROOT/'sources/zh-pending.json').write_text(pack(missing)+'\n','utf8',newline='\n')

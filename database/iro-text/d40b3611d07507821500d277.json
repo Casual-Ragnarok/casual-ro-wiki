@@ -1,0 +1,449 @@
+{
+  "url": "https://irowiki.org/wiki/PvP",
+  "revision": 84356,
+  "history": "https://irowiki.org/wiki/PvP?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "For more information on other PvP aside from the classic arenas, see War of Emperium, War of Emperium 2, and Battlegrounds."
+    ],
+    [
+      "p",
+      "Players looking to combat their friends, foes, or strangers can do so in the form of a PvP (Player versus Player) arena or other game features."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "PvP Arena"
+    ],
+    [
+      "p",
+      "Many cities have Inns that allow entrance to the PvP arena. Speaking to the Gate Entrance NPC brings up three options:"
+    ],
+    [
+      "li",
+      "Yoyo Mode - The 'safe' PvP mode, where death does not cause EXP loss or items to drop."
+    ],
+    [
+      "li",
+      "Nightmare Mode - This mode was not very popular as there are are penalties upon death: EXP is lost, and there is a 1% chance to drop (and probably lose to another player) an item. (Currently disabled in iRO)"
+    ],
+    [
+      "li",
+      "Event Room - Restricted for events only."
+    ],
+    [
+      "p",
+      "After deciding which mode to use, there is a 500z fee to enter the Waiting Room in addition to the Level 31 requirement."
+    ],
+    [
+      "p",
+      "In the only current working mode, Yoyo Mode, there is just one NPC towards the North East that is the gateway to different maps where PvP is enabled and characters of all levels above 31 can enter. The level-specific rooms and corresponding NPCs were removed."
+    ],
+    [
+      "p",
+      "Select a map from this NPC to be automatically teleported to said map and spawn at a random point in that map. The available maps (which are not the actual cities, but scenaries located on a different server with PvP enabled that are accessable only through the Waiting Room; they do not even have NPCs on them) are:"
+    ],
+    [
+      "li",
+      "Prontera (prt_in 52/140) prt_in.png"
+    ],
+    [
+      "li",
+      "Izlude"
+    ],
+    [
+      "li",
+      "Alberta"
+    ],
+    [
+      "li",
+      "Payon"
+    ],
+    [
+      "li",
+      "Morroc"
+    ],
+    [
+      "figcaption",
+      "GateKeeper Prontera"
+    ],
+    [
+      "p",
+      "Once selecting a map, the player has 5 seconds of invulnerability upon spawning unless they move their character before this time ends. Then, they can immediately partake in PvP."
+    ],
+    [
+      "p",
+      "There are a few things that should be noted on PvP maps. The lower right of the screen now displays the player's rank in that map (i.e. 6/9: where 6 is the current rank in that map and 9 indicates the current number of people on that map). The goal is to kill numerous amounts of players while staying alive."
+    ],
+    [
+      "p",
+      "The scoring system works as such: upon entering a PvP map, the player is given 5 points. There is +1 point for every kill made on that map, and -5 points for every death of the player. If the points go lower than 0, the player will be booted out of the PvP map immediately without the chance to be Resurrected by a friend."
+    ],
+    [
+      "p",
+      "People within the top 10 rank of a map will have a graphic under their characters' feet. This graphics turn to a white colour the closer they become to rank 1. When rank 1 is achieved, then message 'TIME ATTACK!!' will appear on only the screen of the person who achieved the rank, and the game will begin to record the amount of time said player stays at rank 1 (also displayed for that player, but only for that session). This data is then saved, to be posted on the official site. Currently, iRO does not make use of this feature of the PvP arena."
+    ],
+    [
+      "p",
+      "All skills and items work in PvP arenas except the usage of Fly Wings and Teleport. For example, the Teleport feature of Snatch is disabled (which also applies to Wanderer-carded Garments)."
+    ],
+    [
+      "p",
+      "To exit a PvP map, the player must relog, use a Butterfly Wing, be killed and respawn, or make use of another player's Warp Portal skill. There is no gate leading outside of the map."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Useful PVP Items"
+    ],
+    [
+      "p",
+      "Build Defining items - these items are so strong they allow specialized builds."
+    ],
+    [
+      "li",
+      "General - the following are almost always best to use if available"
+    ],
+    [
+      "li",
+      "Tao Gunka Card"
+    ],
+    [
+      "li",
+      "Sarah Card"
+    ],
+    [
+      "li",
+      "Orc Successor Helm"
+    ],
+    [
+      "li",
+      "Phantom of Himmelmez Card"
+    ],
+    [
+      "li",
+      "Kiel-D-01 Card"
+    ],
+    [
+      "li",
+      "Almighty Shadow set"
+    ],
+    [
+      "li",
+      "Divine Protect Shield"
+    ],
+    [
+      "li",
+      "Imuke Upper Shield"
+    ],
+    [
+      "li",
+      "Applause Sandals with Amon Ra Card"
+    ],
+    [
+      "li",
+      "Orc Lord card"
+    ],
+    [
+      "li",
+      "Megingjard"
+    ],
+    [
+      "li",
+      "WoE 1 & 2"
+    ],
+    [
+      "li",
+      "Golden Thief Bug Card (note this is disabled in WoE TE)"
+    ],
+    [
+      "li",
+      "Demon Hunter Shoes"
+    ],
+    [
+      "li",
+      "WoE TE"
+    ],
+    [
+      "li",
+      "Ancient Morroc Nobles Jewelry (super novice only)"
+    ],
+    [
+      "li",
+      "Scarlett Hero Manteau (swordsmen only)"
+    ],
+    [
+      "h2",
+      "Common PVP Builds"
+    ],
+    [
+      "p",
+      "As player damage from most skills is so high it is advisable to reach the resistance caps of 90% for Human Player as well as Ranged damage whenever possible. A common successful build would include the following"
+    ],
+    [
+      "h4",
+      "Suggested Equipment"
+    ],
+    [
+      "tr",
+      "Equip | Best in Slot? | Card Options | Comments"
+    ],
+    [
+      "tr",
+      "Headgear (Upper)"
+    ],
+    [
+      "tr",
+      "400006.png +12/16 Orc Successor Helm [1] | ✅ | 27328.png Living Death Card 4143.png Orc Hero Card | With all combos (Upper, Headgear Card, Shield Card) gives Human Player race redux of 57% when +12 or 61% when +16."
+    ],
+    [
+      "tr",
+      "18600.png +12 Cat Ear Beret [1] | ❌ | 4403.png Kiel-D-01 Card 4198.png Maya Purple Card | TBA"
+    ],
+    [
+      "tr",
+      "Headgear (Middle)"
+    ],
+    [
+      "tr",
+      "410348.png Divine Protect Shield | ✅ | None | TBA"
+    ],
+    [
+      "tr",
+      "Headgear (Lower)"
+    ],
+    [
+      "tr",
+      "18670.png Handkerchief In Mouth | ✅ | None | TBA"
+    ],
+    [
+      "tr",
+      "Armor"
+    ],
+    [
+      "tr",
+      "450215.png +12 Revelation of Aramazd [1] | ✅ | 4302.png Tao Gunka Card 4610.png Sarah Card 27111.png Angry Snowier Card | TBA"
+    ],
+    [
+      "tr",
+      "450309.png +12 Seth's Grace [1] | ✅ | 4302.png Tao Gunka Card 4610.png Sarah Card 27111.png Angry Snowier Card | TBA"
+    ],
+    [
+      "tr",
+      "450165.png +9/12/15 Striking Mail [1] | ❌ | 4302.png Tao Gunka Card 27111.png Angry Snowier Card | Does not have player redux. Combos for 5% ranged damage redux per 3 armor upgrade. 25% ranged redux being the realistic maximum."
+    ],
+    [
+      "tr",
+      "512.png any 7% Human Player redux armor [1] | ❌ | 4302.png Tao Gunka Card 4610.png Sarah Card 27111.png Angry Snowier Card | TBA"
+    ],
+    [
+      "tr",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "1228.png Combat Knife | ❌ | None | TBA"
+    ],
+    [
+      "tr",
+      "510031.png +10-15 Rotten Garden Knife [1] | ❌ | Any | 1% ranged redux per upgrade."
+    ],
+    [
+      "tr",
+      "Shield"
+    ],
+    [
+      "tr",
+      "28910.png Imuke Upper Shield | ✅ | 4058.png Thara Frog Card 4066.png Orc Warrior Card | TBA"
+    ],
+    [
+      "tr",
+      "28921.png +8 Anemos Shield [1] | ❌ | 4058.png Thara Frog Card 4066.png Orc Warrior Card | TBA"
+    ],
+    [
+      "tr",
+      "2115.png +4 Valkyrja's Shield [1] | ❌ | 4058.png Thara Frog Card 4066.png Orc Warrior Card | TBA"
+    ],
+    [
+      "tr",
+      "Garment"
+    ],
+    [
+      "tr",
+      "20812.png +4 Kirin Wing [1] | ❌ | 4334.png Noxious Card | TBA"
+    ],
+    [
+      "tr",
+      "480114.png +8-15 Striking Mikoshi [1] | ❌ | 4334.png Noxious Card | Each upgrade gives 1% Cast Delay ."
+    ],
+    [
+      "tr",
+      "512.png any 5% Human Player redux garment [1] | ❌ | 4334.png Noxious Card | TBA"
+    ],
+    [
+      "tr",
+      "Shoes"
+    ],
+    [
+      "tr",
+      "512.png any 10% Human Player redux shoes [1] | ❌ | Any | TBA"
+    ],
+    [
+      "tr",
+      "Accessories"
+    ],
+    [
+      "tr",
+      "512.png any 3% Human Player redux accessory [1] | ❌ | 4252.png Alligator Card | TBA"
+    ],
+    [
+      "p",
+      "Special Equipment:"
+    ],
+    [
+      "li",
+      "24052.png +10 Cranial Shadow Shield"
+    ],
+    [
+      "p",
+      "Pets:"
+    ],
+    [
+      "li",
+      "9055.png Alice Egg"
+    ],
+    [
+      "li",
+      "9030.png Green Maiden Egg"
+    ],
+    [
+      "h4",
+      "Equipment by Resistance type"
+    ],
+    [
+      "p",
+      "Human Player"
+    ],
+    [
+      "li",
+      "57% redux: +12 Orc Successor Helm including the combos for Living Death Card (headgear - 15%) and Orc Warrior Card (shield - 30%)."
+    ],
+    [
+      "li",
+      "30% redux: Thara Frog Card (shield)."
+    ],
+    [
+      "li",
+      "16% redux: +12 Cat Ear Beret."
+    ],
+    [
+      "li",
+      "10% redux: Divine Protect Shield."
+    ],
+    [
+      "li",
+      "10% redux: Many shoes."
+    ],
+    [
+      "li",
+      "10% redux: Combat Knife."
+    ],
+    [
+      "li",
+      "7% redux: Many armors including Seth's Grace and Revelation of Aramazd."
+    ],
+    [
+      "li",
+      "5% redux: Many garments."
+    ],
+    [
+      "li",
+      "3% redux: Many accessories."
+    ],
+    [
+      "li",
+      "3% redux: Cranial Shadow Shield"
+    ],
+    [
+      "p",
+      "Ranged"
+    ],
+    [
+      "li",
+      "35% redux: +9 Imuke Shield."
+    ],
+    [
+      "li",
+      "20% redux: Angry Snowier Card (armor)"
+    ],
+    [
+      "li",
+      "4-16% redux: +4-16 Rotten Garden Knife"
+    ],
+    [
+      "li",
+      "10% redux: Noxious Card (garment)."
+    ],
+    [
+      "li",
+      "5% redux: Alligator (accessory)."
+    ],
+    [
+      "h2",
+      "Other PvP Features"
+    ],
+    [
+      "p",
+      "Other than the classic PvP arenas, a number of other features are also available for players with different rewards and mechanics."
+    ],
+    [
+      "h3",
+      "Battlegrounds"
+    ],
+    [
+      "dd",
+      "For information on the Battlegrounds system, see Battlegrounds"
+    ],
+    [
+      "p",
+      "Battlegrounds is a PVP system in which two teams compete towards specific objectives in various arenas, and has unique equipment and consumable rewards for participation. Three arenas are used for battlegrounds matches: Flavius, Tierra Gorge, and Kreiger Von Midgard (KVM). Each arena has different objectives and rewards. Recruiter NPCs to teleport players to the Battlegrounds atrium can be found in most Rune Midgard cities."
+    ],
+    [
+      "h3",
+      "War of Emperium"
+    ],
+    [
+      "dd",
+      "For information on WoE, see War of Emperium and War of Emperium 2"
+    ],
+    [
+      "p",
+      "War of Emperium is a periodic PVP feature which takes place twice a week at certain times. Guilds fight other guilds for control of designated WoE castles. 16 castles are available for WoE 1, and 10 for WoE 2. Specialized mechanics and rules apply for WoE."
+    ],
+    [
+      "h3",
+      "PK Server"
+    ],
+    [
+      "p",
+      "This server is not available in all localizations of Ragnarok Online. iRO does not have or plan to have such a server type. For more information, see PK Servers."
+    ],
+    [
+      "h2",
+      "Historic PVP Features on iRO"
+    ],
+    [
+      "p",
+      "See USRC"
+    ]
+  ]
+}

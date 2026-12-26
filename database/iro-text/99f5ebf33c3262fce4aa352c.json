@@ -1,0 +1,353 @@
+{
+  "url": "https://irowiki.org/wiki/Shadow_Chaser_Job_Change_Guide",
+  "revision": 83126,
+  "history": "https://irowiki.org/wiki/Shadow_Chaser_Job_Change_Guide?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Shadow Chaser Job Change Guide"
+    ],
+    [
+      "tr",
+      "Requirements"
+    ],
+    [
+      "tr",
+      "Base Level: | 99"
+    ],
+    [
+      "tr",
+      "Job Level: | 50 (70 strongly recommended , will never recover lost skill points otherwise)"
+    ],
+    [
+      "tr",
+      "Job Class: | Stalker"
+    ],
+    [
+      "tr",
+      "Quest Prerequisite(s): | Turtle Island Entrance Quest"
+    ],
+    [
+      "tr",
+      "Rewards"
+    ],
+    [
+      "tr",
+      "Item(s): | 5750.png Shadow Handicraft [1] / 2795.png Green Apple Ring / 6121.png Makeover Brush / 6122.png Paint Brush"
+    ],
+    [
+      "tr",
+      "Quest Reward(s): | Job Change to Shadow Chaser"
+    ],
+    [
+      "li",
+      "Speak to the Girl (morocc 156/70) morocc.png in Morocc."
+    ],
+    [
+      "li",
+      "She tells you about Shadow Chasers and ask you to go to the Rogue guild."
+    ],
+    [
+      "li",
+      "Inside the Rogue Guild (cmd_fild07 196/117) cmd_fild07.png , proceed to the lower floor and speak to the Scary Man (in_rogue 379/101) in_rogue.png in the southeast room."
+    ],
+    [
+      "li",
+      "He will describe an encryption method to you and tell you PAYON is encoded as 35 11 54 34 33"
+    ],
+    [
+      "tr",
+      " | 0 | 1 | 2 | 3 | 4 | 5"
+    ],
+    [
+      "tr",
+      "1 |  | A | B | C | D | E"
+    ],
+    [
+      "tr",
+      "2 |  | F | G | H | I | J"
+    ],
+    [
+      "tr",
+      "3 | K | L | M | N | O | P"
+    ],
+    [
+      "tr",
+      "4 |  | Q | R | S | T | U"
+    ],
+    [
+      "tr",
+      "5 |  | V | W | X | Y | Z"
+    ],
+    [
+      "li",
+      "He will give you some code: 43 23 11 14 34 52 / 52 34 42 30 43 23 34 35 / 24 33 / 35 42 34 33 44 15 42 11"
+    ],
+    [
+      "li",
+      "Note the answer was updated in 2023 to the all caps phrase SHADOWS ATELIER IN PRONTERA whereas previously the answer was shadow workshop in prontera, so head to Prontera."
+    ],
+    [
+      "li",
+      "Note for non-iRO players : The given code can be different across servers; read the table on step 2 to solve the code. A common deviation is 'shadows atelier in prontera'."
+    ],
+    [
+      "li",
+      "Enter the building in South-East part of Prontera and speak to the Manager, Graham (s_atelier 65/120) s_atelier.png ."
+    ],
+    [
+      "li",
+      "Show him the deciphered code, and enter the text from the previous step."
+    ],
+    [
+      "li",
+      "When he asks, tell him you'll try and break in and steal the treasure."
+    ],
+    [
+      "li",
+      "He will explain another cipher, you are given a keyword (which is a number) and a set of numbers"
+    ],
+    [
+      "li",
+      "Subtract the keyword from all numbers in the code, then use the prior lookup, then do a 1 to 1 correspondence with the alphabet."
+    ],
+    [
+      "li",
+      "For example: [7 17 26 10 / 11 14 23 10 / 20 19 / 25 26 23 25 17 10 / 14 24 17 6 19 9 / 25 13 14 23 9 / 11 17 20 20 23] [Error: 5]"
+    ],
+    [
+      "li",
+      "Subtract 5 from every number, then translate, the message you get is blue fire in turtle island third floor."
+    ],
+    [
+      "li",
+      "Note for non-iRO players : The given code can be different across servers; A common deviation is 'blue fire in turtle island third floor'."
+    ],
+    [
+      "li",
+      "Previously on iRO the message was 'Blue Fire on Turtle Island third floor'. Note if that spelling does not work instead try 'blue fire on turtle island third floor'."
+    ],
+    [
+      "li",
+      "Proceed to Turtle Island 3."
+    ],
+    [
+      "li",
+      "The easiest way to reach Turtle Island 3 in iRO is by using Juno Monster Society assistant present in most cities, select the option [80] Good Turtles Village at the cost of one 1000374.png Sparkling Carbonated Water"
+    ],
+    [
+      "li",
+      "If Juno Monster Society is not an option you may need to do the Turtle Island Entrance Quest."
+    ],
+    [
+      "li",
+      "Speak to the Blue Flame (tur_dun03 38/208) tur_dun03.png , and enter the deciphered code."
+    ],
+    [
+      "li",
+      "When you try and touch the flame, it will mock you."
+    ],
+    [
+      "li",
+      "It will tell you to hunt a Shadow of Deception (Wind Ghost with high HP) somewhere on the map."
+    ],
+    [
+      "li",
+      "Tip: You can use Tunnel Drive or Stealth when searching all of 3 Shadows."
+    ],
+    [
+      "dd",
+      "The skill not only help you to avoid monsters, but also help you to lure the Shadows."
+    ],
+    [
+      "dd",
+      "The shadows are Demon race so they still chase you on Hide/Stealth but you can lure them without other monster attacking you."
+    ],
+    [
+      "dd",
+      "Be careful that Niflheim has more Demon monsters there."
+    ],
+    [
+      "dd",
+      "If more than 1 Rogue/Stalker doing this quest or you have friend to help, it's recommended to create a party to make this Shadow hunting easier and share the kill count on screen."
+    ],
+    [
+      "li",
+      "Return to the Blue Flame and try to pick up the marbles again. You will be warped to a small room."
+    ],
+    [
+      "li",
+      "Click on the shell and chose either option. It will you \"DECEIVE\", a key, and the result of DECEIVE + the key. It will then prompt you for a result from \"HONESTY\"."
+    ],
+    [
+      "tr",
+      "Key | Result"
+    ],
+    [
+      "tr",
+      "1 | IPOFTUZ"
+    ],
+    [
+      "tr",
+      "2 | JQPGUVA"
+    ],
+    [
+      "tr",
+      "3 | IRQHVWB"
+    ],
+    [
+      "tr",
+      "4 | LSRIWXC"
+    ],
+    [
+      "tr",
+      "5 | MTSJXYD"
+    ],
+    [
+      "tr",
+      "6 | NUTKYZE"
+    ],
+    [
+      "tr",
+      "7 | OVULZAF"
+    ],
+    [
+      "tr",
+      "8 | PWVMABG"
+    ],
+    [
+      "li",
+      "After entering the correct code, you will receive a Key of Deception."
+    ],
+    [
+      "li",
+      "Return to the Manager, Graham in Prontera and show him the key, he will tell you to head to Rachel and look for the gallery there."
+    ],
+    [
+      "li",
+      "Go to Rachel (180,118) and inside talk to the Manager (s_atelier 168/65) s_atelier.png ."
+    ],
+    [
+      "li",
+      "Tell him you were sent by Graham."
+    ],
+    [
+      "li",
+      "He will give you another set of codes."
+    ],
+    [
+      "li",
+      "[ R-E-N-N-N-D / L-N-N-W-W-N-D ] and a hint, these are directions to Ice Dungeon from Rachel and Lighthalzen (respectively)."
+    ],
+    [
+      "li",
+      "Proceed to Ice Dungeon level 2, Northeast area, walk to the end of the offshoot and speak to the Red Flame (ice_dun02 206/223) ice_dun02.png"
+    ],
+    [
+      "li",
+      "It will tell you to hunt a Shadow of Illusion (Skogul with high HP) somewhere on the map."
+    ],
+    [
+      "li",
+      "Return to the Red Flame, and you will be warped to a small room."
+    ],
+    [
+      "li",
+      "Talk to the box, after some discussion, it will hint you should use the cipher from step 2."
+    ],
+    [
+      "li",
+      "Once you have the word translated, take the sum of all the digits."
+    ],
+    [
+      "dd",
+      "COLD = 13 34 31 14 = 1+3+3+4+3+1+1+4 = 20"
+    ],
+    [
+      "dd",
+      "FOOT = 21 34 34 44 = 2+1+3+4+3+4+4+4 = 25"
+    ],
+    [
+      "dd",
+      "SEED = 43 15 15 14 = 4+3+1+5+1+5+1+4 = 24"
+    ],
+    [
+      "li",
+      "Once you receive the Key of Illusion, you will be sent back to Ice Dungeon 2."
+    ],
+    [
+      "li",
+      "Return to the Manager in Rachel and show him the key, he will ask you to find Manager, Haled in Juno."
+    ],
+    [
+      "li",
+      "Talk to Manager, Haled (s_atelier 167/129) s_atelier.png in Juno (yuno 278/67) yuno.png , if he isn't being cooperative, tell him I know what you did last summer!."
+    ],
+    [
+      "li",
+      "Speak to him again, and he will give you a poem that hints towards Nifflheim."
+    ],
+    [
+      "li",
+      "At the center of the north edge of Nifflheim, speak to the Red Flame (niflheim 231/275) niflheim.png ."
+    ],
+    [
+      "li",
+      "It will as you to hunt a Shadow of Pleasure (Succubus with high HP) somewhere on the map."
+    ],
+    [
+      "li",
+      "Return to the Red Flame and you will be warped to a small room."
+    ],
+    [
+      "li",
+      "You will be given a series of numbers: 20 21 18 14 / 1 14 4 / 19 8 1 11 5"
+    ],
+    [
+      "li",
+      "Convert them directly to letters and enter TURN AND SHAKE, when prompted \"turn the house\" and \"roll it to upside down\" (hold it upside-down and spin)."
+    ],
+    [
+      "li",
+      "Once you receive the Key of Pleasure, return to Manager, Haled in Juno."
+    ],
+    [
+      "li",
+      "Go to Juno again and speak to Manager, Haled. He will send you to Manager, Vicente in Lighthalzen."
+    ],
+    [
+      "li",
+      "Enter the building in the very southwest corner of (lighthalzen 41/55) lighthalzen.png , and speak to the Manager, Vincente behind the desk."
+    ],
+    [
+      "li",
+      "After you show Manager, Vicente the keys, he will tell you to go to the first floor of Thanatos Tower."
+    ],
+    [
+      "li",
+      "To get to Thanatos Tower, from Juno travel south one map, east one map, then north two maps. Tell the npc to the northwest (hu_fild01 140/163) hu_fild01.png to send you to thanatos tower. If you have problem dealing with monsters especially Novus, Hide/Stealth is your friend."
+    ],
+    [
+      "li",
+      "On the north half of Thanatos Tower, walk to the center of the two spiraling staircases, and into the portal (tha_t01 149/224) tha_t01.png ."
+    ],
+    [
+      "li",
+      "Talk to the statue in the small room and place the keys to receive A Master's Brush."
+    ],
+    [
+      "li",
+      "Return to Manager, Vicente in Lighthalzen, select any option, he will ask you to go upstairs and speak with someone else."
+    ],
+    [
+      "li",
+      "Up the stairs, speak with Dumk (70, 66) and ask to change to a Shadow Chaser."
+    ],
+    [
+      "li",
+      "You will be rewarded with a Paint Brush, Makeover Brush, Shadow Handicraft and Green Apple Ring."
+    ]
+  ]
+}

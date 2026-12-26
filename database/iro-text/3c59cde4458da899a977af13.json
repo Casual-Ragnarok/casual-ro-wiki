@@ -1,0 +1,1221 @@
+{
+  "url": "https://irowiki.org/wiki/Maestro",
+  "revision": 87006,
+  "history": "https://irowiki.org/wiki/Maestro?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Maestro"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Minstrel"
+    ],
+    [
+      "tr",
+      "Job Type: | 3-2"
+    ],
+    [
+      "tr",
+      "Job Level: | 70"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Alberta"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 24"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 126"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 0"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +7 +6 +7 +9 +9 +2"
+    ],
+    [
+      "p",
+      "The Maestro class brings a strong support game to the table. A Maestro is ideal or perhaps even mandatory for any large scale Endless Tower run, or for even just a standard dungeon run as well as for WoE play. Unfortunately this class is difficult to solo level and is sometimes regarded as a one trick pony (Magic Strings) of sorts, limiting players to primarily using only one second class skill for the majority of their play, and not being wanted for much else. While yes, they are primarily used for Magic Strings, they do have several other skills that can be useful for endgame play in MVP and WoE situations. Because their most important role is to use Magic Strings, they are often referred to as \"Stringers\" or \"Strings\"."
+    ],
+    [
+      "h2",
+      "Job Change Guide"
+    ],
+    [
+      "p",
+      "See Maestro Job Change Guide for detailed information."
+    ],
+    [
+      "p",
+      "Changing into a Maestro from a Minstrel requires the player to track down the legendary 'Minstrel Song' across the world of Rune Midgard. After finding him, the player will be transformed into a Maestro."
+    ],
+    [
+      "p",
+      "The journey begins near the Alberta docks!"
+    ],
+    [
+      "h3",
+      "Job Change Quest Skip"
+    ],
+    [
+      "p",
+      "Note that this is one of more tedious Job Change Quests so you can now skip this quest (for a fee) by following the instructions here: Job Change Quest Skip"
+    ],
+    [
+      "h2",
+      "Alternate Job Sprite"
+    ],
+    [
+      "p",
+      "At Base Level 170, you can change your Job Sprite to the alternative jRO version by following the instructions found here."
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "p",
+      "See Bard Skills or Minstrel Skills for 2nd class Skills."
+    ],
+    [
+      "p",
+      "Skills in a same group don't stack and will override each other (see Group A Songs and Group B Songs). Group B skills can only be removed through special skills such as Clearance, Lion's Howl, Destruction Song, etc."
+    ],
+    [
+      "h4",
+      "Solo Skills"
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Voice Lessons | Increases SP and SP regen. Lvl 5+ allows usage of 3rd class skills while performing 2nd class songs. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Frigg's Song | Increases maximum HP by +5% per skill level for party members. Uses one Regrettable Tear. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Deep Sleep Lullaby PVP Only Skill | Inflicts Deep Sleep status to all targets in range. | 5 | Negative Effect"
+    ],
+    [
+      "tr",
+      "Reverberation | Deals magic damage on target and nearby enemies in a 5x5 area, skill element defined by equipped arrow. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Metallic Sound | Attack that damages a single target's HP and SP. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Harmonize | Changes stats bonus for caster and target to a certain value. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Windmill Rush | Performs a song that increases Movement Speed and ATK of caster and surrounding party members. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Echo Song | Increases DEF of caster and surrounding party members. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Circle of Nature PVP Only Skill | Drains certain amount of SP from targets in range but recovers their HP .. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Death Valley | Resurrects a single player, using their SP to restore their HP. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Song of Despair | Generates a special sound wave on the ground that will immobilize anyone that steps over it. | 5 | Negative Effect"
+    ],
+    [
+      "tr",
+      "Siren's Voice | Prevents enemies from attacking or targeting the caster for a set duration. | 5 | Negative Effect"
+    ],
+    [
+      "tr",
+      "Improvised Song | The skill has a chance to remove chorus buffs on target. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Gloomy Shyness PVP Only Skill | Peforms a chant to a single target to increase fixed casting time by (0.5 x skill level) seconds and increases SP consumption by (10 x skill level)%. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Severe Rainstorm | Shoots a raining volley of arrows to continually deal damage to all enemies in a 11x11 area around the targeted location. Damage is increased with caster's DEX , AGI and Base Level . | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Full Throttle | Fully restores HP when cast and increases movement speed increases for the skill's duration. All stats +20%. | 1 | Active"
+    ],
+    [
+      "h4",
+      "Chorus Skills"
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Group | Type"
+    ],
+    [
+      "tr",
+      "Great Echo | Performs a loud song to deal damage to all enemies in a 5x5~9x9 area around the user. | 5 | - | Offensive"
+    ],
+    [
+      "tr",
+      "Dances with Wargs | Performs a fast tempo song that increases ASPD , lowers Fixed Cast Time and increases ATK across the entire party within a 11x11~19x19 area around the user for 30~150 seconds. | 5 | B | Supportive"
+    ],
+    [
+      "tr",
+      "Song of Mana | Performs a song that increases SP Recovery across the entire party within a 11x11~19x19 area around the user for 30~150 seconds. | 5 | B | Supportive"
+    ],
+    [
+      "tr",
+      "Lerad's Dew | Performs a song that increases Max HP across the entire party within a 11x11~15x15 area around the user for 20~60 seconds. | 5 | B | Supportive"
+    ],
+    [
+      "tr",
+      "Saturday Night Fever PVP Only Skill | Performs a song that attempts to cause a lesser \"Frenzy\" status to all players in a 7x7~15x15 area around the user for 10~30 seconds. | 5 | B | Active"
+    ],
+    [
+      "tr",
+      "Warcry from Beyond PVP Only Skill | Performs a song that attempts to increase STR and CRIT but decreasing Max HP of all targets in a 11x11~15x15 area around the user for 20~60 seconds. | 5 | B | Active"
+    ],
+    [
+      "tr",
+      "Sinking Melody PVP Only Skill | Performs a song that attempts to decrease INT and drain SP of all enemies in a 11x11~15x15 area around the user for 20~60 seconds. | 5 | B | Active"
+    ],
+    [
+      "tr",
+      "Song of Destruction PVP Only Skill | Performs a song that attempts to deal damage to all targets that are performing in a 9x9~15x15 area around the user, removing their performance / chorus skills in the process. | 5 | - | Offensive"
+    ],
+    [
+      "tr",
+      "Infinite Humming | Performs a song that prevents the skill casting interruption of all targets in a 11x11~15x15 area around the user for 60~180 seconds, but increasing their SP cost by 15%. | 5 | B | Active"
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "p",
+      "The job levels in which a Maestro receives a certain bonus:"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 | +9"
+    ],
+    [
+      "tr",
+      "STR | 18 | 19 | 24 | 28 | 46 | 53 | 58 |  | "
+    ],
+    [
+      "tr",
+      "AGI | 26 | 27 | 38 | 39 | 51 |  |  |  | "
+    ],
+    [
+      "tr",
+      "VIT | 3 | 10 | 11 | 34 | 45 | 52 | 57 |  | "
+    ],
+    [
+      "tr",
+      "INT | 1 | 7 | 8 | 22 | 32 | 40 | 41 | 49 | 59"
+    ],
+    [
+      "tr",
+      "DEX | 5 | 14 | 15 | 36 | 44 | 50 | 56 | 60 | "
+    ],
+    [
+      "tr",
+      "LUK | 54 |  |  |  |  |  |  |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From 2nd Class Bare Handed 156 0 Shield -7 0 Dagger -12 +1 Bow -10 −2 Instrument -5 0 | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✘ 657.png Berserk ✘"
+    ],
+    [
+      "h3",
+      "Skill Tree"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "p",
+      "NOTE: While all listed gears in this section are viable for usage, it is encouraged to test the item combinations you desire for your character first by going to the iRO Wiki Calculator, consult any knowledgable players in your group or in iRO Wiki Discord, or watch video guides before purchasing any item included in this list."
+    ],
+    [
+      "h3",
+      "Severe Rainstorm Build (2025)"
+    ],
+    [
+      "li",
+      "Uses the element of the equipped arrow when using an Instrument."
+    ],
+    [
+      "li",
+      "The main issue is getting the cooldown reduced to minimum 5 seconds, 6.5 seconds or 7 seconds at best, to be able to spam Lvl 1, 4 or 5 respectively."
+    ],
+    [
+      "li",
+      "Now cooldown is no longer an issue -"
+    ],
+    [
+      "li",
+      "Document Archer reduces cooldown by 4 seconds."
+    ],
+    [
+      "li",
+      "Costume combo reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "Use any weapon which reduces cooldown by 2 seconds (virtually every SR weapon)."
+    ],
+    [
+      "h4",
+      "Skill"
+    ],
+    [
+      "h4",
+      "Talent / Stats"
+    ],
+    [
+      "tr",
+      "Stat | Amount | Notes"
+    ],
+    [
+      "tr",
+      "Stats"
+    ],
+    [
+      "tr",
+      "STR | 1+ | Depends on you, you only need STR for Weight Limit"
+    ],
+    [
+      "tr",
+      "AGI | 120+ | Severe Rainstorm scales off of AGI and DEX"
+    ],
+    [
+      "tr",
+      "VIT | 72 | You want at least 100 with bonus, for stun immunity"
+    ],
+    [
+      "tr",
+      "INT | 100 - 120 | For VCT Reduction and SP Pool"
+    ],
+    [
+      "tr",
+      "DEX | 120+ | Main Stat and Severe Rainstorm scales off of AGI and DEX. Also helps with VCT reduction"
+    ],
+    [
+      "tr",
+      "LUK | 72 | This for my part is a filler, if i have points to give after stating every other stat, I put them in Luk, because a bit Perfect Dodge and extra atk does not hurt"
+    ],
+    [
+      "tr",
+      "Talents"
+    ],
+    [
+      "tr",
+      "POW | 100 | Main source of damage post 200."
+    ],
+    [
+      "tr",
+      "STA | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "WIS | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "SPL | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "CON | 97 | Another talent stat which boosts physical damage."
+    ],
+    [
+      "tr",
+      "CRT | 0 | Not needed."
+    ],
+    [
+      "h4",
+      "Equipments"
+    ],
+    [
+      "tr",
+      "Equip | Best in Slot? | Card Options | Comments"
+    ],
+    [
+      "tr",
+      "Headgear (Upper)"
+    ],
+    [
+      "tr",
+      "5905.png +9 or more Lyrica Hat [1] | ❌ | Any | TBA"
+    ],
+    [
+      "tr",
+      "19409.png +10 Black Feather [1] | ❌ | Any | Good source for some SP leech and 100% physical defense penetration early on."
+    ],
+    [
+      "tr",
+      "400566.png +12 or more Awaking Bloom [1] | ❌ | Any | 'TBA'"
+    ],
+    [
+      "tr",
+      "19379.png +9 or more Striking Hat [1] | ❌ | Any | 'TBA'"
+    ],
+    [
+      "tr",
+      "400141.png +11 or more Thanatos Shooter Helmet [1] | ❌ | Any | Does not have Physical Defense Penetration , will need from other sources. Good source for ranged damage increase."
+    ],
+    [
+      "tr",
+      "400151.png +11 (C) or more Thanatos Shooter Helmet-LT [1] | ❌ | Any Enchanted with - 29093.png Master Archer Lv. 3 311372.png Gray Spell (Shooter) Lv 3 | Does not have Physical Defense Penetration , will need from other sources. Good source for ranged damage increase."
+    ],
+    [
+      "tr",
+      "400229.png +12 or more Helm of Faith II (Minstrel & Wanderer) [1] | ❌ | Any | 'TBA'"
+    ],
+    [
+      "tr",
+      "400710.png +13 or more Snake Queen Crown [1] | ❌ | Card Evil Nymph Card 4258.png Card Evil Snake Lord Card 4330.png | Does not have Physical Defense Penetration , will need from other sources. Good source for physical damage increase and some additional POW / CON . Also provides 0.5s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "400203.png +9 or more Wolf Officer Hat [1] | ❌ | Any | Reduces cooldown of No Limits by 150 seconds. Useful to switch to when casting No Limits Lv. 5 from Ring of Storm ."
+    ],
+    [
+      "tr",
+      "18976.png +10 or more Old Maestro Song's Hat [1] | ✅ | Any Enchanted with - 29095.png Master Archer Lv. 5 | Does not have Physical Defense Penetration , will need from other sources. Good source for damage increase and some additional ATK . Combos with Document Archer for good damage boost to Severe Rainstorm ."
+    ],
+    [
+      "tr",
+      "Headgear (Middle)"
+    ],
+    [
+      "tr",
+      "410071.png Demon's Familiar [1] | ❌ | Any | Cheaper option, provides All Stat + 10."
+    ],
+    [
+      "tr",
+      "19138.png Seraphim Coronet | ❌ | None | Good source of ATK and physical damage based on sum of AGI and INT ."
+    ],
+    [
+      "tr",
+      "410254.png Ancient Morocc Noble Jewelry [1] | ✅ | Card Marduk Card 4112.png Card Pharaoh Card 4148.png | Good source of ATK. Also increases damage and helps with ACD reduction if paired with Marduk or Pharaoh card."
+    ],
+    [
+      "tr",
+      "410333.png Crow Tengu Mask [1] | ✅ | Any | Good source of ATK % and physical damage based on base STR . Also gives pretty good HP / SP percentage leech."
+    ],
+    [
+      "tr",
+      "Headgear (Lower)"
+    ],
+    [
+      "tr",
+      "420110.png Old Camouflage Scarf | ❌ | None | For every 10 base levels , increases physical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "420422.png Bat Von Blood | ❌ | None | Some ATK and EXP + 15%. Gives minor fixed HP / SP leech and Greed Lv. 1 ."
+    ],
+    [
+      "tr",
+      "420388.png Grey Wolf Cub in Mouth | ✅ | None | Some talent stats and MHP. For every 10 base levels , increases physical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "Armor"
+    ],
+    [
+      "tr",
+      "15145.png +10 Evil Dragon Armor [1] | ❌ | Card Pecopeco Card 4031.png Card Dame of Sentinel Card 4392.png | Useful for HP / SP % leech early on."
+    ],
+    [
+      "tr",
+      "15283.png +9 or more Mighty Black Threaded Armor [1] | ❌ | Card Pecopeco Card 4031.png Card Dame of Sentinel Card 4392.png | Some ATK and cheap source of 70% Physical Defense Penetration."
+    ],
+    [
+      "tr",
+      "450361.png +12 Great Gunner Armor [1] | ❌ | Card Dame of Sentinel Card 4392.png | Good source of damage and DEX . Also gives % chance of HP / SP Leech when refined to +12."
+    ],
+    [
+      "tr",
+      "450356.png +13 Abyss Lake Roaring Armor [1] | ❌ | Card Dame of Sentinel Card 4392.png | Good source of damage and All Stats increase for VCT."
+    ],
+    [
+      "tr",
+      "450338.png +13 Screaming Ghost Party [1] | ❌ | Card Dame of Sentinel Card 4392.png Card RSX-0806 Card 4342.png | Good source of damage and All Stats increase for VCT."
+    ],
+    [
+      "tr",
+      "450358.png +14 (A) or more Abyss Lake Roaring Armor-LT [1] | ✅ | Card Dame of Sentinel Card 4392.png Card RSX-0806 Card 4342.png Card Detardeurus Card 4386.png | All Stats +12, good source of Max HP / SP, ATK , POW and CON . Increases physical damage by a LOT , reduces ACD and also provides 0.3s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "18170.png +11 or more Narcissus Bow [2] | ❌ | Card White Knight Card 4608.png Card Polluted Wander Man Card 27361.png Card True Trentini Card 4695.png Card Greater Papila Cae Card 300096.png | Good source of early damage and 2 seconds cooldown reduction."
+    ],
+    [
+      "tr",
+      "700009.png +9 or more Pigritia Rhythm [2] | ❌ | Good source of damage and 2.5 seconds cooldown reduction."
+    ],
+    [
+      "tr",
+      "700013.png +11 or more Awakened Narcis Bow [2] | ❌ | Good source of damage and 2 seconds cooldown reduction."
+    ],
+    [
+      "tr",
+      "32110.png +11 or more Safety Lute [2] | ❌ | Good source of damage and 2 seconds cooldown reduction."
+    ],
+    [
+      "tr",
+      "570017.png +12 or more Adulter Fides Violin [2] | ❌ | Good source of damage and 2.5 seconds cooldown reduction."
+    ],
+    [
+      "tr",
+      "700049.png +9 or more Narcis Bow-LT [2] | ❌ | Good source of damage and 2 seconds cooldown reduction."
+    ],
+    [
+      "tr",
+      "570016.png +9 or more Thanatos Violin-AD [2] | ❌ | Good source of damage and 2 seconds cooldown reduction."
+    ],
+    [
+      "tr",
+      "570019.png +12 or more Vivatus Fides Violin [2] | ❌ | Good source of damage and 2.5 seconds cooldown reduction."
+    ],
+    [
+      "tr",
+      "570028.png +12 (A) or more Precision Lute [2] | ✅ | Card White Knight Card 4608.png Card Polluted Wander Man Card 27361.png Card True Trentini Card 4695.png Card Greater Papila Cae Card 300096.png Enchanted with - Card Severe Rainstorm Tuning Device 311062.png 311021.png Clockwork (POW) | Good source of damage and 2 seconds cooldown reduction."
+    ],
+    [
+      "tr",
+      "Shield"
+    ],
+    [
+      "tr",
+      "28941.png +10 or more Excelion Shield [1] | ❌ | Card Khalitzburg Knight Card 4609.png Card Maya Card 4146.png Card Bijou Card 4636.png | Max HP / SP and some ATK."
+    ],
+    [
+      "tr",
+      "460077.png +11 or more God-Devouring Demonic Shield [1] | ❌ | Card Mysteltainn Card 4207.png Card Khalitzburg Knight Card 4609.png Card Maya Card 4146.png Card Bijou Card 4636.png | Good source of ATK , tons of ASPD and some physical damage increase."
+    ],
+    [
+      "tr",
+      "460084.png +12 (B) or more Alice Body Pillow [1] | ✅ | Card Khalitzburg Knight Card 4609.png Card Maya Card 4146.png Card Alice Card 4253.png Card Bijou Card 4636.png | Good source of ATK and P.ATK . There's a 6% chance to activate STR + 70 for 20 seconds when dealing physical damage."
+    ],
+    [
+      "tr",
+      "Garment"
+    ],
+    [
+      "tr",
+      "480094.png +9 or more Erymanthian Skin [1] | ❌ | Card Empathizer Card 300270.png | Good source of ranged physical damage, DEX and ASPD ."
+    ],
+    [
+      "tr",
+      "480114.png +12 or more Striking Mikoshi [1] | ❌ | Good source of physical damage, P.HIT and allows casting of Improve Concentration Lv. 10 ."
+    ],
+    [
+      "tr",
+      "480064.png +11 or more Storm Muffler | ❌ | Good source of ranged damage and 2 seconds cooldown reduction."
+    ],
+    [
+      "tr",
+      "480341.png +13 or more Kiel Hyre's Darkness [1] | ❌ | Good source of physical damage and POW / CON ."
+    ],
+    [
+      "tr",
+      "480504.png +14 (A) or more Royal Payon Cape [1] | ✅ | Good source of ATK and other talent stats. Increases physical damage by a LOT. Provides All Stats + 15 and ACD reduction."
+    ],
+    [
+      "tr",
+      "Shoes"
+    ],
+    [
+      "tr",
+      "22244.png +11 or more Stylish Silent Shoes [1] | ❌ | Card Papila Cae Card 300095.png Card Abysmal Merman Card 300144.png | Good source of physical damage increase."
+    ],
+    [
+      "tr",
+      "22238.png +11 or more Great Hero's Boots [1] | ❌ | Does not have Physical Defense Penetration , will need from other sources. Provides 0.7s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "470094.png +11 or more Hero Boots-LT [1] | ❌ | Does not have Physical Defense Penetration , will need from other sources. Provides 0.8s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "470254.png +12 Kenzen Ichinyo [1] | ❌ | Does not have Physical Defense Penetration , will need from other sources. Good source of ATK %."
+    ],
+    [
+      "tr",
+      "470329.png +13 (B) or more Ancient Ranger Shoes [1] | ✅ | Good source of CON , ATK and other talent stats. Increases ranged physical damage and reduces fixed casting time by 0.7 second."
+    ],
+    [
+      "tr",
+      "470289.png +12 (B) or more Ancient Mechanic Greaves [1] | ✅ | Good source of ATK , POW and other talent stats. Increases ranged physical damage by a LOT and reduces fixed casting time by 0.7 second."
+    ],
+    [
+      "tr",
+      "Accessories"
+    ],
+    [
+      "tr",
+      "490193.png Traveler Ring [1] | ❌ | Card Unleashed Magic Card 300113.png Card Cloud Hermit Card 4262.png | Increases damage based on base level ."
+    ],
+    [
+      "tr",
+      "490400.png Record of Archer [1] | ❌ | Good source of damage."
+    ],
+    [
+      "tr",
+      "490430.png Record of Archer vol.2 [1] | ❌ | Good source of damage."
+    ],
+    [
+      "tr",
+      "490337.png Amulet of Asteria [1] | ❌ | Good source of physical damage and ATK ."
+    ],
+    [
+      "tr",
+      "490545.png Overdrive Rampage [1] | ❌ | Good source of physical damage and ATK ."
+    ],
+    [
+      "tr",
+      "490427.png Ring of Storm [1] | ✅ | Good source of physical damage and ATK . Increases damage based on base level . Allows casting of No Limits Lv. 5 . Left Accessory, goes on the right side of the character equipment screen."
+    ],
+    [
+      "tr",
+      "490609.png Document Archer [1] | ✅ | Good source of physical damage and ATK . Combos nicely with Old Maestro Song's Hat for additional damage based on refine level of the hat. Reduces Severe Rainstorm cooldown by 4 seconds. Right Accessory, goes on the left side of the character equipment screen."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "p",
+      "Armor"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24280.png Bard Shadow Armor | 1 | 0"
+    ],
+    [
+      "tr",
+      "24245.png Reload Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24747.png Spell Caster Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24679.png Maximum Mammoth Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24663.png Full Penetration Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24872.png Full Power Shadow Armor | 200 | 10"
+    ],
+    [
+      "p",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24299.png Maestro Shadow Weapon | 1 | 0"
+    ],
+    [
+      "tr",
+      "24755.png Concentration Shadow Weapon | 1 | 10"
+    ],
+    [
+      "tr",
+      "24751.png Physical Power Shadow Weapon | 1 | 10"
+    ],
+    [
+      "p",
+      "Shield"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24312.png Maestro Shadow Shield | 1 | 0"
+    ],
+    [
+      "tr",
+      "24244.png Reload Shadow Shield | 1 | 10"
+    ],
+    [
+      "tr",
+      "24756.png Concentration Shadow Shield | 1 | 10"
+    ],
+    [
+      "tr",
+      "24752.png Physical Power Shadow Shield | 1 | 10"
+    ],
+    [
+      "p",
+      "Shoes"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24267.png Bard Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24243.png Reload Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24748.png Spell Caster Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24680.png Maximum Mammoth Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24664.png Full Penetration Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24873.png Full Power Shadow Shoes | 200 | 10"
+    ],
+    [
+      "p",
+      "Pendant"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24255.png Archer Shadow Pendant | 1 | 10"
+    ],
+    [
+      "tr",
+      "24682.png Maximum Mammoth Shadow Pendant | 1 | 10"
+    ],
+    [
+      "tr",
+      "24876.png Focusing Shadow Pendant | 200 | 10"
+    ],
+    [
+      "tr",
+      "24662.png Full Penetration Shadow Pendant | 1 | 10"
+    ],
+    [
+      "p",
+      "Earring"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "28392.png Archer Earring Shadow | 1 | 10"
+    ],
+    [
+      "tr",
+      "24681.png Maximum Mammoth Shadow Earring | 1 | 10"
+    ],
+    [
+      "tr",
+      "24877.png Focusing Shadow Earring | 200 | 10"
+    ],
+    [
+      "tr",
+      "24661.png Full Penetration Shadow Earring | 1 | 10"
+    ],
+    [
+      "h5",
+      "Costumes"
+    ],
+    [
+      "li",
+      "29488.png Maestro/Wanderer Stone(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%"
+    ],
+    [
+      "li",
+      "When equipped with -"
+    ],
+    [
+      "li",
+      "29485.png Minstrel/Gypsy Stone(Upper), increases damage by 15%"
+    ],
+    [
+      "li",
+      "29486.png Minstrel/Gypsy Stone(Middle), reduces cooldown by 1s"
+    ],
+    [
+      "li",
+      "311007.png Wanderer Maestro Stone (Lower), increases damage by 15%"
+    ],
+    [
+      "h3",
+      "Metallic Sound / Reverberation Build"
+    ],
+    [
+      "li",
+      "This build is easier to get started with, but plateau(s) out at later levels."
+    ],
+    [
+      "li",
+      "Reverberation has an AoE effect and its element is based on the equipped arrow."
+    ],
+    [
+      "li",
+      "Metallic Sound is a single target skill and is forced Neutral element."
+    ],
+    [
+      "h4",
+      "Skill"
+    ],
+    [
+      "h4",
+      "Talent / Stats"
+    ],
+    [
+      "tr",
+      "Stat | Amount | Notes"
+    ],
+    [
+      "tr",
+      "Stats"
+    ],
+    [
+      "tr",
+      "STR | 1+ | Depends on you, you only need STR for Weight Limit, if any"
+    ],
+    [
+      "tr",
+      "AGI | 120 | For flee and ASPD"
+    ],
+    [
+      "tr",
+      "VIT | 72+ | You want at least 100 with bonus, for stun immunity"
+    ],
+    [
+      "tr",
+      "INT | 125+ | Main Stat and helps with VCT Reduction and SP Pool"
+    ],
+    [
+      "tr",
+      "DEX | 80+ | Also helps with VCT reduction, not needed if Divine Bell is equipped"
+    ],
+    [
+      "tr",
+      "LUK | 72+ | This for my part is a filler, if i have points to give after stating every other stat, I put them in Luk, because a bit Perfect Dodge and extra matk does not hurt"
+    ],
+    [
+      "tr",
+      "Talents"
+    ],
+    [
+      "tr",
+      "POW | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "STA | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "WIS | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "SPL | 100 | Main source of damage post 200."
+    ],
+    [
+      "tr",
+      "CON | 97 | Another talent stat which boosts magical damage."
+    ],
+    [
+      "tr",
+      "CRT | 0 | Not needed."
+    ],
+    [
+      "h4",
+      "Equipments"
+    ],
+    [
+      "h5",
+      "Upper"
+    ],
+    [
+      "li",
+      "5963.png Wing Headphone [1]"
+    ],
+    [
+      "li",
+      "5905.png +9 or more Lyrica Hat [1]"
+    ],
+    [
+      "li",
+      "19272.png +9 or higher Garden of Eden [1]"
+    ],
+    [
+      "li",
+      "400566.png +12 Awaking Bloom [1]"
+    ],
+    [
+      "li",
+      "18976.png +10 or more Old Maestro Song's Hat [1]"
+    ],
+    [
+      "li",
+      "19485.png Circlet of Time(WandererMaestro) [1]"
+    ],
+    [
+      "li",
+      "400228.png Helm of Faith(Minstrel&Wanderer) [1]"
+    ],
+    [
+      "li",
+      "400146.png +11 or more Thanatos Magic Helmet [1]"
+    ],
+    [
+      "li",
+      "400145.png +11 or more Thanatos Magic Helmet-LT [1]"
+    ],
+    [
+      "li",
+      "400697.png +12 or more Full Faith Crown [1]"
+    ],
+    [
+      "h5",
+      "Middle"
+    ],
+    [
+      "li",
+      "410254.png Ancient Morocc Noble Jewelry [1]"
+    ],
+    [
+      "li",
+      "Card Marduk Card 4112.png"
+    ],
+    [
+      "li",
+      "Card Floating Ball 19380.png"
+    ],
+    [
+      "li",
+      "2202.png Sunglasses [1]"
+    ],
+    [
+      "h5",
+      "Lower"
+    ],
+    [
+      "li",
+      "Card Grey Wolf Cub in Mouth 420388.png"
+    ],
+    [
+      "li",
+      "Card Tyrant of Earth 420160.png"
+    ],
+    [
+      "li",
+      "Card Ears of Abyss 410216.png"
+    ],
+    [
+      "li",
+      "Card Bat Von Blood 420422.png"
+    ],
+    [
+      "li",
+      "Card Old Camouflage Scarf 420110.png"
+    ],
+    [
+      "li",
+      "Card Mob Scarf 28502.png"
+    ],
+    [
+      "h5",
+      "Armor"
+    ],
+    [
+      "li",
+      "450338.png +13 Screaming Ghost Party [1]"
+    ],
+    [
+      "li",
+      "450258.png +11 or more Loud Park [1]"
+    ],
+    [
+      "li",
+      "15374.png +9 or more Lunar Eclipse Armor [1]"
+    ],
+    [
+      "li",
+      "15419.png +9 or more Armor of White Thread [1]"
+    ],
+    [
+      "li",
+      "Card Sweet Nightmare Card 27101.png"
+    ],
+    [
+      "h5",
+      "Weapon"
+    ],
+    [
+      "li",
+      "570002.png Trumpet Shell [2]"
+    ],
+    [
+      "li",
+      "570008.png Illusion Electric Guitar [2]"
+    ],
+    [
+      "li",
+      "570005.png Pigritia Wave [2]"
+    ],
+    [
+      "li",
+      "570009.png Awakened Trumpet Shell [2]"
+    ],
+    [
+      "li",
+      "570027.png Trumpet Shell-LT [2]"
+    ],
+    [
+      "li",
+      "570013.png Poenitentia Chorda [2]"
+    ],
+    [
+      "li",
+      "Card Mutating White Knight Card 27384.png"
+    ],
+    [
+      "li",
+      "Card True Alphoccio Basil Card 4696.png"
+    ],
+    [
+      "li",
+      "Card Greater Papila Cae Card 300096.png"
+    ],
+    [
+      "h5",
+      "Shield"
+    ],
+    [
+      "li",
+      "460015.png +10 or more Automatic Shield I [1]"
+    ],
+    [
+      "li",
+      "460077.png +11 God-Devouring Demonic Shield [1]"
+    ],
+    [
+      "li",
+      "Card Mysteltainn Card 4207.png"
+    ],
+    [
+      "li",
+      "460092.png +10 ore more Ancient Prontera Book [1]"
+    ],
+    [
+      "li",
+      "Card Mutating Khalitzburg Card 27385.png"
+    ],
+    [
+      "h5",
+      "Garment"
+    ],
+    [
+      "li",
+      "Card Rainbow Muffler 20969.png"
+    ],
+    [
+      "li",
+      "480455.png Legendary Performer Manteau [1]"
+    ],
+    [
+      "li",
+      "480188.png +11 or more Valkyrie Curse Blight [1]"
+    ],
+    [
+      "li",
+      "480291.png +11 or more Hero's Grace [1]"
+    ],
+    [
+      "li",
+      "Card Tai-zi and Niflheim Card 300552.png"
+    ],
+    [
+      "h5",
+      "Footgear"
+    ],
+    [
+      "li",
+      "470263.png +11 or more Zodiac Boots (Archer) [1]"
+    ],
+    [
+      "li",
+      "22244.png +11 Stylish Silent Shoes [1]"
+    ],
+    [
+      "li",
+      "470112.png +10 or more Moaning of Evil Spirits [1]"
+    ],
+    [
+      "li",
+      "22238.png +11 or more Great Hero's Boots [1]"
+    ],
+    [
+      "li",
+      "470094.png +11 or more Hero Boots-LT [1]"
+    ],
+    [
+      "li",
+      "Card Papila Cae Card 300095.png"
+    ],
+    [
+      "li",
+      "Card Nightmare Verit 4658.png"
+    ],
+    [
+      "li",
+      "470266.png +13 or more Mythical Moonlight Paw [1]"
+    ],
+    [
+      "li",
+      "Card Cat O' Nine Tails Card 4290.png"
+    ],
+    [
+      "li",
+      "Card Moonlight Flower Card 4131.png"
+    ],
+    [
+      "h5",
+      "Accessories"
+    ],
+    [
+      "li",
+      "2899.png Sound Amplifier [1]"
+    ],
+    [
+      "li",
+      "28411.png Emerald Earrings [1]"
+    ],
+    [
+      "li",
+      "490141.png Metal Pick [1]"
+    ],
+    [
+      "li",
+      "490553.png Divine Bell [1]"
+    ],
+    [
+      "li",
+      "Card Unleashed Magic Card 300113.png"
+    ],
+    [
+      "li",
+      "Card Singing Ferre Card 27108.png"
+    ],
+    [
+      "li",
+      "Card Playing Ferre Card 27107.png"
+    ],
+    [
+      "h5",
+      "Costumes"
+    ],
+    [
+      "li",
+      "29488.png Wanderer Maestro Stone II (Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%"
+    ],
+    [
+      "li",
+      "When equipped with -"
+    ],
+    [
+      "li",
+      "310266.png Minstrel Gypsy Stone II (Upper), increases damage by 10%"
+    ],
+    [
+      "li",
+      "310267.png Minstrel Gypsy Stone II (Middle), reduces SP cost by 20%"
+    ],
+    [
+      "li",
+      "311005.png Wanderer Maestro Stone (Upper), increases damage by 15%"
+    ],
+    [
+      "li",
+      "311007.png Wanderer Maestro Stone (Lower), increases damage by 15%"
+    ]
+  ]
+}

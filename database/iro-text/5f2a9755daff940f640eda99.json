@@ -1,0 +1,97 @@
+{
+  "url": "https://irowiki.org/wiki/Dragon_Training",
+  "revision": 70146,
+  "history": "https://irowiki.org/wiki/Dragon_Training?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Dragon Training"
+    ],
+    [
+      "tr",
+      "Type: | Passive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "Mount: | Dragon"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Knight ) Cavalier Mastery Lv. 1"
+    ],
+    [
+      "p",
+      "Dragon Training (Alt: Dragon Training) is a 3rd class passive skill available as Rune Knight."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "When mounted on a dragon, this skill increases Weight Limit, increase the damage of Dragon Breath and Dragon Water Breath, allows Spear class weapons to ignore the size modifiers and increases their attack power. However, decreases the attack speed unless the user has mastered this skill."
+    ],
+    [
+      "tr",
+      "Level | Weight Limit Bonus | Damage Bonus | ASPD Penalty"
+    ],
+    [
+      "tr",
+      "1 | 700 | 0% | 20%"
+    ],
+    [
+      "tr",
+      "2 | 900 | 10% | 15%"
+    ],
+    [
+      "tr",
+      "3 | 1,100 | 20% | 10%"
+    ],
+    [
+      "tr",
+      "4 | 1,300 | 30% | 5%"
+    ],
+    [
+      "tr",
+      "5 | 1,500 | 40% | 0%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Rune Knights can rent Dragons in front of Prontera Tool Shop (prontera 130/213) prontera.png , speak to the Riding Creature Master to rent them."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage bonus increased."
+    ],
+    [
+      "li",
+      "Old: [-5 + (5 × Skill Level)]%"
+    ],
+    [
+      "li",
+      "New: [-10 + (10 × Skill Level)]%"
+    ]
+  ]
+}

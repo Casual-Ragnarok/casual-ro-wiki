@@ -1,0 +1,713 @@
+{
+  "url": "https://irowiki.org/wiki/Cart_Cannon",
+  "revision": 83786,
+  "history": "https://irowiki.org/wiki/Cart_Cannon?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Cart Cannon"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 40 ~ 50"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.5 + (Skill Level × 0.5) seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | (7 + Skill Level) cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3 ~ 7x7"
+    ],
+    [
+      "tr",
+      "Ammunition | 1 Cannon Ball"
+    ],
+    [
+      "tr",
+      "Add-on: | Pushcart"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Geneticist Cart Remodeling Lv. 2"
+    ],
+    [
+      "p",
+      "Cart Cannon (Alt: Cart Cannon) is a 3rd class offensive skill available as Geneticist."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Fires a Cannon Ball at a single target from the Pushcart to inflict ranged physical damage to all enemies around the target. This skill ignores the accuracy check and its damage is greatly affected by Cart Remodeling."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Area of Effect | Range | Cast Time (Var)"
+    ],
+    [
+      "tr",
+      "1 | 250% | 3x3 | 8 | 1.0s"
+    ],
+    [
+      "tr",
+      "2 | 500% | 9 | 1.5s"
+    ],
+    [
+      "tr",
+      "3 | 750% | 5x5 | 10 | 2.0s"
+    ],
+    [
+      "tr",
+      "4 | 1,000% | 11 | 2.5s"
+    ],
+    [
+      "tr",
+      "5 | 1,250% | 7x7 | 12 | 3.0s"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage + {Skill_Level x 20 x Cart_Remodeling_Lv + INT x 2 ÷ (6 - Skill_Level)}] x (BaseLv ÷ 100)%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill ignores enemy's Flee."
+    ],
+    [
+      "li",
+      "Hard DEF and RES are subtracted off the final damage value instead of reducing damage by a percent, basically treating it as Soft DEF."
+    ],
+    [
+      "li",
+      "When using a Neutral property Cannon Ball, the damage is Pseudo-elemental."
+    ],
+    [
+      "li",
+      "Skill property will depend on the equipped Cannon Ball."
+    ],
+    [
+      "li",
+      "Elemental Converters don't work on this skill."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "19125.png Cylinder Hairband [1]"
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 100%."
+    ],
+    [
+      "li",
+      "Reduces SP cost by 30."
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +8 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "5902.png Harvester Hat [1]"
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 100%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "18977.png Old Midas Whisper [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "400233.png Helm of Faith (Geneticist) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 500026.png Adulter Fides Rapier [2] or 500028.png Vivatus Fides Rapier [2], increases damage by 5% per 3 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450208.png Paracelsus Coat [1]"
+    ],
+    [
+      "li",
+      "When Fire ExpansionLv. 5, increases damage by 2% for every base level."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "13485.png Red Lotus Sword [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces SP consumption by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "16088.png Saphir Hall-OS [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 400022.png Ignis Cap Type K [1], increases damage by 4% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "500013.png Awakened Red Lotus Sword [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces SP consumption by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "32352.png Safety Saber [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "590043.png Saphir Mace-OSAD [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "16093.png Coolant Injection [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "When equipped with 400099.png Biolab Taurus Diadem [1], increases damage by 10% for every refine level of weapon."
+    ],
+    [
+      "li",
+      "When enchanted with 29602.png Flamel's Memory, increases damage by 7% for every 3 refine levels of weapon."
+    ],
+    [
+      "p",
+      "500026.png Adulter Fides Rapier [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "500039.png Red Lotus Sword-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "500024.png Thanatos Sword-AD [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400141.png Thanatos Shooter Helmet [1], increases damage by 10% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "When equipped with 400142.png Thanos Shooter Helmet-LT [1], increases damage by 12% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "500020.png Adulter Fides Rapier [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "500028.png Poenitentia Rigula [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "h4",
+      "Shield"
+    ],
+    [
+      "li",
+      "28982.png Angel's Shield [1]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "460030.png Fake Alloy Pot [1]"
+    ],
+    [
+      "li",
+      "For every level of Cart Tornado, increases damage by 3%."
+    ],
+    [
+      "li",
+      "460066.png Fake Alloy Pot-LT [1]"
+    ],
+    [
+      "li",
+      "When equipped by Geneticist class, increases damage by 50%."
+    ],
+    [
+      "li",
+      "460096.png High-tech Shield [1]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "If refine level is +14 or higher, increases damage by 80%."
+    ],
+    [
+      "li",
+      "When equipped while having pet with 9123.png Child Admin Beta Egg loyal relation, increases damage by 40%."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "480446.png Moonlight Bell [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, reduces SP consumption by 20."
+    ],
+    [
+      "li",
+      "If refine level is +12 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "480540.png Royal Alberta Cape [1]"
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "If grade A and refine level is +14 or higher, increases damage by 70%."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470061.png Cylinder Boots [1]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher"
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 50%."
+    ],
+    [
+      "li",
+      "For every 2 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "470267.png Zodiac Boots(Merchant) [1]"
+    ],
+    [
+      "li",
+      "For every 4 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When weapon is enchanted with 29602.png Flamel's Memory, increases damage by 15% for every 4 refine levels of weapon."
+    ],
+    [
+      "li",
+      "When equipped with 400099.png Biolab Taurus Diadem [1], weapon is enchanted with 29602.png Flamel's Memory and sum of headgear, weapon and shoes refine is +35 or higher, reduces variable casting time by 100%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "28533.png Chemical Glove [1]"
+    ],
+    [
+      "li",
+      "For every 20 base levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "490428.png Chemical Resistance Glove [1]"
+    ],
+    [
+      "li",
+      "For every 2 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "490607.png Document Merchant [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped with 18977.png Old Midas Whisper [1], increases damage by 10% for every 2 refine levels of helmet."
+    ],
+    [
+      "li",
+      "490628.png Fake Alloy G Module [1]"
+    ],
+    [
+      "li",
+      "When equipped by Geneticist class -"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 100%."
+    ],
+    [
+      "li",
+      "When equipped with 460030.png Fake Alloy Pot [1], increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped with 460066.png Fake Alloy Pot-LT [1], increases damage by 50%."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "Card Bath Manager Card 300102.png"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with Card Greater Papila Card 300092.png and Card Powerful Archer Skeleton Card 4633.png -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of shoes, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Shadows"
+    ],
+    [
+      "li",
+      "24564.png Cart Cannon Shadow Pendant"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24564.png Cart Cannon Shadow Weapon + 24564.png Cart Cannon Shadow Pendant + 24565.png Cart Cannon Shadow Earrings"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of the sum of refine levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Enchants"
+    ],
+    [
+      "li",
+      "310136.png Automatic Orb (Cannon Tornado)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310526.png Wolf Orb (Crazy Cannon)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29467.png Genetic Stone(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 29464.png Biochemist Stone(Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 311009.png Geneticist Stone (Middle), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "19308.png Amistr Beret [1] + 13412.png Twin Edge of Naght Sieger [3]"
+    ],
+    [
+      "li",
+      "For ever 2 refine levels of weapon, increases damage by 10%."
+    ],
+    [
+      "li",
+      "450030.png Noblesse Cart Cannon Suit [1] + 480012.png Noblesse Attack Manteau [1] + 470016.png Noblesse Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490014.png Noblesse Attack Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450066.png Imperial Cart Cannon Suit [1] + 480016.png Imperial Attack Manteau [1] + 470018.png Imperial Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490017.png Imperial Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450100.png Grace Cart Cannon Suit [1] + 480018.png Grace Attack Manteau [1] + 470020.png Grace Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When further equipped with 490019.png Grace Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 14th, 2022"
+    ],
+    [
+      "li",
+      "Damage formula changed. Source"
+    ],
+    [
+      "li",
+      "Old: [Skill Level x 60 + {(Cart_Remodeling_Lv × 50) × (INT ÷ 40)}]%"
+    ],
+    [
+      "li",
+      "New: [Skill Level x 250 + {((Skill Level x 20) x Cart_Remodeling_Lv) + (INT x 2)}] x (BaseLv ÷ 100)%"
+    ]
+  ]
+}

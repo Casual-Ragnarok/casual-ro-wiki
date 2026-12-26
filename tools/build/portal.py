@@ -31,7 +31,7 @@ def build():
             group = 'episodes'
         elif any(x in title.lower() for x in ('novice training', 'eden group', 'beginner', 'newbie')):
             group = 'start'
-        routes = by_id.get(r.get('relatedRoute'),r).get('walkthroughs',[])
+        routes = r.get('walkthroughs') or by_id.get(r.get('relatedRoute') or r.get('iroRoute'),r).get('walkthroughs',[])
         steps = [text for w in routes for text in [w['source']+' · '+w['title'],w['requires'],*(f'{n}. {s}' for n,s in enumerate(w['steps'],1))]]
         add(group, r['region'] if r['region'] in ('kRO','iRO') else r['source'], guide(r)[0], '',
             ' · '.join([r['category'],'离线流程' if routes else r['mode'],*r['aliases']]),

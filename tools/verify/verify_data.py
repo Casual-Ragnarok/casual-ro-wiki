@@ -31,7 +31,20 @@ assert any(v['id']=='1032' and v['rate']=='90.00%' for v in query(d,'不死心�
 assert query(d,'圣水')['recipe']['ingredients']=={'713':1}
 assert query(d,'shop:alde_tool')['locations'][0][0]=='aldebaran'
 seen={}
+restored={'iro.link.Dewata_Legend_Quest':7,"iro.link.Orc's_Memory":1,'iro.link.Tomb_of_Remorse':1}
 for row in read('data/catalog.json'):
+    if row['id'] in restored:
+        html=(ROOT/row['reading']['path']).read_text(encoding='utf8')
+        pictures=[i for i in row['facts']['images'] if i['src'].startswith(('http://i.imgur.com/','https://i.imgur.com/'))]
+        assert len(pictures)==restored.pop(row['id'])
+        for img in pictures:
+            assert img['local_source'].endswith(img['src'].split('://',1)[1])
+            assert img['captionZh'] and img['caption']
+            assert html.count('src="../../'+img['local']+'"')==1
+            assert ('href="../../'+img['local']+'"') in html
+    if row['source']=='iRO Wiki' and row['category'] in ('副本相关','准入相关'):
+        for img in row.get('facts',{}).get('images',[]):
+            assert img.get('local') or img.get('itemIcon'),(row['id'],img['src'])
     for img in row.get('images',row.get('facts',{}).get('images',[])):
         assert img['src']
         if 'local' not in img:continue
@@ -51,4 +64,5 @@ for row in read('data/catalog.json'):
         assert [img['src'] for img in row['images']]==[i['src'] for i in manifest if i.get('src')]
         for img in row['images']:
             if 'local' in img:assert img['local'].split('/')[2]==row['id'].split('.')[-1]
+assert not restored,restored
 print('Verified',len(seen),'local images and all item, monster, quest, shop and recipe references')

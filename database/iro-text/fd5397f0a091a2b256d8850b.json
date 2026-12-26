@@ -1,0 +1,2497 @@
+{
+  "url": "https://irowiki.org/wiki/Shadow_Chaser",
+  "revision": 86206,
+  "history": "https://irowiki.org/wiki/Shadow_Chaser?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Shadow Chaser"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Stalker"
+    ],
+    [
+      "tr",
+      "Job Type: | 3-2"
+    ],
+    [
+      "tr",
+      "Job Level: | 70"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Rogue Guild"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 21"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 118"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 0"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +8 +7 +8 +6 +5 +6"
+    ],
+    [
+      "p",
+      "Shadow Chasers are the third job class of Stalkers. Their name is often abbreviated and then referred to as just \"SC\". They use body paint and other means to detect cloaked enemies, become totally invisible, and even debuff opponents. Shadow Chasers can also hide in their enemies shadow to pass off damage being dealt to them. Add to that their ability to copy skills from other 3rd job classes and the Shadow Chaser becomes a versatile and dangerous class to play and face."
+    ],
+    [
+      "h2",
+      "Job Change Guide"
+    ],
+    [
+      "p",
+      "See Shadow Chaser Job Change Guide for detailed information."
+    ],
+    [
+      "p",
+      "Changing into a Shadow Chaser from a Stalker requires the player to complete a treasure hunt across the three nations of the rune Midgard Continent and through several dungeons. After finding the unique treasure, the player will be transformed into a Shadow Chaser."
+    ],
+    [
+      "p",
+      "This adventure begins in the Rogue Guild at Pharos Lighthouse!"
+    ],
+    [
+      "h3",
+      "Job Change Quest Skip"
+    ],
+    [
+      "p",
+      "Note that this is one of the more difficult Job Change Quests in the game but you can now skip this quest (for a fee) by following the instructions here: Job Change Quest Skip"
+    ],
+    [
+      "h2",
+      "Alternate Job Sprite"
+    ],
+    [
+      "p",
+      "At Base Level 170, you can change your Job Sprite to the alternative jRO version by following the instructions found here."
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Melee / Physical"
+    ],
+    [
+      "tr",
+      "Fatal Menace | Strike a target and all foes in a 3x3 ~ 5x5 area around the target. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Copy / Autocast"
+    ],
+    [
+      "tr",
+      "Reproduce | Learn / Copy the last skill that was inflicted by an enemy while active. | 10 | Active"
+    ],
+    [
+      "tr",
+      "Shadow Spell | Magic skills learned through Intimidate and Reproduce can be auto-casted while melee attacking. | 10 | Active"
+    ],
+    [
+      "tr",
+      "Bow / Long Ranged"
+    ],
+    [
+      "tr",
+      "Triangle Shot | Attacks an enemy by firing 3 Arrows at once. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Debuffs"
+    ],
+    [
+      "tr",
+      "Shadow Formation | Redirects any damage the caster receives to the player targeted by Shadow Form. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Deadly Infection | Spreads any status ailments the character is suffering from to any target that the character attacks. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Paint-related Skills"
+    ],
+    [
+      "tr",
+      "Body Painting | Splash paint all around the caster, revealing any hidden targets instantly in a 5x5 area. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Manhole | Any targets that walk within 3x3 cells of the manhole will be sucked into it. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Dimensional Door | Paint a magical door on the ground which teleports anyone who enters it. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Chaos Panic | Paint a whirling yellow symbol on the ground. Any player or monster that enters the 5x5 area around it becomes inflicted with the Chaos ailment. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Bloody Lust | Paint a red symbol on the ground, any characters inside the 3x3 symbol receives the Frenzy status. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Feint Bomb | Draw a fake copycat of yourself on the ground, Back Slide 3, 6, 9 or cells, then enter Hiding . After a while, the fake copycat explodes, damaging all surrounding enemies in a 5x5 area. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Emergency Escape | Ankle Snare and backslide. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Maelstrom | Paint a swirling circle (5x5 area) on the ground that absorbs and negates certain ground-targeted skills. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Divest Accessory | Forcibly strip both accessories off a target. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Invisibility | Completely conceal yourself whilst allowing you to attack while hidden. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Masquerade"
+    ],
+    [
+      "tr",
+      "Masquerade-Enervation | Reduce target's ATK and causes target to lose all spirit spheres. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Masquerade-Gloomy | Reduces target's Accuracy and Attack Speed and remove's their mount or summoned pet. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Masquerade-Ignorance | Remove a target's ability to use active Skills and take a set amount of SP from the target, recovering half of SP taken for yourself. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Masquerade-Laziness | Reduces target's FLEE and slows their cast time. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Masquerade-Unlucky | Reduces target's CRIT and Perfect Dodge and inflicts a random status effect. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Masquerade-Weakness | Reduces target's Max HP and strips their shield and weapon at the same time. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Others"
+    ],
+    [
+      "tr",
+      "Full Throttle | Fully restores HP when cast and increases movement speed increases for the skill's duration. All stats +20%. | 5 | Active"
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8"
+    ],
+    [
+      "tr",
+      "STR | 2 | 5 | 31 | 32 | 44 | 45 | 53 | 59"
+    ],
+    [
+      "tr",
+      "AGI | 8 | 17 | 49 |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "VIT | 19 | 20 | 25 | 29 | 33 | 42 | 43 | 52"
+    ],
+    [
+      "tr",
+      "INT | 10 | 13 | 21 | 37 | 38 | 51 |  | "
+    ],
+    [
+      "tr",
+      "DEX | 9 | 22 | 48 | 57 |  |  |  | "
+    ],
+    [
+      "tr",
+      "LUK | 1 | 7 | 14 | 26 | 34 | 56 |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From 2nd Class Bare Handed 156 0 Shield -5 0 Dagger -3 +2 Sword (One Handed) -7 +3 Axe (One Handed) -159 0 Bow -7 +3 | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✔"
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "pre",
+      "NOTE: While all listed gears in this section are viable for usage, it is encouraged to test the item combinations you desire for your character first by going to the iRO Wiki Calculator, consult any knowledgable players in your group or in iRO Wiki Discord, or watch video guides before purchasing any item included in this list."
+    ],
+    [
+      "h3",
+      "Fatal Menace Build (2025)"
+    ],
+    [
+      "h4",
+      "Introduction"
+    ],
+    [
+      "p",
+      "Fatal Menace is the only melee option as a Shadow Chaser. It works well with other leech options and scales off of your AGI."
+    ],
+    [
+      "h4",
+      "Skills"
+    ],
+    [
+      "h4",
+      "Talent / Stats"
+    ],
+    [
+      "tr",
+      "Talent / Stat | Amount | Notes"
+    ],
+    [
+      "tr",
+      "Stats"
+    ],
+    [
+      "tr",
+      "STR | 120 | Main damage stat."
+    ],
+    [
+      "tr",
+      "AGI | 120 | AGI for high ASPD and reducing animation delay. Also Fatal Menace scales off of it."
+    ],
+    [
+      "tr",
+      "VIT | 70 - 80 | For some survivability and stun resistance."
+    ],
+    [
+      "tr",
+      "INT | 70+ | Remaining points for SP pool."
+    ],
+    [
+      "tr",
+      "DEX | 90 ~ 110 | For some HIT and ASPD."
+    ],
+    [
+      "tr",
+      "LUK | 70 - 80 | LUK is not needed for this skill, helps with additional atk and perfect dodge."
+    ],
+    [
+      "tr",
+      "Talents"
+    ],
+    [
+      "tr",
+      "POW | 100 | Main source of damage post 200."
+    ],
+    [
+      "tr",
+      "STA | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "WIS | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "SPL | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "CON | 97 | Boosts damage."
+    ],
+    [
+      "tr",
+      "CRT | 0 | Not needed."
+    ],
+    [
+      "h4",
+      "Equipment"
+    ],
+    [
+      "tr",
+      "Equip | Best in Slot? | Card Options | Comments"
+    ],
+    [
+      "tr",
+      "Headgear (Upper)"
+    ],
+    [
+      "tr",
+      "400667.png +12 or more Peco Warrior Hat [1] | ❌ | Any | TBA"
+    ],
+    [
+      "tr",
+      "19409.png +10 Black Feather [1] | ❌ | Any | Good source for some SP leech and 100% physical defense penetration early on."
+    ],
+    [
+      "tr",
+      "400566.png +12 or more Awaking Bloom [1] | ❌ | Any | 'TBA'"
+    ],
+    [
+      "tr",
+      "19479.png +11 or more Circlet of Time(ShadowChaser) [1] | ❌ | Any Enchanted with 29708.png Tenacity Lv. 3 | Does not have Physical Defense Penetration , will need from other sources. Good source for melee damage increase. Also increases Fatal Menace damage by 30% for every 3 refines."
+    ],
+    [
+      "tr",
+      "400191.png +11 Helm of Faith (Shadow Chaser) [1] | ❌ | Any | Does not have Physical Defense Penetration , will need from other sources. Good source for melee damage increase, POW and P.ATK . Also increases Fatal Menace damage by 15% for every 3 refines. Also reduces fixed casting time by 0.5 seconds."
+    ],
+    [
+      "tr",
+      "400602.png +10 or more White Fox Bamboo Hat [1] | ❌ | Any | Does not have Physical Defense Penetration , will need from other sources. Good source for physical damage increase and some additional POW . Needs base level to be 200 or above."
+    ],
+    [
+      "tr",
+      "400710.png +13 or more Snake Queen Crown [1] | ❌ | Card Evil Nymph Card 4258.png Card Evil Snake Lord Card 4330.png | Does not have Physical Defense Penetration , will need from other sources. Good source for physical damage increase and some additional POW / CON . Also provides 0.5s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "400738.png +12 (A) or more Disciple of Bijou [1] | ✅ | Any | Does not have Physical Defense Penetration , will need from other sources. Good source for physical damage increase and some additional ATK . Also provides 0.3s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "Headgear (Middle)"
+    ],
+    [
+      "tr",
+      "410071.png Demon's Familiar [1] | ❌ | Any | Cheaper option, provides All Stat + 10."
+    ],
+    [
+      "tr",
+      "410215.png Ear of Spirit | ❌ | None | Good source of ATK and physical damage based on sum of STR and VIT ."
+    ],
+    [
+      "tr",
+      "410254.png Ancient Morocc Noble Jewelry [1] | ❌ | Card Marduk Card 4112.png Card Pharaoh Card 4148.png | Good source of ATK. Also increases damage and helps with ACD reduction if paired with Marduk or Pharaoh card."
+    ],
+    [
+      "tr",
+      "410333.png Crow Tengu Mask [1] | ✅ | Any | Good source of ATK % and physical damage based on base STR . Also gives pretty good HP / SP percentage leech."
+    ],
+    [
+      "tr",
+      "Headgear (Lower)"
+    ],
+    [
+      "tr",
+      "420110.png Old Camouflage Scarf | ❌ | None | For every 10 base levels , increases physical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "420006.png Vassalage Necklace | ❌ | None | For every 50 sum of STR and LUK , provides 5 Perfect Hit and increase in physical damage to all size monsters by 4%."
+    ],
+    [
+      "tr",
+      "420422.png Bat Von Blood | ❌ | None | Some ATK and EXP + 15%. Gives minor fixed HP / SP leech and Greed Lv. 1 ."
+    ],
+    [
+      "tr",
+      "420388.png Grey Wolf Cub in Mouth | ❌ | None | Some talent stats and MHP. For every 10 base levels , increases physical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "420438.png Constellation Orb | ✅ | None | All Stats and Talents +7, helps with damage and VCT stats. For every 10 base levels , increases physical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "Armor"
+    ],
+    [
+      "tr",
+      "15145.png +10 Evil Dragon Armor [1] | ❌ | Card Pecopeco Card 4031.png Card Byorgue Card 4426.png Card Mistress of Shelter Card 4393.png | Useful for HP / SP % leech early on."
+    ],
+    [
+      "tr",
+      "15283.png +9 or more Mighty Black Threaded Armor [1] | ❌ | Some ATK and cheap source of 70% Physical Defense Penetration."
+    ],
+    [
+      "tr",
+      "450361.png +12 Great Gunner Armor [1] | ❌ | Good source for AGI and DEX . At +12 refine, gives % chance for HP and SP leech."
+    ],
+    [
+      "tr",
+      "450356.png +13 Abyss Lake Roaring Armor [1] | ❌ | Card Pecopeco Card 4031.png Card Byorgue Card 4426.png Card Mistress of Shelter Card 4393.png Card RSX-0806 Card 4342.png Card Detardeurus Card 4386.png | Good source of damage and All Stats increase for VCT."
+    ],
+    [
+      "tr",
+      "450214.png +7 Dark Triad [1] | ❌ | Card Pecopeco Card 4031.png Card Byorgue Card 4426.png Card Mistress of Shelter Card 4393.png | AGI +10 and ATK +50, for every level of Maelstrom learnt. Also provides +50 Perfect Hit , allowing you to forgo DEX to some extent. Gives 7% physical damage increase against all monsters for every level of Triangle Shot learnt."
+    ],
+    [
+      "tr",
+      "450338.png +13 Screaming Ghost Party [1] | ❌ | Card Pecopeco Card 4031.png Card Byorgue Card 4426.png Card Mistress of Shelter Card 4393.png Card RSX-0806 Card 4342.png | Good source of damage and All Stats increase for VCT."
+    ],
+    [
+      "tr",
+      "450358.png +14 (A) or more Abyss Lake Roaring Armor-LT [1] | ✅ | Card Byorgue Card 4426.png Card Mistress of Shelter Card 4393.png Card RSX-0806 Card 4342.png Card Detardeurus Card 4386.png | All Stats +12, good source of Max HP / SP, ATK , POW and CON . Increases physical damage by a LOT , reduces ACD and also provides 0.3s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "510006.png +9 or more Fatalist [2] | ❌ | Card Cowraiders Class 3 Card 27172.png Card Rekenber Guard Card 300263.png Card White Knight Card 4608.png Card Polluted Wander Man Card 27361.png | Good source of melee damage and 20% Fatal Menace danage increase."
+    ],
+    [
+      "tr",
+      "510020.png +9 or more Awakened Fatalist [2] | ❌ | Good source of melee damage and 25% Fatal Menace danage increase."
+    ],
+    [
+      "tr",
+      "510041.png +9 or more Fatalist-LT [2] | ❌ | Good source of melee damage and 45% Fatal Menace danage increase."
+    ],
+    [
+      "tr",
+      "510033.png +12 (C) or more Vivatus Fides Dagger [2] | ✅ | Good source of melee damage and 70% Fatal Menace damage increase."
+    ],
+    [
+      "tr",
+      "Shield"
+    ],
+    [
+      "tr",
+      "28941.png +10 or more Excelion Shield [1] | ❌ | Card Khalitzburg Knight Card 4609.png Card Bijou Card 4636.png | Max HP / SP and some ATK."
+    ],
+    [
+      "tr",
+      "460077.png +11 or more God-Devouring Demonic Shield [1] | ❌ | Card Mysteltainn Card 4207.png Card Khalitzburg Knight Card 4609.png Card Bijou Card 4636.png | Good source of ATK , tons of ASPD and some physical damage increase."
+    ],
+    [
+      "tr",
+      "460078.png +11 (A) or more God-Devouring Demonic Shield-LT [1] | ❌ | Good source of ATK , tons of ASPD and some physical damage increase. Also provides 70% physical defense penetration."
+    ],
+    [
+      "tr",
+      "460084.png +12 (B) or more Alice Body Pillow [1] | ✅ | Card Khalitzburg Knight Card 4609.png Card Alice Card 4253.png Card Bijou Card 4636.png | Good source of ATK and P.ATK . There's a 6% chance to activate STR + 70 for 20 seconds when dealing physical damage."
+    ],
+    [
+      "tr",
+      "Garment"
+    ],
+    [
+      "tr",
+      "480081.png +9 Glotoneria [1] | ❌ | Card Happiness Giver Card 300271.png | Good source of Max HP, AGI and DEX ."
+    ],
+    [
+      "tr",
+      "480114.png +12 or more Striking Mikoshi [1] | ❌ | Good source of physical damage, P.HIT and allows casting of Improve Concentration Lv. 10 ."
+    ],
+    [
+      "tr",
+      "480341.png +13 or more Kiel Hyre's Darkness [1] | ❌ | Good source of physical damage and POW / CON ."
+    ],
+    [
+      "tr",
+      "480479.png +14 (B) or more Royal Prontera Cape [1] | ✅ | Good source of ATK and other talent stats. Increases physical damage by a LOT. Provides All Stats + 15 and ACD reduction."
+    ],
+    [
+      "tr",
+      "Shoes"
+    ],
+    [
+      "tr",
+      "22244.png +11 or more Stylish Silent Shoes [1] | ❌ | Card Aries Card 300097.png | Good source of physical damage increase."
+    ],
+    [
+      "tr",
+      "470057.png +10 or more Chaser Shoes [1] | ❌ | Enables Teleport Lv. 1 . Good source for Max HP / SP. Increases Fatal Menace damage by 10% for every level of Sword Mastery learnt. Ignores physical defense by 20% for every level of Emergency Escape learnt. When Feint Bomb Lv. 10 is learnt, gives Drake Effect - Nullifies size penalty."
+    ],
+    [
+      "tr",
+      "470289.png +12 (B) or more Ancient Mechanic Greaves [1] | ✅ | Good source of ATK , POW and other talent stats. Increases physical damage by a LOT and reduces fixed casting time by 0.7 second."
+    ],
+    [
+      "tr",
+      "Accessories"
+    ],
+    [
+      "tr",
+      "490207.png Memento Mori [1] | ❌ | Card Hermit Plant Card 4232.png Card Sewage Venenum Card 300108.png | Good source of physical damage and after-cast delay. Also provides All Stats + 10."
+    ],
+    [
+      "tr",
+      "490337.png Amulet of Asteria [1] | ❌ | Good source of physical damage and ATK ."
+    ],
+    [
+      "tr",
+      "490096.png Ring of Hunter [1] | ✅ | Good source of physical damage and after-cast delay. Also increases damage of Fatal Menace by 1% for every 3 base levels ."
+    ],
+    [
+      "tr",
+      "490545.png Overdrive Rampage [1] | ✅ | Good source of physical damage and ATK ."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "p",
+      "Armor"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24276.png Rogue Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24245.png Reload Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24530.png Menace Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24679.png Maximum Mammoth Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24663.png Full Penetration Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24872.png Full Power Shadow Armor | 200 | 10"
+    ],
+    [
+      "p",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24295.png Shadow Chaser Shadow Weapon | 1 | 1"
+    ],
+    [
+      "tr",
+      "24755.png Concentration Shadow Weapon | 1 | 10"
+    ],
+    [
+      "tr",
+      "24751.png Physical Power Shadow Weapon | 1 | 10"
+    ],
+    [
+      "p",
+      "Shield"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24308.png Shadow Chaser Shadow Shield | 1 | 1"
+    ],
+    [
+      "tr",
+      "24244.png Reload Shadow Shield | 1 | 10"
+    ],
+    [
+      "tr",
+      "24531.png Menace Shadow Shield | 1 | 10"
+    ],
+    [
+      "tr",
+      "24756.png Concentration Shadow Shield | 1 | 10"
+    ],
+    [
+      "tr",
+      "24752.png Physical Power Shadow Shield | 1 | 10"
+    ],
+    [
+      "p",
+      "Shoes"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24263.png Rogue Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24243.png Reload Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24532.png Menace Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24680.png Maximum Mammoth Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24664.png Full Penetration Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24873.png Full Power Shadow Shoes | 200 | 10"
+    ],
+    [
+      "p",
+      "Pendant"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24253.png Thief Shadow Pendant | 1 | 1"
+    ],
+    [
+      "tr",
+      "24682.png Maximum Mammoth Shadow Pendant | 1 | 10"
+    ],
+    [
+      "tr",
+      "24876.png Focusing Shadow Pendant | 200 | 10"
+    ],
+    [
+      "tr",
+      "24662.png Full Penetration Shadow Pendant | 1 | 10"
+    ],
+    [
+      "p",
+      "Earring"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "28391.png Thief Earring Shadow | 1 | 5+"
+    ],
+    [
+      "tr",
+      "24681.png Maximum Mammoth Shadow Earring | 1 | 10"
+    ],
+    [
+      "tr",
+      "24877.png Focusing Shadow Earring | 200 | 10"
+    ],
+    [
+      "tr",
+      "24661.png Full Penetration Shadow Earring | 1 | 10"
+    ],
+    [
+      "h4",
+      "Costumes"
+    ],
+    [
+      "li",
+      "29618.png Shadow Chaser Stone II(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 29621.png Stalker Stone II(Upper), increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 29620.png Stalker Stone II(Middle), reduces SP consumption by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 311363.png Shadow Chaser Stone (Middle), increases damage by 15%."
+    ],
+    [
+      "li",
+      "310661.png Melee Stone(Dual)"
+    ],
+    [
+      "li",
+      "Increases melee physical damage by 4%."
+    ],
+    [
+      "li",
+      "When equipped with 310327.png Melee Stone (Upper), increases melee physical damage by 2%."
+    ],
+    [
+      "li",
+      "When equipped with 310328.png Melee Stone (Middle), increases melee physical damage by 2%."
+    ],
+    [
+      "li",
+      "When equipped with 310329.png Melee Stone (Lower), increases melee physical damage by 2%."
+    ],
+    [
+      "li",
+      "310327.png Melee Stone (Upper)"
+    ],
+    [
+      "li",
+      "Increases melee physical damage by 4%."
+    ],
+    [
+      "li",
+      "310328.png Melee Stone (Middle)"
+    ],
+    [
+      "li",
+      "Increases melee physical damage by 4%."
+    ],
+    [
+      "li",
+      "310329.png Melee Stone (Lower)"
+    ],
+    [
+      "li",
+      "Increases melee physical damage by 4%."
+    ],
+    [
+      "h3",
+      "Manual Cast - Comet Build (2025)"
+    ],
+    [
+      "h4",
+      "Introduction"
+    ],
+    [
+      "p",
+      "Shadow Chasers are the jack of all trades, and can also act like a manual cast magic class instead of an autocaster. Comet is one of the best magical skills in game and its cooldown can be completely reduced through equips by any class, making it one of the best option."
+    ],
+    [
+      "p",
+      "The only negatives (if you may call it that) would be that we are locked in the Headgear (Middle) and Shield options. Everything else can be equipped freely to aid in reducing cast time / improving damage."
+    ],
+    [
+      "p",
+      "Our goals in this build are -"
+    ],
+    [
+      "pre",
+      "Reduce Comet's Cooldown of 20 seconds. Reduce Comet's fixed casting time of 2 seconds. Achieve Total INT + (2 × Total DEX) >= 530"
+    ],
+    [
+      "h4",
+      "Skills"
+    ],
+    [
+      "li",
+      "Nothing much to look at, everything else is up to your preference but primarily you want -"
+    ],
+    [
+      "li",
+      "IntimidateLv. 10"
+    ],
+    [
+      "li",
+      "PreserveLv. 1"
+    ],
+    [
+      "li",
+      "ReproduceLv. 10"
+    ],
+    [
+      "li",
+      "Shadow SpellLv. 10"
+    ],
+    [
+      "li",
+      "Went with Haggle for some discount, maxed out Stalk and Stealth. Also picked up Fatal Menace for some emergency damage (if required)."
+    ],
+    [
+      "h4",
+      "Talent / Stats"
+    ],
+    [
+      "tr",
+      "Stat | Amount | Notes"
+    ],
+    [
+      "tr",
+      "Stats"
+    ],
+    [
+      "tr",
+      "STR | 1 | Not needed as such, only for weight capacity."
+    ],
+    [
+      "tr",
+      "AGI | 90 - 100 | AGI needed for Flee and high ASPD, preferably 193."
+    ],
+    [
+      "tr",
+      "VIT | 60 - 72 | For health and survivability."
+    ],
+    [
+      "tr",
+      "INT | 130 | Nothing to look at here, main damage stat. So to the max!!."
+    ],
+    [
+      "tr",
+      "DEX | 125 - 130 | DEX for reducing variable casting time ."
+    ],
+    [
+      "tr",
+      "LUK | 60 - 72 | LUK for extra MATK. 100 Total LUK for Curse Resistance."
+    ],
+    [
+      "tr",
+      "Talents"
+    ],
+    [
+      "tr",
+      "POW | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "STA | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "WIS | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "SPL | 100 | Main talent stat for damage."
+    ],
+    [
+      "tr",
+      "CON | 97 | Secondary talent stat after SPL ."
+    ],
+    [
+      "tr",
+      "CRT | 0 | Not needed."
+    ],
+    [
+      "h4",
+      "Equipments"
+    ],
+    [
+      "tr",
+      "Equip | Best in Slot? | Card Options | Comments"
+    ],
+    [
+      "tr",
+      "Headgear (Upper)"
+    ],
+    [
+      "tr",
+      "19272.png +10 or more Garden of Eden [1] | ❌ | Card Plaga Card 27310.png | Source for 100% Magic Defense Penetration, damage and some VCT stats"
+    ],
+    [
+      "tr",
+      "400566.png +10 or more Awaking Bloom [1] | ❌ | Card Plaga Card 27310.png | Does not have Magic Defense Penetration , will need from other sources. Good source of damage increase, damage reduction from mobs and VCT stats."
+    ],
+    [
+      "tr",
+      "400146.png +11 or more Thanatos Magic Helmet [1] | ❌ | Card Plaga Card 27310.png | Does not have Magic Defense Penetration , will need from other sources."
+    ],
+    [
+      "tr",
+      "400145.png +11 or more Thanatos Magic Helmet-LT [1] | ❌ | Card Plaga Card 27310.png | Does not have Magic Defense Penetration , will need from other sources."
+    ],
+    [
+      "tr",
+      "400697.png +14 Full Faith Crown [1] | ✅ | Card Plaga Card 27310.png | Does not have Magic Defense Penetration , will need from other sources. SPL / S.MATK / MATK Bonuses, 0.5s fixed casting time reduction and quite some damage increase."
+    ],
+    [
+      "tr",
+      "Headgear (Middle)"
+    ],
+    [
+      "tr",
+      "5966.png Kardui Ear | ✅ | None | Good source of MATK. Also provides Comet cooldown reduction, if paired with Laphine Shield ."
+    ],
+    [
+      "tr",
+      "Headgear (Lower)"
+    ],
+    [
+      "tr",
+      "28502.png Mob Scarf | ❌ | None | Set effect with Sunglasses ."
+    ],
+    [
+      "tr",
+      "420110.png Old Camouflage Scarf | ❌ | None | For every 10 base levels , increases magical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "420422.png Bat Von Blood | ❌ | None | Some MATK and EXP + 15%. Gives minor fixed HP / SP leech and Greed Lv. 1 ."
+    ],
+    [
+      "tr",
+      "420388.png Grey Wolf Cub in Mouth | ❌ | None | Some talent stats and MHP. For every 10 base levels , increases magical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "420438.png Constellation Orb | ✅ | None | All Stats and Talents +7, helps with damage and VCT stats. For every 10 base levels , increases magical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "Armor"
+    ],
+    [
+      "tr",
+      "15374.png +9 or more Lunar Eclipse Armor [1] | ❌ | Card Sweet Nightmare Card 27101.png | Some MHP and MSP, also 70% fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "15419.png +9 or more Armor of White Thread [1] | ❌ | Card Sweet Nightmare Card 27101.png | Some MATK and cheap source of 70% Magical Defense Penetration."
+    ],
+    [
+      "tr",
+      "450128.png +10 or more Automatic Armor Type B [1] | ❌ | Card Sweet Nightmare Card 27101.png Enchanted with - 310143.png 2x Automatic Orb (Shadow Spell) 310100.png Automatic Modification Orb (MATK) | Good source of MATK and magic damage."
+    ],
+    [
+      "tr",
+      "450355.png +11 or more Violent Dragon Shadow Armor [1] | ❌ | Card Sweet Nightmare Card 27101.png | Good source of MATK, All Stat +10 for VCT stats and magic damage."
+    ],
+    [
+      "tr",
+      "450338.png +13 Screaming Ghost Party [1] | ❌ | Card Sweet Nightmare Card 27101.png | Good source of damage and All Stats increase for VCT."
+    ],
+    [
+      "tr",
+      "450357.png +14 (A) Violent Dragon Shadow Armor-LT [1] | ✅ | Card Sweet Nightmare Card 27101.png Card Nidhoggur Shadow Card 4456.png | All Stats +12, good source of Max HP / SP, MATK , SPL and CON . Increases magical damage by a LOT , reduces ACD and also provides 0.3s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "28744.png +9 or more Magic Sword [2] | ❌ | Card Red Pitaya Card 300106.png Card Mutating White Knight Card 27384.png | Good source of MATK and all elemental damage increase early on. Can use Red Pitaya if using for combo with Research Assistant Bot in shoes and Roaming Spellbook in accessories"
+    ],
+    [
+      "tr",
+      "510019.png +9 or more Awakened Madogum [2] | ❌ | Good source of MATK and all elemental damage increase. Can also be enchanted. Can use Red Pitaya if using for combo with Research Assistant Bot in shoes and Roaming Spellbook in accessories"
+    ],
+    [
+      "tr",
+      "28772.png +11 Jewel Detector Mk47 [2] | ❌ | Card Red Pitaya Card 300106.png Card Mutating White Knight Card 27384.png Card Dracula Card 4134.png | Good source of MATK and neutral elemental damage increase. ACD -20% helps a ton in being able to spam Comet, primarily the reason why I use it over other weapons. Can use Red Pitaya if using for combo with Research Assistant Bot in shoes and Roaming Spellbook in accessories"
+    ],
+    [
+      "tr",
+      "510040.png +9 or more Madogum-LT [2] | ❌ | Good source of MATK and all property damage increase. Gives some ASPD which helps with the animation delay. Can use Red Pitaya if using for combo with Research Assistant Bot in shoes and Roaming Spellbook in accessories"
+    ],
+    [
+      "tr",
+      "510030.png +11 or more Thanatos Dagger-AD [2] | ✅ | Good source of MATK and neutral property damage increase. Also provides minor chance for Magical HP / SP leech. Can use Red Pitaya if using for combo with Research Assistant Bot in shoes and Roaming Spellbook in accessories"
+    ],
+    [
+      "tr",
+      "Shield"
+    ],
+    [
+      "tr",
+      "2198.png +7 or more Laphine Shield [1] | ✅ | Card Mutating Khalitzburg Card 27385.png | No other option here. Provides some MATK and 20 seconds Comet cooldown reduction when paired with Kardui Ear ."
+    ],
+    [
+      "tr",
+      "Garment"
+    ],
+    [
+      "tr",
+      "20991.png +11 or more Fairy of Eden [1] | ❌ | Card Purple Pitaya Card 300123.png Card Tai-Zi and Niflheim Card 300552.png | Good source of ASPD / MATK, VCT stats and DEF / MDEF. Also provides All Stats + 10 . If equipped with Wizard of Veritas in weapon, INT + 40."
+    ],
+    [
+      "tr",
+      "480175.png +9 Reforming Magic Cloak [1] | ❌ | Good source of ASPD , MATK and magical damage increase."
+    ],
+    [
+      "tr",
+      "480188.png +11 or more Valkyrie Curse Blight [1] | ❌ | Good source of Max HP / SP, ACD and magical damage increase. Also provides All Stats + 10 and reduces damage taken from Ghost property attack."
+    ],
+    [
+      "tr",
+      "480317.png +9 Magic Compressor [1] | ❌ | Good source of ASPD , INT , ACD and magical damage increase."
+    ],
+    [
+      "tr",
+      "480291.png +13 or more Hero's Grace [1] | ❌ | Good source of MATK and other talent stats. Also increases damage against all size monsters and provides ACD reduction. Lacks All Stats +10 like in other garments, so will have to be compensated for variable casting time calculations with base stats."
+    ],
+    [
+      "tr",
+      "480536.png +14 (A) Will of Karasu [1] | ❌ | Good source of MATK and some damage reduction from Normal and Boss monsters. Provides All Stats + 43 , SPL +26 and 14% ACD reduction. Increases all property magical damage by 60%. Also provides 0.5 second fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "480520.png +12 (B) or more Royal Geffen Cape [1] | ✅ | Good source of MATK and other talent stats. Increases magical damage by a LOT. Provides All Stats + 15 and ACD reduction."
+    ],
+    [
+      "tr",
+      "Shoes"
+    ],
+    [
+      "tr",
+      "470112.png +10 or more Moaning of Evil Spirits [1] | ❌ | Card Research Assistant Bot Card 300081.png | Provides 100% Magic Defense Penetration and good amount of MATK / ASPD ."
+    ],
+    [
+      "tr",
+      "22238.png +11 or more Great Hero's Boots [1] | ❌ | Card Research Assistant Bot Card 300081.png | Does not have Magic Defense Penetration , will need from other sources. Provides 0.7s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "470094.png +11 or more Hero Boots-LT [1] | ❌ | Card Research Assistant Bot Card 300081.png Card Nightmare Verit 4658.png | Does not have Magic Defense Penetration , will need from other sources. Provides 0.8s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "470266.png +13 (A) or more Mythical Moonlight Paw [1] | ✅ | Card Research Assistant Bot Card 300081.png Card Cat O' Nine Tails Card 4290.png Card Nightmare Verit Card 4658.png Card Moonlight Flower Card 4131.png | Good source of MATK , INT and other talent stats. Increases magical damage by a LOT and reduces fixed casting time by 1 second."
+    ],
+    [
+      "tr",
+      "Accessories"
+    ],
+    [
+      "tr",
+      "490207.png Memento Mori [1] | ✅ | Card Roaming Spellbook Card 300105.png Card Dy Card 27262.png | provides some more ACD reduction and All Stats + 10 helping with your VCT reduction."
+    ],
+    [
+      "tr",
+      "490545.png Overdrive Rampage [1] | ✅ | Card Roaming Spellbook Card 300105.png Card Dy Card 27262.png | Good source of magical damage and MATK ."
+    ],
+    [
+      "h4",
+      "Shadow Equipments"
+    ],
+    [
+      "p",
+      "Armor"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24679.png Maximum Mammoth Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24747.png Spell Caster Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24667.png Full Tempest Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24883.png Full Spell Shadow Armor | 200 | 10"
+    ],
+    [
+      "p",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24755.png Concentration Shadow Weapon | 1 | 10"
+    ],
+    [
+      "tr",
+      "24753.png Magical Spell Shadow Weapon | 1 | 10"
+    ],
+    [
+      "p",
+      "Shield"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24756.png Concentration Shadow Shield | 1 | 10"
+    ],
+    [
+      "tr",
+      "24754.png Magical Spell Shadow Shield | 1 | 10"
+    ],
+    [
+      "p",
+      "Shoes"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24680.png Maximum Mammoth Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24748.png Spell Caster Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24666.png Full Tempest Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24884.png Full Spell Shadow Shoes | 200 | 10"
+    ],
+    [
+      "p",
+      "Pendant"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24885.png Centering Shadow Pendant | 200 | 10"
+    ],
+    [
+      "tr",
+      "24682.png Maximum Mammoth Shadow Pendant | 1 | 10"
+    ],
+    [
+      "tr",
+      "24668.png Full Tempest Shadow Pendant | 1 | 10"
+    ],
+    [
+      "p",
+      "Earring"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24886.png Centering Shadow Earring | 200 | 10"
+    ],
+    [
+      "tr",
+      "24681.png Maximum Mammoth Shadow Earring | 1 | 10"
+    ],
+    [
+      "tr",
+      "24665.png Full Tempest Shadow Earring | 1 | 10"
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "310180.png Warlock Stone II(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 310181.png High Wizard Stone II(Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 310886.png Warlock Stone (Lower), increases damage by 15%."
+    ],
+    [
+      "li",
+      "29154.png Reduce Minor Casting"
+    ],
+    [
+      "li",
+      "Reduces fixed casting time by 0.3 seconds."
+    ],
+    [
+      "li",
+      "When equipped with 310658.png Reduce Minor Casting(Dual), reduces fixed casting time by 0.3 seconds."
+    ],
+    [
+      "li",
+      "310658.png Reduce Minor Casting(Dual)"
+    ],
+    [
+      "li",
+      "Reduces fixed casting time by 0.1 second."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Masquerade/Insignia"
+    ],
+    [
+      "p",
+      "Stat Build:"
+    ],
+    [
+      "tr",
+      "Stat | Amount | Notes"
+    ],
+    [
+      "tr",
+      "STR | 1+ | "
+    ],
+    [
+      "tr",
+      "AGI | 60+ | "
+    ],
+    [
+      "tr",
+      "VIT | 100+ | Extremely important for every WoE build."
+    ],
+    [
+      "tr",
+      "INT | 100-110 | "
+    ],
+    [
+      "tr",
+      "DEX | 100-120 | "
+    ],
+    [
+      "tr",
+      "LUK | 1+ | "
+    ],
+    [
+      "tr",
+      "Important Skills:"
+    ],
+    [
+      "tr",
+      "Masquerade-Enervation | Masquerade-Groomy | Masquerade-Ignorance"
+    ],
+    [
+      "tr",
+      "Masquerade-Weakness | Masquerade-Laziness | Masquerade-Unlucky"
+    ],
+    [
+      "p",
+      "Masquerade-Enervation and Masquerade-Laziness can be left at level 1."
+    ],
+    [
+      "p",
+      "This is a WoE/PvP oriented build designed for disabling enemies while remaining incredibly tanky and hard to kill. The best skill to Intimidate for this build is Flying Kick, for its sheer mobility. It also applies status effects so it is useful to equip status arrows while Flying Kicking around a group of people to spread debuffs. There are several different options to Reproduce - some players opt for Windmill, some prefer Crazy Vines and some choose Jack Frost. Typically, however, all of these skills serve the purpose of giving the Shadow Chaser more tools to further disable and debuff the enemy."
+    ],
+    [
+      "p",
+      "Leveling with this build would best be accomplished by copying the skill Arrow Storm to provide supplemental AoE DPS in parties. A tank/puller role may also be assumed through the use of skills such as Jack Frost/Frost Misty and Back Slide for mob control."
+    ],
+    [
+      "h3",
+      "Auto Shadow Spell"
+    ],
+    [
+      "p",
+      "Stat Build:"
+    ],
+    [
+      "tr",
+      "Stat | Amount | Notes"
+    ],
+    [
+      "tr",
+      "STR | 1+ | Since base weight limit is low, Gym Passes are highly recommended."
+    ],
+    [
+      "tr",
+      "AGI | 100-120 | ASPD and Flee, main source of autocast spamming."
+    ],
+    [
+      "tr",
+      "VIT | 30-90+ | For stun immunity and overall survivability."
+    ],
+    [
+      "tr",
+      "INT | 95+ | Main source of damage."
+    ],
+    [
+      "tr",
+      "DEX | 70+ | "
+    ],
+    [
+      "tr",
+      "LUK | 30~40 | "
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "tr",
+      "Important Skills:"
+    ],
+    [
+      "tr",
+      "Reproduce | Shadow Spell"
+    ],
+    [
+      "p",
+      "Auto Shadow Spell is a unique Shadow Chaser build which relies on high ASPD and high MATK to deal AoE damage primarily through autocasts triggered from the Shadow Spell skill. High AGI and high INT and are required to be an effective build, and STR is not needed as this build does not focus on single target damage."
+    ],
+    [
+      "p",
+      "High VIT, while not a necessity during the leveling process helps with survivability in large mobs. For end-game purposes however Stun immunity is very important for higher level content. It may also help when leveling on monsters that regularly stun, and some players may opt for it early."
+    ],
+    [
+      "p",
+      "Commonly copied spells are e.g. Lord of Vermilion, Storm Gust, Meteor Storm, Duple Light, Raging Trifecta Blow. Skills to be copied would vary depending on the situation and the preference of the player."
+    ],
+    [
+      "p",
+      "Typically, it is best to Intimidate a strong AoE spell to use in conjunction with Shadow Spell. Damage-wise, the best option is Meteor Storm, as the meteors stack and can continue to proc while one has already been cast. If mob control is a higher priority Storm Gust is an excellent option to keep mobs frozen. Lord of Vermillion is another alternative, providing decent damage (better on Water property monsters) as well as hitlocking mobs around the player."
+    ],
+    [
+      "p",
+      "There are several options to Reproduce, most popular of which being Duple Light. Duple Light synergises very well with the ASPD, MATK based playstyle of an Auto Shadow Spell Chaser, providing a considerable boost to single target damage."
+    ],
+    [
+      "h3",
+      "Double Strafe/Triangle Shot"
+    ],
+    [
+      "p",
+      "Stat Build:"
+    ],
+    [
+      "tr",
+      "Stat | Amount | Notes"
+    ],
+    [
+      "tr",
+      "STR | 1+ | Since base weight limit is low, Gym Passes are highly recommended."
+    ],
+    [
+      "tr",
+      "AGI | 80-120 | For Triangle Shot base damage, flee and ASPD."
+    ],
+    [
+      "tr",
+      "VIT | 60~90+ | "
+    ],
+    [
+      "tr",
+      "INT | 60~70+ | SP pool and SP regeneration rate are very important for this build."
+    ],
+    [
+      "tr",
+      "DEX | 110~120 | Base damage."
+    ],
+    [
+      "tr",
+      "LUK | 1-30+ | "
+    ],
+    [
+      "tr",
+      "Important Skills:"
+    ],
+    [
+      "tr",
+      "Vulture's Eye | Double Strafe"
+    ],
+    [
+      "tr",
+      "Triangle Shot | Feint Bomb"
+    ],
+    [
+      "p",
+      "The bow rogue has high DEX and high AGI for quick and devastating damage via bows, Moderate INT ensures a steady SP supply for skill spamming and high VIT for survivability."
+    ],
+    [
+      "p",
+      "Skills to copy with Reproduce include Arrow Storm which gives an single-hit high amount of upfront damage but does not do as much as Rangers due to class-exclusive White Wing Set, or Severe Rainstorm which depends on high DEX and AGI but consumes 220 SP and 20 arrows per cast. With higher-end HP or SP leeching gear, Severe Rainstorm will be a generally more self-sustainable skill by the time you can do Verus or NCT. With both skills, you can cast Feint Bomb before or during delays to give yourself some space or extra needed damage."
+    ],
+    [
+      "h3",
+      "ALL Around PVM"
+    ],
+    [
+      "p",
+      "Stats build:"
+    ],
+    [
+      "tr",
+      "Stat | Amount | Notes"
+    ],
+    [
+      "tr",
+      "STR | 90-120 | For physical attacks."
+    ],
+    [
+      "tr",
+      "AGI | 60,90-100 | A bit of ASPD, flee rate."
+    ],
+    [
+      "tr",
+      "VIT | 100-120 | "
+    ],
+    [
+      "tr",
+      "INT | 60,90-110 | SP pool and even magical casts."
+    ],
+    [
+      "tr",
+      "DEX | 90-100 | Not only for hit rate but also ranged skills."
+    ],
+    [
+      "tr",
+      "LUK | 1+ | optional"
+    ],
+    [
+      "p",
+      "Depends on which skills copied, gears, role, you should prioritize which stats goes first."
+    ],
+    [
+      "p",
+      "This build is for those who wanted to bring the life of a WOE-oriented class into PVM environment. SC is like Hermes, which is jack of all trades, but master of none. Don't expect to deal as much damage as the classes you copied the skills from, because they have access to their own specialized gear. You may or may not increase the damage via stats, foods, gears, but the main class will always be ahead of you."
+    ],
+    [
+      "p",
+      "The gift, yet a curse to SC is their versatility, even a build that is both magical and physical can work for this class when equipped properly. Expect to use both bows and swords."
+    ],
+    [
+      "p",
+      "Feint Bomb can save your life in several ocassions, but keep in mind that when in party, the mob will target your allies."
+    ],
+    [
+      "tr",
+      "Skills worth copying:"
+    ],
+    [
+      "tr",
+      "Bowling Bash | Storm Gust | Meteor Storm"
+    ],
+    [
+      "tr",
+      "Jack Frost | Ignition Break | "
+    ],
+    [
+      "p",
+      "The most popular skills to use are the BB+IB combo for going solo route. If BIO and partying isn't your thing, this is the path for you. Scaraba dungeon is your best bet for going solo. Armed with RTE and SP/HP leeching gear, you don't have to rely on potions anymore."
+    ],
+    [
+      "p",
+      "If you don't think going solo is fun, you could be a tank (sort of) when leveling in party at BIOs. By learning Storm Gust and Jack Frost, your job is to freeze all those pesky bio-people at the cost of those mobs regconizing you as acting aggro. Stack up some reduction gears, high vit and int, you're ready to sacrifice yourself to the demons lurking in bios."
+    ],
+    [
+      "h4",
+      "Feint Bomb tactics"
+    ],
+    [
+      "tr",
+      "Skills used:"
+    ],
+    [
+      "tr",
+      "Feint Bomb | Lava Flow"
+    ],
+    [
+      "p",
+      "For this tactic you will need:"
+    ],
+    [
+      "li",
+      "28717.png Valkyrie Knife [4] Refined to +10 or greater with four 4694.png True Gertie Wie Card or any Twin Edge with 3 of them (More base ATK)."
+    ],
+    [
+      "li",
+      "Any Temporal Boots of your choice with the Hawkeye enchantment (Chance to proc +200 DEX)."
+    ],
+    [
+      "li",
+      "28594.png Temporal Ring [1] +40 DEX if Temporal Boots have Hawkeye, +50 ATK and more."
+    ],
+    [
+      "p",
+      "Not recommended in early levels due to Feint Bomb scaling in base level and even more on job level. The four true Gertie Wie cards will increase the damage of your Feint Bomb by 240% total (Being Valkyrie Knife a level 4 weapon) giving you even greater Feint Bomb damage than a bow user due to both the low amount of slots in bows and the bonuses Valkyrie Knife gives (With a hand free for a shield). Using Lava Flow in large mobs to activate Hawkeye, the formula of Feint Bomb skyrockets and you can use it in the 5 seconds of Hawkeye to deal great damage in a 5*5 AoE."
+    ],
+    [
+      "p",
+      "An example if the user has 100 total DEX at level 175/60 after Hawkeye is activated:"
+    ],
+    [
+      "pre",
+      "Damage: ATK [(3 Skill Level + 1) x (300 DEX / 2) x (60 Job Level / 10) x 175 Base Level / 120)] %"
+    ],
+    [
+      "p",
+      "That makes 5,250% damage total, but with the 4 True Gertie Wie cards, it changes a lot."
+    ],
+    [
+      "pre",
+      "Damage: ATK [600 x 6 x (175 / 120)] x [240 /100] % = 12,600%"
+    ],
+    [
+      "p",
+      "With a damage percentage that looks like Rebel skills in a 5*5 AoE, plus a 9 cell backslide and a second of hiding, Feint Bomb becomes a dangerous weapon to deal with for the small cost of a single Surface paint item."
+    ],
+    [
+      "h2",
+      "Equipment"
+    ],
+    [
+      "h3",
+      "Caster/Auto Shadow Spell Shadow Chaser"
+    ],
+    [
+      "p",
+      "Headgear"
+    ],
+    [
+      "li",
+      "19163.png Catherina von Blood [1] - Healing falls off later but excellent for sustain early on"
+    ],
+    [
+      "li",
+      "19156.png Lunar Rainbow [1] - Combo with 2 cards in normal weapons or 4 in Valkyrie Dagger"
+    ],
+    [
+      "li",
+      "19426.png King of Spirit Circlet - Despite missing most skill bonuses, still gives MDef Bypass and Fixed Cast reduction"
+    ],
+    [
+      "li",
+      "18849.png Celine's Ribbon [1] - Can also downgrade to Lush Rose if on a budget"
+    ],
+    [
+      "li",
+      "19249.png Spell Circuit [1] - Solid MATK bonus and a little fixed cast reduction as well"
+    ],
+    [
+      "li",
+      "5904.png Very Normal Hat [1] - All around choice for hybrid builds"
+    ],
+    [
+      "li",
+      "18908.png Isabella Red Ear [1] - ASPD and MaxHP bonuses."
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "4366.png Kathryne Keyron Card"
+    ],
+    [
+      "li",
+      "4412.png Isilla Card"
+    ],
+    [
+      "li",
+      "4557.png Weakened Fenrir Card"
+    ],
+    [
+      "li",
+      "4599.png Red Lichtern Card - There is a whole cycle of cards like this one, find the element that fits your copied skill best"
+    ],
+    [
+      "p",
+      "/ Mid and low:"
+    ],
+    [
+      "li",
+      "19380.png Floating Ball - Works best with 125 dex"
+    ],
+    [
+      "li",
+      "19499.png Fortunetelling Sealed"
+    ],
+    [
+      "li",
+      "28502.png Mob Scarf and 2201.png Sunglasses, 2202.png Sunglasses [1], 2203.png Glasses, or 2204.png Glasses [1]"
+    ],
+    [
+      "li",
+      "19495.png Diabolus Wing [1] - When worn with high upgraded boots"
+    ],
+    [
+      "li",
+      "18666.png CD In Mouth Gives a chance to autocast several single-target magic skills."
+    ],
+    [
+      "li",
+      "5325.png Robo Eye"
+    ],
+    [
+      "p",
+      "Armor"
+    ],
+    [
+      "li",
+      "450179.png Celine Dress [1], 15409.png Bloody Dress [1]"
+    ],
+    [
+      "li",
+      "15204.png Abyss Dress, 15352.png Nature Dress, 15420.png Icefall Dress, 450143.png Samael Dress"
+    ],
+    [
+      "li",
+      "15377.png Illusion Armor Type B [1]"
+    ],
+    [
+      "li",
+      "15419.png Armor of White Thread [1]"
+    ],
+    [
+      "li",
+      "15146.png Flattery Robe [1] with Int enchants or Agi if more aspd is needed"
+    ],
+    [
+      "li",
+      "2375.png Diabolus Armor [1]"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "4426.png Byorgue Card For rogue classes, gives both +10% MATK and +10% ATK."
+    ],
+    [
+      "li",
+      "4031.png Pecopeco Card +10% Max HP."
+    ],
+    [
+      "li",
+      "27101.png Sweet Nightmare Card Mostly due to long fixed cast times on Shadow Spell and Preserve"
+    ],
+    [
+      "li",
+      "4315.png Pest Card Up to 6% chance to curse the enemy when physically attacked."
+    ],
+    [
+      "p",
+      "/ Garment"
+    ],
+    [
+      "li",
+      "20991.png Fairy of Eden [1]"
+    ],
+    [
+      "li",
+      "20966.png Temporal Int Manteau [1]"
+    ],
+    [
+      "li",
+      "480025.png Owl Baron Manteau [1]"
+    ],
+    [
+      "li",
+      "480045.png Guardian Soul"
+    ],
+    [
+      "li",
+      "20962.png Skin of Typhon [1]"
+    ],
+    [
+      "li",
+      "2589.png Fallen Angel Wing [1]"
+    ],
+    [
+      "li",
+      "2576.png Heroic Backpack [1]"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "4133.png Raydric Card Reduces incoming Neutral element damage by 20%. This also applies to monster normal attacks."
+    ],
+    [
+      "li",
+      "4596.png Antique Book Card +5 MATK for each 10 points of base INT."
+    ],
+    [
+      "li",
+      "4595.png Cenere Card +2% ASPD for each 10 points of base AGI."
+    ],
+    [
+      "p",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470033.png Elemental Boots [1]"
+    ],
+    [
+      "li",
+      "22001.png Temporal Int Boots or 22002.png Temporal Agi Boots"
+    ],
+    [
+      "li",
+      "2433.png Diabolus Boots [1]"
+    ],
+    [
+      "li",
+      "22198.png Traveler Shoes, 22120.png Shoes of Punishment, 22138.png Devil Worshipper Shoes, 22104.png Pororoca Shoes, 22170.png Survivor's Shoes Minor element boosts"
+    ],
+    [
+      "li",
+      "22195.png Booster Shoes"
+    ],
+    [
+      "li",
+      "22014.png Enhanced Variant Shoes [1]"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "4658.png Nightmare Verit Card 10% MATK if upgraded to +9"
+    ],
+    [
+      "li",
+      "4160.png Firelock Soldier Card +2 STR. At upgrade +9 and higher adds +10% MaxHP and MaxSP."
+    ],
+    [
+      "li",
+      "4378.png Gold Acidus Card or 4107.png Verit Card"
+    ],
+    [
+      "li",
+      "4381.png Green Ferus Card +10% MaxHP and +1 VIT."
+    ],
+    [
+      "p",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490098.png Ring of Pazuzu [1]"
+    ],
+    [
+      "li",
+      "2980.png Evil Spirit Glove [1]"
+    ],
+    [
+      "li",
+      "490038.png Sixth Sense Ring [1]"
+    ],
+    [
+      "li",
+      "28513.png Celine's Brooch [1]"
+    ],
+    [
+      "li",
+      "32237.png Celine Brooch Type K [1]"
+    ],
+    [
+      "li",
+      "28507.png Magician Gloves [1]"
+    ],
+    [
+      "li",
+      "2729.png Diabolus Ring [1]"
+    ],
+    [
+      "li",
+      "2910.png Bakonawa Agimat Tattoo or 2907.png Buwaya Agimat Tattoo"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "4077.png Phen Card"
+    ],
+    [
+      "li",
+      "4505.png Scaraba Card +20 MATK at the cost of -1% MaxSP."
+    ],
+    [
+      "p",
+      "/ Weapon"
+    ],
+    [
+      "li",
+      "28744.png Magic Sword [2]"
+    ],
+    [
+      "li",
+      "18180.png AC_B44_OS [2] About the only bow with MATK for now"
+    ],
+    [
+      "li",
+      "13414.png Elemental Sword [3]"
+    ],
+    [
+      "li",
+      "13092.png RWC Memory Knife [1] + 2968.png RWC 2012 Pendant"
+    ],
+    [
+      "li",
+      "1231.png Bazerald"
+    ],
+    [
+      "li",
+      "13062.png Ancient Dagger"
+    ],
+    [
+      "li",
+      "13093.png Thanatos Dagger [1]"
+    ],
+    [
+      "li",
+      "13090.png Faceworm Queen Leg [2]"
+    ],
+    [
+      "p",
+      "/ Shield"
+    ],
+    [
+      "li",
+      "28941.png Excelion Shield [1]"
+    ],
+    [
+      "li",
+      "28921.png Anemos Shield [1], 28916.png Gaia Shield [1], 28951.png Nero Shield [1], or 28955.png Fotia Shield [1]"
+    ],
+    [
+      "li",
+      "28901.png Mad Bunny Special, or 28902.png Mad Bunny Special [1]"
+    ],
+    [
+      "li",
+      "2115.png Valkyrja's Shield [1] Simple defensive choice"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "4413.png Hodremlin Card Reduces incoming damage from all monster sizes by 15%."
+    ],
+    [
+      "h3",
+      "Double Strafe/Triangle Shot Shadow Chasers"
+    ],
+    [
+      "p",
+      "Headgear"
+    ],
+    [
+      "li",
+      "19409.png Black Feather Great SP management item with full Def bypass at +10"
+    ],
+    [
+      "li",
+      "5904.png Very Normal Hat [1] Gives both +10% ranged damage and +10% ATK. At upgrade +9 or higher decreases skill delay by 15%."
+    ],
+    [
+      "li",
+      "5208.png Rideword Hat [1] or 18652.png Vanargand Helm [1]"
+    ],
+    [
+      "li",
+      "5359.png Airship Captain's Hat [1] or * 18522.png Evil Marching Hat [1]"
+    ],
+    [
+      "p",
+      "Mid and low:"
+    ],
+    [
+      "li",
+      "18823.png Imperial Feather and 19246.png Royal Guard Necklace Works best with 120 Agi"
+    ],
+    [
+      "li",
+      "5325.png Robo Eye"
+    ],
+    [
+      "li",
+      "18917.png 99 Love Balloons"
+    ],
+    [
+      "li",
+      "5361.png Gangster Scarf or 5305.png Pirate Dagger"
+    ],
+    [
+      "li",
+      "18918.png Long Octopus Balloon"
+    ],
+    [
+      "li",
+      "5574.png Well-Chewed Pencil"
+    ],
+    [
+      "p",
+      "/ Armor"
+    ],
+    [
+      "li",
+      "15204.png Abyss Dress or 15352.png Nature Dress or 15420.png Icefall Dress if applicable to whatever you're fighting at the moment"
+    ],
+    [
+      "li",
+      "15145.png Evil Dragon Armor [1]"
+    ],
+    [
+      "li",
+      "15147.png Abusive Robe [1] with preferrably Dex or possibly Str enchantments"
+    ],
+    [
+      "li",
+      "15283.png Mighty Black Threaded Armor [1]"
+    ],
+    [
+      "li",
+      "15176.png Vigilante Suit Part of the vigilante set. Enchantable at Rock Ridge."
+    ],
+    [
+      "li",
+      "2375.png Diabolus Armor [1]"
+    ],
+    [
+      "li",
+      "2365.png Orleans's Gown [1] or 15074.png Geffen Magic Robe [1]"
+    ],
+    [
+      "li",
+      "2357.png Valkyrian Armor [1]"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "4426.png Byorgue Card For Rogue classes, gives both +10% MATK and +10% ATK."
+    ],
+    [
+      "li",
+      "27103.png Restless Dead Card Gives both armor and weapon indestructibility and a little ATK"
+    ],
+    [
+      "li",
+      "4585.png Mangkukulam Card +10% Max SP at the cost of losing 666 HP each time you finish an enemy."
+    ],
+    [
+      "li",
+      "4031.png Pecopeco Card +10% Max HP."
+    ],
+    [
+      "p",
+      "/ Garment"
+    ],
+    [
+      "li",
+      "2589.png Fallen Angel Wing [1] with Expert Archer enchantment"
+    ],
+    [
+      "li",
+      "2576.png Heroic Backpack [1]"
+    ],
+    [
+      "li",
+      "20949.png Skin of Ladon [1] Works best with 120 Agi and 80 or 100 Vit"
+    ],
+    [
+      "li",
+      "2554.png Nidhoggur's Shadow Garb [1]"
+    ],
+    [
+      "li",
+      "2537.png Diabolus Manteau [1]"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "4133.png Raydric Card Reduces incoming Neutral element damage by 20%. This also applies to monster normal attacks."
+    ],
+    [
+      "li",
+      "4593.png Menblatt Card +1% ranged damage for each 10 DEX."
+    ],
+    [
+      "p",
+      "/ Shoes"
+    ],
+    [
+      "li",
+      "22004.png Temporal Dex Boots with Hawkeye Enchantment"
+    ],
+    [
+      "li",
+      "22172.png Gray Wing Boots"
+    ],
+    [
+      "li",
+      "22014.png Enhanced Variant Shoes [1]"
+    ],
+    [
+      "li",
+      "2433.png Diabolus Boots [1]"
+    ],
+    [
+      "li",
+      "2408.png Shackles + 2655.png Bloodied Shackle Ball"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "4160.png Firelock Soldier Card +2 STR. At upgrade +9 and higher adds +10% MaxHP and MaxSP."
+    ],
+    [
+      "li",
+      "4378.png Gold Acidus Card or 4107.png Verit Card"
+    ],
+    [
+      "li",
+      "4381.png Green Ferus Card +10% MaxHP and +1 VIT."
+    ],
+    [
+      "li",
+      "4100.png Sohee Card +15% MaxSP and +3% SP regeneration rate."
+    ],
+    [
+      "li",
+      "4070.png Eggyra Card +15% SP regeneration rate."
+    ],
+    [
+      "p",
+      "/ Accessory"
+    ],
+    [
+      "li",
+      "28573.png Emerald Ring [1] Increases Double Strafe and Severe Rainstorm damage, works best with non-copied Double Strafe 10."
+    ],
+    [
+      "li",
+      "28441.png Vigilante Badge Part of the vigilante set. Enchantable at Rock Ridge."
+    ],
+    [
+      "li",
+      "2729.png Diabolus Ring [1]"
+    ],
+    [
+      "li",
+      "2957.png Advanced Ring Of Flame Lord"
+    ],
+    [
+      "li",
+      "2910.png Bakonawa Agimat Tattoo"
+    ],
+    [
+      "li",
+      "2966.png RWC 2012 Ring"
+    ],
+    [
+      "li",
+      "2927.png Dex Glove [1]"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "4077.png Phen Card"
+    ],
+    [
+      "li",
+      "4508.png Gold Scaraba Card +20 ATK at the cost of -1% MaxHP."
+    ],
+    [
+      "p",
+      "/ Weapon"
+    ],
+    [
+      "li",
+      "18145.png Vigilante Bow [2] A very strong set of bonuses, especially when upgraded to +9."
+    ],
+    [
+      "li",
+      "18130.png Crimson Bow [2]"
+    ],
+    [
+      "li",
+      "18109.png Catapult [2] Increases overall damage of Triangle Shot."
+    ],
+    [
+      "li",
+      "1720.png Rudra Bow"
+    ],
+    [
+      "li",
+      "1734.png Orc Archer Bow + 1753.png Steel Arrow Basically Elven Bow for rogue classes."
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "4117.png Sidewinder Card Useful for auto-attacks, enables Double Attack with bows at the same level of the user's."
+    ],
+    [
+      "li",
+      "4094.png Archer Skeleton Card Standard ranged card, +10% ranged damage."
+    ],
+    [
+      "li",
+      "4633.png Powerful Archer Skeleton Card Slightly stronger, way more expensive, +12% ranged damage when over level 99."
+    ],
+    [
+      "li",
+      "27086.png Resentful Soldier Card Only when carded in a +10 or above weapon."
+    ],
+    [
+      "li",
+      "4466.png Beholder Master Card +3% ranged damage. Grants +1 ASPD at +10 and an extra +1 ASPD at +14."
+    ],
+    [
+      "h3",
+      "Physical Melee Shadow Chasers"
+    ],
+    [
+      "p",
+      "Headgear"
+    ],
+    [
+      "li",
+      "19409.png Black Feather Hit, Feint Bomb damage, 50 sp on kill, 100% Def bypass at +10"
+    ],
+    [
+      "li",
+      "5904.png Very Normal Hat [1]"
+    ],
+    [
+      "li",
+      "5208.png Rideword Hat [1] or 18652.png Vanargand Helm [1] or 19163.png Catherina Von Blood [1] for HP and SP leech options"
+    ],
+    [
+      "p",
+      "/ Mid and lower headgears"
+    ],
+    [
+      "li",
+      "18823.png Imperial Feather and 19246.png Royal Guard Necklace"
+    ],
+    [
+      "li",
+      "19138.png Seraphim Coronet and 19327.png Seraphim Feather Substitute the Feather for something else if the variable cast penalty isn't affecting whatever skill you're using too much"
+    ],
+    [
+      "li",
+      "28502.png Mob Scarf and 2201.png Sunglasses or 2203.png Glasses (slotted or not)"
+    ],
+    [
+      "li",
+      "19495.png Diabolus Wing [1]"
+    ],
+    [
+      "li",
+      "5933.png Crow Tengu Mask and * 19112.png Tengu Scroll Tengu Scroll is also great by itself for leech"
+    ],
+    [
+      "li",
+      "5325.png Robo Eye"
+    ],
+    [
+      "li",
+      "18917.png 99 Love Balloons"
+    ],
+    [
+      "li",
+      "5361.png Gangster Scarf or 5305.png Pirate Dagger"
+    ],
+    [
+      "li",
+      "18918.png Long Octopus Balloon"
+    ],
+    [
+      "li",
+      "5574.png Well-Chewed Pencil"
+    ],
+    [
+      "p",
+      "/ Armor"
+    ],
+    [
+      "li",
+      "15204.png Abyss Dress or 15352.png Nature Dress or 15420.png Icefall Dress if applicable to whatever you're fighting at the moment"
+    ],
+    [
+      "li",
+      "15145.png Evil Dragon Armor [1]"
+    ],
+    [
+      "li",
+      "15147.png Abusive Robe [1] with Str enchantment"
+    ],
+    [
+      "li",
+      "15283.png Mighty Black Threaded Armor [1]"
+    ],
+    [
+      "li",
+      "15176.png Vigilante Suit Part of the vigilante set. Enchantable at Rock Ridge."
+    ],
+    [
+      "li",
+      "2375.png Diabolus Armor [1]"
+    ],
+    [
+      "li",
+      "2357.png Valkyrian Armor [1]"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "4426.png Byorgue Card For Rogue classes, gives both +10% MATK and +10% ATK."
+    ],
+    [
+      "li",
+      "27103.png Restless Dead Card Gives both armor and weapon indestructibility and a little ATK"
+    ],
+    [
+      "li",
+      "4279.png Earth Deleter Card"
+    ],
+    [
+      "li",
+      "4031.png Pecopeco Card"
+    ],
+    [
+      "p",
+      "/ Garment"
+    ],
+    [
+      "li",
+      "20949.png Skin of Ladon [1] Works best with 120 Agi and 80 or 100 Vit"
+    ],
+    [
+      "li",
+      "2576.png Heroic Backpack [1]"
+    ],
+    [
+      "li",
+      "2589.png Fallen Angel Wing [1] with Fighting Spirit enchantment"
+    ],
+    [
+      "li",
+      "2554.png Nidhoggur's Shadow Garb [1]"
+    ],
+    [
+      "li",
+      "2537.png Diabolus Manteau [1]"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "4133.png Raydric Card Reduces incoming Neutral element damage by 20%. This also applies to monster normal attacks."
+    ],
+    [
+      "li",
+      "4588.png Wakwak Card"
+    ],
+    [
+      "li",
+      "27176.png Rockridge Cramp Card"
+    ],
+    [
+      "p",
+      "/ Shoes"
+    ],
+    [
+      "li",
+      "22134.png Enforcer Shoes Combined with Thieves' Guide Vol.1 for Meteor Assault"
+    ],
+    [
+      "li",
+      "22000.png Temporal Str Boots with Fighting Spirit and Bear Power Enchantment"
+    ],
+    [
+      "li",
+      "2433.png Diabolus Boots [1] High plus with Diabolus Wings"
+    ],
+    [
+      "li",
+      "22014.png Enhanced Variant Shoes [1]"
+    ],
+    [
+      "li",
+      "2408.png Shackles + 2655.png Bloodied Shackle Ball"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "4160.png Firelock Soldier Card +2 STR. At upgrade +9 and higher adds +10% MaxHP and MaxSP."
+    ],
+    [
+      "li",
+      "4378.png Gold Acidus Card or 4107.png Verit Card"
+    ],
+    [
+      "li",
+      "4381.png Green Ferus Card +10% MaxHP and +1 VIT."
+    ],
+    [
+      "p",
+      "/ Accessory"
+    ],
+    [
+      "li",
+      "28492.png Thieves' Guide Vol.1 [1] Allows usage of Lv.5 Meteor Assault, Assumptio, Maximum Power-Thrust, Mystical Amplification, Wind Walker, and Frenzy Lv.1 depending on which Masquerades are Lv.3"
+    ],
+    [
+      "li",
+      "28379.png Shadow Ring [1]"
+    ],
+    [
+      "li",
+      "28594.png Temporal Ring [1]"
+    ],
+    [
+      "li",
+      "28573.png Emerald Ring [1] 100 ATK if you have Double Strafe 10"
+    ],
+    [
+      "li",
+      "28441.png Vigilante Badge Part of the vigilante set. Enchantable at Rock Ridge."
+    ],
+    [
+      "li",
+      "2729.png Diabolus Ring [1]"
+    ],
+    [
+      "li",
+      "2910.png Bakonawa Agimat Tattoo"
+    ],
+    [
+      "li",
+      "2966.png RWC 2012 Ring"
+    ],
+    [
+      "p",
+      "Recommended cards:"
+    ],
+    [
+      "li",
+      "4077.png Phen Card"
+    ],
+    [
+      "li",
+      "4508.png Gold Scaraba Card +20 ATK at the cost of -1% MaxHP."
+    ],
+    [
+      "p",
+      "/ Weapon"
+    ],
+    [
+      "li",
+      "28705.png Crimson Dagger [2] or 28706.png Vicious Mind Dagger [1]"
+    ],
+    [
+      "li",
+      "13413.png Twin Edge of Naght Sieger [3] or 13412.png Twin Edge of Naght Sieger [3]"
+    ],
+    [
+      "li",
+      "1230.png Ice Pick or 13017.png Ice Pick [1]"
+    ],
+    [
+      "li",
+      "1228.png Combat Knife"
+    ],
+    [
+      "li",
+      "13069.png Aztoe Nail"
+    ],
+    [
+      "li",
+      "1141.png Immaterial Sword"
+    ],
+    [
+      "li",
+      "1137.png Excalibur"
+    ],
+    [
+      "p",
+      "Feint Bomb user set"
+    ],
+    [
+      "li",
+      "4694.png True Gertie Wie Card"
+    ],
+    [
+      "li",
+      "28717.png Valkyrie Knife [4]"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

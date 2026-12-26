@@ -1,0 +1,321 @@
+{
+  "url": "https://irowiki.org/wiki/Frequently_Asked_Questions",
+  "revision": 65299,
+  "history": "https://irowiki.org/wiki/Frequently_Asked_Questions?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "h2",
+      "General F.A.Q."
+    ],
+    [
+      "p",
+      "Q: What is Ragnarok Online?"
+    ],
+    [
+      "dd",
+      "Ragnarok Online (RO) is a Massively Multiplayer Online Role Playing Game (MMORPG). See the Introduction to Ragnarok Online for details."
+    ],
+    [
+      "p",
+      "Q: Where can I get the game?"
+    ],
+    [
+      "dd",
+      "International Ragnarok Online currently has an official website where the program is available for download. We also host the clients here at iRO Wiki."
+    ],
+    [
+      "p",
+      "Q: How can I sign up?"
+    ],
+    [
+      "dd",
+      "Register at the Warp Portal website. Also see: Account Creation"
+    ],
+    [
+      "p",
+      "Q: Can I play on OS X or Linux?"
+    ],
+    [
+      "dd",
+      "No — the client is only compatible with Windows. Windows can be installed on a Mac using Boot Camp."
+    ],
+    [
+      "li",
+      "It was previously possible to natively run the iRO client on Linux and macOS using Wine/CrossOver. As of February 2020, this is no longer the case because the iRO client now incorporates Easy Anti-Cheat (EAC), which is designed to detect Wine/CrossOver."
+    ],
+    [
+      "li",
+      "It is not viable to run the iRO client on a virtual machine because EAC is also designed to detect whether it is running on a virtual machine. Even if EAC is unable to detect the virtual machine, the client's connection to the server will be occasionally interrupted, presumably due to EAC's interference."
+    ],
+    [
+      "p",
+      "Q: Is there a monthly fee?"
+    ],
+    [
+      "dd",
+      "Any unblocked account can create 15 characters free of charge. A VIP subscription is available for additional benefits. Also see: Payment Method, IRO Servers Comparison"
+    ],
+    [
+      "p",
+      "Q: What if I don't have a credit/debit card?"
+    ],
+    [
+      "dd",
+      "There are many other payment options as well, such as the following:"
+    ],
+    [
+      "li",
+      "Pay-by-Cash which can accept payment by mail through cash, check, or money order. Keep in mind this method will take longer to process."
+    ],
+    [
+      "li",
+      "PayPal where the basic cost will also stay the same."
+    ],
+    [
+      "li",
+      "Ultimate Game Cards/Gravity Game Cards/GoCash Cards"
+    ],
+    [
+      "dd",
+      "And more..."
+    ],
+    [
+      "p",
+      "Q: What is Sakray?"
+    ],
+    [
+      "dd",
+      "Sakray is a test server. It tests game updates, and is wiped occasionally (deleting all of your characters/items)."
+    ],
+    [
+      "h2",
+      "In-Game F.A.Q."
+    ],
+    [
+      "p",
+      "Q: How do I make a character?"
+    ],
+    [
+      "dd",
+      "Simply select an empty box (you are given 15) and click on the Make button."
+    ],
+    [
+      "p",
+      "Q: What stats should I put for my starting character?"
+    ],
+    [
+      "dd",
+      "Stats vary based on which job you intend to become. Individual class pages, as well as other fansite resources are good tools to use when planning a character's build (their stats and skills)."
+    ],
+    [
+      "p",
+      "Q: How do I move and attack?"
+    ],
+    [
+      "dd",
+      "See Basic Game Control for details."
+    ],
+    [
+      "p",
+      "Q: My Novice's Job Level has stopped at level 10, why is that?"
+    ],
+    [
+      "dd",
+      "At this point in the game, basic training is complete. Novices can become one of many classes that are available in the game. See: Classes"
+    ],
+    [
+      "p",
+      "Q: What class is the best?"
+    ],
+    [
+      "dd",
+      "Each class is different in its own way. Some are more useful in PVM while others are used more for PVP and WoE. Some are useful in almost all situations; these are generally the most popular classes."
+    ],
+    [
+      "p",
+      "Q: I'm level xx, where should I level?"
+    ],
+    [
+      "dd",
+      "There are no generally \"good\" areas to level. However, politely asking an experienced player is a good starting point. Leveling areas are dependent on class, skills, stats, and gear. For information for some classes and builds, see Leveling Spots."
+    ],
+    [
+      "p",
+      "Q: Why did a monster attack me even though I didn't attack it?"
+    ],
+    [
+      "dd",
+      "That is an aggressive monster and will attack even when unprovoked. There are many types of monsters. See Monsters for more detail."
+    ],
+    [
+      "p",
+      "Q: How do I make a guild?"
+    ],
+    [
+      "dd",
+      "See Guild System for details."
+    ],
+    [
+      "p",
+      "Q: What is a Game Master and how do I tell who one is?"
+    ],
+    [
+      "dd",
+      "See Game Master for details."
+    ],
+    [
+      "p",
+      "Q: Can I transfer my characters to another server?"
+    ],
+    [
+      "dd",
+      "Transfers between servers are not available."
+    ],
+    [
+      "p",
+      "Q: Can I get a Stat or Skill Reset?"
+    ],
+    [
+      "dd",
+      "Yes, there are some free methods and some methods that requires items (for higher characters). See stat reset and skill reset for more information."
+    ],
+    [
+      "p",
+      "Q: Can I change my character's name without remaking it?"
+    ],
+    [
+      "dd",
+      "Using the Value Added Service, you can rename any character provided the new name isn't in use by anyone else on that server."
+    ],
+    [
+      "p",
+      "Q: Can I change my character's gender?"
+    ],
+    [
+      "dd",
+      "Gender is determined when you make a new character. It is possible to have male and female characters on the same account."
+    ],
+    [
+      "p",
+      "Q: Can I move characters between my accounts?"
+    ],
+    [
+      "dd",
+      "Using the Value Added Service, you can transfer characters between different game accounts under the same Warp Portal account. Characters being moved to an account of the opposite gender will be gender-changed, including Dancer/Bard types."
+    ],
+    [
+      "p",
+      "If there are terms you do not understand, please check the Glossary."
+    ],
+    [
+      "h2",
+      "Etiquette & Rules"
+    ],
+    [
+      "p",
+      "Q: I see characters that move by themselves without responding. What are they, and what should I do?"
+    ],
+    [
+      "dd",
+      "There is a possibility that this is a bot; a program used by players to automate leveling or other activities. Note that sometimes these people are simply busy or are not in a state to talk. If you suspect a bot, send a support ticket to the GMs with the ill-mannered report option. See Reporting Bots Guideline for more efficient and correct ways to report."
+    ],
+    [
+      "p",
+      "Q: How should I deal with annoying players?"
+    ],
+    [
+      "dd",
+      "First of all, there is the /notalkmsg command to completely block off all public chat from being written in your chat box. If he is sending private messages, you can block him with the /ex <character name> command. The best solution for trolls is to simply ignore them."
+    ],
+    [
+      "p",
+      "Q: Someone is persistently asking for money/items. How should I respond?"
+    ],
+    [
+      "dd",
+      "Refuse politely at first, but if the problem escalates you can report them. There is the /notrade command to automatically refuse deals, if they are constantly requesting for deals."
+    ],
+    [
+      "p",
+      "Q: What is the best way to attract people's attention?"
+    ],
+    [
+      "dd",
+      "Give greetings, and talk to them politely. Respect other people's needs to do other activities. For requesting heals or buffs, ask once or twice. There are many reasons people do not respond. In general, be nice and avoid being demanding. As with all etiquette online, avoid talking in all caps, swearing, or demanding."
+    ],
+    [
+      "h2",
+      "Troubleshooting F.A.Q."
+    ],
+    [
+      "p",
+      "Q: Why do I get \"Failed to get 'xxx.rgz' or 'xxx.gpf'\" when patching?"
+    ],
+    [
+      "dd",
+      "This is either caused by a busy patch server or a previously failed patch. Wait a few minutes and then try again. If your connection is unreliable or slow (56kbps), an alternative method is to download the individual patch files using a download manager. The client will use these individual patch files instead."
+    ],
+    [
+      "p",
+      "Q: Why do I experience lag when playing?"
+    ],
+    [
+      "dd",
+      "A good connection between client and server depends on the internet service provider (ISP). With a good ISP, lag is minimal. Sometimes, it is the server that is bogged down. In this case, others will experience the lag as well. Frequently, lag problems are caused by problems with servers between the user and the Ragnarok Online server. Use of programs such as Tracert can help in determining what the source of the lag is. With some combinations of hardware and ISP, heavy uploads from other users on the connection will cause unacceptable lag - this would show up on a Tracert as high ping times at the first or second hop. In this case, performance can be improved by ensuring that nobody using the connection is using any peer-to-peer file sharing programs. Another possible cause of lag is the user's computer - this can be due to insufficient hardware for acceptable performance, other programs running in the background, or malware problems. In these cases performance can be improved by closing any other open programs, ensuring the computer is free of any malware, and playing with some of the graphics options (lightmap, fog, effects) disabled."
+    ],
+    [
+      "p",
+      "Q: My character is stuck. How do I become unstuck?"
+    ],
+    [
+      "dd",
+      "If your character loads completely, and you are stuck in a location you cannot move from, using a Fly Wing or Butterfly Wing will fix the problem. Depending on the location, if you are a Taekwon class, using Leap will also work. Occasionally a character will become bugged and will not load completely (ex, items are not shown). Relogging will sometimes fix the problem, as will restarting and/or waiting several minutes. If the problem persists, re-install the program and re-patch. If that fails, contact a GM through the website."
+    ],
+    [
+      "p",
+      "Q: What is a Time Gap Error?"
+    ],
+    [
+      "dd",
+      "It is an error caused by packet loss or extreme network latency (lag). It can sometimes be caused by incorrect network or BIOS settings, but most often is is simply a result of lag. It often occurs in the event of a prolonged \"lag spike\"."
+    ],
+    [
+      "p",
+      "Q: What does the \"cannot init D3D or GRF file has a problem!\" error mean?"
+    ],
+    [
+      "dd",
+      "It is an error dealing with graphics. Run the RO setup program, and verify that a graphics mode has been selected in the first option box. If there are no options available, compatible graphics drivers are not installed. Please verify that hardware requirements are fulfilled and drivers are up-to-date. Also, please be sure to have the latest version of DirectX installed. Running Windows in 16-bit color mode may also solve this problem."
+    ],
+    [
+      "p",
+      "Q: Help! I keep getting a \"Failed to connect to server.\" message!"
+    ],
+    [
+      "dd",
+      "This problem is usually caused by a faulty connection between client and game server. First, make sure the internet is accessible, and that any software firewalls are configured to allow RO to access the internet. If the problem persists, the server may be down, or there may be problems with a server between the user and the Ragnarok Online server. Try again later and check the server status with sites such as this. As a last resort, contact a GM through the website."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "External Links"
+    ],
+    [
+      "li",
+      "iRO Official FAQ Page"
+    ],
+    [
+      "li",
+      "Ragnarok Online at Wikipedia"
+    ]
+  ]
+}

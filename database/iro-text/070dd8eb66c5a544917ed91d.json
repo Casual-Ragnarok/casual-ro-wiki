@@ -1,0 +1,1193 @@
+{
+  "url": "https://irowiki.org/wiki/Mechanic",
+  "revision": 87138,
+  "history": "https://irowiki.org/wiki/Mechanic?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Mechanic"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Mastersmith"
+    ],
+    [
+      "tr",
+      "Job Type: | 3-1"
+    ],
+    [
+      "tr",
+      "Job Level: | 70"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Juno"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 29"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 109"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 0"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +9 +5 +9 +6 +5 +6"
+    ],
+    [
+      "p",
+      "The Mechanic is the third job class of Blacksmiths/Mastersmiths. They have developed their skills beyond forging and basic combat by concentrating on the creation of machines, powered suits, and also an improvement on their Axe abilities. Mechanics are given the choice of two paths to follow: Mado Mechanic or Axe / HSCR Mechanic. A hybrid of the two is also possible."
+    ],
+    [
+      "p",
+      "Mado Mechanics utilize a system called a Madogear, enabling them to use ranged damage, party support skills, massive damage AoE attacks, and a range of WoE skills that make the Mechanic a very formidable foe. The other path is the Axe / HSCR Mechanic, which continues to use the Mastersmith skill, High Speed Cart Ram and can also use the Axe Tornado AoE outside of a Madogear. Mechanics can use any weapon with High Speed Cart Ram, but have to use an axe for Axe Tornado. They also have the ability to create Fixed Autonomous Weapons (FAWs) which are capable of physical gunfire or ranged magic attacks."
+    ],
+    [
+      "p",
+      "As is the case with all Merchant classes, this class can be very expensive to play and is not recommended as a beginning character."
+    ],
+    [
+      "h2",
+      "Job Change Guide"
+    ],
+    [
+      "p",
+      "See Mechanic Job Change Guide for detailed information."
+    ],
+    [
+      "p",
+      "After spelunking deep into the Juperos Ruins at the request of the scholars in Juno, you must learn what really happened to those that built this time-forgotten technological marvel while surviving the robotic dangers left behind."
+    ],
+    [
+      "pre",
+      "TIP: If you use a Garment with a 4088.png Frilldora Card to enable Cloaking, you can bypass the mobs on this test. Otherwise, it is recommended to go in with a lot of HP healing items, 605.png Anodyne for the Endure effect, and to keep yourself buffed take down mobs quickly."
+    ],
+    [
+      "h3",
+      "Job Change Quest Skip"
+    ],
+    [
+      "p",
+      "Note that due to the difficulty of this Job Change Quest, you now have the option to skip this quest (for a fee) by following the instructions here: Job Change Quest Skip"
+    ],
+    [
+      "h2",
+      "Alternate Job Sprite"
+    ],
+    [
+      "p",
+      "At Base Level 170, you can change your Job Sprite to the alternative jRO version by following the instructions found here."
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Acceleration | Increases the Madogear's movement speed for a short duration. | 3 | Supportive"
+    ],
+    [
+      "tr",
+      "Analyze | Analyze the target's status and decrease its DEF and MDEF | 3 | Active"
+    ],
+    [
+      "tr",
+      "Arm Cannon | Fires upon an enemy using a large cannon mounted on the mado gear. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Axe Boomerang | Throws an axe at long range dealing damage and knockback. The weight of your axe increases your damage. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Axe Mastery (Mechanic) | Increase ATK up to +50 and HIT up to +30 when having an Axe weapon equipped. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Axe Tornado | Spins rapidly like a whirlwind with an axe striking all targets around you. The VIT stat increases your damage. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Back Slide (Mechanic) | Move the Madogear quickly backwards. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Cooldown | Reduces Overheat counter. | 1 | Supportive"
+    ],
+    [
+      "tr",
+      "Divest FAW | Allows the user to remove a FAW from the ground. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Elemental Shift | Change the Madogear's elemental property. | 4 | Active"
+    ],
+    [
+      "tr",
+      "FAW Magic Decoy | Construct a FAW which will use long distance magic attacks against enemies. | 5 | Active"
+    ],
+    [
+      "tr",
+      "FAW Silver Sniper | Construct a FAW which will use long distance attacks against enemies. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Fire Earth Research | Increase ATK up to +50 and DEF up to +30 against Fire and Earth property monsters. | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Flame Launcher | Set enemies on fire with a flamethrower, has a chance to cause Burning status.. | 3 | Offensive"
+    ],
+    [
+      "tr",
+      "Front Slide | Move the Madogear quickly forward. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Full Throttle | Fully restores HP when cast and increases movement speed increases for the skill's duration. All stats +20%. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Hover | Make the Madogear hover over the ground to avoid traps and magic attacks. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Ice Launcher | Shoots very cold gas onto enemies to deal damage, has a chance to cause Freezing\\Frozen statuses. | 3 | Offensive"
+    ],
+    [
+      "tr",
+      "Infrared Scan | Reveals all enemies in a large area, and may decrease their FLEE. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Knuckle Boost | Shoot a rocket fist at a far away enemy | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Lava Flow | Fixed damage 8000-18000 and Stun + Burning in 7*7 area. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Madogear License | Decreases the movement speed penalty when operating a Madogear. Increases ATK by a small amount. | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Magnetic Field | Immobilizes all enemies in an area and continuously drains their SP | 3 | Active"
+    ],
+    [
+      "tr",
+      "Neutral Barrier | Protects against ranged physical and magical attacks in an area around the caster. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Pile Bunker | Attacks the target with many drills to cancel defensive magic. | 3 | Offensive"
+    ],
+    [
+      "tr",
+      "Power Swing | Strikes a target with an axe dealing damage and stun. There's a low chance to invoke Axe Boomerang. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Remodel Mainframe | Increases DEF and overheat limit while mounted on a Madogear | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Repair | Allows the user to recover HP of any allied Madogear user. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Stealth Field | Gives all targets around the caster Cloaking status. Does not affect the caster. | 3 | Supportive"
+    ],
+    [
+      "tr",
+      "Suicidal Destruction | Detonates the mado gear causing horrific damage to the surrounding area. Has very long cooldown. | 3 | Offensive"
+    ],
+    [
+      "tr",
+      "Vulcan Arm | Attacks enemies using a large caliber gun mounted on the Madogear. | 3 | Offensive"
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 | +9 | +10"
+    ],
+    [
+      "tr",
+      "STR | 2 | 5 | 31 | 32 | 44 | 45 | 52 | 60 |  | "
+    ],
+    [
+      "tr",
+      "AGI | 8 | 17 | 49 | 57 |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "VIT | 19 | 20 | 25 | 29 | 33 | 42 | 43 | 56 |  | "
+    ],
+    [
+      "tr",
+      "INT | 10 | 13 | 21 | 37 | 38 | 55 |  |  |  | "
+    ],
+    [
+      "tr",
+      "DEX | 9 | 22 | 48 | 53 | 59 |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "LUK | 1 | 7 | 14 | 26 | 34 | 51 |  |  |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From 2nd Class Bare Handed 156 0 Shield -6 −1 Dagger -20 −10 Sword (One Handed) -25 −15 Axe (One Handed) -5 +1 Axe (Two Handed) -8 +5 Mace -8 0 | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✔"
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "pre",
+      "NOTE: While all listed gears in this section are viable for usage, it is encouraged to test the item combinations you desire for your character first by going to the iRO Wiki Calculator, consult any knowledgeable players in your group or in iRO Wiki Discord, or read forum/watch video guides before purchasing any item included in this list."
+    ],
+    [
+      "pre",
+      "Until this page is actually updated, you can refer to Jefuu's Guide to Mechanic > Meister for a current idea of builds and equipment."
+    ],
+    [
+      "h3",
+      "Arm Cannon (2025)"
+    ],
+    [
+      "p",
+      "Coming soon."
+    ],
+    [
+      "h3",
+      "Axe Tornado (2025)"
+    ],
+    [
+      "p",
+      "Coming soon."
+    ],
+    [
+      "h2",
+      "OUTDATED: Builds and Equipment"
+    ],
+    [
+      "pre",
+      "NOTE: While all listed gears in this section are viable for usage, it is encouraged to test the item combinations you desire for your character first by going to the iRO Wiki Calculator, consult any knowledgeable players in your group or in iRO Wiki Discord, or read forum/watch video guides before purchasing any item included in this list."
+    ],
+    [
+      "pre",
+      "The folllowing sections are out of date. Until this page is actually updated, you can refer to Jefuu's Guide to Mechanic > Meister for a current idea of builds and equipment."
+    ],
+    [
+      "h3",
+      "Mado Mechanic"
+    ],
+    [
+      "p",
+      "(The numbers in captions represent the base amount + job stat bonus)"
+    ],
+    [
+      "li",
+      "STR + 100 (93+6+1 from 'Hilt Binding')"
+    ],
+    [
+      "li",
+      "AGI + 1+ Optional, but at least 57 BASE (57+3) is recommended for resists and skill reduction on Knuckle Boost+HSCR(if you lose your suit or want to go hybrid build for mvping or WOE)"
+    ],
+    [
+      "li",
+      "VIT + 100 (93+7) or (120 if going Suicidal Destruction build for WOE)"
+    ],
+    [
+      "li",
+      "INT + 70-90 or (120 if pure suicidal destruction build)"
+    ],
+    [
+      "li",
+      "DEX + 100 (97+3) (for cast time, HIT, and Expert Archer bonuses with Heroic Backpack or Fallen Angel Wings)"
+    ],
+    [
+      "li",
+      "LUK + 30 (25+5) (small stat bonuses, including how 3 LUK = 1 ATK)"
+    ],
+    [
+      "p",
+      "/ Mechanics are now able to equip the Madogear which is capable of ranged damage, party support skills, and massive damage AoE attacks. This build however requires keeping different catalysts in inventory at all times to use Madogear skills. It must be noted as well that priests cannot heal Mechanics who are in Mado suits so Mado Mechanics would have to use Healing Items on their own. Also, it can get pretty expensive comparatively to continually buy materials to be able to use Mechanic skills. This is not really a problem for a Merchant class though, because of the Enlarge Weight Limit skill that enables carrying more items (Gym Passes stack with this, and increase the weight limit even further). Mechanic also has a surprisingly high base Weight Limit."
+    ],
+    [
+      "p",
+      "It is not possible to acquire all of the Madogear skills however. The player will have to decide whether they want to lean more towards a PVM build or a full out offensive WOE build. Another downside to the Madogear is that the Mechanic loses the Madogear upon death, which can be a problem when inside instance dungeons such as Endless Tower. This could be quite frustrating if the Mechanic is not at a high base level with decent resistance gears and HP for survivability. On the other hand, parties and guilds love support builds because of their excellent utility. It is possible to go hybrid, with both support skills and enough attack skills to be perfectly capable of solo play."
+    ],
+    [
+      "p",
+      "Additional Tips:"
+    ],
+    [
+      "li",
+      "Enchanting / carding for ranged damage (Expert Archer) will increase attack damage, as all of the Mado attacks are considered ranged attacks."
+    ],
+    [
+      "li",
+      "Arm Cannon receives a massive damage boost vs undead/demon type when buffed with Aspersio on top of the bonus already given by holy cannonballs. This can be used to the advantage of players do to MASSIVE dps vs these type of monsters. (yes the 2 elements stack and this combination works with dark cannonball + cursed water as well!)"
+    ],
+    [
+      "li",
+      "Arm Cannon is also endowable with elements, so use converters and sage enchants to your advantage"
+    ],
+    [
+      "p",
+      "/ The Combat Skills"
+    ],
+    [
+      "p",
+      "Arm Cannon: Primary AoE attack spell based off ATK. Damage can be boosted by adding STR/ATK or range damage boosting gear. Has high SP cost at higher levels, and will require high INT or SP leech gear to maintain. Ice Launcher: Works very much like Storm Gust but has a much lower chance of freezing and a much faster cast time with considerably less damage. With Magic Strings this has a very quick cast time, and becomes much more spammable because of the reduced cast delay. The spell is fairly useless for PVM due to the low proc rate of freeze, but it is quite amazing in WOE for protecting Emperium when combined with status ailment mailbreaker/swordbreaker Flame Launcher: An AoE fire attack that does fairly mediocre damage. It work similarly to Bowling Bash. Only recommended to get as prerequisite for Arm Cannon though because the extra point for level 3 can be better spent on other things. Knuckle Boost: A spammable single target attack that has a very low cast time, and no cast delay. AGI can improve DPS significantly with this skill because it has no delay. Its fairly useless in pvm due to the damage being considerably lower than arm cannon, but is highly useful for PVP situations (especially when combined with mailbreaker/swordbreaker). Vulcan Arm: A splash damage attack that is based on DEX, user's level, and ranged damage boosts. Not a very effective skill but needs to be maxed as prerequisite to Ice Launcher, which is also prerequisite to Arm Cannon. Pile Bunker: Removes defense buffs from enemies. This can remove Kyrie Eleison, Assumptio, Mental Strength, Guard, Millennium Shield (only usable with the Pile Bunker weapon). This is a pvp spell so only get if you are going to be PVPing or doing WOE Infrared Scan Scans a 15x15 cell range around the caster to reveal any hidden enemies and decreases their Flee rate by 30%. Mostly a spell for pvp/WoE as it wont have much use outside of pvp Magnetic Field: 7x7 AoE that freezes everything around the Mechanic. Highly useful for WOE as it also drains the SP of all those within its range. This spell will freeze the caster as well, but this effect can be countered by casting Hover beforehand Suicidal Destruction This spell is highly notorious in WOE for being the most overpowered spell in the game. With high enough INT, players can easily 1 shot kill everyone within a 7x7 radius of them. Has a pretty fast cast time as well. The downside to this spell however is that you lose your mado suit and it drains all SP to 0, thus making it a 'going down in a blaze of glory' type last ditch effort attack. It also has a 5 minute cooldown, so use it wisely. The formula for this spell works off HP/SP/ATK just like Sura attack spells"
+    ],
+    [
+      "p",
+      "/ The Self Buffs and Party Support Spells! Acceleration A must have spell that boosts walking speed considerably. Only 1 point is needed in this as its easy to spam Front Slide A very useful spell with many uses including: escaping hit lag, escaping eminent death, pulling mobs, or even just travelling around town faster. Backslide is also helpful for WOE/PVP but not mandatory Neutral Barrier: Blocks ranged attacks and magic attacks in a 5x5 area around the Mado(like a larger mobile version of Pneuma). Invaluable for WoE as well as for protecting a party from ranged MVP AoE attacks or even just biolab monster attacks. The only downside to this spell is that it blocks your own attacks if the monsters manage to come within the spells range, so it can be dangerous to level with this spell unless the mobs are ranged or a tanker is present. Analyze: Lower the defense and magical defense of target. Slightly helpful for MVPing as well, as it works on boss protocol monsters. Can add an extra couple 1000 damage to mATK/ATK spells like Genetics Cart Cannon Repair Allows the player to Heal themselves while in mado or heal other mados around them. This spell has ups and downs. It is a very powerful heal with no cooldown or cast time that can heal a player to full hp in only 4 casts. The downside is that it requires not only fuel catalysts but repair potions as well. The repair potions weight up to 14 weight EACH, and cost over 1000z. Due to the weight of the Repair Potion's, it is recommended only to use this spell in emergency situations or skip it altogether and just use a healing hat. Another downside is that it doesn't auto cast, and instead pops up a targeting icon so that each cast has to be aimed at the actual mado, very much how the priests spell Heal works. Stealth Field: Puts up a 5x5 force field around the mado that makes party members become untargetable. Enemies will be unable to kill the Mechanic's party members, and will be forced to focus their attacks on the Mechanic instead who does not receive the buffs effect. Extremely valuable for WOE Elemental Shift: This spell changes the mado into the desired element. Creates a similar effect as that of wearing elemental armor but without having to actually wear the armor. This is a must have spell for MVPing as well as an invaluable must have for WOE to protect against attacks such as dragons breath Fire Earth Research: Boost resistance to these 2 elements and adds a small portion of damage as well. This spell is complete garbage due to its extremely badly done math formula, and provides very little resistance or damage boost. Not worth the points at all."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Axe / HSCR Mechanic"
+    ],
+    [
+      "li",
+      "STR + 100 (stat points beyond 100 are very costly, and are better utilized in other stats like LUK for more ATK and other bonuses. Every 3 LUK = 1 ATK)"
+    ],
+    [
+      "li",
+      "AGI + 80-100 (for faster High Speed Cart Ram spam and single target DPS)"
+    ],
+    [
+      "li",
+      "VIT + 93-100 (stun immunity, HP pool)"
+    ],
+    [
+      "li",
+      "INT + 20-40 (higher SP pool and adds damage to FAWs)"
+    ],
+    [
+      "li",
+      "DEX + 80-100 (for HIT, 80 for PVM, up to 100 for MVP / PVP)"
+    ],
+    [
+      "li",
+      "LUK + 20-40 (every 3 LUK = 1 ATK, and other small bonuses)"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "This build is for players that enjoyed the classic style of Blacksmith/Mastersmith play. However it performs VERY poor in PVM and is recommended only as a PVP/MVP build."
+    ],
+    [
+      "p",
+      "/ Axe Boomerang This is an 8 cell ranged attack spell that hurls the axe at an enemy and knocks it back 6 cells. Fairly worthless for PVM due to its 3 second cooldown but has some applicable PVP/WOE use. Axe Mastery (Mechanic) This must be maxed out as it adds more damage to Axe-Tornado Axe Tornado is a mediocre AoE, as well as the ONLY AOE, that the Axe Mechanic has access to. It's damage is based on ATK and receives a very slight bonus from having high VIT/HP. Max out Axe Tornado and Axe Mastery for maximum damage. This spell caps out at about 12k damage per 3-4 seconds which makes it extremely poor for survivability since you are unable to wear a shield to cast it and VERY poor for killing high end mobs which have upwards of 60k to 100k+ hp. Elemental Converters can help out with additional DPS boost of this spell Lava Flow causes Lava to erupt from the ground in the targeted cell for 5 seconds in a 7x7 area, dealing fixed damage and inflicting Stun and Burning status. Can be used other than Axe, best combination of the Moonlight Dagger. FAW Magic Decoy This summons a rooted minion that casts bolts on surrounding enemies. Helpful for PVP and can add a slight dps boost in MVP. Fire Earth ResearchDo not waste points on this spell as it is quite worthless. The formula for resist and damage boost is a complete joke and almost completely unnoticeable. Power Swing This spell is Gravity's poor attempt at creating a third job substitute for High Speed Cart Ram. This spell utterly fails because it has a 1 second cast delay, where as HSCR has no cast delay. The only benefit to this spell is that it has a 10% chance to stun. But in almost every possible situation, HSCR is the better option Madogear License Despite it saying its for MADOGEAR, this spell also adds ATK outside of madosuit, which makes it quite helpful for Axe Mechanics who need any extra DPS they can get Remodel Mainframe Despite it saying its for MADOGEAR, this spell also adds DEF outside of madosuit, which makes it quite helpful for Axe Mechanics who need any extra defence they can get"
+    ],
+    [
+      "p",
+      "/ High Speed Cart Ram (HSCR) is a very high DPS single target skill that will be the primary killing spell for MVPs and PVP. It is great for killing certain MVPs, or for killing off one or two monsters that are not killed by an AoE skill. A Pile Bunker (the weapon) can be used with HSCR, which has very high ATK, and is a mace so the Mechanic can equip a shield. A Giant Axe can also be used as well, which has bonus damage to the HSCR skill. This weapon is two handed however."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "It is recommended to create a hybrid Axe / HSCR build that also has some Mado skills for leveling purposes. Mado skills like Arm Cannon are mandatory for leveling beyond level 120 or so, as Axe Tornado will not have adequate damage for higher HP monsters."
+    ],
+    [
+      "p",
+      "One option is to max out the magic FAW skill as it can aid the Mechanic in leveling and PVP and possibly even in MVP. FAWs are very cheap to make (can store all the mats in cart) and do considerable damage, so it can be worth summoning them for a little bit of dps boost."
+    ],
+    [
+      "p",
+      "Auto-attack Crit builds with auto-cast gear perform decently vs MVP's due to the blacksmith and mastersmith damage/speed boosts. This is an option for players experiencing trouble with MVPs having too high of flee rate"
+    ],
+    [
+      "h3",
+      "Equipment"
+    ],
+    [
+      "h3",
+      "Madogear Mechanic"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "tr",
+      "18974.png Yellow Driver Band(Yellow) [1] | - Adds 5% damage to Arm Cannon per 2 refine"
+    ],
+    [
+      "tr",
+      "5208.png Rideword Hat [1] | 4468.png Dark Pinguicula Card"
+    ],
+    [
+      "tr",
+      "5564.png Crown of Deceit [1] | 4366.png Kathryne Keyron Card | (for faster Arm Cannon cast time)"
+    ],
+    [
+      "tr",
+      "18522.png Evil Marching Hat [1] | 4468.png Dark Pinguicula Card"
+    ],
+    [
+      "p",
+      "18656.png Witch's Pumpkin Hat + 5475.png Gozarian Mask - This combo adds +50 ATK as well as 15% damage vs undead/demon"
+    ],
+    [
+      "p",
+      "5359.png Airship Captain's Hat [1] - Adds ranged damage which boosts Arm Cannons DPS"
+    ],
+    [
+      "p",
+      "5876.png Star-Spangled Bandana [1] - If upgraded to +7 or higher, increases damage for all races by 10%"
+    ],
+    [
+      "h4",
+      "Mid/Lower"
+    ],
+    [
+      "p",
+      "28502.png Mob Scarf and 2202.png Sunglasses [1] or 2201.png Sunglasses - Currently the best lower/mid headgear"
+    ],
+    [
+      "p",
+      "5978.png Toy Syringe - Increases the recovery rate of Condensed Red Potion, Condensed White Potion and Condensed Yellow Potion consumable by 150%."
+    ],
+    [
+      "p",
+      "5325.png Robo Eye's - Increase damage by 2%, +1 DEX"
+    ],
+    [
+      "p",
+      "5305.png Pirate Dagger - +5 ATK"
+    ],
+    [
+      "p",
+      "5361.png Gangster Scarf - +5 ATK"
+    ],
+    [
+      "p",
+      "/ For MVPing:"
+    ],
+    [
+      "tr",
+      "5363.png Abysmal Knight Helm [1]"
+    ],
+    [
+      "p",
+      "Card with Elemental Resist cards or Status Resist cards"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "p",
+      "16040.png Crimson Mace [2] Best refined to +15 to maximize attack bonus. Also a very convenient weapon especially if you have another class (Geneticist specifically). Can card with Archer Skeleton or Abysmal Knight Card for leveling/mvping purposes."
+    ],
+    [
+      "p",
+      "1549.png Pile Bunker"
+    ],
+    [
+      "p",
+      "This is the highest ATK weapon of any weapon in the game exclusive to only the Mechanic class. There is a quest to make the Pile Bunker that requires a few materials and a 1415.png Brocca (see the Pile Bunker quest). A pre-made Pile Bunker can also be purchased from merchant vendors. Broccas can be purchased in Hugel with Prize Medals or also from merchant vendors."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "tr",
+      "13413.png Twin Edge of Naght Sieger [3] | 13412.png Twin Edge of Naght Sieger [3] | 4094.png Archer Skeleton Card"
+    ],
+    [
+      "p",
+      "Both swords are viable to use, but the red sword provides an extra 10 ATK. MUST be carded with three Archer Skeleton Cards, otherwise the damage will be too low. The ranged damage boosts from the card make this a viable leveling weapon, and can be shared with Geneticists. Another bonus to using this is that a shield can be equipped with it, and can be carded for more resistance."
+    ],
+    [
+      "p",
+      "1377.png Hurricane Fury [1]"
+    ],
+    [
+      "p",
+      "While not the most ideal choice for weapon due to it being two handed, this can be a viable leveling weapon. Can card it with Archer Skeleton Card for more damage. This will put the player at a disadvantage of not having racial reductions, but does provide some resistance against Medium sized monsters."
+    ],
+    [
+      "h4",
+      "Shield"
+    ],
+    [
+      "tr",
+      "2147.png Round Buckler [1]"
+    ],
+    [
+      "tr",
+      "2138.png Bradium Shield [1]"
+    ],
+    [
+      "tr",
+      "2168.png Immune Shield [1] | Only if overupgraded"
+    ],
+    [
+      "tr",
+      "2122.png Platinum Shield"
+    ],
+    [
+      "p",
+      "with each of the common racial resist cards"
+    ],
+    [
+      "p",
+      "For MVP:"
+    ],
+    [
+      "tr",
+      "2115.png Valkyrja's Shield [1] Or 28902.png Mad Bunny Shield [1] | 4253.png Alice Card"
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "tr",
+      "15145.png Evil Dragon Armor [1] | Generally use for leeching purposes. Great default armor"
+    ],
+    [
+      "tr",
+      "15147.png Abusive Robe [1] | Armor to increase damage output. Best enchanted with Rune of Strength or Rune of Dexterity"
+    ],
+    [
+      "tr",
+      "15204.png Abyss Dress | Best armor against Shadow and Undead property and Demon and Undead race"
+    ],
+    [
+      "tr",
+      "2394.png Glorious Suit | This can be purchased with 820 KVM badges. KVM can be earned by doing SLEIPNER seal quest or exchanging Eden Merit Badges"
+    ],
+    [
+      "tr",
+      "2364.png Meteo Plate Armor [1] | This armor has high defense"
+    ],
+    [
+      "tr",
+      "2357.png Valkyrian Armor [1] | Only use if the indestructibility is needed"
+    ],
+    [
+      "tr",
+      "2375.png Diabolus Armor [1]"
+    ],
+    [
+      "tr",
+      "2376.png Assaulter Plate [1]"
+    ],
+    [
+      "tr",
+      "with"
+    ],
+    [
+      "tr",
+      "4337.png Porcellio Card"
+    ],
+    [
+      "tr",
+      "4031.png PecoPeco Card"
+    ],
+    [
+      "p",
+      "For MVPing: (Elemental Shift should be used for element resist with regular armor if MVPing with mado-suit on)"
+    ],
+    [
+      "tr",
+      "2345.png Lucius's Fierce Armor of Volcano [1]"
+    ],
+    [
+      "tr",
+      "2347.png Saphien's Armor of Ocean [1]"
+    ],
+    [
+      "tr",
+      "2349.png Aebecee's Raging Typhoon Armor [1]"
+    ],
+    [
+      "tr",
+      "with"
+    ],
+    [
+      "tr",
+      "4105.png Marc Card [1]"
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "tr",
+      "2589.png Fallen Angel Wing [1] | + | 4133.png Raydric Card | Expert Archer enchants for more damage, or Spell enchants for faster cast speed"
+    ],
+    [
+      "tr",
+      "2576.png Heroic Backpack [1] | + | 4133.png Raydric Card"
+    ],
+    [
+      "tr",
+      "2554.png Nidhoggur's Shadow Garb [1] | + | 4133.png Raydric Card"
+    ],
+    [
+      "tr",
+      "The garment and its card is a primary source of damage reduction. Fallen Angel Wings and Heroic Backpack provide many damage boosting effects and can also be carded. Nidhoggur's Shadow Garb provides some elemental resist and a chance to leech SP when attacking."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h4",
+      "Footgear"
+    ],
+    [
+      "tr",
+      "22004.png Temporal Dex Boots"
+    ],
+    [
+      "tr",
+      "22000.png Temporal Str Boots"
+    ],
+    [
+      "tr",
+      "22014.png Enhanced Variant Shoes [1]"
+    ],
+    [
+      "tr",
+      "with"
+    ],
+    [
+      "tr",
+      "4160.png Firelock Soldier Card"
+    ],
+    [
+      "tr",
+      "4100.png Sohee Card"
+    ],
+    [
+      "h4",
+      "Accessories"
+    ],
+    [
+      "p",
+      "2744.png Sprint Ring - Reduces cast time by 10% and cast delay by 5%. This is great for Arm Cannon cast reduction"
+    ],
+    [
+      "tr",
+      "2725.png Medal of Honor | x2 OR set bonus with | 2772.png Glorious Ring"
+    ],
+    [
+      "p",
+      "Medal of Honor is a powerful accessory that adds 5% more damage, +500 HP, and +50 SP. Glorious Ring is also useful for 10% damage reduction against certain elements, 300 HP, and 3% cast reduction. When combined, these two items has a set bonus, and have a total of 10% additional ATK/mATK, +10% resistance against certain elements, and +5% increase in rejuvenation from healing items."
+    ],
+    [
+      "tr",
+      "2655.png Bloodied Shackle Ball | + | 2408.png Shackles"
+    ],
+    [
+      "p",
+      "Some great accessories for the ATK bonus, but can be heavy."
+    ],
+    [
+      "li",
+      "2910.png Bakonawa Agimat Tattoo"
+    ],
+    [
+      "li",
+      "28575.png Verus Core [1]"
+    ],
+    [
+      "li",
+      "28565.png Perverse Demon Mask [1]"
+    ],
+    [
+      "li",
+      "28531.png Blacksmith's Glove [1]"
+    ],
+    [
+      "li",
+      "28521.png Giant's Protection [1]"
+    ],
+    [
+      "li",
+      "28438.png Fairy Leaf Powder [1]"
+    ],
+    [
+      "h3",
+      "WOE Gear"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "tr",
+      "5363.png | Abysmal Knight Helm [1]"
+    ],
+    [
+      "tr",
+      "5172.png | Beret"
+    ],
+    [
+      "tr",
+      "2289.png | Poo Poo Hat"
+    ],
+    [
+      "tr",
+      "18600.png | Cat Ear Beret [1]"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "1549.png | Pile Bunker"
+    ],
+    [
+      "tr",
+      "13032.png | Mailbreaker [3]"
+    ],
+    [
+      "tr",
+      "13031.png | Swordbreaker [3]"
+    ],
+    [
+      "p",
+      "Combined with Ice Launcher and Magic Strings, this weapon is quite amazing for WOE due to Ice Launchers spammability under strings effect. Card with status ailment cards: Marina, Familiar, Magnolia, Metaller, Plankton, Requiem"
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "tr",
+      "15046.png | WoE Plate [1]"
+    ],
+    [
+      "tr",
+      "2394.png | Glorious Suit"
+    ],
+    [
+      "h4",
+      "Shield"
+    ],
+    [
+      "tr",
+      "2115.png Valkyrja's Shield [1] | 4253.png Thara Frog Card"
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "tr",
+      "2586.png | WoE Manteau [1]"
+    ],
+    [
+      "h4",
+      "Footgear"
+    ],
+    [
+      "tr",
+      "2483.png | WoE Greave [1]"
+    ],
+    [
+      "h4",
+      "Accessories"
+    ],
+    [
+      "tr",
+      "2772.png | Glorious Ring"
+    ],
+    [
+      "p",
+      "x2"
+    ],
+    [
+      "p",
+      "Kafra Carded accessories are helpful for elemental resist as well"
+    ],
+    [
+      "h3",
+      "Axe / HSCR Mechanic"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "tr",
+      "18973.png Old Driver Band [1] | (Increases Axe Tornado and Power Swing damage by 20% per 2 refine levels)"
+    ],
+    [
+      "tr",
+      "5208.png Rideword Hat [1]"
+    ],
+    [
+      "tr",
+      "18652.png Vanargand Helm [1]"
+    ],
+    [
+      "tr",
+      "18522.png Evil Marching Hat [1] | (for 7% more damage if upgraded to +9)"
+    ],
+    [
+      "tr",
+      "5907.png Sea Captain Hat [1] | (Adds damage which boosts Axe Tornado and Axe Boomerang DPS)"
+    ],
+    [
+      "tr",
+      "18856.png White Drooping Eddga Hat"
+    ],
+    [
+      "tr",
+      "with:"
+    ],
+    [
+      "tr",
+      "4468.png Dark Pinguicula Card"
+    ],
+    [
+      "tr",
+      "4458.png Duneyrr Card"
+    ],
+    [
+      "tr",
+      "4112.png Marduk Card"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "1377.png Hurricane Fury [1] | + | 4281.png Zipper Bear Card"
+    ],
+    [
+      "p",
+      "Best overall weapon for Axe Tornado."
+    ],
+    [
+      "tr",
+      "1384.png Veteran Axe [2] | + | 4115.png Hunter Fly Card"
+    ],
+    [
+      "p",
+      "HP gain weapon. For forging skill that the user has mastered, add max ATK +70."
+    ],
+    [
+      "p",
+      "28101.png Tornado Axe [1]"
+    ],
+    [
+      "p",
+      "Decent to great weapon specifically for Axe Tornado skill. Reduces cooldown by 1"
+    ],
+    [
+      "p",
+      "1396.png Vellum Guillotine"
+    ],
+    [
+      "p",
+      "A decent weapon even for PVM due to the high ATK."
+    ],
+    [
+      "p",
+      "1549.png Pile Bunker"
+    ],
+    [
+      "p",
+      "Great weapon for HSCR, and can wear a shield because it is a mace."
+    ],
+    [
+      "p",
+      "1387.png Giant Axe [1]"
+    ],
+    [
+      "p",
+      "Decent ATK, has a HSCR damage bonus."
+    ],
+    [
+      "p",
+      "28100.png Thanatos Axe [1]"
+    ],
+    [
+      "p",
+      "Decent ATK with hp/sp leech."
+    ],
+    [
+      "tr",
+      "1234.png | Moonlight Dagger"
+    ],
+    [
+      "tr",
+      "1369.png | Guillotine"
+    ],
+    [
+      "p",
+      "Recovering SP with Lava Flow and Axe Tornado."
+    ],
+    [
+      "p",
+      "/ Best Carded with:"
+    ],
+    [
+      "tr",
+      "4688.png | True Howard Alt-Eisen Card"
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "tr",
+      "15145.png Evil Dragon Armor [1] | Generally use for leeching purposes. Great default armor"
+    ],
+    [
+      "tr",
+      "15147.png Abusive Robe [1] | Armor to increase damage output. Best enchanted with Rune of Strength"
+    ],
+    [
+      "tr",
+      "15204.png Abyss Dress | Best armor against Shadow and Undead property and Demon and Undead race"
+    ],
+    [
+      "tr",
+      "15090.png Armor Of Gray [1] | High defense and Holy element resistance."
+    ],
+    [
+      "tr",
+      "2364.png Meteo Plate Armor [1] | This armor has high defense"
+    ],
+    [
+      "tr",
+      "2357.png Valkyrian Armor [1] | Only use if the indestructibility is needed"
+    ],
+    [
+      "tr",
+      "2375.png Diabolus Armor [1]"
+    ],
+    [
+      "tr",
+      "2376.png Assaulter Plate [1]"
+    ],
+    [
+      "tr",
+      "with"
+    ],
+    [
+      "tr",
+      "4337.png Porcellio Card"
+    ],
+    [
+      "tr",
+      "4031.png PecoPeco Card"
+    ],
+    [
+      "tr",
+      "4279.png Earth Deleter Card | Good for recovering SP with Axe Tornado"
+    ],
+    [
+      "p",
+      "/ For MVPing:"
+    ],
+    [
+      "tr",
+      "2345.png Lucius's Fierce Armor of Volcano [1]"
+    ],
+    [
+      "tr",
+      "2347.png Saphien's Armor of Ocean [1]"
+    ],
+    [
+      "tr",
+      "2349.png Aebecee's Raging Typhoon Armor [1]"
+    ],
+    [
+      "tr",
+      "with"
+    ],
+    [
+      "tr",
+      "4105.png Marc Card"
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "tr",
+      "2589.png Fallen Angel Wing [1] | Fighting Spirit enchants for more damage"
+    ],
+    [
+      "tr",
+      "2576.png Heroic Backpack [1]"
+    ],
+    [
+      "tr",
+      "2554.png Nidhoggur's Shadow Garb [1]"
+    ],
+    [
+      "tr",
+      "with"
+    ],
+    [
+      "tr",
+      "4133.png Raydric Card"
+    ],
+    [
+      "p",
+      "The garment and its card is a primary source of damage reduction. Heroic Backpack provides many damage boosting effects and can also be carded. Nidhoggur's Shadow Garb provides some elemental resist and a chance to leech SP when attacking."
+    ],
+    [
+      "h4",
+      "Footgear"
+    ],
+    [
+      "tr",
+      "22000.png Temporal Str Boots"
+    ],
+    [
+      "tr",
+      "22003.png Temporal Vit Boots"
+    ],
+    [
+      "tr",
+      "22014.png Enhanced Variant Shoes [1]"
+    ],
+    [
+      "tr",
+      "with"
+    ],
+    [
+      "tr",
+      "4160.png Firelock Soldier Card"
+    ],
+    [
+      "tr",
+      "4100.png Sohee Card"
+    ],
+    [
+      "tr",
+      "4435.png Zombie Slaughter Card"
+    ],
+    [
+      "h4",
+      "Accessories"
+    ],
+    [
+      "tr",
+      "2725.png Medal of Honor | x2 OR set bonus with | 2772.png Glorious Ring"
+    ],
+    [
+      "p",
+      "Medal of Honor is a powerful accessory that adds 5% more damage, +500 HP, and +50 SP. Glorious Ring is also useful for 10% damage reduction against certain elements, 300 HP, and 3% cast reduction. When combined, these two items has a set bonus, and have a total of 10% additional ATK/mATK, +10% resistance against certain elements, and +5% increase in rejuvenation from healing items."
+    ],
+    [
+      "tr",
+      "2655.png Bloodied Shackle Ball | + | 2408.png Shackles"
+    ],
+    [
+      "p",
+      "A good alternative for the ATK bonus, but can be heavy."
+    ],
+    [
+      "tr",
+      "2957.png Advanced Ring Of Flame Lord"
+    ],
+    [
+      "p",
+      "ATK+20 and Fire element resistance +10%."
+    ],
+    [
+      "p",
+      "Some great accessories for the ATK bonus, but can be heavy."
+    ],
+    [
+      "li",
+      "2910.png Bakonawa Agimat Tattoo"
+    ],
+    [
+      "li",
+      "28575.png Verus Core [1]"
+    ],
+    [
+      "li",
+      "28565.png Perverse Demon Mask [1]"
+    ],
+    [
+      "li",
+      "28531.png Blacksmith's Glove [1]"
+    ],
+    [
+      "li",
+      "28521.png Giant's Protection [1]"
+    ],
+    [
+      "li",
+      "28429.png Arquien's Necklace [1]"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

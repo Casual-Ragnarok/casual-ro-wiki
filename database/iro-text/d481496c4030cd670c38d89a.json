@@ -1,0 +1,93 @@
+{
+  "url": "https://irowiki.org/wiki/Redemptio",
+  "revision": 62571,
+  "history": "https://irowiki.org/wiki/Redemptio?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Information in this article has not been verified and may not be reliable. You can help iRO Wiki by editing it ."
+    ],
+    [
+      "tr",
+      "Reason: EXP requirement for maxed out characters nowadays."
+    ],
+    [
+      "tr",
+      "Redemptio"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 1"
+    ],
+    [
+      "tr",
+      "SP Cost: | 400"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.8 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 3.2 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 15x15"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "In order to gain this skill, the player has to complete a quest ."
+    ],
+    [
+      "p",
+      "Redemptio (Alt: Redemptio) is a 2nd class supportive skill available as Priest and High Priest. This skill can only be learned through a certain quest."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Sacrifices the caster to revive all party members around the caster with 50% of their Max HP. Afterwards, the caster's HP and SP are dropped to 1 and loses 1% of the required base experience to the next level. The experience loss is reduced by 0.2% for each party member that has been revived. If there is not enough experience, this skill will fail."
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The Cast Time can neither be interrupted nor reduced by DEX."
+    ],
+    [
+      "li",
+      "With 5 or more people, the experience cost is nullified."
+    ],
+    [
+      "li",
+      "Characters with maxed base level still receive experience which can be seen on the Character Select screen. This experience never decreases due to death, so it should continue to rise as the character obtains experience as usual. This experience is used when casting this skill; resurrecting less than five people will reduce the experience shown in the Character Select screen."
+    ],
+    [
+      "li",
+      "The experience required to resurrect is 1% of the 99,999,999 maximum, or equal to 1 million, as a whole; each person resurrected reduces the cost by 200,000 EXP."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

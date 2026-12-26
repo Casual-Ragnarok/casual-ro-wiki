@@ -1,0 +1,2185 @@
+{
+  "url": "https://irowiki.org/wiki/Card_Reference",
+  "revision": 83326,
+  "history": "https://irowiki.org/wiki/Card_Reference?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "This is a reference of cards which can be grouped according to their effects."
+    ],
+    [
+      "h2",
+      "Elemental Armor"
+    ],
+    [
+      "p",
+      "The following cards will endow your armor with a certain element. All of the elemental attributes are level 1. An armor with an innate element will have their element overwritten by the installed card."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Holy | Angeling Card | Holy"
+    ],
+    [
+      "tr",
+      "Ghost | Ghostring Card | Ghost"
+    ],
+    [
+      "tr",
+      "Poison | Argiope Card | Poisoning"
+    ],
+    [
+      "tr",
+      "Undead | Evil Druid Card | Deadly"
+    ],
+    [
+      "tr",
+      "Fire | Pasana Card | of Ifrit"
+    ],
+    [
+      "tr",
+      "Water | Pot Dofle Card | Aquarius"
+    ],
+    [
+      "tr",
+      "Swordfish Card | Aqua"
+    ],
+    [
+      "tr",
+      "Wind | Dokebi Card | of Zephyrus"
+    ],
+    [
+      "tr",
+      "Earth | Sandman Card | of Gnome"
+    ],
+    [
+      "tr",
+      "Shadow | Bathory Card | Evil"
+    ],
+    [
+      "h2",
+      "Damage Reduction (Shield)"
+    ],
+    [
+      "h3",
+      "By Race"
+    ],
+    [
+      "p",
+      "The following shield cards reduce received damage by 30% based on the race of the enemy."
+    ],
+    [
+      "tr",
+      "Race | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Demi Human | Thara Frog Card | Cranial"
+    ],
+    [
+      "tr",
+      "Brute | Orc Warrior Card | Brutal"
+    ],
+    [
+      "tr",
+      "Insect | Bigfoot Card | of Gargantua"
+    ],
+    [
+      "tr",
+      "Formless | Penomena Card | Fire-Proof"
+    ],
+    [
+      "tr",
+      "Demon | Khalitzburg Card | from Hell"
+    ],
+    [
+      "tr",
+      "Undead | Teddy Bear Card | of Requiem"
+    ],
+    [
+      "tr",
+      "Fish | Rafflesia Card | Homer's"
+    ],
+    [
+      "tr",
+      "Plant | Alnoldi Card | Flora"
+    ],
+    [
+      "tr",
+      "Dragon | Sky Petite Card | of Dragoon"
+    ],
+    [
+      "tr",
+      "Angel | Anubis Card | Satanic"
+    ],
+    [
+      "h3",
+      "By Two Race"
+    ],
+    [
+      "p",
+      "The following shield cards reduce received damage by 20% from 2 possible enemy races."
+    ],
+    [
+      "tr",
+      "Race | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Brute & Undead | Nightmare Arclouse Card | Undead Animal's"
+    ],
+    [
+      "tr",
+      "Formless & Demon | Neo Punk Card | Invisible Horror"
+    ],
+    [
+      "h3",
+      "By Size"
+    ],
+    [
+      "p",
+      "The following shield cards reduce received damage based on the size of the enemy."
+    ],
+    [
+      "tr",
+      "Size | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Small | Mysteltainn Card (25%) | Anti-small"
+    ],
+    [
+      "tr",
+      "Medium | Ogretooth Card (25%) | Anti-medium"
+    ],
+    [
+      "tr",
+      "Large | Executioner Card (25%) | Anti-large"
+    ],
+    [
+      "tr",
+      "Small , Medium & Large | Hodremlin Card (15%, / also has chance to proc +30 Perfect Dodge for 10 secs) / | Resistant"
+    ],
+    [
+      "tr",
+      "Ominous Turtle General Card (25%, / additional 5% reduction when equipped with Turtle General Card ) | of Turtle Shell"
+    ],
+    [
+      "tr",
+      "Small & Medium | Scout Basilisk Card (5%) | Strong Willed"
+    ],
+    [
+      "tr",
+      "Medium & Large | Charge Basilisk Card (20%, / Increases damage received from Small size attackers by 15%.) | Toughness"
+    ],
+    [
+      "tr",
+      "Khalitzburg Knight Card (25%, / additional 5% reduction when equipped with White Knight Card ) | Knight's"
+    ],
+    [
+      "h3",
+      "By Monster Element"
+    ],
+    [
+      "p",
+      "The following shield cards reduce received damage by 20% based on the enemy's element and increase inflicted damage against enemies of the same respective element by 5%. Please note that these cards do NOT reduce a certain element; they reduce damage based on what element the MONSTER is."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Neutral | Tatacho Card | of Basis"
+    ],
+    [
+      "tr",
+      "Earth | Draco Card | of Underneath"
+    ],
+    [
+      "tr",
+      "Holy | Cornus Card | of Damned"
+    ],
+    [
+      "tr",
+      "Poison | Centipede Card | of Envenom"
+    ],
+    [
+      "tr",
+      "Shadow | Dark Shadow Card | of Hallowed"
+    ],
+    [
+      "tr",
+      "Water | Aqua Elemental Card | of Saharic"
+    ],
+    [
+      "tr",
+      "Wind | Luciola Vespa Card | of Windy"
+    ],
+    [
+      "tr",
+      "Fire | Fire Golem Card | Flame Eater"
+    ],
+    [
+      "p",
+      "The following shield cards reduce received damage by 30% based on the enemy's element. Please note that these cards do NOT reduce a certain element; they reduce damage based on what element the MONSTER is."
+    ],
+    [
+      "tr",
+      "Wind | Les Card | of Windness"
+    ],
+    [
+      "tr",
+      "Fire | Muspellskoll Card | Muspelheim"
+    ],
+    [
+      "h3",
+      "Special Reductions"
+    ],
+    [
+      "p",
+      "The following shield cards reduce received damage based on special/multiple properties."
+    ],
+    [
+      "tr",
+      "Effect | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Reduces damage from Boss monsters by 40%. But increases damage from other monsters and players by 40%. | Alice Card | of Royal Guard"
+    ],
+    [
+      "tr",
+      "Reduces damage from Normal monsters by 25%. But increases damage from Boss monsters by 50%. | Gaster Card | of Zero Guard"
+    ],
+    [
+      "tr",
+      "Reduces damage from Shadow and Undead element monsters by 30%. But increases damage from Holy and Fire element monsters by 30%. | Evil Shadow Card | of Evil Shadow"
+    ],
+    [
+      "tr",
+      "Reduces damage received from ranged attacks by 35%. | Horn Card | Heavy"
+    ],
+    [
+      "tr",
+      "Reduces damage from WoE 1 guardians by 50%. | Mi Gao Card | Charging"
+    ],
+    [
+      "h2",
+      "Damage Reduction (Other)"
+    ],
+    [
+      "h3",
+      "By Element (garment)"
+    ],
+    [
+      "p",
+      "The following garment cards reduce received damage based on the attack's element."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Earth | Hode Card (30%) | Glorious"
+    ],
+    [
+      "tr",
+      "Kades Card (50%) | of Devilish"
+    ],
+    [
+      "tr",
+      "Fire | Jakk Card (30%) | Flameguard"
+    ],
+    [
+      "tr",
+      "Kades Card (50%) | of Devilish"
+    ],
+    [
+      "tr",
+      "Ghost | Marionette Card (30%) | of Ghost"
+    ],
+    [
+      "tr",
+      "Neutral | Orc Baby Card (10%) / Refine Bonus : Adds an extra 5% Neutral reduction when the garment is refined to +9 or higher. | Extra-High Level"
+    ],
+    [
+      "tr",
+      "Noxious Card (10%) | Anti-Sniping"
+    ],
+    [
+      "tr",
+      "Harpy Card (15%) | Vicious"
+    ],
+    [
+      "tr",
+      "Nightmare Ancient Mummy Card (15%) / Set Bonus : Adds an extra 5% Neutral reduction when equipped with Nightmare Mummy Card . | Flame"
+    ],
+    [
+      "tr",
+      "Faceworm Larva Card (15%) / Set Bonus : Adds an extra 5% Neutral reduction when equipped with Faceworm Egg Card . | Glacial"
+    ],
+    [
+      "tr",
+      "Arc Elder Card (15%) / Set Bonus : Adds an extra 5% Neutral reduction when equipped with Time Keeper Card . | Skinny"
+    ],
+    [
+      "tr",
+      "Raydric Card (20%) | Immune"
+    ],
+    [
+      "tr",
+      "Deviling Card (50%) / Increases damage received from all other elements by 50% unless compounded to an Etran's Undershirt . | Deviant"
+    ],
+    [
+      "tr",
+      "Poison | Myst Card (30%) | Innoxious"
+    ],
+    [
+      "tr",
+      "Shadow | Isis Card (30%) | Divine"
+    ],
+    [
+      "tr",
+      "Kades Card (50%) | of Devilish"
+    ],
+    [
+      "tr",
+      "Undead | Orc Zombie Card (30%) | Angelic"
+    ],
+    [
+      "tr",
+      "Kades Card (50%) | of Devilish"
+    ],
+    [
+      "tr",
+      "Water | Marse Card (30%) | Genie's"
+    ],
+    [
+      "tr",
+      "Kades Card (50%) | of Devilish"
+    ],
+    [
+      "tr",
+      "Wind | Dustiness Card (30%) | of Warmth"
+    ],
+    [
+      "tr",
+      "Kades Card (50%) | of Devilish"
+    ],
+    [
+      "h3",
+      "By Element (headgear)"
+    ],
+    [
+      "p",
+      "The following cards provide elemental resist in headgear. Two can be used and stacked (upper + mid) to provide double the resist."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Undead | Permeter (15%) | Anti-Evil"
+    ],
+    [
+      "tr",
+      "Fire | Leib Olmai (10%) | Red Stone"
+    ],
+    [
+      "tr",
+      "Water | Leaf Cat (10%) | Blue Stone"
+    ],
+    [
+      "tr",
+      "Wind | Giant Hornet (10%) | Yellow Stone"
+    ],
+    [
+      "tr",
+      "Earth | Gierth (15%) | Order"
+    ],
+    [
+      "tr",
+      "Dryad (10%) | Green Stone"
+    ],
+    [
+      "tr",
+      "Shadow | Permeter (15%) | Anti-Evil"
+    ],
+    [
+      "h2",
+      "Damage Increase"
+    ],
+    [
+      "h3",
+      "By Size (weapon), Physical"
+    ],
+    [
+      "p",
+      "The following weapon cards increase inflicted physical damage by 15% based on the enemy's size. Some of these cards also add 5 ATK."
+    ],
+    [
+      "tr",
+      "Size | Card | Prefix"
+    ],
+    [
+      "tr",
+      "Small | Desert Wolf Card | Gigantic"
+    ],
+    [
+      "tr",
+      "Agnes Lugenburg Card | Lugenburg"
+    ],
+    [
+      "tr",
+      "Medium | Skeleton Worker Card | Boned"
+    ],
+    [
+      "tr",
+      "Large | Minorous Card | Titan"
+    ],
+    [
+      "h3",
+      "By Two Size (weapon), Physical"
+    ],
+    [
+      "p",
+      "The following weapon cards increase inflicted physical damage based on the 2 size of the enemy."
+    ],
+    [
+      "tr",
+      "Size | ATK Bonus | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Small & Medium | 20% | Diligent Soldier Andre Card | Royal Spawn"
+    ],
+    [
+      "tr",
+      "Small & Large | 25% | Chaotic Ghostring Card | Ghost"
+    ],
+    [
+      "tr",
+      "Medium & Large | 20% | White Knight Card | Knight's"
+    ],
+    [
+      "tr",
+      "30% | Polluted Wander Man Card | Heavy Blade"
+    ],
+    [
+      "h3",
+      "By Race (weapon), Physical"
+    ],
+    [
+      "p",
+      "The following weapon cards increase inflicted physical damage by 20% (15% for Jurgen Wigner Card) based on the race of the enemy."
+    ],
+    [
+      "tr",
+      "Race | Card | Prefix"
+    ],
+    [
+      "tr",
+      "Demi Human | Hydra Card | Bloody"
+    ],
+    [
+      "tr",
+      "Brute | Goblin Card | Clamorous"
+    ],
+    [
+      "tr",
+      "Jurgen Wigner Card | Wigner"
+    ],
+    [
+      "tr",
+      "Insect | Caramel Card | Insecticide"
+    ],
+    [
+      "tr",
+      "Diligent Andre Larva Card | Spawn"
+    ],
+    [
+      "tr",
+      "Formless | Pecopeco Egg Card | Beholder"
+    ],
+    [
+      "tr",
+      "Demon | Strouf Card | Decussate"
+    ],
+    [
+      "tr",
+      "Undead | Pom Spider Card | Exorcism"
+    ],
+    [
+      "tr",
+      "Fish | Flora Card | Fisher"
+    ],
+    [
+      "tr",
+      "Plant | Scorpion Card | Chemical"
+    ],
+    [
+      "tr",
+      "Dragon | Earth Petite Card | Dragoon"
+    ],
+    [
+      "tr",
+      "Angel | Butoijo Card | Seraphim"
+    ],
+    [
+      "h3",
+      "By Two Race (weapon), Physical"
+    ],
+    [
+      "p",
+      "The following weapon cards increase inflicted physical damage by 10% based on the 2 race of the enemy."
+    ],
+    [
+      "tr",
+      "Race | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Brute & Undead | Nightmare Minorous Card | Grave Keeper's"
+    ],
+    [
+      "tr",
+      "Formless & Demon | Big Bell Card | Vibrating"
+    ],
+    [
+      "h3",
+      "By Two Race (armor), Physical"
+    ],
+    [
+      "p",
+      "The following armor cards increase inflicted physical damage by 40% based on the 2 race of the enemy."
+    ],
+    [
+      "tr",
+      "Race | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Brute & Insect | Boitata Card | Python"
+    ],
+    [
+      "tr",
+      "Dragon & Undead | Bone Detardeurus Card | Dragon Killer"
+    ],
+    [
+      "tr",
+      "Angel & Demon | Gloom Under Night Card | Abyss"
+    ],
+    [
+      "tr",
+      "Formless & Plant | Jewel Ungoliant Card | Solid Break"
+    ],
+    [
+      "h3",
+      "By Element (weapon), Physical"
+    ],
+    [
+      "p",
+      "The following cards add 20% damage of physical attacks against the element it targets."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Fire | Vadon Card | Flammable"
+    ],
+    [
+      "tr",
+      "Water | Drainliar Card | Saharic"
+    ],
+    [
+      "tr",
+      "Wind | Mandragora Card | Windy"
+    ],
+    [
+      "tr",
+      "Earth | Kaho Card | Underneath"
+    ],
+    [
+      "tr",
+      "Holy | Orc Skeleton Card | Damned"
+    ],
+    [
+      "tr",
+      "Shadow | Santa Poring Card | Hallowed"
+    ],
+    [
+      "tr",
+      "Poison | Anacondaq Card | Envenom"
+    ],
+    [
+      "tr",
+      "Ghost | Mao Guai Card | of Exorcism"
+    ],
+    [
+      "tr",
+      "Undead | Scorpion King Card (Currently unavailable in iRO) | Divine"
+    ],
+    [
+      "h3",
+      "By Two Element (armor), Physical"
+    ],
+    [
+      "p",
+      "The following armor cards increase inflicted physical damage by 40% based on the 2 element of the enemy."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Wind & Earth | Boitata Card | Python"
+    ],
+    [
+      "tr",
+      "Undead & Ghost | Bone Detardeurus Card | Dragon Killer"
+    ],
+    [
+      "tr",
+      "Holy & Shadow | Gloom Under Night Card | Abyss"
+    ],
+    [
+      "tr",
+      "Fire & Water | Jewel Ungoliant Card | Solid Break"
+    ],
+    [
+      "h3",
+      "By Element (garment), Physical"
+    ],
+    [
+      "p",
+      "The following cards will provide +5 ATK, and increases critical rate in +15 in a determinate race and provides 10% damage increase in a certain element."
+    ],
+    [
+      "tr",
+      "Element | Race | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Earth | Brute and Plant | Magmaring Card | Scorching"
+    ],
+    [
+      "tr",
+      "Water | Fish | Roween Card | Breeze"
+    ],
+    [
+      "h3",
+      "By Race (accessory), Physical"
+    ],
+    [
+      "p",
+      "The following accessory cards increase inflicted physical damage by 5% based on the race of the enemy."
+    ],
+    [
+      "tr",
+      "Race | Card | Prefix"
+    ],
+    [
+      "tr",
+      "Formless | Mutant Twin Caput Card | Natural Piercing"
+    ],
+    [
+      "tr",
+      "Demon | Dolor Card | Evil Piercing"
+    ],
+    [
+      "tr",
+      "Cursed Raydric Archer Card | Undead Slayer's"
+    ],
+    [
+      "tr",
+      "Undead | Cursed Raydric Card | Exorcist's"
+    ],
+    [
+      "tr",
+      "Dragon | Bone Ferus Card | Dragon Slayer's"
+    ],
+    [
+      "tr",
+      "Brute | Bone Acidus Card | Poacher's"
+    ],
+    [
+      "h3",
+      "By Size (weapon), Magic"
+    ],
+    [
+      "p",
+      "The following weapon cards increase inflicted magical damage by 15% based on the enemy's size. Some of these cards also add 5 MATK."
+    ],
+    [
+      "tr",
+      "Size | Card | Prefix"
+    ],
+    [
+      "tr",
+      "Small | Nihil M. Heine Card | Heine"
+    ],
+    [
+      "tr",
+      "Medium | Soul Fragment Card | Proper"
+    ],
+    [
+      "tr",
+      "Large | Colorful Teddy Bear Card | Lumping"
+    ],
+    [
+      "h3",
+      "By Race (weapon), Magic"
+    ],
+    [
+      "p",
+      "The following weapon cards increase inflicted magic damage by 10% (15% for Spica Nerius Card) based on the race of the enemy."
+    ],
+    [
+      "tr",
+      "Race | Card | Prefix"
+    ],
+    [
+      "tr",
+      "Angel | Dolor of Thanatos Card | Darkness"
+    ],
+    [
+      "tr",
+      "Brute | Bradium Golem Card | Carnivore"
+    ],
+    [
+      "tr",
+      "Spica Nerius Card | Nerius"
+    ],
+    [
+      "tr",
+      "Demi Human | Zakudam Card | Mortal"
+    ],
+    [
+      "tr",
+      "Demon | Hell Apocalypse Card | Demonic"
+    ],
+    [
+      "tr",
+      "Angelgiold Card | Holy Twinkle"
+    ],
+    [
+      "tr",
+      "Dragon | Draco Egg Card | Draco"
+    ],
+    [
+      "tr",
+      "Fish | Naga Card | Marine"
+    ],
+    [
+      "tr",
+      "Formless | Cobalt Mineral Card | Intangible"
+    ],
+    [
+      "tr",
+      "Insect | Pinguicula Card | Entomic"
+    ],
+    [
+      "tr",
+      "Plant | Nepenthes Card | Botany"
+    ],
+    [
+      "tr",
+      "Undead | Ancient Tree Card | Undead"
+    ],
+    [
+      "h3",
+      "By Race (headgear), Magic"
+    ],
+    [
+      "p",
+      "The following cards increase inflicted magic damage by 10% (additional 5% if the headgear is +9) against the race it targets."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Brute | Jaguar Card | Hunter's"
+    ],
+    [
+      "tr",
+      "Insect | Toucan Card | Insect Collector's"
+    ],
+    [
+      "tr",
+      "Demon | Uzhas Card | Demon Hunter"
+    ],
+    [
+      "h3",
+      "By Element (headgear), Magic"
+    ],
+    [
+      "p",
+      "The following cards increase inflicted magical damage of an element by 5% (additional 5% if the headgear is +9)."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Fire | Lichtern Red Card | of Fire"
+    ],
+    [
+      "tr",
+      "Wind | Tikbalang Card | of Wind"
+    ],
+    [
+      "tr",
+      "Water | Lichtern Blue Card | of Water"
+    ],
+    [
+      "tr",
+      "Earth | Lichtern Green Card | of Earth"
+    ],
+    [
+      "tr",
+      "Ghost | Lichtern Yellow Card | of Telekinesis"
+    ],
+    [
+      "tr",
+      "Holy | Mutant Heart Hunter Sanare Card | of Holy Power"
+    ],
+    [
+      "tr",
+      "Neutral | Plaga Card | of Immortal"
+    ],
+    [
+      "tr",
+      "Poison | Diligent Vitata Card | Double Heal"
+    ],
+    [
+      "p",
+      "The following cards increase inflicted magical damage of an element by 7% and provides 15 MATK."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Fire | Fillia Card | Hellfire"
+    ],
+    [
+      "tr",
+      "Wind | Litus Card | Gale"
+    ],
+    [
+      "tr",
+      "Water | Vanilaqus Card | Torrent"
+    ],
+    [
+      "tr",
+      "Earth | Fulgor Card | Earthquake"
+    ],
+    [
+      "tr",
+      "Poison | Venedi Card | Venomous"
+    ],
+    [
+      "tr",
+      "Holy | Deadre Card | of High Holy Power"
+    ],
+    [
+      "tr",
+      "Shadow | Lava Eater Card | Deep Darkness"
+    ],
+    [
+      "tr",
+      "Neutral | Plagarion Card | of High Immortal"
+    ],
+    [
+      "h3",
+      "By Element (weapon), Magic"
+    ],
+    [
+      "p",
+      "The following cards increase inflicted magic damage by 3% (5% if the weapon is +7, 7% if the weapon is +9) against the element it targets."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Fire | Fruit Pom Spider Card | Blaze"
+    ],
+    [
+      "tr",
+      "Water | Curupira Card | Tidal Wave"
+    ],
+    [
+      "tr",
+      "Wind | Jungle Mandragora Card | Gust"
+    ],
+    [
+      "tr",
+      "Earth | Fire Frilldora Card | Searing"
+    ],
+    [
+      "tr",
+      "Neutral | Firm Lava Golem Card | Nowhere"
+    ],
+    [
+      "h3",
+      "By Race (armor), Magical"
+    ],
+    [
+      "p",
+      "The following cards increase inflicted magical damage by 75% based on the race of the enemy. These cards also increases damage taken from that race by 25%."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Angel | Schulang Card | Angel Killer"
+    ],
+    [
+      "tr",
+      "Demon | Twisted God Card | Devil Killer"
+    ],
+    [
+      "h3",
+      "By Element (garment), Magic"
+    ],
+    [
+      "p",
+      "The following cards increase inflicted magic damage of 1 predetermined element by 3% for each refine of the compounded garment, and reduce incoming Neutral property attacks by 15%. These will also give an additional 5% reduction from incoming Neutral property attacks when worn together with a different specified card."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Fire | Nightmare Ancient Mummy Card | Flame"
+    ],
+    [
+      "tr",
+      "Water | Faceworm Larva Card | Glacial"
+    ],
+    [
+      "tr",
+      "Earth | Arc Elder Card | Skinny"
+    ],
+    [
+      "tr",
+      "Wind | Abysmal Phen Card | of Fish Killer"
+    ],
+    [
+      "tr",
+      "Ghost |  | "
+    ],
+    [
+      "tr",
+      "Neutral | Purple Pitaya Card | Shapeless"
+    ],
+    [
+      "tr",
+      "Poison |  | "
+    ],
+    [
+      "tr",
+      "Holy | Yellow Pitaya Card | Holy"
+    ],
+    [
+      "h3",
+      "By Two Element (garment), Magical"
+    ],
+    [
+      "p",
+      "The following cards increase inflicted magical damage of 2 elements by 100%. These cards also increases damage taken from all elements by 30%."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Water & Earth | Polluted Queen Spider Card | Orb of Queen Spider"
+    ],
+    [
+      "tr",
+      "Fire & Shadow | Abysmal Witch Card | of Abyss Witch"
+    ],
+    [
+      "tr",
+      "Wind & Ghost | Gioia Card | Educe"
+    ],
+    [
+      "tr",
+      "Holy & Neutral | Phantom of Himmelmez Card | of Fallen Angel"
+    ],
+    [
+      "tr",
+      "Poison & Undead |  | "
+    ],
+    [
+      "h3",
+      "By Elements (shoes), Magic"
+    ],
+    [
+      "p",
+      "The following cards increase Matk by 3% and increase inflicted magic damage with up to 2 elements by 5%."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Earth & Neutral | Dio Anemos Card | Anemos"
+    ],
+    [
+      "tr",
+      "Fire & Holy | Geffen Thief Card | Shoplifter"
+    ],
+    [
+      "tr",
+      "Wind & Water | Ordre Card | Ordre"
+    ],
+    [
+      "tr",
+      "Holy (also boost heal effectiven﻿ess by 5%) | Rechenier Card | Licheniyes"
+    ],
+    [
+      "p",
+      "The following cards increase inflicted magic damage with up to 2 elements by 10%."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Earth & Neutral | Midnight Dio Anemos Card | Midnight Anemos"
+    ],
+    [
+      "tr",
+      "Midnight Fay Kanavian Card | Midnight Kanavian"
+    ],
+    [
+      "tr",
+      "Fire & Holy | Midnight Shoplifter Card | Midnight Shoplifter"
+    ],
+    [
+      "tr",
+      "Wind & Water | Midnight Ordre Card | Midnight Ordre"
+    ],
+    [
+      "tr",
+      "Holy (also boost heal effectiven﻿ess by 20%) | Midnight Licheniyes Card | Midnight Licheniyes"
+    ],
+    [
+      "h3",
+      "By Two Races (shoes), Magic"
+    ],
+    [
+      "p",
+      "The following armor cards increase inflicted magical damage by 50% based on the 2 race of the enemy."
+    ],
+    [
+      "tr",
+      "Race | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Demon & Formless | Death Witch Card | of Death Witch"
+    ],
+    [
+      "tr",
+      "Demi Human & Angel | Fallen Bishop Card | Arrogant"
+    ],
+    [
+      "tr",
+      "Fish & Insect | R001-Bestia Card | of Water Bug"
+    ],
+    [
+      "tr",
+      "Undead & Dragon | The One Card | Undead Dragon Hunter's"
+    ],
+    [
+      "h3",
+      "By Two Elements (accessory), Magic"
+    ],
+    [
+      "p",
+      "The following cards increase inflicted magical damage of 2 elements by 20%."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Fire & Earth | Mavka Card | Land Blast"
+    ],
+    [
+      "tr",
+      "Water & Holy | Headless Mule Card | Aqua Benedict"
+    ],
+    [
+      "tr",
+      "Wind & Ghost | Elvira Card | Psychic"
+    ],
+    [
+      "tr",
+      "Neutral & Shadow | Dy Card | Dwigh"
+    ],
+    [
+      "tr",
+      "Poison & Undead | Jennifer Card | Poison Dead"
+    ],
+    [
+      "h3",
+      "By Elements (left accessory), Magic"
+    ],
+    [
+      "p",
+      "The following cards increase inflicted magical damage of an element by 35% and increase SP cost by 10%."
+    ],
+    [
+      "tr",
+      "Element | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Fire | Lava Toad Card | High Blast"
+    ],
+    [
+      "tr",
+      "Water |  | "
+    ],
+    [
+      "tr",
+      "Wind | Firewind Kite Card | High Wind"
+    ],
+    [
+      "tr",
+      "Earth | Ash Toad Card | Magic Ground"
+    ],
+    [
+      "tr",
+      "Neutral | Ashhopper Card | High Immortal"
+    ],
+    [
+      "tr",
+      "Shadow |  | "
+    ],
+    [
+      "tr",
+      "Ghost |  | "
+    ],
+    [
+      "tr",
+      "Poison |  | "
+    ],
+    [
+      "h3",
+      "Special Additions"
+    ],
+    [
+      "p",
+      "The following cards increase inflicted physical damage based on other properties."
+    ],
+    [
+      "tr",
+      "Equipment Slot | Effect | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Weapon | Increases physical damage on Boss monsters by 25%. | Abysmal Knight Card | Liberation"
+    ],
+    [
+      "tr",
+      "Weapon | Increase physical damage against Demon and Undead races monster by 30%. / Also gives Atk + 20. | Lord Sakray Card | Salvation"
+    ],
+    [
+      "tr",
+      "Headgear | Increases damage against Poison element targets by 30%. / Also ignores 30% of the defense of Plant race monsters. | Engkanto Card | of Poison Grass"
+    ],
+    [
+      "h2",
+      "Level of upgrade"
+    ],
+    [
+      "h3",
+      "Weapon Refine, Atk & Matk"
+    ],
+    [
+      "p",
+      "The following cards give Atk + 5 and Matk + 5. When compounded on a specific weapon type, gives a bonus of Atk + 20 and Matk + 20 when refined to +10, and an additional bonus of Atk + 20 and Matk + 20 when refined to +14 or higher."
+    ],
+    [
+      "tr",
+      "Card | Weapon Type | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Cowraiders Class 3 Card | Sword | Sharp Sword"
+    ],
+    [
+      "tr",
+      "Faithful Manager Card | Book | of Librarian"
+    ],
+    [
+      "tr",
+      "Payon Soldier Card | Spear | Infante"
+    ],
+    [
+      "h3",
+      "Weapon Refine, Aspd"
+    ],
+    [
+      "p",
+      "The following cards boost Atk, gives a bonus of Aspd + 1 when refined to +10, and an additional bonus of Aspd + 1 when refined to +14 or higher."
+    ],
+    [
+      "tr",
+      "Card | Weapon Type | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Soheon Card | Dagger | Short Cut"
+    ],
+    [
+      "tr",
+      "Beholder Master Card | Bow | Straight Shooting"
+    ],
+    [
+      "tr",
+      "Fanat Card | Two-Handed Sword | Sweeping"
+    ],
+    [
+      "h3",
+      "Weapon Refine & Type"
+    ],
+    [
+      "p",
+      "The following cards boost either melee, long ranged, or magical damage based on the weapon type and refine rate."
+    ],
+    [
+      "tr",
+      "Card | Weapon Type | Damage Boost Type | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Rekenber Guard Card | Dagger / One Handed Sword / Two Handed Sword | Melee | Guardman"
+    ],
+    [
+      "tr",
+      "Rekenber High Guard Card | Spear | Ranged | High Guardman"
+    ],
+    [
+      "tr",
+      "Regenschirm Scientist Card | Two Handed Staff | Magical | Magic Guardman"
+    ],
+    [
+      "h3",
+      "High"
+    ],
+    [
+      "p",
+      "The following cards give a certain status increase and an additional boost when its equipment has an upgrade level of +9 or higher."
+    ],
+    [
+      "tr",
+      "Card | Equipment Type | Effect | Additional Effect at High Upgrade | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Apocalypse Card | Armor | +2 VIT | +800 Max HP | Prime"
+    ],
+    [
+      "tr",
+      "Carat Card | Headgear | +2 INT | +150 Max SP | Maestro"
+    ],
+    [
+      "tr",
+      "Firelock Soldier Card | Footgear | +2 STR | +10% Max HP and Max SP | Superior"
+    ],
+    [
+      "tr",
+      "Freezer Card | Footgear | Max HP + 300 | Bash damage + 10% | Sword-Master's"
+    ],
+    [
+      "tr",
+      "Kathryne Keyron Card | Headgear | Reduces variable cast time by the refinement level as a percentage. | MATK + 2% | of Caster"
+    ],
+    [
+      "tr",
+      "Nine Tail Card | Garment | +2 AGI | +20 Flee | De Luxe"
+    ],
+    [
+      "tr",
+      "Orc Baby Card | Garment | +10 Flee / 10% neutral resistance | +5 Flee / Additional 5% neutral resistance | Extra High Level"
+    ],
+    [
+      "tr",
+      "Sting Card | Shield | +2 DEF | +5 MDEF | Supreme"
+    ],
+    [
+      "h3",
+      "Low"
+    ],
+    [
+      "p",
+      "The following cards give a certain status increase and an additional boost when its equipment has an upgrade level of +4 or lower."
+    ],
+    [
+      "tr",
+      "Card | Equipment Type | Effect | Additional Effect at Low Upgrade | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Blue Acidus Card | Headgear | +40 Max SP | +40 Max SP , / +5% SP Recovery | Low Level"
+    ],
+    [
+      "tr",
+      "Gold Acidus Card | Footgear | +4% Max SP , / +4% Max HP | +4% Max SP , / +4% Max HP , / +5% SP Recovery | Low Level"
+    ],
+    [
+      "tr",
+      "Kavach Icarus Card | Garment | +10 Flee | +10 Flee , / +1 Perfect Dodge | Low Level"
+    ],
+    [
+      "h2",
+      "Stats"
+    ],
+    [
+      "h3",
+      "Attributes every 10 Base Stats (Garment)"
+    ],
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "p",
+      "The following cards increase certain attributes, depending on the amount of a base Stat. Each card increases Critical Damage, ASPD, Long Ranged Attack, or MATK for every 10 points of a specific base Stat. The stats only calculates the base points; bonuses from job levels, buffs or other equipment do not apply."
+    ],
+    [
+      "tr",
+      "Card | Base Stat to Increase | Bonus Attribute every 10 Stat | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Wakwak Card | STR | ATK + 5 | of Power"
+    ],
+    [
+      "tr",
+      "Jejeling Card | VIT | MHP + 200 | of Life"
+    ],
+    [
+      "tr",
+      "Petal Card | LUK | Critical Damage + 1% | of Fatal"
+    ],
+    [
+      "tr",
+      "Cenere Card | AGI | Attack Speed + 1% | of Acid"
+    ],
+    [
+      "tr",
+      "Menblatt Card | DEX | Ranged Attack Damage + 1% | of Shooter"
+    ],
+    [
+      "tr",
+      "Antique Book Card | INT | MATK + 5 | of Intellectual"
+    ],
+    [
+      "p",
+      "There is also a different set of these types of cards where the bonus for each 10 points of base Stat are not as potent, but provides a really strong bonus to offset it when reaching 120 base Stat. / These cards also give an attack speed bonus (reduces delay after attack by 1%) for each 10 points of the specified Stat."
+    ],
+    [
+      "tr",
+      "Card | Base Stat to Increase | Bonus Attribute every 10 Stat | Add-on Bonus at 120 Stat | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Rockridge Cramp Card | STR | Atk + 3 | Atk + 40 | Dirty"
+    ],
+    [
+      "tr",
+      "Sinister Dwelling Obsidian Card | AGI | Flee + 3 | Aspd + 1 | of Obsidian"
+    ],
+    [
+      "tr",
+      "Ancient Stalactic Golem Card | VIT | Max HP + 150 | Global cast delay - 3% | of Stalactic"
+    ],
+    [
+      "tr",
+      "Rockridge Arclouse Card | INT | MAtk + 3 | MAtk + 40 | Marsh"
+    ],
+    [
+      "tr",
+      "Ancient Wootan Shooter Card | DEX | Bow Damage + 1% | Atk + 40 | of Wootan Shooter"
+    ],
+    [
+      "tr",
+      "Ancient Stone Shooter Card | LUK | Critical Damage + 1% | Critical Damage + 5% | of Stone Shooter"
+    ],
+    [
+      "p",
+      "These cards provide bonus for each 10 points of base Stat, and provides additional bonus when reaching 125 base Stat."
+    ],
+    [
+      "tr",
+      "Card | Base Stat to Increase | Bonus Attribute every 10 Stat | Add-on Bonus at 125 Stat | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Napeo Card | INT | MAtk + 5 | MAtk + 60 | of High Intelligence"
+    ],
+    [
+      "tr",
+      "Galensis Card | LUK | Crit + 2 | Critical Damage + 30% | of High Lucky"
+    ],
+    [
+      "h3",
+      "Stat switching (Armor)"
+    ],
+    [
+      "p",
+      "The following cards increase a certain stat, dependent on the amount of a different stat. Each card increases a stat by 1 for every 18 points in another. The compared stat only calculates the base points; bonuses from job levels, buffs or other equipment do not apply."
+    ],
+    [
+      "tr",
+      "Card | Increased Stat | Compared Stat | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Venatu Card | LUK | AGI | of Luck Switching"
+    ],
+    [
+      "tr",
+      "Egnigem Cenia Card | STR | INT | of Power Switching"
+    ],
+    [
+      "tr",
+      "Ancient Mimic Card | AGI | LUK | of Agility Switching"
+    ],
+    [
+      "tr",
+      "Dame of Sentinel Card | DEX | VIT | of Dexterity Switching"
+    ],
+    [
+      "tr",
+      "Mistress of Shelter Card | INT | STR | of Intelligence Switching"
+    ],
+    [
+      "tr",
+      "Obsidian Card | VIT | DEX | of Vital Switching"
+    ],
+    [
+      "h3",
+      "Stat per upgrade"
+    ],
+    [
+      "p",
+      "The following cards increase a certain stat by 1 for each upgrade level of the equipment it is slotted into. However, it also reduces it for a fixed amount."
+    ],
+    [
+      "tr",
+      "Stat | Card | Base Reduction | Prefix or Suffix | Equipment Type"
+    ],
+    [
+      "tr",
+      "STR | Seyren Windsor Card | -6 STR | of Lost Power | Headgear"
+    ],
+    [
+      "tr",
+      "VIT | Dimik Card | -5 VIT | Weakening | Armor"
+    ],
+    [
+      "tr",
+      "INT | Despero of Thanatos Card | -6 INT | Thickheaded | Shield"
+    ],
+    [
+      "tr",
+      "LUK | Green Maiden Card | -5 LUK | Cursed | Garment"
+    ],
+    [
+      "tr",
+      "AGI | Odium of Thanatos Card | -5 AGI | of Slowness | Footgear"
+    ],
+    [
+      "h2",
+      "Item-dropping"
+    ],
+    [
+      "h3",
+      "Food (accessory)"
+    ],
+    [
+      "p",
+      "The following accessory cards cause level 3 food items to drop at a 0.5% chance when monsters of certain races are killed with physical attacks."
+    ],
+    [
+      "tr",
+      "Food | Card | Race | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Tentacle Cheese Gratin ( AGI ) | Anopheles Card | Insect | of Value"
+    ],
+    [
+      "tr",
+      "Fried Sweet Potato ( LUK ) | Baroness of Retribution Card | Angel | Snack"
+    ],
+    [
+      "tr",
+      "Bomber Steak ( STR ) | Gremlin Card | Brute | Health"
+    ],
+    [
+      "tr",
+      "Honey Herbal Tea ( INT ) | Dragon Egg Card | Dragon | Drink"
+    ],
+    [
+      "tr",
+      "Fruit Mix ( DEX ) | Grove Card | Formless | Sweet"
+    ],
+    [
+      "tr",
+      "Clam Soup ( VIT ) | Armeyer Dinze Card | Fish | Stamina"
+    ],
+    [
+      "h3",
+      "Boxes (accessory)"
+    ],
+    [
+      "p",
+      "The following accessory cards cause various ‘box’ items to drop at a low chance when monsters of certain races are killed."
+    ],
+    [
+      "tr",
+      "Box | Card | Box Effect | Race | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Box of Drowsiness | Sleeper Card | Increases MATK by 20 for 60 seconds | Fish | of Siesta"
+    ],
+    [
+      "tr",
+      "Box of Resentment | Raydric Archer Card | Increases ATK by 20 for 60 seconds | Demon | of the Spooky Night"
+    ],
+    [
+      "tr",
+      "Box of Gloom | Cloud Hermit Card | Uses level 1 Improve Concentration | Plant | Dark Sky"
+    ],
+    [
+      "tr",
+      "Box of Storms | Stem Worm Card | Endows the user's weapon with the water property for 3 minutes | Brute | Monsoon"
+    ],
+    [
+      "tr",
+      "Box of Sunlight | Jing Guai Card | Enables hidden enemies to be seen for 30 seconds | Angel | of Dawn"
+    ],
+    [
+      "tr",
+      "Box of Thunder | Gargoyle Card | Increases the user's movement speed for 20 seconds | Insect | of Serenity"
+    ],
+    [
+      "tr",
+      "Box of Panting | Orc Archer Card | Restores 9% of maximum SP , but has a 30% chance to silence the user for 30 seconds | Demi Human | Desirable"
+    ],
+    [
+      "tr",
+      "Giggling Box | Wraith Card | Restores 9% of Maximum HP , but has a 30% chance to curse the user for 30 seconds | Undead | of Last Laugh"
+    ],
+    [
+      "h2",
+      "Status Effects"
+    ],
+    [
+      "h3",
+      "Defensive"
+    ],
+    [
+      "p",
+      "The following cards grant immunity or resistance to status effects."
+    ],
+    [
+      "tr",
+      "Status Effect | Immunity Cards | Resistance Cards"
+    ],
+    [
+      "tr",
+      "Bleeding | Ungoliant Card | Wootan Fighter Card (20%)"
+    ],
+    [
+      "tr",
+      "Blind | Deviruchi Card , Evil Snake Lord Card , Intrepid Giearth Card | Martin Card (20%), Flame Skull Card (30%)"
+    ],
+    [
+      "tr",
+      "Burning | Matte Drainliar Card | -"
+    ],
+    [
+      "tr",
+      "Chaos | Giearth Card , Intrepid Giearth Card | Wootan Shooter Card (20%)"
+    ],
+    [
+      "tr",
+      "Curse | Evil Snake Lord Card | Flame Skull Card (30%)"
+    ],
+    [
+      "tr",
+      "Frozen | Bijou Card , Marc Card , Detardeurus Card , Evil Druid Card (Immune via element) | Megalodon Card (20%)"
+    ],
+    [
+      "tr",
+      "Poison | None | Ghoul Card (20%)"
+    ],
+    [
+      "tr",
+      "Silence | Marduk Card | Stainer Card (20%), Gemini-S58 Card (30%) (Only if Base AGI is more than 89)"
+    ],
+    [
+      "tr",
+      "Sleep | Nightmare Card | Coco Card (20%), Gemini-S58 Card (50%) (Only if Base VIT is more than 79)"
+    ],
+    [
+      "tr",
+      "Stone | Medusa Card , Evil Druid Card (Immune via element) | Munak Card (15%), Argos Card (20%), Flame Skull Card (30%), Seeker Card (30%), Gemini-S58 Card (50%) (Only if Base VIT is more than 79)"
+    ],
+    [
+      "tr",
+      "Stun | Orc Hero Card | Stalactic Golem Card (20%), Flame Skull Card (30%), Gemini-S58 Card (30%) (Only if Base AGI is more than 89)"
+    ],
+    [
+      "h3",
+      "Inflicting (weapon)"
+    ],
+    [
+      "p",
+      "The following cards have chance of inflicting a status effect on the enemy at a small rate. All of the cards add +5 ATK, unless noted."
+    ],
+    [
+      "tr",
+      "Status Effect | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Poison | Zenorc Card <ref name=atk>Adds +10 ATK</ref> (4%) | Venomer's"
+    ],
+    [
+      "tr",
+      "Snake Card (5%) | Untouchable"
+    ],
+    [
+      "tr",
+      "Stun | Skeleton Card <ref name=atk>Adds +10 ATK</ref> (2%) | Keen"
+    ],
+    [
+      "tr",
+      "Savage Babe Card (5%) | Stun"
+    ],
+    [
+      "tr",
+      "Silence | Metaller Card (5%) | Silence"
+    ],
+    [
+      "tr",
+      "Blind | Familiar Card (5%) | Blink"
+    ],
+    [
+      "tr",
+      "Sleep | Plankton Card (5%) | Drowsy"
+    ],
+    [
+      "tr",
+      "Freeze | Marina Card (5%) | Ice"
+    ],
+    [
+      "tr",
+      "Curse | Magnolia Card (5%) | Cursing"
+    ],
+    [
+      "tr",
+      "Bleeding | Breeze Card (5%) | Bleeding"
+    ],
+    [
+      "tr",
+      "Chaos | Requiem Card (5%) | Chaos"
+    ],
+    [
+      "tr",
+      "Burning | Banaspaty Card <ref name=noatk>Does not add ATK</ref> (?%) | Burning"
+    ],
+    [
+      "tr",
+      "Deep Sleep | Miming Card <ref name=noatk>Does not add ATK</ref> (?%) | Deep Sleep"
+    ],
+    [
+      "h3",
+      "Inflicting (armor)"
+    ],
+    [
+      "tr",
+      "Status Effect | Card | Effect Addition | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Bleeding | Bakonawa Card | 23x23-cell Area of Effect | of Bloody"
+    ],
+    [
+      "tr",
+      "Killer Mantis Card | - | Traumatic"
+    ],
+    [
+      "tr",
+      "Skogul Card | Autocast on both wearer and attacker when receiving damage | of Chaotic Bleeding"
+    ],
+    [
+      "tr",
+      "Blind | Grizzly Card | Chance increases if Bigfoot Card is also equipped | Sightless"
+    ],
+    [
+      "tr",
+      "Kraben Card | - | of Blackout"
+    ],
+    [
+      "tr",
+      "Chaos | Creamy Fear Card | - | of Mayhem"
+    ],
+    [
+      "tr",
+      "Karakasa Card | Chance increases if wearer has 77 or higher base STR | Terrorizing"
+    ],
+    [
+      "tr",
+      "Red Novus Card | Autocast on both wearer and attacker when receiving damage | Chaotic"
+    ],
+    [
+      "tr",
+      "Curse | Nightmare Terror Card | Chance increases if Nightmare Card is also equipped | of Jinx"
+    ],
+    [
+      "tr",
+      "Wraith Dead Card | - | of Misfortune"
+    ],
+    [
+      "tr",
+      "Frozen | Hatii Card | Chance increases if Baby Hatii Card is also equipped | Arctic"
+    ],
+    [
+      "tr",
+      "Sasquatch Card | - | Freezing"
+    ],
+    [
+      "tr",
+      "Freezing | Heart Hunter Ebel Card | Chance increases if wearer has 110 or higher base INT | of Freezing"
+    ],
+    [
+      "tr",
+      "Poison | Chimera Card | Chance increases if wearer is Assassin class | Venomous Charge"
+    ],
+    [
+      "tr",
+      "Giant Spider Card | - | of Venom"
+    ],
+    [
+      "tr",
+      "Venomous Card | Autocast on both wearer and attacker when receiving damage | of Chaotic Venom"
+    ],
+    [
+      "tr",
+      "Silence | Brilight Card | - | of Reticence"
+    ],
+    [
+      "tr",
+      "Disguise Card | Chance increases if wearer has 77 or higher base VIT | Soundless"
+    ],
+    [
+      "tr",
+      "Sleep | Bakonawa Card | 23x23-cell Area of Effect | of Helplessness"
+    ],
+    [
+      "tr",
+      "Demon Pungus Card | - | Mesmerizing"
+    ],
+    [
+      "tr",
+      "Skel Prisoner Card | Chance increases if Skeleton Card is also equipped | of Sleep"
+    ],
+    [
+      "tr",
+      "Stone Curse | Dark Frame Card | - | Solidifying"
+    ],
+    [
+      "tr",
+      "Pest Card | Chance increases if wearer has 77 or higher base INT | of Stone Curse"
+    ],
+    [
+      "tr",
+      "Stun | Majoruros Card | - | Crippling"
+    ],
+    [
+      "tr",
+      "Rybio Card | Chance increases if wearer has 77 or higher base DEX | Overpowering"
+    ],
+    [
+      "h2",
+      "Uninterruptible Cast"
+    ],
+    [
+      "p",
+      "The following cards protect skill casting from being interrupted (outside of WoE and PvP)."
+    ],
+    [
+      "tr",
+      "Card | Equipment Type | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Bloody Butterfly Card | Accessory | Spell Flow"
+    ],
+    [
+      "tr",
+      "Coyote Card | Shoes | Wild Fang"
+    ],
+    [
+      "tr",
+      "Phen Card | Accessory | Under a Cast"
+    ],
+    [
+      "tr",
+      "Sweet Nightmare Card | Armor | Sorcery"
+    ],
+    [
+      "tr",
+      "Wizard of Veritas Card / (0.5% chance for 5 seconds effect) | Weapon | Truth"
+    ],
+    [
+      "h2",
+      "Indestructible"
+    ],
+    [
+      "p",
+      "The following cards protect the equipment from being broken during battle."
+    ],
+    [
+      "tr",
+      "Card | Equipment Type | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Baby Leopard Card / (Merchant class only) | Armor | Lucky Fluke"
+    ],
+    [
+      "tr",
+      "Cornutus Card | Armor | Immortal"
+    ],
+    [
+      "tr",
+      "Golem Card | Weapon | Solid"
+    ],
+    [
+      "tr",
+      "Greater Special Alnoldi Card | Weapon | Heavy Attack"
+    ],
+    [
+      "tr",
+      "Ingrid Card | Armor | Ingrid"
+    ],
+    [
+      "tr",
+      "Randgris Card | Weapon | of Elimination"
+    ],
+    [
+      "tr",
+      "Reginleif Card | Armor | Reginleif"
+    ],
+    [
+      "tr",
+      "Restless Dead Card | Armor & Weapon | Vigor"
+    ],
+    [
+      "tr",
+      "RSX-0806 Card | Armor | Mammoth"
+    ],
+    [
+      "tr",
+      "Zipper Bear Card / (Merchant class only) | Weapon | Diligent"
+    ],
+    [
+      "h2",
+      "Other"
+    ],
+    [
+      "h3",
+      "By race"
+    ],
+    [
+      "h4",
+      "EXP increase (shoes)"
+    ],
+    [
+      "p",
+      "The following cards grants 10% more EXP for the user when they do the last blow to kill a monster of a certain race. However, the user will also take more 20% damage from monsters of that race."
+    ],
+    [
+      "tr",
+      "Race | Card | Prefix"
+    ],
+    [
+      "tr",
+      "Demi Human | Am Mut Card | Assassinator's"
+    ],
+    [
+      "tr",
+      "Brute | Mini Demon Card | Poacher's"
+    ],
+    [
+      "tr",
+      "Insect | Skeleton General Card | Insect Collector's"
+    ],
+    [
+      "tr",
+      "Formless | Iron Fist Card | Veteran Hunter's"
+    ],
+    [
+      "tr",
+      "Demon | Ancient Worm Card | Witch Doctor's"
+    ],
+    [
+      "tr",
+      "Undead | Zombie Prisoner Card | Undead Killer's"
+    ],
+    [
+      "tr",
+      "Fish | Gullinbursti Card | Fisherman's"
+    ],
+    [
+      "tr",
+      "Plant | Gajomart Card | Havoc Bringer's"
+    ],
+    [
+      "tr",
+      "Dragon | Explosion Card | Dragon Slayer's"
+    ],
+    [
+      "tr",
+      "Angel | Christmas Cookie Card | Fallen Angel's"
+    ],
+    [
+      "h4",
+      "Critical (weapon)"
+    ],
+    [
+      "p",
+      "The following cards will add 10% more damage to your critical attacks, and also add 7 critical rate against a certain race."
+    ],
+    [
+      "tr",
+      "Race | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Demi Human | Assaulter Card | Killing"
+    ],
+    [
+      "tr",
+      "Brute | Cruiser Card | Poaching"
+    ],
+    [
+      "tr",
+      "Insect | Bloody Murderer Card | Man-Eater's"
+    ],
+    [
+      "tr",
+      "Formless | Goblin Steamrider Card | of Fatal Flame"
+    ],
+    [
+      "tr",
+      "Demon | Panzer Goblin Card | Fatally Evil"
+    ],
+    [
+      "tr",
+      "Undead | Goblin Archer Card | Piercing"
+    ],
+    [
+      "tr",
+      "Fish | Rotar Zairo Card | of Fatal Pisces"
+    ],
+    [
+      "tr",
+      "Plant | Kobold Archer Card | Deadly Plant's"
+    ],
+    [
+      "tr",
+      "Dragon | Dullahan Card | Fatal Serpentine"
+    ],
+    [
+      "h4",
+      "Restore SP (weapon)"
+    ],
+    [
+      "p",
+      "The following cards restore 5 SP to you when the monster of the specified race dies with a physical attack. The cards also drain 5 SP from you if the weapon is unequipped."
+    ],
+    [
+      "tr",
+      "Race | Card | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Demi Human | Phendark Card | Soul Gain"
+    ],
+    [
+      "tr",
+      "Brute | Nereid Card | of Beast Soul Eater"
+    ],
+    [
+      "tr",
+      "Insect | Gig Card | of Insect Soul Eater"
+    ],
+    [
+      "tr",
+      "Formless | Tri Joint Card | Power Draining"
+    ],
+    [
+      "tr",
+      "Demon | Diabolic Card | of Demon Soul Eater"
+    ],
+    [
+      "tr",
+      "Undead | Zombie Master Card | of Undead Soul Eater"
+    ],
+    [
+      "tr",
+      "Fish | Beetle King Card | of Marine Soul Eater"
+    ],
+    [
+      "tr",
+      "Plant | Caterpillar Card | of Plant Soul Eater"
+    ],
+    [
+      "tr",
+      "Dragon | Driller Card | of Dragon Soul Eater"
+    ],
+    [
+      "tr",
+      "Angel | False Angel Card | of Angel Soul Eater"
+    ],
+    [
+      "h3",
+      "Card Sets"
+    ],
+    [
+      "p",
+      "Main article: Card Sets"
+    ],
+    [
+      "h3",
+      "Miscellanea"
+    ],
+    [
+      "h4",
+      "Autocast"
+    ],
+    [
+      "p",
+      "Main article: Autocast"
+    ],
+    [
+      "h4",
+      "Magic skill buffs (weapon)"
+    ],
+    [
+      "p",
+      "The following cards work as buffs for various Mage, Wizard, and High Wizard skills. However, The cards also drain 50 SP when the weapon is unequipped."
+    ],
+    [
+      "tr",
+      "Card | Skills Buffed | Damage Increase | Prefix or Suffix"
+    ],
+    [
+      "tr",
+      "Death Word Card | Napalm Beat Soul Strike Napalm Vulcan | 5% | Soul"
+    ],
+    [
+      "tr",
+      "Hill Wind Card | Thunderstorm Jupitel Thunder Lord of Vermilion | 5% | Sylph"
+    ],
+    [
+      "tr",
+      "Laurell Weinder Card | Frost Nova Storm Gust | 3% | Undine"
+    ],
+    [
+      "tr",
+      "Pitman Card | Earth Spike Heaven's Drive | 5% | Gnome"
+    ],
+    [
+      "tr",
+      "Red Ferus Card | Fire Pillar Meteor Storm | 5% | Salamander"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h4",
+      "Magic Resist Cards"
+    ],
+    [
+      "p",
+      "The following cards increase MDEF and some also increase DEF. These bonuses, however, only apply if the equipment they are slotted into are upgraded to +5 or less. They each go into a different equipment type, but all have the suffix of Magic Resist or of Resist Spell Power. In iRO however, the prefixes/suffixes are different."
+    ],
+    [
+      "tr",
+      "Card | Effect | Prefix or Suffix | Equipment Type"
+    ],
+    [
+      "tr",
+      "Gibbet Card | +5 MDEF | of Magical Immunity | Headgear"
+    ],
+    [
+      "tr",
+      "Goat Card | +5 MDEF , +2 DEF | Spell-Proof | Armor"
+    ],
+    [
+      "tr",
+      "Arclouze Card | +3 MDEF , +2 DEF | Magic-Proof | Shield"
+    ],
+    [
+      "tr",
+      "Kapha Card | +8 MDEF | Magically Shielded | Garment"
+    ],
+    [
+      "tr",
+      "Megalith Card | +7 MDEF | of Mystical Resistance | Footgear"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Notes"
+    ],
+    [
+      "p",
+      "<references />"
+    ]
+  ]
+}

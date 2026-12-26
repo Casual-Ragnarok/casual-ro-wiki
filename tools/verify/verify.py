@@ -43,9 +43,69 @@ assert '候场' in guide_search('npc/jobs/2-1/assassin.txt in_moc_16 21,165',1,4
 assert not guide_search('npc/jobs/2-1/hunter_missing.txt',1)
 assert guide_search('Bard Job Change Guide',1)[0]['walkthrough']['total']==12
 assert guide_search('npc/jobs/2-1/hunter.txt',1,6)[0]['walkthrough']['steps'][0].find('#1007')>=0
-assert '雷赐' in guide_search('npc/quests/counteragent_mixture.txt',1,5)[0]['walkthrough']['steps'][0]
+assert '熔矿炉' in guide_search('npc/merchants/refine.txt',1,2)[0]['walkthrough']['steps'][0]
+assert '雷赐' in guide_search('npc/quests/counteragent_mixture.txt',1,6)[0]['walkthrough']['steps'][0]
 assert '红豹乔' in guide_search('影狼转职',1,5)[0]['walkthrough']['steps'][0]
 assert guide_search('魂灵师转职',1)[0]['walkthrough']['total']==8
 bard=next(r for r in rows if r['id']=='kr.job.19')
 assert len(bard['images'])==16 and all(i.get('local') and '原文图' not in i['alt'] for i in bard['images'])
+assert '第三个区域' in guide_search('国际服兽人的记忆',1,4)[0]['walkthrough']['steps'][0]
+assert 'dewata 235,56' in guide_search('国际服德瓦他传说',1,7)[0]['walkthrough']['steps'][0]
+for entry in rows:
+    if entry['id'] in ("iro.link.Orc's_Memory","iro.link.PvP","iro.link.War_of_Emperium_Training_Edition"):
+        assert all(i.get('itemIcon')!='512' for i in entry.get('facts',{}).get('images',[]))
+for alias,title in [('Airship Raid','国际服飞艇袭击'),("King's Heel",'国际服查尔斯顿危机'),
+                    ('Room of Consciousness Instance','国际服意识之房')]:
+    assert guide_search(alias,1)[0]['walkthrough']['title']==title,alias
+    alias_row=next(r for r in rows if r['id']=='iro.link.'+alias.replace(' ','_'))
+    assert alias_row['reading']['reviewedBlocks']>0 and not alias_row.get('walkthroughs')
+# An international walkthrough and local script can share the same article.
+thai=guide_search('本服哎哟泰雅神庙准入',1)[0]['walkthrough']
+assert '#7213' in thai['requires'] and '#1059' not in thai['requires']
+assert '#1059' in guide_search('国际服哎哟泰雅神庙准入',1)[0]['walkthrough']['requires']
+assert '87,16' in guide_search('npc/quests/quests_ayothaya.txt ayo_dun01 87,16',1,5)[0]['walkthrough']['steps'][0]
+assert "Mother the door won't open!" in guide_search('本服巴西利斯地下水道准入',1,3)[0]['walkthrough']['steps'][0]
+assert '30 秒' in guide_search('本服埃克拉珠入境',1)[0]['walkthrough']['steps'][1]
+assert '逐位输入' in guide_search('npc/quests/quests_lighthalzen.txt lhz_cube 237,183',1,9)[0]['walkthrough']['steps'][0]
+assert 'Laboratory Permit' in guide_search('本服生体研究所准入',1,13)[0]['walkthrough']['steps'][0]
+assert '311,302' in guide_search('国际服生体研究所准入',1,15)[0]['walkthrough']['steps'][0]
+# The same EP13.1 file houses several quests. Resolve each NPC by coordinates.
+for file,point,title in [
+    ('re/','prt_cas 207,165','人类前往异界'),('','mid_camp 267,258','适应新环境的方法'),
+    ('','man_fild01 92,230','对待新事物的姿态'),('','mid_camp 75,135','三国联合调查团的矛盾'),
+    ('','mid_campin 94,118','大陆的报告书')]:
+    label=f'npc/{file}quests/quests_13_1.txt {point}'
+    assert guide_search(label,1)[0]['walkthrough']['title']==title,label
+assert '#6032 × 5' in guide_search('本服对待新事物的姿态',1)[0]['walkthrough']['requires']
+assert '#6032 × 20' in guide_search('国际服对待新事物的姿态',1)[0]['walkthrough']['requires']
+assert '30 分钟' in guide_search('本服大陆的报告书',1,5)[0]['walkthrough']['steps'][0]
+assert '15 分钟' in guide_search('国际服大陆的报告书',1,4)[0]['walkthrough']['steps'][0]
 print(len(walks),'offline walkthroughs match MCP pages')
+
+from pathlib import Path
+root=Path(wiki.ROOT)
+docs=wiki.read('database/job-pdfs.json')
+linked={d['key']:d for r in rows for d in r.get('documents',[])}
+assert {d['sha256'][:16] for d in docs}==set(linked)
+for doc in docs:
+    ref=linked[doc['sha256'][:16]]
+    assert ref['pages']==len(doc['pages'])
+    html=(root/ref['path']).read_text(encoding='utf8')
+    for p in doc['pages']:
+        assert (root/p['image']).is_file() and f'src="../../{p["image"]}"' in html,p
+assert all(r.get('documents') for r in rows if r['id'].startswith('kr.job.'))
+readings=[r['reading'] for r in rows if 'reading' in r]
+assert len(readings)==wiki.read('sources/coverage.json')['iro_text']['pages']
+assert all((root/m['path']).is_file() and m['blocks'] and m['zhBlocks'] for m in readings)
+print(len(docs),'PDFs and',len(readings),'bilingual pages linked')
+assert not guide_search('本服国际服龙骑士转职',1)
+assert '20 秒' in str(guide_search('本服装死任务',1)[0]['walkthrough']['steps'])
+assert not guide_search('本服手推车终结技',1)
+assert '20 秒' in next(t for t in guide_search('npc/re/jobs/novice/academy.txt izlude 140,260',1)[0]['walkthrough']['steps'] if 'izlude 140,260' in t and '20 秒' in t)
+from job_pages import order
+jobs=[r for r in rows if r['category']=='转职' or r['id'].startswith('kr.job.')]
+assert jobs[0]['id']=='kr.job.1'
+assert all(order(a)[0]<=order(b)[0] for a,b in zip(jobs,jobs[1:]))
+assert all(r.get('walkthroughs') for r in rows if r.get('jobTier'))
+assert all(i.get('local') for r in rows if r.get('jobTier') for i in r['facts']['images'])
+print('Regional separation, job order and illustrations verified')

@@ -1,0 +1,677 @@
+{
+  "url": "https://irowiki.org/wiki/Monk",
+  "revision": 87158,
+  "history": "https://irowiki.org/wiki/Monk?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Monk"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Acolyte"
+    ],
+    [
+      "tr",
+      "Job Type: | 2-2"
+    ],
+    [
+      "tr",
+      "Job Level: | 50"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | St.Capitolina Abbey"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 15"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 82"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 2"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +8 +7 +6 +2 +4 +3"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "It is said that the faith of the acolyte is not only for the mind, but the path one walks must also be for the body."
+    ],
+    [
+      "p",
+      "It takes more than just the mind, but it also takes confidence, and the time and effort, along with self discipline to be able to change jobs."
+    ],
+    [
+      "p",
+      "For the faith, one must be good until they achieve a disciplined body. Until then, it will take much time and effort. Others have come to fear and respect those who are called Monks."
+    ],
+    [
+      "p",
+      "With combo and separate attacks, the mysterious power of one must not only be physically strong, but also have great strength and tough blow/hits."
+    ],
+    [
+      "p",
+      "Now Rune Migard's King, Tristan the 3rd's proclamation to the large Catholic church's archbishop, in following the bidding of all meanings of faith, wants them to set forth on a war against evil."
+    ],
+    [
+      "p",
+      "Monks are a versatile class that can deal damage in several ways unique to themselves. They are most known for the powerful Guillotine Fist skill, which has uses in MVP, PVP and WoE scenarios. Most builds are damage-dealers, focusing on maximizing damage via skills such as Occult Impaction and their Combo abilities. Specialized Monk builds can be very efficient for both MVP and WoE purposes."
+    ],
+    [
+      "h2",
+      "Job Change Guide"
+    ],
+    [
+      "p",
+      "See Monk Job Change Guide for detailed information."
+    ],
+    [
+      "p",
+      "Changing into a Monk from an Acolyte requires the player to complete a number of tasks:"
+    ],
+    [
+      "li",
+      "An item collection test"
+    ],
+    [
+      "li",
+      "A memory test"
+    ],
+    [
+      "li",
+      "Either mushroom collecting or marathon running"
+    ],
+    [
+      "li",
+      "A maze test"
+    ],
+    [
+      "p",
+      "After completing these tests, the player will be transformed into a Monk. All of this takes place at the Monk Abbey (prt_monk)."
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "h3",
+      "Basic Leveling / Combo Build"
+    ],
+    [
+      "li",
+      "STR: 90"
+    ],
+    [
+      "li",
+      "AGI: 90"
+    ],
+    [
+      "li",
+      "VIT: 20+"
+    ],
+    [
+      "li",
+      "INT: 10+"
+    ],
+    [
+      "li",
+      "DEX: 40"
+    ],
+    [
+      "li",
+      "LUK: 1"
+    ],
+    [
+      "p",
+      "The most common solo leveling build for the class, this build's aim is ASPD and massive combo skill damage. Your main leveling skill will be the Combos (see below) and Mental Strength is a must for tanking in party or dense mob situations."
+    ],
+    [
+      "p",
+      "STR and AGI is prioritized for higher damage per second, while DEX is for HIT. Some VIT for HP and DEF or INT for SP can be helpful but not mandatory."
+    ],
+    [
+      "h3",
+      "Ifrit Mask Build"
+    ],
+    [
+      "li",
+      "STR: 1-50 (only for the Acolyte / early Monk leveling stages)"
+    ],
+    [
+      "li",
+      "AGI: 1+"
+    ],
+    [
+      "li",
+      "VIT: 50-80"
+    ],
+    [
+      "li",
+      "INT: 60-90"
+    ],
+    [
+      "li",
+      "DEX: 40-60"
+    ],
+    [
+      "li",
+      "LUK: 10-30"
+    ],
+    [
+      "p",
+      "This build is centered around the Ifrit Mask headgear, which autocasts Meteor Storm when being attacked. This is used in conjunction with Mental Strength, which allows the Monk to take low damage from many, many monsters at once. With all the different attacks from monsters, the Monk will be able to cast many Meteor Storms at once as a result. High INT is required for more MATK, as well as a high MATK weapon. Loli Ruri carded armor will auto-heal the Monk. Must mob a very high number of monsters at once (8+), preferably monsters with high ASPD as the proc chance is quite low."
+    ],
+    [
+      "h2",
+      "Tactics"
+    ],
+    [
+      "p",
+      "These are some tricks that can aid players in battle or make the player enjoy being a monk more. The first 3 tricks are seen / heard in-game."
+    ],
+    [
+      "li",
+      "Occult Step and Throw Spirit Sphere"
+    ],
+    [
+      "dd",
+      "How to Do it:"
+    ],
+    [
+      "dd",
+      "While doing occult impaction, clicking on any unoccupied cell (preferably next to you or the enemy) right before casting ends. (With good dex, clicking right after the cast begins usually makes it work)"
+    ],
+    [
+      "dd",
+      "Purpose: Bypass the after-skill delay. so you can do other things quicker (ex/ another occult). May require some practice."
+    ],
+    [
+      "li",
+      "Snap Dance"
+    ],
+    [
+      "dd",
+      "How to Do it:"
+    ],
+    [
+      "dd",
+      "Use snap on the cell the player is standing on. Then hotkey /doridori and /bangbang (or /bingbing) and press them alternately."
+    ],
+    [
+      "dd",
+      "Purpose:"
+    ],
+    [
+      "dd",
+      "None other than the player's sprite will do awkward actions while spinning."
+    ],
+    [
+      "li",
+      "Attack Cancel"
+    ],
+    [
+      "dd",
+      "How to do it:"
+    ],
+    [
+      "dd",
+      "While fighting just use Summon Spirit Sphere, and player will stop attacking (normal Melee attack) immediately."
+    ],
+    [
+      "dd",
+      "Purpose:"
+    ],
+    [
+      "dd",
+      "When attacking a monster, it is sometimes hard to stop the attack. Especially if player accidentally KS a monster."
+    ],
+    [
+      "li",
+      "Mental Strength and Fury"
+    ],
+    [
+      "dd",
+      "How to do it:"
+    ],
+    [
+      "dd",
+      "Cast Fury then Mental Strength."
+    ],
+    [
+      "dd",
+      "Purpose:"
+    ],
+    [
+      "dd",
+      "While MvPing as a tank, when Mental Strength times out, player can use Snap immediately without any spheres. Rinse and repeat and go back to the MvP. This trick negates the need for Fly wings or the Teleport skill anymore because this tactic is far more efficient than Teleporting and finding the MvP to tank it again."
+    ],
+    [
+      "li",
+      "Pneuma and Safety Wall don't mix"
+    ],
+    [
+      "dd",
+      "How to do it:"
+    ],
+    [
+      "dd",
+      "Cast Pneuma on Guillotine Fist target's cell (directly on the target)."
+    ],
+    [
+      "dd",
+      "Purpose:"
+    ],
+    [
+      "dd",
+      "Disable target's ability to cast Safety Wall on himself."
+    ],
+    [
+      "p",
+      "Using the skill Summon Spirit Sphere, a monk can summon a number of spirit spheres. At most one can have 5 spirits. Each of them can be used for various skils. They will also prevent it's owner's attacks from missing, as each adds 3 damage that won't miss."
+    ],
+    [
+      "p",
+      "The following skills utilize (consume) spirit spheres:"
+    ],
+    [
+      "li",
+      "Throw Spirit Sphere (1 to 5 spirits)"
+    ],
+    [
+      "li",
+      "Spiritual Sphere Absorption (all available)"
+    ],
+    [
+      "li",
+      "Fury (5 spirits)"
+    ],
+    [
+      "li",
+      "Guillotine Fist (5 spirits, with exceptions)"
+    ],
+    [
+      "li",
+      "Root (1 spirit)"
+    ],
+    [
+      "li",
+      "Snap (1 spirit, unless in Fury)"
+    ],
+    [
+      "li",
+      "Raging Thrust (1 spirit)"
+    ],
+    [
+      "li",
+      "Mental Strength (5 spirits)"
+    ],
+    [
+      "li",
+      "Occult Impaction (1 spirit)"
+    ],
+    [
+      "p",
+      "Remember to replenish spirit spheres when they expire. Spheres will remain even after death; however, reloging or disconnects will rob a character of their spheres, so it is needed to summon them again."
+    ],
+    [
+      "p",
+      "Using the quest-gained skill Spiritual Bestowment, a monk can transfer his spirit spheres to another character of the same party (with the exception for Gunslinger class, who can't receive Spheres since they have \"Coins\" as their Spheres). The spheres will have the same effect on any job apart from Gunslinger who can't receive them. Spheres can also be obtained through the Greatest General Card."
+    ],
+    [
+      "h4",
+      "Combo"
+    ],
+    [
+      "p",
+      "Monks are known for their combo skills; a row of attacks that occur in a sequence."
+    ],
+    [
+      "p",
+      "The general pattern of combos as a Monk is the following: Raging Trifecta Blow -> Raging Quadruple Blow -> Raging Thrust -> Guillotine Fist"
+    ],
+    [
+      "p",
+      "After each combo skill, there is a delay period. During this period, the user can trigger the next skill in the sequence. Use the following calculations to find out the delay period: 1.3 - [(AGI*0.004) - (DEX*0.002)] seconds. Make sure the right hotkey is hit at the right time, and the next combo will trigger. For Raging Quadruple Blow and Raging Thrust, as they can't be triggered in any other method aside from a combo (or Root), the user can simply spam the hotkey once the previous skill triggers."
+    ],
+    [
+      "p",
+      "If a monk would like to use Guillotine Fist at the end of a combo, he must be in a Fury condition and have 5 spirit spheres, before starting the combo sequence. While Guillotine usually needs 5 spirits, through the combo it is possible to use even with the 4 left after Raging Thrust. In this style, Guillotine Fist is used without a cast period, removing that weakness of the skill. However, since a small amount of SP is used to trigger the combo skills as well, the damage will be lower than a direct cast."
+    ],
+    [
+      "p",
+      "Tip: when chaining Guillotine Fist in a combo, it is only necessary press the hotkey once. Since it is usually a single-target skill, if it is pressed multiple times, the Guillotine will cancel and nothing will happen. For this reason, it is needed to concentrate and it cannot be spammed like with Raging Quadruple Blow and Raging Thrust. Remember, the delay starts after the Raging Thrust animation is complete. Try pressing the hotkey immediately after seeing the damage from Raging Thrust appear."
+    ],
+    [
+      "p",
+      "Later, as a Champion, there will be many more possible combo sequences."
+    ],
+    [
+      "h2",
+      "Equipment"
+    ],
+    [
+      "h3",
+      "Eden Group Equipments Quests"
+    ],
+    [
+      "dd",
+      "Main article: Eden Group Equipments Quests"
+    ],
+    [
+      "p",
+      "Eden Group Equipment is free and a great place to start for gear to use. The Mace is a good weapon and generally a good choice for a Monk and their future classes' use."
+    ],
+    [
+      "h3",
+      "General Equipment Recommendations"
+    ],
+    [
+      "dd",
+      "Main article: Equipment"
+    ],
+    [
+      "p",
+      "The Equipment article lists some general all purpose equipment that is useful through the PVM phase and also for endgame use as well."
+    ],
+    [
+      "h3",
+      "Third Class Compatible Equipment"
+    ],
+    [
+      "dd",
+      "Main article: Sura Equipment"
+    ],
+    [
+      "p",
+      "It is recommended to look at the Equipment recommendations for the Third Class job to see what equipment to strive for, rather than to spend a lot of money on a piece of equipment that will not be used in the future as a third class. However, some equipment may have a high level requirement, or are transcendent only."
+    ],
+    [
+      "h3",
+      "Weapons"
+    ],
+    [
+      "p",
+      "After considering what requirement skills have (some skills can only be used with certain weapon types), the Weapon Search tool within the iRO Wiki DB site is very helpful. Generally, for physical classes (both melee and ranged), something with high ATK is best. For magic classes, something with high MATK is best."
+    ],
+    [
+      "p",
+      "Link to the iRO Wiki DB Weapon Search: http://db.irowiki.org/db/weapon-search/"
+    ],
+    [
+      "h3",
+      "Guillotine Fist Spec"
+    ],
+    [
+      "li",
+      "Anything providing: +Max SP, +ATK, STR, INT."
+    ],
+    [
+      "h3",
+      "Combo Spec"
+    ],
+    [
+      "li",
+      "Gears providing +AGI and +STR are preferred."
+    ],
+    [
+      "h4",
+      "Footgear"
+    ],
+    [
+      "tr",
+      "2418.png | Vidar's Boots"
+    ],
+    [
+      "tr",
+      "4100.png | Sohee Card"
+    ],
+    [
+      "tr",
+      "4378.png | Gold Acidus Card"
+    ],
+    [
+      "tr",
+      "4107.png | Verit Card"
+    ],
+    [
+      "tr",
+      "4160.png | Firelock Soldier Card"
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "tr",
+      "4014.png | Roda Frog Card"
+    ],
+    [
+      "tr",
+      "4337.png | Porcellio Card"
+    ],
+    [
+      "tr",
+      "4218.png | Succubus Card"
+    ],
+    [
+      "li",
+      "Compounded on +3 Str/Int enchanted Armor"
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "tr",
+      "2518.png | Morpheus's Shawl"
+    ],
+    [
+      "tr",
+      "4402.png | Aliot Card"
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "tr",
+      "2644.png | The Sign"
+    ],
+    [
+      "tr",
+      "2649.png | Morpheus's Bracelet"
+    ],
+    [
+      "tr",
+      "2648.png | Morpheus's Ring"
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "p",
+      "See Acolyte Skills for first class skills."
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Flee (Skill) | Adds 1~15 Flee . | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Fury | Increases critical rate of attacks by 10~20 , also enables use of Guillotine Fist. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Guillotine Fist | Deals a single attack consuming all of the caster's SP to deal massive damage. Requires at least 1 Spirit Spheres. You lose all SP and disables SP Regeneration for 3 seconds. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Iron Fists | Increases damage done with knuckle class weapons by 3~30 . | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Mental Strength | For 30~150 seconds, reduce incoming damage you receive by 90%. You move and attack slower, and cannot use active skills. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Occult Impaction | Consumes a single spirit sphere to attack a single target (ATK× 1~5 ), damage is higher based on the target's DEF . | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Raging Quadruple Blow | Deals 4 hits in rapid succession to a single target at ATK× 3~5 , this skill is only usable in the delay after Raging Trifecta Blow. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Raging Thrust | Deals up to 6~12 × damage to a single target, but is only usable in the delay after Raging Quadruple Blow. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Raging Trifecta Blow | Enables regular melee attacks to hit a target three times at ATK× 1.2~3.0 instead of once by 30% chance. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Root | Catch an enemy's sword mid-attack in 0.5~1.3 seconds, locking the Monk and the attacker in place for 10 seconds. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Snap | Instantly transports the Monk to a targeted cell as long as a direct path to that cell exists. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Spiritual Cadence | Enables the Monk to regenerate HP and SP at anytime by sitting even if over 50% weight . | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Spiritual Sphere Absorption | Allows the Monk to recover SP by absorbing previously summoned spirit spheres. | 1 | Supportive"
+    ],
+    [
+      "tr",
+      "Summon Spirit Sphere | Allows the Monk to summon 1~5 spirit spheres which enable many powerful attacks. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Throw Spirit Sphere | Throws 1 spirit sphere at a single target to deals 8~16 × damage. | 5 | Offensive"
+    ],
+    [
+      "h4",
+      "Quest Skills"
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type | Job Level / Requirement | Quest"
+    ],
+    [
+      "tr",
+      "Spiritual Bestowment | Transfers one of the Monk's spirit spheres to another party member. | 1 | Supportive | None | Spiritual Bestowment Quest"
+    ],
+    [
+      "tr",
+      "Excruciating Palm | Hit a single target for 300% damage, all nearby targets are knocked back and may be stunned . | 1 | Offensive | None | Excruciating Palm Quest"
+    ],
+    [
+      "h4",
+      "Soul Link"
+    ],
+    [
+      "p",
+      "See Monk Spirit."
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "p",
+      "The Levels in which you receive a certain bonus"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8"
+    ],
+    [
+      "tr",
+      "STR | 1 | 2 | 12 | 13 | 26 | 27 | 49 | 50"
+    ],
+    [
+      "tr",
+      "AGI | 5 | 10 | 18 | 23 | 35 | 44 |  | "
+    ],
+    [
+      "tr",
+      "VIT | 7 | 20 | 25 | 33 | 41 | 46 |  | "
+    ],
+    [
+      "tr",
+      "INT | 16 | 38 |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "DEX | 4 | 22 | 30 | 43 |  |  |  | "
+    ],
+    [
+      "tr",
+      "LUK | 15 | 32 | 40 |  |  |  |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From Acolyte Bare Handed 156 0 Shield -5 +2 Mace -3 +2 Rod (One Handed) -20 0 Rod (Two Handed) -18 N/A Knuckle 0 N/A | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✘"
+    ],
+    [
+      "h2",
+      "External Links"
+    ],
+    [
+      "li",
+      "Jobinfo at the iRO Site"
+    ],
+    [
+      "li",
+      "Character Stat Calc by Doddler"
+    ],
+    [
+      "li",
+      "Skilltree at Himeyasha's Skill Simulator"
+    ],
+    [
+      "li",
+      "Guillotine Fist Damage Calc by Simn (Asura damage against players in PvP or WoE)"
+    ],
+    [
+      "p",
+      "kill: A stream, creek, or tributaryMore »"
+    ]
+  ]
+}

@@ -1,0 +1,657 @@
+{
+  "url": "https://irowiki.org/wiki/Sage",
+  "revision": 84639,
+  "history": "https://irowiki.org/wiki/Sage?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Sage"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Mage"
+    ],
+    [
+      "tr",
+      "Job Type: | 2-2"
+    ],
+    [
+      "tr",
+      "Job Level: | 50"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Juno"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 20"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 116"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 2"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +5 +5 +3 +9 +5 +3"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "Sages are a PvP-oriented class with the role of caster/anti-Mage. They do not have the offensive abilities of a Wizard, but are a slightly buffed version of Mage with their Free Casting. Sages shine in their defensive abilities, with many builds centered around Magnetic Earth. Dispell is also a popular and sought-after spell which is useful for removing buffs from the enemy. Many of their skills can only realistically be used in PvP, making PvM quite difficult, particularly for VIT/DEX builds that have difficulty solo levelling. Battle sages are a 'for fun' build which can become a powerful leveling build only if matched with a Soul Linker (see Sage Spirit for more info)."
+    ],
+    [
+      "h2",
+      "Job Change Guide"
+    ],
+    [
+      "p",
+      "See Sage Job Change Guide for detailed information."
+    ],
+    [
+      "p",
+      "Changing into a Sage from a Mage requires the player to complete a number of tasks:"
+    ],
+    [
+      "li",
+      "Item Collection"
+    ],
+    [
+      "li",
+      "Written Test"
+    ],
+    [
+      "li",
+      "Battle Test"
+    ],
+    [
+      "li",
+      "Thesis Composition"
+    ],
+    [
+      "p",
+      "After completing these tests, the player will be transformed into a Sage. This takes place in Juno."
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "p",
+      "Generally the best two Bolts to max are Fire Bolt and Lightning Bolt. The former is pretty much a given and LB is chosen because it is on the opposite side of the elements table. What this means is that having both FB and LB covers all the basic elements with no room for weakness. FB/CB on the other hand is weak to Water, as neither element is effective against it."
+    ],
+    [
+      "p",
+      "Leveling skills generally include Thunderstorm, Fireball, and Heaven's Drive for AoE. All three Bolt skills are not bad for single target damage. It is recommended to skip PvP oriented skills as a Sage, such as Stone Curse and Magnetic Earth, and only acquire these after rebirth for use at a higher level as a Sorcerer."
+    ],
+    [
+      "p",
+      "Although a single target battle build can be enjoyable, if partied with a Priest or if using HP Healing Items, a pure PvM caster build yields much faster exp rates (AoE leveling is faster than killing single targets). Their endows can be indispensable for other classes, hence many Sages are built for slaving purposes only."
+    ],
+    [
+      "h3",
+      "Basic Sage Leveling Build"
+    ],
+    [
+      "li",
+      "STR: 1"
+    ],
+    [
+      "li",
+      "AGI: 1"
+    ],
+    [
+      "li",
+      "VIT: 60-80"
+    ],
+    [
+      "li",
+      "INT: 80-99"
+    ],
+    [
+      "li",
+      "DEX: 50-80"
+    ],
+    [
+      "li",
+      "LUK: 10-30"
+    ],
+    [
+      "p",
+      "Skill build: Skill Simulator"
+    ],
+    [
+      "p",
+      "Sages start off with decent Magic AoEs with Thunderstorm and Fireball, and can pick off single targets with bolt spells. Unfortunately towards later levels (after about 85) it may not be possible to one shot monsters anymore with the bolt skills, and Thunderstorm and Fireball may not be reliable or quick enough to use. That is why players should prepare their builds with a decent amount of VIT for survivability to tank the monsters while recasting during solo leveling, or also survivability in party situations. Later levels will be spent either aiding with additional damage and Endow buffs in parties, or finding mobs weak to the Earth element to AoE with Heavens Drive. The rebirthed Sage, the Scholar gains access to very useful SP giving / recovering support skills with Soul Exhale and Indulge, and becomes an extremely useful support class."
+    ],
+    [
+      "h3",
+      "Hindsight"
+    ],
+    [
+      "p",
+      "With Soul Linker"
+    ],
+    [
+      "li",
+      "STR: 1"
+    ],
+    [
+      "li",
+      "AGI: 80-99"
+    ],
+    [
+      "li",
+      "VIT: 50-80"
+    ],
+    [
+      "li",
+      "INT: 80-99"
+    ],
+    [
+      "li",
+      "DEX: 20-40"
+    ],
+    [
+      "li",
+      "LUK: 10-30"
+    ],
+    [
+      "p",
+      "/ Without Soul linker"
+    ],
+    [
+      "li",
+      "STR: 30-50"
+    ],
+    [
+      "li",
+      "AGI: 80-99"
+    ],
+    [
+      "li",
+      "VIT: 50-80"
+    ],
+    [
+      "li",
+      "INT: 80-99"
+    ],
+    [
+      "li",
+      "DEX: 40-60"
+    ],
+    [
+      "li",
+      "LUK: 10-30"
+    ],
+    [
+      "p",
+      "CRIT Build Without Soul Linker (the better of the 2 non-soul linked builds)"
+    ],
+    [
+      "li",
+      "STR: 30-50"
+    ],
+    [
+      "li",
+      "AGI: 80-99"
+    ],
+    [
+      "li",
+      "VIT: 50-80"
+    ],
+    [
+      "li",
+      "INT: 80-99"
+    ],
+    [
+      "li",
+      "DEX: 20-40 (ONLY if not at 100 CRIT)"
+    ],
+    [
+      "li",
+      "LUK: 10-30 (if using dagger of counter, little to no LUK will be needed other then for MATK and ATK damage boost)"
+    ],
+    [
+      "p",
+      "CRIT build is the better of the two non-soul linked builds because it offers higher damage hits, and requires little to no DEX to land hits. This means STAT points can be put into other stats such as VIT or more STR. Additionally, LUK not only adds CRIT, but also adds MATK, which helps with Hindsight. This build WILL require CRIT gear due to the lack of DEX. Dagger of Counter or Soldier Skeleton Cards in an Encyclopedia are the best options."
+    ],
+    [
+      "p",
+      "/ Skill build: Skill Simulator"
+    ],
+    [
+      "p",
+      "Free Cast and Hindsight allows this build to melee with books while raining bolts from above on their foes. Despite being a melee build, their main offensive power does not come from having STR, but rather from the high ASPD to trigger the moderate damage bolts. Some even prefer to drop their STR to a marginal amount, and wield a Bazerald dagger for the added MATK bonus. Coupled with the Sage Spirit buff of Soul Linkers, leveling them in Ice Dungeon with Lightning Bolt is very effective. Hindsight Sages should not use any shield because using them will lower their ASPD by a significant amount."
+    ],
+    [
+      "p",
+      "It is not recommended to play this build without FLEE gear because Mages do not get any extra FLEE bonuses the way Thief classes do with Improve Dodge. Mages also tend to have lower HP. A Whisper Card and an Alicel Card will help FLEE a lot if no soul linker is available to Kaahi the Sage. With auto-cast and CRIT or attack power boosting gear, players can make a non-soul linked version of this build work, however it is very pricey to do. The non-soul linked version requires points into LUK, DEX or STR to make up for the poor bolt damage to ensure that players hit their target. Relying solely on bolt casts will lead to many deaths."
+    ],
+    [
+      "h3",
+      "Hocus-Pocus!!"
+    ],
+    [
+      "li",
+      "STR: 1"
+    ],
+    [
+      "li",
+      "AGI: 1"
+    ],
+    [
+      "li",
+      "VIT: 70"
+    ],
+    [
+      "li",
+      "INT: 130+"
+    ],
+    [
+      "li",
+      "DEX: 70"
+    ],
+    [
+      "li",
+      "LUK: 9"
+    ],
+    [
+      "p",
+      "Skill build: Skill Simulator"
+    ],
+    [
+      "p",
+      "During the early days of the introduction to the Sage class, it was the glory days of the Hocus-pocus Sages. Sadly the yellow-gem nerf and Hocus-pocus Boss nerf meant the end of their era. The build aims at the most INT possible for a good regen rate, since casting HP repeatedly can drain the SP considerably. It also doesn't go for maxed DEX, but focuses more on VIT instead to avoid death by random Hocus-pocus skills."
+    ],
+    [
+      "h2",
+      "Equipment"
+    ],
+    [
+      "h3",
+      "Eden Group Equipments Quests"
+    ],
+    [
+      "dd",
+      "Main article: Eden Group Equipments Quests"
+    ],
+    [
+      "p",
+      "Eden Group Equipment is free and a great place to start for gear to use. The Staff or Dictionary are good weapons and generally a good choice for a Sage and their future classes' use."
+    ],
+    [
+      "h3",
+      "General Equipment Recommendations"
+    ],
+    [
+      "dd",
+      "Main article: Equipment"
+    ],
+    [
+      "p",
+      "The Equipment article lists some general all purpose equipment that is useful through the PVM phase and also for endgame use as well."
+    ],
+    [
+      "h3",
+      "Third Class Compatible Equipment"
+    ],
+    [
+      "dd",
+      "Main article: Sorcerer Equipment"
+    ],
+    [
+      "p",
+      "It is recommended to look at the Equipment recommendations for the Third Class job to see what equipment to strive for, rather than to spend a lot of money on a piece of equipment that will not be used in the future as a third class. However, some equipment may have a high level requirement, or are transcendent only."
+    ],
+    [
+      "h3",
+      "Weapons"
+    ],
+    [
+      "p",
+      "After considering what requirement skills have (some skills can only be used with certain weapon types), the Weapon Search tool within the iRO Wiki DB site is very helpful. Generally, for physical classes (both melee and ranged), something with high ATK is best. For magic classes, something with high MATK is best."
+    ],
+    [
+      "p",
+      "Link to the iRO Wiki DB Weapon Search: http://db.irowiki.org/db/weapon-search/"
+    ],
+    [
+      "h4",
+      "Book"
+    ],
+    [
+      "tr",
+      "1564.png | Encyclopedia [2]"
+    ],
+    [
+      "tr",
+      "1565.png | Ledger of Death [2]"
+    ],
+    [
+      "tr",
+      "1572.png | Principles of Magic [2]"
+    ],
+    [
+      "p",
+      "Strictly for Magic Attack, The Principles of Magic sets (Principles of Magic, Pocket Watch, Librarian Glove, Monocle) outperforms other gear combinations on a hindsight sage with a Soul Linker slave. Ledger of Death, on the other hand, is a better choice for those who wish to achieve the highest possible attack speed. The Encyclopedia coupled with dmg cards offers a decent replacement for using Dagger of Counter, although Dagger of Counter is still the ideal weapon to use for Hindsight builds."
+    ],
+    [
+      "h4",
+      "Knife"
+    ],
+    [
+      "tr",
+      "1223.png | Fortune Sword"
+    ],
+    [
+      "tr",
+      "1237.png | Grimtooth"
+    ],
+    [
+      "tr",
+      "1228.png | Combat Knife"
+    ],
+    [
+      "tr",
+      "1242.png | Dagger of Counter"
+    ],
+    [
+      "dd",
+      "VIT/DEX Sages can use Fortune Swords, Grimtooths, or Combat Knives for defensive purposes."
+    ],
+    [
+      "dd",
+      "Battlesages can use Dagger of Counter for crits."
+    ],
+    [
+      "h4",
+      "Rod"
+    ],
+    [
+      "tr",
+      "1651.png | Eden Staff II"
+    ],
+    [
+      "p",
+      "This easy to get item is the best weapon a Sage has access to until rebirth. It offers the highest mAtk of all non-trans staffs and is only 1-handed so the Sage can also wear a shield with it for damage reduction."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "tr",
+      "1618.png | Survivor's Rod (Dex)"
+    ],
+    [
+      "tr",
+      "1620.png | Survivor's Rod (Int)"
+    ],
+    [
+      "dd",
+      "There is an item called Survivor's Manteau, which grants bonuses if a Survivor's Rod is equipped."
+    ],
+    [
+      "h3",
+      "Headgear"
+    ],
+    [
+      "h4",
+      "Top"
+    ],
+    [
+      "tr",
+      "5027.png | Mage Hat"
+    ],
+    [
+      "dd",
+      "All around useful headgear for mage classes. Gives 2 INT and increases SP by 150."
+    ],
+    [
+      "li",
+      "Slotted headgear (Dress Hat, Virgo Diadem, Crown of Deceit, Moon Rabbit Hat, etc)"
+    ],
+    [
+      "h4",
+      "Middle"
+    ],
+    [
+      "tr",
+      "5101.png | Takius Blindfold"
+    ],
+    [
+      "tr",
+      "5325.png | Robo Eye"
+    ],
+    [
+      "h4",
+      "Bottom"
+    ],
+    [
+      "li",
+      "Evolved Pipe / +1 VIT - Kafra Shop Item Only"
+    ],
+    [
+      "li",
+      "Cigarette or Pipe / 3% damage from Insect race monsters."
+    ],
+    [
+      "h3",
+      "Shield"
+    ],
+    [
+      "p",
+      "Don't bother with the Mage-class Card combo (Parasite), just go for a racial card."
+    ],
+    [
+      "li",
+      "Guard/Memory Book / Slotted memory book is very useful for caster sages, it has the same function as a guard with an additional +1 INT. Memory Book is also part of the Pocket Watch set."
+    ],
+    [
+      "li",
+      "Stone Buckler Offers -5% damage from Large Sized Monsters."
+    ],
+    [
+      "h3",
+      "Accessory"
+    ],
+    [
+      "li",
+      "Clip / Clips are good for utility cards, for example Creamy, Phen and Vitata. It is almost essential to get these cards, otherwise it will be significantly harder to level. Once the player reaches level 90 alternatively they can be slotted into Gloves/Rosaries for a small boost in stats and to make switching easier."
+    ],
+    [
+      "li",
+      "Nile Rose / A good alternative for Clips. The reason to this is that they take a different hotkey. Cycling between 3 accessories has never been easier with two Clips (Phen and Smokie) and a Nile Rose (Vitata)."
+    ],
+    [
+      "li",
+      "Pocket Watch and Librarian Glove / Used with the Principles of Magic set. Pocket Watch is used with the monocle + memory book set."
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "p",
+      "See Mage Skills for first class skills."
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Cast Cancel | Cancel the casting of your skill and regain some of the SP. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Deluge | Use a Blue Gemstone to create a 7x7 area of water on the ground. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Dispell | Use a Yellow Gemstone to remove all buffs from the target, with several exceptions. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Dragonology | Increases INT up to 3, and increases ATK and MATK versus Dragon-race enemies. | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Earth Spike | Attack a target for up to 500% Earth -element damage. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Endow Blaze | Use a Scarlet Point to endow a party member's weapon with the Fire -element. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Endow Quake | Use a Lime Green Point to endow a party member's weapon with the Earth -element. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Endow Tornado | Use a Yellow Wish Point to endow a party member's weapon with the Wind -element. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Endow Tsunami | Use a Indigo Point to endow a party member's weapon with the Water -element. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Free Cast | Allows you to walk and attack while casting spells. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Heaven's Drive | Earth -element AoE attack dealing up to 500% MATK to targets in a 5*5 area. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Hindsight | Allows the Sage to choose a skill from a short list and autocast that skill when physically attacking. | 10 | Active"
+    ],
+    [
+      "tr",
+      "Hocus-pocus | Use 2 Yellow Gemstones to invoke a random non-Transcendent skill, or one of a few Hocus Pocus-specific effects. | 10 | Active"
+    ],
+    [
+      "tr",
+      "Magic Rod | Absorb a single-target skill that is targeting you, negating its damage and giving you SP . | 5 | Active"
+    ],
+    [
+      "tr",
+      "Magnetic Earth | Use a Blue Gemstone and Yellow Gemstone to create an area that cancels ground-targeting spells. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Sense | Reveal basic information about the target monster. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Spell Breaker | Cancel the skill that the target is currently casting and absorb it as SP . | 5 | Active"
+    ],
+    [
+      "tr",
+      "Study | Adds +3 ATK and +0.5% ASPD per skill level to Book weapons. | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Volcano | Use a Blue Gemstone to create a 7x7 area of fire on the ground. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Whirlwind | Use a Blue Gemstone to create a 7x7 area of wind on the ground. | 5 | Active"
+    ],
+    [
+      "h4",
+      "Quest Skills"
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type | Job Level / Requirement | Quest"
+    ],
+    [
+      "tr",
+      "Create Elemental Converter | Allows the Sage to create Elemental Converters, which can be used for short term endows. | 1 | Active | None | Create Elemental Converter Quest"
+    ],
+    [
+      "tr",
+      "Elemental Change | Uses an Elemental Converter to permanently change the element of a monster. | 1 | Active | 40 | Elemental Change Quest"
+    ],
+    [
+      "h4",
+      "Soul Link"
+    ],
+    [
+      "p",
+      "See Sage Spirit."
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 | +9"
+    ],
+    [
+      "tr",
+      "STR | 42 | 44 | 46 | 47 | 48 |  |  |  | "
+    ],
+    [
+      "tr",
+      "AGI | 3 | 6 | 13 | 22 | 33 |  |  |  | "
+    ],
+    [
+      "tr",
+      "VIT | 4 | 11 | 18 |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "INT | 1 | 8 | 15 | 24 | 30 | 37 | 38 | 45 | 50"
+    ],
+    [
+      "tr",
+      "DEX | 20 | 25 | 27 | 32 | 39 |  |  |  | "
+    ],
+    [
+      "tr",
+      "LUK | 17 | 35 | 40 |  |  |  |  |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From Mage Bare Handed 151 +5 Shield -10 0 Dagger -8 −8 Rod (One Handed) -10 −5 Rod (Two Handed) -10 −5 Book +2 N/A | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✘"
+    ],
+    [
+      "h2",
+      "External Links"
+    ],
+    [
+      "li",
+      "Himeyasha's Skill Simulator"
+    ]
+  ]
+}

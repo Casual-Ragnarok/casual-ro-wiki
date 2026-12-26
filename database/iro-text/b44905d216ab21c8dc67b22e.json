@@ -1,0 +1,585 @@
+{
+  "url": "https://irowiki.org/wiki/Socket_Enchant",
+  "revision": 71561,
+  "history": "https://irowiki.org/wiki/Socket_Enchant?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "Overview"
+    ],
+    [
+      "p",
+      "The NPCs Seiyablem and Leablem allow a player to attempts to add one to 4 slots to a piece of equipment. Each attempts require 1 item, some ores and zeny. If the attempts is failed, item, zeny and ores are lost. Another NPC, Troy, can also attempts to add slots. He requires a Slotting Advertisement and will not break the piece of equipment on failure."
+    ],
+    [
+      "p",
+      "Items listed without italics can be enchanted by Seiyablem at the following locations."
+    ],
+    [
+      "li",
+      "Lighthalzen: Inside upgrade shop (lighthalzen 195/37) lighthalzen.png -> (lhz_in02 281/35) lhz_in02.png"
+    ],
+    [
+      "li",
+      "Morroc: (51, 41)"
+    ],
+    [
+      "li",
+      "Payon: (140, 151)"
+    ],
+    [
+      "li",
+      "Prontera: Inside upgrade shop (prontera 175/188) prontera.png -> (prt_in 33/70) prt_in.png"
+    ],
+    [
+      "p",
+      "Items listed in italics can be enchanted by Leablem at the following locations."
+    ],
+    [
+      "li",
+      "Lighthalzen: (96, 137)"
+    ],
+    [
+      "li",
+      "Morroc: (270, 159)"
+    ],
+    [
+      "li",
+      "Payon: (236, 199)"
+    ],
+    [
+      "li",
+      "Prontera: Inside upgrade shop (prontera 175/188) prontera.png -> (prt_in 22/61) prt_in.png"
+    ],
+    [
+      "p",
+      "Some items have changes as stated below:"
+    ],
+    [
+      "li",
+      "Tiara/Crown will have INT + 2 option reduced to INT + 1 after receiving a new card socket."
+    ],
+    [
+      "li",
+      "Ice Pick will have attack power reduced from 80 to 70 after receiving a new card socket."
+    ],
+    [
+      "li",
+      "Skull Ring will grant a 1% resistance to attacks from the undead race after receiving a new card socket."
+    ],
+    [
+      "h2",
+      "Success Chances"
+    ],
+    [
+      "p",
+      "The chance of success is unconfirmed. S Grade items are the most difficult to upgrade. The best estimates of success chances are:"
+    ],
+    [
+      "li",
+      "C-Rank: 25%"
+    ],
+    [
+      "li",
+      "B-Rank: 20%"
+    ],
+    [
+      "li",
+      "A-Rank: 15%"
+    ],
+    [
+      "li",
+      "S-Rank: 10%"
+    ],
+    [
+      "p",
+      "These rates are only approximate."
+    ],
+    [
+      "p",
+      "The iRO website suggests that certain NPCs will have a better chance of slotting different level weapons or different types or armor. It is unclear whether this reflects game mechanics, and no large samples are available. The increase is rumored to be on the order of 5%."
+    ],
+    [
+      "p",
+      "Rates can be improved by use of the Slot Advertisement item, which is available on iRO through cash shop events which are offered periodically. To use this item, the user must talk to Troy (232,172), in Payon, north of the hammer. The rate of success is increased by an unknown but significant amount, and more importantly, if the attempt fails, the item will not be destroyed. Use of this NPC requires the normal Zeny fee, as well as consuming the Slot Advertisement. The Slot Advertisement and associated NPC is currently only available on iRO."
+    ],
+    [
+      "h2",
+      "Forged Weapons"
+    ],
+    [
+      "p",
+      "Forged weapons can be used for socket enchanting. However, they will lose their elemental and strength proprieties in the processes the NPC replaces the first weapon with socketed version. For example, a \"ForgerName's Very Strong Ice Claymore\" will become a \"Claymore [2]\" if the socket enchanting is successful."
+    ],
+    [
+      "h2",
+      "Armor"
+    ],
+    [
+      "tr",
+      "Enchant Grade | Item Name | Enchanted Item Name | Service Fee (Zeny) | Additional Requirement"
+    ],
+    [
+      "tr",
+      "C | Sunflower | Sunflower | 100,000 | 3 Steel"
+    ],
+    [
+      "tr",
+      "Mantle | Mantle | 200,000"
+    ],
+    [
+      "tr",
+      "Coat | Coat"
+    ],
+    [
+      "tr",
+      "Circlet | Circlet"
+    ],
+    [
+      "tr",
+      "Biretta | Biretta"
+    ],
+    [
+      "tr",
+      "Ph.D Hat | Ph.D Hat"
+    ],
+    [
+      "tr",
+      "Big Ribbon | Big Ribbon"
+    ],
+    [
+      "tr",
+      "Boys Cap | Boys Cap"
+    ],
+    [
+      "tr",
+      "B | Mirror Shield | Mirror Shield | 250,000 | 5 Steel"
+    ],
+    [
+      "tr",
+      "Chain Mail | Chain Mail"
+    ],
+    [
+      "tr",
+      "Shield | Shield"
+    ],
+    [
+      "tr",
+      "Bongun Hat | Bongun Hat"
+    ],
+    [
+      "tr",
+      "Saint Robe | Saint Robe | 300,000"
+    ],
+    [
+      "tr",
+      "Silk Robe | Silk Robe"
+    ],
+    [
+      "tr",
+      "Boots | Boots"
+    ],
+    [
+      "tr",
+      "Shoes | Shoes"
+    ],
+    [
+      "tr",
+      "Muffler | Muffler"
+    ],
+    [
+      "tr",
+      "Guard | Guard"
+    ],
+    [
+      "tr",
+      "Buckler | Buckler"
+    ],
+    [
+      "tr",
+      "Skull Ring | Skull Ring"
+    ],
+    [
+      "tr",
+      "High Heels | High Heels"
+    ],
+    [
+      "tr",
+      "A | Munak Hat | Munak Hat | 300,000 | 1 Elunium"
+    ],
+    [
+      "tr",
+      "Gemmed Sallet | Gemmed Sallet | 400,000"
+    ],
+    [
+      "tr",
+      "Bucket Hat | Bucket Hat"
+    ],
+    [
+      "tr",
+      "Memory Book | Memory Book"
+    ],
+    [
+      "tr",
+      "Tights | Tights"
+    ],
+    [
+      "tr",
+      "Legion Plate Armour | Legion Plate Armour"
+    ],
+    [
+      "tr",
+      "Full Plate | Full Plate"
+    ],
+    [
+      "tr",
+      "Thief Clothes | Thief Clothes"
+    ],
+    [
+      "tr",
+      "Greaves | Greaves"
+    ],
+    [
+      "tr",
+      "Coif | Coif"
+    ],
+    [
+      "tr",
+      "Manteau | Manteau"
+    ],
+    [
+      "tr",
+      "Helm | Helm"
+    ],
+    [
+      "tr",
+      "Ninja Suit | Ninja Suit"
+    ],
+    [
+      "tr",
+      "Orc Helm | Orc Helm"
+    ],
+    [
+      "tr",
+      "Ancient Cape | Ancient Cape"
+    ],
+    [
+      "tr",
+      "Monk Hat | Monk Hat"
+    ],
+    [
+      "tr",
+      "Golden Gear | Golden Gear"
+    ],
+    [
+      "tr",
+      "Brooch | Brooch"
+    ],
+    [
+      "tr",
+      "Pirate Bandana | Pirate Bandana | 500,000"
+    ],
+    [
+      "tr",
+      "Black Leather Boots | Black Leather Boots"
+    ],
+    [
+      "tr",
+      "Special Ninja Suit | Special Ninja Suit"
+    ],
+    [
+      "tr",
+      "S | Mage Coat | Mage Coat | 1,000,000 | 1 Elunium"
+    ],
+    [
+      "tr",
+      "Holy Robe | Holy Robe"
+    ],
+    [
+      "tr",
+      "Sacred Mission | Sacred Mission"
+    ],
+    [
+      "tr",
+      "Undershirt | Undershirt"
+    ],
+    [
+      "tr",
+      "Pantie | Pantie"
+    ],
+    [
+      "tr",
+      "Majestic Goat | Majestic Goat | 2,000,000 | 2 Elunium"
+    ],
+    [
+      "tr",
+      "Spiky Band | Spiky Band"
+    ],
+    [
+      "tr",
+      "Bone Helm | Bone Helm"
+    ],
+    [
+      "tr",
+      "Corsair | Corsair"
+    ],
+    [
+      "tr",
+      "Crown | Crown"
+    ],
+    [
+      "tr",
+      "Tiara | Tiara"
+    ],
+    [
+      "tr",
+      "Sphinx Helm | Sphinx Helm"
+    ],
+    [
+      "tr",
+      "Robe of Cast | Robe of Cast"
+    ],
+    [
+      "tr",
+      "Earring | Earring"
+    ],
+    [
+      "tr",
+      "Ring | Ring"
+    ],
+    [
+      "tr",
+      "Bow Thimble | Bow Thimble"
+    ],
+    [
+      "tr",
+      "Special / (90% Success) | Hat of the Sun God | Hat of the Sun God | 200,000,000 | 2 Gold"
+    ],
+    [
+      "h2",
+      "Weapons"
+    ],
+    [
+      "tr",
+      "Enchant Grade | Item Name | Enchanted Item Name | Service Fee (Zeny) | Additional Requirement"
+    ],
+    [
+      "tr",
+      "C | Trident | Trident | 200,000 | 10 Phracon"
+    ],
+    [
+      "tr",
+      "Rope | Rope"
+    ],
+    [
+      "tr",
+      "Violin | Violin"
+    ],
+    [
+      "tr",
+      "Book of Billows | Book of Billows"
+    ],
+    [
+      "tr",
+      "Book of Mother Earth | Book of Mother Earth"
+    ],
+    [
+      "tr",
+      "Book of Blazing Sun | Book of Blazing Sun"
+    ],
+    [
+      "tr",
+      "Book of Gust of Wind | Book of Gust of Wind"
+    ],
+    [
+      "tr",
+      "B | Pike | Pike | 200,000 | 10 Phracon"
+    ],
+    [
+      "tr",
+      "Chain | Chain | 300,000"
+    ],
+    [
+      "tr",
+      "Waghnakh | Waghnakh"
+    ],
+    [
+      "tr",
+      "Lute | Lute | 10 Emvertacon"
+    ],
+    [
+      "tr",
+      "Wire Whip | Wire Whip"
+    ],
+    [
+      "tr",
+      "Gladius | Gladius | 1 Oridecon , 5 Steel"
+    ],
+    [
+      "tr",
+      "Haedonggum | Haedonggum | 2 Oridecon , 5 Steel"
+    ],
+    [
+      "tr",
+      "Gakkung Bow | Gakkung Bow"
+    ],
+    [
+      "tr",
+      "Arbalest | Arbalest"
+    ],
+    [
+      "tr",
+      "Orcish Axe | Orcish Axe | 200,000 | 1 Oridecon"
+    ],
+    [
+      "tr",
+      "Scimiter | Scimiter"
+    ],
+    [
+      "tr",
+      "Spike | Spike"
+    ],
+    [
+      "tr",
+      "A | Dragon Killer | Dragon Killer | 500,000 | 2 Oridecon"
+    ],
+    [
+      "tr",
+      "Golden Mace | Golden Mace"
+    ],
+    [
+      "tr",
+      "Oriental Lute | Oriental Lute"
+    ],
+    [
+      "tr",
+      "Queen Whip | Queen Whip"
+    ],
+    [
+      "tr",
+      "Spectral Spear | Spectral Spear"
+    ],
+    [
+      "tr",
+      "Gae Bolg | Gae Bolg"
+    ],
+    [
+      "tr",
+      "Schweizersabel | Schweizersabel"
+    ],
+    [
+      "tr",
+      "Katar of Frozen Icicle | Katar of Frozen Icicle"
+    ],
+    [
+      "tr",
+      "Katar of Quaking | Katar of Quaking"
+    ],
+    [
+      "tr",
+      "Katar of Raging Blaze | Katar of Raging Blaze"
+    ],
+    [
+      "tr",
+      "Katar of Piercing Wind | Katar of Piercing Wind"
+    ],
+    [
+      "tr",
+      "Hunter Bow | Hunter Bow | 2 Oridecon , 10 Steel"
+    ],
+    [
+      "tr",
+      "Flamberge | Flamberge"
+    ],
+    [
+      "tr",
+      "Stunner | Stunner"
+    ],
+    [
+      "tr",
+      "Claymore | Claymore"
+    ],
+    [
+      "tr",
+      "Survivor's Rod (INT) | Survivor's Rod (INT) | 5 Oridecon , 10 Steel"
+    ],
+    [
+      "tr",
+      "Ballista | Ballista"
+    ],
+    [
+      "tr",
+      "Berserk | Berserk"
+    ],
+    [
+      "tr",
+      "Infiltrator | Infiltrator | 700,000"
+    ],
+    [
+      "tr",
+      "Zweihander | Zweihander | 800,000"
+    ],
+    [
+      "tr",
+      "S | Gungnir | Gungnir | 1,000,000 | 5 Oridecon , 10 Steel"
+    ],
+    [
+      "tr",
+      "Poison Knife | Poison Knife"
+    ],
+    [
+      "tr",
+      "Sucsamad | Sucsamad"
+    ],
+    [
+      "tr",
+      "Ginnungagap | Ginnungagap"
+    ],
+    [
+      "tr",
+      "Cutlass | Cutlass"
+    ],
+    [
+      "tr",
+      "Crescent Scythe | Crescent Scythe"
+    ],
+    [
+      "tr",
+      "Zephyrus | Zephyrus"
+    ],
+    [
+      "tr",
+      "Mailbreaker | Mailbreaker"
+    ],
+    [
+      "tr",
+      "Dragon Slayer | Dragon Slayer"
+    ],
+    [
+      "tr",
+      "Swordbreaker | Swordbreaker"
+    ],
+    [
+      "tr",
+      "Assassin Dagger | Assassin Dagger"
+    ],
+    [
+      "tr",
+      "Grand Cross | Grand Cross"
+    ],
+    [
+      "tr",
+      "Executioner | Executioner"
+    ],
+    [
+      "tr",
+      "Ice Pick | Ice Pick | 2,000,000"
+    ],
+    [
+      "tr",
+      "Survivor's Rod (DEX) | Survivor's Rod (DEX)"
+    ]
+  ]
+}

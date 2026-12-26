@@ -1,0 +1,1205 @@
+{
+  "url": "https://irowiki.org/wiki/Sorcerer",
+  "revision": 86191,
+  "history": "https://irowiki.org/wiki/Sorcerer?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Sorcerer"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Scholar"
+    ],
+    [
+      "tr",
+      "Job Type: | 3-2"
+    ],
+    [
+      "tr",
+      "Job Level: | 70"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Geffen Tower"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 26"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 111"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 0"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +4 +4 +7 +12 +9 +4"
+    ],
+    [
+      "p",
+      "/ Sorcerers embrace the natural and spiritual essence of magic, calling upon elemental spirits and ancient forces. They are conduits of balance, harmonizing the seen and unseen worlds."
+    ],
+    [
+      "h2",
+      "Job Change Guide"
+    ],
+    [
+      "p",
+      "A Scholar needs to be 99/70 in order to job change into a Sorcerer."
+    ],
+    [
+      "p",
+      "See Sorcerer Job Change Guide for detailed information."
+    ],
+    [
+      "h3",
+      "Job Change Quest Skip"
+    ],
+    [
+      "p",
+      "Note that you can now skip this quest (for a fee) by following the instructions here: Job Change Quest Skip"
+    ],
+    [
+      "h2",
+      "Alternate Job Sprite"
+    ],
+    [
+      "p",
+      "At Base Level 170, you can change your Job Sprite to the alternative jRO version by following the instructions found here."
+    ],
+    [
+      "h3",
+      "AoE Magic"
+    ],
+    [
+      "p",
+      "Unlike their predecessors, Sorcerers have the ability to do area of effect damage. Psychic Wave will be your most used area spell due to its major damage, large AoE, and Neutral element (you can \"endow\" your Psychic Wave via summons)."
+    ],
+    [
+      "li",
+      "Diamond Dust (Water element) has an average AoE, damage, and cast time."
+    ],
+    [
+      "li",
+      "Earth Grave (Earth element) has an average AoE, lower damage, and a quick cast time (has the ability to knock units out of hide/cloak)."
+    ],
+    [
+      "li",
+      "Varetyr Spear (Wind element) has a smaller AoE, average damage, quick cast time, and has a short cast range (requires a target unit)."
+    ],
+    [
+      "p",
+      "The three elemental spells are heavily based on the level of their corresponding endow."
+    ],
+    [
+      "li",
+      "Killing Cloud (Poison element) has an average AoE, damage, and cast time (hits multiple times)."
+    ],
+    [
+      "h3",
+      "Summons"
+    ],
+    [
+      "p",
+      "Sorcerers have the ability to summon elementals that have very powerful abilities to help the summoner. There are 3 levels for each element, each having a different summoning requirement (catalyst). A summons stats are directly based on that of the sorcerer (ie A high agi / flee sorcerer will create a summon with high flee). A summon has the elemental resistance of that elemental type (Agni is 100% fire). Summons each have the ability to change the element of Psychic Wave, change the Sorcerers elemental resistance (100% resistance to that element), and boost certain elemental spell's damage. On top of that, each element has a specialty."
+    ],
+    [
+      "li",
+      "Fire - Used mostly for its ability to boost the Atk of the sorcerer and increase the recovery amount of Warmer (+10%)."
+    ],
+    [
+      "li",
+      "Water - Used mostly for its ability to boost the Matk of the Sorcerer."
+    ],
+    [
+      "li",
+      "Wind - Used mostly for its ability to boost ASPD, reduce total cast time, and create a defensive barrier."
+    ],
+    [
+      "li",
+      "Earth - Raises max HP and defense of the Sorcerer, and can cause stun with its attacks. It is somewhat less desirable than other summons."
+    ],
+    [
+      "h3",
+      "Insignias"
+    ],
+    [
+      "p",
+      "At first, Insignias can be a little confusing and hard to use, but they can be extremely powerful. Insignias require a bit of setup and coordination and also have high skill requirements."
+    ],
+    [
+      "li",
+      "Insignias can be created of the 4 basic elements."
+    ],
+    [
+      "li",
+      "Only one of each elemental insignia can be placed at a time (insignias do not share the same cooldown)."
+    ],
+    [
+      "li",
+      "Insignias are 3x3 ground enchants."
+    ],
+    [
+      "li",
+      "Each cast cost 1/2/3 Point (depending on level used), which can be bought in Geffen tower (200z ea)."
+    ],
+    [
+      "li",
+      "Points are Etc item, each having a different element corresponding to that insignia (Scarlet Point/Indigo Point/Lime Green Point/Yellow Wish Point)."
+    ],
+    [
+      "p",
+      "Each insignia has 3 levels."
+    ],
+    [
+      "li",
+      "Level 1 - Boosts the ability / HP and SP regen of that corresponding elemental summon."
+    ],
+    [
+      "li",
+      "Level 2 - Changes weapons element to the insignia element (this excludes monster skills)."
+    ],
+    [
+      "dd",
+      "Any unit, friend, or monster that stands INSIDE the insignias 3x3 AoE attack will change. For example, if you are wearing fire armor, and a monster hits you while THEY are standing in a level 2 fire insignia, you will take reduced damage (Fire attack vs Fire Armor - 1/4 damage taken). If you have 100% immunity to that element, you will take 1 damage."
+    ],
+    [
+      "dd",
+      "When stacking multiple level 2 insignias on the same target, the targets attack will turn to the most recent insignia you placed on that target."
+    ],
+    [
+      "li",
+      "Level 3 - Increases that players elements magic damage when THEY are standing inside the insignia and additional bonuses to that element (faster cast time, more matk, etc)."
+    ],
+    [
+      "p",
+      "Each insignia has the ability to boost the counter element no matter which level you use. For example, if you use Fire Insignia at any level, any unit INSIDE the insignias 3x3 AoE will take +50% damage to water elemental attacks. Each insignia also has the ability to heal or damage 1% hp every 5s depending on their element. It will heal the same element and damage opposite element (see insignia links below for more info). This is VERY important to understand when dealing with mvps. For example, fire insignia level 2 might seem like a good idea on Ifrit because it will turn his attack to fire (tank will take less damage if he is wearing fire armor / fire resistance) and will also boost water attacks on him, but he will also heal for 1% hp every 5s (~70k hp a sec). This can be countered by also placing a water insignia (-1% hp every 5s)."
+    ],
+    [
+      "p",
+      "Additional examples"
+    ],
+    [
+      "li",
+      "Your tank comes back with a few more monsters than he is able to handle. If you know what armor they are using, placing a level 2 insignia on top of the monsters will reduce the damage they take by 1/4."
+    ],
+    [
+      "li",
+      "Precasting magic while standing in level 3 insignias."
+    ],
+    [
+      "li",
+      "A person, with 100% water resistance, tanking an MVP (ie Drake). Water insignia level 2 on the MVP will reduces its damage considerably and increase all incoming wind attacks by +50%."
+    ],
+    [
+      "li",
+      "Summons will take 1 damage if you place the corresponding level 2 insignia."
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "p",
+      "See Sage Skills or Scholar Skills for 2nd class Skills."
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Arrullo | Attempts to inflict Deep Sleep status to a target. (Only in PvP & WoE ) | 5 | Active"
+    ],
+    [
+      "tr",
+      "Diamond Dust | Blasts freezing winds to deal Water property magic damage to all enemies in a 7x7~9x9 area and has a 10~30 % chance to inflict Crystallization on them. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Earth Grave | Fires land spikes from underneath to deal Earth property magic damage to all enemies in a 7x7~9x9 area and has a 5~25 % chance to leave them Bleeding . | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Electric Walk | Creates lightning trail behind the user that deals Wind property damage in contact. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Extreme Vacuum | Creates a whirlwind that immobilizes all enemies in a 3x3~7x7 area . | 5 | Active"
+    ],
+    [
+      "tr",
+      "Fire Walk | Creates a blazing trail behind the user that deals Fire property damage in contact. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Full Throttle | Fully restores HP when cast and increases movement speed increases for the skill's duration. All stats +20%. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Killing Cloud | Creates a deadly poisonous cloud to continually deal Poison property damage to all enemies in a 7x7 area and may lower their Poison resistance. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Poison Burst | Detonates the poison of a target, dealing high Poison property damage in a 5x5 area around it. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Psychic Wave | Fires a wave of psychic energy that deals 3~7 strikes, dealing Neutral property damage to all enemies in a 7x7~11x11 area. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Spell Fist | Converges Bolt damage into the user's hands for the next 2~6 Melee attacks, dealing MATK + 50~250 % extra damage. | 10 | Active"
+    ],
+    [
+      "tr",
+      "Striking | Increases ATK by 10~18 × target's Weapon Level . Learned Endows increase the ATK boost. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Varetyr Spear | Calls forth a lightning spear to deal Wind property magical damage to all enemies in a 3x3~9x9 area around the target and has a 5~25 % chance to Stun them. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Warmer | Heals all targets in a 7x7 area , cures and prevents them from Frozen , Freezing and Crystallization statuses. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Elemental Spirit Skills"
+    ],
+    [
+      "tr",
+      "Elemental Action | Commands the elemental spirit to use its Offensive skill | 1 | Active"
+    ],
+    [
+      "tr",
+      "Analyze Element | Reassembles and disassembles elemental ores and stones in their counterparts. | 2 | Active"
+    ],
+    [
+      "tr",
+      "Spirit Control | Switches the elemental spirit to Passive / Defensive / Offensive mode or breaks the spirit. | 4 | Active"
+    ],
+    [
+      "tr",
+      "Spirit Cure | Consumes 10% of the user's HP and SP to heal the elemental spirit's HP and SP for the same amount. | 1 | Supportive"
+    ],
+    [
+      "tr",
+      "Spirit Sympathy | Increases the elemental spirit's Max HP and Max SP by 5~25 %, ATK and MATK by 25~125 and decreases the SP Cost of summoning by 10~30 %. | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Elemental Shield | Create a magical barrier on the cells the caster and party members are standing on. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Call Agni | Summons Agni, the Fire property elemental spirit. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Call Aqua | Summons Aqua, the Water property elemental spirit. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Call Tera | Summons Tera, the Earth property elemental spirit. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Call Ventus | Summons Ventus, the Wind property elemental spirit. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Fire Insignia | Creates a crest on the ground that boosts Fire property damage. | 3 | Supportive"
+    ],
+    [
+      "tr",
+      "Earth Insignia | Creates a crest on the ground that boosts Earth property damage. | 3 | Supportive"
+    ],
+    [
+      "tr",
+      "Wind Insignia | Creates a crest on the ground that boosts Wind property damage. | 3 | Supportive"
+    ],
+    [
+      "tr",
+      "Water Insignia | Creates a crest on the ground that boosts Water property damage. | 3 | Supportive"
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 | +9 | +10 | +11"
+    ],
+    [
+      "tr",
+      "STR | 10 | 11 | 33 | 53 |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "AGI | 20 | 21 | 41 | 55 |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "VIT | 4 | 14 | 23 | 32 | 45 | 57 |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "INT | 1 | 2 | 5 | 12 | 13 | 22 | 30 | 39 | 46 | 50 | 60"
+    ],
+    [
+      "tr",
+      "DEX | 3 | 15 | 19 | 24 | 31 | 40 | 44 | 51 | 59 |  | "
+    ],
+    [
+      "tr",
+      "LUK | 47 | 48 | 49 |  |  |  |  |  |  |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From 2nd Class Bare Handed 156 +5 Shield -5 +5 Dagger -10 −2 Rod (One Handed) -5 +5 Rod (Two Handed) -15 −5 Book -5 −7 | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✘"
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "pre",
+      "NOTE: While all listed gears in this section are viable for usage, it is encouraged to test the item combinations you desire for your character first by going to the iRO Wiki Calculator, consult any knowledgable players in your group or in iRO Wiki Discord, or watch video guides before purchasing any item included in this list."
+    ],
+    [
+      "h3",
+      "Psychic Wave Build (2025)"
+    ],
+    [
+      "h4",
+      "Introduction"
+    ],
+    [
+      "p",
+      "Psychic Wave is the most powerful spell in the Sorcerer's arsenal. The skill hits enemies in waves for a total number of (Skill Lv. + 2) times and if a weapon of type Staff or Book is equipped the skill will damage twice in each wave. There are many equipment that can be used for this build and their prices vary depending on the demand which is always high considering this is one of the best damage dealers."
+    ],
+    [
+      "p",
+      "This is not a very good F2P starter build and needs some / considerable level of investment. But once built properly this build can be used to farm and hunt pretty much all of the content in game with ease."
+    ],
+    [
+      "figcaption",
+      "Ideal Skill Tree"
+    ],
+    [
+      "h4",
+      "Talent / Stats"
+    ],
+    [
+      "tr",
+      "Stat | Amount | Notes"
+    ],
+    [
+      "tr",
+      "Stats"
+    ],
+    [
+      "tr",
+      "STR | 1 | Not needed as such, only for weight capacity."
+    ],
+    [
+      "tr",
+      "AGI | 90 - 110 | AGI needed for Flee and high ASPD, preferably 193."
+    ],
+    [
+      "tr",
+      "VIT | 60 - 72 | For high health and survivability."
+    ],
+    [
+      "tr",
+      "INT | 130 | Nothing to look at here, Psychic Wave scales off of INT. So to the max!!."
+    ],
+    [
+      "tr",
+      "DEX | 125 - 130 | DEX for reducing variable casting time ."
+    ],
+    [
+      "tr",
+      "LUK | 60 - 72 | LUK for extra MATK. 100 Total LUK for Curse Resistance."
+    ],
+    [
+      "tr",
+      "Talents"
+    ],
+    [
+      "tr",
+      "POW | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "STA | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "WIS | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "SPL | 100 | Main talent stat for damage."
+    ],
+    [
+      "tr",
+      "CON | 97 | Secondary talent stat after SPL ."
+    ],
+    [
+      "tr",
+      "CRT | 0 | Not needed."
+    ],
+    [
+      "h4",
+      "Equipment"
+    ],
+    [
+      "tr",
+      "Equip | Best in Slot? | Card Options | Comments"
+    ],
+    [
+      "tr",
+      "Headgear (Upper)"
+    ],
+    [
+      "tr",
+      "19272.png +10 or more Garden of Eden [1] | ❌ | Card Plaga Card 27310.png | Source for 100% Magic Defense Penetration, damage and some VCT status"
+    ],
+    [
+      "tr",
+      "19426.png +10 or more King of Spirit Circlet | ❌ | None | Source for 70% fixed casting time reduction and 100% Magic Defense Penetration. Reduces cooldown of Earth Grave , Diamond Dust and Varetyr Spear by 1 second."
+    ],
+    [
+      "tr",
+      "400566.png +10 or more Awaking Bloom [1] | ❌ | Card Plaga Card 27310.png | Does not have Magic Defense Penetration , will need from other sources. Good source of damage increase, damage reduction from mobs and VCT stats."
+    ],
+    [
+      "tr",
+      "400697.png +14 Full Faith Crown [1] | ✅ | Card Plaga Card 27310.png Card Fenrir Card 4556.png | Does not have Magic Defense Penetration , will need from other sources. SPL / S.MATK / MATK Bonuses, 0.7s fixed casting time reduction and quite some damage increase. If paired with Fenrir Card , enables casting Comet Lv. 3 ."
+    ],
+    [
+      "tr",
+      "Headgear (Middle)"
+    ],
+    [
+      "tr",
+      "410067.png Professor Mini Glasses [1] | ❌ | Card Plagarion Card 300251.png | Useful early on while leveling. Reduces fixed casting time of Psychic Wave by 100%. Reduces cooldown of Earth Grave and Diamond Dust by 4 seconds. Provides ACD reduction and some damage increase."
+    ],
+    [
+      "tr",
+      "19380.png Floating Ball | ❌ | None | Good source of MATK and some MATK % versus boss monsters."
+    ],
+    [
+      "tr",
+      "410254.png Ancient Morocc Noble Jewelry [1] | ❌ | Card Marduk Card 4112.png Card Pharaoh Card 4148.png | Good source of MATK. Also increases damage and helps with ACD reduction if paired with Marduk or Pharaoh card."
+    ],
+    [
+      "tr",
+      "410362.png Exiled Ninja's Eyes [1] | ✅ | Card Plagarion Card 300251.png Card White Lady Card 4372.png | Good source of MATK % and damage against boss monsters."
+    ],
+    [
+      "tr",
+      "Headgear (Lower)"
+    ],
+    [
+      "tr",
+      "420182.png Book of Sorcery | ❌ | None | Increases some damage and reduces ACD."
+    ],
+    [
+      "tr",
+      "420110.png Old Camouflage Scarf | ❌ | None | For every 10 base levels , increases magical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "420422.png Bat Von Blood | ❌ | None | Some MATK and EXP + 15%. Gives minor fixed HP / SP leech and Greed Lv. 1 ."
+    ],
+    [
+      "tr",
+      "420388.png Grey Wolf Cub in Mouth | ❌ | None | Some talent stats and MHP. For every 10 base levels , increases magical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "420438.png Constellation Orb | ✅ | None | All Stats and Talents +7, helps with damage and VCT stats. For every 10 base levels , increases magical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "Armor"
+    ],
+    [
+      "tr",
+      "15374.png +9 or more Lunar Eclipse Armor [1] | ❌ | Card Sweet Nightmare Card 27101.png | Some MHP and MSP, also 70% fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "15419.png +9 or more Armor of White Thread [1] | ❌ | Some MATK and cheap source of 70% Magical Defense Penetration."
+    ],
+    [
+      "tr",
+      "450355.png +11 or more Violent Dragon Shadow Armor [1] | ❌ | Good source of MATK, All Stat +10 for VCT stats and magic damage."
+    ],
+    [
+      "tr",
+      "450338.png +13 Screaming Ghost Party [1] | ❌ | Good source of damage and All Stats increase for VCT."
+    ],
+    [
+      "tr",
+      "450242.png +10 or more Elemental Possesion [1] | ❌ | Good source of INT, MATK, ASPD and Max HP / Max SP."
+    ],
+    [
+      "tr",
+      "450357.png +14 (A) Violent Dragon Shadow Armor-LT [1] | ✅ | Card Sweet Nightmare Card 27101.png Card Nidhoggur Shadow Card 4456.png | All Stats +12, good source of Max HP / SP, MATK , SPL and CON . Increases magical damage by a LOT , reduces ACD and also provides 0.3s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "26118.png +11 or more Shadow Staff [2] | ❌ | Card Blue Pitaya Card 300124.png Card Wizard of Veritas Card 27087.png | MATK +205 and reduces cooldown of Psychic Wave by 1 second."
+    ],
+    [
+      "tr",
+      "550012.png +11 or more Awakened Shadow Staff [2] | ❌ | Card Blue Pitaya Card 300124.png Card Wizard of Veritas Card 27087.png Card Mutating White Knight Card 27384.png | MATK +270 and increases magic damage of Neutral property magic damage by 15%. Increases damage of Psychic Wave by 25% and reduces its cooldown by 1 second."
+    ],
+    [
+      "tr",
+      "550045.png +11 or more Shadow Staff-LT [2] | ❌ | Card Blue Pitaya Card 300124.png Card Wizard of Veritas Card 27087.png Card Mutating White Knight Card 27384.png | MATK + 270, MATK +5% and increases magic damage of Neutral property magic damage by 15%. Increases damage of Psychic Wave by 50% and reduces its cooldown by 1 second."
+    ],
+    [
+      "tr",
+      "540019.png +12 or more Adulter Fides Magic Book [2] | ❌ | Card Blue Pitaya Card 300124.png Card Mutating White Knight Card 27384.png | MATK + 248 and increases magic damage of Neutral property magic damage by 15%. Increases damage of Psychic Wave by 55% and reduces its cooldown by 1 second."
+    ],
+    [
+      "tr",
+      "540024.png +12 or more Vivatus Fides Magic Book [2] | ❌ | Card Blue Pitaya Card 300124.png Card Mutating White Knight Card 27384.png | MATK + 248 and increases magic damage of Neutral property magic damage by 15%. Increases damage of Psychic Wave by 70% and reduces its cooldown by 1 second."
+    ],
+    [
+      "tr",
+      "540041.png +12 (A) or more Solid Manual [2] | ✅ | Card Blue Pitaya Card 300124.png Card Mutating White Knight Card 27384.png Card Dracula Card 4134.png Enchanted with - 311042.png Psychic wave Tuning Device 311017.png Clockwork (Matk) | MATK + 240, MATK + 18% and increases all property magic damage by 12%. Increases damage of Psychic Wave by 90% and reduces its cooldown by 1.5 seconds."
+    ],
+    [
+      "tr",
+      "Shield"
+    ],
+    [
+      "tr",
+      "28941.png +10 or more Excelion Shield [1] | ❌ | Card Mutating Khalitzburg Card 27385.png | Max HP / SP and some MATK."
+    ],
+    [
+      "tr",
+      "460077.png +11 or more God-Devouring Demonic Shield [1] | ❌ | Card Mysteltainn Card 4207.png | Good source of MATK , tons of ASPD and some magical damage increase."
+    ],
+    [
+      "tr",
+      "28984.png +11 or more Forbidden Grimoire [1] | ❌ | Card Mutating Khalitzburg Card 27385.png | Good source of ASPD and DEX / INT + 10 for VCT reduction. There's a 5% chance to activate INT + 150 for 10 seconds when dealing magical damage."
+    ],
+    [
+      "tr",
+      "460083.png +11 or more Forbidden Grimoire II [1] | ❌ | Card Mutating Khalitzburg Card 27385.png | Good source of ASPD and Neutral property magical damage increase. Also reduces fixed casting time by 0.5 seconds. There's a 4% chance to activate INT + 150 for 10 seconds when dealing magical damage."
+    ],
+    [
+      "tr",
+      "460092.png +14 (D) or more Ancient Prontera Book [1] | ✅ | Card Mutating Khalitzburg Card 27385.png Card Bijou Card 4636.png | Good source of MATK and all property magical damage increase. If equipped with White Lady in headgear, INT / SPL + 30. There's a 7% chance to activate INT + 70 and SPL + 70 for 10 seconds when dealing magical damage."
+    ],
+    [
+      "tr",
+      "Garment"
+    ],
+    [
+      "tr",
+      "20991.png +11 or more Fairy of Eden [1] | ❌ | Card Purple Pitaya Card 300123.png Card Tai-Zi and Niflheim Card 300552.png | Good source of ASPD / MATK, VCT stats and DEF / MDEF. If equipped with Wizard of Veritas in weapon, INT + 40."
+    ],
+    [
+      "tr",
+      "480188.png +11 or more Valkyrie Curse Blight [1] | ❌ | Good source of Max HP / SP, ACD and magical damage increase. Also provides All Stats + 10 and reduces damage taken from Ghost property attack."
+    ],
+    [
+      "tr",
+      "480317.png +9 Magic Compressor [1] | ❌ | Good source of ASPD , INT , ACD and magical damage increase."
+    ],
+    [
+      "tr",
+      "480291.png +13 or more Hero's Grace [1] | ❌ | Good source of MATK and other talent stats. Also increases damage against all size monsters and provides ACD reduction. Lacks All Stats +10 like in other garments, so will have to be compensated for variable casting time calculations with base stats."
+    ],
+    [
+      "tr",
+      "480536.png +14 (A) Will of Karasu [1] | ❌ | Good source of MATK and some damage reduction from Normal and Boss monsters. Provides All Stats + 43 , SPL +26 and 14% ACD reduction. Increases all property magical damage by 60%. Also provides 0.5 second fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "480520.png +14 (A) or more Royal Geffen Cape [1] | ✅ | Card Tai-Zi and Niflheim Card 300552.png Card Phantom of Himmelmez Card 27381.png Card Polluted Queen Spider Card 27362.png Card Gioia Card 4576.png Card Abysmal Witch Card 300145.png Card Aquila Card 300382.png | Good source of MATK and other talent stats. Increases magical damage by a LOT. Provides All Stats + 15 and ACD reduction. Increases damage of Psychic Wave by 100%."
+    ],
+    [
+      "tr",
+      "Shoes"
+    ],
+    [
+      "tr",
+      "470192.png +10 or more Fifth Element [1] | ❌ | Card Research Assistant Bot Card 300081.png | Good source of Max HP / SP and MATK and also ACD reduction. When learnt Varetyr Spear Lv. 10 , INT + 40. When learnt Spirit Sympathy Lv. 5 , increases magical damage by 50%. When learnt Call Ventus Lv. 3 , and when using Electric Walk , increase Movement speed for 30 seconds.."
+    ],
+    [
+      "tr",
+      "470266.png +13 (A) or more Mythical Moonlight Paw [1] | ✅ | Card Cat O' Nine Tails Card 4290.png Card Nightmare Verit Card 4658.png Card Moonlight Flower Card 4131.png | Good source of MATK , INT and other talent stats. Increases magical damage by a LOT and reduces fixed casting time by 1 second."
+    ],
+    [
+      "tr",
+      "Accessories"
+    ],
+    [
+      "tr",
+      "490038.png Sixth Sense Ring [1] | ✅ | Card Bookworm Card 300104.png Card Mavka Card 27161.png Card Dy Card 27262.png | Good source of magical damage and also ACD reduction. For every 5 base levels , increases damage of Psychic Wave by 1%. When learnt Extreme Vacuum Lv. 5 , reduces cooldown of Psychic Wave by 1 second."
+    ],
+    [
+      "tr",
+      "490608.png Document Mage [1] | ✅ | Any | Useful as an accessory to switch to for Mystical Amplification Lv. 5 buff. Also provides 50% magical defense penetration."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "p",
+      "Armor"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24278.png Sage Shadow Armor | 1 | 0"
+    ],
+    [
+      "tr",
+      "24245.png Reload Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24747.png Spell Caster Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24667.png Full Tempest Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24883.png Full Spell Shadow Armor | 200 | 10"
+    ],
+    [
+      "p",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24297.png Sorcerer Shadow Weapon | 1 | 10"
+    ],
+    [
+      "tr",
+      "24755.png Concentration Shadow Weapon | 1 | 10"
+    ],
+    [
+      "tr",
+      "24753.png Magical Spell Shadow Weapon | 1 | 10"
+    ],
+    [
+      "p",
+      "Shield"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24310.png Sorcerer Shadow Shield | 1 | 0"
+    ],
+    [
+      "tr",
+      "24244.png Reload Shadow Shield | 1 | 10"
+    ],
+    [
+      "tr",
+      "24756.png Concentration Shadow Shield | 1 | 10"
+    ],
+    [
+      "tr",
+      "24754.png Magical Spell Shadow Shield | 1 | 10"
+    ],
+    [
+      "p",
+      "Shoes"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24265.png Sage Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24243.png Reload Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24748.png Spell Caster Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24666.png Full Tempest Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24884.png Full Spell Shadow Shoes | 200 | 10"
+    ],
+    [
+      "p",
+      "Pendant"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24254.png Magician Shadow Pendant | 1 | 5+"
+    ],
+    [
+      "tr",
+      "24885.png Centering Shadow Pendant | 200 | 10"
+    ],
+    [
+      "tr",
+      "24668.png Full Tempest Shadow Pendant | 1 | 10"
+    ],
+    [
+      "p",
+      "Earring"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24249.png Magician Shadow Earring | 1 | 5+"
+    ],
+    [
+      "tr",
+      "24886.png Centering Shadow Earring | 200 | 10"
+    ],
+    [
+      "tr",
+      "24665.png Full Tempest Shadow Earring | 1 | 10"
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29435.png Sorcerer Stone (Garment)"
+    ],
+    [
+      "li",
+      "Increases Psychic Wave damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 29432.png Professor Stone (Upper), increases Psychic Wave damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 311012.png Sorcerer Stone (Middle), increases Psychic Wave damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 29434.png Professor Stone (Lower), reduces cooldown of Psychic Wave by 2 seconds."
+    ],
+    [
+      "li",
+      "311011.png Sorcerer Stone (Upper)"
+    ],
+    [
+      "li",
+      "For every level of Striking, reduces fixed casting time by 0.1 seconds."
+    ],
+    [
+      "li",
+      "29154.png Reduce Minor Casting"
+    ],
+    [
+      "li",
+      "Reduces fixed casting time by 0.3 seconds."
+    ],
+    [
+      "li",
+      "When equipped with 310658.png Reduce Minor Casting(Dual), reduces fixed casting time by 0.3 seconds."
+    ],
+    [
+      "li",
+      "310658.png Reduce Minor Casting(Dual)"
+    ],
+    [
+      "li",
+      "Reduces fixed casting time by 0.1 second."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Support/Summoner Build"
+    ],
+    [
+      "li",
+      "STR: 1-100"
+    ],
+    [
+      "li",
+      "AGI: 1-100"
+    ],
+    [
+      "li",
+      "VIT: 95-120"
+    ],
+    [
+      "li",
+      "INT: 40-90 (INT is now necessary due to it being in the cast time formula and Soul Exhale only giving half your current SP.)"
+    ],
+    [
+      "li",
+      "DEX: 100-120"
+    ],
+    [
+      "li",
+      "LUK: 30-100"
+    ],
+    [
+      "p",
+      "The Support type is going to differ from how the Scholar class was in pre-renewal. Soul Exhale now has a 3 second fixed cast time and only gives your target half of your current SP. Gone are the days that Champions (now Suras) can be filled instantly and quickly for fast leveling. Magnetic Earth has lost some of its usefulness as many 3rd class skills bypass it. Dispell has also been given a large fixed cast time. Due to this and the lack of many new support skills, the niche that Scholars used to have has been diminished. The role has not been lost! Due to the advent of status inflicting spells such as Diamond Dust and Arrullo, the AoE healing abilities of Warmer with no catalyst cost (especially with fire summon), and the supporting skill that can be achieved through Summon skills, the Sorcerer can be a very powerful support. Striking is a great buff to ATK classes (both physical and ranged ones). Note that a support oriented Sorcerer can still opt for the AoE Sorcerer skills to provide some damage when needed, at least in the leveling phase. Stats-wise, a support Sorcerer does not necessarily differ too much from an offensive caster Sorcerer. Some players may choose to go with a complete full support build for their Sorcerers who have reached 150/50 however."
+    ],
+    [
+      "tr",
+      "Primary Skills Used"
+    ],
+    [
+      "tr",
+      "Fiber Lock | Blinding Mist | Safety Wall | Soul Exhale"
+    ],
+    [
+      "tr",
+      "Soul Siphon | Dispell | Indulge | Arrullo"
+    ],
+    [
+      "tr",
+      "Warmer | Striking | Extreme Vacuum | Diamond Dust"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Spell Fist Build"
+    ],
+    [
+      "li",
+      "STR: 1 - 60 (choose either str or luk)"
+    ],
+    [
+      "li",
+      "AGI: 100 - 120 (120 agi only if you can't reach 193 aspd)"
+    ],
+    [
+      "li",
+      "VIT: 90 - 100"
+    ],
+    [
+      "li",
+      "INT: 120 - 125"
+    ],
+    [
+      "li",
+      "DEX: 120 - 125"
+    ],
+    [
+      "li",
+      "LUK: 1 - 60 (choose either str or luk)"
+    ],
+    [
+      "p",
+      "Spell Fist Sorcerers is the evolution of the Hindisight/Bolt Scholar. By combining bolt damage into their auto attacks, they can increase their damage output. With the latest October 22 skill update, Spell Fist became a buff that lasts 3 minutes instead of powering a specific number of auto attacks. Thanks to this buff and the new Elemental Summons from Elemental Masters, there isn't a need for Hindisight to finish or complete your dps. However, Sorcerers can use this skill until they reach Elemental Masters to increase their damage further. This build is still single-target focused but very flexible as you can combine spell fist with other auto-cast skills and gears or be a battle sorcerer. Spell Fist Sorcerers can kill MVPs by combining the Insignias, Elemental Summons, and terrain skills(Whirlwind, Diluvio or Volcano); however, they struggle to kill Holy 4 and Dark 4 MVPs as they are immune to elemental damage."
+    ],
+    [
+      "p",
+      "A spell fist build is dedicated to boosting either Fire/Cold/Thunder bolt using gears such as Magical Rings, Magician's Night Cap and Juu cards, and other gear that improve magical damage. Leeching gear, cards and pets also help as Spell Fist is a melee magical skill, meaning that it takes advantage of effects that are triggered by doing auto attacks. However, physical damage modifiers do not increase the skill damage. It's recommended that Sorcerers choose a primary element to focus on, as gears tend to increase only one element type."
+    ],
+    [
+      "tr",
+      "Primary Skills Used"
+    ],
+    [
+      "tr",
+      "Spell Fist | Hindsight | Double Bolt | Fire Bolt | Cold Bolt | Lightning Bolt"
+    ],
+    [
+      "tr",
+      "Fire Insignia | Water Insignia | Wind Insignia | Earth Insignia | Call Agni | Call Aqua | Call Ventus"
+    ],
+    [
+      "h2",
+      "Achieving Instacast"
+    ],
+    [
+      "p",
+      "What sets sorcerer apart from their warlock counterpart is the ability to achieve instacast, this applies to some offensive skills (like Psychic Wave, Diamond Dust) and some support skills (like Soul Exhale)"
+    ],
+    [
+      "p",
+      "There are 2 things that you need to have in order to achieve instacast :"
+    ],
+    [
+      "li",
+      "Skills (particularly Call Ventus and Spirit Control)"
+    ],
+    [
+      "li",
+      "Equipment (particularly stacking variable cast time reductions stuff)"
+    ],
+    [
+      "h4",
+      "Skills"
+    ],
+    [
+      "p",
+      "The 2 main skills that you need to have are :"
+    ],
+    [
+      "tr",
+      "Skill | Skill Level | Usage"
+    ],
+    [
+      "tr",
+      "Call Ventus | 1-3 | The Ventus summon allows the sorcerer to reduce their fixed cast time by 1 sec. This is a huge boost considering most of sorcerers skills has a 1 sec fixed cast time on them, so using ventus means you can get rid of the fixed cast time part on some of your skills. Note that level 1 to 3 Ventus gives the same amount of fixed cast time reduction"
+    ],
+    [
+      "tr",
+      "Spirit Control | 1 | In order for the summon ventus to reduce your fixed cast time, it needs to be put in passive mode, and Spirit Control level 1 puts your summoned spirit in passive mode, so dont forget to cast it before you go into a fight"
+    ],
+    [
+      "p",
+      "Other skills that you can consider getting :"
+    ],
+    [
+      "tr",
+      "Skill | Skill Level | Usage"
+    ],
+    [
+      "tr",
+      "Spirit Cure | 1 | This skills allows you to cure your summoned spirit using your hp and sp. To achieve instacast you need Ventus alive and in passive mode, so making sure that Ventus last as long as possible is very helpful"
+    ],
+    [
+      "tr",
+      "Spirit Sympathy | 1 | This skill increases your summoned spirit max hp and sp. This skill helps in giving ventus a little bit more survivability, though not necessary"
+    ],
+    [
+      "h4",
+      "Equipment"
+    ],
+    [
+      "p",
+      "Another part of achieving instacast is the equipments you're using. Stacking variable cast time reductions is a must because your fixed cast time reductions has been taken care of by Ventus, which means you need to get some equipments enchanted, particularly with the spell enchants (please refer to the Malangdo Enchants, Fallen Angel Wing Enchants, RWC Accessory Enchants, and Temporal Boots Enchants page on how to get spell enchants). With the amount of equipments available, there are a lot of choices that you can use to reduce your variable cast time, it just amounts to whatever funds you may have and what situations you are using them for"
+    ],
+    [
+      "p",
+      "Here are a list of equipments setups that you can use to reduce your variable cast time (note that these are just examples and not the only combinations available, you can mix and match them to suit your own needs) :"
+    ],
+    [
+      "p",
+      "Variant 1"
+    ],
+    [
+      "tr",
+      "Equipment | Note | Reduction (%)"
+    ],
+    [
+      "tr",
+      "5564.png +9 Crown of Deceit [1] | carded with 4366.png Kathryne Keyron Card | 29"
+    ],
+    [
+      "tr",
+      "1636.png Thorn Staff of Darkness | Spell 3/3 enchanted | 16"
+    ],
+    [
+      "tr",
+      "2589.png +9 Fallen Angel wing [1] | Spell 4/4/4 enchanted | 30"
+    ],
+    [
+      "tr",
+      "2968.png RWC 2012 Pendant or 2969.png Chambered RWC 2012 Pendant [1] | Spell 3/3 enchanted | 16"
+    ],
+    [
+      "tr",
+      "2968.png RWC 2012 Pendant or 2969.png Chambered RWC 2012 Pendant [1] | Spell 3/3 enchanted | 16"
+    ],
+    [
+      "tr",
+      "Total | 107"
+    ],
+    [
+      "p",
+      "Variant 2"
+    ],
+    [
+      "tr",
+      "Equipment | Note | Reduction (%)"
+    ],
+    [
+      "tr",
+      "5564.png +9 Crown of Deceit [1] | carded with 4366.png Kathryne Keyron Card | 29"
+    ],
+    [
+      "tr",
+      "1636.png Thorn Staff of Darkness | Spell 3/3 enchanted | 16"
+    ],
+    [
+      "tr",
+      "2365.png Orleans's Gown [1] | for uninterrupted cast | -15"
+    ],
+    [
+      "tr",
+      "2589.png +9 Fallen Angel wing [1] | Spell 4/4/4 enchanted | 30"
+    ],
+    [
+      "tr",
+      "22001.png Temporal Int Boots | Spell 4 enchanted | 10"
+    ],
+    [
+      "tr",
+      "2968.png RWC 2012 Pendant or 2969.png Chambered RWC 2012 Pendant [1] | Spell 3/3 enchanted | 16"
+    ],
+    [
+      "tr",
+      "2968.png RWC 2012 Pendant or 2969.png Chambered RWC 2012 Pendant [1] | Spell 3/3 enchanted | 16"
+    ],
+    [
+      "tr",
+      "Total | 102"
+    ],
+    [
+      "p",
+      "Variant 3"
+    ],
+    [
+      "tr",
+      "Equipment | Note | Reduction (%)"
+    ],
+    [
+      "tr",
+      "18539.png +9 Skull Cap [1] | carded with 4366.png Kathryne Keyron Card + combo with Thorn Staff of Darkness | 19"
+    ],
+    [
+      "tr",
+      "2201.png Sunglasses [1] | carded with 4169.png Dark Illusion Card | 10"
+    ],
+    [
+      "tr",
+      "1636.png +10 Thorn Staff of Darkness | Spell 4/4 enchanted | 20"
+    ],
+    [
+      "tr",
+      "2365.png Orleans's Gown [1] | for uninterrupted cast | -15"
+    ],
+    [
+      "tr",
+      "2589.png +9 Fallen Angel wing [1] | Spell 4/4/4 enchanted | 30"
+    ],
+    [
+      "tr",
+      "22001.png Temporal Int Boots | Spell 4 enchanted | 10"
+    ],
+    [
+      "tr",
+      "2968.png RWC 2012 Pendant or 2969.png Chambered RWC 2012 Pendant [1] | Spell 3/3 enchanted | 16"
+    ],
+    [
+      "tr",
+      "2968.png RWC 2012 Pendant or 2969.png Chambered RWC 2012 Pendant [1] | Spell 3/3 enchanted | 16"
+    ],
+    [
+      "tr",
+      "Total | 102"
+    ],
+    [
+      "p",
+      "Variant 4"
+    ],
+    [
+      "tr",
+      "Equipment | Note | Reduction (%)"
+    ],
+    [
+      "tr",
+      "5564.png +13 Crown of Deceit [1] | carded with 4366.png Kathryne Keyron Card | 33"
+    ],
+    [
+      "tr",
+      "1636.png Thorn Staff of Darkness | Spell 4/4 enchanted | 20"
+    ],
+    [
+      "tr",
+      "2589.png +9 Fallen Angel wing [1] | Spell 4/4/4 enchanted | 30"
+    ],
+    [
+      "tr",
+      "22001.png Temporal Int Boots | Spell 4 enchanted | 10"
+    ],
+    [
+      "tr",
+      "2968.png RWC 2012 Pendant or 2969.png Chambered RWC 2012 Pendant [1] | Spell 3/3 enchanted + carded with 4077.png Phen Card for uninterrupted cast | -9"
+    ],
+    [
+      "tr",
+      "2968.png RWC 2012 Pendant or 2969.png Chambered RWC 2012 Pendant [1] | Spell 3/3 enchanted | 16"
+    ],
+    [
+      "tr",
+      "Total | 100"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

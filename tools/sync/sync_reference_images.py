@@ -1,4 +1,6 @@
 """Cache only inline images already referenced by the selected local guides."""
+import sys
+from urllib.parse import unquote
 from sync_iro import INSTANCES,ROOT,OUT,read,save,requests,urlparse,hashlib,time,re
 from PIL import Image
 from io import BytesIO
@@ -28,12 +30,25 @@ def run():
     manifest=ROOT/'sources/iro-local.json'
     saved=read(manifest) if manifest.exists() else {}
     queue={}
+    extra=read('content/community/iro/zh-CN/walkthroughs.json')
+    if '--career' in sys.argv:
+        from sync_career_links import PARENTS
+        extra={k for k,refs in read('sources/iro-links.json').items() if set(refs).intersection(PARENTS)}
+        extra.update(read('sources/iro-careers.json'))
+    fieldwork='--dungeons' in sys.argv
+    if fieldwork:
+        extra={r['id'][9:] for r in read('data/catalog.json') if r['category'] in ('准入相关','副本相关')}
     for p in sorted(OUT.glob('*.json')):
         row=read(p)
-        if row['url'].split('/')[-1] not in INSTANCES and not re.search('Skill_Quest|Job_Change|Rebirth|Reborn|Eden_Group|Leveling|Transcend',row['url']):continue
+        if unquote(row['url'].split('/')[-1]) not in extra and (fieldwork or '--routes' in sys.argv or '--career' in sys.argv or row['url'].split('/')[-1] not in INSTANCES and not re.search('Skill_Quest|Job_Change|Rebirth|Reborn|Eden_Group|Leveling|Transcend',row['url'])):continue
         acquisition.media(row)
         for i in row.get('images',[]):
-            if not i.get('local'):queue.setdefault(i['src'],(0 if 'Skill_Quest' in row['url'] else 1,i))
+            if i.get('local'):continue
+            if fieldwork:
+                if i.get('itemIcon'):continue
+                priority=0 if any(t in row['url'] for t in ['Entrance','Bios','Wandering','Orc','Heart_Hunter','Mora','Guardian','Thanatos','Culvert','Kamidal','Malangdo','Dimensional_Travel','New_World','Eclage','Port_Malaya']) else 1
+            else:priority=0 if 'Skill_Quest' in row['url'] else 1
+            queue.setdefault(i['src'],(priority,i))
     print('pending',len(queue),flush=True)
     last=0
     for ix,(src,(_,img)) in enumerate(sorted(queue.items(),key=lambda x:x[1][0])):

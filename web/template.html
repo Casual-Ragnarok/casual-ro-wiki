@@ -9,6 +9,7 @@ nav,.tags{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}input,select,button{
 article{background:white;border:1px solid #eee2e5;padding:22px 25px;border-radius:18px;display:flex;flex-direction:column;overflow-wrap:anywhere}article small{font-size:13px}ol{padding-left:22px;margin:10px 0}footer{margin-top:auto;padding-top:14px;border-top:1px solid #f3eaec;display:flex;justify-content:space-between}a{text-underline-offset:4px}#more{display:block;margin:auto}#more[hidden]{display:none}header main{padding-bottom:20px}header+main{padding-top:22px}
 details{border-top:1px solid #f0dfe4;padding:8px 0}summary{cursor:pointer;color:#9c365b}details div{font-size:14px;margin:4px 0}
 figure{margin:10px 0;padding:8px;background:#fcf7f8}figure img{display:block;max-width:100%;margin:auto}figcaption{font-size:14px}figure a{margin-right:12px}
+.documents{margin:12px 0;padding:10px 14px;border-radius:12px;background:#fcf5f7}.documents a{display:inline-block;padding:3px 0}
 .route{border-top:1px solid #ebdce3;margin-top:14px;padding-top:14px}.route h3{margin:4px 0}.route li{padding:5px 0 5px 6px}.route li::marker{color:#a23760;font-weight:bold}.route ol{padding-left:24px}.route p{margin:0;color:#655160}.route small{color:#9c365b}article.has-route{grid-column:1/-1}
 </style><link rel="stylesheet" href="web/pictures.css"><div style="float:right;position:relative;z-index:2;margin:12px"><select id="language" aria-label="语言 / Language" style="font-size:14px;color:#944366;background:white;border:1px solid #ebccda;border-radius:10px;padding:7px 12px"><option value="zh-CN">简体中文</option><option value="en">English</option></select></div>
 <header><main><b>✿　CASUAL RO　 /　冒险者资料馆</b><h1>攻略书</h1><a href="index.html">← 百科首页</a>　
@@ -23,18 +24,35 @@ const $=id=>document.getElementById(id), q=$('q'),src=$('src'),cat=$('cat'),mode
 function add(parent,tag,text){const e=document.createElement(tag);e.textContent=locale.t(text);if(tag==='option')e.value=text;parent.append(e);return e}
 function quick(parent,name,label=name){add(parent,'button',label).onclick=()=>{src.value=mode.value=cat.value='';q.value=name;render();window.scrollTo(0,0)};return parent.children[parent.children.length-1]}
 for(const [field,select] of [['source',src],['category',cat]]) for(const s of new Set(rows.map(r=>r[field])))add(select,'option',s)
-for(const word of ['帝国圣卫军','十字军','强酸瓶','仙人掌刺','圣水','四转','item:523','Eden Group',''])quick($('examples'),word,word||'清除筛选')
+for(const word of ['剑士转职','十字军','进阶转生','游侠转职','帝国圣卫军','强酸瓶','仙人掌刺','圣水','四转','item:523','Eden Group',''])quick($('examples'),word,word||'清除筛选')
 const index=rows.map(({url,...r})=>JSON.stringify(r,(k,v)=>['images','relations'].includes(k)?undefined:v).toLowerCase()+' '+Object.entries(r.facts?.entities||{}).flatMap(([k,v])=>Object.keys(v).map(id=>k+':'+id)).join(' '))
 function card(r){
  const a=add(results,'article','')
  add(a,'small',[r.source,r.region,r.category,r.walkthroughs?.length?(locale.en?'Walkthrough':'离线流程'):r.mode].map(locale.t).join('　·　'))
  add(a,'h2',locale.en?r.en:r.zh);if(!locale.en&&r.zh!==r.title)add(a,'small',r.title)
  if(r.aliases.length)add(a,'small',r.aliases.join(' / '))
- if(!r.relatedRoute&&!r.walkthroughs?.length&&!r.inputs){
+ if(r.iroRoute){
+   const link=add(a,'a',locale.en?'iRO walkthrough · regional rules':'查看国际服攻略（各服条件可能不同）')
+   link.href='guides.html?id='+encodeURIComponent(r.iroRoute)
+ }
+ if(r.documents){
+   const docs=add(a,'div','');docs.className='documents'
+   add(docs,'b',locale.en?'Community PDFs · offline':'社区图文 · 离线资料')
+   for(const doc of r.documents){
+     const link=add(add(docs,'div',''),'a',doc.title+' · '+doc.pages+(locale.en?' pages':' 页'))
+     link.href=doc.path
+   }
+ }
+ if(r.reading){
+   const link=add(a,'a',(locale.en?'Offline text & tables':r.reading.brief?'离线短条目':r.reading.zhBlocks?'离线中英对照 · 机译参考':'离线英文正文与题表')+' · r'+r.reading.revision)
+   link.href=r.reading.path
+ }
+ if(!r.iroRoute&&!r.relatedRoute&&!r.walkthroughs?.length&&!r.inputs){
    add(a,'small',locale.en?'No verified step-by-step walkthrough yet.':'尚未核对分步流程，以下为参考资料。')
  }
  if(r.relatedRoute){
-   const ref=add(a,'a',(locale.en?'CasualRO walkthrough · ':'查看本服分步攻略 · ')+r.relatedTitle)
+   const sameEdition=r.relatedRoute.startsWith('iro.link.')&&r.relatedTitle.startsWith('国际服')
+   const ref=add(a,'a',(sameEdition?(locale.en?'iRO walkthrough · ':'查看分步攻略 · '):(locale.en?'CasualRO walkthrough · ':'查看本服分步攻略 · '))+r.relatedTitle)
    ref.href='guides.html?id='+encodeURIComponent(r.relatedRoute)
  }
  if(r.review)add(a,'b','⚠ '+r.review)
@@ -76,7 +94,7 @@ function card(r){
  const images=r.images||r.facts?.images
  if(images?.length){
   const box=add(a,'details','')
-  add(box,'summary',(locale.en?'Images ':'攻略配图 ')+images.length+(locale.en?' · Offline ':' 张 · 本地 ')+images.filter(i=>i.local).length+(locale.en?'':' 张'))
+  add(box,'summary',(locale.en?'Images ':'攻略配图 ')+images.length+(locale.en?' · Offline ':' 张 · 本地 ')+images.filter(i=>i.local).length+(locale.en?'':' 张')+(images.some(i=>i.itemIcon)?(locale.en?' · Client icons ':' · 客户端替代图标 ')+images.filter(i=>i.itemIcon).length:''))
   box.ontoggle=()=>{
    if(!box.open||box.ready)return
    box.ready=true
@@ -87,10 +105,11 @@ function card(r){
     const icon=['/images/db/','/image/card/','/image/monster/','/image/item/','static.divine-pride.net'].some(x=>i.src.includes(x))
     const fig=add(icon?other:box,'figure','')
     if(icon)count++
-    const caption=[n+1,i.section,i.caption||i.alt||i.src.split('/').pop()].filter(Boolean).join(' · ')
+    const caption=[n+1,i.section,(!locale.en&&i.captionZh)||i.caption||i.alt||i.src.split('/').pop()].filter(Boolean).join(' · ')
     add(fig,'figcaption',caption)
     if(i.diagram)add(fig,'small',i.diagram)
     if(i.local_source&&i.local?.startsWith('assets/maps/'))add(fig,'small',i.src.endsWith('/Lutie.png')?'原图失效，显示圣诞村对应的 xmas 地图':'原网址大小写有误，显示同名小写地图')
+    if(i.itemIcon)globalThis.wikiPicture(fig,'items',i.itemIcon,true)
     if(i.local){const pic=add(fig,'img','');pic.alt=caption;pic.loading='lazy';pic.src=i.local}
     for(const [label,url] of [[i.local?'本地图片':'联网查看原图',i.local||i.original||i.src],['文件页',i.link]]){
      if(!url||! /^(https?:\/\/|assets\/)/.test(url))continue
@@ -131,7 +150,7 @@ function render(append=false){
  if(append!==true)limit=18
  const term=q.value.trim().toLowerCase(),words=term.split(/\s+/)
  const found=rows.filter((r,i)=>(!src.value||r.source===src.value)&&(!cat.value||r.category===cat.value||(cat.value==='四转'&&r.routeCategory==='四转'))&&(!mode.value||(mode.value==='离线流程'?r.walkthroughs?.length:r.mode===mode.value))&&words.every(w=>index[i].includes(w)))
- const rank=r=>2*Number(r.mode==='外链')+Number(![r.title,r.zh,r.en,r.title.replace(/转职$/,''),...r.aliases].some(t=>t.toLowerCase()===term))
+ const rank=r=>4*Number(r.mode==='外链')+Number(!r.walkthroughs?.length)+2*Number(![r.title,r.zh,r.en,r.title.replace(/转职$/,''),...r.aliases].some(t=>t.toLowerCase()===term))
  if(term)found.sort((a,b)=>rank(a)-rank(b))
  results.replaceChildren();found.slice(0,limit).forEach(card)
  $('count').textContent=found.length?'找到 '+found.length+' 条　·　其中 '+found.filter(r=>r.walkthroughs?.length).length+' 条有分步流程':'没有匹配的记录，试试其他译名或清除筛选。'

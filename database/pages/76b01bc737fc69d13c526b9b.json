@@ -1,0 +1,124 @@
+{
+  "sections": [
+    {
+      "title": "Overview",
+      "anchor": "Overview"
+    },
+    {
+      "title": "Non-Merchants",
+      "anchor": "Non-Merchants"
+    },
+    {
+      "title": "Merchant Classes",
+      "anchor": "Merchant_Classes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Zeny",
+    "Class",
+    "Open_Buying_Store",
+    "Vending",
+    "Morroc",
+    "Merchant",
+    "Alberta"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/a/ac/Purchase_Shop_Window.jpg/300px-Purchase_Shop_Window.jpg",
+      "alt": "",
+      "section": "Overview",
+      "caption": "Creating a Store.",
+      "link": "https://irowiki.org/wiki/File:Purchase_Shop_Window.jpg",
+      "variants": "/w/images/a/ac/Purchase_Shop_Window.jpg 2x",
+      "original": "https://irowiki.org/w/images/a/ac/Purchase_Shop_Window.jpg"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/6/6f/Open_Purchase_Shop.jpg/450px-Open_Purchase_Shop.jpg",
+      "alt": "",
+      "section": "Overview",
+      "caption": "A Store from both perspectives.",
+      "link": "https://irowiki.org/wiki/File:Open_Purchase_Shop.jpg",
+      "variants": "/w/images/6/6f/Open_Purchase_Shop.jpg 2x",
+      "original": "https://irowiki.org/w/images/6/6f/Open_Purchase_Shop.jpg"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc.png",
+      "alt": "morocc.png",
+      "section": "Non-Merchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta.png",
+      "alt": "alberta.png",
+      "section": "Merchant Classes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6377": "Bulk Buyer Shop Licenses"
+      },
+      "condition": "5 Bulk Buyer Shop Licenses"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Buying_Store",
+  "revision": 49850,
+  "fetched": "2026-12-26T13:43:57+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Merchant"
+      ],
+      [
+        "Requirements",
+        "Skill Requirements",
+        "Vending Lv. 1"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "10,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "5 Bulk Buyer Shop Licenses"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Open Buying Store"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "morocc",
+      45,
+      106
+    ],
+    [
+      "alberta",
+      37,
+      41
+    ]
+  ],
+  "entities": {
+    "item": {
+      "12548": "Black Market Buyer Shop License",
+      "6377": "Bulk Buyer Shop Licenses"
+    }
+  }
+}

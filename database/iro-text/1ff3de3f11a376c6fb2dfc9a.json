@@ -1,0 +1,797 @@
+{
+  "url": "https://irowiki.org/wiki/Night_Watch",
+  "revision": 87318,
+  "history": "https://irowiki.org/wiki/Night_Watch?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Night Watch"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Rebel"
+    ],
+    [
+      "tr",
+      "Job Type: | Expanded"
+    ],
+    [
+      "tr",
+      "Job Level: | 55"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Einbech"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 15"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 93"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 0"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +3 +8 +6 +8 +11 +7"
+    ],
+    [
+      "tr",
+      "Talent Bonuses"
+    ],
+    [
+      "tr",
+      "POW STA WIS SPL CON CRT +9 +6 +4 +0 +9 +5"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "Night Watches are legends among gunfighters, their precision elevated to near-mythic levels. Every shot they fire is fate itself—swift, merciless, and impossible to escape."
+    ],
+    [
+      "h2",
+      "Job Change Guide"
+    ],
+    [
+      "p",
+      "See Night Watch Job Change Guide for detailed information."
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "p",
+      "See Gunslinger Skills for 1st class Skills. See Rebel Skills for 2nd class Skills."
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Passive Skills"
+    ],
+    [
+      "tr",
+      "P.F.I | Increases P.ATK , when a Gun class weapon is equipped. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Grenade Mastery | By learning about Grenades, CON is increased and the damage of Grenade-type skills is increased. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Active / Toggle / Buff Skills"
+    ],
+    [
+      "tr",
+      "Intensive Aim | Switches to Intensive Aim state. | 1 | Supportive"
+    ],
+    [
+      "tr",
+      "Hidden Card | Takes an elixir that maximizes Night Watch 's shooting ability. | 10 | Supportive"
+    ],
+    [
+      "tr",
+      "Multi Gun Skills"
+    ],
+    [
+      "tr",
+      "The Vigilante at Night | Gatling Gun / Shotgun Fires around the caster without mercy, inflicting ranged physical damage to the surrounding enemies around the caster. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Only One Bullet | Pistol / Rifle Fires a single shot to the target, inflicting ranged physical damage. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Spiral Shooting | Grenade Launcher / Rifle Fires a bullet with increased rotational power at a target, inflicting ranged physical damage to the target and enemies within it's range. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Magazine for One | Gatling Gun / Pistol Fires multiple bullets at one target, inflicting ranged physical damage to the target. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Wild Fire | Shotgun / Grenade Launcher Fires a bullet towards the ground, inflicting ranged physical damage to targets within the range. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Throwing Grenade Skills"
+    ],
+    [
+      "tr",
+      "Basic Grenade | Throws a grenade towards the ground, inflicting ranged physical damage to targets within the range. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Grenade Fragment | Applies elemental powder on the surface of a throwing Grenade, endowing elemental damage to it. | 7 | Supportive"
+    ],
+    [
+      "tr",
+      "Hasty Fire in the Hole | Throws 3 grenades towards the ground in a row, inflicting ranged physical damage to targets within the range. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Grenades Dropping | Throws a bundle of grenades towards the sky and drops them at random locations around the ground. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Auto Firing Launcher | Activates the Automatic Grenade Launcher. Has a chance to auto-cast Basic Grenade , Hasty Fire in the Hole and Grenades Dropping when inflicting normal physical damage. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Mission Bombard | Drops a large bomb in the range of 9x9 cells on the target cell and continuously 1 small bomb in the range of 5x5 cells once every 0.25 seconds for 10 seconds to inflict ranged physical damage. | 10 | Offensive"
+    ],
+    [
+      "h3",
+      "Skill Tree"
+    ],
+    [
+      "h3",
+      "Job & Talent Bonuses"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 | +9 | +10 | +11 | +12 | +13"
+    ],
+    [
+      "tr",
+      "STR | 1 | 2 | 30 |  |  |  |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "AGI | 2 | 8 | 12 | 13 | 20 | 23 | 24 | 32 |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "VIT | 3 | 5 | 6 | 16 | 20 | 29 |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "INT | 4 | 5 | 14 | 16 | 17 | 19 | 26 | 30 |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "DEX | 6 | 7 | 11 | 12 | 14 | 18 | 19 | 21 | 22 | 27 | 31 |  | "
+    ],
+    [
+      "tr",
+      "LUK | 2 | 4 | 9 | 10 | 13 | 15 | 25 |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "POW | 7 | 21 | 23 | 32 | 35 | 40 | 44 | 46 | 50 |  |  |  | "
+    ],
+    [
+      "tr",
+      "STA | 1 | 15 | 33 | 41 | 42 | 46 |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "WIS | 10 | 22 | 38 | 48 |  |  |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "SPL |  |  |  |  |  |  |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "CON | 26 | 28 | 31 | 36 | 38 | 41 | 45 | 47 | 49 |  |  |  | "
+    ],
+    [
+      "tr",
+      "CRT | 27 | 33 | 34 | 36 | 43 |  |  |  |  |  |  |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From Gunslinger Bare Handed ? ? Shield N/A N/A Pistol +4 −1 Rifle -5 0 Shotgun -38 +2 Gatling Gun 0 0 Grenade Launcher -47 +3 | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✔"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h3",
+      "The Vigilante at Night / Magazine for One Build"
+    ],
+    [
+      "p",
+      "This build is an expansion from your Round Trip build and utilizes Gatling Gun / Shotgun as weapon. TVaN ignores defense when user is using Gatling Gun and hence the skill build is setup as such."
+    ],
+    [
+      "h4",
+      "Skills"
+    ],
+    [
+      "h4",
+      "Talent / Stats"
+    ],
+    [
+      "tr",
+      "Talent / Stat | Amount | Notes"
+    ],
+    [
+      "tr",
+      "Stats"
+    ],
+    [
+      "tr",
+      "STR | 120 | ATK stat."
+    ],
+    [
+      "tr",
+      "AGI | 100 - 110 | Required for ASPD, as close to 193 as possible for spam."
+    ],
+    [
+      "tr",
+      "VIT | 100+ | For health and survivability, Rebel's are squishy."
+    ],
+    [
+      "tr",
+      "INT | 20 - 30 | Remaining points for SP Pool."
+    ],
+    [
+      "tr",
+      "DEX | 120 - 130 | Main stat for rebel's damage."
+    ],
+    [
+      "tr",
+      "LUK | 70 - 80 | For additional atk and dodge."
+    ],
+    [
+      "tr",
+      "Talents"
+    ],
+    [
+      "tr",
+      "POW | 100 | Main source of damage post 200."
+    ],
+    [
+      "tr",
+      "STA | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "WIS | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "SPL | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "CON | 97 | Boosts damage."
+    ],
+    [
+      "tr",
+      "CRT | 0 | Not needed."
+    ],
+    [
+      "h4",
+      "Equipment"
+    ],
+    [
+      "tr",
+      "Equip | Best in Slot? | Card Options | Comments"
+    ],
+    [
+      "tr",
+      "Headgear (Upper)"
+    ],
+    [
+      "tr",
+      "400667.png +12 or more Peco Warrior Hat [1] | ❌ | Any | TBA"
+    ],
+    [
+      "tr",
+      "19409.png +10 Black Feather [1] | ❌ | Any | Good source for some SP leech and 100% physical defense penetration early on."
+    ],
+    [
+      "tr",
+      "400566.png +12 or more Awaking Bloom [1] | ❌ | Any | 'TBA'"
+    ],
+    [
+      "tr",
+      "400141.png +11 or more Thanatos Shooter Helmet [1] | ❌ | Any | Does not have Physical Defense Penetration , will need from other sources. Good source for long range damage increase."
+    ],
+    [
+      "tr",
+      "400142.png +11 (C) or more Thanatos Shooter Helmet-LT [1] | ❌ | Any Enchanted with - 29093.png Master Archer Lv. 3 311372.png Gray Spell (Shooter) Lv 3 | Does not have Physical Defense Penetration , will need from other sources. Good source for long range damage increase."
+    ],
+    [
+      "tr",
+      "400602.png +10 or more White Fox Bamboo Hat [1] | ❌ | Any | Does not have Physical Defense Penetration , will need from other sources. Good source for physical damage increase and some additional POW . Needs base level to be 200 or above."
+    ],
+    [
+      "tr",
+      "400601.png +10 or more Steamroller [1] | ❌ | Any | Does not have Physical Defense Penetration , will need from other sources. Good source for physical damage increase and some additional CON . Needs base level to be 200 or above."
+    ],
+    [
+      "tr",
+      "19488.png +11 or more Circlet of Time (Rebellion) [1] | ❌ | Any Enchanted with - 29093.png Master Archer Lv. 3 29686.png Temporal Jewel(Dex) lv.3 | Does not have Physical Defense Penetration , will need from other sources. Good source for long range damage increase."
+    ],
+    [
+      "tr",
+      "400710.png +13 or more Snake Queen Crown [1] | ❌ | Card Evil Nymph Card 4258.png Card Evil Snake Lord Card 4330.png | Does not have Physical Defense Penetration , will need from other sources. Good source for physical damage increase and some additional POW / CON . Also provides 0.5s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "400625.png +13 or more Poenetentia Willful Crown [1] | ✅ | Any | Does not have Physical Defense Penetration , will need from other sources. Good source for ranged damage increase and some additional CRI . Also provides 0.5s fixed casting time reduction. Combos good with Poenitentia Veloci or Poenitentia Flamen for some additional damage increase."
+    ],
+    [
+      "tr",
+      "Headgear (Middle)"
+    ],
+    [
+      "tr",
+      "410071.png Demon's Familiar [1] | ❌ | Any | Cheaper option, provides All Stat + 10."
+    ],
+    [
+      "tr",
+      "19437.png Little Garden | ❌ | None | Good source of ATK and critical damage based on base LUK ."
+    ],
+    [
+      "tr",
+      "410215.png Ear of Spirit | ❌ | None | Good source of ATK and physical damage based on sum of STR and VIT ."
+    ],
+    [
+      "tr",
+      "410254.png Ancient Morocc Noble Jewelry [1] | ❌ | Card Marduk Card 4112.png Card Pharaoh Card 4148.png | Good source of ATK. Also increases damage and helps with ACD reduction if paired with Marduk or Pharaoh card."
+    ],
+    [
+      "tr",
+      "410333.png Crow Tengu Mask [1] | ✅ | Any | Good source of ATK % and physical damage based on base STR . Also gives pretty good HP / SP percentage leech."
+    ],
+    [
+      "tr",
+      "410345.png Smiling Eyes [1] | ✅ | Any | Good source of ATK % and physical damage based on base LUK ."
+    ],
+    [
+      "tr",
+      "Headgear (Lower)"
+    ],
+    [
+      "tr",
+      "420110.png Old Camouflage Scarf | ❌ | None | For every 10 base levels , increases physical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "420422.png Bat Von Blood | ❌ | None | Some ATK and EXP + 15%. Gives minor fixed HP / SP leech and Greed Lv. 1 ."
+    ],
+    [
+      "tr",
+      "420388.png Grey Wolf Cub in Mouth | ❌ | None | Some talent stats and MHP. For every 10 base levels , increases physical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "420438.png Constellation Orb | ✅ | None | All Stats and Talents +7, helps with damage and VCT stats. For every 10 base levels , increases physical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "Armor"
+    ],
+    [
+      "tr",
+      "15283.png +9 or more Mighty Black Threaded Armor [1] | ❌ | Card Pecopeco Card 4031.png Card Dame of Sentinel Card 4392.png | Some ATK and cheap source of 70% Physical Defense Penetration."
+    ],
+    [
+      "tr",
+      "450361.png +12 Great Gunner Armor [1] | ❌ | Useful for HP / SP % leech early on. Also gives good DEX / AGI and ranged damage increase."
+    ],
+    [
+      "tr",
+      "15432.png +12 Bacchus Armor [1] | ❌ | Gives good DEX / AGI and ranged damage increase."
+    ],
+    [
+      "tr",
+      "450338.png +13 Screaming Ghost Party [1] | ❌ | Card Pecopeco Card 4031.png Card Dame of Sentinel Card 4392.png Card RSX-0806 Card 4342.png | Good source of damage and All Stats increase for VCT."
+    ],
+    [
+      "tr",
+      "450439.png +14 (A) Rest in Peace [1] | ❌ | Card Pecopeco Card 4031.png Card Dame of Sentinel Card 4392.png Card Restless Dead Card 27103.png Card RSX-0806 Card 4342.png | Good source of lots of damage and All Stats increase for VCT."
+    ],
+    [
+      "tr",
+      "450358.png +14 (A) or more Abyss Lake Roaring Armor-LT [1] | ❌ | Card Pecopeco Card 4031.png Card Dame of Sentinel Card 4392.png Card RSX-0806 Card 4342.png | All Stats +12, good source of Max HP / SP, ATK , POW and CON . Increases physical damage by a LOT , reduces ACD and also provides 0.3s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "450386.png +13 (A) or more Bacchus Armor-LT [1] | ✅ | Card Pecopeco Card 4031.png Card Dame of Sentinel Card 4392.png Card RSX-0806 Card 4342.png | Good source of damage and ACD."
+    ],
+    [
+      "tr",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "830002.png +11 or more Awakened The Black [2] | ❌ | Card White Knight Card 4608.png Card Polluted Wander Man Card 27361.png Card Mutant Heart Hunter Bellare Card 27307.png Card Powerful Archer Skeleton Card 4633.png Card Heart Hunter Card 27149.png Card Captain Ferlock Card 27182.png Card Turtle General Card 4305.png | Good source of ATK and ranged damage."
+    ],
+    [
+      "tr",
+      "830003.png +12 or more Adulter Fides Gatling Gun [2] | ❌ | Card White Knight Card 4608.png Card Polluted Wander Man Card 27361.png Card Mutant Heart Hunter Bellare Card 27307.png Card Powerful Archer Skeleton Card 4633.png Card Heart Hunter Card 27149.png Card Captain Ferlock Card 27182.png Card Stormy Knight Card 4318.png Card Turtle General Card 4305.png | Good source of ATK and ranged damage."
+    ],
+    [
+      "tr",
+      "830012.png +12 or more The Black-LT [2] | ❌ | Good source of ATK and ranged damage."
+    ],
+    [
+      "tr",
+      "830011.png +12 or more Vivatus Fides Gatling Gun [2] | ❌ | Good source of ATK and ranged damage."
+    ],
+    [
+      "tr",
+      "830008.png +12 or more Precision Splatter [2] | ❌ | Card White Knight Card 4608.png Card Polluted Wander Man Card 27361.png Card Mutant Heart Hunter Bellare Card 27307.png Card Powerful Archer Skeleton Card 4633.png Card Heart Hunter Card 27149.png Card Captain Ferlock Card 27182.png Card Stormy Knight Card 4318.png Card Turtle General Card 4305.png Enchanted with - 311380.png Magazine for One Tuning Device 311021.png Clockwork (POW) 311027.png Clockwork (P.Atk) 311026.png Clockwork (CON) | Good source of ATK and ranged damage. Also provides damage increase for Magazine for One ."
+    ],
+    [
+      "tr",
+      "820004.png +12 or more Precision Shatter [2] | ❌ | Card White Knight Card 4608.png Card Polluted Wander Man Card 27361.png Card Mutant Heart Hunter Bellare Card 27307.png Card Powerful Archer Skeleton Card 4633.png Card Heart Hunter Card 27149.png Card Captain Ferlock Card 27182.png Card Stormy Knight Card 4318.png Card Turtle General Card 4305.png Enchanted with - 311379.png The Vigilante at Night Tuning Device 311021.png Clockwork (POW) 311027.png Clockwork (P.Atk) 311026.png Clockwork (CON) | Good source of ATK and ranged damage. Also provides damage increase for The Vigilante at Night ."
+    ],
+    [
+      "tr",
+      "830010.png +12 (B) or more Poenitentia Veloci [2] | ✅ | Card White Knight Card 4608.png Card Polluted Wander Man Card 27361.png Card Mutant Heart Hunter Bellare Card 27307.png Card Powerful Archer Skeleton Card 4633.png Card Heart Hunter Card 27149.png Card Captain Ferlock Card 27182.png Card Stormy Knight Card 4318.png Card Turtle General Card 4305.png | Good source of ATK and ranged damage. Also provides damage increase for The Vigilante at Night and Magazine for One ."
+    ],
+    [
+      "tr",
+      "Garment"
+    ],
+    [
+      "tr",
+      "480094.png +9 or more Erymanthian Skin [1] | ❌ | Card Empathizer Card 300270.png | Good source of ranged physical damage and DEX ."
+    ],
+    [
+      "tr",
+      "480114.png +12 or more Striking Mikoshi [1] | ❌ | Good source of physical damage, P.HIT and allows casting of Improve Concentration Lv. 10 ."
+    ],
+    [
+      "tr",
+      "480341.png +13 or more Kiel Hyre's Darkness [1] | ❌ | Good source of physical damage and POW / CON ."
+    ],
+    [
+      "tr",
+      "480479.png +14 (B) or more Royal Prontera Cape [1] | ❌ | Good source of ATK and other talent stats. Increases physical damage by a LOT. Provides All Stats + 15 and ACD reduction."
+    ],
+    [
+      "tr",
+      "480504.png +14 (B) or more Royal Payon Cape [1] | ❌ | Good source of ATK / POW / CON and other talent stats. Increases long-range physical damage by a LOT. Provides All Stats + 15 and ACD reduction."
+    ],
+    [
+      "tr",
+      "480539.png +15 (A) or more Royal Nightwatch Cape [1] | ✅ | Good source of ATK / CON and other talent stats. Increases long-range physical damage by a LOT. Provides All Stats + 15 and ACD reduction. Also provides damage increase for Round Trip or other Rebel skills. Combos with Turtle General / Cowraiders Class 1 / Cowraiders Class 2 Cards, to give even more increase in damage."
+    ],
+    [
+      "tr",
+      "Shoes"
+    ],
+    [
+      "tr",
+      "22244.png +11 or more Stylish Silent Shoes [1] | ❌ | Card Papila Card 300091.png Card Chaotic Baphomet Junior Card 27335.png Card Abysmal Merman Card 300144.png | Good source of physical damage increase."
+    ],
+    [
+      "tr",
+      "22238.png +11 or more Great Hero's Boots [1] | ❌ | Card Papila Card 300091.png Card Chaotic Baphomet Junior Card 27335.png Card Abysmal Merman Card 300144.png | Does not have Physical Defense Penetration , will need from other sources. Provides 0.7s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "470094.png +11 or more Hero Boots-LT [1] | ❌ | Card Papila Card 300091.png Card Blut Hase Card 27256.png Card Chaotic Baphomet Junior Card 27335.png Card Abysmal Merman Card 300144.png | Does not have Physical Defense Penetration , will need from other sources. Provides 0.8s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "470027.png +7 Juggernaut | ❌ | None | Good source of MHP / MSP % and damage. When Anti-Material Blast Lv. 5 is learnt, provides 100% physical defense penetration."
+    ],
+    [
+      "tr",
+      "470028.png +7 Juggernaut [1] | ❌ | Card Papila Card 300091.png Card Blut Hase Card 27256.png Card Chaotic Baphomet Junior Card 27335.png Card Abysmal Merman Card 300144.png | Good source of MHP / MSP % and damage. When Anti-Material Blast Lv. 5 is learnt, provides 100% physical defense penetration."
+    ],
+    [
+      "tr",
+      "470292.png +13 Evil Hermit Shoes [1] | ❌ | Good source of MHP, ATK % and All Stats bonuses. Combos nicely with Snake Queen Crown , provides more bonuses when you have Evil Snake Lord or Cloud Hermit Card equipped."
+    ],
+    [
+      "tr",
+      "470329.png +13 (B) or more Ancient Ranger Shoes [1] | ❌ | Good source of ATK , CON and other talent stats. Increases physical damage and long range damage. Also reduces fixed casting time by 0.7 second."
+    ],
+    [
+      "tr",
+      "470289.png +12 (B) or more Ancient Mechanic Greaves [1] | ✅ | Good source of ATK , POW and other talent stats. Increases physical damage by a LOT and reduces fixed casting time by 0.7 second."
+    ],
+    [
+      "tr",
+      "Accessories"
+    ],
+    [
+      "tr",
+      "490647.png Brave Heart (Night Watch) [1] | ❌ | When using Snake Queen Crown , Card Cloud Hermit Card 4262.png | Good source of physical damage and MHP / MSP %."
+    ],
+    [
+      "tr",
+      "490617.png Dictator Bracelet [1] | ❌ | Good source of Magazine for One damage when paired with Bacchus-LT ."
+    ],
+    [
+      "tr",
+      "490337.png Amulet of Asteria [1] | ❌ | Good source of physical damage and ATK ."
+    ],
+    [
+      "tr",
+      "490523.png Duelist Gold Coin [1] | ✅ | Good source of physical damage, long ranged damage and CON . For every 10 base levels , increases damage of The Vigilante at Night and Magazine for One by 1%."
+    ],
+    [
+      "tr",
+      "490545.png Overdrive Rampage [1] | ✅ | Any | Good source of physical damage and ATK ."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "p",
+      "Armor"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24402.png Rebellion Shadow Armor | 1 | 0"
+    ],
+    [
+      "tr",
+      "24245.png Reload Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24747.png Spell Caster Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24679.png Maximum Mammoth Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24663.png Full Penetration Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24872.png Full Power Shadow Armor | 200 | 10"
+    ],
+    [
+      "p",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24283.png Gunslinger Shadow Weapon | 1 | 9"
+    ],
+    [
+      "tr",
+      "24755.png Concentration Shadow Weapon | 1 | 10"
+    ],
+    [
+      "tr",
+      "24751.png Physical Power Shadow Weapon | 1 | 10"
+    ],
+    [
+      "p",
+      "Shield"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24319.png Gunslinger Shadow Shield | 1 | 9"
+    ],
+    [
+      "tr",
+      "24244.png Reload Shadow Shield | 1 | 10"
+    ],
+    [
+      "tr",
+      "24756.png Concentration Shadow Shield | 1 | 10"
+    ],
+    [
+      "tr",
+      "24752.png Physical Power Shadow Shield | 1 | 10"
+    ],
+    [
+      "p",
+      "Shoes"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24405.png Rebellion Shadow Shoes | 1 | 0"
+    ],
+    [
+      "tr",
+      "24243.png Reload Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24748.png Spell Caster Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24680.png Maximum Mammoth Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24664.png Full Penetration Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24873.png Full Power Shadow Shoes | 200 | 10"
+    ],
+    [
+      "p",
+      "Pendant"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24682.png Maximum Mammoth Shadow Pendant | 1 | 10"
+    ],
+    [
+      "tr",
+      "24876.png Focusing Shadow Pendant | 200 | 10"
+    ],
+    [
+      "tr",
+      "24662.png Full Penetration Shadow Pendant | 1 | 10"
+    ],
+    [
+      "p",
+      "Earring"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24681.png Maximum Mammoth Shadow Earring | 1 | 10"
+    ],
+    [
+      "tr",
+      "24877.png Focusing Shadow Earring | 200 | 10"
+    ],
+    [
+      "tr",
+      "24661.png Full Penetration Shadow Earring | 1 | 10"
+    ],
+    [
+      "h4",
+      "Costume"
+    ],
+    [
+      "li",
+      "313061.png Nightwatch Stone (Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 311463.png Rebellion Stone (Upper), increases The Vigilante at Night damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 311465.png Rebellion Stone (Lower), increases Magazine for One damage by 10%."
+    ],
+    [
+      "li",
+      "310660.png Range Stone(Dual)"
+    ],
+    [
+      "li",
+      "Increases long range physical damage by 4%."
+    ],
+    [
+      "li",
+      "When equipped with 310325.png Range Stone (Upper), increases long range physical damage by 2%."
+    ],
+    [
+      "li",
+      "When equipped with 310330.png Range Stone (Middle), increases long range physical damage by 2%."
+    ],
+    [
+      "li",
+      "When equipped with 310326.png Range Stone (Lower), increases long range physical damage by 2%."
+    ],
+    [
+      "li",
+      "310325.png Range Stone (Upper)"
+    ],
+    [
+      "li",
+      "Increases long range physical damage by 4%."
+    ],
+    [
+      "li",
+      "310330.png Range Stone (Middle)"
+    ],
+    [
+      "li",
+      "Increases long range physical damage by 4%."
+    ],
+    [
+      "li",
+      "310326.png Range Stone (Lower)"
+    ],
+    [
+      "li",
+      "Increases long range physical damage by 4%."
+    ]
+  ]
+}

@@ -1,0 +1,2581 @@
+{
+  "url": "https://irowiki.org/wiki/Guillotine_Cross",
+  "revision": 86870,
+  "history": "https://irowiki.org/wiki/Guillotine_Cross?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Guillotine Cross"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Assassin Cross"
+    ],
+    [
+      "tr",
+      "Job Type: | 3-1"
+    ],
+    [
+      "tr",
+      "Job Level: | 70"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Veins"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 19"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 93"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 0"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +8 +10 +6 +5 +8 +3"
+    ],
+    [
+      "p",
+      "/ A Guillotine Cross is the third job class of an Assassin Cross. To attack enemies, they still wield two separate weapons (from Daggers to One Handed Swords) or Katars, but they gain access to new and improved ways of assassination. They can also gain access to new poisons, which other character classes have no known cures for them."
+    ],
+    [
+      "p",
+      "A Guillotine Cross name is often shortened and abbreviated as \"GX\", where the \"X\" is like a cross."
+    ],
+    [
+      "h2",
+      "Job Change Guide"
+    ],
+    [
+      "p",
+      "See Guillotine Cross Job Change Guide for detailed information."
+    ],
+    [
+      "h3",
+      "Job Change Quest Skip"
+    ],
+    [
+      "p",
+      "Note that this is one of the more tedious Job Change Quests in the game but you can now skip this quest (costs 25 Nyangvine) by following the instructions here: Job Change Quest Skip. The skip NPC is located at Assassin's Guild (in_moc_16 14/21) in_moc_16.png but it is strongly recommended to manually walk 2 maps south and 2 maps east of Morroc instead."
+    ],
+    [
+      "h2",
+      "Alternate Job Sprite"
+    ],
+    [
+      "p",
+      "At Base Level 170, you can change your Job Sprite to the alternative jRO version by following the instructions found here."
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "p",
+      "See Assassin Skills or Assassin Cross Skills for 2nd class Skills."
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Katar Exclusive Skills"
+    ],
+    [
+      "tr",
+      "Rolling Cutter | Inflicts damage to enemies within range by spinning with a Katar . | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Cross Ripper Slasher | Throws a spinning blade at a target in range, inflicting significant amount of damage. Each Rolling Cutter counter adds to the damage multiplier. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Stealth Skills"
+    ],
+    [
+      "tr",
+      "Cloaking Exceed | Conceals the user and allow movement in this state. All monsters, including Demon and Insect monsters, are unable to see the user in this state. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Phantom Menace | Strikes from the shadows to hit all hidden targets in a 7x7 area for 300% damage. Cancels hidden status on all targets that are hit. | 1 | Offensive"
+    ],
+    [
+      "tr",
+      "Hallucination Walk | Increases caster's speed to the maximum, increases Flee and certain chance to avoid magic attacks. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Range (Melee) Skills"
+    ],
+    [
+      "tr",
+      "Cross Impact | Attack - Leaps to a target and deals ATK * ( 15.5~21.5 * BaseLv/100) damage, 7-cell range. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Dark Illusion | Quickly reaches and attacks an enemy. Has a 4~20 % chance to trigger Cross Impact . | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Dark Claw | Gives an enemy a painful wound for 20 seconds, causing short ranged attacks to deal greater physical damage to the target. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Counter Skills"
+    ],
+    [
+      "tr",
+      "Weapon Blocking | Has a chance to cancel enemy's melee physical attack when skill is active. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Weapon Crush | When successfully blocking an attack with Weapon Blocking , you can counter using Weapon Crush. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Counter Slash | Counter a physical attack inflicting damage to all enemies around the caster. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Poison Skills"
+    ],
+    [
+      "tr",
+      "New Poison Research | Allows creation of new poisons. Higher levels of the skill unlock new types of poisons and increases the probability of success. It is necessary to have a Medicine Bottle and a Poison Creation Kit. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "New Poison Creation | Create new poison from the list of possible poisons shown according to the level of New Poison Research and the materials you have. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Venom Impression | Target foe has - 10~50 % poison resistance for 10~50 seconds. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Poisonous Weapon | For 60~300 seconds, coat your weapon with one of the Guillotine Cross poisons. 4~12 % chance of applying selected poison to target with each attack. Does not work against Boss monsters. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Venom Pressure | Attack - 75~95 % chance to apply your coated Guillotine Cross poison to target foe if hits (+ 14~30 Hit). Your current poison coat ends if poison successfully applies to target. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Poisonous Smoke | With Poisonous Weapon activated, spread a poisonous smoke around 5x5 cells. Enemies in range have a 50% chance of getting poisoned every 2 seconds. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Antidote | Can detoxify Guillotine Cross 's poison status and 1 target. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Other Skills"
+    ],
+    [
+      "tr",
+      "Full Throttle | Fully restores HP when cast and increases movement speed increases for the skill's duration. All stats +20%. | 5 | Active"
+    ],
+    [
+      "h3",
+      "Skill Tree"
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "p",
+      "The job levels in which a Guillotine Cross receives a certain bonus:"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 | +9 | +10"
+    ],
+    [
+      "tr",
+      "STR | 4 | 5 | 9 | 16 | 20 | 30 | 52 | 58 |  | "
+    ],
+    [
+      "tr",
+      "AGI | 1 | 10 | 23 | 24 | 35 | 43 | 44 | 53 | 60 | 65"
+    ],
+    [
+      "tr",
+      "VIT | 14 | 15 | 19 | 31 | 42 | 54 |  |  |  | "
+    ],
+    [
+      "tr",
+      "INT | 28 | 29 | 41 | 48 | 56 |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "DEX | 2 | 11 | 25 | 36 | 37 | 49 | 50 | 62 |  | "
+    ],
+    [
+      "tr",
+      "LUK | 51 | 59 | 64 |  |  |  |  |  |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From 2nd Class Bare Handed 156 0 Shield -9 −3 Dagger -2 0 Sword (One Handed) -25 −15 Axe (One Handed) -40 +29 Katar -2 0 Left Hand Dagger -10 0 Left Hand Sword -16 −4 Left Hand Axe -20 −8 | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✘ 678.png Poison Bottle ✔"
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "h3",
+      "PvM"
+    ],
+    [
+      "h4",
+      "Critical"
+    ],
+    [
+      "p",
+      "This build focuses on single target critical hits (CRIT), and is not a leveling build because it does not have HIT for AoE skills. Critical hits deal about 40% more than regular attacks would, and would bypass enemy flee. This build relies a lot on LUK. Every three LUK gives one CRIT. When using katars, crit rate is doubled (not shown in stat window) so it is possible to achieve 100% crit rate with just 50 CRIT. It is advised to get a bit more, however, because the target's LUK will lower your effective crit rate. Effective crit rate using katars = 2xCRIT - (target's LUK/5)."
+    ],
+    [
+      "p",
+      "This build is mainly used for single target DPS on MVPs, but can also be applied for PvP/WoE as well. This build is PURE critical, and is only applicable to endgame uses. Leveling builds require HIT to use AoE leveling skills and 1 DEX is not adequate for AoE purposes."
+    ],
+    [
+      "p",
+      "The player may opt to use this stats build for leveling using Rolling Cutter or Meteor Assault when having access to equipment that grants Hit like Phreeoni Wings or Skin of Ladon, or tweak the stats build to include DEX which should be a priority first."
+    ],
+    [
+      "p",
+      "Advantages:"
+    ],
+    [
+      "li",
+      "Critical damage bypass flee."
+    ],
+    [
+      "li",
+      "Potentially very high single target damage."
+    ],
+    [
+      "p",
+      "Disadvantages:"
+    ],
+    [
+      "li",
+      "Need a lot of critical rate to ensure the skill always crits and doesn't miss, since the build will lack hit or Perfect Hit, with the equipment being optimized for having critical damage bonus."
+    ],
+    [
+      "li",
+      "Mainly does damage to a single target only, since the AoE skill of a GX is lacking critical damage capabilities."
+    ],
+    [
+      "h5",
+      "Cross Impact"
+    ],
+    [
+      "p",
+      "Cross Impact build is mostly a PVM/MVP end-game but can be used for leveling, if geared properly. It depends heavily on Critical damage and rate, and Enchant Deadly Poison."
+    ],
+    [
+      "p",
+      "Advantages:"
+    ],
+    [
+      "li",
+      "Melee damage is boosted by Dark Claw."
+    ],
+    [
+      "li",
+      "Despite Cross Impact being melee, it can act as a gap closer to enemy."
+    ],
+    [
+      "p",
+      "Disadvantages:"
+    ],
+    [
+      "li",
+      "Dark Claw or some sort of melee reflect immunity method must be used first against enemy that use melee damage reflecting skill."
+    ],
+    [
+      "li",
+      "Mainly single target damage."
+    ],
+    [
+      "h6",
+      "Stats"
+    ],
+    [
+      "li",
+      "STR: 124/125 (124/125 STR is preferred since it provides more ATK)"
+    ],
+    [
+      "li",
+      "AGI: 90+ (AGI is required for achieving 193 ASPD)"
+    ],
+    [
+      "li",
+      "VIT: 90+ OR 125 (VIT is used to provide the Stun resistance from total 100 VIT (Base + Extra))"
+    ],
+    [
+      "li",
+      "INT: 1"
+    ],
+    [
+      "li",
+      "DEX: 1-90+ (put DEX as necessary)"
+    ],
+    [
+      "li",
+      "LUK: 125/126 (125 (126 for defense bypass from PDM) LUK is important and used for crit rate, crit damage, and headgear combo)"
+    ],
+    [
+      "h6",
+      "Talent"
+    ],
+    [
+      "li",
+      "POW: 100"
+    ],
+    [
+      "li",
+      "STA: 0"
+    ],
+    [
+      "li",
+      "WIS: 0"
+    ],
+    [
+      "li",
+      "SPL: 0"
+    ],
+    [
+      "li",
+      "CON: 0"
+    ],
+    [
+      "li",
+      "CRT: 97"
+    ],
+    [
+      "h6",
+      "Requirements"
+    ],
+    [
+      "p",
+      "This build is centered around Enchant Deadly Poison, Crit Damage and Rate, and Cross Impact boosting equipment."
+    ],
+    [
+      "h6",
+      "Miscellaneous"
+    ],
+    [
+      "p",
+      "The other skills that will benefit the builds are:"
+    ],
+    [
+      "li",
+      "Meteor Assault: For initial leveling and clearing out mobs. This build will work wonders with just switching to 22134.png Enforcer Shoes, a 0.3 FCT Reduction Gear, and having the Pre-Requisite Skills for the shoes."
+    ],
+    [
+      "li",
+      "Cross Ripper Slasher: Needed for 470130.png End of the World [1] or secondary build option."
+    ],
+    [
+      "li",
+      "Rolling Cutter: Needed for 470130.png End of the World [1] or secondary build option."
+    ],
+    [
+      "li",
+      "Dark Claw: Needed for 480134.png Avareco [1] and a must have for all physical GX builds."
+    ],
+    [
+      "li",
+      "Hallucination Walk: Optional for 470130.png End of the World [1] or having more survivability."
+    ],
+    [
+      "li",
+      "New Poison Research: Needed to brew catalyst for Poisonous Weapon, and also extends the duration of Enchant Deadly Poison."
+    ],
+    [
+      "li",
+      "Poisonous Weapon: Adds extra 10% melee physical damage and other beneficial effect to user depending on the type of new poison used."
+    ],
+    [
+      "h5",
+      "Soul Destroyer"
+    ],
+    [
+      "p",
+      "Advantages:"
+    ],
+    [
+      "li",
+      "Can kill enemy before they got into melee range."
+    ],
+    [
+      "li",
+      "Ranged build can be better in some situation like dealing with melee reflect enemy, or picking off enemy one by one."
+    ],
+    [
+      "p",
+      "Disadvantages:"
+    ],
+    [
+      "li",
+      "Ranged skill wont be able to benefit from Dark Claw."
+    ],
+    [
+      "li",
+      "Soul Destroyer have a lot more restriction (casting time and cast delay) to be able to deal good sustained damage, compared to Cross Impact."
+    ],
+    [
+      "li",
+      "Mainly single target damage."
+    ],
+    [
+      "h6",
+      "Requirements"
+    ],
+    [
+      "p",
+      "This build is centered around Enchant Deadly Poison, crit damage, crit rate, casting time, and aftercast delay equipment."
+    ],
+    [
+      "h4",
+      "Non-Critical"
+    ],
+    [
+      "p",
+      "Advantages:"
+    ],
+    [
+      "li",
+      "Good AoE damage."
+    ],
+    [
+      "li",
+      "Meteor Assault is not affected by Enchant Deadly Poison, so the player can be more economical."
+    ],
+    [
+      "p",
+      "Disadvantages:"
+    ],
+    [
+      "li",
+      "Non-crit skill doesn't bypass flee, so gears that can give Hit or Perfect Hit bonus is usually required."
+    ],
+    [
+      "li",
+      "Lower single target damage."
+    ],
+    [
+      "li",
+      "Strictly melee damage."
+    ],
+    [
+      "li",
+      "Meteor Assault have some fixed and variable casting time, so gears to reduce it or make casting time uninterrupted is needed."
+    ],
+    [
+      "h5",
+      "Meteor Assault"
+    ],
+    [
+      "p",
+      "Meteor Assault build is both a leveling and PVM/MVP end-game if geared properly. It depends heavily on the Enforcer Shoes and the skills listed in the shoes."
+    ],
+    [
+      "h6",
+      "Stats"
+    ],
+    [
+      "li",
+      "STR: 120-125 (120-125 STR is preferred since it provides more ATK and directly affects the Meteor Assault formula)"
+    ],
+    [
+      "li",
+      "AGI: 90+ OR 120 (AGI is required for achieving 193 ASPD, 120 for gear requirements)"
+    ],
+    [
+      "li",
+      "VIT: 70-90 OR 120/125 (VIT is used to provide the Stun resistance from total 100 VIT (Base + Extra), or 120/125 for gear requirements)"
+    ],
+    [
+      "li",
+      "INT: 1 OR 120 (120 for gear requirements)"
+    ],
+    [
+      "li",
+      "DEX: 1 OR 90-100 (less DEX can be used when using Perfect Hit gears)"
+    ],
+    [
+      "li",
+      "LUK: ~90 OR 125/126 (extra ATK or 125/126 for gear requirements)"
+    ],
+    [
+      "h6",
+      "Talent"
+    ],
+    [
+      "li",
+      "POW: 100"
+    ],
+    [
+      "li",
+      "STA: 0"
+    ],
+    [
+      "li",
+      "WIS: 0"
+    ],
+    [
+      "li",
+      "SPL: 0"
+    ],
+    [
+      "li",
+      "CON: 1+"
+    ],
+    [
+      "li",
+      "CRT: 0"
+    ],
+    [
+      "h6",
+      "Requirements"
+    ],
+    [
+      "p",
+      "This build's stats are centered around the Middle-Lower headgear set and HIT/Perfect Hit boosting gears used."
+    ],
+    [
+      "h6",
+      "Fixed Cast Reduction"
+    ],
+    [
+      "p",
+      "Options:"
+    ],
+    [
+      "li",
+      "Headgear: Any Headgear that provides at least 0.3 seconds Fixed Cast Time reduction will help remove the cast bar for Meteor Assault."
+    ],
+    [
+      "li",
+      "Minor/Fixed Casting Stone: Garment-enchant stones open the option to use HP/SP Leech or defensive headgears."
+    ],
+    [
+      "h6",
+      "Attack Boost"
+    ],
+    [
+      "p",
+      "Options:"
+    ],
+    [
+      "li",
+      "19444.png Star Eyepatch [1] & Orc Hero Cardset: This set needs 120 VIT to get the optimal ATK boost (130 is possible, but not stats efficient). This set gives one of the lowest ATK boosts from the gears but provides high Hard Defense and HP, making a tanky build. Extra LUK helps boost the VIT values more."
+    ],
+    [
+      "li",
+      "Imperial Feather & Royal Guard Necklace set: This set needs 120 AGI to get the maximum ATK boost from the set. This set gives one of the lowest ATK boosts from the gears, but the flee from AGI stat helps reduce the potion costs while leveling, while also giving some status effect immunity. It is also rather easy to achieve 193 ASPD."
+    ],
+    [
+      "li",
+      "Seraphim Coronet: This build needs 120 INT to get the maximum ATK boost from the middle headgear. This setup gives the best Flat ATK boost from the gears. The extra SP helps to reduce the SP item consumption. This can be combined with Blood Sucker, Tengu Scroll, or Vassalage Necklace."
+    ],
+    [
+      "li",
+      "Little Garden & Vassalage Necklace: This build needs 125 STR/LUK to get the maximum ATK boost from the headgears. This setup gives lowest Flat ATK boost for Guillotine Cross, out of all the available options but is the best option for Crit based skills and other Gears."
+    ],
+    [
+      "h6",
+      "HIT/Perfect Hit"
+    ],
+    [
+      "p",
+      "Options:"
+    ],
+    [
+      "li",
+      "Phreeoni Wings garment is overall the best in slot for PVM/MVP since it provides high HIT and can be used to make 1 DEX builds. It has a set with Phreeoni Card which gives additional HIT and Perfect Hit."
+    ],
+    [
+      "li",
+      "Another good option for garment is the 480114.png Striking Mikoshi [1] with 19379.png Striking Hat [1], which provides about 75 Perfect Hit."
+    ],
+    [
+      "li",
+      "Verus Core are good options for increasing Perfect Hit."
+    ],
+    [
+      "p",
+      "The Meteor Assault can be used since Assassin Cross with Phen Card to level with Crimson Weapons. On reaching level 100, the Poison React, Weapon Crush, Weapon Blocking, and Counter Slash skills will help boost the damage and insta-casting of Meteor Assault. Other gears that boost HP/SP Leech, Damage/ATK, or Defense can be used for leveling and PVM/MVP, depending upon each owner's preference."
+    ],
+    [
+      "h5",
+      "Rolling Cutter/Cross Ripper Slasher Katars"
+    ],
+    [
+      "p",
+      "Rolling Cutter is one of the leveling AoE skill for a Guillotine Cross, the advantage being higher AoE at 7x7 area. This build is a good balanced build that can use skills, CRIT, perfect dodge, or anything depending on gears used."
+    ],
+    [
+      "li",
+      "STR: 90-125"
+    ],
+    [
+      "li",
+      "AGI: 90-125"
+    ],
+    [
+      "li",
+      "VIT: 80-100 OR 125"
+    ],
+    [
+      "li",
+      "INT: 1 OR 120"
+    ],
+    [
+      "li",
+      "DEX: ~60 OR 90-100 OR 120"
+    ],
+    [
+      "li",
+      "LUK: ~60 OR 72/90/108/126 OR 120"
+    ],
+    [
+      "p",
+      "This build's stats are centered around the Heroic Backpack [1] garment, which is overall the best garment for PVM/MVP and sometimes PVP/WoE too. Make sure STR, AGI, and VIT are above 90 as these are crucial stats for a GX (STR = attack power, AGI = ASPD/flee, VIT = survivability) and the backpack bonuses are great for it. If you prefer to use skills more than CRIT, go for 90 DEX and 60-70 LUK. If you prefer to CRIT more and want the backpack LUK bonus, then go for 90 LUK and 60-70 DEX. VIT is set to 94 so that there is 100 VIT in total after job bonuses, which will give stun immunity. 120 DEX when combined with ranged gear is also a viable option for long-ranged MVP-ing with Cross Ripper Slasher against some MVP that have melee attack reflect."
+    ],
+    [
+      "p",
+      "With the adddition of Perverse Demon Mask, the player may choose to put more points into LUK in order to gain defense bypassing effect from it. Since the bonuses is every 18 points of LUK, the player may choose to put either 72, 90, 108, or 126 in LUK, based on how much the player value defense bypass effect. If the player already have defense bypass effect from other gears, LUK amount may be reduced and invested into another stats. When using Seraphim Coronet, stats point may be invested into INT stats instead to gain bonus damage from it."
+    ],
+    [
+      "p",
+      "Rolling Cutter is the first skill to get and will be the main leveling skill. Cross Ripper Slasher is very strong with many counters built up with Rolling Cutter. For leveling purposes, CRS can be used to finish off the one monster that is not killed when mobbing. Cross Impact is good for single target burst damage as well. Cloaking Exceed is useful and you will not be seen by insect/demon monsters. This build can also be used to level using Meteor Assault if the player is equipped with Enforcer Shoes. The only mandatory equipment for this route of leveling is cards or gear that prevents cast interruption. Using this skill while dual-wielding, when carded correctly will usually yield better damage than using a katar."
+    ],
+    [
+      "p",
+      "This build will have a good CRIT rate with certain gears like Rogue's Treasures. Morrigane's set is also good choice for the early GX levels or Assassin/Assassin Cross levels. Please note that CRIT-ing monsters one at a time is not recommended for leveling purposes and using Rolling Cutter to mob is much faster. CRIT could be useful for MVP/WoE purposes though. MVPs that have AGI-UP usually will dodge skills that depend on HIT, so this is where CRIT comes in. Buffs like Gloria will bring the CRIT rate up over 50 usually, which means over 100 CRIT with the doubled CRIT rate from Katars."
+    ],
+    [
+      "p",
+      "High Perfect Dodge (80+) can be easily achieved with the right gears, like Morrigane's set, two Fortune Swords, and Wild Rose Card. LUK will also help but do not get too much LUK at the beginning as the points are better spent on other stats first. If tanking a mob for your party to kill, switch from the two Fortune Swords to one Fortune Sword and a shield with the appropriate racial reduction card (Thara Frog Card, Khalitzburg Card, etc.). Switch back to two Fortune Swords to pull and mob the monsters together."
+    ],
+    [
+      "p",
+      "A Specialty Jur [4] with four Hunter Fly Cards, Jur [3] with three Hunter Fly Cards, or Crimson Katar [2] with two Hunter Fly Cards is useful with Rolling Cutter for leeching HP back. The player can stack this with other leech gear to increase the chance of leeching HP/SP. At level 120, the player can switch to Thanatos Katar [1] for better damage and built-in HP/SP leech. For DPS purposes, use a Durga [1], KVM Katar (Glorious Bloody Roar/Glorious Jamadhar), or Crimson Katar [2]. KVM Katars are good for attacking even non-Demi Human monsters due to the 193 ASPD proc."
+    ],
+    [
+      "h3",
+      "PvP"
+    ],
+    [
+      "h4",
+      "PVP/WoE Daggers"
+    ],
+    [
+      "p",
+      "This is more of an endgame PVP/WoE build and is not a leveling build. To optimize ASPD, HIT, and ATK, focus on balancing the STR, AGI and DEX stats. This is because it is indispensable to have quick attack speed along with adequate HIT so that attacks will not fail. VIT is also needed for survivability."
+    ],
+    [
+      "li",
+      "STR: 100-110"
+    ],
+    [
+      "li",
+      "AGI: 100-110"
+    ],
+    [
+      "li",
+      "VIT: 70-90"
+    ],
+    [
+      "li",
+      "INT: 1 +4"
+    ],
+    [
+      "li",
+      "DEX: 90-100"
+    ],
+    [
+      "li",
+      "LUK: 1-20"
+    ],
+    [
+      "li",
+      "ATK: 259 +0 (without Daggers) ATK: 499+112 (if using Glorious Damascus and with a refine of +8)"
+    ],
+    [
+      "li",
+      "ASPD: 181 (without Daggers) ASPD: 185 (with Increase Agility, Blessing, Drosera Herb Salad, Siroma Ice Tea, Steamed Desert Scorpions, Hwergelmir's Tonic and Awakening Potion)"
+    ],
+    [
+      "li",
+      "HIT: 303 (with Increase Agility, Blessing, Siroma Ice Tea, Hwergelmir's Tonic)"
+    ],
+    [
+      "li",
+      "DEF: 0+79"
+    ],
+    [
+      "li",
+      "Flee: 341+2 (with Increase Agility, Blessing, Drosera Herb Salad, Steamed Desert Scorpions)"
+    ],
+    [
+      "li",
+      "Critical: 2"
+    ],
+    [
+      "li",
+      "MDEF: 0+ 15"
+    ],
+    [
+      "li",
+      "MATK: 19+24 (with Blessing)"
+    ],
+    [
+      "li",
+      "HP and SP may be different depending on the server"
+    ],
+    [
+      "h4",
+      "Dual-Dagger (DD) Critical Hit-Locker"
+    ],
+    [
+      "p",
+      "This build focuses on dealing critical hits on a single target (CRIT) using two daggers. This build is mainly used for single target MVPing/PvM as it relies on auto-attacking (Ctrl+Click, or /nc). The main goals are: 1) Reach 193 ASPD (through AGI, gears, ASPD-modifying consumables, and buffs (such as Cantocandidus)]; 2) Make your CRIT greater than 100 [from stats, gears, CRIT-modifying consumables, and buffs (such as Gloria)]; and 3) Deal enormous damage (through STR, overupgraded weapons, cards, etc.)"
+    ],
+    [
+      "p",
+      "Your stats should look more or less like this once you reach Base Lv. 150:"
+    ],
+    [
+      "li",
+      "STR: 70~"
+    ],
+    [
+      "li",
+      "AGI: 110-120"
+    ],
+    [
+      "li",
+      "VIT: 70-94"
+    ],
+    [
+      "li",
+      "INT: 1"
+    ],
+    [
+      "li",
+      "DEX: 1-50 (offhand might show as a \"CRIT\", but it's still based off of hit for some obscure reason)"
+    ],
+    [
+      "li",
+      "LUK: 90-120 OR 126"
+    ],
+    [
+      "p",
+      "And at Base Lv. 175, your stats should look more or less like this:"
+    ],
+    [
+      "li",
+      "STR: 80-100"
+    ],
+    [
+      "li",
+      "AGI: 110-120"
+    ],
+    [
+      "li",
+      "VIT: 70-94"
+    ],
+    [
+      "li",
+      "INT: 1"
+    ],
+    [
+      "li",
+      "DEX: 40-80"
+    ],
+    [
+      "li",
+      "LUK: 90-120 OR 126"
+    ],
+    [
+      "p",
+      "For most of the time, your main weapons are not katars (dual daggers, DUH!). Instead, you will be spamming Enchant Deadly Poison and auto-attacking lone targets most of the time. Make sure to max both Righthand Mastery and Lefthand Mastery. But then, you will be forced to switch to katars when facing groups of monsters. Thus, it is recommended to level up with maximum STR, AGI/VIT, and DEX (refer to the Rolling Cutter/Cross Ripper Slasher Katar Build above), and reset your stats to a DD-CRIT build once you either reach Base Lv. 185 or when you have gathered decent gears for a DD-crit build. But if you have gears that are optimized for Perfect Dodge, then you might as well act as a \"Perfect-Dodge Tanker\" in leveling-oriented parties and continue allocating your stat points as described above."
+    ],
+    [
+      "p",
+      "Skills: Hallucination Walk Lv. 5 / Venom Impress Lv. 5 / New Poison Research Lv. 10 / Dark Claw Lv. 5"
+    ],
+    [
+      "li",
+      "optional: Rolling Cutter Lv. 5 / Cross Ripper Slasher Lv. 5 / Counter Slash Lv. 10 / Cross Impact Lv. 5"
+    ],
+    [
+      "li",
+      "Prerequisites: Cloaking Exceed Lv. 5 / Cross Impact Lv. 3 / Dark Illusion Lv. 5 / Phantom Menace Lv. 1"
+    ],
+    [
+      "h2",
+      "Equipment"
+    ],
+    [
+      "p",
+      "The equipment under General section can be used by any builds, while the one under Critical section will only benefit those that uses critical build."
+    ],
+    [
+      "h3",
+      "Headgear"
+    ],
+    [
+      "h4",
+      "General"
+    ],
+    [
+      "p",
+      "Upper:"
+    ],
+    [
+      "li",
+      "400566.png Awaking Bloom [1]"
+    ],
+    [
+      "li",
+      "400121.png Biolab Gemini Crown [1]"
+    ],
+    [
+      "li",
+      "19478.png Circlet of Time(Glt. Cross) [1] with Temporal Jewel (Str) and Mettle/Tenacity enchant."
+    ],
+    [
+      "li",
+      "400382.png Crown of Good and Evil (Shadow Cross) [1]"
+    ],
+    [
+      "li",
+      "400738.png Disciple of Bijou"
+    ],
+    [
+      "li",
+      "400213.png Faith Of Yggdrasil [1]"
+    ],
+    [
+      "li",
+      "19263.png General Helm [1] / 19300.png Ruff Officer [1] - series of headgear that gives fixed cast time reduction at +11 and higher, among with many other offensive bonus."
+    ],
+    [
+      "li",
+      "400396.png Ghost Whisper [1]"
+    ],
+    [
+      "li",
+      "400216.png Helm of Faith(Glt.Cross) [1]"
+    ],
+    [
+      "li",
+      "400217.png Helm of Faith II (Glt.Cross) [1]"
+    ],
+    [
+      "li",
+      "18982.png Old Bone Circlet [1] with Mettle or Tenacity enchant."
+    ],
+    [
+      "li",
+      "5906.png Oni Horns [1]"
+    ],
+    [
+      "li",
+      "400006.png Orc Successor Helm [1]"
+    ],
+    [
+      "li",
+      "400457.png Poenetentia Ambition Crown [1]"
+    ],
+    [
+      "li",
+      "400718.png Rekenber's Celestial Hat [1]"
+    ],
+    [
+      "li",
+      "400710.png Snake Queen Crown [1]"
+    ],
+    [
+      "li",
+      "400150.png Thanatos Fighter Helmet [1] / 400151.png Thanatos Fighter Helmet-LT [1]"
+    ],
+    [
+      "li",
+      "18856.png White Drooping Eddga Hat / 400245.png Tiger King Doll Hat-LT [1]"
+    ],
+    [
+      "p",
+      "Middle:"
+    ],
+    [
+      "li",
+      "410254.png Ancient Morocc Noble Jewelry [1]"
+    ],
+    [
+      "li",
+      "410333.png Crow Tengu Mask [1]"
+    ],
+    [
+      "li",
+      "19495.png Diabolus Wing [1]"
+    ],
+    [
+      "li",
+      "410215.png Ear of Spirit"
+    ],
+    [
+      "li",
+      "410362.png Exiled Ninja's Eyes [1]"
+    ],
+    [
+      "li",
+      "18823.png Imperial Feather (only with 19246.png Royal Guard Necklace)"
+    ],
+    [
+      "li",
+      "19437.png Little Garden"
+    ],
+    [
+      "li",
+      "19138.png Seraphim Coronet"
+    ],
+    [
+      "li",
+      "410345.png Smiling Eyes [1]"
+    ],
+    [
+      "li",
+      "19444.png Star Eyepatch [1]"
+    ],
+    [
+      "li",
+      "Mob Scarf Set"
+    ],
+    [
+      "p",
+      "Lower:"
+    ],
+    [
+      "li",
+      "420422.png Bat Von Blood"
+    ],
+    [
+      "li",
+      "420388.png Grey Wolf Cub in Mouth"
+    ],
+    [
+      "li",
+      "420236.png Loyal Servant of Morroc"
+    ],
+    [
+      "li",
+      "28502.png Mob Scarf"
+    ],
+    [
+      "li",
+      "420110.png Old Camouflage Scarf"
+    ],
+    [
+      "li",
+      "19246.png Royal Guard Necklace (only with 18823.png Imperial Feather)"
+    ],
+    [
+      "li",
+      "19112.png Tengu Scroll"
+    ],
+    [
+      "li",
+      "420160.png Tyrant of Earth"
+    ],
+    [
+      "li",
+      "420006.png Vassalage Necklace"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "300150.png Abysmal King Dramoh Card"
+    ],
+    [
+      "li",
+      "27294.png Ancient Tao Gunka Card"
+    ],
+    [
+      "li",
+      "4529.png Cruel Coelacanth Card"
+    ],
+    [
+      "li",
+      "27088.png Fury Hero Card"
+    ],
+    [
+      "li",
+      "27327.png Grim Reaper Ankou Card"
+    ],
+    [
+      "li",
+      "4143.png Orc Hero Card (only with 19444.png Star Eyepatch [1])"
+    ],
+    [
+      "li",
+      "4148.png Pharaoh Card (only with 410254.png Ancient Morocc Noble Jewelry [1])"
+    ],
+    [
+      "li",
+      "300015.png Purple Ferus Card"
+    ],
+    [
+      "li",
+      "4910.png Darklord Essence Force3"
+    ],
+    [
+      "li",
+      "Status resist cards"
+    ],
+    [
+      "h4",
+      "Critical"
+    ],
+    [
+      "p",
+      "Upper:"
+    ],
+    [
+      "li",
+      "18982.png Old Bone Circlet [1] with Acute enchant."
+    ],
+    [
+      "p",
+      "Middle:"
+    ],
+    [
+      "li",
+      "5918.png Gambler's Seal"
+    ],
+    [
+      "p",
+      "Lower:"
+    ],
+    [
+      "li",
+      "19306.png Heart Card in Mouth"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "4513.png Angra Mantis Card"
+    ],
+    [
+      "li",
+      "4357.png Lord Knight Card"
+    ],
+    [
+      "li",
+      "4925.png Darklord Essence Luck3"
+    ],
+    [
+      "h3",
+      "Armor"
+    ],
+    [
+      "h4",
+      "General"
+    ],
+    [
+      "li",
+      "Free armor from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 16.1 450033.png Noblesse Assassin Suit [1]"
+    ],
+    [
+      "li",
+      "Episode 16.2 450069.png Imperial Assassin Suit [1]"
+    ],
+    [
+      "li",
+      "Episode 17.1 450103.png Grace Assassin Suit [1]"
+    ],
+    [
+      "li",
+      "Armor from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 16.1 15147.png Abusive Robe [1]"
+    ],
+    [
+      "li",
+      "Episode 16.2 15164.png Consultation Robe [1]"
+    ],
+    [
+      "li",
+      "Episode 17.1 15376.png Illusion Armor Type A [1]"
+    ],
+    [
+      "li",
+      "Episode 17.2 450127.png Automatic Armor Type A [1] with 310099.png Automatic Modification Orb (ATK) or 310108.png Automatic Modification Orb (Critical Force) enchant"
+    ],
+    [
+      "li",
+      "Episode 18 450177.png Gray Wolf Suit [1] with 310528.png Wolf Orb (Sonic Impact) and Wolf Orb (Warrior) enchant"
+    ],
+    [
+      "li",
+      "15204.png Abyss Dress / 15352.png Nature Dress / 15420.png Icefall Dress / 450143.png Samael Dress"
+    ],
+    [
+      "li",
+      "450356.png Abyss Lake Roaring Armor [1] / 450358.png Abyss Lake Roaring Armor-LT [1]"
+    ],
+    [
+      "li",
+      "450427.png Cursed Diabolical Armor [1]"
+    ],
+    [
+      "li",
+      "450252.png Death Bringer [1]"
+    ],
+    [
+      "li",
+      "15209.png Drakes Coat [1]"
+    ],
+    [
+      "li",
+      "15145.png Evil Dragon Armor [1]"
+    ],
+    [
+      "li",
+      "15175.png Fire Dragon Armor [1]"
+    ],
+    [
+      "li",
+      "450416.png Lycanthrope Armor [1]"
+    ],
+    [
+      "li",
+      "15283.png Mighty Black Threaded Armor [1]"
+    ],
+    [
+      "li",
+      "450205.png Orc Lord Armor [1]"
+    ],
+    [
+      "li",
+      "15278.png Overwelm Str Armor [1] / 15353.png Overwelm Agi Armor [1] / 15346.png Overwelm Luk Armor [1]"
+    ],
+    [
+      "li",
+      "450215.png Revelation of Aramazd [1]"
+    ],
+    [
+      "li",
+      "450338.png Screaming Ghost Party [1]"
+    ],
+    [
+      "li",
+      "450309.png Seth's Grace [1]"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "4601.png Amdarais Card / 4602.png Amdarais H Card"
+    ],
+    [
+      "li",
+      "27126.png Boitata Card / 300021.png Bone Detardeurus Card / 4408.png Gloom Under Night Card / 300007.png Jewel Ungoliant Card / 27319.png R48-85-BESTIA Card"
+    ],
+    [
+      "li",
+      "27334.png Chaotic Baphomet Card"
+    ],
+    [
+      "li",
+      "4392.png Dame of Sentinel Card (only with Empathizer Card)"
+    ],
+    [
+      "li",
+      "4386.png Detardeurus Card"
+    ],
+    [
+      "li",
+      "4105.png Marc Card"
+    ],
+    [
+      "li",
+      "4393.png Mistress of Shelter Card (only with Happiness Giver Card)"
+    ],
+    [
+      "li",
+      "27326.png Morocc's Minion Card"
+    ],
+    [
+      "li",
+      "4135.png Orc Lord Card (only with 450205.png Orc Lord's Armor [1])"
+    ],
+    [
+      "li",
+      "27354.png Polluted Raydric Card"
+    ],
+    [
+      "li",
+      "27103.png Restless Dead Card"
+    ],
+    [
+      "li",
+      "300013.png RSX-0806 Card (only with 470289.png Ancient Mechanic Greaves [1])"
+    ],
+    [
+      "li",
+      "300013.png Reginleif Card"
+    ],
+    [
+      "li",
+      "Elemental resist cards"
+    ],
+    [
+      "h4",
+      "Critical"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "4387.png Ancient Mimic Card (only with Treasure Mimic Card)"
+    ],
+    [
+      "li",
+      "27082.png Angry Nine Tail Card"
+    ],
+    [
+      "li",
+      "4563.png Creator Card / 27216.png Sealed Creator Flamel Card"
+    ],
+    [
+      "h3",
+      "Weapon - Katar"
+    ],
+    [
+      "li",
+      "610021.png Adulter Fides Katar [1] / 610023.png Vivatus Fides Katar [2]"
+    ],
+    [
+      "li",
+      "28044.png Agudo Filo [2] with Eremes's Memory enchant."
+    ],
+    [
+      "li",
+      "610029.png Awakened Old King's Twin Blades [1]"
+    ],
+    [
+      "li",
+      "610003.png Blade Katar [2] / 610009.png Awakened Blade Katar [2] / 610034.png Blade Katar-LT [2]"
+    ],
+    [
+      "li",
+      "28007.png Crimson Katar [2]"
+    ],
+    [
+      "li",
+      "28010.png Juliette D Rachel [2] with Fighting Spirit/ASPD/Expert Archer/Sharp enchants"
+    ],
+    [
+      "li",
+      "28039.png Katar of Shiver [2] / 610008.png Awakened Shiver Katar [2] / 610033.png Shiver Katar-LT [2]"
+    ],
+    [
+      "li",
+      "610016.png Poenitentia Manus [2]"
+    ],
+    [
+      "li",
+      "28042.png Reaper Cross [2] with Eremes's Memory enchant."
+    ],
+    [
+      "li",
+      "610045.png Shining Light Katar [2]"
+    ],
+    [
+      "li",
+      "28000.png Thanatos Katar [1] / 610019.png Thanatos Katar-AD [2]"
+    ],
+    [
+      "li",
+      "610044.png The Ripper [2]"
+    ],
+    [
+      "li",
+      "610035.png Wicked Katar [2] with the enchants:"
+    ],
+    [
+      "li",
+      "Slot 3: 311035.png Impact Crater Tuning Device or 311036.png Savage Impact Tuning Device"
+    ],
+    [
+      "li",
+      "Slot 4: 311027.png Clockwork (P.Atk)"
+    ],
+    [
+      "h4",
+      "General"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "4140.png Abysmal Knight Card"
+    ],
+    [
+      "li",
+      "4425.png Atroce Card (only with 450416.png Lycanthrope Armor [1])"
+    ],
+    [
+      "li",
+      "4147.png Baphomet Card (only with 480479.png Royal Prontera Cape [1])"
+    ],
+    [
+      "li",
+      "300241.png Brutal Murderer Card / 300240.png Gan Ceann Card"
+    ],
+    [
+      "li",
+      "4115.png Hunter Fly Card"
+    ],
+    [
+      "li",
+      "4399.png Memory of Thanatos Card"
+    ],
+    [
+      "li",
+      "27361.png Polluted Wander Man Card"
+    ],
+    [
+      "li",
+      "4121.png Phreeoni Card"
+    ],
+    [
+      "li",
+      "4578.png Pyuriel Card"
+    ],
+    [
+      "li",
+      "4117.png Sidewinder Card"
+    ],
+    [
+      "li",
+      "4684.png True Eremes Guile Card"
+    ],
+    [
+      "li",
+      "4305.png Turtle General Card"
+    ],
+    [
+      "li",
+      "4608.png White Knight Card"
+    ],
+    [
+      "li",
+      "Damage increase cards"
+    ],
+    [
+      "h4",
+      "Critical"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "4464.png Aunoe Card"
+    ],
+    [
+      "li",
+      "4317.png Mobster Card"
+    ],
+    [
+      "li",
+      "27313.png Mutant Dolor Card"
+    ],
+    [
+      "li",
+      "4172.png The Paper Card"
+    ],
+    [
+      "h3",
+      "Weapon - Dual Wield"
+    ],
+    [
+      "p",
+      "Main Hand:"
+    ],
+    [
+      "li",
+      "13092.png RWC Memory Knife [1] - can use to autocast Weapon Perfection if no access to 4137.png Drake Card"
+    ],
+    [
+      "li",
+      "28706.png Vicious Mind Dagger [1] - with Recovers 100% of damage lost from size penalties enchant"
+    ],
+    [
+      "li",
+      "28705.png Crimson Dagger [2]"
+    ],
+    [
+      "li",
+      "28771.png Metal Detector Mk47 [2]"
+    ],
+    [
+      "li",
+      "28765.png Judgment Slasher [2] with Eremes's Memory enchant."
+    ],
+    [
+      "li",
+      "28774.png Royal Gladius (R) [2]"
+    ],
+    [
+      "li",
+      "500005.png Infinity Blade [1]"
+    ],
+    [
+      "li",
+      "500009.png Dragon Slayer's Longsword [1]"
+    ],
+    [
+      "li",
+      "510027.png Poenitentia Mucro [2]"
+    ],
+    [
+      "p",
+      "Off Hand:"
+    ],
+    [
+      "li",
+      "13017.png Ice Pick [1]"
+    ],
+    [
+      "li",
+      "1230.png Ice Pick with Sharp4-5/ASPD enchants"
+    ],
+    [
+      "li",
+      "28717.png Valkyrie Knife [4]"
+    ],
+    [
+      "li",
+      "28766.png Repentance Slasher [3]"
+    ],
+    [
+      "li",
+      "28775.png Royal Gladius (L) [3]"
+    ],
+    [
+      "li",
+      "13093.png Thanatos Dagger [1]"
+    ],
+    [
+      "li",
+      "500005.png Infinity Blade [1]"
+    ],
+    [
+      "li",
+      "500009.png Dragon Slayer's Longsword [1]"
+    ],
+    [
+      "li",
+      "1136.png Solar Sword"
+    ],
+    [
+      "li",
+      "28946.png Purified Knight's Shield [1]"
+    ],
+    [
+      "li",
+      "510027.png Poenitentia Mucro [2]"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "4140.png Abysmal Knight Card"
+    ],
+    [
+      "li",
+      "4425.png Atroce Card (only with 450416.png Lycanthrope Armor [1])"
+    ],
+    [
+      "li",
+      "4464.png Aunoe Card"
+    ],
+    [
+      "li",
+      "4147.png Baphomet Card (only with 480479.png Royal Prontera Cape [1])"
+    ],
+    [
+      "li",
+      "300241.png Brutal Murderer Card / 300240.png Gan Ceann Card"
+    ],
+    [
+      "li",
+      "4137.png Drake Card"
+    ],
+    [
+      "li",
+      "4399.png Memory of Thanatos Card"
+    ],
+    [
+      "li",
+      "4305.png Turtle General Card"
+    ],
+    [
+      "li",
+      "4684.png True Eremes Guile Card"
+    ],
+    [
+      "li",
+      "27361.png Polluted Wander Man Card"
+    ],
+    [
+      "li",
+      "4608.png White Knight Card"
+    ],
+    [
+      "li",
+      "300263.png Rekenber Guard Card"
+    ],
+    [
+      "li",
+      "Damage increasing cards"
+    ],
+    [
+      "h3",
+      "Garment"
+    ],
+    [
+      "h4",
+      "General"
+    ],
+    [
+      "li",
+      "Free garment from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 16.1 480012.png Noblesse Attack Manteau [1]"
+    ],
+    [
+      "li",
+      "Episode 16.2 480016.png Imperial Attack Manteau [1]"
+    ],
+    [
+      "li",
+      "Episode 17.1 480018.png Grace Attack Manteau [1]"
+    ],
+    [
+      "li",
+      "Garment from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 17.1 20933.png Illusion Engine Wing Type A [1]"
+    ],
+    [
+      "li",
+      "Episode 17.2 480020.png Automatic Engine Wing Type A [1]"
+    ],
+    [
+      "li",
+      "Episode 18 480091.png Gray Wolf Manteau [1] with Wolf Orb (Powerful) and Wolf Orb (HIT) enchants"
+    ],
+    [
+      "li",
+      "480451.png Automatic Engine Wing Type C [1]"
+    ],
+    [
+      "li",
+      "480134.png Avareco [1]"
+    ],
+    [
+      "li",
+      "480454.png Battle Aura Manteau-LT [1]"
+    ],
+    [
+      "li",
+      "2589.png Fallen Angel Wing [1] with Fighting Spirit/Fatal/ASPD enchants"
+    ],
+    [
+      "li",
+      "480341.png Kiel Hyre's Darkness [1]"
+    ],
+    [
+      "li",
+      "480251.png Mystery Wing [1]"
+    ],
+    [
+      "li",
+      "20859.png Phreeoni Wings [1]"
+    ],
+    [
+      "li",
+      "480504.png Royal Payon Cape [1]"
+    ],
+    [
+      "li",
+      "480479.png Royal Prontera Cape [1]"
+    ],
+    [
+      "li",
+      "20949.png Skin of Ladon [1]"
+    ],
+    [
+      "li",
+      "480114.png Striking Mikoshi [1]"
+    ],
+    [
+      "li",
+      "480136.png Thanatos Magic Sword [1] / 480324.png Thanatos Sword-FA [1]"
+    ],
+    [
+      "li",
+      "20963.png Temporal Str Manteau [1] / 20964.png Temporal Agi Manteau [1] / 20968.png Temporal Luk Manteau [1]"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "300551.png A-Ji and Geffen Card"
+    ],
+    [
+      "li",
+      "27295.png Ancient Stone Shooter Card"
+    ],
+    [
+      "li",
+      "4595.png Cenere Card"
+    ],
+    [
+      "li",
+      "4174.png Deviling Card"
+    ],
+    [
+      "li",
+      "300270.png Empathizer Card"
+    ],
+    [
+      "li",
+      "4303.png Giant Whisper Card"
+    ],
+    [
+      "li",
+      "4674.png Guillotine Cross Eremes Card"
+    ],
+    [
+      "li",
+      "300271.png Happiness Giver Card"
+    ],
+    [
+      "li",
+      "4133.png Raydric Card"
+    ],
+    [
+      "li",
+      "27176.png Rockridge Cramp Card"
+    ],
+    [
+      "li",
+      "4588.png Wakwak Card"
+    ],
+    [
+      "h4",
+      "Critical"
+    ],
+    [
+      "li",
+      "480023.png Arabian Manteau [1]"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "300261.png Galensis Card"
+    ],
+    [
+      "li",
+      "4594.png Petal Card"
+    ],
+    [
+      "li",
+      "300016.png Treasure Mimic Card"
+    ],
+    [
+      "h3",
+      "Shoes"
+    ],
+    [
+      "h4",
+      "General"
+    ],
+    [
+      "li",
+      "Free shoes from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 16.1 470016.png Noblesse Attack Boots [1]"
+    ],
+    [
+      "li",
+      "Episode 16.2 470018.png Imperial Attack Boots [1]"
+    ],
+    [
+      "li",
+      "Episode 17.1 470020.png Grace Attack Boots [1]"
+    ],
+    [
+      "li",
+      "Shoes from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 17.1 22196.png Illusion Leg Type A [1] with Modification Orb (Overpower) or Modification Module (Fatal Flash) enchant"
+    ],
+    [
+      "li",
+      "Episode 17.2 470022.png Automatic Leg Type A [1]"
+    ],
+    [
+      "li",
+      "Episode 18 470087.png Gray Wolf Boots [1]"
+    ],
+    [
+      "li",
+      "470289.png Ancient Mechanic Greaves [1] / 470329.png Ancient Ranger Shoes [1]"
+    ],
+    [
+      "li",
+      "22214.png Authority Sandals"
+    ],
+    [
+      "li",
+      "22195.png Booster Shoes"
+    ],
+    [
+      "li",
+      "470222.png Boots of Good and Evil (Shadow Cross) [1]"
+    ],
+    [
+      "li",
+      "470097.png Demon Hunter Shoes [1]"
+    ],
+    [
+      "li",
+      "470130.png End of the World [1]"
+    ],
+    [
+      "li",
+      "22134.png Enforcer Shoes"
+    ],
+    [
+      "li",
+      "470254.png Kenzen Ichinyo [1]"
+    ],
+    [
+      "li",
+      "470247.png Midgard Knight Shoes [1]"
+    ],
+    [
+      "li",
+      "22264.png Nameless Swordsman's Boots [1]"
+    ],
+    [
+      "li",
+      "470075.png Peep Toe Sandals [1]"
+    ],
+    [
+      "li",
+      "470180.png Starry Sky Twin Prime [1]"
+    ],
+    [
+      "li",
+      "470048.png Striking Shoes"
+    ],
+    [
+      "li",
+      "22244.png Stylish Silent Shoes [1]"
+    ],
+    [
+      "li",
+      "22002.png Temporal Agi Boots / 22005.png Temporal Luk Boots with Fighting Spirit / ASPD / Bear's Power / Lucky Day / Speed of Light enchants, depending on what is needed"
+    ],
+    [
+      "li",
+      "470071.png Unknown STR Boots [1]"
+    ],
+    [
+      "li",
+      "22178.png Unknown Swordman Boots [1]"
+    ],
+    [
+      "li",
+      "470272.png Zodiac Boots(Thief) [1]"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "300144.png Abysmal Merman Card"
+    ],
+    [
+      "li",
+      "300097.png Aries Card"
+    ],
+    [
+      "li",
+      "27256.png Blut Hase Card"
+    ],
+    [
+      "li",
+      "4352.png Boss Egnigem Card"
+    ],
+    [
+      "li",
+      "300280.png Broken Memory of Thanatos Card"
+    ],
+    [
+      "li",
+      "27335.png Chaotic Baphomet Junior Card (only with 480479.png Royal Prontera Cape [1])"
+    ],
+    [
+      "li",
+      "27321.png Despair God Morocc Card"
+    ],
+    [
+      "li",
+      "4160.png Firelock Soldier Card"
+    ],
+    [
+      "li",
+      "27258.png Hyper Death Card"
+    ],
+    [
+      "li",
+      "300177.png Midnight Arhi Card"
+    ],
+    [
+      "li",
+      "300184.png Midnight Blut Hase Card"
+    ],
+    [
+      "li",
+      "300186.png Midnight Ifodes Card"
+    ],
+    [
+      "li",
+      "300187.png Midnight Odoric Card"
+    ],
+    [
+      "li",
+      "27260.png Odorico Card"
+    ],
+    [
+      "li",
+      "27383.png Phantom of Amdarais Card"
+    ],
+    [
+      "li",
+      "31026.png Stephen Jack Ernest Wolf Card (only with 490208.png Palace Ring [1] )"
+    ],
+    [
+      "li",
+      "31017.png Vicious Cookie Card"
+    ],
+    [
+      "h4",
+      "Critical"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "27164.png Faceworm Queen Card"
+    ],
+    [
+      "li",
+      "27251.png Geffen Gang Card"
+    ],
+    [
+      "li",
+      "27252.png Geffen Thug Card"
+    ],
+    [
+      "li",
+      "300181.png Midnight Bully Card"
+    ],
+    [
+      "li",
+      "300180.png Midnight Gangster Card"
+    ],
+    [
+      "li",
+      "27318.png Miguel Card"
+    ],
+    [
+      "h3",
+      "Accessory"
+    ],
+    [
+      "h4",
+      "General"
+    ],
+    [
+      "p",
+      "Both Slot"
+    ],
+    [
+      "li",
+      "28517.png Abyss King Ring [1]"
+    ],
+    [
+      "li",
+      "28531.png Blacksmith's Glove [1]"
+    ],
+    [
+      "li",
+      "Brave Heart series (good generic effect, applicable for any build)"
+    ],
+    [
+      "li",
+      "490037.png Dark Ring [1]"
+    ],
+    [
+      "li",
+      "490164.png Heroic Token (Shadow Cross) [1]"
+    ],
+    [
+      "li",
+      "32204.png Immortal Dog Tag [1] (only with 28010.png Juliette D Rachel [2])"
+    ],
+    [
+      "li",
+      "490381.png Majesty of Yggdrasil [1]"
+    ],
+    [
+      "li",
+      "2629.png Megingjard / 2830.png Ephemeral Megingjard"
+    ],
+    [
+      "li",
+      "490207.png Memento Mori [1]"
+    ],
+    [
+      "li",
+      "490614.png Memory Records of Nostalgia [1]"
+    ],
+    [
+      "li",
+      "490208.png Palace Ring [1] (only with 28010.png Juliette D Rachel [2])"
+    ],
+    [
+      "li",
+      "490452.png Ring of Despair-LT [1] with 4910.png Darklord Essence Force3 and 4925.png Darklord Essence Luck3 enchanted on any equipment"
+    ],
+    [
+      "li",
+      "32258.png Ring of Jupiter [1] on right slot accessory"
+    ],
+    [
+      "li",
+      "490561.png Scroll of Time and Space [1]"
+    ],
+    [
+      "li",
+      "28594.png Temporal Ring [1]"
+    ],
+    [
+      "li",
+      "28575.png Verus Core [1]"
+    ],
+    [
+      "p",
+      "Left Slot Only"
+    ],
+    [
+      "li",
+      "Accessory from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 17.1 32208.png Illusion Booster L [1] with ASPD, Expert Archer, or Fatal enchants"
+    ],
+    [
+      "li",
+      "Episode 17.2 490025.png Automatic Booster L [1]"
+    ],
+    [
+      "li",
+      "Episode 18 490107.png Gray Wolf Ring [1]"
+    ],
+    [
+      "li",
+      "490586.png Black Eagle Ring [1]"
+    ],
+    [
+      "li",
+      "32228.png King Schmidt's Insignia (Str) [1]"
+    ],
+    [
+      "li",
+      "490545.png Overdrive Rampage [1]"
+    ],
+    [
+      "li",
+      "28565.png Perverse Demon Mask [1]"
+    ],
+    [
+      "li",
+      "490394.png Record of Thief vol.2 [1]"
+    ],
+    [
+      "p",
+      "Right Slot Only"
+    ],
+    [
+      "li",
+      "Free accessory from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 16.1 490014.png Noblesse Attack Ring [1]"
+    ],
+    [
+      "li",
+      "Episode 16.2 490017.png Imperial Attack Ring [1]"
+    ],
+    [
+      "li",
+      "Episode 17.1 490019.png Grace Attack Ring [1]"
+    ],
+    [
+      "li",
+      "Accessory from main episode quest:"
+    ],
+    [
+      "li",
+      "Episode 17.1 32207.png Illusion Booster R [1] with ASPD, Expert Archer, or Fatal enchants"
+    ],
+    [
+      "li",
+      "Episode 17.2 490024.png Automatic Booster R [1]"
+    ],
+    [
+      "li",
+      "Episode 18 490106.png Gray Wolf Pendant [1]"
+    ],
+    [
+      "li",
+      "490337.png Amulet of Asteria [1]"
+    ],
+    [
+      "li",
+      "490606.png Document Thief [1]"
+    ],
+    [
+      "li",
+      "490340.png Illegal Chip [1]"
+    ],
+    [
+      "li",
+      "490229.png Record of Thief [1]"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "27322.png Demon God's Apostle Ahat Card (only with 420236.png Loyal Servant of Morroc)"
+    ],
+    [
+      "li",
+      "27322.png Demon God's Apostle Shnaim Card (only with 420236.png Loyal Servant of Morroc)"
+    ],
+    [
+      "li",
+      "27312.png Dolor Card"
+    ],
+    [
+      "li",
+      "27018.png GC109 Card"
+    ],
+    [
+      "li",
+      "4508.png Gold Scaraba Card"
+    ],
+    [
+      "li",
+      "300220.png Grey Wolf Card (left slot accessory only)"
+    ],
+    [
+      "li",
+      "4430.png Ifrit Card"
+    ],
+    [
+      "li",
+      "4991.png Kafra Blossom Card"
+    ],
+    [
+      "li",
+      "300223.png Phantom Wolf Card (right slot accessory only)"
+    ],
+    [
+      "li",
+      "300109.png Sewage Cramp Card"
+    ],
+    [
+      "li",
+      "Darklord Essence Force/Concentration/Vitality"
+    ],
+    [
+      "h4",
+      "Critical"
+    ],
+    [
+      "li",
+      "32230.png King Schmidt's Insignia (Luk) [1]"
+    ],
+    [
+      "li",
+      "28433.png Luminous Blue Stone [1]"
+    ],
+    [
+      "li",
+      "490243.png Ring of Silver Claw [1]"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "4091.png Kobold Card"
+    ],
+    [
+      "li",
+      "27116.png Ominous Heater Card"
+    ],
+    [
+      "li",
+      "4587.png Tiyanak Card"
+    ],
+    [
+      "li",
+      "300278.png Void Mimic Card"
+    ],
+    [
+      "h3",
+      "Perfect Dodge"
+    ],
+    [
+      "p",
+      "See Perfect Dodge for gear set-up."
+    ],
+    [
+      "h3",
+      "Costume/Shadow Equipment"
+    ],
+    [
+      "li",
+      "19538.png Costume: Full Moon"
+    ],
+    [
+      "li",
+      "18921.png Costume: Tarnished Lamp"
+    ],
+    [
+      "li",
+      "Any costume with the following enchant:"
+    ],
+    [
+      "li",
+      "Upper headgear: ATK + 1% / Assassin Cross Stone (Upper) / Assassin Cross Stone II (Upper) / Guillotine Cross Stone (Upper)"
+    ],
+    [
+      "li",
+      "Middle headgear: ATK + 1% / Assassin Cross Stone (Middle) / Assassin Cross Stone II (Middle) / Guillotine Cross Stone (Middle)"
+    ],
+    [
+      "li",
+      "Lower headgear: ATK + 1% / Assassin Cross Stone (Lower) / Assassin Cross Stone II (Lower) / Guillotine Cross Stone (Lower)"
+    ],
+    [
+      "li",
+      "Garment: ASPD + 1 / FCT -0.5s / FCT -0.3s / Double Attack / Critical Damage +20% / Guillotine Cross Stone (Garment) / Guillotine Cross Stone II (Garment)"
+    ],
+    [
+      "li",
+      "24768.png Mega Blitz Shadow Weapon"
+    ],
+    [
+      "li",
+      "24767.png Mega Blitz Shadow Shield"
+    ],
+    [
+      "li",
+      "24340.png Almighty Shadow Pendant"
+    ],
+    [
+      "li",
+      "24339.png Almighty Shadow Earring"
+    ],
+    [
+      "li",
+      "Physical Shadow Set"
+    ],
+    [
+      "li",
+      "Malicious Shadow Set"
+    ],
+    [
+      "li",
+      "Liberation Shadow Set"
+    ],
+    [
+      "li",
+      "Critical Shadow Set"
+    ],
+    [
+      "li",
+      "Elemental shadow armor"
+    ],
+    [
+      "li",
+      "Thief Shadow Set"
+    ],
+    [
+      "li",
+      "Rolling Shadow Set"
+    ],
+    [
+      "li",
+      "Ripperslasher Shadow Set"
+    ],
+    [
+      "li",
+      "Perfect Size Shadow Set"
+    ],
+    [
+      "li",
+      "Mammoth Shadow Set"
+    ],
+    [
+      "li",
+      "Maximum Mammoth Shadow Set"
+    ],
+    [
+      "li",
+      "24751.png Physical Power Shadow Weapon"
+    ],
+    [
+      "li",
+      "24752.png Physical Power Shadow Shield"
+    ],
+    [
+      "li",
+      "24872.png Full Power Shadow Armor"
+    ],
+    [
+      "li",
+      "24873.png Full Power Shadow Shoes"
+    ],
+    [
+      "li",
+      "Creative Shadow Set"
+    ],
+    [
+      "li",
+      "Lord Bearer's Shadow Set"
+    ],
+    [
+      "li",
+      "Full Penetration Shadow Set"
+    ],
+    [
+      "h3",
+      "Dungeon/Instance Specific Equipment"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400052.png Duel Dragon Hat [1] - 2nd OS Search instance"
+    ],
+    [
+      "li",
+      "19387.png Experimental Goat Cap [1] - Werner Laboratory Central Room instance"
+    ],
+    [
+      "li",
+      "19269.png Happy Flapping Angel Wings [1] - Clock Tower and Nightmare Clock Tower dungeon"
+    ],
+    [
+      "li",
+      "19081.png Faceworm Egg Shell [1] - Faceworm Nest instance"
+    ],
+    [
+      "li",
+      "19102.png Pale Moon Hat [1] - Thanatos Tower dungeon"
+    ],
+    [
+      "li",
+      "19337.png Safety Glasses [1] - Heart Hunter War Base 2 instance"
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "28355.png Shining Holy Water [1] - Room of Consciousness instance and Prontera Invasion dungeon"
+    ],
+    [
+      "h3",
+      "Consumables"
+    ],
+    [
+      "h4",
+      "Offensive"
+    ],
+    [
+      "li",
+      "14536.png Abrasive"
+    ],
+    [
+      "li",
+      "12883.png Almighty"
+    ],
+    [
+      "li",
+      "12321.png Arunafeltz Desert Sandwich"
+    ],
+    [
+      "li",
+      "656.png Awakening Potion"
+    ],
+    [
+      "li",
+      "12354.png Buche De Noel"
+    ],
+    [
+      "li",
+      "22819.png Citizen Oda's Miracle Elixr"
+    ],
+    [
+      "li",
+      "12433.png Drosera Herb Stew"
+    ],
+    [
+      "li",
+      "12437.png Enrich Celermine Juice"
+    ],
+    [
+      "li",
+      "102803.png Force Booster"
+    ],
+    [
+      "li",
+      "12710.png Guyak Pudding"
+    ],
+    [
+      "li",
+      "23475.png Infinity Drink"
+    ],
+    [
+      "li",
+      "14766.png Limit Power Booster"
+    ],
+    [
+      "li",
+      "12272.png Military Ration B"
+    ],
+    [
+      "li",
+      "12434.png Petite Tail Noodles"
+    ],
+    [
+      "li",
+      "12646.png Poring Pretzel"
+    ],
+    [
+      "li",
+      "12796.png Red Booster"
+    ],
+    [
+      "li",
+      "100232.png Red Herb Activator"
+    ],
+    [
+      "li",
+      "12429.png Savage BBQ"
+    ],
+    [
+      "li",
+      "12122.png Sesame Pastry"
+    ],
+    [
+      "li",
+      "12432.png Siroma Ice Tea"
+    ],
+    [
+      "li",
+      "102985.png Speed Booster"
+    ],
+    [
+      "li",
+      "14616.png STR Biscuit Stick"
+    ],
+    [
+      "li",
+      "12269.png Tasty Pink Ration"
+    ],
+    [
+      "h4",
+      "Defensive"
+    ],
+    [
+      "li",
+      "12123.png Honey Pastry"
+    ],
+    [
+      "li",
+      "12273.png Military Ration C"
+    ],
+    [
+      "li",
+      "12832.png Mysterious Water"
+    ],
+    [
+      "li",
+      "12320.png Schwartzwald Pine Jubilee"
+    ],
+    [
+      "h3",
+      "Pets"
+    ],
+    [
+      "li",
+      "9091.png Choco Egg"
+    ],
+    [
+      "li",
+      "9183.png Fei-Chai Egg"
+    ],
+    [
+      "li",
+      "9087.png High Orc Egg"
+    ],
+    [
+      "li",
+      "9105.png Hodremlin Egg"
+    ],
+    [
+      "li",
+      "9052.png Incubus Egg"
+    ],
+    [
+      "li",
+      "9090.png Little Isis Egg"
+    ],
+    [
+      "li",
+      "9111.png Phreeoni Egg"
+    ],
+    [
+      "li",
+      "9055.png Succubus Egg‎"
+    ],
+    [
+      "li",
+      "9125.png Wandering Duck Doll Egg‎"
+    ],
+    [
+      "h2",
+      "External Links"
+    ],
+    [
+      "li",
+      "(V)adHatter's DD Crit GX Guide"
+    ],
+    [
+      "li",
+      "Giant Fluffy Cats GX Guide"
+    ],
+    [
+      "li",
+      "Setsuna's GX Crash Course Guide & Gameplay"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

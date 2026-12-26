@@ -1,0 +1,1377 @@
+{
+  "url": "https://irowiki.org/wiki/Refinement_System",
+  "revision": 87242,
+  "history": "https://irowiki.org/wiki/Refinement_System?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "Overview"
+    ],
+    [
+      "p",
+      "Equipment in Ragnarok Online can be 'upgraded' or 'refined' by upgrade NPCs in each major towns to make them more powerful. Upgrading of items should not be confused with Item Reform which is another way to strengthen equipment. All equipment has a maximum upgrade level of +20, starting from +0. +0 items do not have any prefixes, but once they are upgraded, the number of upgrade levels will be displayed on the equipment - e.g. +5 Stunner. Upgrades above +10 use a different system, and it is very unusual to see gear upgraded above +15."
+    ],
+    [
+      "p",
+      "Also, you can turn in Rough Oridecon and Rough Elunium to create single refined Oridecon and Elunium, which are needed for upgrading Lv. 3 / Lv. 4 weapons, items and armors, respectively. Additionally you can turn in three of either Oridecon or Elunium to make the respective Bradium or Carnium. The Kafra Shop offers the following cash shop variations of those ores:"
+    ],
+    [
+      "li",
+      "Enriched ores which increases the chance of successfully upgrading an item."
+    ],
+    [
+      "li",
+      "HD ores which have the same rate as normal ores, but protect an item from breaking (only degrade by 1 refine level instead) in case of upgrade failure."
+    ],
+    [
+      "h2",
+      "Upgrade NPC Locations"
+    ],
+    [
+      "li",
+      "Inside Prontera (prt_in 63/60) prt_in.png"
+    ],
+    [
+      "li",
+      "Inside Morroc (morocc_in 73/38) morocc_in.png"
+    ],
+    [
+      "li",
+      "Payon (payon 144/173) payon.png"
+    ],
+    [
+      "li",
+      "Inside Alberta (alberta_in 29/59) alberta_in.png"
+    ],
+    [
+      "li",
+      "Basement of Juno Armory (juno 119/137) juno.png"
+    ],
+    [
+      "li",
+      "2nd floor of Einbroch Blacksmith Guild (einbroch 255/108) einbroch.png"
+    ],
+    [
+      "li",
+      "Basement of Lighthalzen Weapon Shop (lighthalzen 194/35) lighthalzen.png"
+    ],
+    [
+      "li",
+      "Malangdo (malangdo 224/172) malangdo.png"
+    ],
+    [
+      "h2",
+      "Upgrade Requirements"
+    ],
+    [
+      "p",
+      "To upgrade equipment, make sure you have the following:"
+    ],
+    [
+      "li",
+      "Equipment"
+    ],
+    [
+      "li",
+      "Zeny"
+    ],
+    [
+      "li",
+      "Reagent (Ores)"
+    ],
+    [
+      "li",
+      "Blacksmith Blessing (optional, will preserve upgrade level in case of failure, usable from +7 up to +14)"
+    ],
+    [
+      "p",
+      "To start refining, drag the items to be refined from inventory to the square box in the middle. The required ore will appear in the blue hexagon at the top. Blacksmith Blessing (when applicable) will appear in the red hexagon next to the ores. Select the ore to be used by clicking on the appropriate hexagon. You will have the option to use Blacksmith Blessing starting at +7 up to +14. The center blue hexagon will display the ore selected. The red hexagon will display Blacksmith Blessing if you chose to use it for this refine. Please note success rate for the refine will appear at the top of the display while the Zeny cost will be shown next to the Zeny icon at the Refine button."
+    ],
+    [
+      "tr",
+      "Upgrade Level | Blacksmith Blessings Cost"
+    ],
+    [
+      "tr",
+      "Normal"
+    ],
+    [
+      "tr",
+      "+7 -> +8 | 1"
+    ],
+    [
+      "tr",
+      "+8 -> +9 | 2"
+    ],
+    [
+      "tr",
+      "+9 -> +10 | 4"
+    ],
+    [
+      "tr",
+      "+10 -> +11 | 7"
+    ],
+    [
+      "tr",
+      "+11 -> +12 | 11"
+    ],
+    [
+      "tr",
+      "+12 -> +13 | 16"
+    ],
+    [
+      "tr",
+      "+13 -> +14 | 22"
+    ],
+    [
+      "p",
+      "Not all item types can be upgraded. The following item types cannot be upgraded:"
+    ],
+    [
+      "li",
+      "Middle and Lower Headgears."
+    ],
+    [
+      "li",
+      "Accessories. No longer the case, some accessories are upgradable and gradable now."
+    ],
+    [
+      "li",
+      "Costumes."
+    ],
+    [
+      "li",
+      "Any items that are not equipment."
+    ],
+    [
+      "li",
+      "Any equipment that specifically says it cannot be upgraded."
+    ],
+    [
+      "h3",
+      "Reagents and Cost"
+    ],
+    [
+      "p",
+      "In order to upgrade, you need to provide a reagent in order to upgrade your equipment. Reagent required differs depending on weapon level of the equipment. As for armors, they all take same reagent regardless of type."
+    ],
+    [
+      "p",
+      "Money taken also differs depending on weapon level of the weapons."
+    ],
+    [
+      "p",
+      "Following list shows reagent + money required."
+    ],
+    [
+      "tr",
+      "Equipment | Reagent | Fee"
+    ],
+    [
+      "tr",
+      "Weapon Lv. 1 | 1010.png Phracon | 50z"
+    ],
+    [
+      "tr",
+      "Weapon Lv. 2 | 1011.png Emveretarcon | 200z"
+    ],
+    [
+      "tr",
+      "Weapon Lv. 3 | 984.png Oridecon | 5,000z"
+    ],
+    [
+      "tr",
+      "Weapon Lv. 4 | 984.png Oridecon | 20,000z"
+    ],
+    [
+      "tr",
+      "Weapon Lv. 5 | 1000332.png Etherdeocon | 50,000z"
+    ],
+    [
+      "tr",
+      "Armor Lv. 1 | 985.png Elunium | 2,000z"
+    ],
+    [
+      "tr",
+      "Armor Lv. 2 | 1000331.png Ethernium | 30,000z"
+    ],
+    [
+      "p",
+      "Notes:"
+    ],
+    [
+      "li",
+      "If the player is using Enriched Oridecon / Enriched Elunium / HD Oridecon / HD Elunium from the Kafra Shop, the fee is 0z."
+    ],
+    [
+      "h3",
+      "Refining Rough Oridecons and Eluniums"
+    ],
+    [
+      "p",
+      "When you collect 5 Rough Oridecons and Rough Eluniums, you can convert them into a single Oridecon or Elunium by talking to an NPC in the upgrade shop."
+    ],
+    [
+      "li",
+      "Note that you can make only one pure Oridecon or Elunium each time you talk to the NPC."
+    ],
+    [
+      "li",
+      "This service does not cost any Zeny."
+    ],
+    [
+      "li",
+      "Locas (izlude 155/132) izlude.png in Izlude will mass-convert rough ore into the pure ore."
+    ],
+    [
+      "h2",
+      "Effects Gained"
+    ],
+    [
+      "h3",
+      "Weapons"
+    ],
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "p",
+      "An upgraded weapon will get the following bonuses (for conciseness, only ATK is written, though MATK is upgraded too):"
+    ],
+    [
+      "li",
+      "Level 1 - Every +1 upgrade gives 2 ATK, 0~3 ATK for every Over Upgrade pass the +7 Safety Limit, 16 High Upgrade ATK from +15 to +16, and 1 ATK for every High Upgrade pass +16."
+    ],
+    [
+      "li",
+      "Level 2 - Every +1 upgrade gives 3 ATK, 0~5 ATK for every Over Upgrade pass the +6 Safety Limit, 32 High Upgrade ATK from +15 to +16, and 2 ATK for every High Upgrade pass +16."
+    ],
+    [
+      "li",
+      "Level 3 - Every +1 upgrade gives 5 ATK, 0~8 ATK for every Over Upgrade pass the +5 Safety Limit, 32 High Upgrade ATK from +15 to +16, and 2 ATK for every High Upgrade pass +16."
+    ],
+    [
+      "li",
+      "Level 4 - Every +1 upgrade gives 7 ATK, 0~14 ATK for every Over Upgrade pass the +4 Safety Limit, 48 High Upgrade ATK from +15 to +16, and 3 ATK for every High Upgrade pass +16."
+    ],
+    [
+      "li",
+      "A +20 Level 4 weapon has its ATK and MATK increased by 200~424."
+    ],
+    [
+      "li",
+      "Level 5 - Every +1 upgrade gives 8 ATK and 2 P.ATK/S.MATK and no Over Upgrade variance."
+    ],
+    [
+      "li",
+      "For Level 5 weapon, the Grade of the weapon will increase the ATK gained from refine level."
+    ],
+    [
+      "li",
+      "No Grade - 8 ATK"
+    ],
+    [
+      "li",
+      "Grade D - 8.8 ATK (10% increase)"
+    ],
+    [
+      "li",
+      "Grade C - 10.4 ATK (30% increase)"
+    ],
+    [
+      "li",
+      "Grade B - 12 ATK (50% increase)"
+    ],
+    [
+      "li",
+      "Grade A - 16 ATK (100% increase)"
+    ],
+    [
+      "p",
+      "/ Notes:"
+    ],
+    [
+      "li",
+      "The Over Upgrade bonus is random for every hit and gives a minimum of 0. This bonus is not shown on the Status Window or affected by the Maximum ATK from Critical Hit Damage and Maximize Power or the Maximum MATK from Recognized Spell."
+    ],
+    [
+      "li",
+      "All upgrade bonuses are cumulative so refining a Level 4 weapon from +15 to +16 increases ATK & MATK bonus from 105~259 to 160~328 (7 for the upgrade, 0~14 for the Over Upgrade and 48 for the High Upgrade)."
+    ],
+    [
+      "tr",
+      "Level 1 Weapons"
+    ],
+    [
+      "tr",
+      "Upgrade Lv. | ATK & MATK Bonuses"
+    ],
+    [
+      "tr",
+      "Base Bonus | Over Upgrade | High Upgrade | Overall Total"
+    ],
+    [
+      "tr",
+      "+1 | 2 | - | - | 2~2"
+    ],
+    [
+      "tr",
+      "+2 | 4 | - | - | 4~4"
+    ],
+    [
+      "tr",
+      "+3 | 6 | - | - | 6~6"
+    ],
+    [
+      "tr",
+      "+4 | 8 | - | - | 8~8"
+    ],
+    [
+      "tr",
+      "+5 | 10 | - | - | 10~10"
+    ],
+    [
+      "tr",
+      "+6 | 12 | - | - | 12~12"
+    ],
+    [
+      "tr",
+      "+7 | 14 | - | - | 14~14"
+    ],
+    [
+      "tr",
+      "+8 | 16 | 0~2 | - | 16~18"
+    ],
+    [
+      "tr",
+      "+9 | 18 | 0~4 | - | 18~22"
+    ],
+    [
+      "tr",
+      "+10 | 20 | 0~6 | - | 20~26"
+    ],
+    [
+      "tr",
+      "+11 | 22 | 0~8 | - | 22~30"
+    ],
+    [
+      "tr",
+      "+12 | 24 | 0~10 | - | 24~34"
+    ],
+    [
+      "tr",
+      "+13 | 26 | 0~12 | - | 26~38"
+    ],
+    [
+      "tr",
+      "+14 | 28 | 0~14 | - | 28~42"
+    ],
+    [
+      "tr",
+      "+15 | 30 | 0~16 | - | 30~46"
+    ],
+    [
+      "tr",
+      "+16 | 32 | 0~18 | 16 | 48~66"
+    ],
+    [
+      "tr",
+      "+17 | 34 | 0~20 | 17 | 51~71"
+    ],
+    [
+      "tr",
+      "+18 | 36 | 0~22 | 18 | 54~76"
+    ],
+    [
+      "tr",
+      "+19 | 38 | 0~24 | 19 | 57~81"
+    ],
+    [
+      "tr",
+      "+20 | 40 | 0~26 | 20 | 60~86"
+    ],
+    [
+      "tr",
+      "Level 2 Weapons"
+    ],
+    [
+      "tr",
+      "Upgrade Lv. | ATK & MATK Bonuses"
+    ],
+    [
+      "tr",
+      "Base Bonus | Over Upgrade | High Upgrade | Overall Total"
+    ],
+    [
+      "tr",
+      "+1 | 3 | - | - | 3~3"
+    ],
+    [
+      "tr",
+      "+2 | 6 | - | - | 6~6"
+    ],
+    [
+      "tr",
+      "+3 | 9 | - | - | 9~9"
+    ],
+    [
+      "tr",
+      "+4 | 12 | - | - | 12~12"
+    ],
+    [
+      "tr",
+      "+5 | 15 | - | - | 15~15"
+    ],
+    [
+      "tr",
+      "+6 | 18 | - | - | 18~18"
+    ],
+    [
+      "tr",
+      "+7 | 21 | 0~5 | - | 21~26"
+    ],
+    [
+      "tr",
+      "+8 | 24 | 0~10 | - | 24~34"
+    ],
+    [
+      "tr",
+      "+9 | 27 | 0~15 | - | 27~42"
+    ],
+    [
+      "tr",
+      "+10 | 30 | 0~20 | - | 30~50"
+    ],
+    [
+      "tr",
+      "+11 | 33 | 0~25 | - | 33~58"
+    ],
+    [
+      "tr",
+      "+12 | 36 | 0~30 | - | 36~66"
+    ],
+    [
+      "tr",
+      "+13 | 39 | 0~35 | - | 39~74"
+    ],
+    [
+      "tr",
+      "+14 | 42 | 0~40 | - | 42~82"
+    ],
+    [
+      "tr",
+      "+15 | 45 | 0~45 | - | 45~90"
+    ],
+    [
+      "tr",
+      "+16 | 48 | 0~50 | 32 | 80~130"
+    ],
+    [
+      "tr",
+      "+17 | 51 | 0~55 | 34 | 85~140"
+    ],
+    [
+      "tr",
+      "+18 | 54 | 0~60 | 36 | 90~150"
+    ],
+    [
+      "tr",
+      "+19 | 57 | 0~65 | 38 | 95~160"
+    ],
+    [
+      "tr",
+      "+20 | 60 | 0~70 | 40 | 100~170"
+    ],
+    [
+      "tr",
+      "Level 3 Weapons"
+    ],
+    [
+      "tr",
+      "Upgrade Lv. | ATK & MATK Bonuses"
+    ],
+    [
+      "tr",
+      "Base Bonus | Over Upgrade | High Upgrade | Overall Total"
+    ],
+    [
+      "tr",
+      "+1 | 5 | - | - | 5~5"
+    ],
+    [
+      "tr",
+      "+2 | 10 | - | - | 10~10"
+    ],
+    [
+      "tr",
+      "+3 | 15 | - | - | 15~15"
+    ],
+    [
+      "tr",
+      "+4 | 20 | - | - | 20~20"
+    ],
+    [
+      "tr",
+      "+5 | 25 | - | - | 25~25"
+    ],
+    [
+      "tr",
+      "+6 | 30 | 0~8 | - | 30~38"
+    ],
+    [
+      "tr",
+      "+7 | 35 | 0~16 | - | 35~51"
+    ],
+    [
+      "tr",
+      "+8 | 40 | 0~24 | - | 40~64"
+    ],
+    [
+      "tr",
+      "+9 | 45 | 0~32 | - | 45~77"
+    ],
+    [
+      "tr",
+      "+10 | 50 | 0~40 | - | 50~90"
+    ],
+    [
+      "tr",
+      "+11 | 55 | 0~48 | - | 55~103"
+    ],
+    [
+      "tr",
+      "+12 | 60 | 0~56 | - | 60~116"
+    ],
+    [
+      "tr",
+      "+13 | 65 | 0~64 | - | 65~129"
+    ],
+    [
+      "tr",
+      "+14 | 70 | 0~72 | - | 70~142"
+    ],
+    [
+      "tr",
+      "+15 | 75 | 0~80 | - | 75~155"
+    ],
+    [
+      "tr",
+      "+16 | 80 | 0~88 | 32 | 112~200"
+    ],
+    [
+      "tr",
+      "+17 | 85 | 0~96 | 34 | 119~215"
+    ],
+    [
+      "tr",
+      "+18 | 90 | 0~104 | 36 | 126~230"
+    ],
+    [
+      "tr",
+      "+19 | 95 | 0~112 | 38 | 133~245"
+    ],
+    [
+      "tr",
+      "+20 | 100 | 0~120 | 40 | 140~260"
+    ],
+    [
+      "tr",
+      "Level 4 Weapons"
+    ],
+    [
+      "tr",
+      "Upgrade Lv. | ATK & MATK Bonuses"
+    ],
+    [
+      "tr",
+      "Base Bonus | Over Upgrade | High Upgrade | Overall Total"
+    ],
+    [
+      "tr",
+      "+1 | 7 | - | - | 7~7"
+    ],
+    [
+      "tr",
+      "+2 | 14 | - | - | 14~14"
+    ],
+    [
+      "tr",
+      "+3 | 21 | - | - | 21~21"
+    ],
+    [
+      "tr",
+      "+4 | 28 | - | - | 28~28"
+    ],
+    [
+      "tr",
+      "+5 | 35 | 0~14 | - | 35~49"
+    ],
+    [
+      "tr",
+      "+6 | 42 | 0~28 | - | 42~70"
+    ],
+    [
+      "tr",
+      "+7 | 49 | 0~42 | - | 49~91"
+    ],
+    [
+      "tr",
+      "+8 | 56 | 0~56 | - | 56~112"
+    ],
+    [
+      "tr",
+      "+9 | 63 | 0~70 | - | 63~133"
+    ],
+    [
+      "tr",
+      "+10 | 70 | 0~84 | - | 70~154"
+    ],
+    [
+      "tr",
+      "+11 | 77 | 0~98 | - | 77~175"
+    ],
+    [
+      "tr",
+      "+12 | 84 | 0~112 | - | 84~196"
+    ],
+    [
+      "tr",
+      "+13 | 91 | 0~126 | - | 91~217"
+    ],
+    [
+      "tr",
+      "+14 | 98 | 0~140 | - | 98~238"
+    ],
+    [
+      "tr",
+      "+15 | 105 | 0~154 | - | 105~259"
+    ],
+    [
+      "tr",
+      "+16 | 112 | 0~168 | 48 | 160~328"
+    ],
+    [
+      "tr",
+      "+17 | 119 | 0~182 | 51 | 170~352"
+    ],
+    [
+      "tr",
+      "+18 | 126 | 0~196 | 54 | 180~376"
+    ],
+    [
+      "tr",
+      "+19 | 133 | 0~210 | 57 | 190~400"
+    ],
+    [
+      "tr",
+      "+20 | 140 | 0~224 | 60 | 200~424"
+    ],
+    [
+      "tr",
+      "Level 5 Weapons"
+    ],
+    [
+      "tr",
+      "Upgrade Lv. | ATK & MATK Bonuses"
+    ],
+    [
+      "tr",
+      "Base ATK/MATK | P.ATK/S.MATK"
+    ],
+    [
+      "tr",
+      "+1 | 8 | 2"
+    ],
+    [
+      "tr",
+      "+2 | 16 | 4"
+    ],
+    [
+      "tr",
+      "+3 | 24 | 6"
+    ],
+    [
+      "tr",
+      "+4 | 32 | 8"
+    ],
+    [
+      "tr",
+      "+5 | 40 | 10"
+    ],
+    [
+      "tr",
+      "+6 | 48 | 12"
+    ],
+    [
+      "tr",
+      "+7 | 56 | 14"
+    ],
+    [
+      "tr",
+      "+8 | 64 | 16"
+    ],
+    [
+      "tr",
+      "+9 | 72 | 18"
+    ],
+    [
+      "tr",
+      "+10 | 80 | 20"
+    ],
+    [
+      "tr",
+      "+11 | 88 | 22"
+    ],
+    [
+      "tr",
+      "+12 | 96 | 24"
+    ],
+    [
+      "tr",
+      "+13 | 104 | 26"
+    ],
+    [
+      "tr",
+      "+14 | 112 | 28"
+    ],
+    [
+      "tr",
+      "+15 | 120 | 30"
+    ],
+    [
+      "tr",
+      "+16 | 128 | 32"
+    ],
+    [
+      "tr",
+      "+17 | 136 | 34"
+    ],
+    [
+      "tr",
+      "+18 | 144 | 36"
+    ],
+    [
+      "tr",
+      "+19 | 152 | 38"
+    ],
+    [
+      "tr",
+      "+20 | 160 | 40"
+    ],
+    [
+      "h3",
+      "Armors"
+    ],
+    [
+      "p",
+      "For Lv. 1 Armor, every upgrade increases Hard DEF by Floor[( 3 + Curr_Upgrade ) ÷ 4]."
+    ],
+    [
+      "li",
+      "Every +1 upgrade at +1 ~ +4 increases Hard DEF by 1."
+    ],
+    [
+      "li",
+      "Every +1 upgrade at +5 ~ +8 increases Hard DEF by 2."
+    ],
+    [
+      "li",
+      "Every +1 upgrade at +9 ~ +12 increases Hard DEF by 3."
+    ],
+    [
+      "li",
+      "Every +1 upgrade at +13 ~ +16 increases Hard DEF by 4."
+    ],
+    [
+      "li",
+      "Every +1 upgrade at +17 ~ +20 increases Hard DEF by 5."
+    ],
+    [
+      "p",
+      "For Example: a +10 Round Buckler will have its Hard DEF raised from 90 to 108; [90 + (1 + 1 + 1 + 1) + (2 + 2 + 2 + 2) + (3 + 3) = 108]."
+    ],
+    [
+      "p",
+      "For Lv. 2 Armor, amount of Hard DEF gained is increased by 20%. Additionally, every upgrade grants 2 RES and MRES."
+    ],
+    [
+      "tr",
+      "Armors"
+    ],
+    [
+      "tr",
+      "Upgrade Lv. | Lv. 1 Armor | Lv. 2 Armor"
+    ],
+    [
+      "tr",
+      "DEF Bonus | DEF Bonus | RES/MRES Bonus"
+    ],
+    [
+      "tr",
+      "+1 | 1 | 1 | 2"
+    ],
+    [
+      "tr",
+      "+2 | 2 | 2 | 4"
+    ],
+    [
+      "tr",
+      "+3 | 3 | 4 | 6"
+    ],
+    [
+      "tr",
+      "+4 | 4 | 5 | 8"
+    ],
+    [
+      "tr",
+      "+5 | 6 | 7 | 10"
+    ],
+    [
+      "tr",
+      "+6 | 8 | 10 | 12"
+    ],
+    [
+      "tr",
+      "+7 | 10 | 12 | 14"
+    ],
+    [
+      "tr",
+      "+8 | 12 | 14 | 16"
+    ],
+    [
+      "tr",
+      "+9 | 15 | 18 | 18"
+    ],
+    [
+      "tr",
+      "+10 | 18 | 22 | 20"
+    ],
+    [
+      "tr",
+      "+11 | 21 | 25 | 22"
+    ],
+    [
+      "tr",
+      "+12 | 24 | 29 | 24"
+    ],
+    [
+      "tr",
+      "+13 | 28 | 34 | 26"
+    ],
+    [
+      "tr",
+      "+14 | 32 | 38 | 28"
+    ],
+    [
+      "tr",
+      "+15 | 36 | 43 | 30"
+    ],
+    [
+      "tr",
+      "+16 | 40 | 48 | 32"
+    ],
+    [
+      "tr",
+      "+17 | 45 | 54 | 34"
+    ],
+    [
+      "tr",
+      "+18 | 50 | 60 | 36"
+    ],
+    [
+      "tr",
+      "+19 | 55 | 66 | 38"
+    ],
+    [
+      "tr",
+      "+20 | 60 | 72 | 40"
+    ],
+    [
+      "p",
+      "Upgrades are useful, as for weapon upgrade, it increases damage the player can inflict. For armors, it reduces damage the player will take."
+    ],
+    [
+      "h2",
+      "Safety Level"
+    ],
+    [
+      "p",
+      "The Safety Level is the maximum level of refinement that can be given to equipment with guaranteed success (0% chance of failure). Anything past the safety level has chance to fail, and failure means your equipment will be permanently destroyed, including any cards and other enchantments it may have had. You won't be refunded Zeny and the ore used to upgrade if it fails. Give careful thought before deciding if you want to upgrade a piece of equipment beyond its safety level."
+    ],
+    [
+      "tr",
+      "Equipment | Safety Level"
+    ],
+    [
+      "tr",
+      "Weapon Lv. 1 | +7"
+    ],
+    [
+      "tr",
+      "Weapon Lv. 2 | +6"
+    ],
+    [
+      "tr",
+      "Weapon Lv. 3 | +5"
+    ],
+    [
+      "tr",
+      "Weapon Lv. 4 | +4"
+    ],
+    [
+      "tr",
+      "Armor Lv. 1"
+    ],
+    [
+      "tr",
+      "Shadow Gear"
+    ],
+    [
+      "tr",
+      "Weapon Lv. 5 | +3*"
+    ],
+    [
+      "tr",
+      "Armor Lv. 2"
+    ],
+    [
+      "pre",
+      "*Lv. 5 Weapon/Lv. 2 Armor will only be downgraded by 3 or 1 (depend on ores used) refine level when failing upgrades under +10. However, upgrading above +10 and failing will break the equipment."
+    ],
+    [
+      "h2",
+      "Break Protection"
+    ],
+    [
+      "p",
+      "The more you get beyond the safety level, the higher are the chances that your equipment gets permanently destroyed, along with its cards or other enchantments. However, Kafra shop items are available that allow you to upgrade items without risk of permanently losing the item."
+    ],
+    [
+      "h3",
+      "HD Oridecon & HD Elunium"
+    ],
+    [
+      "p",
+      "During an upgrade attempt using HD Oridecon or HD Elunium, upgrade failure will only degrade the item by 1 refine level instead of breaking."
+    ],
+    [
+      "h3",
+      "Blacksmith Blessing"
+    ],
+    [
+      "p",
+      "During an upgrade attempt using Blacksmith Blessing, upgrade failure will preserve upgrade level instead of breaking. Because it can be used with any ores, it is recommended to use with Enriched ores because of its higher success rate."
+    ],
+    [
+      "h3",
+      "Enriched Oridecon & Enriched Elunium + Enriched Refine Event"
+    ],
+    [
+      "p",
+      "Normally, Enriched ores have a chance of breaking the item. But during those events, in the case of upgrade failure the item will only degrade by 1 refine level instead of breaking."
+    ],
+    [
+      "h3",
+      "Refining Certificate"
+    ],
+    [
+      "p",
+      "With a refining certificate, the player can refine an item straight to the upgrade level written on the certificate. To use the certificate, talk to Refining Researcher (prontera 182/174) prontera.png in Prontera."
+    ],
+    [
+      "li",
+      "They can upgrade any Lv 1 armor or Lv 1-4 weapon up to +19 depending on the certificate."
+    ],
+    [
+      "li",
+      "Regardless of the current upgrade level, the item will be refined immediately to upgrade levels specified on the certificate."
+    ],
+    [
+      "li",
+      "Refining certificate have 100% success rate."
+    ],
+    [
+      "li",
+      "The player needs to equip the item which will be refined."
+    ],
+    [
+      "h2",
+      "Refines beyond +10"
+    ],
+    [
+      "p",
+      "As of the Renewal update, it is possible to refine an equipment beyond +10, as high as +20. To upgrade beyond +10, the player must start with an item at +10 or higher."
+    ],
+    [
+      "li",
+      "For Lv. 1 armor, the player must have 100,000z and 1 Carnium."
+    ],
+    [
+      "li",
+      "For Lv. 1-4 weapons, the player must have 100,000z and 1 Bradium."
+    ],
+    [
+      "p",
+      "In the event of a failed refine attempt, the item may break, but more frequently, will lose three refine levels. The success rates of refining above +10 are very, very low, on the order of 20% for Level 1, 2 and 3 weapons and 10% on Level 4 weapons and armors."
+    ],
+    [
+      "p",
+      "The Kafra Shop sells HD Carnium and HD Bradium, which can be used on any refine NPC. Failing will result in losing one refine level, instead of three levels or breaking."
+    ],
+    [
+      "p",
+      "These exchange can be done by talking to Dietrich (prt_in 63/69) prt_in.png and choosing Advanced refining ores."
+    ],
+    [
+      "tr",
+      "Item | Zeny Cost | Materials"
+    ],
+    [
+      "tr",
+      "6224.png Bradium | 50,000z | 984.png 3 Oridecon"
+    ],
+    [
+      "tr",
+      "6223.png Carnium | 50,000z | 985.png 3 Elunium"
+    ],
+    [
+      "tr",
+      "6223.png Carnium | 50,000z | 6090.png 1 Refined Bradium"
+    ],
+    [
+      "h2",
+      "Refine System for Level 5 Weapon and Level 2 Armor"
+    ],
+    [
+      "p",
+      "These exchange can be done by talking to Dietrich (prt_in 63/69) prt_in.png and choosing Ether refining ores. /"
+    ],
+    [
+      "li",
+      "Reminder: 6635.png Blacksmith Blessing can be used for downgrade and break protection for +7 and higher."
+    ],
+    [
+      "tr",
+      "Item | Usage | Refine Level | Failure | Materials"
+    ],
+    [
+      "tr",
+      "1000332.png Etherdeocon | Lv 5 Weapon | +0 -> +10 | Refine level reduced by 3 | 10,000z | 1000322.png 1 Ether Dust | 984.png 1 Oridecon"
+    ],
+    [
+      "tr",
+      "1000331.png Ethernium | Lv 2 Armor | +0 -> +10 | Refine level reduced by 3 | 10,000z | 1000322.png 1 Ether Dust | 985.png 1 Elunium"
+    ],
+    [
+      "tr",
+      "1000368.png Ether Bradium | Lv 5 Weapon | +10 -> +20 | Equipment Break | 50,000z | 1000322.png 3 Ether Dust | 6224.png 1 Bradium"
+    ],
+    [
+      "tr",
+      "1000370.png Ether Carnium | Lv 2 Armor | +10 -> +20 | Equipment Break | 50,000z | 1000322.png 3 Ether Dust | 6223.png 1 Carnium"
+    ],
+    [
+      "tr",
+      "1000334.png Enriched Etherdeocon | Lv 5 Weapon | +0 -> +10 | Refine level reduced by 1 | 20,000z | 1000322.png 2 Ether Dust | 6292.png 1 Enriched Oridecon"
+    ],
+    [
+      "tr",
+      "1000333.png Enriched Ethernium | Lv 2 Armor | +0 -> +10 | Refine level reduced by 1 | 20,000z | 1000322.png 2 Ether Dust | 6291.png 1 Enriched Elunium"
+    ],
+    [
+      "tr",
+      "1000336.png HD Etherdeocon | Lv 5 Weapon | +10 -> +15 | Equipment Break | 50,000z | 1000322.png 3 Ether Dust | 6240.png 1 HD Oridecon"
+    ],
+    [
+      "tr",
+      "1000335.png HD Ethernium | Lv 2 Armor | +10 -> +15 | Equipment Break | 50,000z | 1000322.png 3 Ether Dust | 6241.png 1 HD Elunium"
+    ],
+    [
+      "tr",
+      "1000369.png HD Ether Bradium | Lv 5 Weapon | +15 -> +20 | Equipment Break | 50,000z | 1000322.png 3 Ether Dust | 6226.png 1 HD Bradium"
+    ],
+    [
+      "tr",
+      "1000371.png HD Ether Carnium | Lv 2 Armor | +15 -> +20 | Equipment Break | 50,000z | 1000322.png 3 Ether Dust | 6225.png 1 HD Carnium"
+    ],
+    [
+      "h2",
+      "Success Chances"
+    ],
+    [
+      "h3",
+      "Success chance with normal metals"
+    ],
+    [
+      "p",
+      "Chances to successfully refine an item on any iRO server (regardless of subscription status) or any other server with safe levels (typically subscription servers) with normal metals are:"
+    ],
+    [
+      "tr",
+      "Upgrade | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 1 Armor | Lv. 5 Weapon/Lv. 2 Armor | Shadow"
+    ],
+    [
+      "tr",
+      "+3 -> +4 | 100% | 100% | 100% | 100% | 100% | 60%/ 80%* | 100%"
+    ],
+    [
+      "tr",
+      "+4 -> +5 | 100% | 100% | 100% | 60% | 60% | 60%/ 80%* | 60%"
+    ],
+    [
+      "tr",
+      "+5 -> +6 | 100% | 100% | 60% | 40% | 40% | 40%/ 60%* | 40%"
+    ],
+    [
+      "tr",
+      "+6 -> +7 | 100% | 60% | 50% | 40% | 40% | 40%/ 60%* | 40%"
+    ],
+    [
+      "tr",
+      "+7 -> +8 | 60% | 40% | 20% | 20% | 20% | 20%/ 40%* | 20%"
+    ],
+    [
+      "tr",
+      "+8 -> +9 | 40% | 20% | 20% | 20% | 20% | 20%/ 40%* | 20%"
+    ],
+    [
+      "tr",
+      "+9 -> +10 | 19% | 19% | 19% | 9% | 9% | 9%/ 18%* | 9%"
+    ],
+    [
+      "tr",
+      "+11 ~ +14 | 18% | 18% | 18% | 8% | 8% | 8%/ 16%*"
+    ],
+    [
+      "tr",
+      "+15 ~ +18 | 17% | 17% | 17% | 7% | 7% | 7%/ 14%*"
+    ],
+    [
+      "tr",
+      "+19 ~ +20 | 15% | 15% | 15% | 5% | 5% | 5%/ 10%*"
+    ],
+    [
+      "p",
+      "*When using Ethernium/Etherdeocon during Refine Event. /"
+    ],
+    [
+      "p",
+      "This chart explains the cumulative chance of upgrading."
+    ],
+    [
+      "tr",
+      "Upgrade | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 Weapon/Lv. 2 Armor | Lv. 1 Armor & Shadow"
+    ],
+    [
+      "tr",
+      "+0 -> +5 | 100% | 100% | 100% | 60% | 36% | 60%"
+    ],
+    [
+      "tr",
+      "+0 -> +6 | 100% | 100% | 60% | 24% | 14.4% | 24%"
+    ],
+    [
+      "tr",
+      "+0 -> +7 | 100% | 60% | 30% | 9.6% | 5.76% | 9.6%"
+    ],
+    [
+      "tr",
+      "+0 -> +8 | 60% | 24% | 6% | 1.92% | 0.1152% | 1.92%"
+    ],
+    [
+      "tr",
+      "+0 -> +9 | 24% | 4.8% | 1.2% | 0.384% | 0.02304% | 0.384%"
+    ],
+    [
+      "tr",
+      "+0 -> +10 | 4.56% | 0.912% | 0.228% | 0.03456% | 0.0020736% | 0.03456%"
+    ],
+    [
+      "h3",
+      "Success chance with Enriched/HD Ores"
+    ],
+    [
+      "p",
+      "Note that Shadow Equipment should be refined when there is break protection (during events) and only Enriched Ores can +4-7 shadows, HD ores can be used at +7 onwards. HD ores will not break the equipment."
+    ],
+    [
+      "p",
+      "Success chances using Enriched or HD Oridecon/Elunium and HD Etherdeocon/HD Ethernium are:"
+    ],
+    [
+      "tr",
+      "Upgrade | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 Weapon/Lv. 2 Armor | Armor / Shadow"
+    ],
+    [
+      "tr",
+      "+3 -> +4 | 100% | 100% | 100% | 100% | 90% | 100%"
+    ],
+    [
+      "tr",
+      "+4 -> +5 | 100% | 100% | 100% | 90% | 70% | 90%"
+    ],
+    [
+      "tr",
+      "+5 -> +6 | 100% | 100% | 90% | 70% | 60% | 70%"
+    ],
+    [
+      "tr",
+      "+6 -> +7 | 100% | 90% | 80% | 70% | 60% | 70%"
+    ],
+    [
+      "tr",
+      "+7 -> +8 | 90% | 70% | 40% | 40% | 40% | 40%"
+    ],
+    [
+      "tr",
+      "+8 -> +9 | 70% | 40% | 40% | 40% | 40% | 40%"
+    ],
+    [
+      "tr",
+      "+9 -> +10 | 30% | 30% | 30% | 20% | 20% | 20%"
+    ],
+    [
+      "tr",
+      "+10 -> +11 | 18% | 18% | 18% | 8% | 15% | "
+    ],
+    [
+      "tr",
+      "+11 -> +12 | 18% | 18% | 18% | 8% | 15% | "
+    ],
+    [
+      "tr",
+      "+12 -> +13 | 18% | 18% | 18% | 8% | 15% | "
+    ],
+    [
+      "tr",
+      "+13 -> +14 | 18% | 18% | 18% | 8% | 15% | "
+    ],
+    [
+      "tr",
+      "+14 -> +15 | 18% | 18% | 18% | 7% | 10% | "
+    ],
+    [
+      "tr",
+      "+15 -> +16 | 17% | 17% | 17% | 7% | 10% | "
+    ],
+    [
+      "tr",
+      "+16 -> +17 | 17% | 17% | 17% | 7% | 10% | "
+    ],
+    [
+      "tr",
+      "+17 -> +18 | 17% | 17% | 17% | 7% | 10% | "
+    ],
+    [
+      "tr",
+      "+18 -> +19 | 15% | 15% | 15% | 5% | 7% | "
+    ],
+    [
+      "tr",
+      "+19 -> +20 | 15% | 15% | 15% | 5% | 7% | "
+    ],
+    [
+      "li",
+      "Note that red colored numbers mean no improvement over normal Oridecon or Elunium."
+    ],
+    [
+      "li",
+      "Note its unknown when HD Oridecon/Elunium were patched to have same rates as Enriched ores."
+    ],
+    [
+      "p",
+      "This chart explains the cumulative chance of upgrading."
+    ],
+    [
+      "tr",
+      "Upgrade | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 Weapon/Lv. 2 Armor | Armor / Shadow"
+    ],
+    [
+      "tr",
+      "+0 -> +5 | 100% | 100% | 100% | 90% | 63% | 90%"
+    ],
+    [
+      "tr",
+      "+0 -> +6 | 100% | 100% | 90% | 63% | 37.8% | 63%"
+    ],
+    [
+      "tr",
+      "+0 -> +7 | 100% | 90% | 72% | 44.1% | 22.68% | 44.1%"
+    ],
+    [
+      "tr",
+      "+0 -> +8 | 90% | 63% | 28.8% | 17.64% | 9.072% | 17.64%"
+    ],
+    [
+      "tr",
+      "+0 -> +9 | 63% | 25.2% | 11.52% | 7.056% | 3.6288% | 7.056%"
+    ],
+    [
+      "tr",
+      "+0 -> +10 | 18.9% | 7.56% | 3.456% | 1.4112% | 0.653184% | 1.4112%"
+    ],
+    [
+      "p",
+      "Originally, the Blacksmith's skill Weaponry Research was believed to add 1% refining chance per skill level (up to 10% at skill level 10) to the Blacksmith. This has been proven to be false. However, the Mastersmith skill Upgrade Weapon will increase self-weapon refining chance by 0.5% per job level after job 50. At job 70 the smith has a +10% better chance to successfully refine a weapon than an upgrade NPC does."
+    ],
+    [
+      "h2",
+      "iRO Refine Events"
+    ],
+    [
+      "div",
+      "This quest/feature is only available or customized on iRO.Players on other servers should note that some of the following information may not be applicable to their server."
+    ],
+    [
+      "h3",
+      "Enriched Refine Event"
+    ],
+    [
+      "p",
+      "Normally, Enriched ores have a chance of breaking the item. But during those events, in the case of upgrade failure the item will only degrade by 1 refine level instead of breaking."
+    ],
+    [
+      "h3",
+      "Refine Rate Increase Event"
+    ],
+    [
+      "p",
+      "Refine Rate Increase Event (previously known as Mad Bunny Refine Event and Refine Event Rave) increases the refine success rate when using Enriched (and maybe HD) Oridecon/Elunium and HD Carnium/Bradium."
+    ],
+    [
+      "dd",
+      "Note:"
+    ],
+    [
+      "li",
+      "+1 ~ +10 success rate using normal Oridecon/Elunium are not affected by the Refine Rate Increase Event in Renewal servers."
+    ],
+    [
+      "li",
+      "This event only affects Enriched Oridecon/Elunium and HD Carnium/Bradium rate. However, on iRO this event maybe increases the rate for HD ores the same as Enriched."
+    ],
+    [
+      "h4",
+      "Refine Event Success Rates with Enriched (and HD*) Ores"
+    ],
+    [
+      "dd",
+      "* You may want to check if HD ores also have the same rate."
+    ],
+    [
+      "p",
+      "Chances to successfully refine using Enriched Oridecon/Elunium or Enriched Etherdeocon/Ethernium during Refine Rate Increase Event (previously known as Mad Bunny Refine Event and Refine Event Rave) are:"
+    ],
+    [
+      "li",
+      "Note that red colored numbers mean no improvement over normal ores."
+    ],
+    [
+      "tr",
+      "Upgrade Lv. 1 Lv. 2 Lv. 3 Lv. 4 Lv. 5 Weapon/Lv. 2 Armor Armor & Shadow +3 -> +4 100% 100% 100% 100% 95% 100% +4 -> +5 100% 100% 100% 95% 85% 95% +5 -> +6 100% 100% 95% 80% 70% 80% +6 -> +7 100% 95% 90% 80% 65% 80% +7 -> +8 95% 85% 70% 60% 55% 60% +8 -> +9 85% 60% 60% 50% 45% 50% +9 -> +10 55% 45% 45% 35% 25% 35% Refine Event Success Rates with HD Carnium and HD Bradium (HD Ethernium and HD Etherdeocon for Level 5 Weapon and Level 2 Armor) Chances to successfully refine using HD Carnium/Bradium during Refine Rate Increase Event (previously known as Mad Bunny Refine Event and Refine Event Rave) are: Upgrade Lv. 1 Lv. 2 Lv. 3 Lv. 4 Lv. 5 Weapon/Lv. 2 Armor Armor +10 ~ +11* 40% 40% 35% 20% 20% 20% +11 ~ +12 40% 40% 35% 20% 20% 20% +12 ~ +13 35% 35% 30% 16% 20% 16% +13 ~ +14 35% 35% 30% 16% 20% 16% +14 ~ +15 30% 30% 25% 15% 15% 15% +15 ~ +16 30% 30% 25% 15% 15% 15% +16 ~ +17 20% 20% 20% 14% 15% 14% +17 ~ +18 20% 20% 20% 14% 15% 14% +18 ~ +19 15% 15% 15% 10% 10% 10% +19 ~ +20 15% 15% 15% 10% 10% 10% *IRO exclusive feature prior to September 7, 2023 - all upgrades with any ore when at +10 have 100% Success. Refine Event Success Rates for Grading Chances to successfully Grade during Refine Rate Increase Event increase by 10% at each level: Grade Lv. 5 Weapon/Lv. 2 Armor Normal Event No Grade -> D 70% 80% D -> C 60% 70% C -> B 50% 60% B -> A 40% 50% Blacksmith Blessing Discount Event The cost of Blacksmith Blessing is reduced for certain refine levels during the event. Upgrade Level Blacksmith Blessings Cost Normal Event +7 -> +8 1 1 +8 -> +9 2 2 +9 -> +10 4 3 +10 -> +11 7 4 +11 -> +12 11 7 +12 -> +13 16 11 +13 -> +14 22 16 Blacksmith Blessing +15 Event The cost of Blacksmith Blessing is reduced for certain refine levels during the event. Upgrade Level Blacksmith Blessing Cost +14 -> +15 44 See Also Upgrade Weapon (Mastersmith Skill) Grade Enchantment Refinement and Cost calculator -- JuicyJuices ( talk ) 03:34, 16 February 2017 (UTC) References Refine Rates (Normal): https://forums.warpportal.com/index.php?/topic/201269-good-morning-9-12-2016/?p=2502065 https://probability.gnjoy.com/RO/SMELT/SMELT/0001"
+    ]
+  ]
+}

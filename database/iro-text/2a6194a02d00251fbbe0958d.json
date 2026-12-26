@@ -1,0 +1,669 @@
+{
+  "url": "https://irowiki.org/wiki/Rogue",
+  "revision": 84578,
+  "history": "https://irowiki.org/wiki/Rogue?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Rogue"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Thief"
+    ],
+    [
+      "tr",
+      "Job Type: | 2-2"
+    ],
+    [
+      "tr",
+      "Job Level: | 50"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Pharos, Beacon Island cmd_fild07.png"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 20"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 131"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 1"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +6 +7 +6 +4 +7 +0"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "Rogues are a versatile class, only really lacking in PvM skills but excelling in PvP and WoE. With their strip skills, Rogues can render most classes useless in a PvP environment. With Gank, a Rogue can obtain double the loot another class could gather in the same amount of time. Rogues can wield bows, daggers, or swords and can copy a variety of player skills to help them level, although a Rogue cannot use Intimidate to its full potential like its transcendent counterpart can. On a different note, Rogues can be excellent at soloing things in a PvM environment. Their high dodge, fast attacks, and stealthy nature make them a force to be reckoned with in a dungeon."
+    ],
+    [
+      "h2",
+      "Job Change Guide"
+    ],
+    [
+      "p",
+      "See Rogue Job Change Guide for detailed information."
+    ],
+    [
+      "p",
+      "Changing into a Rogue from a Thief requires the player to complete a number of tasks:"
+    ],
+    [
+      "li",
+      "A Written Test"
+    ],
+    [
+      "li",
+      "Item collection test"
+    ],
+    [
+      "li",
+      "Maze test"
+    ],
+    [
+      "p",
+      "After completing these tests, the player will be transformed into a Rogue. Most of this takes place inside the Rogue Guild at the Pharos Lighthouse (cmd_fild07)."
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "h3",
+      "Dagger Gank"
+    ],
+    [
+      "p",
+      "Stat Build:"
+    ],
+    [
+      "li",
+      "STR: 70-90"
+    ],
+    [
+      "li",
+      "AGI: 60-90"
+    ],
+    [
+      "li",
+      "VIT: 50-80"
+    ],
+    [
+      "li",
+      "INT: 1+"
+    ],
+    [
+      "li",
+      "DEX: 40-70"
+    ],
+    [
+      "li",
+      "LUK: 20-40"
+    ],
+    [
+      "p",
+      "/ Skill Build:"
+    ],
+    [
+      "li",
+      "Gank 10"
+    ],
+    [
+      "li",
+      "Mug 4"
+    ],
+    [
+      "li",
+      "Backstab 4"
+    ],
+    [
+      "li",
+      "Stalk 2"
+    ],
+    [
+      "li",
+      "Sightless Mind 5"
+    ],
+    [
+      "li",
+      "Snatch 5"
+    ],
+    [
+      "li",
+      "Intimidate 10"
+    ],
+    [
+      "li",
+      "Sword Mastery 9"
+    ],
+    [
+      "p",
+      "/ With max Intimidate, the dagger gank Rogue can level quickly with copied skills (Bowling Bash and Raging Trifecta Blow the most common). Sword Mastery boosts damage with both daggers and one-handed swords, and Gank doubles loot gain. Those wishing to make zeny can max Mug in exchange for levels in Sword Mastery or Intimidate."
+    ],
+    [
+      "p",
+      "Stats-wise, high STR and high AGI will guarantee swift and powerful attacks. AGI will provide enough FLEE to dodge most attacks against single monsters, but VIT is crucial when tanking multiple monsters due to the FLEE penalty. The dagger gank rogue excels in PvM and will level quickly to achieve Stalker, should PvP or WoE be the ultimate goal."
+    ],
+    [
+      "h3",
+      "Bow"
+    ],
+    [
+      "p",
+      "Stat Build:"
+    ],
+    [
+      "li",
+      "STR: 1-20"
+    ],
+    [
+      "li",
+      "AGI: 50-80"
+    ],
+    [
+      "li",
+      "VIT: 50-80"
+    ],
+    [
+      "li",
+      "INT: 1+"
+    ],
+    [
+      "li",
+      "DEX: 70-90"
+    ],
+    [
+      "li",
+      "LUK: 1"
+    ],
+    [
+      "p",
+      "/ Skill Build:"
+    ],
+    [
+      "li",
+      "Gank 4"
+    ],
+    [
+      "li",
+      "Mug 4"
+    ],
+    [
+      "li",
+      "Backstab 4"
+    ],
+    [
+      "li",
+      "Stalk 2"
+    ],
+    [
+      "li",
+      "Vulture's Eye 10"
+    ],
+    [
+      "li",
+      "Double Strafe 5"
+    ],
+    [
+      "li",
+      "Sightless Mind 5"
+    ],
+    [
+      "li",
+      "Snatch 5"
+    ],
+    [
+      "li",
+      "Intimidate 10"
+    ],
+    [
+      "p",
+      "/ Bow rogues can snipe enemies from afar with Vulture's Eye and Double Strafe, then deal extra damage with a copied skill via Intimidate. The bow rogue has high DEX and high AGI for quick and devastating damage via bows. Moderate INT ensures a steady SP supply for intimidated skill spamming."
+    ],
+    [
+      "p",
+      "While previously the Sidewinder Card was preferred for bows used by rogues (because it allows the full level 10 Double Attack to be used with bows), the Kafra Shop Chick Hat item which has the same effect, has largely made this obsolete."
+    ],
+    [
+      "h2",
+      "Equipment"
+    ],
+    [
+      "h3",
+      "Eden Group Equipments Quests"
+    ],
+    [
+      "dd",
+      "Main article: Eden Group Equipments Quests"
+    ],
+    [
+      "p",
+      "Eden Group Equipment is free and a great place to start for gear to use. The Dagger or Bow are good weapons and generally a good choice for a Rogue and their future classes'."
+    ],
+    [
+      "h3",
+      "General Equipment Recommendations"
+    ],
+    [
+      "dd",
+      "Main article: Equipment"
+    ],
+    [
+      "p",
+      "The Equipment article lists some general all purpose equipment that is useful through the PVM phase and also for endgame use as well."
+    ],
+    [
+      "h3",
+      "Third Class Compatible Equipment"
+    ],
+    [
+      "dd",
+      "Main article: Shadow Chaser Equipment"
+    ],
+    [
+      "p",
+      "It is recommended to look at the Equipment recommendations for the Third Class job to see what equipment to strive for, rather than to spend a lot of money on a piece of equipment that will not be used in the future as a third class. However, some equipment may have a high level requirement, or are transcendent only."
+    ],
+    [
+      "h3",
+      "Weapons"
+    ],
+    [
+      "p",
+      "After considering what requirement skills have (some skills can only be used with certain weapon types), the Weapon Search tool within the iRO Wiki DB site is very helpful. Generally, for physical classes (both melee and ranged), something with high ATK is best. For magic classes, something with high MATK is best."
+    ],
+    [
+      "p",
+      "Link to the iRO Wiki DB Weapon Search: http://db.irowiki.org/db/weapon-search/"
+    ],
+    [
+      "tr",
+      "Weapon | Description"
+    ],
+    [
+      "tr",
+      "1220.png Gladius [3] | (105 ATK ). The slots cards can be Race , Element or Size increase damage cards"
+    ],
+    [
+      "tr",
+      "1208.png Main Gauche [4] 1202.png Knife [4] | Good for status weapons"
+    ],
+    [
+      "tr",
+      "1230.png Ice Pick 13017.png Ice Pick [1] | Primary weapon for leveling on high DEF monsters"
+    ],
+    [
+      "tr",
+      "1226.png Damascus | Indestructible. Best dagger to be made elemental. (118 ATK )"
+    ],
+    [
+      "tr",
+      "1734.png Orc Archer Bow | One of the Best bow available when used in combination with Steel Arrow"
+    ],
+    [
+      "tr",
+      "1705.png Composite [4] | Cheap, useful for early levels as Thief and has good use as a status weapon"
+    ],
+    [
+      "h3",
+      "Headgear"
+    ],
+    [
+      "p",
+      "Top Headgears:"
+    ],
+    [
+      "tr",
+      "2285.png | Apple of Archer"
+    ],
+    [
+      "tr",
+      "5283.png | Chick Hat"
+    ],
+    [
+      "tr",
+      "5208.png | Rideword Hat [1]"
+    ],
+    [
+      "p",
+      "Middle Headgears:"
+    ],
+    [
+      "tr",
+      "5074.png | Angel Wing Ears"
+    ],
+    [
+      "tr",
+      "5068.png | Evil Wing Ears"
+    ],
+    [
+      "tr",
+      "5325.png | Robo Eye"
+    ],
+    [
+      "p",
+      "Lower Headgears:"
+    ],
+    [
+      "tr",
+      "5403.png | Fish In Mouth"
+    ],
+    [
+      "tr",
+      "5305.png | Pirate Dagger"
+    ],
+    [
+      "h3",
+      "Armor"
+    ],
+    [
+      "tr",
+      "Armor | Description"
+    ],
+    [
+      "tr",
+      "2353.png Odin's Blessing [1] | Can be used in combination of bonus set."
+    ],
+    [
+      "tr",
+      "2339.png Panties 2371.png Panties [1] | Cheap and can do a good combo with Undershirt ."
+    ],
+    [
+      "h3",
+      "Shield"
+    ],
+    [
+      "tr",
+      "2104.png | Buckler [1]"
+    ],
+    [
+      "tr",
+      "2102.png | Guard [1]"
+    ],
+    [
+      "tr",
+      "2146.png | Silver Guard [1]"
+    ],
+    [
+      "tr",
+      "2114.png | Stone Buckler [1]"
+    ],
+    [
+      "tr",
+      "2115.png | Valkyrja's Shield [1]"
+    ],
+    [
+      "p",
+      "You can use some damage reduction cards. Bow Rogues are limited when using shields because bows are two handed weapons. You cannot attack with a bow while having a shield is equipped."
+    ],
+    [
+      "h3",
+      "Garment"
+    ],
+    [
+      "tr",
+      "Garment | Description"
+    ],
+    [
+      "tr",
+      "2517.png Vali's Manteau | Although non-slotted, a decent substitute for Raydric Card. (+13 DEF -15% Damage from Neutral)"
+    ],
+    [
+      "tr",
+      "2522.png Undershirt 2523.png Undershirt [1] | Cheap and can do a good combo with Panties"
+    ],
+    [
+      "h3",
+      "Footgear"
+    ],
+    [
+      "tr",
+      "2418.png | Vidar's Boots"
+    ],
+    [
+      "tr",
+      "2408.png | Shackles"
+    ],
+    [
+      "p",
+      "Used in combination with Bloodied Shackle Ball. Gives +50ATK but at the cost of heavy weight."
+    ],
+    [
+      "h3",
+      "Accessories"
+    ],
+    [
+      "tr",
+      "2607.png | Clip [1]"
+    ],
+    [
+      "tr",
+      "2644.png | The Sign"
+    ],
+    [
+      "tr",
+      "2655.png | Bloodied Shackle Ball"
+    ],
+    [
+      "p",
+      "Used in combination with Shackles. Gives +50ATK but at the cost of heavy weight."
+    ],
+    [
+      "tr",
+      "2721.png | Medal of Honor Thief"
+    ],
+    [
+      "p",
+      "Obtained from Battlegrounds"
+    ],
+    [
+      "tr",
+      "2620.png | Rogue's Treasure"
+    ],
+    [
+      "p",
+      "Gives varies bonus if the user's STR and/or AGI is 90 or above."
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "p",
+      "See Thief Skills for first class skills."
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Back Stab | Attacks a target from behind, dealing up to 700% damage. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Divest Armor | Forcibly remove an opponent's armor by chance. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Divest Helm | Forcibly remove an opponent's upper headgear by chance. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Divest Shield | Forcibly remove an opponent's shield by chance. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Divest Weapon | Forcibly remove an opponent's Weapon by chance. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Double Strafe | Deal up to 380% damage to a single target. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Gank | Adds a chance of casting Steal automatically when attacking a monster. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Haggle | Buy items from NPC 's with an up to 25% discount. | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Intimidate | Increases attack speed and allows the player to use the most recent skill that has damaged them. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Mug | Attempts to steal Zeny from a monster. | 10 | Active"
+    ],
+    [
+      "tr",
+      "Remove Trap | Remove a Hunter 's trap from the ground. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Scribble | Writes text on the ground. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Sightless Mind | Damages all opponents in a 7x7 area around the caster, with a chance to Blind or Stun . | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Slyness | Prevents non-boss monsters from attacking any rogues sitting together. | 1 | Passive"
+    ],
+    [
+      "tr",
+      "Snatch | Forcibly teleports the player and a non-boss monster to another location on the map. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Stalk | Allows the player to move while in the Hiding state. | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Sword Mastery | Increases damage done with Daggers and One-Handed Swords. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Vulture's Eye | Increases range and HIT when using bows. | 10 | Passive"
+    ],
+    [
+      "h3",
+      "Quest Skills"
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type | Job Level / Requirement | Quest"
+    ],
+    [
+      "tr",
+      "Close Confine | Locks the caster and a target in place for up to 10 seconds. | 1 | Active | 35 | Close Confine Quest"
+    ],
+    [
+      "h3",
+      "Unimplemented Skills"
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Piece | Paints graffiti on a guild flag. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Remover | Removes graffiti from a guild flag. | 1 | Active"
+    ],
+    [
+      "h3",
+      "Soul Link"
+    ],
+    [
+      "p",
+      "See the Rogue Spirit page."
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "table",
+      "Job Bonus"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7"
+    ],
+    [
+      "tr",
+      "STR | 5 | 25 | 27 | 30 | 36 | 42 | "
+    ],
+    [
+      "tr",
+      "AGI | 1 | 7 | 16 | 23 | 27 | 39 | 45"
+    ],
+    [
+      "tr",
+      "VIT | 2 | 6 | 9 | 14 | 15 | 26 | "
+    ],
+    [
+      "tr",
+      "INT | 38 | 43 | 47 | 48 |  |  | "
+    ],
+    [
+      "tr",
+      "DEX | 3 | 11 | 18 | 20 | 33 | 34 | 50"
+    ],
+    [
+      "tr",
+      "LUK |  |  |  |  |  |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From Thief Bare Handed 156 0 Shield -5 +1 Dagger -5 +3 Sword (One Handed) -10 0 Axe (One Handed) -159 −139 Bow -10 +3 | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✔"
+    ],
+    [
+      "h2",
+      "See Also"
+    ],
+    [
+      "li",
+      "Thief"
+    ],
+    [
+      "h2",
+      "External Links"
+    ]
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "url": "https://irowiki.org/wiki/High_Speed_Cart_Ram",
+  "revision": 56465,
+  "history": "https://irowiki.org/wiki/High_Speed_Cart_Ram?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Information in this article has not been verified and may not be reliable. You can help iRO Wiki by editing it ."
+    ],
+    [
+      "tr",
+      "Reason: Bypass info, specifically Energy Coat."
+    ],
+    [
+      "tr",
+      "High Speed Cart Ram"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, fixed"
+    ],
+    [
+      "tr",
+      "SP Cost: | 15"
+    ],
+    [
+      "tr",
+      "Cast Delay | ASPD"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Status | Stun"
+    ],
+    [
+      "tr",
+      "Add-on: | Pushcart"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Merchant ) Mammonite Lv. 10, ( Blacksmith ) Hammer Fall Lv. 5, ( Mastersmith ) Cart Boost Lv. 1"
+    ],
+    [
+      "p",
+      "High Speed Cart Ram (Alt: Cart Termination) is a Transcendent 2nd class offensive skill available as Mastersmith."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Rams a single target with the equipped Pushcart, inflicting more physical damage as the Pushcart is heavier. It has a chance of leaving the target stunned. Requires the user to have Cart Boost active and each use consumes some Zeny."
+    ],
+    [
+      "tr",
+      "Level | Damage Mod | Chance of Stun | Zeny Cost"
+    ],
+    [
+      "tr",
+      "1 | 15 | 5% | 600"
+    ],
+    [
+      "tr",
+      "2 | 14 | 10% | 700"
+    ],
+    [
+      "tr",
+      "3 | 13 | 15% | 800"
+    ],
+    [
+      "tr",
+      "4 | 12 | 20% | 900"
+    ],
+    [
+      "tr",
+      "5 | 11 | 25% | 1,000"
+    ],
+    [
+      "tr",
+      "6 | 10 | 30% | 1,100"
+    ],
+    [
+      "tr",
+      "7 | 9 | 35% | 1,200"
+    ],
+    [
+      "tr",
+      "8 | 8 | 40% | 1,300"
+    ],
+    [
+      "tr",
+      "9 | 7 | 45% | 1,400"
+    ],
+    [
+      "tr",
+      "10 | 6 | 50% | 1,500"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = Floor[Cart_Weight ÷ Damage_Mod]"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill bypasses:"
+    ],
+    [
+      "li",
+      "Guard"
+    ],
+    [
+      "li",
+      "Cicada Skin Shed"
+    ],
+    [
+      "li",
+      "Parry"
+    ],
+    [
+      "li",
+      "The effects of Power-Thrust and Maximum Power-Thrust stack additively to the damage of this skill. Therefore with Level 10 High Speed Cart Ram combined with Level 5 Maximum Power-Thrust, the maximum damage will be 1,433% ([8,000 ÷ 6] + 100)."
+    ],
+    [
+      "li",
+      "Other skills, items and cards that bestow a chance of inflicting a status effect will not work with this skill, such as Shattering Strike and Sword & Mail breakers. However, it will work with items that pierce defense like Combat Knife."
+    ],
+    [
+      "li",
+      "The Chance of Stun bypasses Safety Wall."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Giant Axe - Increases damage by 15%."
+    ],
+    [
+      "li",
+      "Giant Axe & Giant's Protection Set - Increases damage by 5% if Giant Axe upgrade level is +7 or higher."
+    ],
+    [
+      "li",
+      "Increases damage by an additional 10% if Giant Axe upgrade level is +9 or higher."
+    ]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "revision": 64064,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "创建致命毒药",
+    "类型 : | 活动技能",
+    "级别 : | 1",
+    "SP 费用: | 50",
+    "铸造延迟 | 5 seconds",
+    "目标: | 自己",
+    "先决条件",
+    "( 进阶盗贼 ) Envenom Lv. 10, Detoxify Lv. 1, ( 十字刺客 ) Enchant Poison Lv. 5",
+    "Create Deadly Poison (Alt: Create Deadly Poison) is a transcendent 2nd class active skill available as 十字刺客.",
+    "效果",
+    "Attempts to brew a single 毒药瓶 #678. If this skill fails, the user will take damage equal to 20% of its Max HP.",
+    "公式",
+    "成功率(%) = 20+(DEX×0.4) +(LUK×0.2)",
+    "材料",
+    "空瓶 #713",
+    "菠色克药水 #657",
+    "卡勒波迪药水 #972",
+    "毒魔菇芽孢 #7033",
+    "蜂针 #939",
+    "仙人掌刺 #952",
+    "毒牙 #937",
+    "/"
+  ]
+}

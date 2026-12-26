@@ -1,0 +1,669 @@
+{
+  "url": "https://irowiki.org/wiki/Homunculus_System",
+  "revision": 87091,
+  "history": "https://irowiki.org/wiki/Homunculus_System?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "The Homunculus or Homunculi is a special pet which assist Alchemist classes in ways such as a support, an instant partymate, or a sacrifice for the player. Alchemist classes must go through the Bioethics Quest to unlock the appropriate skills required to create a Homunculus. After the quest, the passive skill Bioethics will be available to the player and the rest of the Homunculus skill branch will be available through the distribution of skill points."
+    ],
+    [
+      "h2",
+      "Types of Homunculus"
+    ],
+    [
+      "p",
+      "There are 4 types of Homunculi with various attributes unique to each."
+    ],
+    [
+      "tr",
+      "Name | Type | Food | Skills"
+    ],
+    [
+      "tr",
+      "/ Lif | Support Demi Human Neutral | 537.png Pet Food | Healing Hands Urgent Escape Brain Surgery Mental Charge"
+    ],
+    [
+      "tr",
+      "/ Amistr | Tank Brute * Neutral | 912.png Zargon | Castling Amistr Bulwark Adamantium Skin Blood Lust"
+    ],
+    [
+      "tr",
+      "/ Filir | Speedster Brute * Neutral | 910.png Garlet | Moonlight Flitting Accelerated Flight S.B.R.44"
+    ],
+    [
+      "tr",
+      "/ Vanilmirth | Magic User Formless * Neutral | 911.png Scell | Caprice Chaotic Blessings Instruction Change Self-Destruction"
+    ],
+    [
+      "h2",
+      "Choosing a Homunculus"
+    ],
+    [
+      "p",
+      "\"Which Homunculus should I pick?\" This is a common question amongst new Alchemists and future Geneticists."
+    ],
+    [
+      "p",
+      "Each Homunculus serves its own purpose that is custom tailored to the players' individual needs. Despite general opinion, players should choose based on their exact situation and not what others tell them to do. This is because every player has different leveling methods and amount of time to invest. After the EXP table change homunculus that rely on physical dmg will take too long to level and get enough HIT to be helpful in the grind to 99, Caprice can still work as it doesn't rely on HIT, but damage might not be that great depending on level, you basically have to leech them cause they wont be doing much for quite some time. That being said, homunculus might still be used as a sudo 'tank' of sorts if done properly but requires it being evolved cause evolving gives a lot of HP even at lower levels."
+    ],
+    [
+      "h3",
+      "Comparisons"
+    ],
+    [
+      "li",
+      "Lif - more of a novelty character. Its skills are fairly worthless and offer nothing to the player other than a walking speed boost that will be replaced anyways as a Geneticist with Cart Boost. Its attack is low, has no burst attacks, and its healing skill, Healing Hands, does not heal much and is generally not worth using. It is strongly advised NOT to use it as a base, as it generally has no practical use."
+    ],
+    [
+      "li",
+      "Amistr - generally the best base for a Homunculus S. Its Amistr Bulwark skill is very valuable for MVPing later on as it boosts VIT and even offer some defense that can be useful for PvP. Castling can be very useful to rapidly move around and escape dire situations. Its high base HP can help Homunculus S reach over 200 thousand HP due to scaling."
+    ],
+    [
+      "li",
+      "Filir - can get high flee which doesn't get reduced by mob amount. The big downside is the lack of VIT, which carries over to Homunculus S. Offensive skills are mostly useless cause not enough hit at the effective levels, Its loyal evolved skill, S.B.R.44, is usually skipped as it is not terribly useful (could be used by spending homunculus tablets, although not recommended)."
+    ],
+    [
+      "li",
+      "Vanilmirth - Best for brewing and possibly leveling before 3rd class. It offers the high VIT and Max HP, has a decent offensive skill. Its Caprice skill can be unreliable, as it picks a random property to use, but one of the only ways to hit higher level monsters. It is a solid choice though for all players to use as a base, and many players skip the loyal evolved skill, Self-Destruction, as it is not used very often. It is also desirable as a base for a Homunculus S, for players who plan on becoming pure brewers, because Instruction Change increases the brewing success rate."
+    ],
+    [
+      "h2",
+      "Obtaining a Homunculus"
+    ],
+    [
+      "dd",
+      "Main article: Potion Creation"
+    ],
+    [
+      "p",
+      "To obtain a Homunculus, an Embryo is required. These can be purchased from other Alchemists or can be self-made. In order to make an Embryo, an Alchemist must use the skill Prepare Potion with the following materials purchasable from the Al de Baran Material Seller, in the Alchemist Guild (alde_alche 35/179) alde_alche.png :"
+    ],
+    [
+      "li",
+      "7134.png Medicine Bowl"
+    ],
+    [
+      "li",
+      "7143.png Glass Tube"
+    ],
+    [
+      "li",
+      "7141.png Morning Dew of Yggdrasil"
+    ],
+    [
+      "li",
+      "7140.png Seed of Life"
+    ],
+    [
+      "li",
+      "7144.png Potion Creation Guide (not consumed)"
+    ],
+    [
+      "p",
+      "Success rates of creating embryos are affected mainly by the Alchemist's INT, DEX and LUK."
+    ],
+    [
+      "p",
+      "Once an Embryo is obtained, use the skill Call Homunculus to summon a new Homunculus. There is a chance to get 1 of the 4 base Homunculi and another chance to get 1 of the 2 sprites available to each type of Homunculus. Although not completely proven, there is a popular \"fact\" that the creator of the Embryo's stats play in a role in the probability of summoning each Homunculus."
+    ],
+    [
+      "li",
+      "If you have an existing Homunculus and want to create another Homunculus, you must delete your existing one first by summoning it and clicking on the del button in the Homunculus stats window, then use Call Homunculus with an Embryo and a Seed of Life in the inventory."
+    ],
+    [
+      "p",
+      "Once summoned a Homunculus has a duration of 1,800 seconds (30 minutes). After the duration ends it will unsummon itself. To resummon it, you need a Seed of Life in your inventory for every time you resummon."
+    ],
+    [
+      "li",
+      "If it happens to die before its summon duration expires, you can use Homunculus Resurrection to bring it back without needing a Seed of Life...."
+    ],
+    [
+      "h2",
+      "Homunculus Stats and Skill Points"
+    ],
+    [
+      "p",
+      "Homunculus have their own set of stats apart from their masters, these will have a set amount upon summoning and will vary as it levels up. With each level, a Homunculus will receive a certain amount points to each stat (STR, AGI, VIT, INT, DEX, LUK) depending on which type of Homunculus. These stats are invisible under the Homunculus Stat Window (Alt+R). The Homunculus's ATK, MATK, Hit Rate, Critical Hit Rate, DEF, MDEF, Flee Rate, and ASPD will be visible. The Homunculus also gains one skill point for every three levels. Unlike status points, one can apply these to whichever skill one would like."
+    ],
+    [
+      "p",
+      "To calculate the Homunculus' stats, use the following equations:"
+    ],
+    [
+      "pre",
+      "ATK = Floor((STR + DEX + LUK) ÷ 3) + Floor(Level ÷ 10) MATK = Level + INT + Floor((INT + DEX + LUK) ÷ 3) + Floor(Level ÷ 10) × 2 HIT = Level + DEX + 150 CRI = Floor(LUK ÷ 3) + 1 DEF = (VIT + Floor(Level ÷ 10)) × 2 + Floor((AGI + Floor(Level ÷ 10)) ÷ 2) + Floor(Level ÷ 2) MDEF = Unknown FLEE = Level + AGI + Floor(Level ÷ 10) ASPD = Unknown"
+    ],
+    [
+      "h2",
+      "Intimacy"
+    ],
+    [
+      "h3",
+      "Feeding and Intimacy"
+    ],
+    [
+      "p",
+      "Much like pets, Homunculus require feeding. Feed the Homunculus when its hunger is between 11~25 to get 1 full point of Intimacy. Feeding at the other times will give less than a full point and may even reduce the Intimacy. If one forgets to feed the Homunculus, its Intimacy will eventually decrease, and it will leave the master if it goes below zero Intimacy."
+    ],
+    [
+      "tr",
+      "Hunger | Intimacy"
+    ],
+    [
+      "tr",
+      "Starving at 1% ~ 10% | -1"
+    ],
+    [
+      "tr",
+      "1% ~ 10% | 0.5"
+    ],
+    [
+      "tr",
+      "11% ~ 25% | 1"
+    ],
+    [
+      "tr",
+      "26% ~ 75% | 0.75"
+    ],
+    [
+      "tr",
+      "76% ~ 90% | -0.05"
+    ],
+    [
+      "tr",
+      "91% ~ 100% | -0.5"
+    ],
+    [
+      "p",
+      "The homunculus also display emotes as a way of warning the player. The emotes used are:"
+    ],
+    [
+      "tr",
+      "Status | Emote"
+    ],
+    [
+      "tr",
+      "Hunger below 11% | *"
+    ],
+    [
+      "tr",
+      "Player feeds without proper item | "
+    ],
+    [
+      "tr",
+      "Player feeds at 1% ~ 75% | "
+    ],
+    [
+      "tr",
+      "Player feeds at 76% ~ 90% | "
+    ],
+    [
+      "tr",
+      "Player feeds at 91% ~ 100% | "
+    ],
+    [
+      "tr",
+      "Failed to use skill | "
+    ],
+    [
+      "tr",
+      "Failed to evolve | "
+    ],
+    [
+      "p",
+      "Intimacy is crucial for evolution, obtaining the final skill, and AFKing. Intimacy has not been proven to affect Homunculus' stat growth. This value is not shown in the Homunculus Stat Window. However, for each interval of Intimacy points the Homunculus has, the window will show:"
+    ],
+    [
+      "tr",
+      "Intimacy | Status"
+    ],
+    [
+      "tr",
+      "1 ~ 3 | Hate with Passion"
+    ],
+    [
+      "tr",
+      "4 ~ 10 | Hate"
+    ],
+    [
+      "tr",
+      "11 ~ 100 | Awkward"
+    ],
+    [
+      "tr",
+      "101 ~ 250 | Shy"
+    ],
+    [
+      "tr",
+      "251 ~ 750 | Neutral"
+    ],
+    [
+      "tr",
+      "751 ~ 910 | Cordial"
+    ],
+    [
+      "tr",
+      "911 ~ 1000 | Loyal"
+    ],
+    [
+      "h3",
+      "Manipulating Intimacy"
+    ],
+    [
+      "p",
+      "The player dying, the Homunculus dying, or the Homunculus vaporizing does not affect Intimacy. Stressing it (other than using their ultimate skills) is the only way that to lower its Intimacy. One can stress the Homunculus by not feeding it (Hunger < 11) or overfeeding it (Hunger > 75)."
+    ],
+    [
+      "p",
+      "Each hour of starving causes the Intimacy to decrease by 18 (3600 seconds per hour / 200 seconds per loss). If the player is away from the computer for a full 24 hours of starving, the Homunculus' Intimacy will decrease by 432. If the player can no longer use Call Homunculus or Homunculus Resurrection, then the Homunculus has left its master for good. However, the master is able to create a new Homunculus."
+    ],
+    [
+      "h3",
+      "Homunculus Tablets"
+    ],
+    [
+      "p",
+      "With Potion Creation, Alchemist can create Homunculus Tablet that will increases Homunculus intimacy by 50 when used. Requires:"
+    ],
+    [
+      "li",
+      "1 508.png Yellow Herb"
+    ],
+    [
+      "li",
+      "1 713.png Empty Bottle"
+    ],
+    [
+      "li",
+      "1 7140.png Seed of Life"
+    ],
+    [
+      "h2",
+      "Evolution"
+    ],
+    [
+      "p",
+      "When the Homunculus' Intimacy is Loyal, use a Stone of Sage (simply double click it) to evolve it. There is no level condition in order to evolve it. With evolution, the Homunculus will obtain a random bonus for each of its stats, increased Max HP and Max SP, a new form, and a fourth, new skill is unlocked."
+    ],
+    [
+      "p",
+      "After evolving, the Homunculus' Intimacy resets to 10 (Hate)."
+    ],
+    [
+      "h2",
+      "Controlling the Homunculus"
+    ],
+    [
+      "h3",
+      "Manual Functions"
+    ],
+    [
+      "p",
+      "Here is a listing of all manual functions with the Default AI. In general, there will be no need for any other manual functions in most Custom AIs."
+    ],
+    [
+      "dd",
+      "Alt + Single Right Click: Target monster"
+    ],
+    [
+      "dd",
+      "Alt + Double Right Click: Attack monster"
+    ],
+    [
+      "dd",
+      "Alt + T: Standby, Idle/Passive mode, cancels all commands and returns to master"
+    ],
+    [
+      "dd",
+      "Alt + Right Click Ground: Move to location (15 tile range)"
+    ],
+    [
+      "dd",
+      "Alt + R: Information window"
+    ],
+    [
+      "p",
+      "If the player is dead, manual commands can't be issued. However, the AI will continue to function as normal."
+    ],
+    [
+      "h3",
+      "AI"
+    ],
+    [
+      "p",
+      "The AI is the \"brain\" of the Homunculus. All Homunculus behavior is controlled by an AI script. There is a choice between the use of the default script or a custom script. The default script is both poorly made and simple; the primary problems with the default script are that the Homunculus will either kill steal everything (default AI'ed Vanilmirth and Filir) or will not attack anything at all (default AI'ed Amistr and Lif). Hence it is recommended to write a custom script or use a premade one made by users. To switch between the Default AI and the customized User AI, use the /hoai command. It can also be switched in the Ragnarok Setup program by checking/unchecking the hoai checkbox in the Option tab."
+    ],
+    [
+      "h4",
+      "Installing AI"
+    ],
+    [
+      "p",
+      "The majority of homunculus users at iRO use the Azzy AI script. Once an AI script is downloaded, go to the default RO directory. This is generally located at C:\\Program Files\\Gravity\\Ragnarok Online\\AI. Insert the downloaded AI script into the USER_AI folder and relog or resummon the Homunculus. This should be done every time there is a change in script. While there are infinite possibilities with AI scripts, it is necessary to understand that there are things it can and cannot do. These limitations are what separates it from bots."
+    ],
+    [
+      "h4",
+      "Possibilities"
+    ],
+    [
+      "li",
+      "Autocasting Homunculus buff skills."
+    ],
+    [
+      "li",
+      "Auto Feeding."
+    ],
+    [
+      "li",
+      "Different tactics for individual monsters (ex: what priority to attack, using a skill on that monster, etc)."
+    ],
+    [
+      "li",
+      "Reading the HP, SP, MAXHP and MAXSP values of the Homunculus or its owner."
+    ],
+    [
+      "li",
+      "Reading the target of a attacking monster (to avoid kill stealing)."
+    ],
+    [
+      "li",
+      "Reading the current animation or \"motion\" other actors are doing (this is buggy when used on the Homunculus itself)."
+    ],
+    [
+      "li",
+      "Automatically shut down the Ragnarok Online client using os.exit()."
+    ],
+    [
+      "li",
+      "If the owner is being attacked, it logs out after 5 seconds after calling os.exit(). Otherwise it will log out immediately after os.exit() is called."
+    ],
+    [
+      "li",
+      "This may not work on Windows 7 and later, instead producing an error message and hanging the client, but not logging the user out until they click through the error or the server times out the connection."
+    ],
+    [
+      "h4",
+      "Impossibilities"
+    ],
+    [
+      "li",
+      "Automatically attacking monsters within player's sight range."
+    ],
+    [
+      "li",
+      "Autocasting Homunculus offensive skills."
+    ],
+    [
+      "li",
+      "Detecting whether other players are in a party with the owner."
+    ],
+    [
+      "li",
+      "Detecting who the owner of another Homunculus is (GetV(V_OWNER, id) returns the owner's ID, regardless of what the second argument is)."
+    ],
+    [
+      "li",
+      "Detecting status effects or ground effects."
+    ],
+    [
+      "li",
+      "Identifying skills used, or gathering any other information not listed above."
+    ],
+    [
+      "li",
+      "Locating hidden players."
+    ],
+    [
+      "li",
+      "Auto Looting."
+    ],
+    [
+      "li",
+      "Using skills while their owner is vending."
+    ],
+    [
+      "li",
+      "Maintain its AI when the Homunculus is out of range of their owner."
+    ],
+    [
+      "li",
+      "Having the owner move around (except when autocasting the Castling Skill)."
+    ],
+    [
+      "li",
+      "Reading the HP, SP, MAXHP and MAXSP values of someone other than the Homunculus or its owner."
+    ],
+    [
+      "li",
+      "Autocasting any player skills (Disabled after 5-Feb-2008)."
+    ],
+    [
+      "h4",
+      "Not Allowed"
+    ],
+    [
+      "li",
+      "Using a 3rd party program."
+    ],
+    [
+      "li",
+      "Reading in real time the output of the Homunculus TraceAI function, so that one gains a read out on what is around the player (including things that the game client won't show). According to a GM post on the iRO Forums:"
+    ],
+    [
+      "dd",
+      "\"Doing this when monster leveling would not be such a big deal but in PVP/WoE purposes it is a very unfair/unintended thing. Users violating that rule will be suspended.\""
+    ],
+    [
+      "li",
+      "Feeding the Homunculus or moving the owner around using a 3rd party program."
+    ],
+    [
+      "li",
+      "Players are responsible for the actions of their Homunculi. For example, if the Homunculus kill steals people, then the player is held accountable and may be punished accordingly."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Experience and Leveling"
+    ],
+    [
+      "h3",
+      "General Information"
+    ],
+    [
+      "p",
+      "The level limit for a Homunculus owned by an Alchemist or Biochemist is 99. Once its master is promoted to Geneticist, the level limit is increased to 175. However, allowing a Homunculus to level higher than 99 is not recommended, as it will gain less HP/SP and stats compared to a Homunculus S, so it is advised to keep the Homunculus Vaporized until after completing the Homunculus S quest."
+    ],
+    [
+      "p",
+      "If a player kills a monster with a Homunculus summoned, the player gets 90% of Base and Job Experience from the monster, while the Homunculus get 10% of Base and Job Experience from the monster."
+    ],
+    [
+      "p",
+      "Whenever the player dies and the Homunculus' HP is above 80%, it will automatically be Vaporized. Otherwise it will not vaporize and is able to continue to fight, and the player continues to receive Experience from Homunculus, but manual commands cannot be issued."
+    ],
+    [
+      "h3",
+      "Experience Chart"
+    ],
+    [
+      "li",
+      "EXP table for Non-iRO and pre-Homunculus Update iRO please check Previous Homunculus EXP Table"
+    ],
+    [
+      "tr",
+      "Level 1 ~ 25 Level Total EXP To Next Level Rise 1 0 50 - 2 50 110 120.00% 3 160 180 63.64% 4 340 260 44.44% 5 600 350 34.62% 6 950 630 80.00% 7 1,580 950 50.79% 8 2,530 1,310 37.89% 9 3,840 1,710 30.53% 10 5,550 2,150 25.73% 11 7,700 3,180 47.91% 12 10,880 4,300 35.22% 13 15,180 5,510 28.14% 14 20,690 6,810 23.59% 15 27,500 8,200 20.41% 16 35,700 10,800 31.71% 17 46,500 13,560 25.56% 18 60,060 16,480 21.53% 19 76,540 19,560 18.69% 20 96,100 22,800 16.56% 21 118,900 28,090 23.20% 22 146,990 33,630 19.72% 23 180,620 39,420 17.22% 24 220,040 45,460 15.32% 25 265,500 51,750 13.84% | Level 26 ~ 50 Level Total EXP To Next Level Rise 26 317,250 61,150 18.16% 27 378,400 70,910 15.96% 28 449,310 81,030 14.27% 29 530,340 91,510 12.93% 30 621,850 102,350 11.85% 31 724,200 117,580 14.88% 32 841,780 133,300 13.37% 33 975,080 149,510 12.16% 34 1,124,590 166,210 11.17% 35 1,290,800 183,400 10.34% 36 1,474,200 206,480 12.58% 37 1,680,680 230,200 11.49% 38 1,910,880 254,560 10.58% 39 2,165,440 279,560 9.82% 40 2,445,000 305,200 9.17% 41 2,750,200 338,450 10.89% 42 3,088,650 372,510 10.06% 43 3,461,160 407,380 9.36% 44 3,868,540 443,060 8.76% 45 4,311,600 479,550 8.24% 46 4,791,150 525,590 9.60% 47 5,316,740 572,630 8.95% 48 5,889,370 620,670 8.39% 49 6,510,040 669,710 7.90% 50 7,179,750 719,750 7.47% | Level 51 ~ 75 Level Total EXP To Next Level Rise 51 7,899,500 781,500 8.58% 52 8,681,000 844,460 8.06% 53 9,525,460 908,630 7.60% 54 10,434,090 974,010 7.20% 55 11,408,100 1,040,600 6.84% 56 12,448,700 1,121,280 7.75% 57 13,569,980 1,203,400 7.32% 58 14,773,380 1,286,960 6.94% 59 16,060,340 1,371,960 6.60% 60 17,432,300 1,458,400 6.30% 61 18,890,700 1,561,530 7.07% 62 20,452,230 1,666,350 6.71% 63 22,118,580 1,772,860 6.39% 64 23,891,440 1,881,060 6.10% 65 25,772,500 1,990,950 5.84% 66 27,763,450 2,120,350 6.50% 67 29,883,800 2,251,710 6.20% 68 32,135,510 2,385,030 5.92% 69 34,520,540 2,520,310 5.67% 70 37,040,850 2,657,550 5.45% 71 39,698,400 2,817,340 6.01% 72 42,515,740 2,979,380 5.75% 73 45,495,120 3,143,670 5.51% 74 48,638,790 3,310,210 5.30% 75 51,949,000 3,479,000 5.10% | Level 76 ~ 99 Level Total EXP To Next Level Rise 76 55,428,000 3,673,600 5.59% 77 59,101,600 3,870,760 5.37% 78 62,972,360 4,070,480 5.16% 79 67,042,840 4,272,760 4.97% 80 71,315,600 4,477,600 4.79% 81 75,793,200 4,711,730 5.23% 82 80,504,930 4,948,750 5.03% 83 85,453,680 5,188,660 4.85% 84 90,642,340 5,431,460 4.68% 85 96,073,800 5,677,150 4.52% 86 101,750,950 5,955,830 4.91% 87 107,706,780 6,237,750 4.73% 88 113,944,530 6,522,910 4.57% 89 120,467,440 6,811,310 4.42% 90 127,278,750 7,102,950 4.28% 91 134,381,700 7,431,500 4.63% 92 141,813,200 7,763,660 4.47% 93 149,576,860 8,099,430 4.32% 94 157,676,290 8,438,810 4.19% 95 166,115,100 8,781,800 4.06% 96 174,896,900 9,165,840 4.37% 97 184,062,740 9,553,880 4.23% 98 193,616,620 9,945,920 4.10% 99 203,562,540 10,350,000 4.06%"
+    ],
+    [
+      "h3",
+      "Miscellanea"
+    ],
+    [
+      "li",
+      "They gain a skill point for every three levels. There is no Job Level equivalent."
+    ],
+    [
+      "li",
+      "They obtain additional EXP from Spotlight, increased server rates, Battle Manuals, or EXP increasing gear and cards."
+    ],
+    [
+      "li",
+      "Their Flee rate and Defense is not reduced by the number of monsters."
+    ],
+    [
+      "li",
+      "Their Hit Rate is capped at 95%. Even if it has way more hit than required for a monster, it will always miss at a 5% chance."
+    ],
+    [
+      "li",
+      "All Homunculi have a base Attack Speed of 1.4 seconds per attack (ASPD 130). Different stat growths lead to different attack speeds of each Homunculus."
+    ],
+    [
+      "li",
+      "Homunculus' stat growth is random, nothing will affect which stats will grow and which stats will not."
+    ],
+    [
+      "li",
+      "Homunculus can hit Ghost property monsters."
+    ],
+    [
+      "li",
+      "Other players can't Heal homunculus, but Sanctuary heals them"
+    ],
+    [
+      "li",
+      "Homunculus movement speed follows the owner's condition when he/she summons it, revive it, or moving map zones. If A Geneticist is under Cart boost the homunculus will also move fast, same when the player get Decrease Agility."
+    ],
+    [
+      "p",
+      "Need confirmations from other players about buff. Some buffs can be casted on homunculus but it's not clear they're affected or not or have similar restriction like Mercenaries"
+    ],
+    [
+      "h3",
+      "Known Bugs"
+    ],
+    [
+      "li",
+      "The Homunculus stat window is now bugged, many of the stats do not represent real values. For instance, ATK is much lower than its actual value."
+    ],
+    [
+      "li",
+      "The Vanilmirth's Instruction Change skill is bugged and only adds the STR and INT when it levels up. If the player leaves the map, Vaporize, Summon, or resurrect the Homunculus, the bonus will be lost. Teleporting does not cause the bonuses to be lost."
+    ],
+    [
+      "li",
+      "After Amistr's Castling skill, monsters do not always change target."
+    ],
+    [
+      "li",
+      "If the Homunculus was vaporized or killed with a status effect, it will bug up. (It will get immobilized, vanish and it will get the grim reaper, like the one while affected by Curse. Use Vaporize and Call Homunculus to fix this bug)."
+    ],
+    [
+      "li",
+      "Homunculus can have permanent Movement Speed increase until one relogs, changes map, teleports, or Vaporizes. It is possible while using Call Homunculus and an item, skill or gear that increases Movement Speed, such as Speed Potion, Increase AGI, Cart Boost or Bloody Axe at the same time."
+    ],
+    [
+      "li",
+      "Both the Homunculus Hunger countdown clock (1 minute timer) and the starvation clock (20 seconds timer) will reset if one relogs, changes map, teleports, or uses Vaporize and Call Homunculus together."
+    ],
+    [
+      "li",
+      "On iRO, all Homunculus races have been changed to Demi Human for balancing reasons. However, the alternate form of the Vanilmirth is still considered Formless and not Demi Human. Therefore, all Demi Human reductions do not apply versus alternate Vanilmirths. In addition, the Battlegrounds equipment set penalties (damage received is tripled versus non Demi Human monsters) apply for the alternate Vanilmirth because it is not considered Demi Human. This does not apply to Homunculus S, which have the same races that they do on other RO's, because this balancing was seen as unnecessary, now that people do not use Battlegrounds sets."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "February 3rd, 2020"
+    ],
+    [
+      "li",
+      "Maximum levels increased from 150 to 175."
+    ],
+    [
+      "li",
+      "Experience table changed."
+    ],
+    [
+      "li",
+      "Homunculus will now always gain 10% of the final experience gained by the owner, irrespective of how much damage the homunculus dealt to the enemy."
+    ],
+    [
+      "li",
+      "Auto-feeding system implemented."
+    ],
+    [
+      "li",
+      "Homunculus can no longer attack monster automatically. To attack a monster, the owner must order it manually by Alt + Right Click."
+    ],
+    [
+      "li",
+      "December 17th, 2021"
+    ],
+    [
+      "li",
+      "Maximum levels increased from 175 to 185."
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Homunculus duration reduced from permanent to 1,800 seconds."
+    ],
+    [
+      "li",
+      "April 28th, 2023"
+    ],
+    [
+      "li",
+      "Maximum levels increased from 185 to 200."
+    ],
+    [
+      "h2",
+      "See Also"
+    ],
+    [
+      "li",
+      "AI"
+    ],
+    [
+      "li",
+      "Homunculus S"
+    ],
+    [
+      "li",
+      "Mercenary System"
+    ],
+    [
+      "h3",
+      "External Links"
+    ],
+    [
+      "li",
+      "AzzyAI"
+    ],
+    [
+      "li",
+      "Homunculus Stat Calculator (Renewal)"
+    ],
+    [
+      "li",
+      "Detailed Stat Growth Chart"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

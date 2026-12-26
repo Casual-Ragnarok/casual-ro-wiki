@@ -4,6 +4,7 @@ class El{
 }
 const dom={},document={getElementById:id=>dom[id]??=new El(),createElement:()=>new El()}
 vm.runInNewContext(fs.readFileSync(__dirname+'/../../guides.html','utf8').split('<script>')[1].split('</script>')[0],{locale:{en:false,t:x=>x},document,URLSearchParams,location:{search:''}})
+assert.equal(dom.results.children[0].children[1].textContent,'剑士转职')
 for(const [q,t] of [['强酸瓶','盐酸瓶'],['prt_cas 181 10','帝国圣卫军转职'],['十字军','十字军转职'],['Holy Water','圣水']]){
 dom.q.value=q;dom.q.oninput();assert.equal(dom.results.children[0].children[1].textContent,t)}
 dom.q.value='吟游诗人转职';dom.mode.value='离线流程';dom.q.oninput()

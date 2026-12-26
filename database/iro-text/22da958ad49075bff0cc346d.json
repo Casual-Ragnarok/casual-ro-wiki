@@ -1,0 +1,945 @@
+{
+  "url": "https://irowiki.org/wiki/EXP",
+  "revision": 81182,
+  "history": "https://irowiki.org/wiki/EXP?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "Experience (abbreviated EXP) is the value that determines how much a character has battled. It is quantified as Base Experience Points for overall character growth and Job Experience Points for Job Class growth. Experience can be gained by killing monsters, completing quests, or through exchanging Prize Medals earned in Minigames. After a certain amount of either Base Experience or Job Experience Points, the character or its Job Class will grow one level, with each subsequent level requiring even more experience to gain."
+    ],
+    [
+      "h2",
+      "Mechanics"
+    ],
+    [
+      "p",
+      "Experience earned from monsters is dependent on several factors: the level difference between the monster and the player, modifiers, and whether or not the player is in a party set on Even Share. Base Experience in actual numbers can be viewed on the Character Selection screen."
+    ],
+    [
+      "h3",
+      "Level Differences"
+    ],
+    [
+      "figcaption",
+      "EXP adjustment on Level difference between monster and player"
+    ],
+    [
+      "tr",
+      "Level Difference | EXP Yield"
+    ],
+    [
+      "tr",
+      "Monster level above player"
+    ],
+    [
+      "tr",
+      "+16> | 40%"
+    ],
+    [
+      "tr",
+      "+15 | 115%"
+    ],
+    [
+      "tr",
+      "+14 | 120%"
+    ],
+    [
+      "tr",
+      "+13 | 125%"
+    ],
+    [
+      "tr",
+      "+12 | 130%"
+    ],
+    [
+      "tr",
+      "+11 | 135%"
+    ],
+    [
+      "tr",
+      "+10 | 140%"
+    ],
+    [
+      "tr",
+      "+9 | 135%"
+    ],
+    [
+      "tr",
+      "+8 | 130%"
+    ],
+    [
+      "tr",
+      "+7 | 125%"
+    ],
+    [
+      "tr",
+      "+6 | 120%"
+    ],
+    [
+      "tr",
+      "+5 | 115%"
+    ],
+    [
+      "tr",
+      "+4 | 110%"
+    ],
+    [
+      "tr",
+      "+3 | 105%"
+    ],
+    [
+      "tr",
+      "+2 | 100%"
+    ],
+    [
+      "tr",
+      "+1 | 100%"
+    ],
+    [
+      "tr",
+      "Equal | 100%"
+    ],
+    [
+      "tr",
+      "-1 | 100%"
+    ],
+    [
+      "tr",
+      "-2 | 100%"
+    ],
+    [
+      "tr",
+      "-3 | 100%"
+    ],
+    [
+      "tr",
+      "-4 | 100%"
+    ],
+    [
+      "tr",
+      "-5 | 100%"
+    ],
+    [
+      "tr",
+      "-6 | 95%"
+    ],
+    [
+      "tr",
+      "-7 | 95%"
+    ],
+    [
+      "tr",
+      "-8 | 95%"
+    ],
+    [
+      "tr",
+      "-9 | 95%"
+    ],
+    [
+      "tr",
+      "-10 | 95%"
+    ],
+    [
+      "tr",
+      "-11 | 90%"
+    ],
+    [
+      "tr",
+      "-12 | 90%"
+    ],
+    [
+      "tr",
+      "-13 | 90%"
+    ],
+    [
+      "tr",
+      "-14 | 90%"
+    ],
+    [
+      "tr",
+      "-15 | 90%"
+    ],
+    [
+      "tr",
+      "-16 | 85%"
+    ],
+    [
+      "tr",
+      "-17 | 85%"
+    ],
+    [
+      "tr",
+      "-18 | 85%"
+    ],
+    [
+      "tr",
+      "-19 | 85%"
+    ],
+    [
+      "tr",
+      "-20 | 85%"
+    ],
+    [
+      "tr",
+      "-21 | 60%"
+    ],
+    [
+      "tr",
+      "-22 | 60%"
+    ],
+    [
+      "tr",
+      "-23 | 60%"
+    ],
+    [
+      "tr",
+      "-24 | 60%"
+    ],
+    [
+      "tr",
+      "-25 | 60%"
+    ],
+    [
+      "tr",
+      "-26 | 35%"
+    ],
+    [
+      "tr",
+      "-27 | 35%"
+    ],
+    [
+      "tr",
+      "-28 | 35%"
+    ],
+    [
+      "tr",
+      "-29 | 35%"
+    ],
+    [
+      "tr",
+      "-30 | 35%"
+    ],
+    [
+      "tr",
+      "-31< | 10%"
+    ],
+    [
+      "tr",
+      "Monster level below player"
+    ],
+    [
+      "p",
+      "Notes"
+    ],
+    [
+      "li",
+      "MVPs are exempt from this system and always give 100% of their EXP (before other modifiers)."
+    ],
+    [
+      "li",
+      "Regardless of who kills the monster, the player will earn EXP from that monster according to their own level."
+    ],
+    [
+      "h4",
+      "In-Game"
+    ],
+    [
+      "p",
+      "When hovering over the name of a monster, the color will change based on the difference between its level and the player's. In some cases it may take a moment for the correct color to appear, though this sometimes does not work either."
+    ],
+    [
+      "tr",
+      "Monster Level | Name Color"
+    ],
+    [
+      "tr",
+      "Above 10 of Player | "
+    ],
+    [
+      "tr",
+      "Within range of Player | "
+    ],
+    [
+      "tr",
+      "Below 15 of Player | "
+    ],
+    [
+      "h3",
+      "Party Sharing"
+    ],
+    [
+      "p",
+      "Experience is split between party members. For example, if a Wizard is sharing with a Priest and Monk, the experience gained by the monsters killed by all three will be equally distributed between the three of them. In a party, there is a 20% EXP bonus per character starting from 2. All players in a party must fall in a range not exceeding 15 Base Levels in order to share. For example: A group of level 90, 105, 98, 100 and 102 players may all share as they are within 15 Base Levels of each other. Were a level 89 character to join the party, party share would be broken."
+    ],
+    [
+      "tr",
+      "Characters | Total EXP | Per Person"
+    ],
+    [
+      "tr",
+      "2 | 120% | 60%"
+    ],
+    [
+      "tr",
+      "3 | 140% | 47%"
+    ],
+    [
+      "tr",
+      "4 | 160% | 40%"
+    ],
+    [
+      "tr",
+      "5 | 180% | 36%"
+    ],
+    [
+      "tr",
+      "6 | 200% | 33%"
+    ],
+    [
+      "tr",
+      "7 | 220% | 31%"
+    ],
+    [
+      "tr",
+      "8 | 240% | 30%"
+    ],
+    [
+      "tr",
+      "9 | 260% | 29%"
+    ],
+    [
+      "tr",
+      "10 | 280% | 28%"
+    ],
+    [
+      "tr",
+      "11 | 300% | 27%"
+    ],
+    [
+      "tr",
+      "12 | 320% | 27%"
+    ],
+    [
+      "h3",
+      "Quest Experience Reward"
+    ],
+    [
+      "li",
+      "Many quests offer experience rewards for doing them. See Quest Table for a list of quests that give experience rewards."
+    ],
+    [
+      "li",
+      "Note that is not possible to gain more than one level from a single bundle of reward experience, if the experience rewards exceeds the experience required to level up by a huge amount."
+    ],
+    [
+      "li",
+      "VIP and Battle Manuals increase experience gained from quests."
+    ],
+    [
+      "li",
+      "Server EXP events increase experience gained from quests."
+    ],
+    [
+      "li",
+      "However equipments that increase experience gained from monsters do not affect quest reward EXP."
+    ],
+    [
+      "pre",
+      "Max yield = (CurrLv_EXP_Req) × 2 − (Curr_EXP) − 1"
+    ],
+    [
+      "li",
+      "Gathering the experience when a player's current EXP% is close to zero will maximize the gain from a single amount."
+    ],
+    [
+      "li",
+      "A level 60 non-transcendent character needs 69,000 Base EXP to level up. If that character has 10,000 EXP and completes the Lost Child Quest (90,000 EXP yield), the character will be level 61 with 31,000 XP toward next level."
+    ],
+    [
+      "h3",
+      "Modifiers"
+    ],
+    [
+      "p",
+      "The following skills, items, or effects can add to experience (Base/Job) gained via killing monsters:"
+    ],
+    [
+      "li",
+      "Skills"
+    ],
+    [
+      "li",
+      "Lunar Blessings, Stellar Blessings, Solar Blessings – aligned monsters on the appropriate day"
+    ],
+    [
+      "li",
+      "Mental Sensing"
+    ],
+    [
+      "li",
+      "Shoe cards that give a 10% bonus"
+    ],
+    [
+      "li",
+      "Am Mut Card – Demi Human"
+    ],
+    [
+      "li",
+      "Ancient Worm Card – Demon"
+    ],
+    [
+      "li",
+      "Christmas Cookie Card – Angel"
+    ],
+    [
+      "li",
+      "Explosion Card – Dragon"
+    ],
+    [
+      "li",
+      "Gajomart Card – Plant"
+    ],
+    [
+      "li",
+      "Gullinbursti Card – Fish"
+    ],
+    [
+      "li",
+      "Iron Fist Card – Formless"
+    ],
+    [
+      "li",
+      "Mini Demon Card – Brute"
+    ],
+    [
+      "li",
+      "Merman Card – Brute, Archer class only"
+    ],
+    [
+      "li",
+      "Skeleton General Card – Insect"
+    ],
+    [
+      "li",
+      "Zombie Prisoner Card – Undead"
+    ],
+    [
+      "li",
+      "Equipment"
+    ],
+    [
+      "li",
+      "Upper"
+    ],
+    [
+      "li",
+      "Baby Dragon Hat: 5% - Dragon"
+    ],
+    [
+      "li",
+      "Deviling Hat: 2%. 3% if upgrade level is +7 or higher"
+    ],
+    [
+      "li",
+      "Leaf Cat Hat: 25% if upgrade level is +7 or higher"
+    ],
+    [
+      "li",
+      "Middle"
+    ],
+    [
+      "li",
+      "19117.png Poring Sunglasses: 5%"
+    ],
+    [
+      "li",
+      "19118.png Poring Sunglasses+ [1]: 4%"
+    ],
+    [
+      "li",
+      "Lower"
+    ],
+    [
+      "li",
+      "420239.png Adventure Clover: 8%"
+    ],
+    [
+      "li",
+      "Balloons: 5%"
+    ],
+    [
+      "li",
+      "Happy Balloon: 5%"
+    ],
+    [
+      "li",
+      "Poring Balloon: 5%"
+    ],
+    [
+      "li",
+      "Marin Balloon: 5%"
+    ],
+    [
+      "li",
+      "Drops Balloon: 5%"
+    ],
+    [
+      "li",
+      "Santa Poring Balloon: 5%"
+    ],
+    [
+      "li",
+      "Poporing Balloon: 5%"
+    ],
+    [
+      "li",
+      "Metalring Balloon: 5%"
+    ],
+    [
+      "li",
+      "Devilring Balloon: 5%"
+    ],
+    [
+      "li",
+      "Angelring Balloon: 5%"
+    ],
+    [
+      "li",
+      "Ghostring Balloon: 5%"
+    ],
+    [
+      "li",
+      "Arch Angelring Balloon: 5%"
+    ],
+    [
+      "li",
+      "Wireless Security Drone: 8%"
+    ],
+    [
+      "li",
+      "Bat Von Blood: 15%"
+    ],
+    [
+      "li",
+      "Weapons"
+    ],
+    [
+      "li",
+      "Dragon Killer (and slotted) – Dragon 10%"
+    ],
+    [
+      "li",
+      "Slash – Undead 5%"
+    ],
+    [
+      "li",
+      "Shield"
+    ],
+    [
+      "li",
+      "Lamor Shield: 10%, VIP required"
+    ],
+    [
+      "li",
+      "Lian Shield: 10%, VIP required"
+    ],
+    [
+      "li",
+      "Sol Shield: 10%, VIP required"
+    ],
+    [
+      "li",
+      "Happy Shield & Alnold Card Set: 5%, additional 5% at upgrade level +6 or higher, additional 5% at upgrade level +8 or higher - Plant"
+    ],
+    [
+      "li",
+      "Happy Shield & Anubis Card Set: 5%, additional 5% at upgrade level +6 or higher, additional 5% at upgrade level +8 or higher - Angel"
+    ],
+    [
+      "li",
+      "Happy Shield & Bigfoot Card Set: 5%, additional 5% at upgrade level +6 or higher, additional 5% at upgrade level +8 or higher - Insect"
+    ],
+    [
+      "li",
+      "Happy Shield & Khalitzburg Card Set: 5%, additional 5% at upgrade level +6 or higher, additional 5% at upgrade level +8 or higher - Demon"
+    ],
+    [
+      "li",
+      "Happy Shield & Orc Warrior Card Set: 5%, additional 5% at upgrade level +6 or higher, additional 5% at upgrade level +8 or higher - Brute"
+    ],
+    [
+      "li",
+      "Happy Shield & Penomena Card Set: 5%, additional 5% at upgrade level +6 or higher, additional 5% at upgrade level +8 or higher - Formless"
+    ],
+    [
+      "li",
+      "Happy Shield & Rafflesia Card Set: 5%, additional 5% at upgrade level +6 or higher, additional 5% at upgrade level +8 or higher - Fish"
+    ],
+    [
+      "li",
+      "Happy Shield & Sky Petite Card Set: 5%, additional 5% at upgrade level +6 or higher, additional 5% at upgrade level +8 or higher - Dragon"
+    ],
+    [
+      "li",
+      "Happy Shield & Teddy Bear Card Set: 5%, additional 5% at upgrade level +6 or higher, additional 5% at upgrade level +8 or higher - Undead"
+    ],
+    [
+      "li",
+      "Happy Shield & Thara Frog Card Set: 5%, additional 5% at upgrade level +6 or higher, additional 5% at upgrade level +8 or higher - Demi-Human"
+    ],
+    [
+      "li",
+      "Garment"
+    ],
+    [
+      "li",
+      "Skill-enchanted Amistr Bag: 1% per 2 upgrade levels of the item"
+    ],
+    [
+      "li",
+      "Crown Cinnamoroll Bakpack - 10%"
+    ],
+    [
+      "li",
+      "Shoes"
+    ],
+    [
+      "li",
+      "Peep Toe Sandals: 5%, additional 5% at upgrade level +9 or higher, additional 5% at upgrade level +11 or higher"
+    ],
+    [
+      "li",
+      "Shoes that give a 5% bonus and additional 1% per upgrade level"
+    ],
+    [
+      "li",
+      "Assassin's Shoes – Demi Human"
+    ],
+    [
+      "li",
+      "Exorcist's Shoes / Exorcist's Shoes [1] – Demon"
+    ],
+    [
+      "li",
+      "Fallen Angel Shoes [1] – Angel"
+    ],
+    [
+      "li",
+      "Gravekeeper Shoes – Undead"
+    ],
+    [
+      "li",
+      "Dragon Trainer Shoes / Dragon Trainer Shoes [1] – Dragon"
+    ],
+    [
+      "li",
+      "Gardener Shoes / Gardener Shoes [1] – Plant"
+    ],
+    [
+      "li",
+      "Fisherman's Shoes / Fisherman's Shoes [1] – Fish"
+    ],
+    [
+      "li",
+      "Mechanic's Shoes / Mechanic's Shoes [1] – Formless"
+    ],
+    [
+      "li",
+      "Hunter Shoes – Brute"
+    ],
+    [
+      "li",
+      "N/A – Insect"
+    ],
+    [
+      "li",
+      "Accessories"
+    ],
+    [
+      "li",
+      "Foxtail Ring: 5% (until level 50)"
+    ],
+    [
+      "li",
+      "Saehrimnir Gloves: 5%, additional 5% to a specific race when equipped together with the appropriate shoes card."
+    ],
+    [
+      "li",
+      "Steam Starter Ring: 101%, Every base level reduces the experience given from monsters by 1%."
+    ],
+    [
+      "li",
+      "Costumes"
+    ],
+    [
+      "li",
+      "Costume 20th Anniversary Fairy Wing: 20%"
+    ],
+    [
+      "li",
+      "Costume 20th Anniversary Poring: 20%"
+    ],
+    [
+      "li",
+      "Costume Gold Dragonhelm: 5% - Dragon"
+    ],
+    [
+      "li",
+      "Costume Goggles: 30%"
+    ],
+    [
+      "li",
+      "Costume Crown: 30%"
+    ],
+    [
+      "li",
+      "Costume Satellite Hairband: 30%"
+    ],
+    [
+      "li",
+      "Costume Tiara: 30%"
+    ],
+    [
+      "li",
+      "Costume Promethean Crown: 10%"
+    ],
+    [
+      "li",
+      "Costume enchanted with EXP Stone(Upper): 2%"
+    ],
+    [
+      "li",
+      "Costume enchanted with EXP Stone(Middle): 2%"
+    ],
+    [
+      "li",
+      "Costume enchanted with EXP Stone(Lower): 2%"
+    ],
+    [
+      "li",
+      "Costumes enchanted with EXP Stone(Lower) & EXP Stone(Middle) & EXP Stone(Upper): 3% (9% total)"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "li",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "Beginner's Shadow Shield: 1% per upgrade level of the item."
+    ],
+    [
+      "li",
+      "Beginner's Shadow Shoes: 1% per upgrade level of the item."
+    ],
+    [
+      "li",
+      "Beginner's Shadow Set: 10%, additional 10% if the sum of the upgrade levels of the set is 15 or higher."
+    ],
+    [
+      "li",
+      "Rookie's Shadow Shield: 1% per 2 upgrade levels of the item."
+    ],
+    [
+      "li",
+      "Rookie's Shadow Shoes: 1% per 2 upgrade levels of the item."
+    ],
+    [
+      "li",
+      "Rookie's Shadow Set: 5%, additional 5% if the sum of the upgrade levels of the set is 15 or higher."
+    ],
+    [
+      "li",
+      "Advanced Shadow Shield: 1% per 3 upgrade levels of the item."
+    ],
+    [
+      "li",
+      "Advanced Shadow Shoes: 1% per 3 upgrade levels of the item."
+    ],
+    [
+      "li",
+      "Advanced Shadow Set: 2%, additional 2% if the sum of the upgrade levels of the set is 15 or higher."
+    ],
+    [
+      "li",
+      "24770.png Experience Shadow Weapon"
+    ],
+    [
+      "li",
+      "24683.png Experience Shadow Shield"
+    ],
+    [
+      "li",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "20th Anniversary Costume Set: 20% (60% total)"
+    ],
+    [
+      "li",
+      "Adventure Clover & Automatic Armor: 3%"
+    ],
+    [
+      "li",
+      "Adventure Clover & Illusion Armor: 2%"
+    ],
+    [
+      "li",
+      "All Race Shadow Shield & All Race Shadow Shoes: 3%."
+    ],
+    [
+      "li",
+      "Angel Poring Shoes & Poring Sunglasses Set: 5%"
+    ],
+    [
+      "li",
+      "Angel Poring Shoes & Poring Sunglasses+ Set: 4%"
+    ],
+    [
+      "li",
+      "Angel Wing & Bell Pigeon Set: 5%"
+    ],
+    [
+      "li",
+      "Grand Circlet & Gossip Raven Set: 5%"
+    ],
+    [
+      "li",
+      "Racial Shadow sets: 3%"
+    ],
+    [
+      "li",
+      "Bloody Shadow Shoes & Cranial Shadow Shield: 3% from Demi-Human race"
+    ],
+    [
+      "li",
+      "Brutal Shadow Shield & Clamorous Shadow Shoes: 3% from Brute race"
+    ],
+    [
+      "li",
+      "Satanic Shadow Shield & Seraphim Shadow Shoes: 3% from Angel race"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "li",
+      "Other"
+    ],
+    [
+      "li",
+      "Aumdura's Benefit – 5% (Obtained from turning in Bijofnil Feather, a reward for preordering the DS game)"
+    ],
+    [
+      "li",
+      "Sweet Drops Pet"
+    ],
+    [
+      "li",
+      "Experience \"Tap\" – For each player beyond the first who has hit the monster or been hit by the monster's normal attack, experience awarded is increased by 5% (up to a maximum 100%)"
+    ],
+    [
+      "li",
+      "Temporary Experience Events"
+    ],
+    [
+      "li",
+      "Spotlight"
+    ],
+    [
+      "p",
+      "Additionally, the following items also increase experience (Base/Job) gained temporarily. Having VIP active increases their gains multiplicatively of the base rate."
+    ],
+    [
+      "li",
+      "Battle Manual – +50% (+75% if VIP) for 30 minutes."
+    ],
+    [
+      "li",
+      "Old Battle Manual – +50% (+75% if VIP) for 30 minutes."
+    ],
+    [
+      "li",
+      "Thick Battle Manual – +55% (+83% if VIP) for 1 hour."
+    ],
+    [
+      "li",
+      "HE Battle Manual – +100% (+150% if VIP) for 15 minutes."
+    ],
+    [
+      "li",
+      "Battle Manual X3 – +200% (+300% if VIP) for 30 minutes."
+    ],
+    [
+      "li",
+      "Job Battle Manual – +50% for 30 minutes. (Job EXP only. Stacks with normal manuals)"
+    ],
+    [
+      "li",
+      "100913.png Kafra Buff (7 Days) – +50% for 7 days (168 hours)."
+    ],
+    [
+      "h2",
+      "Modifier Stacking"
+    ],
+    [
+      "pre",
+      "EXP Yield = Original_EXP x Level_Difference_Mod x [(1 + Equip_Mod + Card_Mod + MentalSensing_Mod) x (1 + EXP_Event_Mod + VIP_Mod + VIP_Event_Mod) + Manual_Mod x (1 + VIP_MOD)] × EXP_Tap_Mod × TKM_Blessing_Mod"
+    ],
+    [
+      "li",
+      "Spotlight will double the value of Original_EXP."
+    ],
+    [
+      "h3",
+      "Comparison for iRO servers"
+    ],
+    [
+      "div",
+      "This quest/feature is only available or customized on iRO.Players on other servers should note that some of the following information may not be applicable to their server."
+    ],
+    [
+      "p",
+      "The following table assumes 2x Exp Event with the player using a Battle Manual X3."
+    ],
+    [
+      "tr",
+      "\\ | VIP | Non-VIP"
+    ],
+    [
+      "tr",
+      "Base Monster EXP | 10,000"
+    ],
+    [
+      "tr",
+      "EXP Event | +100%"
+    ],
+    [
+      "tr",
+      "VIP Bonus | +50% | +0%"
+    ],
+    [
+      "tr",
+      "Manual Modifier | +300% Original Value | +200% Original Value"
+    ],
+    [
+      "tr",
+      "Total EXP Yield | 55,000 | 40,000"
+    ],
+    [
+      "tr",
+      "Effective EXP Rate | 5.5x | 4x"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

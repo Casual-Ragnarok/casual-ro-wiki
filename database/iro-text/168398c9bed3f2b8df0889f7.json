@@ -1,0 +1,141 @@
+{
+  "url": "https://irowiki.org/wiki/Clients_and_Patches",
+  "revision": 87358,
+  "history": "https://irowiki.org/wiki/Clients_and_Patches?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "Here you can find the current iRO Full Client, along with previous patches and a link to the official patch server."
+    ],
+    [
+      "h2",
+      "Current"
+    ],
+    [
+      "h3",
+      "iRO Clean Client"
+    ],
+    [
+      "li",
+      "iRO-Client-Dec-25-2026"
+    ],
+    [
+      "li",
+      "Instructions: Download, extract, run Ragnarok.exe from any folder directly. No need to install."
+    ],
+    [
+      "li",
+      "NOTE: If you're stuck on the cloudflare verification, right click the URL, copy to clipboard, then add bypass to the URL (clientbypass.irowiki.org)"
+    ],
+    [
+      "li",
+      "Last update: 12-25-2026"
+    ],
+    [
+      "li",
+      "The Sakray client has been removed. If you need it, ask on Discord."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "iRO Wiki QoL Patcher"
+    ],
+    [
+      "li",
+      "iROWiki-Patcher"
+    ],
+    [
+      "li",
+      "This patcher contains all the QoL updates that has been forgotten by iRO."
+    ],
+    [
+      "li",
+      "Installation Instructions:"
+    ],
+    [
+      "li",
+      "Download and extract the files into your RO folder."
+    ],
+    [
+      "li",
+      "Before anything else, always update the game using the main patcher (Ragnarok.exe)."
+    ],
+    [
+      "li",
+      "Once the update is complete, run our patcher (RagnarokWiki.exe) to apply additional patches."
+    ],
+    [
+      "li",
+      "Future Updates:"
+    ],
+    [
+      "li",
+      "You do not need to download the files again."
+    ],
+    [
+      "li",
+      "Simply skip Step 1 and proceed with Steps 2 and 3."
+    ],
+    [
+      "li",
+      "Troubleshooting:"
+    ],
+    [
+      "li",
+      "If you accidentally update in the wrong order, follow the Guide:Repatch to restore the correct patch sequence."
+    ],
+    [
+      "li",
+      "Use the previous patch number from patch3.txt to update the wikip.inf file, then proceed with the RagnarokWiki.exe patcher."
+    ],
+    [
+      "p",
+      "Contact us on Discord for help."
+    ],
+    [
+      "h2",
+      "EAC Troubleshooting"
+    ],
+    [
+      "p",
+      "Refer to this page."
+    ],
+    [
+      "h2",
+      "Previous Patches"
+    ],
+    [
+      "p",
+      "See this page."
+    ],
+    [
+      "h2",
+      "Official Client Reference"
+    ],
+    [
+      "li",
+      "iRO Official Renewal Full Client"
+    ],
+    [
+      "li",
+      "Warning: do not use, download the Clean Client posted above."
+    ],
+    [
+      "h2",
+      "iRO Patch Server"
+    ],
+    [
+      "li",
+      "iRO Patch Server"
+    ],
+    [
+      "li",
+      "Repatch guide"
+    ]
+  ]
+}

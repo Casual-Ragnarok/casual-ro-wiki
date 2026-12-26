@@ -1,0 +1,1433 @@
+{
+  "url": "https://irowiki.org/wiki/Ranger",
+  "revision": 86183,
+  "history": "https://irowiki.org/wiki/Ranger?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Ranger"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Sniper"
+    ],
+    [
+      "tr",
+      "Job Type: | 3-1"
+    ],
+    [
+      "tr",
+      "Job Level: | 70"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Turtle Island"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 22"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 105"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 0"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +2 +11 +7 +9 +8 +3"
+    ],
+    [
+      "p",
+      "The Ranger is the 3rd Job Class of an Archer, after following the Hunter and Sniper path, noted for their superior maneuverability with their mount, enhanced Trap options, and the addition of new and powerful Bow-and-Arrow skills. The use of Camouflage and Warg Riding allows Rangers to ambush their target with a massive Arrow Storm and retreat before the enemy can even counterattack."
+    ],
+    [
+      "p",
+      "Rangers are given a huge wolf-like mount and animal companion called a Warg that they can use to ride upon or attack their enemies on command. They also have new and powerful traps at their disposal, from Bomb Cluster and Electric Shock traps, to traps that can change an opponent's elemental property when triggered. Rangers can also use a Detonator to explode their traps on command to inflict maximum damage against their unsuspecting foes."
+    ],
+    [
+      "p",
+      "While a Hunter goes to hunt, a Ranger goes to war."
+    ],
+    [
+      "h2",
+      "Job Change Guide"
+    ],
+    [
+      "p",
+      "See Ranger Job Change Guide for detailed information."
+    ],
+    [
+      "p",
+      "Changing into an Ranger from a Sniper requires the player to complete a number of difficult tasks:"
+    ],
+    [
+      "li",
+      "A Survival Test on Turtle Island"
+    ],
+    [
+      "li",
+      "An Accuracy Test based on your reflexes"
+    ],
+    [
+      "li",
+      "A Trap-based Test using 12258.png Bombring Capsules"
+    ],
+    [
+      "li",
+      "An Animal Companion Test where you command a baby wolf to disarm \"egg bombs\""
+    ],
+    [
+      "p",
+      "After passing the Test, you get redirected to the Ranger Master to change your job. He will check whether you have consumed all of skill points and ask you to remove your falcon. Once you become a Ranger, you will be awarded with x1 5748.png Sniper Goggle, x1 2795.png Green Apple Ring, and x1 6124.png Wolf Flute."
+    ],
+    [
+      "h3",
+      "Job Change Quest Skip"
+    ],
+    [
+      "p",
+      "Note that this is one of the more difficult Job Change Quests in the game but you can now skip this quest (for a fee) by following the instructions here: Job Change Quest Skip"
+    ],
+    [
+      "h2",
+      "Alternate Job Sprite"
+    ],
+    [
+      "p",
+      "At Base Level 170, you can change your Job Sprite to the alternative jRO version by following the instructions found here."
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "p",
+      "See Hunter Skills or Sniper Skills for 2nd class Skills."
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Main Ranger | Increases attack power and resistance against Brute , Insect , and Fish monsters. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Aimed Bolt | Deal high damage to an immobile target, releasing the immobilization. Damage depends on size. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Arrow Storm | Deal up to 2,000% (2,700% with Fear Breeze activated) damage to all targets in a wide area. | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Camouflage | Puts the user in a semi-cloaked status, while increasing ATK and CRIT , while reducing DEF . | 5 | Active"
+    ],
+    [
+      "tr",
+      "No Limits | A self-buff to increase ranged attacks by 150-350% for 150 seconds. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Fear Breeze | Gives the user a chance to shoot several arrows rapidly by chance when attacking. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Warg Mastery | Allows the user to call a warg with his warg flute. Cannot be used with a falcon. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Warg Ride | Mounts the user on his warg, increasing movement speed but limiting attacks and skills. | 3 | Active"
+    ],
+    [
+      "tr",
+      "Warg Dash | While mounted, makes your warg run fast in a single direction. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Warg Teeth | Increases damage and effect of warg skills. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Warg Strike | The warg's \"Blitz Beat\" ability, including auto-strike. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Warg Bite | Deal damage, making the target immobile and unable to use some cloaking skills. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Keen Nose | Reveal hidden targets around you, casting Warg Bite by chance. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Electric Shock | Immobilizes a target and drains his SP over time. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Trap Research | Increases INT , Max SP , as well as trap damage and placement range. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Magenta Trap | Changes monsters' elemental attribute in a 5x5 area to fire property. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Cobalt Trap | Changes monsters' elemental attribute in a 5x5 area to water property. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Maze Trap | Changes monsters' elemental attribute in a 5x5 area to earth property. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Verdure Trap | Changes monsters' elemental attribute in a 5x5 area to wind property. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Bomb Cluster | Place up to three that can be detonated. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Detonator | Detonates certain traps, as well as those in the 7x7 area of that trap. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Fire Trap | Deals 5x5 area damage and causes the burning status. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Ice Trap | Deals 5x5 area damage and causes the freezing status. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Full Throttle | Fully restores HP when cast and increases movement speed increases for the skill's duration. All stats +20%. | 5 | Supportive"
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 | +9 | +10"
+    ],
+    [
+      "tr",
+      "STR | 26 | 27 |  |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "AGI | 4 | 7 | 18 | 31 | 39 | 43 | 45 | 50 | 55 | 60"
+    ],
+    [
+      "tr",
+      "VIT | 12 | 13 | 14 | 22 | 32 | 57 |  |  |  | "
+    ],
+    [
+      "tr",
+      "INT | 2 | 3 | 9 | 21 | 36 | 37 | 38 | 49 | 54 | "
+    ],
+    [
+      "tr",
+      "DEX | 1 | 8 | 17 | 23 | 30 | 44 | 52 | 59 |  | "
+    ],
+    [
+      "tr",
+      "LUK | 51 | 58 |  |  |  |  |  |  |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From 2nd Class Bare Handed 156 0 Shield -8 +1 Dagger -10 +3 Bow -9 −1 | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✘"
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "pre",
+      "NOTE: While all listed gears in this section are viable for usage, it is encouraged to test the item combinations you desire for your character first by going to the iRO Wiki Calculator, consult any knowledgeable players in your group or in iRO Wiki Discord, or read forum/watch video guides before purchasing any item included in this list."
+    ],
+    [
+      "pre",
+      "Until this page is actually updated, you can refer to Jefuu's Guide to Ranger > Wind Hawk for a current idea of builds and equipment."
+    ],
+    [
+      "h3",
+      "Focused Arrow Strike (2025)"
+    ],
+    [
+      "p",
+      "This is a continuation of the same Focused Arrow Strike build from when the player was still a Sniper and remains the strongest (and cheapest) build for the Ranger. Shooting an arrow at a target with such force that it explodes in a 5x5 area, hitting monsters also caught in its flight path, this skill is affected by the Ranger's Critical Rate and can hit for increased critical damage."
+    ],
+    [
+      "p",
+      "This build can now be furthered to even greater heights with all the Level 100+ Gear available to Rangers/All Jobs and is even a viable build all the way to 260 despite being a Transcendent Class's skill."
+    ],
+    [
+      "h4",
+      "Stat Allocation"
+    ],
+    [
+      "tr",
+      "Stats"
+    ],
+    [
+      "tr",
+      "Stat | Amount | Notes"
+    ],
+    [
+      "tr",
+      "STR | 1+ | Not needed outside of increasing weight capacity or for certain gear requirements."
+    ],
+    [
+      "tr",
+      "AGI | 90+ | Increases ASPD. Aim for 193 to reduce animation delay."
+    ],
+    [
+      "tr",
+      "VIT | 90 | Increases HP and DEF. At least 100 total is recommended for Stun immunity."
+    ],
+    [
+      "tr",
+      "INT | 60-90 | Increases SP, MDEF, and helps reduce VCT. At least 100 total is recommended for Silence immunity."
+    ],
+    [
+      "tr",
+      "DEX | 120-130 | Primary damage stat. Increases Hit and reduces VCT."
+    ],
+    [
+      "tr",
+      "LUK | 120-126 | Increases Crit Rate and gives various bonuses in combination with certain Cards / Gear."
+    ],
+    [
+      "h4",
+      "Equipment"
+    ],
+    [
+      "p",
+      "Coming soon."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Arrow Storm (2025)"
+    ],
+    [
+      "p",
+      "This is a new skill available to the Ranger that unleashes a massive barrage of arrows in a 9x9 area around the targeted monster. This skill is best used after gathering large mobs of monsters together and using Camouflage to prevent cast interruptions, especially in the earlier levels."
+    ],
+    [
+      "p",
+      "Due to the long Variable Cast Time and Cooldown of this skill, it is not recommend to use this for leveling until at least Base Level 130 when you have more stats to reduce pre-cast time and new gear to reduce the very long after-cast times."
+    ],
+    [
+      "h4",
+      "Stat Allocation"
+    ],
+    [
+      "tr",
+      "Stats"
+    ],
+    [
+      "tr",
+      "Stat | Amount | Notes"
+    ],
+    [
+      "tr",
+      "STR | 1+ | Not needed outside of increasing weight capacity or for certain gear requirements."
+    ],
+    [
+      "tr",
+      "AGI | 90+ | Increases ASPD. Aim for 193 to reduce animation delay."
+    ],
+    [
+      "tr",
+      "VIT | 90 | Increases HP and DEF. At least 100 total is recommended for Stun immunity."
+    ],
+    [
+      "tr",
+      "INT | 120 | Increases SP & MDEF, helps reduce VCT, and at least 100 total is recommended for Silence immunity. Also required for some gear requirements."
+    ],
+    [
+      "tr",
+      "DEX | 120-130 | Primary damage stat. Increases Hit and reduces VCT."
+    ],
+    [
+      "tr",
+      "LUK | 1+ | Not needed for this build outside of leftover stats for small ATK bonuses."
+    ],
+    [
+      "h4",
+      "Equipment"
+    ],
+    [
+      "p",
+      "Coming soon."
+    ],
+    [
+      "h2",
+      "OUTDATED: Builds and Equipment"
+    ],
+    [
+      "pre",
+      "NOTE: While all listed gears in this section are viable for usage, it is encouraged to test the item combinations you desire for your character first by going to the iRO Wiki Calculator, consult any knowledgeable players in your group or in iRO Wiki Discord, or read forum/watch video guides before purchasing any item included in this list."
+    ],
+    [
+      "pre",
+      "The folllowing sections are out of date. Until this page is actually updated, you can refer to Jefuu's Guide to Ranger > Wind Hawk for a current idea of builds and equipment."
+    ],
+    [
+      "h3",
+      "Equipment"
+    ],
+    [
+      "h3",
+      "Bow Department"
+    ],
+    [
+      "h4",
+      "Auto Warg Strike"
+    ],
+    [
+      "p",
+      "Build suggestion by @CloudSeeker /"
+    ],
+    [
+      "tr",
+      "Stat | Level 99 | Level 125 | Level 150 | Level 175 | Level 250 | "
+    ],
+    [
+      "tr",
+      "STR | 1 | 1 | 25 | 40 | 15/50"
+    ],
+    [
+      "tr",
+      "AGI | 90 | 100 | 100 | 100 | 100/120"
+    ],
+    [
+      "tr",
+      "VIT | 40 | 50 | 60 | 100 | 100/120"
+    ],
+    [
+      "tr",
+      "INT | 1 | 10 | 30 | 50 | 70/120"
+    ],
+    [
+      "tr",
+      "DEX | 90 | 100 | 100 | 120 | 120/130"
+    ],
+    [
+      "tr",
+      "LUK | 30 | 60 | 90 | 120 | 120/126"
+    ],
+    [
+      "p",
+      "AGI provides ASPD, FLEE, and other bonuses such as bleed immunity. Flee is mostly only useful in one-on-one situations, or if another player is the primary tank for mobs of monsters. This build is more oriented for MVPing rather than leveling and is optimized with ASPD and CRIT gear. The idea of this build is to maintain a safe distance (preferably beyond atk/skill range) from the enemy and hitlock them. Therefore, high ASPD and LUK (for Crit and Warg Strike proc rate) are the main points to focus on. It is generally recommended to increase LUK in multiples of 30, to fully benefit from it (since LUK bonus comes in multiples of 3, 5 and 10). Having high ASPD and Critical Rate will usually enable rangers to hitlock the target, thus preventing the enemy from reaching within melee/casting range to attack back."
+    ],
+    [
+      "p",
+      "With a proper enchanted and upgraded White Wing Set and other gear, this build is still capable of performing well for AoE / leveling purposes. Camouflage will allow the player to avoid damage from monsters that are not Demon, Insect, or Boss Protocol. But, keep in mind that Camouflage was changed (nerfed) and has to be recast after any attack."
+    ],
+    [
+      "p",
+      "The addition of temporal 2499.png Temporal Boots from the Old_Glast_Heim#temporal_boots.26_Enchants, Old_Glast_Heim_instance and bifrost monster cards have made auto-warg builds (and auto-attack builds in general) stronger due to the ability to equip critical damage and attack speed equipment and cards. 22002.png Temporal Agi Boots with 120 AGI or 22005.png Temporal Luk Boots with 120 LUK are the two matching pairs that this build will usually go with. Typically, 22005.png Temporal Luk Boots may be preferred if player can obtain 193 ASPD from other sources, as it can increase critical damage by 30%. Otherwise, 22002.png Temporal Agi Boots are usually selected to increase Atk Speed to 193 ASPD. Cenere and Petal cards are usually used to complement the 120 stats build, or to strengthen the secondary stats."
+    ],
+    [
+      "h4",
+      "Arrow Storm"
+    ],
+    [
+      "p",
+      "Build suggestion /"
+    ],
+    [
+      "tr",
+      "Stat | Level 99 | Level 125 | Level 150 | Level 175"
+    ],
+    [
+      "tr",
+      "STR | 1 | 1 | 21 | 33"
+    ],
+    [
+      "tr",
+      "AGI | 1 | 1 | 1 | 1"
+    ],
+    [
+      "tr",
+      "VIT | 90 | 90 | 105 | 120"
+    ],
+    [
+      "tr",
+      "INT | 47 | 57 | 70 | 100"
+    ],
+    [
+      "tr",
+      "DEX | 90 | 120 | 120 | 120"
+    ],
+    [
+      "tr",
+      "LUK | 30 | 30 | 77 | 80"
+    ],
+    [
+      "p",
+      "This is the primary build for leveling and / or AoE damage output with Arrow Storm. This build is optimized for both soloing and partying due to its high AoE damage, survivability, lower cast time, and better SP pool and regeneration. Lvl 10 Arrow Storm has an 11x11 AoE but lvl 6 Arrow Storm may be adequate to one-shot monsters at the lower levels, and is also the first level of Arrow Storm that gets an increased 9x9 sized AOE. The player may choose to get other skills like Camouflage first before maxing Arrow Storm. One downside to this build is the lack of ability to quickly autoattack single targets, and may have to resort to using Arrow Storm even for single targets, or alternatively using Warg Bite or Double Strafe. Combined with Camouflage, this is a very effective leveling build and also a great source of AoE DPS for parties."
+    ],
+    [
+      "h4",
+      "Hybrid (Autowarg and Arrow Storm) [Leveling/End-Game build]"
+    ],
+    [
+      "p",
+      "Build suggestion /"
+    ],
+    [
+      "tr",
+      "Stat | Level 99 | Level 125 | Level 150 | Level 175"
+    ],
+    [
+      "tr",
+      "STR | 1 | 1 | 1 | 1"
+    ],
+    [
+      "tr",
+      "AGI | 80 | 90 | 100+ | 100+"
+    ],
+    [
+      "tr",
+      "VIT | 40 | 50 | 60 | 60"
+    ],
+    [
+      "tr",
+      "INT | 40 | 60 | 80 | 90"
+    ],
+    [
+      "tr",
+      "DEX | 90 | 100 | 100+ | 110+"
+    ],
+    [
+      "tr",
+      "LUK | 30 | 60 | 90 | 120"
+    ],
+    [
+      "p",
+      "This is a balance between pure autowarg and arrow storm builds. It benefits from having decent SP pool for Arrow Storm (AoE), while having high Flee, ASPD and Warg Strike Proc rate for single-target killing when required as well. The 30 STR may come useful to increase weight limit and to certain extent, ATK. / / Leveling / At the early stage, emphasis is given towards Arrow Storm, as it is the best AoE skill for leveling. Given the right gears (such as full white wing set and hunter/elven bows), a lv 100 ranger's Arrow Storm damage will be sufficiently multiplied to enable 1-hit kill of monsters with a HP range of 10K (Arrow Storm 1) - 21K (Arrow Storm 10). Refining the white wing suit and bow, and applying the right elemental converter will further boost the damage. / / Due to the low VIT and INT nature of this build, SP leeching gears are highly recommended to make up for the low SP pool/regeneration rate (please refer to the gear section for more details). Healing items will also have low efficiency, so investing in a healing gear such as Witch Pumpkin Hat + Alarm Mask or Rudolf Hat will be financially cheaper in the long run. These equipments, however, can be expensive to new players. Therefore, partying at the early level is highly advised to improve survivability and continuity. / / End-Game / At the later stage (lv150+), the focus begins to shift from leveling towards effective MVP-ing and soloing instances. Therefore, high ASPD and LUK (for Crit and Warg Strike proc rate) are the main points to focus on. It is generally recommended to increase LUK in multiples of 30, to fully benefit from it. Having high ASPD and Critical Rate will usually enable rangers to hitlock the target, thus preventing the enemy from reaching within melee/casting range to attack back. / /"
+    ],
+    [
+      "p",
+      "Recommended skill progression: /"
+    ],
+    [
+      "li",
+      "Aimed Bolt 5 (pre-requisite for Arrow Storm)"
+    ],
+    [
+      "li",
+      "Arrow Storm 6 (for 9x9 Area of Effect)"
+    ],
+    [
+      "li",
+      "Trap Research 1 (to increase Max SP by 220 and INT +1, for SP pool)"
+    ],
+    [
+      "li",
+      "Arrow Storm 10"
+    ],
+    [
+      "li",
+      "Camouflage 5 and No Limits 5 if oriented towards Arrow Storm, or"
+    ],
+    [
+      "li",
+      "Warg Mastery, Tooth of Warg 10, and Warg Strike 5 if oriented towards Warg."
+    ],
+    [
+      "p",
+      "/ Pros: /"
+    ],
+    [
+      "li",
+      "Easier transition from sniper where AGI and LUK is required for Blitz Beat leveling method."
+    ],
+    [
+      "li",
+      "Benefits from having decent Flee and Perfect Dodge at early stage to dodge a few monsters."
+    ],
+    [
+      "li",
+      "Eliminates the necessity of stat reset at the late stage of leveling."
+    ],
+    [
+      "li",
+      "Easily achieve 120 AGI by lv 150 while having decent SP pool for Arrow Storm."
+    ],
+    [
+      "li",
+      "A flexible build which is really useful in solo-ing instances such as Old Glast Heim Memorial and Hazy Forest where there are mobs and MVPs to clear."
+    ],
+    [
+      "p",
+      "/ Cons: /"
+    ],
+    [
+      "li",
+      "Compromised on VIT at the early stage in favour of AGI. Soloing at early stage may not be viable unless proper SP leeching and healing gears are available."
+    ],
+    [
+      "li",
+      "SP Leeching gears (such as Rideword Hat, Vanagrand Helm, Incubus Pet) are expensive and may not be viable to new players. Pirate Folly, however, is a good low-end SP leeching gear."
+    ],
+    [
+      "li",
+      "Gears can be very expensive as multiple sets have to be acquired (some for AS purpose, while some for auto-warg). /"
+    ],
+    [
+      "h3",
+      "Dagger Department"
+    ],
+    [
+      "h4",
+      "Trapper"
+    ],
+    [
+      "p",
+      "Build suggestion /"
+    ],
+    [
+      "tr",
+      "Stat | Level 99 | Level 125 | Level 150 | Level 175"
+    ],
+    [
+      "tr",
+      "STR | 1 | 50 | 50 | 50"
+    ],
+    [
+      "tr",
+      "AGI | 1 | 1 | 1 | 1"
+    ],
+    [
+      "tr",
+      "VIT | 60 | 90 | 110 | 120"
+    ],
+    [
+      "tr",
+      "INT | 90 | 90 | 90 | 94"
+    ],
+    [
+      "tr",
+      "DEX | 90 | 90 | 100 | 120"
+    ],
+    [
+      "tr",
+      "LUK | 1 | 44 | 77 | 77"
+    ],
+    [
+      "p",
+      "Trapper is a build of ranger which is completely different with the common ranger builds. This build uses dagger and shield to provide more defense. Since the majority of your trap damage comes from your stats (DEX, INT, and little STR), not gears, a trapper can choose many defensive gears without having to worry about significant changes in trap damage due to the gears. This build also relies heavily on VIT and LUK as defensive stats (not AGI), since a trap ranger will be forced to engage the mobs within melee range most of the time. Hence, maximizing HP, soft DEF, and perfect dodge (optional) are your main goals in choosing your gears. Stats breakdown: / Dex – raises trap damage, and lowers the chance of being stripped. / Int – raises your trap damage (huge damage increase for hunter trap skills, and adequate damage for ranger trap skills), gives more SP pool and regeneration, and resistance from being silenced. / Vit – Mainly for HP pool that increases your chances to survive mobs of monsters, HP regeneration and effectiveness of healing items, soft defense and resistance from being stunned, poisoned, or blinded. / Luk – For extra ATK, perfect dodge, auto-warg strike chance and resistance against being cursed. / Agi – for evasion-based defense when fighting monsters (note that your AGI won't be effective when you're fighting more than 3 monsters), and resistance against bleeding. take note that high agi wont let you spam fire trap faster, it is capped to 2 fire traps per second no matter how high your agi is. / Str – Mainly for weight limit and damage when you're forced to poke your dagger on the enemy."
+    ],
+    [
+      "p",
+      "Pros and Cons of Trapper / PROS / - Through specialized traps, you can inflict status ailments to enemies (such as sleep, frozen, freezing, burning, etc.). / - Through another set of specialized traps, you can change a monster's element. / - Can get very defensive due to ability to use shield and not dependent on White Wing set / CONS / - Damage-dealing traps have a low area coverage (from single-target up to a 5-by-5 cell area). / - Expect yourself to kill enemies slowly. / - This build is very gear-dependent and thus, it is significantly costlier than conventional ranger builds. /"
+    ],
+    [
+      "p",
+      "Essential gears: / Top: Rideword Hat, Vanargand Helm, Autumn Leaves, UFO poring hat. Carded with archangeling, dolomedes, status immunity cards, darklord essence concentration / vitality / Mid: Black Devil Mask, 3D glasses / Low: 99 Love Balloon, Octopus Balloon, Chewing Gum / Body: Ebone Armor, Improved Tights, Slotted Elemental Armor, Bakonawa Armor Bayani. Carded with elemental cards / Weapon: Valkyrie knife, Main Gauche, Fortune Sword, Thanatos Dagger. Carded with hunter fly / Shield: Valkyrie Shield, Round Buckler, Immune Shield, Kalasag Bayani, Thorny Buckler. Carded with racial reduction cards, size reduction cards, alice card / Garment: Heroic Backpack, Nidhoggur Garb, Valkyrian Manteau. Carded with Deviling, Raydric, Flamel, Choco, Element reduction cards. / Shoes: Temporal Dex Boots, Temporal Vit Boots, Variant Shoes, Enhanced Variant Shoes. Carded with Firelock Soldier, Green Ferus, Matyr, Rudo, Darklord Essence Concentration. Enchanted with Hawkeye, Lucky Day, Speed of Light. / Accessory: Emerald Earrings, Silversmith Bracelet, Linen Glove, Glorious Ring, Black Rosary, Bison Horn. Carded with yoyo, kafra blossom, zerom, darklord essence concentration / vitality. / / Costume and shadow gears: / Top: Tarnished Lamp, EXP costumes, any costumes enchanted with 1 dex / vit / int stone / Mid: Any costume enchanted with 1% Max HP / SP stone / Low: Any costume enchanted with recovery or magic stone / Garment: Any / Shadow Gears: Basic Shadow Gears, Dextertity Set, Intelligent Set, Racial Reduction Set / /"
+    ],
+    [
+      "h4",
+      "Melee Warger"
+    ],
+    [
+      "p",
+      "Build suggestion /"
+    ],
+    [
+      "tr",
+      "Stat | Level 99 | Level 125 | Level 150 | Level 175"
+    ],
+    [
+      "tr",
+      "STR | 1 | 30 | 50 | 100"
+    ],
+    [
+      "tr",
+      "AGI | 90 | 90 | 120 | 120"
+    ],
+    [
+      "tr",
+      "VIT | 90 | 90 | 110 | 90"
+    ],
+    [
+      "tr",
+      "INT | 1 | 1 | 1 | 11"
+    ],
+    [
+      "tr",
+      "DEX | 60 | 90 | 100 | 90"
+    ],
+    [
+      "tr",
+      "LUK | 1 | 60 | 60 | 90"
+    ],
+    [
+      "p",
+      "The aim of this build is for single target killing. Since dagger is utilized as weapon, you need to pump STR to increase your warg strike damage. The use of lucky day enchant on temporal boots is really essential, aim for 300 total luk when lucky day activated for 100% warg strike chance. at 193 aspd, your warg strike appears 7 times per second. You need to stack autocast gears/cards also to maintain lucky day to appear to sustain your 100% warg chance. Pros and Cons of Dagger Warger / PROS / - Compared to bow warger, you are more tanky since you are using a shield / - You are also immortal since you can use 4x Hunter Fly carded dagger to leech HP from warg strike / - Compared to trapper, this build offers very high single target damage output / - Can be conjunctioned with trapper for aoe killing / CONS / - Damage is somewhat lower than bow warger / - Warg strike can miss, so it will be hard to deal with high flee enemies. / - Needs good capital to invest in ASPD gears as well as defensive gears /"
+    ],
+    [
+      "p",
+      "Essential gears: / Top: Rideword Hat, Vanargand Helm, Isabella Red Ear, King Poring Hat, Mild Wind Hats. Carded with archangeling, dolomedes, status immunity cards, darklord essence speed / luck / Mid: Pegasus Ear Wing, Filir Pinion, Black Devil Mask, 3D glasses / Low: CD in mouth, 99 Love Balloon / Body: Ebone Armor, Improved Tights, Slotted Elemental Armor, Bakonawa Armor Bayani, Hero Target Suit. Carded with elemental cards. / Weapon: Valkyrie Knife, Main Gauche, Fortune Sword, Thanatos Dagger, Combat Knife, Faceworm Queen Leg, Ice Pick. Carded with hunter fly, soheon / Shield: Valkyrie Shield, Round Buckler, Immune Shield, Kalasag Bayani, Thorny Buckler. Carded with racial reduction cards, size reduction cards, alice card / Garment: Heroic Backpack, Fallen Angel Wing (aspd enchanted). Carded with Deviling, Raydric, Flamel, Cenere, Element reduction cards. / Shoes: Temporal Agi Boots. Enchanted with Lucky Day or Speed of Light. / Accessory: Bakonawa Agimat Tattoo, Ring of Flame Lord, Ring of Resonance, Glorious Ring, Bison Horn. Carded with kafra blossom, gazeti, wind ghost, darklord essence speed / luck. / / Costume and shadow gears: / Top: Tarnished Lamp, EXP costumes, any costumes enchanted with 1 luk / agi stone / Mid: Any costume enchanted with 1% Max HP / SP stone / Low: Any costume enchanted with recovery or magic stone / Garment: Any costume enchanted with ASPD stone / Shadow Gears: Basic Shadow Gears, Agility Set, Luk set, Rapid Pendant, Racial Reduction Set /"
+    ],
+    [
+      "h4",
+      "Trapper-Melee Warger Hybrid (Endgame build)"
+    ],
+    [
+      "p",
+      "Build suggestion /"
+    ],
+    [
+      "tr",
+      "Stat | Level 150 | Level 175"
+    ],
+    [
+      "tr",
+      "STR | 30 | 51"
+    ],
+    [
+      "tr",
+      "AGI | 110 | 120"
+    ],
+    [
+      "tr",
+      "VIT | 90 | 90"
+    ],
+    [
+      "tr",
+      "INT | 90 | 90"
+    ],
+    [
+      "tr",
+      "DEX | 90 | 90"
+    ],
+    [
+      "tr",
+      "LUK | 33 | 83"
+    ],
+    [
+      "p",
+      "The aim of this build is to combine the function of trapper and melee warger. Trap skills will be used for mobbing and melee warg will be used for single target killing. Resulting an effective tanky killing machine. However, gear switching is needed to switch between two roles (trapping and warging) effectively."
+    ],
+    [
+      "h3",
+      "Equipment"
+    ],
+    [
+      "h4",
+      "Headgear Suggestions"
+    ],
+    [
+      "tr",
+      "Equipment | Location | Additional Notes"
+    ],
+    [
+      "tr",
+      "5208.png Rideword Hat [1] | Upper | HP/SP leeching gear. It has a higher HP leech proc rate than Vanargand Helm, which makes it suitable for trapper build. At +9, HP/SP absorption amount is doubled."
+    ],
+    [
+      "tr",
+      "18652.png Vanargand Helm [1] | Upper | HP/SP leeching gear. At +9, it has a higher SP leech proc rate than a +9 Rideword Hat."
+    ],
+    [
+      "tr",
+      "5564.png Crown of Deceit [1] | Upper, Mid | General purpose variable cast time reduction gear. Quite useful in reducing Arrow Storm cast time."
+    ],
+    [
+      "tr",
+      "18522.png Evil Marching Hat [1] | Upper | for +7% attack, +5% ranged damage, if upgraded to +9."
+    ],
+    [
+      "tr",
+      "18666.png CD in Mouth | Lower | Autocast various bolts while physically attacking. Good gear to increase DPS. Note however, that autocasts from CD in mouth is not counted towards hitting Emperium in WoE. The magical autocast help in proccing Lucky Day enchant."
+    ],
+    [
+      "tr",
+      "5898.png Autumn Headband [1] | Upper | Grants +2 ATK for each 5 points of base DEX, reduces the variable cast time of Arrow Storm by 100% and restores 4% of the damage dealt as SP with a 1% chance with each attack. At +9, Increases the damage of Arrow Storm by 1% for every 5 base levels."
+    ],
+    [
+      "tr",
+      "18856.png White Drooping Eddga | Upper | STR+2, DEX+2, 10% additional damage on Brute monsters. Chance to transform into Eddga, giving additional (25 * refine level) ATK. An excellent headgear for Auto-Warg ranger to increase arrow damage."
+    ],
+    [
+      "tr",
+      "18756.png Black Shiba Inu Hat [1 * ] | Upper | Def+6, Atk+30, 10% additional damage on Brute monsters. If worn with 2959.png Fidelity Necklace , has a chance to transform into Atroce, giving additional +30ATK. An excellent headgear for Auto-Warg ranger to increase arrow damage."
+    ],
+    [
+      "tr",
+      "18908.png Isabella Red Ears [1 * ] | Upper | STR+5, MHP+5%, -10% damage from Fire monsters. Gives +1 ASPD at +9, and additional +1 ASPD for every 2 refine levels after +9. An excellent headgear for Auto-Warg ranger to increase ASPD."
+    ],
+    [
+      "tr",
+      "18785.png King Poring Hat [1] | Upper | Dex+1, luk+1, additional 1 dex and luk for every refine above 5. +10% ASPD."
+    ],
+    [
+      "tr",
+      "19138.png Seraphim Coronet | Mid | Atk + 5 for every 8 base Int. Additional Atk + 50, if the users base Int is 108 or higher. Additional Atk + 125, if the users base Int is 120 or higher."
+    ],
+    [
+      "p",
+      "* Slots are hidden. However, the headgear can be carded as normal."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h4",
+      "Weapon Suggestions"
+    ],
+    [
+      "tr",
+      "Weapon | Purpose | Additional Notes"
+    ],
+    [
+      "tr",
+      "1746.png Elven Bow [1] | Arrow Storm, Auto-Warg | Ranged attacks +50% when used with 1773.png Elven Arrow . Best bow to increase arrow damage (mind, that Warg Strike ATK does not take into calculation any ranged damage bonus)."
+    ],
+    [
+      "tr",
+      "1718.png Hunter Bow † | Arrow Storm, Auto-Warg | Ranged attacks +50% when used with 1774.png Hunting Arrow . A cheaper version of Elven Bow, and also the best bow to use as a Hunter/Sniper."
+    ],
+    [
+      "tr",
+      "1734.png Orc Archer Bow | Arrow Storm, Auto-Warg | Ranged attacks +50% when used with 1753.png Steel Arrow . An inferior bow when compared to Elven and Hunter bows, as it has a lower base ATK and slotless. This is usually the preferred bow for Arrow-Storm Shadow Chaser."
+    ],
+    [
+      "tr",
+      "18110.png Big Crossbow [2] | Arrow Storm, Auto-Warg | At high refine, it is the best bow to increase Arrow Storm damage. Biolab Enchants can be done on the bow as well."
+    ],
+    [
+      "tr",
+      "18111.png Creeper Bow [2] | Auto-Warg | A good bow for hit-locking an enemy as it autocasts Fiber Lock when attacking. WARNING: Attacking an MVP that is trapped will be registered as a \"Rude Attack\" and cause the MVP to teleport. Biolab Enchants can be done on the bow as well."
+    ],
+    [
+      "tr",
+      "28717.png Valkyrie Knife [4] | Trapper, Warger | Best trapper knife since it adds dex and int per refine. Enables up to four cards to be slotted into the weapon for a highly flexible playing style."
+    ],
+    [
+      "tr",
+      "1208.png Main Gauche [4] | Trapper, Warger | Enables up to four cards to be slotted into the weapon for a highly flexible playing style."
+    ],
+    [
+      "tr",
+      "13090.png Faceworm Queen Leg [2] | Trapper, Warger | high ATK for autowarg, the earthquake helps proc Lucky Day."
+    ],
+    [
+      "tr",
+      "1230.png Ice Pick † | Warger | good for autowarg against high DEF target. can be slotted or malangdo enchanted (can't be both)."
+    ],
+    [
+      "tr",
+      "1223.png Fortune Sword | Trapper, Warger | Perfect Dodge +20. A good weapon for pull/tanking purposes. Malangdo Enchants can be done on the dagger."
+    ],
+    [
+      "tr",
+      "1228.png Combat Knife | Warger, WoE | A good weapon for WoE, PVP or tanking demi-human monsters."
+    ],
+    [
+      "p",
+      "† Socket Enchant can be done on the gear to add card slot(s)."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Arrow Storm Ranger"
+    ],
+    [
+      "p",
+      "White Wing Set:"
+    ],
+    [
+      "p",
+      "Must wear the full set for maximum Arrow Storm damage. Some players that are able to one-shot monsters within a map without the set may opt for a Raydric Carded garment for more protection however. These gears can also be enchanted in the Mora Village with additional enchant options when the gears are refined to +9 and above."
+    ],
+    [
+      "tr",
+      "Equipment | Location"
+    ],
+    [
+      "tr",
+      "15042.png White Wing Suit [1] | Armor"
+    ],
+    [
+      "tr",
+      "2580.png White Wing Manteau | Garment"
+    ],
+    [
+      "tr",
+      "2479.png White Wing Boots [1] | Footwear"
+    ],
+    [
+      "tr",
+      "2890.png White Wing Brooch | Accessory"
+    ],
+    [
+      "p",
+      "Weapon:"
+    ],
+    [
+      "li",
+      "18110.png Big Crossbow [2] with 4094.png Archer Skeleton Card x2"
+    ],
+    [
+      "p",
+      "When upgraded to a high refine, this bow is the strongest for Arrow Storm and can be very expensive. However, the SP cost of Arrow Storm can be doubled or more when using this, depending on refine rate. Big Crossbow (BXB) can also be enchanted, albeit with considerable chance to destroy said weapon, through the Biolab Enchants. Each Archer Skeleton Card will increase ranged damage by 10%."
+    ],
+    [
+      "p",
+      "Other options that do not have increased SP cost:"
+    ],
+    [
+      "li",
+      "1746.png Elven Bow [1] + 1773.png Elven Arrow"
+    ],
+    [
+      "li",
+      "1726.png Hunter Bow [1] + 1774.png Hunting Arrow (Unslotted Hunter Bow is given for free at the Hunter job change. It can also be NPC bought.)"
+    ],
+    [
+      "p",
+      "Using Elven Bow with Elven Arrows or Hunter Bow with Hunter Arrows adds a 50% ranged damage bonus. These are good options to use, especially if they can one-shot the monsters already. Both arrows can be purchased in Mora (level 100+ to enter, or find a warp there)"
+    ],
+    [
+      "p",
+      "Accessory Options:"
+    ],
+    [
+      "li",
+      "2724.png Medal of Honor (Archer)"
+    ],
+    [
+      "p",
+      "Medal of Honor is a powerful accessory that adds 5% more damage, +300 HP, +60 SP, +1% chance of casting blind on ranged attack, and boosts healing items by 5%. This accessory and other KVM / Valor equipment is usually acquired by saving up Eden Merit Badges and converting into Valor badges. It is also an account bound accessory. For more information, please see Battlegrounds."
+    ],
+    [
+      "li",
+      "2899.png Sound Amplifier [1]"
+    ],
+    [
+      "p",
+      "A Sound Amplifier has a very large boost to a performer skill (Metallic Sound), but can actually be equipped by Rangers as well. The 50% variable cast reduction is very helpful, especially for builds that are not purely Arrow Storm or builds with low INT. Do note that without a 4077.png Phen Card, casting skills such as Arrow Storm can be interrupted. If the party has a dedicated tank, and the player is experienced at avoiding monsters, a Phen may not always need to be equipped (hotkeying a Phen accessory is necessary though in case the player does get mobbed with monsters). Another option is to put a Phen Card into the Sound Amplifier accessory of course."
+    ],
+    [
+      "p",
+      "Other Phen Options:"
+    ],
+    [
+      "li",
+      "2671.png Bow Thimble [1] with 4077.png Phen Card"
+    ],
+    [
+      "li",
+      "2790.png Bradium Brooch [1] with 4077.png Phen Card"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Auto-Warg Ranger"
+    ],
+    [
+      "p",
+      "The objective of this build is to ensure 100% critical rate and max aspd (193 ASPD) to hitlock an enemy (that is, to flinch an enemy by attacking at quick and regular intervals so that it can not move towards the attacker). Therefore, equipments that increase ASPD, CRIT and LUK are very important for this build."
+    ],
+    [
+      "p",
+      "There is a very large selection of ASPD gear available in the game. And with the addition of new cards and gears, White Wing Set is no longer a necessity for auto warg builds as it will proc double strafe skill which may break the hitlock on an enemy. Some of the gears that may prove useful for this build are as follows:"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "Garments"
+    ],
+    [
+      "li",
+      "2576.png Heroic Backpack [1]"
+    ],
+    [
+      "p",
+      "An all rounder garment to increase ASPD, Ranged Damage, Neutral Resistance, Critical Damage when used with 90 AGI/DEX/VIT/LUK respectively."
+    ],
+    [
+      "li",
+      "2589.png Fallen Angel Wings [1]"
+    ],
+    [
+      "p",
+      "A garment that can be enchanted to greatly raise certain stats. The list of enchants is further explained in Fallen Angel Wing Enchants"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "Footgears"
+    ],
+    [
+      "li",
+      "22002.png Temporal Agility Boots"
+    ],
+    [
+      "p",
+      "A footgear that is very effective at increasing attack speed. Can also be enchanted with various Old Glast Heim Enchantment."
+    ],
+    [
+      "li",
+      "22005.png Temporal Luck Boots"
+    ],
+    [
+      "p",
+      "A footgear that is selected to maximize critical damage. Excellent when used with 120 base LUK for +30% critical damage. Can also be enchanted with various Old Glast Heim Enchantment."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "Accessories"
+    ],
+    [
+      "li",
+      "28433.png Luminous Stone [1]"
+    ],
+    [
+      "p",
+      "An accessory that greatly increase your critical damage for a total of 32%."
+    ],
+    [
+      "li",
+      "2910.png Bakonawa Agimat Tattoo"
+    ],
+    [
+      "p",
+      "An accessory that is very effective at increasing attack speed and damage, with +10% ASPD and +7% damage. Does not have a slot however."
+    ],
+    [
+      "li",
+      "28575.png Verus Core [1]"
+    ],
+    [
+      "p",
+      "Works like Bakonawa Tattoo, with 10% ASPD, 5% damage to all elements and Perfect Hit +20%. Has slot"
+    ],
+    [
+      "li",
+      "2772.png Glorious Ring"
+    ],
+    [
+      "p",
+      "A good all-rounder purpose to increase +5% ASPD and 10% elemental resist from Fire, Earth, Wind and Water element attacks. Obtainable from KVM Battlegrounds for 1200 KVM points."
+    ],
+    [
+      "li",
+      "2790.png Bradium Brooch [1]"
+    ],
+    [
+      "p",
+      "Another option for ASPD and also has a slot. This item can be obtained for free by completing the Doha's Secret Orders quest. This quest only requires level 90 to begin the prerequisites but it is strongly recommended to reach a higher level (125+) first, or get help from a high level friend, as the monsters in this quest are level 130-135."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "Cards"
+    ],
+    [
+      "li",
+      "4466.png Beholder Master Card"
+    ],
+    [
+      "li",
+      "4387.png Ancient Mimic Card"
+    ],
+    [
+      "li",
+      "4396.png Odium of Thanatos Card"
+    ],
+    [
+      "li",
+      "4595.png Cenere Card"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Trap Ranger"
+    ],
+    [
+      "p",
+      "Headgears /"
+    ],
+    [
+      "dd",
+      "Headgear (Top):"
+    ],
+    [
+      "li",
+      "5208.png Rideword Hat [1]"
+    ],
+    [
+      "li",
+      "18652.png Vanargand Helm [1]: These helps with SP recovery and a small amount of HP recovery."
+    ],
+    [
+      "li",
+      "18892.png UFO Poring Hat [1]: This gives +5 perfect dodge and other additional various stats."
+    ],
+    [
+      "li",
+      "5363.png Abysmal Knight Helm [1]Good helm to help tanking against demi human and boss monsters."
+    ],
+    [
+      "li",
+      "18878.png Palace Guard Cap [1]Good helm to help tanking."
+    ],
+    [
+      "dd",
+      "/"
+    ],
+    [
+      "dd",
+      "Headgear (Middle):"
+    ],
+    [
+      "li",
+      "5788.png 3D Glasses: This gives 5% neutral resist to help tanking."
+    ],
+    [
+      "li",
+      "5402.png Mischievous Fairy: This gives good +3 perfect dodge."
+    ],
+    [
+      "li",
+      "18599.png Black Devil Mask: Good +2 increase to all stats."
+    ],
+    [
+      "li",
+      "19083.png Mask of Hero: Extra 10 vit, good for tanking."
+    ],
+    [
+      "dd",
+      "/"
+    ],
+    [
+      "dd",
+      "Headgear (Lower):"
+    ],
+    [
+      "li",
+      "5394.png Chewing Gum: Good for farming since this the item drop increase procs a lot when mobbing."
+    ],
+    [
+      "li",
+      "5574.png Well chewed pencil: extra 2 dex for trap damage."
+    ],
+    [
+      "li",
+      "18917.png 99 Love Balloons: Good +1 increase to all stats."
+    ],
+    [
+      "li",
+      "18670.png Handkerchief in Mouth: Good +3% demi human resistance for PVP and WOE purpose."
+    ],
+    [
+      "dd",
+      "/"
+    ],
+    [
+      "dd",
+      "Headgear Cards:"
+    ],
+    [
+      "li",
+      "Any status resistance card especially to counter bleeding, stun and silence. Incubus Card. Arcangeling card."
+    ],
+    [
+      "p",
+      "/ Weapon"
+    ],
+    [
+      "li",
+      "1208.png Main Gauche [4] + 4115.png Hunter Fly Card x 4: Four cards add up to a total of 12% chance to restore 60% damage as HP. This eliminates the use of Healing Items when leveling. Note that these stack additively with the Rideword Hat and Vanargand Helm."
+    ],
+    [
+      "li",
+      "28717.png Valkyrie Knife [4] + 4115.png Hunter Fly Card x 4: Better version of main gauche with similar utility."
+    ],
+    [
+      "li",
+      "1223.png Fortune Sword: Good +20 perfect dodge for tanking."
+    ],
+    [
+      "li",
+      "1228.png Combat Knife: Good for PVP, WOE or tanking demi human monsters."
+    ],
+    [
+      "p",
+      "/ Armor"
+    ],
+    [
+      "li",
+      "2390.png Improved Tights [1]: Pretty good armor that gives total 8 perfect dodge if paired with * 2749.png Linen Glove [1]."
+    ],
+    [
+      "li",
+      "15014.png Ebone Armor [1]: Good defense, but very heavy."
+    ],
+    [
+      "li",
+      "2357.png Valkyrian Armor [1]: Good defense and unbreakable."
+    ],
+    [
+      "li",
+      "15052.png Bakonawa Scale Armor (Bayani) [1]: This gives +2 increase to all stats and +1% boss damage resist every 2 upgrades."
+    ],
+    [
+      "li",
+      "15103.png Kirin Armor [1]: Slotted holy armor for elemental tanking purpose."
+    ],
+    [
+      "li",
+      "2371.png Pantie [1]: To be combined with Etran's Undershirt for tanking purpose."
+    ],
+    [
+      "dd",
+      "/"
+    ],
+    [
+      "dd",
+      "Armor Cards:"
+    ],
+    [
+      "li",
+      "Any elemental armor card. Marc card. Pecopeco card."
+    ],
+    [
+      "p",
+      "/ Shield"
+    ],
+    [
+      "li",
+      "2115.png Valkyrja's Shield [1]: Best shield with extra 20% resistance to fire, water, holy and dark element."
+    ],
+    [
+      "li",
+      "2147.png Round Buckler [1]: Good shield with good defense."
+    ],
+    [
+      "li",
+      "2138.png Bradium Shield [1]: Good shield with good defense and extra 500 HP. Quite heavy."
+    ],
+    [
+      "li",
+      "2168.png Immune Shield [1]: Good shield to resist neutral attacks."
+    ],
+    [
+      "li",
+      "28902.png Mad Bunny Shield [1]: Reflect is nice to help proc autocast, also cast time uninterruption is good. The unslotted version has +3 ASPD addition."
+    ],
+    [
+      "li",
+      "28910.png Imuke Upper Shield [1]: Good shield to resist ranged attacks."
+    ],
+    [
+      "dd",
+      "/"
+    ],
+    [
+      "dd",
+      "Shield Cards:"
+    ],
+    [
+      "li",
+      "4413.png Hodremlin Card or 4253.png Alice Card or every racial resist card available"
+    ],
+    [
+      "p",
+      "/ Garment"
+    ],
+    [
+      "li",
+      "2524.png Valkyrian Manteau [1]: Good perfect dodge, make sure to upgrade it."
+    ],
+    [
+      "li",
+      "2576.png Heroic Backpack [1]: Very versatile garment. Make sure you pump stats to 90 and to upgrade to +7 and +9 to get the benefit, and a nice addition of [[Greed}}"
+    ],
+    [
+      "li",
+      "2554.png Nidhoggur's Shadow Garb [1]: Nice garment to provide extra SP, element resistance and small SP leeching."
+    ],
+    [
+      "li",
+      "20718.png Giant Faceworm Skin [1]: Nice garment to combined with temporal boots for extra HP and SP, aim for dex, int or vit enchant."
+    ],
+    [
+      "li",
+      "20797.png Etran's Undershirt [1]: Nice garment to combine with Pantie and Deviling card for tanking purpose."
+    ],
+    [
+      "dd",
+      "/"
+    ],
+    [
+      "dd",
+      "Garment Cards:"
+    ],
+    [
+      "li",
+      "4133.png Raydric Card: 'default' card to for all purpose since it provides 20% neutral resist."
+    ],
+    [
+      "li",
+      "4174.png Deviling Card: More superior than raydric card since it provides 50% neutral resist, but with drawback of extra 50% damage increase from other element."
+    ],
+    [
+      "li",
+      "4285.png Choco card: Nice +5 perfect dodge card."
+    ],
+    [
+      "p",
+      "/ Footwear"
+    ],
+    [
+      "li",
+      "2423.png Variant Shoes"
+    ],
+    [
+      "li",
+      "22014.png Enhanced Variant Shoes [1]: Nice shoes with added HP and SP for survivability."
+    ],
+    [
+      "li",
+      "22004.png Temporal Dex Boots: Pretty nice 3 dex addition for every 3 upgrades."
+    ],
+    [
+      "li",
+      "22003.png Temporal Vit Boots: Nice 300 HP addition ever 3 upgrades and extra 8% HP at 120 vit for survivability."
+    ],
+    [
+      "li",
+      "22172.png Gray Wing Boots"
+    ],
+    [
+      "dd",
+      "/"
+    ],
+    [
+      "dd",
+      "Footwear Hidden Slot Enchants:"
+    ],
+    [
+      "li",
+      "4879.png Hawkeye: +200 dex fo 5 seconds is a huge increase in trap damage (doubling trap damage if you have 100 dex and int). But 250 SP cost is quite a lot. Make sure to bring SP healing items and SP leech gears."
+    ],
+    [
+      "li",
+      "4880.png Lucky Day: +200 luk for 5 seconds with no drawback is very nice."
+    ],
+    [
+      "li",
+      "4878.png Muscle Fool: +1000 DEF boots for 5 seconds is a huge assistance when tanking. Note that even though it reduces weapon atk and matk by 50%, it barely affects trap damage since trap damage mostly coming from int and dex."
+    ],
+    [
+      "dd",
+      "/"
+    ],
+    [
+      "dd",
+      "Footwear Cards:"
+    ],
+    [
+      "li",
+      "Any cards that increase max HP to help mobbing."
+    ],
+    [
+      "p",
+      "/ Accesories"
+    ],
+    [
+      "li",
+      "2749.png Linen Glove [1]: good if paired with 2390.png Improved Tights [1] for total 8 perfect dodge."
+    ],
+    [
+      "li",
+      "2949.png Silversmith Bracelet [1]: perfect accessory granting +1 to all stats and spell breaker skill."
+    ],
+    [
+      "li",
+      "2772.png Glorious Ring: nice accessory to reduce fire, water, earth and wind element by 10%."
+    ],
+    [
+      "li",
+      "28411.png Emerald Earrings [1]: extra +5 int, dex and agi."
+    ],
+    [
+      "li",
+      "28410.png Sapphire Wrist [1]: extra +5 int, dex and luk."
+    ],
+    [
+      "dd",
+      "/"
+    ],
+    [
+      "dd",
+      "Accessory Cards:"
+    ],
+    [
+      "li",
+      "4051.png Yoyo Card: nice +5 perfect dodge"
+    ],
+    [
+      "li",
+      "4991.png Kafra Blossom: nice card to reduce fire, water, earth and wind element by 10% (and another 10% by chance)"
+    ]
+  ]
+}

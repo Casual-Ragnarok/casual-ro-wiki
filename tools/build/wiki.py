@@ -48,11 +48,17 @@ def records():
                     r['images'].append(pic)
             yield dict(r,source=source,region=region,mode='摘要',checked=r['checked'])
     names.update({'taekwon master':'拳圣','taekwon kid':'跆拳少年','swordman':'剑士','high priest':'神官','scholar':'智者','high wizard':'超魔导师','sniper':'神射手','assassin cross':'十字刺客','lord knight':'骑士领主','novice':'初心者','summoner':'召唤师 杜兰族','rebirth':'转生','super novice':'超级初心者','eden group':'伊甸园','kagerou':'影狼','oboro':'胧'})
+    careers=read('sources/iro-careers.json')
+    redirects={x['redirect'] for x in careers.values() if 'redirect' in x}
     for slug,refs in sorted(read('sources/iro-links.json').items()):
         if not slug or slug.startswith(('/', '.')) or ':' in slug or '..' in slug: raise ValueError(slug)
+        if slug in redirects:continue
+        meta=careers.get(slug,{})
         title=slug.replace('_',' ')
         tags=[zh for en,zh in names.items() if title.lower()==en or title.lower().startswith(en+' ')]
         if 'Job_Change' in slug: cat='转职'
+        elif slug=='Eden_Group_Equipments_Quests':cat='任务相关'
+        elif meta:cat='职业相关' if slug in ('Kafra','Training_Grounds','Weight_Limit','Madogear','Arrows') else '任务技能'
         elif 'Skill_Quest' in slug or 'Quest_Skills' in refs: cat='任务技能'
         elif 'Instances' in refs: cat='副本相关'
         elif 'Daily_Quest' in refs: cat='日常相关'
@@ -65,8 +71,9 @@ def records():
         facts={}
         if path.exists():
             raw=read(path)
-            if raw.pop('url')!=url or not isinstance(raw['revision'],int):raise ValueError(path)
+            if raw.get('url')!=url or not isinstance(raw['revision'],int):raise ValueError(path)
             acquisition.media(raw)
+            raw.pop('url')
             if raw.get('grids') or raw.get('sections') or raw.get('topics') or raw.get('images') or raw['fields'] or raw['coordinates'] or raw['entities']:
                 for group in raw['fields']:
                     for section,label,value in group:
@@ -74,15 +81,27 @@ def records():
                 for mapname,x,y in raw['coordinates']:
                     if not mapname or not isinstance(x,int) or not isinstance(y,int):raise ValueError(path)
                 facts['facts']=raw
+        if meta:
+            tags=list(dict.fromkeys([meta['name'], '国际服'+meta['name'],*tags]))
+            facts['careerTitle']=meta['name']
+            if 'tier' in meta:facts['jobTier']=meta['tier']
+            if 'redirect' in meta:
+                other=meta['redirect']
+                alt='https://irowiki.org/wiki/'+other
+                target=read('database/iro-text/'+hashlib.sha256(alt.encode()).hexdigest()[:24]+'.json')
+                if target['revision']!=raw['revision']:raise ValueError('Recheck iRO redirect '+other)
+                tags.extend([other.replace('_',' '),'iro.link.'+other])
+                facts['redirectFrom']=alt
         yield dict(id='iro.link.'+slug,title=title,aliases=tags,category=cat,source='iRO Wiki',region='iRO',
-                   mode=('结构数据' if any(raw.get(k) for k in ('images','fields','coordinates','entities','grids','step_index')) else '目录索引') if facts else '外链',refs=refs,url=url,indexed='2026-12-25',**facts)
+                   mode=('结构数据' if any(raw.get(k) for k in ('images','fields','coordinates','entities','grids','step_index')) else '目录索引') if facts else '外链',refs=refs,url=url,indexed='2026-12-26' if meta else '2026-12-25',**facts)
 def build():
     rows=list(records())
     ids=set()
     for r in rows:
         if not r['title'] or not r['id'] or r['id'] in ids: raise ValueError(r)
         ids.add(r['id'])
-    rows.sort(key=lambda r: (['摘要','结构数据','目录索引','外链'].index(r['mode']),r['category']!='四转',r['id']!='kr.job.4258'))
+    from job_pages import order
+    rows.sort(key=order)
     from collections import Counter
     report={'counts':dict(Counter(r['mode'] for r in rows)),
             'tables':sum(len(r['facts']['fields']) for r in rows if 'facts' in r),
@@ -92,10 +111,25 @@ def build():
         report['entity_counts'][kind]=len({k for r in rows for k in r.get('facts',{}).get('entities',{}).get(kind,{})})
     for r in rows:
         if r['mode']=='外链':
+            if (ROOT/'database/iro-text'/(hashlib.sha256(r['url'].encode()).hexdigest()[:24]+'.json')).exists():continue
             name=hashlib.sha256(r['url'].encode()).hexdigest()[:24]+'.json'
             report['no_supported_fields' if (ROOT/'database/pages'/name).exists() else 'unavailable'].append(r['url'])
     recipes=acquisition.build(rows,report)
     wiki_index.build(rows)
+    report['counts']=dict(Counter(r['mode'] for r in rows))
+    articles=[r for r in rows if 'reading' in r]
+    report['iro_text']={
+        'links':sum(r['source']=='iRO Wiki' for r in rows)+sum('redirectFrom' in r for r in rows),
+        'redirects_merged':sum('redirectFrom' in r for r in articles),
+        'pages':len(articles),
+        'blocks':sum(r['reading']['blocks'] for r in articles),
+        'unique_revisions':len({r['reading']['revision'] for r in articles}),
+        'bilingual':sum(bool(r['reading'].get('zhBlocks')) for r in articles),
+        'short_references':[r['id'] for r in articles if r['reading'].get('brief')],
+        'zh_routes':sum(w['source'].startswith('iRO Wiki') for r in rows for w in r.get('walkthroughs',[]))
+    }
+    docs={doc['key']:doc for r in rows for doc in r.get('documents',[])}
+    report['job_documents']={'files':len(docs),'pages':sum(doc['pages'] for doc in docs.values())}
     walks=[w for r in rows for w in r.get('walkthroughs',[])]
     report['walkthroughs']={'pages':sum(bool(r.get('walkthroughs')) for r in rows),
                             'routes':len(walks),'steps':sum(len(w['steps']) for w in walks),

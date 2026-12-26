@@ -1,0 +1,793 @@
+{
+  "url": "https://irowiki.org/wiki/Basic_Game_Control",
+  "revision": 87236,
+  "history": "https://irowiki.org/wiki/Basic_Game_Control?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "Keyboard and Mouse Usage"
+    ],
+    [
+      "p",
+      "RO's character movement is entirely controlled by the mouse. The keyboard is used for chatting, typing manual commands, changing the camera angle, and using skills quickly. Jumping in Ragnarok Online is not possible with the exception of the TaeKwon class."
+    ],
+    [
+      "h3",
+      "Mouse Controls"
+    ],
+    [
+      "p",
+      "The mouse controls the following actions in RO:"
+    ],
+    [
+      "li",
+      "Movement: Left-click a cell to move to it. Hold down the left mouse button for continuous movement. If the cell is not highlighted or is highlighted in red, that place is impossible to reach."
+    ],
+    [
+      "li",
+      "Camera:"
+    ],
+    [
+      "li",
+      "Changing the side view: Hold down the right mouse button and the cursor will become two arrows curving left and right. Move the mouse left [while holding the right mouse button] and the camera will rotate around the character to the left. Likewise, moving the mouse right will rotate the camera to the right."
+    ],
+    [
+      "li",
+      "Changing magnification: Roll the mouse-wheel to zoom in and out. To do this without a mouse-wheel, hold the Ctrl key, right mouse button, and move the mouse."
+    ],
+    [
+      "dt",
+      "Changing the overview;;"
+    ],
+    [
+      "dt",
+      "Hold the Shift key and move the mouse (wheel) up/down to change the height of the camera. To lower the height of the camera even more, hold both Ctrl + Shift and move the mouse (wheel) up/down."
+    ],
+    [
+      "li",
+      "Resetting to the default view: Quickly right-click twice to reset the view to face north. Hold the Shift key and quickly right-click twice to reset the camera's position."
+    ],
+    [
+      "li",
+      "Character Interaction: Right-click another character and a window will pop up with a list of actions to choose from. Some options only appear under certain circumstances."
+    ],
+    [
+      "li",
+      "Item/Skill Description: Right-click an item or skill and a window will pop up giving detailed information on that particular item or skill."
+    ],
+    [
+      "li",
+      "Drag-n-Drop: Allows the player to equip items, move items to the trade window or Kafra storage window, or drop items on the ground for someone else to pick up. The player can also drag-n-drop skills into the shortcut bar. NOTE: Drag-n-drop may be blocked if your equipment window is open."
+    ],
+    [
+      "li",
+      "Auto-Follow another character: Hold Shift and right click on the target player to auto-follow him/her. This character will keep following the target until you attack or use a targeted skill. Note that /noctrl and /noshift need to be disabled in order to work."
+    ],
+    [
+      "li",
+      "Showing items description in chat window: Hold Shift and left click an item to send a clickable item link to the chat window, where other player can click on the item link to view the description."
+    ],
+    [
+      "li",
+      "Transferring items between active window: Hold Alt and right click an item in inventory to send it to active Kafra Storage/cart/trade window (also works the other way, except for the trade window). Can also be used to put items from cart to vending window (or remove it)."
+    ],
+    [
+      "li",
+      "Identifying items: Hold Ctrl and right click an unidentified item to identify it (need a Magnifier in inventory)."
+    ],
+    [
+      "h3",
+      "Keyboard Controls"
+    ],
+    [
+      "p",
+      "By default, F1 to F9 keys are used for quick access to most-used skills, items, and equipments. Chat anytime by typing in the dialog box and then pressing enter. Battlemode (/bm) significantly changes this aspect and is detailed below in the \"In-Game Commands\" section. The keyboard is not used to move your character."
+    ],
+    [
+      "tr",
+      "UI Shortcut | Description"
+    ],
+    [
+      "tr",
+      "ALT + V | Opens the basic information window which shows the character name, class, LV & JLV EXP in %, current HP/Max HP, current SP/Max SP, current weight/max weight, and Zeny. Other windows can also be opened from here."
+    ],
+    [
+      "tr",
+      "ALT + B | Opens the instance window."
+    ],
+    [
+      "tr",
+      "ALT + E | Opens the current inventory window. Tabs on the left control what section is displayed. From top to bottom, the sections can be described as usable items, equipment, miscellaneous, and favorite items respectively."
+    ],
+    [
+      "tr",
+      "ALT + Q | Opens the equipment and status window. Merchant -type and Super Novice classes can open the cart window or un-equip the cart here."
+    ],
+    [
+      "tr",
+      "ALT + W | Opens the cart window. This window is only accessible by a Merchant -type or Super Novice with a cart equipped."
+    ],
+    [
+      "tr",
+      "ALT + U | Opens the quest window. Shows your current progress on various quests."
+    ],
+    [
+      "tr",
+      "ALT + R | Opens the homunculus window. This window is only accessible by Alchemists ."
+    ],
+    [
+      "tr",
+      "ALT + J | Opens the pet window. This window is only accessible by pet owners."
+    ],
+    [
+      "tr",
+      "ALT + S | Opens the skill window. From here, skills can be used and learned/improved. Also, skill icons can be dragged to the shortcut bar."
+    ],
+    [
+      "tr",
+      "ALT + Z | Opens the party window."
+    ],
+    [
+      "tr",
+      "ALT + H | Opens the friends window which shows friends' online status."
+    ],
+    [
+      "tr",
+      "ALT + O | Opens the options window where the volume for background music and effects can be adjusted. The UI skin can also be changed here."
+    ],
+    [
+      "tr",
+      "ALT + C | Creates a chatroom."
+    ],
+    [
+      "tr",
+      "ALT + L | Displays different emoticons. Clicking the 'macro' button opens a window where different emotes or phrases can be assigned to ALT + # keys."
+    ],
+    [
+      "tr",
+      "ALT + M | Opens the macro window."
+    ],
+    [
+      "tr",
+      "ALT + Y | Displays a list of commands available."
+    ],
+    [
+      "tr",
+      "ALT + G | Opens the Guild window."
+    ],
+    [
+      "tr",
+      "CTRL + R | Opens the mercenary window."
+    ],
+    [
+      "tr",
+      "ALT + T | Switches between passive and aggressive modes for homunculii."
+    ],
+    [
+      "tr",
+      "CTRL + T | Switches between passive and aggressive modes for mercenaries."
+    ],
+    [
+      "tr",
+      "F10 | Cycles through the height of the chat window. The mouse can also be used to change the window height."
+    ],
+    [
+      "tr",
+      "ALT + F10 | Toggles the chat window."
+    ],
+    [
+      "tr",
+      "F11 | Exit all windows except Basic Info and chat window."
+    ],
+    [
+      "tr",
+      "F12 | Cycles through sets of shortcuts in the shortcut bar. Cycling goes through Shortcuts Sets 1, 2, 3, 4, and off."
+    ],
+    [
+      "tr",
+      "ALT + ` | Opens the quick menu info."
+    ],
+    [
+      "tr",
+      "TAB | With chat bar active: switches between recipient box and message box. / With skill window active: switches between 1st class, 2nd class, 3rd class, and miscellaneous skill window."
+    ],
+    [
+      "tr",
+      "INSERT | Makes the character sit down or stand up."
+    ],
+    [
+      "tr",
+      "CTRL + TAB | Cycles through how the mini-map is displayed through off, semi-transparency, and no transparency."
+    ],
+    [
+      "tr",
+      "CTRL + ~ | Opens the in-game World Map . Displays your location as well as that of party members. This shortcut is different in some keyboard configurations, for others visit the World Map page."
+    ],
+    [
+      "tr",
+      "ALT + END | Toggles the player's Health, SP, and AP bars."
+    ],
+    [
+      "tr",
+      "CTRL + END | Toggles other players' transparency (handy for crowded towns)."
+    ],
+    [
+      "tr",
+      "ALT + HOME | Toggles the Ground Cursor."
+    ],
+    [
+      "h2",
+      "In-Game Commands"
+    ],
+    [
+      "li",
+      "Messages prefixed with '%' will be sent only to your party"
+    ],
+    [
+      "li",
+      "Messages prefixed with '$' will be sent only to your guild"
+    ],
+    [
+      "li",
+      "/set1 — Alias for /skillfail, /showname, /noctrl, and /window"
+    ],
+    [
+      "li",
+      "/set2 — Alias for /skillfail, /showname, /noctrl, /q1, /q2, and /window"
+    ],
+    [
+      "li",
+      "/miss — Toggles display of the ‘miss’ animation"
+    ],
+    [
+      "li",
+      "/sit — Makes your character sit or stand"
+    ],
+    [
+      "li",
+      "/stand — Makes your character sit or stand"
+    ],
+    [
+      "li",
+      "/chat — Creates a chat room"
+    ],
+    [
+      "li",
+      "/q — Leaves a chat room"
+    ],
+    [
+      "li",
+      "/memo — Memorizes a location for use with the Warp Portal skill"
+    ],
+    [
+      "li",
+      "/hi <Message> — Sends the specified message to everyone on your friend list"
+    ],
+    [
+      "li",
+      "/quickspell1 or /q1 — Enables the skill on the F9 hotkey by right clicking"
+    ],
+    [
+      "li",
+      "/quickspell2 or /q2 — Enables the skills on the F7 and F8 hotkeys by mouse-scrolling down (F7) and up (F8)"
+    ],
+    [
+      "li",
+      "/quickspell3 or /q3 — Enables /q1 and /q2"
+    ],
+    [
+      "li",
+      "/bangbang — Rotates your character clockwise"
+    ],
+    [
+      "li",
+      "/bingbing — Rotates your character counterclockwise"
+    ],
+    [
+      "li",
+      "/buildinfo — Displays the version of the client"
+    ],
+    [
+      "li",
+      "/doridori — Moves your character's head from side to side"
+    ],
+    [
+      "li",
+      "/h or /help — Lists the in-game commands"
+    ],
+    [
+      "li",
+      "/bgm — Toggles playing of background music"
+    ],
+    [
+      "li",
+      "/sound — Toggles playing of sound effects"
+    ],
+    [
+      "li",
+      "/effect — Toggles the display of anything but basic graphical effects"
+    ],
+    [
+      "li",
+      "/skip — Widens frame skip. This is recommended for players who lag excessively."
+    ],
+    [
+      "li",
+      "/aura — Minimizes the aura effect for level 99 and 175 characters"
+    ],
+    [
+      "li",
+      "/aura2 — Disables the aura effect for level 99 and 175 characters"
+    ],
+    [
+      "li",
+      "/tip — Opens the tip of the day window"
+    ],
+    [
+      "li",
+      "/emblem — Toggles the display of guild emblems"
+    ],
+    [
+      "li",
+      "/bv <0–127> — Sets the background music volume to the specified level"
+    ],
+    [
+      "li",
+      "/v <0–127> — Sets the sound effect volume to the specified level"
+    ],
+    [
+      "li",
+      "/where — Shows your character's location as a map name and set of coordinates"
+    ],
+    [
+      "li",
+      "/am — Allows you to specify a message that will automatically be sent to anyone who sends you a private message while you're unavailable. Enter the command again to mark yourself as available"
+    ],
+    [
+      "li",
+      "/ex <Name> — Blocks public and private messages from the specified character"
+    ],
+    [
+      "li",
+      "/ex — Displays a list all blocked characters"
+    ],
+    [
+      "li",
+      "/in <Name> — Removes the specified character from your blocked list"
+    ],
+    [
+      "li",
+      "/inall — Clears your blocked list"
+    ],
+    [
+      "li",
+      "/exall — Blocks all private messages"
+    ],
+    [
+      "li",
+      "/invite \"<name>\" — Invite a person to your party. Works across different maps."
+    ],
+    [
+      "li",
+      "/refuse — Automatically declines all party invites."
+    ],
+    [
+      "li",
+      "/accept — Disables auto-decline."
+    ],
+    [
+      "li",
+      "/notrade or /nt — Blocks all trade offers and friend requests."
+    ],
+    [
+      "li",
+      "/notalkmsg or /nm — Keeps public chat from being displayed in the chat window."
+    ],
+    [
+      "li",
+      "/notalkmsg2 or /nm2 — Keeps guild and public chat from being displayed in the chat window."
+    ],
+    [
+      "li",
+      "/organize \"<Party Name>\" — Creates a party named <Party Name>."
+    ],
+    [
+      "li",
+      "/leave — Allows one to leave a party."
+    ],
+    [
+      "li",
+      "/guild \"<Guild Name>\" — Creates a guild named <Guild Name>. This requires an Emperium to be in the creator's inventory."
+    ],
+    [
+      "li",
+      "/breakguild \"Guild Name\" — Disbands a guild. Can only be used by the guild leader. All members must be expelled first."
+    ],
+    [
+      "li",
+      "/shopping or /sh — Allows opening vendor windows with one left-click and closing shop windows with one right-click."
+    ],
+    [
+      "li",
+      "/noctrl or /nc — Allows attacking monsters continuously with only one left-click."
+    ],
+    [
+      "li",
+      "/noshift or /ns — Allows targeting monsters or other players in PvP arenas with support skills without having to press the Shift key."
+    ],
+    [
+      "li",
+      "/window or /wi — Makes the RO window being moved snap to another window nearby."
+    ],
+    [
+      "li",
+      "/savechat — Saves the chat."
+    ],
+    [
+      "li",
+      "/battlemode or /bm — Starts Battle mode where the keyboard is used to instantly access shortcut-bar content without using F1~F9. Also, shortcuts of pages in the background can be used."
+    ],
+    [
+      "li",
+      "/alchemist — Shows the top 10 brewing Alchemists in the server."
+    ],
+    [
+      "li",
+      "/blacksmith — Shows the top 10 forging/upgrading Blacksmiths in the server."
+    ],
+    [
+      "li",
+      "/taekwon — Shows the top 10 TaeKwon Kids based on completion of TaeKwon Missions in the server."
+    ],
+    [
+      "li",
+      "/pk — Shows the top 10 slayers in a PK Server."
+    ],
+    [
+      "li",
+      "/<xxx>+ <Number> — <xxx> is the target stat (ie. STR, AGI, VIT, INT, DEX, or LUK). Provided that stat points are available for allocation, this command will increase the target stat by the amount specified. For example: /str+ 5 will increase STR by 5 points. If stat points are insufficient, the client will increase the target stat as much as possible."
+    ],
+    [
+      "li",
+      "/emotion — Lists some of the in-game emotions."
+    ],
+    [
+      "li",
+      "/skillfail or /sf — Turns off \"Skill has Failed\" messages."
+    ],
+    [
+      "li",
+      "/loginout or /li — Turns off guild messages and login messages (ie. \"<Character Name> has logged in/out\" and \"<Character Name> has dis/connected\")."
+    ],
+    [
+      "li",
+      "/fog — Turns fog on and off."
+    ],
+    [
+      "li",
+      "/mineffect or /minimize — Enables less graphically intense effects. This command does not work for Wizard's AoE skills."
+    ],
+    [
+      "li",
+      "/hoai — Switches Homunculus AI between default and custom mode."
+    ],
+    [
+      "li",
+      "/traceai — Saves Homunculus' status as a text file."
+    ],
+    [
+      "li",
+      "/merai — Switches Mercenary AI between default and custom mode."
+    ],
+    [
+      "li",
+      "/font — Switches the position of character name, party name, guild name, guild title, and emblem to above or below character sprites."
+    ],
+    [
+      "li",
+      "/lightmap — Removes shade effects and a majority of lighting effects."
+    ],
+    [
+      "li",
+      "/eqopen — Makes your equipment viewable by anyone."
+    ],
+    [
+      "li",
+      "/battlechat — Activates the battlegrounds chat, with it enabled you can't use normal, party or guild chats."
+    ],
+    [
+      "li",
+      "/hunting — Creates Hunting List in chat window in green text. Unknown what it's used for."
+    ],
+    [
+      "li",
+      "/camera — Turns camera \"smoothing\" off and on."
+    ],
+    [
+      "li",
+      "/tingonly — Disables all sound effects except for the 'ding' sound effect that's played when a character enters a chat room"
+    ],
+    [
+      "li",
+      "/booking — Opens party recruitment listing search window"
+    ],
+    [
+      "li",
+      "/recruit — Opens the party recruitment listing creation window"
+    ],
+    [
+      "li",
+      "/stateinfo — Toggles the display of status icon descriptions"
+    ],
+    [
+      "li",
+      "/showname — (On bRO) Returns to the original font and does not show the name of the character party"
+    ],
+    [
+      "li",
+      "/set3 — Alias for /skillfail, /showname, /noctrl, /window, /loginout, and /shopping."
+    ],
+    [
+      "li",
+      "/navi <map name> <xxx/yyy> — Sets a coordinate destination for the Navigation System."
+    ],
+    [
+      "li",
+      "/monsterhp — Toggles the display of Health bars on monsters."
+    ],
+    [
+      "li",
+      "/quake — Enables or disables screen shaking effects."
+    ],
+    [
+      "li",
+      "/snap — The mouse cursor semi-automatically moves to the target."
+    ],
+    [
+      "li",
+      "/skillsnap — The mouse cursor semi-automatically moves to the target."
+    ],
+    [
+      "li",
+      "/itemsnap — The mouse cursor semi-automatically moves to the loot."
+    ],
+    [
+      "li",
+      "/call — Toggles the ability to be Urgent Called."
+    ],
+    [
+      "li",
+      "/nocosplay — Removes wedding formal wear and other costume effect like Hanbok."
+    ],
+    [
+      "li",
+      "/showshop — Toggles the ability to see/hide vendor shops (handy for crowded towns)."
+    ],
+    [
+      "h2",
+      "Outdated Commands"
+    ],
+    [
+      "p",
+      "The following commands either do not work or were taken out."
+    ],
+    [
+      "li",
+      "/showname — Changes font styles. This command still works on idRO & kRO, however it is not known if there are any other servers besides those two where this command still works."
+    ],
+    [
+      "li",
+      "/w or /who — Shows the current number of players on the server."
+    ],
+    [
+      "li",
+      "/report — Saves chat as a text file."
+    ],
+    [
+      "li",
+      "/loading — Switches the loading screen mode between fixed and randomized."
+    ],
+    [
+      "li",
+      "/bm — Battle Mode."
+    ],
+    [
+      "h2",
+      "GM Commands"
+    ],
+    [
+      "p",
+      "The following commands can only be used by GMs."
+    ],
+    [
+      "li",
+      "/hide — Makes the GM invisible to all players, undetectable by monsters or anti-hide skills."
+    ],
+    [
+      "li",
+      "/kill <name> — Kills the player."
+    ],
+    [
+      "li",
+      "/killall — Kills all players (on the map?)."
+    ],
+    [
+      "li",
+      "/b <message> — Broadcasts a message."
+    ],
+    [
+      "li",
+      "/nb <message> — Broadcasts a message."
+    ],
+    [
+      "li",
+      "/mm <map> — Map Move, allows a GM to move to a map/coordinate"
+    ],
+    [
+      "li",
+      "/shift <name> — moves the GM directly to a player of a given name"
+    ],
+    [
+      "li",
+      "/summon <name> — moves the player to the GM."
+    ],
+    [
+      "li",
+      "/check <character_name> — Sends a list of all the stats of the character_name to the GM in the chat window."
+    ],
+    [
+      "h2",
+      "Macros"
+    ],
+    [
+      "p",
+      "Macros are used to access most used emotes or phrases quickly. Press ALT+M to open the Macros window. Here, a list of shortcuts and the values assigned to them will be displayed. When opening for the first time, default emoticons will be linked to \"ALT + 1\" to \"ALT + 0\". These can be replaced with other emotes, phrases, or in-game commands."
+    ],
+    [
+      "h2",
+      "Communication"
+    ],
+    [
+      "p",
+      "To talk, type in the chat window and press Enter. What is said will be seen by everybody within a certain range. If Battle mode is on, the Enter key must be pressed before chatting."
+    ],
+    [
+      "p",
+      "Some notes on communication:"
+    ],
+    [
+      "li",
+      "To send a message to the party only, type % before the message or press Ctrl + Enter."
+    ],
+    [
+      "li",
+      "To send a message to the guild only, type $ or /gc before the message or press Alt + Enter."
+    ],
+    [
+      "li",
+      "To PM another player, enter the character name into the small box on the left side of the chat window."
+    ],
+    [
+      "li",
+      "To set the chat mode, click on the left bubble at the bottom right corner of the chat window. The right bubble controls the chat window height."
+    ],
+    [
+      "li",
+      "To set 1:1 chat, open the Friends List and go into Friend Setup, the Magnifying Glass button, and customize whether to open a new chat window or not when a friend or non-friend messages you, and whether you want an alarm or not when receiving a 1 on 1 Chat."
+    ],
+    [
+      "h2",
+      "Interaction With Others"
+    ],
+    [
+      "p",
+      "To interact with other players, right-click on a character and choose an action from the list provided."
+    ],
+    [
+      "li",
+      "Common Commands:"
+    ],
+    [
+      "li",
+      "Check (character name)'s Equipment Info — View the target players equipment if they have checked the \"Open equipment\" box on their equipment screen."
+    ],
+    [
+      "li",
+      "Request a deal with (character name) — Allows trading items or Zeny with another character. After the target player accepts the offer to trade, the trade window will appear. Items can be dragged and dropped here for trading. Zeny can also be entered here for trading. Click \"OK\" and then \"Trade\" to confirm."
+    ],
+    [
+      "li",
+      "Ask (character name) to join your party — Allows party leaders to invite characters into the party."
+    ],
+    [
+      "li",
+      "Invite (character name) to Guild — If given the power to recruit players into the guild, this option allows recruiters to invite other characters into the guild. This power to recruit must be given by the guild master."
+    ],
+    [
+      "li",
+      "Open 1:1 Chat — Allows talking to the character privately."
+    ],
+    [
+      "li",
+      "Register as a Friend — Adds the character to the friends list."
+    ],
+    [
+      "li",
+      "Send mail — Write a RODEX mail to the character."
+    ],
+    [
+      "li",
+      "Reject Whispering — If the character is annoying, this command will block that character's PMs and public speech as well."
+    ],
+    [
+      "h2",
+      "Interaction with NPCs"
+    ],
+    [
+      "p",
+      "NPCs are non-player characters. They are not real people but characters programmed into the game. To interact with an NPC, left-click on the target NPC. Note that not all NPCs will talk."
+    ],
+    [
+      "p",
+      "Conversations with NPCs include:"
+    ],
+    [
+      "li",
+      "NPC illustration — Not all NPCs have this."
+    ],
+    [
+      "li",
+      "Dialogue box — This is a window that shows what the NPC is saying."
+    ],
+    [
+      "li",
+      "Interactive dialogue box — Sometimes, this window will appear below the main dialogue box with a selection of what to say to the NPC."
+    ],
+    [
+      "p",
+      "Notable NPCs:"
+    ],
+    [
+      "li",
+      "Kafra Workers — These NPCs are essential to Ragnarok Online and serve the following functions:"
+    ],
+    [
+      "li",
+      "Storage access — Allows items to be stored."
+    ],
+    [
+      "li",
+      "Cart Rentals — Allows Merchant classes to rent carts."
+    ],
+    [
+      "li",
+      "Teleportation — Allows traveling to other cities instantly."
+    ],
+    [
+      "li",
+      "Saving — Allows setting a \"Save Point\". Using a butterfly wing will return the character to this Save Point. Also, should the character die, the player may choose to return to the Save Point."
+    ],
+    [
+      "p",
+      "NOTE: Not all Kafras offer all of these services."
+    ],
+    [
+      "li",
+      "Town Guards — These NPCs are guides and can tell the location of important places in town."
+    ],
+    [
+      "p",
+      "NOTE: While interacting with NPCs, the character cannot move. If a player is moving when activating an NPC dialogue, they will be disconnected."
+    ],
+    [
+      "h2",
+      "Screenshots & Replay"
+    ],
+    [
+      "p",
+      "Screenshots are captured by hitting Print Screen on your keyboard. They are saved as a .jpg in your game installation directory under Screenshots. To record a replayable and sharable \"video\" of your in-game exploits, use the Replay System functionality."
+    ]
+  ]
+}

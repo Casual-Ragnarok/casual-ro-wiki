@@ -1,0 +1,1021 @@
+{
+  "url": "https://irowiki.org/wiki/Warlock",
+  "revision": 86542,
+  "history": "https://irowiki.org/wiki/Warlock?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Warlock"
+    ],
+    [
+      "tr",
+      "Job Base(s): | High Wizard"
+    ],
+    [
+      "tr",
+      "Job Type: | 3-1"
+    ],
+    [
+      "tr",
+      "Job Level: | 70"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Morroc"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 23"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 116"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 0"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +1 +7 +7 +14 +8 +3"
+    ],
+    [
+      "p",
+      "Warlocks are the advanced version of the Wizard class. Their name is often abbreviated and then referred to as just \"WL\". They offer two viable roles: The instant/fast cast killer and the crowd control support. Depending on how well geared a Warlock is they will be either a fallback support class for controlling mobs with Jack Frost or one of the main AoEs with Crimson Rock, Comet and Chain Lightning. The earth element tree offers great PVP capabilities with the ability to strip players of their equipment. Players also have the ability to \"memorize\" skills for instant casting at a later time, which can help with long cast times and reuse delays."
+    ],
+    [
+      "h2",
+      "Job Change Guide"
+    ],
+    [
+      "p",
+      "See Warlock Job Change Guide for detailed information."
+    ],
+    [
+      "h3",
+      "Job Change Quest Skip"
+    ],
+    [
+      "p",
+      "Note that you can now skip this quest (for a fee) by following the instructions here: Job Change Quest Skip"
+    ],
+    [
+      "h2",
+      "Alternate Job Sprite"
+    ],
+    [
+      "p",
+      "At Base Level 170, you can change your Job Sprite to the alternative jRO version by following the instructions found here."
+    ],
+    [
+      "h2",
+      "A Quick Explanation of Spellbook/Release: The basics to playing Warlock"
+    ],
+    [
+      "p",
+      "With the addition of new powerful spells upon job change, players will now have access to 2 spells that allow for instant casting of learned spells. These 2 spells are:"
+    ],
+    [
+      "li",
+      "Reading Spell Book"
+    ],
+    [
+      "li",
+      "Release"
+    ],
+    [
+      "p",
+      "The way this new system of casting works is that a player will have to purchase spellbooks from the Geffen Mage guild (the building where you changed into a mage). Once these spells are in inventory, players can cast Reading Spell Book and choose the spells of the books they currently own to 'memorize'. What this basically does is store up the spells in the warlocks memory to 'Release' when needed at a later time with no casting bar or cooldown delay (yes this bypasses the horrible 1 minute cooldown of Comet. That is where the Release spell comes in. Players will need level 1 Release to cast the memorized spell."
+    ],
+    [
+      "p",
+      "Each Warlock has a number of maximum slots in which they can memorize spells, based on their Base Level, INT and the level of Freezing Spell. Refer to Reading Spell Book for accurate mind slot calculation"
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "p",
+      "See Wizard Skills or High Wizard Skills for 2nd class Skills."
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Reading Spell Book | Warlock can preserve their magic by reading magic books. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Freezing Spell | Increase the amount of spells that can be sealed with the skill Reading Spell Book . | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Intensification | Increasing Ghost-type magic damage and reducing cast time and mana cost of spells. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Radius | Increases the range of Warlock magic skills and decreases their casting time. | 3 | Passive"
+    ],
+    [
+      "tr",
+      "Drain Life | Strikes a single target with magical damage, and absorb some of that damage as HP. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Soul Expansion | Strikes a target at long distance with ghost element damage. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "White Imprison | Imprisons the target temporarily behind a white magic curtain, preventing them from moving. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Stasis | Players in the effective range of the caster, including the caster, cannot cast spells. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Recognized Spell | By gaining a greater understanding of your magic, you can make all of your magic skills deal max damage. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Marsh Of Abyss | Curse a target with the Abyss Curse , slowing their movement. It also decreases the target's Evasion and Physical Defence according to the caster's INT and job level. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Crimson Rock | Summons huge meteorites to deal significant amount of Fire elemental magic damage on a target and it's surroundings. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Hell Inferno | Burns a target and it's surroundings with fire from hell inflicting Fire and Shadow elemental magic damage. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Comet | Summons destructive comet from space to attack all targets within 13x13 AoE that has chance of inflicting Neutral elemental magic damage and Magic Poison status. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Frost Misty | Releases freezing mist over the ground, dealing damage and inflicting Freezing status on all enemies. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Jack Frost | Deals Water elemental damage to a target and surrounding targets. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Chain Lightning | Summons lightning to attack a target. If there is another enemy near the target that is hit by the lightning damage, the lightning will automatically find and damage them. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Sienna Execrate | Causes Petrification status to a single target and all targets nearby. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Earth Strain | Uplifts a wide land and inflicts Earth elemental magic damage to all enemies within skill range. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Release | Throws your active Fire Ball, Water Ball, Lightning Ball and Earth Ball that you currently have summoned to deal damage to a single target. | 2 | Offensive"
+    ],
+    [
+      "tr",
+      "Summon Fire Ball | Summons a ball of Fire near the caster. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Summon Water Ball | Summons a ball of Water near the caster. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Summon Lightning Ball | Summons a ball of Lightning near the caster. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Summon Stone | Summons a ball of Earth near the caster. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Tetra Vortex | Summons 4 elements of ether, to deal 4 hits of magic damage of each element ( Fire , Water , Wind , Earth ). | 10 | Offensive"
+    ],
+    [
+      "tr",
+      "Full Throttle | Fully restores HP when cast and increases movement speed increases for the skill's duration. All stats +20%. | 1 | Active"
+    ],
+    [
+      "h3",
+      "Skill Tree"
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 | +9 | +10 | +11 | +12 | +13 | +14"
+    ],
+    [
+      "tr",
+      "STR | 34 |  |  |  |  |  |  |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "AGI | 8 | 20 | 29 | 40 | 47 | 54 | 58 |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "VIT | 15 | 18 | 24 | 25 | 52 | 57 | 65 |  |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "INT | 1 | 2 | 7 | 12 | 23 | 35 | 36 | 41 | 44 | 45 | 50 | 55 | 60 | 62"
+    ],
+    [
+      "tr",
+      "DEX | 3 | 6 | 13 | 19 | 28 | 39 | 51 | 59 |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "LUK | 31 | 53 | 63 |  |  |  |  |  |  |  |  |  |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From 2nd Class Bare Handed 151 +5 Shield -5 +3 Dagger -7 −3 Rod (One Handed) -5 −2 Rod (Two Handed) -11 −2 | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✔"
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "pre",
+      "NOTE: While all listed gears in this section are viable for usage, it is encouraged to test the item combinations you desire for your character first by going to the iRO Wiki Calculator, consult any knowledgable players in your group or in iRO Wiki Discord, or watch video guides before purchasing any item included in this list."
+    ],
+    [
+      "h3",
+      "Comet Build (2025)"
+    ],
+    [
+      "p",
+      "Comet is the meta skill for Warlocks, it deals neutral damage and hits like a tank. With its vast radius, it is capable of hitting mobs outside the user's screen. In the skill tree, Tetra Vortex helps increase damage if the user is using Four of a Kind armor, else that skill can be left at Lv. 5 as a requirement for Climax."
+    ],
+    [
+      "figcaption",
+      "Ideal Skill Tree"
+    ],
+    [
+      "h4",
+      "Talent / Stats"
+    ],
+    [
+      "tr",
+      "Stat | Amount | Notes"
+    ],
+    [
+      "tr",
+      "Stats"
+    ],
+    [
+      "tr",
+      "STR | 1 | Not needed as such, only for weight capacity."
+    ],
+    [
+      "tr",
+      "AGI | 90 - 110 | AGI needed for Flee and high ASPD, preferably 193."
+    ],
+    [
+      "tr",
+      "VIT | 60 - 72 | For health and survivability."
+    ],
+    [
+      "tr",
+      "INT | 130 | Nothing to look at here, main damage stat. So to the max!!."
+    ],
+    [
+      "tr",
+      "DEX | 125 - 130 | DEX for reducing variable casting time ."
+    ],
+    [
+      "tr",
+      "LUK | 60 - 72 | LUK for extra MATK. 100 Total LUK for Curse Resistance."
+    ],
+    [
+      "tr",
+      "Talents"
+    ],
+    [
+      "tr",
+      "POW | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "STA | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "WIS | 0 | Not needed."
+    ],
+    [
+      "tr",
+      "SPL | 100 | Main talent stat for damage."
+    ],
+    [
+      "tr",
+      "CON | 97 | Secondary talent stat after SPL ."
+    ],
+    [
+      "tr",
+      "CRT | 0 | Not needed."
+    ],
+    [
+      "h4",
+      "Equipment"
+    ],
+    [
+      "tr",
+      "Equip | Best in Slot? | Card Options | Comments"
+    ],
+    [
+      "tr",
+      "Headgear (Upper)"
+    ],
+    [
+      "tr",
+      "19272.png +10 or more Garden of Eden [1] | ❌ | Card Plaga Card 27310.png | Source for 100% Magic Defense Penetration, damage and some VCT stats"
+    ],
+    [
+      "tr",
+      "400566.png +10 or more Awaking Bloom [1] | ❌ | Does not have Magic Defense Penetration , will need from other sources. Good source of damage increase, damage reduction from mobs and VCT stats."
+    ],
+    [
+      "tr",
+      "400179.png +12 or more Helm of Faith II (Warlock) [1] | ❌ | Does not have Magic Defense Penetration , will need from other sources. Source for Comet and Neutral damage increase and also has 0.5s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "400146.png +11 or more Thanatos Magic Helmet [1] | ❌ | Does not have Magic Defense Penetration , will need from other sources."
+    ],
+    [
+      "tr",
+      "400145.png +11 or more Thanatos Magic Helmet-LT [1] | ❌ | Does not have Magic Defense Penetration , will need from other sources."
+    ],
+    [
+      "tr",
+      "400697.png +13 or more Full Faith Crown [1] | ❌ | Does not have Magic Defense Penetration , will need from other sources. SPL / S.MATK / MATK Bonuses, 0.7s fixed casting time reduction and quite some damage increase."
+    ],
+    [
+      "tr",
+      "18978.png +10 or more Old Magic Stone Hat [1] | ✅ | Card Plaga Card 27310.png Enchanted with 29075.png Magic Essence Lv. 5 or more | Does not have Magic Defense Penetration , will need from other sources. Account Bound and can be crafted, refer Nightmare Biolabs Headgear Quests . Max HP / SP / MATK Bonuses, and can be enchanted with Magic Essense to obtain fixed casting time reduction and quite some damage increase. Pairs up with Document Mage , for some good damage increase."
+    ],
+    [
+      "tr",
+      "Headgear (Middle)"
+    ],
+    [
+      "tr",
+      "2202.png Sunglasses [1] | ❌ | Card Plagarion Card 300251.png | Cheaper option, set effect with Mob Scarf ."
+    ],
+    [
+      "tr",
+      "410216.png Ears of Abyss | ❌ | None | Good source of MATK based on sum of AGI and INT ."
+    ],
+    [
+      "tr",
+      "19380.png Floating Ball | ❌ | None | Good source of MATK and some MATK % versus boss monsters. Needs DEX to be 125."
+    ],
+    [
+      "tr",
+      "5966.png Kardui Ear | ❌ | None | Good source of MATK. Also provides Comet cooldown reduction, if paired with Laphine Shield ."
+    ],
+    [
+      "tr",
+      "410254.png Ancient Morocc Noble Jewelry [1] | ❌ | Card Marduk Card 4112.png Card Pharaoh Card 4148.png | Good source of MATK. Also increases damage and helps with ACD reduction if paired with Marduk or Pharaoh card."
+    ],
+    [
+      "tr",
+      "410362.png Exiled Ninja's Eyes [1] | ✅ | Card Plagarion Card 300251.png Card White Lady Card 4372.png | Good source of MATK % and damage against boss monsters."
+    ],
+    [
+      "tr",
+      "Headgear (Lower)"
+    ],
+    [
+      "tr",
+      "28502.png Mob Scarf | ❌ | None | Set effect with Sunglasses ."
+    ],
+    [
+      "tr",
+      "420110.png Old Camouflage Scarf | ❌ | None | For every 10 base levels , increases magical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "420422.png Bat Von Blood | ❌ | None | Some MATK and EXP + 15%. Gives minor fixed HP / SP leech and Greed Lv. 1 ."
+    ],
+    [
+      "tr",
+      "420388.png Grey Wolf Cub in Mouth | ❌ | None | Some talent stats and MHP. For every 10 base levels , increases magical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "420438.png Constellation Orb | ✅ | None | All Stats and Talents +7, helps with damage and VCT stats. For every 10 base levels , increases magical damage against all size monsters by 1%."
+    ],
+    [
+      "tr",
+      "Armor"
+    ],
+    [
+      "tr",
+      "15374.png +9 or more Lunar Eclipse Armor [1] | ❌ | Card Sweet Nightmare Card 27101.png | Some MHP and MSP, also 70% fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "15419.png +9 or more Armor of White Thread [1] | ❌ | Card Sweet Nightmare Card 27101.png | Some MATK and cheap source of 70% Magical Defense Penetration."
+    ],
+    [
+      "tr",
+      "450128.png +10 or more Automatic Armor Type B [1] | ❌ | Card Sweet Nightmare Card 27101.png Enchanted with - 310143.png 2x Automatic Orb (Shadow Spell) 310100.png Automatic Modification Orb (MATK) | Good source of MATK and magic damage."
+    ],
+    [
+      "tr",
+      "450401.png +10 or more Speculation [1] | ❌ | Card Sweet Nightmare Card 27101.png | Good source of MATK, ASPD and magic damage against all sizes enemies."
+    ],
+    [
+      "tr",
+      "450226.png +10 or more Four of a Kind [1] | ❌ | Card Sweet Nightmare Card 27101.png | Good source of INT, MATK, ASPD and Max HP / Max SP."
+    ],
+    [
+      "tr",
+      "450355.png +11 or more Violent Dragon Shadow Armor [1] | ❌ | Card Sweet Nightmare Card 27101.png | Good source of MATK, All Stat +10 for VCT stats and magic damage."
+    ],
+    [
+      "tr",
+      "450338.png +13 Screaming Ghost Party [1] | ❌ | Card Sweet Nightmare Card 27101.png | Good source of damage and All Stats increase for VCT."
+    ],
+    [
+      "tr",
+      "450357.png +14 (A) Violent Dragon Shadow Armor-LT [1] | ✅ | Card Sweet Nightmare Card 27101.png Card Nidhoggur Shadow Card 4456.png | All Stats +12, good source of Max HP / SP, MATK , SPL and CON . Increases magical damage by a LOT , reduces ACD and also provides 0.3s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "640005.png Pride Stone [2] | ❌ | Card Red Pitaya Card 300106.png 300114.png Magic-Poisoned Plaga Card Card Mutating White Knight Card 27384.png | Provides Comet cooldown reduction and also increases its damage."
+    ],
+    [
+      "tr",
+      "640019.png Adulter Fides Two-handed Staff [2] | ❌ | Good source of damage increase."
+    ],
+    [
+      "tr",
+      "640027.png Iron Staff-LT [2] | ❌ | TBA ."
+    ],
+    [
+      "tr",
+      "640021.png Vivatus Fides Two-handed Staff [2] | ❌ | TBA ."
+    ],
+    [
+      "tr",
+      "550021.png +10 or more Deus Ex Machina [3] | ✅ | Card Red Pitaya Card 300106.png 300114.png Magic-Poisoned Plaga Card Card Mutating White Knight Card 27384.png Card Dracula Card 4134.png | Good all round staff with LOTS of damage and INT bonuses. Also provides 70% fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "Shield"
+    ],
+    [
+      "tr",
+      "28941.png +10 or more Excelion Shield [1] | ❌ | Card Mutating Khalitzburg Card 27385.png | Max HP / SP and some MATK."
+    ],
+    [
+      "tr",
+      "460015.png +10 or more Automatic Shield I [1] | ❌ | Card Mutating Khalitzburg Card 27385.png | Good source of MHP / MSP % and every refine level provides 5% physical and magical defense penetration."
+    ],
+    [
+      "tr",
+      "2198.png +7 or more Laphine Shield [1] | ❌ | Card Mutating Khalitzburg Card 27385.png | Provides some MATK and 20 seconds Comet cooldown reduction when paired with Kardui Ear ."
+    ],
+    [
+      "tr",
+      "460077.png +11 or more God-Devouring Demonic Shield [1] | ❌ | Card Mysteltainn Card 4207.png | Good source of MATK , tons of ASPD and some magical damage increase."
+    ],
+    [
+      "tr",
+      "460092.png +14 (D) or more Ancient Prontera Book [1] | ✅ | Card Mutating Khalitzburg Card 27385.png | Good source of MATK and all property magical damage increase. If equipped with White Lady in headgear, INT / SPL + 30. There's a 7% chance to activate INT + 70 and SPL + 70 for 10 seconds when dealing magical damage."
+    ],
+    [
+      "tr",
+      "Garment"
+    ],
+    [
+      "tr",
+      "20991.png +11 or more Fairy of Eden [1] | ❌ | Card Purple Pitaya Card 300123.png 300552.png Tai-Zi and Niflheim Card | Good source of ASPD / MATK, VCT stats and DEF / MDEF. If equipped with Wizard of Veritas in weapon, INT + 40."
+    ],
+    [
+      "tr",
+      "480175.png +9 Reforming Magic Cloak [1] | ❌ | Good source of ASPD , MATK and magical damage increase."
+    ],
+    [
+      "tr",
+      "480188.png +11 or more Valkyrie Curse Blight [1] | ❌ | Good source of Max HP / SP, ACD and magical damage increase. Also provides All Stats + 10 and reduces damage taken from Ghost property attack."
+    ],
+    [
+      "tr",
+      "480317.png +9 Magic Compressor [1] | ❌ | Good source of ASPD , INT , ACD and magical damage increase."
+    ],
+    [
+      "tr",
+      "480291.png +13 or more Hero's Grace [1] | ❌ | Good source of MATK and other talent stats. Also increases damage against all size monsters and provides ACD reduction. Lacks All Stats +10 like in other garments, so will have to be compensated for variable casting time calculations with base stats."
+    ],
+    [
+      "tr",
+      "480536.png +14 (A) Will of Karasu [1] | ❌ | Good source of MATK and some damage reduction from Normal and Boss monsters. Provides All Stats + 43 , SPL +26 and 14% ACD reduction. Increases all property magical damage by 60%. Also provides 0.5 second fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "480520.png +12 (B) or more Royal Geffen Cape [1] | ✅ | Good source of MATK and other talent stats. Increases magical damage by a LOT. Provides All Stats + 15 and ACD reduction."
+    ],
+    [
+      "tr",
+      "Shoes"
+    ],
+    [
+      "tr",
+      "470112.png +10 or more Moaning of Evil Spirits [1] | ❌ | Card Research Assistant Bot Card 300081.png | Provides 100% Magic Defense Penetration and good amount of MATK / ASPD ."
+    ],
+    [
+      "tr",
+      "22238.png +11 or more Great Hero's Boots [1] | ❌ | Card Research Assistant Bot Card 300081.png | Does not have Magic Defense Penetration , will need from other sources. Provides 0.7s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "470254.png +12 or more Kenzen Ichinyo [1] | ❌ | Card Research Assistant Bot Card 300081.png Card Nightmare Verit 4658.png | Does not have Magic Defense Penetration , will need from other sources. Provides lots of MATK % increase and ACD reduction."
+    ],
+    [
+      "tr",
+      "470094.png +11 or more Hero Boots-LT [1] | ❌ | Card Research Assistant Bot Card 300081.png Card Nightmare Verit 4658.png | Does not have Magic Defense Penetration , will need from other sources. Provides 0.8s fixed casting time reduction."
+    ],
+    [
+      "tr",
+      "470266.png +13 (A) or more Mythical Moonlight Paw [1] | ✅ | Card Research Assistant Bot Card 300081.png 4290.png Cat O' Nine Tails Card Card Nightmare Verit Card 4658.png Card Moonlight Flower Card 4131.png | Good source of MATK , INT and other talent stats. Increases magical damage by a LOT and reduces fixed casting time by 1 second."
+    ],
+    [
+      "tr",
+      "Accessories"
+    ],
+    [
+      "tr",
+      "490029.png Geffenia Ice Magic Tool [1] | ✅ | Card Roaming Spellbook Card 300105.png Card Dy Card 27262.png | Good source of magical damage and also ACD reduction. When learnt Jack Frost Lv. 5 , increases damage of Comet by 50% and also reduces its SP consumption."
+    ],
+    [
+      "tr",
+      "490608.png Document Mage [1] | ✅ | Provides 20 seconds cooldown reduction for Comet and also 1 second fixed casting time reduction. When paired with Old Magic Stone Hat , provides some more ACD reduction and Neutral property magic increase. Also provides considerable damage increase for Comet."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "p",
+      "Armor"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24277.png Wizard Shadow Armor | 1 | 0"
+    ],
+    [
+      "tr",
+      "24245.png Reload Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24747.png Spell Caster Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24667.png Full Tempest Shadow Armor | 1 | 10"
+    ],
+    [
+      "tr",
+      "24883.png Full Spell Shadow Armor | 200 | 10"
+    ],
+    [
+      "p",
+      "Weapon"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24296.png Warlock Shadow Weapon | 1 | 10"
+    ],
+    [
+      "tr",
+      "24755.png Concentration Shadow Weapon | 1 | 10"
+    ],
+    [
+      "tr",
+      "24753.png Magical Spell Shadow Weapon | 1 | 10"
+    ],
+    [
+      "p",
+      "Shield"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24309.png Warlock Shadow Shield | 1 | 0"
+    ],
+    [
+      "tr",
+      "24244.png Reload Shadow Shield | 1 | 10"
+    ],
+    [
+      "tr",
+      "24756.png Concentration Shadow Shield | 1 | 10"
+    ],
+    [
+      "tr",
+      "24754.png Magical Spell Shadow Shield | 1 | 10"
+    ],
+    [
+      "p",
+      "Shoes"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24264.png Wizard Shadow Shoes | 1 | 0"
+    ],
+    [
+      "tr",
+      "24243.png Reload Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24748.png Spell Caster Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24666.png Full Tempest Shadow Shoes | 1 | 10"
+    ],
+    [
+      "tr",
+      "24884.png Full Spell Shadow Shoes | 200 | 10"
+    ],
+    [
+      "p",
+      "Pendant"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24254.png Magician Shadow Pendant | 1 | 5+"
+    ],
+    [
+      "tr",
+      "24885.png Centering Shadow Pendant | 200 | 10"
+    ],
+    [
+      "tr",
+      "24668.png Full Tempest Shadow Pendant | 1 | 10"
+    ],
+    [
+      "p",
+      "Earring"
+    ],
+    [
+      "tr",
+      "Equip | Required Level | Rcommended Refine"
+    ],
+    [
+      "tr",
+      "24249.png Magician Shadow Earring | 1 | 5+"
+    ],
+    [
+      "tr",
+      "24886.png Centering Shadow Earring | 200 | 10"
+    ],
+    [
+      "tr",
+      "24665.png Full Tempest Shadow Earring | 1 | 10"
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "310180.png Warlock Stone II(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 310181.png High Wizard Stone II(Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 310182.png High Wizard Stone II(Middle), reduces fixed casting time by 0.1 second for every level of Mystical Amplification learnt."
+    ],
+    [
+      "li",
+      "When equipped with 310886.png Warlock Stone (Lower), increases damage by 15%."
+    ],
+    [
+      "li",
+      "310885.png Warlock Stone (Middle)"
+    ],
+    [
+      "li",
+      "Reduces fixed casting time by 0.1 second for every level of Comet learnt."
+    ],
+    [
+      "li",
+      "Card Reduce Minor Casting 29154.png"
+    ],
+    [
+      "li",
+      "Reduces fixed casting time by 0.3 seconds."
+    ],
+    [
+      "li",
+      "When equipped with 310658.png Reduce Minor Casting(Dual), reduces fixed casting time by 0.3 seconds."
+    ],
+    [
+      "li",
+      "310658.png Reduce Minor Casting(Dual)"
+    ],
+    [
+      "li",
+      "Reduces fixed casting time by 0.1 second."
+    ],
+    [
+      "h4",
+      "Suggested Skills"
+    ],
+    [
+      "tr",
+      "Primary Skills Used"
+    ],
+    [
+      "tr",
+      "Comet | Drain Life | Soul Expansion"
+    ],
+    [
+      "tr",
+      "Recognized Spell | Mystical Amplification | Crimson Rock"
+    ],
+    [
+      "h3",
+      "Basic All-Purpose Build Outline (level 162)"
+    ],
+    [
+      "li",
+      "STR: 1"
+    ],
+    [
+      "li",
+      "AGI: 70 (reduces Animation Delay)"
+    ],
+    [
+      "li",
+      "VIT: 80"
+    ],
+    [
+      "li",
+      "INT: 120 (for Temporal Int Boots)"
+    ],
+    [
+      "li",
+      "DEX: 120 (for Temporal Dex Boots)"
+    ],
+    [
+      "li",
+      "LUK: 1"
+    ],
+    [
+      "p",
+      "These Stats can be reached at level 162 and give the player the freedom of switching between Temporal Int Boots and Temporal Dex Boots as needed."
+    ],
+    [
+      "p",
+      "With the leftover Stats from the following levels one can increase:"
+    ],
+    [
+      "p",
+      "Str: for additional carrying capacity,"
+    ],
+    [
+      "p",
+      "Agi: for more ASPD resulting in less Animation Delay,"
+    ],
+    [
+      "p",
+      "Vit: 87 Base Vit for 100 total Vit with VIP-Buffs or 94 Base Vit for 100 total Vit without VIP-Buffs,"
+    ],
+    [
+      "p",
+      "Int: more MAtk and slightly faster cast,"
+    ],
+    [
+      "p",
+      "Dex: slightly faster cast,"
+    ],
+    [
+      "p",
+      "or"
+    ],
+    [
+      "p",
+      "Luk: slightly more MAtk and Perfect Dodge."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Example Stat Progressions"
+    ],
+    [
+      "tr",
+      "Stat | Level 99 | Level 125 | Level 150 | Level 162 | Level 175"
+    ],
+    [
+      "tr",
+      "STR | 1 | 1 | 1 | 1 | 1+"
+    ],
+    [
+      "tr",
+      "AGI | 1 | 1 | 60 | 70 | 70+"
+    ],
+    [
+      "tr",
+      "VIT | 50 | 54 | 80 | 80 | 80+"
+    ],
+    [
+      "tr",
+      "INT | 100 | 100 | 110 | 120 | 120+"
+    ],
+    [
+      "tr",
+      "DEX | 86 | 120 | 120 | 120 | 120+"
+    ],
+    [
+      "tr",
+      "LUK | 1 | 1 | 1 | 1 | 1+"
+    ],
+    [
+      "tr",
+      "Stat | Level 99 | Level 125 | Level 150 | Level 162 | Level 175"
+    ],
+    [
+      "tr",
+      "STR | 1 | 1 | 1 | 1 | 1+"
+    ],
+    [
+      "tr",
+      "AGI | 1 | 1 | 1 | 70 | 70+"
+    ],
+    [
+      "tr",
+      "VIT | 50 | 60 | 80 | 80 | 80+"
+    ],
+    [
+      "tr",
+      "INT | 100 | 120 | 120 | 120 | 120+"
+    ],
+    [
+      "tr",
+      "DEX | 86 | 96 | 120 | 120 | 120+"
+    ],
+    [
+      "tr",
+      "LUK | 1 | 1 | 1 | 1 | 1+"
+    ],
+    [
+      "p",
+      "The following example is more suited for players that have access to (very) good gears:"
+    ],
+    [
+      "tr",
+      "Stat | Level 99 | Level 125 | Level 150 | Level 162 | Level 175"
+    ],
+    [
+      "tr",
+      "STR | 1 | 1 | 1 | 1 | 1+"
+    ],
+    [
+      "tr",
+      "AGI | 1 | 14 | 70 | 70 | 70+"
+    ],
+    [
+      "tr",
+      "VIT | 20 | 50 | 70 | 80 | 80+"
+    ],
+    [
+      "tr",
+      "INT | 50 | 100 | 110 | 120 | 120+"
+    ],
+    [
+      "tr",
+      "DEX | 120 | 120 | 120 | 120 | 120+"
+    ],
+    [
+      "tr",
+      "LUK | 1 | 1 | 1 | 1 | 1+"
+    ],
+    [
+      "h3",
+      "Example Skill Builds"
+    ],
+    [
+      "p",
+      "Note: All builds have 4 free Skillpoints for High Wizard. Those can be used to increase Storm Gust, Ice Wall, Quagmire or any other spell the reader might find useful."
+    ],
+    [
+      "p",
+      "Build with Tetra Vortex"
+    ],
+    [
+      "p",
+      "Tetra Vortex eats up a lot of Skillpoints."
+    ],
+    [
+      "p",
+      "Radius 3 is a must to increase spell range, while Recognized Spell increases the overall damage output."
+    ],
+    [
+      "p",
+      "Intensification makes Soul Expansion very powerful, enabling a WL to easily kill Ghost elemental mobs."
+    ],
+    [
+      "p",
+      "Following this example, the player has 1 leftover Skillpoint to distibute as he wishes."
+    ],
+    [
+      "p",
+      "/ Build without \"Ultimate Spells\""
+    ],
+    [
+      "p",
+      "Not getting any of the \"Ultimate Spells\", Comet or Tetra Vortex, leaves the player with enough Skillpoints to get a lot of nice little perks the WL Skilltree offers."
+    ],
+    [
+      "p",
+      "Drain Life to regain HP easily while dealing damage to a single target at the same time."
+    ],
+    [
+      "p",
+      "Intensification to destroy Ghost elemental mobs with Soul Expansion."
+    ],
+    [
+      "p",
+      "And Freezing Spell to store more Spells to use with Release."
+    ],
+    [
+      "p",
+      "A single Skillpoint should be invested into Hell Inferno, so the Player can use it's Burning to deal with certain enemies faster."
+    ],
+    [
+      "p",
+      "Following this example, the player has 1 leftover Skillpoint to distibute as he wishes."
+    ]
+  ]
+}

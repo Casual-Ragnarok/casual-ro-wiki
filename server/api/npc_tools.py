@@ -2,24 +2,35 @@
 from pathlib import Path
 from contextlib import closing
 import json,sqlite3
-from wiki_index import connect,RA
+from wiki_index import connect,RA,read
 def index_npcs(c):
     c.executescript("""
-    CREATE TABLE npc(id INTEGER PRIMARY KEY,name TEXT,kind TEXT,map TEXT,x INTEGER,y INTEGER,file TEXT,line INTEGER);
+    CREATE TABLE npc(id INTEGER PRIMARY KEY,name TEXT,kind TEXT,map TEXT,x INTEGER,y INTEGER,file TEXT,line INTEGER,name_zh TEXT);
     CREATE INDEX npc_map ON npc(map);
     CREATE INDEX npc_name ON npc(name COLLATE NOCASE);
     CREATE TABLE actions(npc INTEGER,op TEXT,target TEXT,value TEXT,file TEXT,line INTEGER,extra TEXT);
     CREATE INDEX by_action ON actions(op,target);
     CREATE INDEX by_npc ON actions(npc);
     """)
+    names=read('sources/zh-CN/npcs.json')
     with (RA/'npc.jsonl').open(encoding='utf8') as f:
         for line in f:
             r=json.loads(line)
             # Preserve upstream line evidence in JSONL, index one endpoint per identical trace.
             if (r['map'],r['x'],r['y'],r['name'],r['kind'])==('gl_church',185,72,'Delicate trace#07','duplicate(Delicate trace#01)'):
                 continue
-            k=c.execute('INSERT INTO npc(name,kind,map,x,y,file,line) VALUES(:name,:kind,:map,:x,:y,:file,:line)',r).lastrowid
+            r['name_zh']=names.get("{map},{x},{y},{name}".format_map(r),'')
+            k=c.execute('INSERT INTO npc(name,kind,map,x,y,file,line,name_zh) VALUES(:name,:kind,:map,:x,:y,:file,:line,:name_zh)',r).lastrowid
             c.executemany('INSERT INTO actions VALUES(?,?,?,?,?,?,?)',[(k,op,a,b,r.get('base',r['file']),n,','.join(extra)) for op,a,b,n,extra in r['events']])
+    # A getitem statement alone does not prove a sale. Only audited menu branches
+    # carry prices. Line numbers refer to the English Renewal source.
+    for shop in read('content/casualro/dialogue-shops.json'):
+        matches=c.execute("SELECT id FROM npc WHERE name=? AND file=? AND map<>''",(shop['npc'],shop['file'])).fetchall()
+        if len(matches)!=1:raise ValueError('Ambiguous dialogue shop '+shop['npc'])
+        for item,price,cap,line in shop['offers']:
+            if min(item,price,cap,line)<=0:raise ValueError(shop['npc'])
+            c.execute('INSERT INTO actions VALUES(?,?,?,?,?,?,?)',(matches[0][0],'dialogue_sale',str(item),str(price),shop['file'],line,
+                json.dumps(dict(menu=shop['menu'],maximum=cap),ensure_ascii=False)))
 def select(sql,args,limit,offset):
     with closing(connect()) as c:
         c.row_factory=sqlite3.Row
@@ -30,26 +41,28 @@ def select(sql,args,limit,offset):
                 row['server_source_override']={'x':218,'y':138,'source':'CasualRO 0101 脚本，运行位置待确认'}
         return dict(source='rAthena Renewal · static',rows=data[:size],next_offset=offset+size if len(data)>size else None)
 def find_npc(name:str='',map_name:str='',limit:int=12,offset:int=0):
-    """按名称片段或地图查询原版 NPC。空地图表示隐藏控制器或函数，不能直接前往。"""
+    """按中文译名、原名片段或地图查询原版 NPC。空地图表示隐藏控制器或函数，不能直接前往。"""
     if not name and not map_name:raise ValueError('请提供地图或名称')
-    return select("""SELECT * FROM npc WHERE (?='' OR map=?) AND instr(lower(name),lower(?))>0
-        ORDER BY map='',id""",(map_name,map_name,name),limit,offset)
+    return select("""SELECT * FROM npc WHERE (?='' OR map=?) AND (instr(lower(name),lower(?))>0 OR instr(name_zh,?)>0)
+        ORDER BY map='',id""",(map_name,map_name,name,name),limit,offset)
 def npc_actions(npc_id:int,limit:int=20,offset:int=0):
     """查同一 NPC 的命令证据，按源文件行号排列。不同分支可能互斥，不能据此断定兑换配方、奖励或前置。"""
     return select('SELECT * FROM actions WHERE npc=? ORDER BY line,rowid',(npc_id,),limit,offset)
 JOIN="""SELECT n.id,n.name,n.map,n.x,n.y,n.kind,a.op,a.target,a.value,a.extra,a.file,a.line
         FROM actions a JOIN npc n ON n.id=a.npc """
 def item_sources(item_id:int,map_name:str='',limit:int=15,offset:int=0):
-    """道具出售和脚本给予线索。stock 的 -1 表示使用数据库价格，其他币种看 kind。getitem 仅代表可能获得。"""
-    out=select(JOIN+"""WHERE a.op IN ('stock','getitem','getitem2') AND a.target=? AND (?='' OR n.map=?)
-        ORDER BY n.map='',a.op!='stock',n.id,a.line""",(str(item_id),map_name,map_name),limit,offset)
+    """道具出售和脚本给予线索。stock 的 -1 表示使用数据库价格，其他币种看 kind。dialogue_sale 是核实过的对话商品，value 为 Zeny 单价，dialogue 提供 0101 菜单和每次上限。getitem 仅代表可能获得。"""
+    out=select(JOIN+"""WHERE a.op IN ('stock','dialogue_sale','getitem','getitem2') AND a.target=? AND (?='' OR n.map=?)
+        ORDER BY n.map='',a.op NOT IN ('stock','dialogue_sale'),n.id,a.line""",(str(item_id),map_name,map_name),limit,offset)
     out['shop_callers']=select("""SELECT DISTINCT n.id,n.name,n.map,n.x,n.y,c.target AS shop,c.file,c.line
         FROM actions s JOIN npc base ON base.id=s.npc JOIN actions c ON c.target=base.name
         JOIN npc n ON n.id=c.npc WHERE s.op='stock' AND s.target=? AND c.op IN ('callshop','openshop')
         AND (?='' OR n.map=?) ORDER BY n.id""",(str(item_id),map_name,map_name),limit,offset)
     with closing(connect()) as db:
         for row in out['rows']:
-            if row['op']!='stock':
+            if row['op']=='dialogue_sale':
+                row['dialogue']=dict(json.loads(row.pop('extra')),locale='CasualRO 0101',currency='Zeny')
+            elif row['op']!='stock':
                 row['same_npc_checks']=[list(v) for v in db.execute("""SELECT DISTINCT op,target,value,line FROM actions
                 WHERE npc=? AND op IN ('delitem','countitem','checkquest','isbegin_quest') ORDER BY abs(line-?) LIMIT 6""",(row['id'],row['line']))]
     out['warning']='空地图不可直接前往。同行为脚本的检查项可能来自不同分支，仅供核对，不能当成配方或必得奖励。' 
@@ -72,11 +85,54 @@ def recipe(item_id:int,offset:int=0):
         JOIN records t ON t.src='ra' AND t.kind='recipe' AND t.id=r.recipe
         LEFT JOIN records i ON i.src='ra' AND i.kind='item' AND i.id=r.ingredient
         WHERE r.src='ra' AND r.item=? ORDER BY r.recipe,r.rowid""",(str(item_id),),40,offset)
+def pdf_search(c,term,limit,step):
+    term=term.strip().removeprefix('pdf.')
+    if not term:return []
+    rows=c.execute("""SELECT key,title,parts,terms FROM job_docs
+        WHERE instr(terms,?) OR key=? OR EXISTS (SELECT 1 FROM json_each(parts) WHERE instr(json_extract(value,'$.text'),?))
+        ORDER BY key=? DESC,title=? DESC,instr(terms,?)>0 DESC,length(parts) DESC LIMIT ?""",
+        (term.casefold(),term,term,term,term,term.casefold(),max(1,min(10,limit))))
+    result=[]
+    for key,title,raw,terms in rows:
+        chunks=json.loads(raw)
+        start=max(1,step)
+        # Jump to the first matching caption on a body-only search. Continuations use absolute offsets.
+        if start==1 and term!=key and term.casefold() not in terms:
+            start=next(i for i,p in enumerate(chunks,1) if term in p['text'])
+        group=chunks[start-1:start+2]
+        walk=dict(title=title,source='ro-docs · 社区图文',requires='社区版本，核对本服条件。按段续读，本页截图可查表格及细节。',
+                  stepStart=start,total=len(chunks),steps=[f"第{p['page']}页 "+p['text'] for p in group],
+                  pages=list(dict.fromkeys(p['image'] for p in group)))
+        if start+2<len(chunks):walk['nextStep']=start+3
+        result.append(dict(id='pdf.'+key,title=title,walkthrough=walk))
+    return result
+
+
 def guide_search(keywords:str,limit:int=5,step:int=1):
-    """查攻略。walkthrough 为可离线查询的独立流程，step 从 1 开始，每页最多 3 步。按技能名或转职名精确查询。国际服和韩服规则可能不同。"""
+    """查攻略。walkthrough 为可离线查询的独立流程，step 从 1 开始，每页最多 3 步。按技能名或转职名精确查询。“本服”只查已核实的本服流程。在标题前加“国际服”查中文国际服流程，加“正文 ”读中文机译参考，加“原文 ”逐段读 iRO 英文正文及题表。加“图文 ”查 ro-docs 文件名、职业、关键词或文档编号。国际服和韩服规则可能不同。"""
     from wiki_index import find
     with closing(connect()) as c:
-        rows=find(c,'wiki','guide',keywords,min(max(limit,1),10))
+        keywords=keywords.strip()
+        if keywords.startswith('图文 '):return pdf_search(c,keywords[3:].strip(),limit,step)
+        original=keywords.startswith('原文 ')
+        text_mode=original or keywords.startswith('正文 ')
+        if text_mode:keywords=keywords[3:].strip()
+        server_only=not text_mode and keywords.startswith('本服')
+        if server_only:keywords=keywords[2:].strip()
+        if not keywords:return []
+        international=keywords.startswith('国际服') or keywords.casefold().startswith('iro ')
+        rows=find(c,'wiki','guide',keywords,min(max(limit,1),10),guides=True,reading=text_mode,server_only=server_only)
+        for r in rows:
+            if server_only:
+                r['walkthroughs']=[w for w in r['walkthroughs'] if w['source'].startswith('本服流程')]
+                continue
+            has_iro=any(w['source'].startswith('iRO Wiki') for w in r.get('walkthroughs',[]))
+            if r.get('reading') and (text_mode or (international and not has_iro) or not r.get('walkthroughs') and not r.get('inputs')):
+                raw,zh=c.execute('SELECT blocks,zh FROM iro_reading WHERE id=?',(r['id'],)).fetchone()
+                r['_machine']=bool(not original and r['reading'].get('zhBlocks'))
+                r['_blocks']=json.loads(zh if r['_machine'] else raw)
+                if step==1 and text_mode and keywords.casefold() not in {s.casefold() for s in [r['title'],*r['aliases']]}:
+                    r['_hit']=next((i for i,line in enumerate(r['_blocks'],1) if keywords.casefold() in line.casefold()),1)
     from instance_pages import INSTANCES
     results=[]
     for r in rows:
@@ -91,19 +147,33 @@ def guide_search(keywords:str,limit:int=5,step:int=1):
                    and w['source'].startswith('本服流程')
                    and (not point or any(point in step_text for step_text in w['steps']))]
             if not walks:continue
+        if '_blocks' in r:
+            meta=r['reading']
+            source='iRO Wiki · '+('机译参考' if r['_machine'] else '英文原文')+' · '+str(meta['revision'])
+            walks=[dict(title=r['title'],source=source,requires='原站短条目，缺少操作步骤。' if meta.get('brief') else '国际服社区参考，按段续读。机译须对照原文和本服脚本。',steps=r['_blocks'])]
         if walks:
             chosen=next((w for w in walks if keywords.strip().casefold() in
-                         (w['title'].casefold(),w.get('skill','').casefold())),None)
-            if chosen is None and len(walks)==1:chosen=walks[0]
+                         (w['title'].casefold(),w.get('skill','').casefold(),*(s.casefold() for s in w.get('aliases',[])))),None)
+            if chosen is None and international:
+                chosen=next((w for w in walks if w['source'].startswith('iRO Wiki')),None)
+            if chosen is None and not international and r.get('careerTitle')==keywords:
+                chosen=next((w for w in walks if w['source'].startswith('本服流程')),None)
+            if chosen is None and (len(walks)==1 or r.get('relatedRoute') or sum(w['source'].startswith('本服流程') for w in walks)==1):
+                chosen=walks[0]
             if chosen:
-                start=max(1,step)
+                start=max(1,r.get('_hit',step))
                 total=len(chosen['steps'])
                 walk=dict(title=chosen['title'],source=chosen['source'],requires=chosen['requires'],
                           stepStart=start,total=total,steps=chosen['steps'][start-1:start+2])
                 if start+2<total:walk['nextStep']=start+3
-                results.append(dict(id=r['id'],title=r['title'],walkthrough=walk))
-                continue
-            out['availableRoutes']=[w['title'] for w in walks]
+                if '_blocks' in r:
+                    out['walkthrough']=walk
+                    for k in ('fields','steps','requires','start','url','source','region','mode'):
+                        out.pop(k,None)
+                else:
+                    results.append(dict(id=r['id'],title=r['title'],walkthrough=walk))
+                    continue
+            else:out['availableRoutes']=[w['title'] for w in walks]
         page=r['id'].removeprefix('iro.link.')
         if r['id'].startswith('iro.link.') and page in INSTANCES:
             out.update(instance_page=page,reference_coordinates=facts.get('coordinates',[])[:4],

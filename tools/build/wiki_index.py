@@ -99,10 +99,14 @@ def populate(c,guides=None):
     from walkthroughs import add_walkthroughs
     if guides is None:guides=read('data/catalog.json')
     add_walkthroughs(c,guides)
+    from iro_reading import attach
+    attach(c,guides)
+    import job_pages
+    job_pages.attach(c,guides)
     by_id={r['id']:r for r in guides}
     for r in guides:
         if 'relatedRoute' in r:
-            r=dict(r,walkthroughs=by_id[r['relatedRoute']]['walkthroughs'])
+            r=dict(r,walkthroughs=by_id[r['relatedRoute']]['walkthroughs']+r.get('walkthroughs',[]))
         facts=r.get('facts',{})
         terms=pack({k:v for k,v in r.items() if k not in ('facts','images','url')})+pack({k:v for k,v in facts.items() if k not in ('images','relations')})
         terms+=' '+' '.join(f'{kind}:{num}' for kind,items in facts.get('entities',{}).items() for num in items)
@@ -110,6 +114,9 @@ def populate(c,guides=None):
         for route in r.get('walkthroughs',[]):
             if route['source'].startswith('本服流程'):
                 aliases.extend([route['file'],*route.get('relatedFiles',[])])
+        if 'reading' in r:
+            for variant in c.execute('SELECT blocks,zh FROM iro_reading WHERE id=?',(r['id'],)).fetchone():
+                terms+=' '+' '.join(json.loads(variant))
         add('wiki','guide',r['id'],r['title'],aliases,r,terms)
         for n,img in enumerate(r.get('images',facts.get('images',[])),1):
             c.execute('INSERT INTO images VALUES(?,?,?,?)',(r['id'],n,img['src'],img.get('local')))
@@ -168,7 +175,7 @@ def build(guides=None):
             print('SQLite',c.execute('select count(*) from records').fetchone()[0],'records')
         os.replace(temp,DB)
     finally:temp.unlink(missing_ok=True)
-def find(c,src,kind,query,limit=50):
+def find(c,src,kind,query,limit=50,*,guides=False,reading=False,server_only=False):
     words=query.casefold().split()
     sql='SELECT r.body FROM records r JOIN search_idx f ON f.rowid=r.rowid WHERE r.src=? AND r.kind=?'
     args=[src,kind]
@@ -177,6 +184,14 @@ def find(c,src,kind,query,limit=50):
             sql+=' AND f.terms MATCH ?';args.append('"'+word.replace('"','""')+'"')
         else:
             sql+=' AND instr(f.terms,?)>0';args.append(word)
-    sql+=' ORDER BY r.rowid NOT IN (SELECT z.rowid FROM aliases a JOIN records z USING(src,kind,id) WHERE a.src=? AND a.kind=? AND a.name=?),r.rowid LIMIT ?'
+    if server_only:
+        sql+=" AND EXISTS (SELECT 1 FROM json_each(r.body,'$.walkthroughs') w WHERE json_extract(w.value,'$.source') LIKE '本服流程%')"
+    if reading:sql+=" AND json_type(r.body,'$.reading') IS NOT NULL"
+    sql+=' ORDER BY r.rowid NOT IN (SELECT z.rowid FROM aliases a JOIN records z USING(src,kind,id) WHERE a.src=? AND a.kind=? AND a.name=?),'
+    if guides:sql+="json_type(r.body,'$.walkthroughs') IS NULL, json_type(r.body,'$.walkthroughs') IS NULL AND json_type(r.body,'$.reading') IS NULL,"
+    if guides and not reading and not query.casefold().startswith(('国际服','iro ')):
+        # Among exact title matches prefer verified server steps to another region's route.
+        sql+="CASE WHEN json_extract(r.body,'$.walkthroughs[0].source') LIKE '本服流程%' THEN 0 WHEN json_extract(r.body,'$.walkthroughs[0].source') LIKE 'ro-docs%' THEN 1 ELSE 2 END,"
+    sql+='r.rowid LIMIT ?'
     return [json.loads(b) for b, in c.execute(sql,(*args,src,kind,query.casefold(),limit))]
 if __name__=='__main__':build()

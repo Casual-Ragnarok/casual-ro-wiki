@@ -1,0 +1,677 @@
+{
+  "url": "https://irowiki.org/wiki/Alchemist",
+  "revision": 84665,
+  "history": "https://irowiki.org/wiki/Alchemist?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Alchemist"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Merchant"
+    ],
+    [
+      "tr",
+      "Job Type: | 2-2"
+    ],
+    [
+      "tr",
+      "Job Level: | 50"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Al De Baran"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 15"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 82"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 1"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +5 +6 +3 +7 +9 +0"
+    ],
+    [
+      "p",
+      "The Alchemist is a class which optimizes Potion Creation and Homunculus, as well as various other potion-related skills. They are a class which work for the benefit of their friends and strike terror into the hearts of their foes (armor)."
+    ],
+    [
+      "h2",
+      "Jobchange Guide"
+    ],
+    [
+      "p",
+      "See Alchemist Job Change Guide for detailed information."
+    ],
+    [
+      "p",
+      "Changing into an Alchemist from a Merchant requires the player to complete a number of tasks:"
+    ],
+    [
+      "li",
+      "Item Collection"
+    ],
+    [
+      "li",
+      "Written Test"
+    ],
+    [
+      "li",
+      "Transformation Experiment"
+    ],
+    [
+      "p",
+      "After completing these tests, the player will be transformed into an Alchemist."
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "h3",
+      "Cart Revolution Build"
+    ],
+    [
+      "li",
+      "STR: 70-90"
+    ],
+    [
+      "li",
+      "AGI: 30-50"
+    ],
+    [
+      "li",
+      "VIT: 70-90"
+    ],
+    [
+      "li",
+      "INT: 1+"
+    ],
+    [
+      "li",
+      "DEX: 50"
+    ],
+    [
+      "li",
+      "LUK: 20-40"
+    ],
+    [
+      "p",
+      "This build is centered around the Cart Revolution skill for AoEing groups of monsters at once. ASPD does help Cart Revolution spam rate, especially when pushing monsters against walls. Mammonite still provides high single target damage."
+    ],
+    [
+      "h3",
+      "AGI Build"
+    ],
+    [
+      "li",
+      "STR: 70-90"
+    ],
+    [
+      "li",
+      "AGI: 80-99"
+    ],
+    [
+      "li",
+      "VIT: 50-70"
+    ],
+    [
+      "li",
+      "INT: 1"
+    ],
+    [
+      "li",
+      "DEX: 40-60"
+    ],
+    [
+      "li",
+      "LUK: 20-40"
+    ],
+    [
+      "p",
+      "The AGI build is is usually recommended for newer players without funds. They have high ASPD and FLEE for quick single target killing, so it uses minimal HP / SP Healing Items. Their main method of attack is melee-ing single monsters, and sometimes utilize autocast gear. Alchemists do not have skills that increase flee rate (like a Thief's Improve Dodge, so it is recommended to use at least SOME sort of FLEE gear (such as Falcon Muffler or Whisper carded garment)."
+    ],
+    [
+      "p",
+      "Useful Gear for AGI Builds:"
+    ],
+    [
+      "li",
+      "5388.png Snake Head [1] or 5283.png Chick Hat"
+    ],
+    [
+      "li",
+      "5469.png Musketeer Hat"
+    ],
+    [
+      "li",
+      "18666.png CD in Mouth"
+    ],
+    [
+      "li",
+      "2576.png Heroic Backpack"
+    ],
+    [
+      "li",
+      "2678.png Ring of Flamelord"
+    ],
+    [
+      "li",
+      "2725.png Medal of Honor or 2910.png Bakonawa Agimat Tattoo"
+    ],
+    [
+      "h3",
+      "Tank/Aid Potion Healer Support Build"
+    ],
+    [
+      "li",
+      "STR: 40+"
+    ],
+    [
+      "li",
+      "AGI: 70+"
+    ],
+    [
+      "li",
+      "VIT: 70-90"
+    ],
+    [
+      "li",
+      "INT: 1+"
+    ],
+    [
+      "li",
+      "DEX: 30-50"
+    ],
+    [
+      "li",
+      "LUK: 20-40"
+    ],
+    [
+      "h3",
+      "Pure Homunculus Killer/AFKemist Build"
+    ],
+    [
+      "li",
+      "STR: 1"
+    ],
+    [
+      "li",
+      "AGI: 90+"
+    ],
+    [
+      "li",
+      "VIT: 90+"
+    ],
+    [
+      "li",
+      "INT: 1"
+    ],
+    [
+      "li",
+      "DEX: 30-50 (for leveling up until getting a Homunculus)"
+    ],
+    [
+      "li",
+      "LUK: 20-40"
+    ],
+    [
+      "h3",
+      "Acid Terror/Bomb build"
+    ],
+    [
+      "li",
+      "STR: 80-90"
+    ],
+    [
+      "li",
+      "AGI: 1+"
+    ],
+    [
+      "li",
+      "VIT: 70-90"
+    ],
+    [
+      "li",
+      "INT: 1"
+    ],
+    [
+      "li",
+      "DEX: 30-50"
+    ],
+    [
+      "li",
+      "LUK: 20-40"
+    ],
+    [
+      "p",
+      "This build is for rich players with a lot of funds that want to level faster."
+    ],
+    [
+      "h3",
+      "Brewer"
+    ],
+    [
+      "li",
+      "STR: 1"
+    ],
+    [
+      "li",
+      "AGI: 1"
+    ],
+    [
+      "li",
+      "VIT: 1"
+    ],
+    [
+      "li",
+      "INT: 46"
+    ],
+    [
+      "li",
+      "DEX: 90"
+    ],
+    [
+      "li",
+      "LUK: 94"
+    ],
+    [
+      "p",
+      "This has one of the highest success rates for Potion Creation, but requires a lot of leeching. LUK may be preferable to DEX as most Gypsies and Minstrels have high DEX but do not have any LUK. Thus, when Marionette Control is used with this build, the Alchemist will receive a significant boost in DEX from the Gypsy or Minstrel, and the Alchemist's own LUK will further increase success rates for brewing. / / This stat build is NOT recommended if you have Marionette Control available to you to boost stats. If you are using Marionette Control you can reasonably expect a +45 boost to DEX for most builds with 90 DEX. / If you have access to Gypsy or Minstrel on your server you really shouldn't even be looking at the stat builds for the Alchemist as the job level of 70 for the biochemist greatly increases the success rate for potion creation."
+    ],
+    [
+      "h2",
+      "Equipment"
+    ],
+    [
+      "h3",
+      "Eden Group Equipments Quests"
+    ],
+    [
+      "dd",
+      "Main article: Eden Group Equipments Quests"
+    ],
+    [
+      "p",
+      "Eden Group Equipment is free and a great place to start for gear to use. The One Handed Sword is a good weapon and generally a good choice for an Alchemist and their future classes' use."
+    ],
+    [
+      "h3",
+      "General Equipment Recommendations"
+    ],
+    [
+      "dd",
+      "Main article: Equipment"
+    ],
+    [
+      "p",
+      "The Equipment article lists some general all purpose equipment that is useful through the PVM phase and also for endgame use as well."
+    ],
+    [
+      "h3",
+      "Third Class Compatible Equipment"
+    ],
+    [
+      "dd",
+      "Main article: Geneticist Equipment"
+    ],
+    [
+      "p",
+      "It is recommended to look at the Equipment recommendations for the Third Class job to see what equipment to strive for, rather than to spend a lot of money on a piece of equipment that will not be used in the future as a third class. However, some equipment may have a high level requirement, or are transcendent only."
+    ],
+    [
+      "h3",
+      "Weapons"
+    ],
+    [
+      "p",
+      "After considering what requirement skills have (some skills can only be used with certain weapon types), the Weapon Search tool within the iRO Wiki DB site is very helpful. Generally, for physical classes (both melee and ranged), something with high ATK is best. For magic classes, something with high MATK is best."
+    ],
+    [
+      "p",
+      "Link to the iRO Wiki DB Weapon Search: http://db.irowiki.org/db/weapon-search/"
+    ],
+    [
+      "p",
+      "The weapon used is primarily based upon one's build. For example, an Alchemist prioritizing AGI and ASPD should generally use Swords. Those preferring to maximize damage are better suited with Axes. The following is a listing of the most common weapons and why they are beneficial:"
+    ],
+    [
+      "h4",
+      "Common Weapons"
+    ],
+    [
+      "p",
+      "Swords are some of the most common among Alchemists primarily due to the relatively low ASPD delay as well as their moderate ATK. However, the player will be unable to benefit from having a Blacksmith partner, which is relatively rare. Also, because of the skill Axe Mastery it is evident that one will be able to bring out optimal damage from an Axe. However, Axes have a large ASPD delay, which means they swing slow but hard. On the positive side, players using Axes can not only benefit from Axe Mastery but also a Blacksmith partner."
+    ],
+    [
+      "li",
+      "1126.png Saber [3]: A common weapon generally used with damage cards. (ATK 115)"
+    ],
+    [
+      "li",
+      "1137.png Excalibur: A great weapon for brewing. (ATK 150, INT +5, DEX -1, LUK +10, Holy property)"
+    ],
+    [
+      "li",
+      "1130.png Nagan: A sword that deals extra damage with Level 5 Double Attack and it's rather light, but it lacks of Card Slots. (ATK 120)"
+    ],
+    [
+      "li",
+      "1360.png Two-handed Axe: The best choice for elemental weapons because they have the highest ATK among weapons forgable by Blacksmiths. However, they lack of Card Slots, so a study is required. (ATK 185)"
+    ],
+    [
+      "h4",
+      "Spell Weapons"
+    ],
+    [
+      "li",
+      "1366.png Light Epsilon: An axe that allows the use of Level 3 Heal. (ATK 180, +3% damage to Demon, Holy property)"
+    ],
+    [
+      "li",
+      "1133.png Fireblend: A sword that allows to use Lv. 3 Fire Bolt. (ATK 100, Fire property, may autocast Lv. 3 Fire Bolt while attacking)"
+    ],
+    [
+      "li",
+      "1131.png Ice Falchion: A sword that allows to use Lv. 3 Cold Bolt. (ATK 100, Water property, may autocast Lv. 3 Cold Bolt while attacking)"
+    ],
+    [
+      "dd",
+      "5% chance to freeze the enemy while attacking, 0.1% chance to get frozen while attacking."
+    ],
+    [
+      "li",
+      "1135.png Cutlus: A sword that allows to use Lv. 5 Bash. (ATK 150, STR +2, DEX +1, S Grade slottable)"
+    ],
+    [
+      "li",
+      "1368.png Tomahawk: An axe that allows to use Lv. 1 Tomahawk Throwing. (ATK 165, Wind property)"
+    ],
+    [
+      "h2",
+      "Homunculus System"
+    ],
+    [
+      "dd",
+      "Main article: Homunculus System"
+    ],
+    [
+      "p",
+      "The Homunculus is a pet that kills, supports, and does everything for its master. An Embryo, from which a Homunculus will be born, can be created via Prepare Potion with the following materials purchasable from the Al de Baran Material Seller, in the Alchemist guild (alde_alche 35/179) alde_alche.png :"
+    ],
+    [
+      "li",
+      "7141.png Morning Dew of Yggdrasil"
+    ],
+    [
+      "li",
+      "7140.png Seed of Life"
+    ],
+    [
+      "li",
+      "7143.png Glass Tube"
+    ],
+    [
+      "li",
+      "7134.png Medicine Bowl"
+    ],
+    [
+      "li",
+      "7144.png Potion Creation Guide (not consumed)"
+    ],
+    [
+      "p",
+      "Once an Embryo has been created (or purchased from another player), use the skill Call Homunculus to receive 1 of 4 types of Homunculus. The Homunculus received is random, and each type has two sprite variations. Much like Cute Pets, Homunculi need to be fed or they will leave their owner:"
+    ],
+    [
+      "li",
+      "Amistr: Zargon"
+    ],
+    [
+      "li",
+      "Filir: Garlet"
+    ],
+    [
+      "li",
+      "Lif: Pet Food"
+    ],
+    [
+      "li",
+      "Vanilmirth: Scell"
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "p",
+      "Below are listed the skills that are unique to the Alchemist class. For more information about Merchant skills, click here."
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Acid Terror | Throws an Acid bottle at a foe to deal 200~1,000 % physical damage. May break their armor and/or cause Bleeding status by a chance. | 5 | Offensive"
+    ],
+    [
+      "tr",
+      "Aid Potion | Throws a Red , Orange , Yellow , White or Blue potion at an ally or yourself for 110~150 % effectivness of its HP or SP recovery. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Alchemical Weapon | Protects your or ally's weapon from being stolen or broken for 1~5 minutes. Requires a Glistening Coat . | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Axe Mastery | Increases ATK + 3~30 with axes and swords . | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Biochemical Helm | Protects your or ally's headgear from being stolen or broken for 1~5 minutes. Requires a Glistening Coat . | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Bomb | Throws a Bottle Grenade at the ground to create a 3x3 cell fire, dealing 60~300 % Fire property physical damage every 0.5 seconds to enemies that step into it. May break their weapons by chance. | 5 | Active"
+    ],
+    [
+      "tr",
+      "Potion Research | Increases the chance to successfully brew potions by 1~10 %. Also, increases effectiveness of potions you drink by 5~50 %. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Prepare Potion | Create potions from herbs and various other ingredients by 3~30 % chance. | 10 | Supportive"
+    ],
+    [
+      "tr",
+      "Summon Flora | Creates up to 5~1 friendly plant-type monsters on the ground. Requires a Plant bottle . | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Summon Marine Sphere | Creates a Marine Sphere (HP 2,400~4,000 ) on the ground that will explode on taking damage. Requires a Marine Sphere Bottle . | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Synthesized Shield | Protects your or ally's shield from being stolen or broken for 1~5 minutes. Requires a Glistening Coat . | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Synthetic Armor | Protects your or ally's armor from being stolen or broken for 1~5 minutes. Requires a Glistening Coat . | 5 | Supportive"
+    ],
+    [
+      "h4",
+      "Quest Skills"
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type | Job Level Req. | Quest"
+    ],
+    [
+      "tr",
+      "Bioethics | Allows the learning of Homunculus Skills | 1 | Passive | N/A | Bioethics Quest"
+    ],
+    [
+      "dd",
+      "The Alchemist Skill Quests give Alchemists access to the Homunculus skill tree by granting the Bioethics skill. In addition, it allows them to obtain a new Creation Guide to create Elemental Resistance Potions using their Prepare Potion skill."
+    ],
+    [
+      "h4",
+      "Homunculus Skills"
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Call Homunculus | Creates a new Homunculus from an Embryo or summons an existing Homunculus that was stored by using the Vaporize skill. | 1 | Supportive"
+    ],
+    [
+      "tr",
+      "Homunculus Resurrection | Revives a Homunculus that has been defeated in battle. | 5 | Supportive"
+    ],
+    [
+      "tr",
+      "Vaporize | Stores the owner's Homunculus. | 1 | Supportive"
+    ],
+    [
+      "h4",
+      "Soul Link"
+    ],
+    [
+      "dd",
+      "For more info, see the Alchemist Spirit page."
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Aid Berserk Potion | Allows to throw Berserk Potions to friendly targets regardless of their classes. | 1 | Supportive"
+    ],
+    [
+      "tr",
+      "Spiritual Potion Creation (variant 1) | Attempts to create 200 White Potions rapidly. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Spiritual Potion Creation (variant 2) | Attempts to create 200 Condensed White Potions rapidly. | 1 | Active"
+    ],
+    [
+      "tr",
+      "Spiritual Potion Creation (variant 3) | Attempts to create 100 Alcohols , 50 Acid Bottles and 50 Bottle Grenades rapidly. | 1 | Active"
+    ],
+    [
+      "h4",
+      "Unimplemented Skills"
+    ],
+    [
+      "p",
+      "These skills were part of the original homunculus skill tree:"
+    ],
+    [
+      "li",
+      "Biotechnology"
+    ],
+    [
+      "li",
+      "Creature Creation"
+    ],
+    [
+      "li",
+      "Cultivation"
+    ],
+    [
+      "li",
+      "Drillmaster"
+    ],
+    [
+      "li",
+      "Flame Control"
+    ],
+    [
+      "li",
+      "Heal Homunculus"
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "p",
+      "The Levels in which you receive a certain bonus:"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 | +9"
+    ],
+    [
+      "tr",
+      "STR | 6 | 15 | 26 | 34 | 43 |  |  |  | "
+    ],
+    [
+      "tr",
+      "AGI | 11 | 14 | 40 | 45 | 49 | 50 |  |  | "
+    ],
+    [
+      "tr",
+      "VIT | 20 | 31 | 36 |  |  |  |  |  | "
+    ],
+    [
+      "tr",
+      "INT | 1 | 9 | 17 | 23 | 24 | 29 | 38 |  | "
+    ],
+    [
+      "tr",
+      "DEX | 2 | 3 | 8 | 13 | 19 | 21 | 25 | 28 | 32"
+    ],
+    [
+      "tr",
+      "LUK |  |  |  |  |  |  |  |  | "
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From Merchant Bare Handed 156 0 Shield -4 +1 Dagger -10 +2 Sword (One Handed) -5 +7 Axe (One Handed) -5 +3 Axe (Two Handed) -12 +3 Mace -5 +5 | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✔"
+    ],
+    [
+      "h2",
+      "External Links"
+    ],
+    [
+      "li",
+      "Skill Simulator"
+    ],
+    [
+      "li",
+      "Homunculus Stat Calculator"
+    ]
+  ]
+}

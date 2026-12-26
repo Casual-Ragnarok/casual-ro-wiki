@@ -1,0 +1,194 @@
+"""Local iRO reading copies and independent, revision-pinned Chinese walkthroughs."""
+from pathlib import Path
+from html import escape
+from acquisition import read_atlas
+import hashlib
+import json
+import re
+
+ROOT = Path(__file__).resolve().parents[2]
+SRC = 'content/community/iro'
+LICENSE = SRC+'/GFDL-1.3.txt'
+
+
+def load(path):
+    return json.loads((ROOT/path).read_text(encoding='utf8'))
+
+
+def render(row, article, path, zh):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    e = escape
+    title = e(row['title'])
+    out = ['<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">',
+           '<title>'+title+' · iRO Wiki</title>',
+           '<style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>',
+           '<header><a href="../../guides.html?id='+e(row['id'])+'">返回离线攻略 / Guide</a><h1>'+title+'</h1>',
+           '<p>iRO Wiki contributors · <a href="'+e(article['url'])+'">Source</a> · Revision '+str(article['revision'])+
+           ' · <a href="'+e(article['history'])+'">History &amp; authors</a> · <a href="../../'+LICENSE+'">GFDL 1.3 or later</a> unless otherwise noted.</p>',
+           '<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>']
+    if zh:
+        out.append('<nav><button onclick="document.body.classList.toggle(\'english\')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>')
+    def pair(en,cn):
+        if not cn or cn==en or not re.search('[一-龥]',cn):
+            return e(en)
+        return '<span class="zh" lang="zh-CN">'+e(cn)+'</span><small>'+e(en)+'</small>'
+    images = [i for i in row.get('facts',{}).get('images',[]) if i.get('local') or i.get('itemIcon')]
+    inline = {i['src'].rsplit('/',1)[-1]:i for i in images if i.get('inline') and i.get('local')}
+    placed = set()
+    table = False
+    for i,(kind, text) in enumerate(article['blocks']):
+        cn=zh[i] if zh else ''
+        if text=='/':continue
+        if kind=='tr':
+            if not table:
+                out.append('<section><table>')
+                table=True
+            cells=text.split(' | ')
+            translated=cn.split(' | ')
+            if len(cells)!=len(translated):translated=['']*len(cells)
+            out.append('<tr>' + ''.join('<td>'+pair(en,z)+'</td>' for en,z in zip(cells,translated))+'</tr>')
+            continue
+        if table:
+            out.append('</table></section>')
+            table=False
+        tag = kind if re.fullmatch('h[1-6]',kind) else 'p'
+        # Keep the archive unmodified. Place restored screenshots by their original markers.
+        figures=[]
+        for marker,img in inline.items():
+            if marker in text and marker not in placed:
+                text=text.replace(marker,'').strip()
+                cn=cn.replace(marker,'').strip()
+                placed.add(marker)
+                url='../../'+e(img['local'])
+                caption=pair(img['caption'],img['captionZh'])
+                figures.append('<figure style="margin:1em 0"><a href="'+url+'"><img loading="lazy" style="margin:0" src="'+url+'" alt="'+e(img['caption'])+'"></a><figcaption>'+caption+'</figcaption></figure>')
+        if text:
+            out.append('<'+tag+'>'+('• ' if kind=='li' else '')+pair(text,cn)+'</'+tag+'>')
+        out.extend(figures)
+    if table:
+        out.append('</table></section>')
+    images = [i for i in images if i['src'].rsplit('/',1)[-1] not in placed]
+    if images:
+        out.append('<h2>Illustrations</h2>')
+        for i in images:
+            if i.get('diagram'):out.append('<p>'+e(i['diagram'])+'</p>')
+            if i.get('itemIcon'):
+                slot=read_atlas()[i['itemIcon']]
+                out.append(f'<span role="img" aria-label="#{int(i["itemIcon"])}" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item{slot//100}.webp) {slot%10*100/9}% {slot//10%10*100/9}% / 1000% 1000%"></span>')
+                continue
+            out.append('<img loading="lazy" src="../../'+e(i['local'])+'" alt="'+e(i.get('alt',''))+'" title="'+e(i.get('section',''))+'">')
+    out.append('</html>')
+    path.write_text('\n'.join(out)+'\n',encoding='utf8',newline='\n')
+
+
+def attach(c, rows):
+    routes = load(SRC+'/zh-CN/walkthroughs.json')
+    names = load('sources/zh-CN/items.json')
+    reviewed=load(SRC+'/zh-CN/reviewed.json')
+    # Only confirmed redirects share a route. Recheck the entire article on every import.
+    redirects={'Airship_Raid':'Airship_Assault', "King's_Heel":'Charleston_Crisis',
+               'Room_of_Consciousness_Instance':'Room_of_Consciousness'}
+    by_id={r['id']:r for r in rows}
+    for alias,original in redirects.items():
+        if alias in routes or alias in reviewed or original not in routes:
+            raise ValueError('Check iRO redirect '+alias)
+        alias_row=by_id['iro.link.'+alias]
+        def original_text(slug):
+            url=by_id['iro.link.'+slug]['url']
+            return load('database/iro-text/'+hashlib.sha256(url.encode()).hexdigest()[:24]+'.json')
+        left,right=original_text(alias),original_text(original)
+        if left['revision']!=right['revision'] or left['blocks']!=right['blocks']:
+            raise ValueError('Recheck changed iRO redirect '+alias)
+        if original in reviewed:
+            reviewed[alias]=reviewed[original]
+        alias_row.update(relatedRoute='iro.link.'+original,relatedTitle='国际服'+routes[original]['title'])
+    def expand(text):
+        return re.sub(r'@(\d+)',lambda m:names[m[1]]+' #'+m[1],text)
+    labels=load('sources/zh-CN/instances.json') | load('sources/zh-CN/jobs.json')
+    c.execute('CREATE TABLE iro_reading(id TEXT PRIMARY KEY, revision INTEGER, blocks TEXT,zh TEXT)')
+    done=set()
+    for r in rows:
+        if r['source']!='iRO Wiki':
+            continue
+        name=r['title'].lower().removesuffix(' job change guide')
+        alias=labels.get(name)
+        if alias:
+            alias+='转职' if r['category']=='转职' else ''
+            if alias not in r['aliases']:r['aliases'].append(alias)
+        if r['id']=='iro.link.Airship_Crash' and '飞空艇坠落地' not in r['aliases']:r['aliases'].append('飞空艇坠落地')
+        key=hashlib.sha256(r['url'].encode()).hexdigest()[:24]
+        src = ROOT/'database/iro-text'/(key+'.json')
+        if not src.is_file():
+            continue
+        a=load(src)
+        if r['mode']=='外链':r['mode']='结构数据'
+        if a['url']!=r['url'] or a['license']!='GFDL-1.3-or-later' or not a['blocks'] or not (ROOT/LICENSE).is_file():
+            raise ValueError(src)
+        ref='data/iro-reading/'+key+'.html'
+        zhpath=ROOT/'database/iro-zh'/src.name
+        zh=[]
+        if zhpath.exists():
+            z=load(zhpath)
+            if z['revision']!=a['revision'] or len(z['blocks'])!=len(a['blocks']):
+                raise ValueError('Stale translation '+str(zhpath))
+            for (_,en),cn in zip(a['blocks'],z['blocks']):
+                reject=not re.search('[一-龥]',cn) or re.search(r'中文[（(]简体|<unk>|[\ue000-\uf8ff]|(\S)\1{7}',cn)
+                zh.append(en if reject else cn)
+        slug=r['id'][9:]
+        changes=reviewed.pop(slug,None)
+        if changes:
+            if changes['revision']!=a['revision'] or not zh:
+                raise ValueError('Review translated blocks '+slug)
+            for index,text in changes['blocks'].items():
+                i=int(index)
+                if not 0<=i<len(zh) or not text.strip() or a['blocks'][i][1].count(' | ')!=text.count(' | '):
+                    raise ValueError('Invalid correction '+slug+' '+index)
+                zh[i]=expand(text)
+        render(r,a,ROOT/ref,zh)
+        def chunks(lines):
+            result=[]
+            for text in lines:
+                if text=='/':continue
+                while len(text)>225:
+                    cut=max(text.rfind(t,90,225) for t in (' ','。','，','|'))
+                    cut=cut+1 if cut>=0 else 225
+                    result.append(text[:cut])
+                    text=text[cut:].lstrip()
+                if text:result.append(text)
+            return result
+        blocks=chunks(text for kind,text in a['blocks'])
+        translated=chunks(zh)
+        c.execute('INSERT INTO iro_reading VALUES(?,?,?,?)',(r['id'],a['revision'],json.dumps(blocks,ensure_ascii=False),json.dumps(translated,ensure_ascii=False)))
+        r['reading']=dict(path=ref,revision=a['revision'],blocks=len(blocks),zhBlocks=len(translated))
+        if len(blocks)<=3:r['reading']['brief']=True
+        if changes:r['reading']['reviewedBlocks']=len(changes['blocks'])
+        if slug not in routes:
+            continue
+        w=routes[slug]
+        if w['revision']!=a['revision']:
+            raise ValueError('Review updated iRO page '+slug)
+        title=w['title']
+        route=dict(title='国际服'+title,source='iRO Wiki · 国际服社区资料',file=src.relative_to(ROOT).as_posix(),
+                   revision=a['revision'],requires=expand(w['requires']),steps=[expand(s) for s in w['steps']])
+        r.setdefault('walkthroughs',[])[:]=[x for x in r.get('walkthroughs',[]) if x['source']!=route['source']]+[route]
+        for alias in (title,route['title'],'iRO '+title):
+            if alias not in r['aliases']:
+                r['aliases'].append(alias)
+        done.add(slug)
+    for row in rows:
+        if row['id'].startswith('kr.job.') and not row.get('walkthroughs'):
+            name=row['aliases'][0].replace(' ','_').replace('Rebellion','Rebel')+'_Job_Change_Guide'
+            if name in routes:
+                row['iroRoute']='iro.link.'+name
+    for slug,meta in load('sources/iro-careers.json').items():
+        if 'related' not in meta:continue
+        entry=by_id['iro.link.'+slug]
+        for rid in filter(None,(meta['related'],meta.get('also'))):
+            base=by_id[rid]
+            base['iroRoute']=entry['id']
+            for w in base.get('walkthroughs',[]):
+                for alias in (w['title'],'国际服'+w['title']):
+                    if alias not in entry['aliases']:entry['aliases'].append(alias)
+    if reviewed:raise ValueError('Missing reviewed pages '+repr(sorted(reviewed)))
+    if done!=set(routes):
+        raise ValueError('Missing offline text '+repr(set(routes)-done))

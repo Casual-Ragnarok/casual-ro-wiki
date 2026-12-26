@@ -1,0 +1,157 @@
+{
+  "url": "https://irowiki.org/wiki/Devil's_Tower",
+  "revision": 85630,
+  "history": "https://irowiki.org/wiki/Devil's_Tower?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "This quest or instance can be repeated. This quest or instance has a 16 hours cooldown period."
+    ],
+    [
+      "tr",
+      "Devil's Tower"
+    ],
+    [
+      "tr",
+      "Requirements"
+    ],
+    [
+      "tr",
+      "Base Level: | 130"
+    ],
+    [
+      "tr",
+      "Job Level: | 1+ Player(s)"
+    ],
+    [
+      "tr",
+      "Item(s) (Consumed): | None"
+    ],
+    [
+      "tr",
+      "Hunting: | [ Evil Believer ]"
+    ],
+    [
+      "tr",
+      "Rewards"
+    ],
+    [
+      "tr",
+      "Base Experience: | - If failed at step 4: / 200,000 (non-VIP)/300,000 (VIP). / - If failed at step 7: / 300,000 (non-VIP)/450,000 (VIP). / - Finished instance: / 450,000 (non-VIP)/675,000 (VIP)"
+    ],
+    [
+      "tr",
+      "Job Experience: | - If failed at step 4: / 200,000 (non-VIP)/300,000 (VIP). / - If failed at step 7: / 300,000 (non-VIP)/450,000 (VIP). / - Finished instance: / 450,000 (non-VIP)/675,000 (VIP)"
+    ],
+    [
+      "tr",
+      "Item(s): | Evil Slayer Weapon"
+    ],
+    [
+      "p",
+      "Notes: /"
+    ],
+    [
+      "li",
+      "You cannot re-enter this instance if you happen to exit it before the end (e.g. disconnecting, dying). It is suggested to bring the Token of Siegfried in case you die."
+    ],
+    [
+      "li",
+      "You have 1 hour to complete this instance."
+    ],
+    [
+      "li",
+      "Instance Cooldown Quest Name: Space distortion (with the lowercase letter D on the quest window. \"Space Distortion\" with a capital D refers to the Old Glast Heim quest)."
+    ],
+    [
+      "tr",
+      "Monsters List"
+    ],
+    [
+      "tr",
+      "Monster | Level | HP | Size | Element | Race"
+    ],
+    [
+      "tr",
+      "2939.png / Evil Shadow | 138 | 112,000 | Large | Dark 2 | Demon"
+    ],
+    [
+      "tr",
+      "2940.png / Evil Shadow | 141 | 127,650 | Medium | Dark 2 | Demon"
+    ],
+    [
+      "tr",
+      "2941.png / Evil Shadow | 142 | 153,400 | Large | Dark 2 | Demon"
+    ],
+    [
+      "tr",
+      "2938.png / Magic Seal | 140 | 10,000,000 | Large | Neutral 1 | Formless"
+    ],
+    [
+      "tr",
+      "2942.png / Evil Believer | 151 | 8,256,000 | Large | Dark 3 | Demon"
+    ],
+    [
+      "p",
+      "/ 1. To start the quest, you have to use the Dimensional Device located on Rune Midgard Allied Forces Post within the New World or simply go to the Eden Group Headquarters and talk with the Cat Hand agent (moc_para01 18/30) moc_para01.png to access the New World and then the Dimensional Gorge. From there proceed to the second map and speak to Historian Shep (dali02 134/119) dali02.png . Now talk to the NPC right next to him Magic Scholar Artie and once the instance is ready, click on Dimensional Device and select Enter."
+    ],
+    [
+      "dd",
+      "/"
+    ],
+    [
+      "p",
+      "/ 2. Inside the instance, talk to Officer Heim after the small dialog between the NPCs. Now move towards the west (around coordinates 33/112) and you will see 7 injured soldiers. Talk to Healer Fama and she will give you a 7641.png Cure Box: use it on each of the injured soldiers by talking to them (you need 1 cure box for each NPC, so keep talking to Healer Fama to receive more boxes). / / 3. After healing all the soldiers, move back towards Healer Fama, and Lucille will appear. Talk to Lucille and keep walking to the east where you will see Assassin Dewey. Talk to him and choose \"Move Now\" to be warped to the next room. / / 4. In this corridor [Evil Shadow] will appear and your mission is to kill 7 of each type (there are 3 types and a popup will appear informing when you killed them all). Once you are done, talk to Assassin Louie at the end of the corridor to be teleported to the next room. / / 5. Talk to Lucile in the center of the room and she will explain she can't move and need your help so she can activate her restoration system and a long cast bar will appear above you, but at this moment you are going to be interrupted by more Evil Shadow. Kill them all and talk to Lucile and help her again. Now speak to Assassin Huey and choose \"Move immediately\" to proceed to the next area. / / 6. Now you are on top of the Thanatos Tower where you can see Thanatos battling Satan Morocc. Talk to Lucille and 5 [Magic Seals] will spawn on the five edges of the map (check the picture below for reference). Your objective is to eliminate all Magic Seals before they reach the center of the map (and if this happens, they will respawn at the edges and start moving toward the center again. In this case, ignore the ones you've killed and keep your progression). During this stage, Evil Shadow and some Fire Wall will spawn as well, you can ignore them and focus on the seals. After killing all the Magic Seals, talk to Assassin Lucille to continue. / / thana_boss.png / Note1: Seals have 10m HP but they spawn with only 1-2m HP left. They are not boss flagged, which means they can be inflicted with status, polymorphed, and pushed back. /"
+    ],
+    [
+      "p",
+      "Note2: Each time the Magic Seal moves forward, it's basically a new seal. All status ailments will be cured, and things like element changing will be reverted to its original element (tested using earth element changing trap: after moving the Seals will become neutral element again) but maintaining previous HP. /"
+    ],
+    [
+      "p",
+      "Note3: When a Seal is about to move forward, it will temporarily disappear - giving you the false impression it was destroyed - to reappear a few cells forward. Make sure you actually killed it and not that it just moved forward (when a Seal is destroyed a green message will appear on the screen). / / 7. In this next room kill all the Evil Shadows and then talk to Young Girl and a portal will appear behind her (close to the wall/bookshelf. Sometimes the portal sprite does not appear, but it is there, just invisible). Go inside, keep killing all the Evil Shadows that appear, and move through the portal by the stairs at the end of the room. After a small dialog, kill the last group of monsters and move to the next room. / / 8. Now you're in a large room with a giant cauldron in the middle. Kill all the mobs around the area and meet up with Loki and Morocc Lord Knight around the middle of the room. Talk to them and you will be transported to the boss's room. / / 9. Talk to Loki and he will join with you as a mercenary (only the party leader will get Loki's Shadow mercenary). Proceed to the center and defeat [Evil Believer]. Once defeated, you will be warped to the treasure room where you can receive Evil Slayer weapons (similar to Giant Faceworm Snake Skin, these weapons are already upgraded and enchanted). Now talk to Loki one last time to exit the instance. /"
+    ],
+    [
+      "p",
+      "Note4: it seems that on iRO this isn't necessary but If needed: in case the boss is receiving only \"1 damage\" per hit, use CTRL + R to open the 'Mercenary Info Window' and see Loki's skills. Put Loki's skill Mind Blaster on your hotkeys and use it on the Evil Believer before you begin attacking it so he can receive proper damage. This skill has a 30sec cooldown. / / 10. Talk to Historian Shep again to receive the exp and to start the cooldown timer. /"
+    ],
+    [
+      "p",
+      "/ List of \"Evil Slayer\" Weaponry:"
+    ],
+    [
+      "tr",
+      "16027.png | Evil Slayer Destroyer Hammer [1]"
+    ],
+    [
+      "tr",
+      "18120.png | Evil Slayer Piercer Bow [1]"
+    ],
+    [
+      "tr",
+      "28001.png | Evil Slayer Ripper Katar [1]"
+    ],
+    [
+      "tr",
+      "21010.png | Evil Slayer Slaher Sword [1]"
+    ],
+    [
+      "tr",
+      "13094.png | Evil Slayer Stabber Dagger [1]"
+    ],
+    [
+      "tr",
+      "1671.png | Evil Slayer Vanquisher Staff [1]"
+    ],
+    [
+      "p",
+      "Note5: The enchants can repeat (you may drop a weapon with 3 of the same enchant, e.g. +2 Evil Slayer Stabber Dagger FS7 FS7 FS7). / Note6: On iRO, useless evil slayer weapons that are +7 or higher can be fed to Eat Gear for Safe to 7 Certificates. You can only see the upgrade of the weapon after using a Magnifier on it."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

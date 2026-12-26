@@ -23,6 +23,16 @@ def add_walkthroughs(c, rows):
             if alias not in row['aliases']:row['aliases'].append(alias)
         if route['title']!=row['title'] and route['title'] not in row['aliases']:
             row['aliases'].append(route['title'])
+    services_by_page=load('content/casualro/career-services.json')
+    for slug,route in load('content/casualro/entrance-walkthroughs.json').items():
+        services_by_page.setdefault(slug,[]).append(route)
+    for slug, services in services_by_page.items():
+        row=by_id['iro.link.'+slug]
+        for service in services:
+            service['source']='本服流程 · CasualRO 0101'
+            row.setdefault('walkthroughs',[]).append(service)
+            for name in [service['title'],*service['aliases']]:
+                if name not in row['aliases']:row['aliases'].append(name)
     # Keep source tables intact and point both regional pages at a single local route.
     for code,name in enumerate(('Swordman','Mage','Archer','Acolyte','Merchant','Thief'),1):
         by_id['iro.link.'+name+'_Job_Change_Guide']['relatedRoute']='kr.job.'+str(code)

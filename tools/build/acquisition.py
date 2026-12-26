@@ -13,17 +13,35 @@ from functools import lru_cache
 def iro_local(mtime):
     return json.loads((ROOT/'sources/iro-local.json').read_text(encoding='utf8'))
 
+@lru_cache(maxsize=1)
+def read_atlas():
+    path=ROOT/'assets/wiki/index.js'
+    if not path.is_file():return {}
+    return json.loads(path.read_text(encoding='utf8').split('=',1)[1].rstrip(';\r\n'))['item']
+
 def media(raw):
     manifest=ROOT/'sources/iro-local.json'
     local=iro_local(manifest.stat().st_mtime_ns) if manifest.exists() else {}
+    # These pages use the apple icon as a placeholder for assorted equipment.
+    # Retain the original archive but omit those illustrations in the local guide.
+    if raw.get('url','').rsplit('/',1)[-1] in {"Orc's_Memory","PvP","War_of_Emperium_Training_Edition"}:
+        raw['images']=[img for img in raw.get('images',[]) if img['src']!='https://irowiki.org/images/db/item/512.png']
     for img in raw.get('images',[]):
         src=img['src']
         if src in local and (ROOT/local[src]['local']).is_file():
             img.update(local[src])
             continue
+        icon=re.fullmatch(r'https?://(?:irowiki[.]org/images/db|db[.]irowiki[.]org/image)/item/(\d+)[.]png',src)
+        if icon:
+            slot=read_atlas().get(icon[1])
+            if slot is not None and (ROOT/f'assets/wiki/item{slot//100}.webp').is_file():
+                img.update(itemIcon=icon[1],diagram='本地客户端同编号道具图标 #'+icon[1]+'，原图未存档。')
+                continue
         path='assets/maps/'+hashlib.sha256(src.encode()).hexdigest()[:32]+'.png'
         name=unquote(urlsplit(img.get('original',src)).path.rsplit('/',1)[-1])
         if (ROOT/path).is_file():img['local']=path
+        elif name=='glast01.png' and raw.get('url','').endswith('/Geffenia') and (ROOT/'assets/wiki/map-glast_01.webp').is_file():
+            img.update(local='assets/wiki/map-glast_01.webp',diagram='原图失效，使用本地客户端的克雷斯特汉姆古城 glast_01 底图，不含任务标注。')
         elif src=='http://i75.photobucket.com/albums/i309/aditya_010790/thana_boss.png':
             variant='https://db.irowiki.org/image/map/normal/thana_boss.png'
             alternate='assets/maps/'+hashlib.sha256(variant.encode()).hexdigest()[:32]+'.png'
@@ -35,12 +53,30 @@ def media(raw):
                 # npc/warps/cities/lutie.txt places this town on xmas.
                 variant=src.rsplit('/',1)[0]+'/xmas.png'
             alternate='assets/maps/'+hashlib.sha256(variant.encode()).hexdigest()[:32]+'.png'
+            alternative={'juno.png':'yuno','morroc.png':'morocc','ve_fild.png':'ve_fild02'}.get(name)
+            if alternative and (name!='ve_fild.png' or raw.get('url','').endswith('/Abyss_Chaser_Job_Change_Guide')):
+                variant=src.rsplit('/',1)[0]+'/'+alternative+'.png'
+                alternate='assets/maps/'+hashlib.sha256(variant.encode()).hexdigest()[:32]+'.png'
+                if (ROOT/alternate).is_file():
+                    note='原站地名拼写不同，使用梦罗克 morocc 底图。' if name=='morroc.png' else '原站仅写 ve_fild，按前一步孩子所在位置提供 ve_fild02 参考图。'
+                    if name=='juno.png':note='原站将朱诺写作 juno，使用 yuno 底图。'
+                    img.update(local=alternate,local_source=variant,diagram=note)
+                    continue
+            if name=='dic_dun0.png' and raw.get('url','').rsplit('/',1)[-1] in {
+                    'Scaraba_Hall','El_Dicastes','Kamidal_Tunnel','Nightmare_Mode_Scaraba_Hall'}:
+                # quests_dicastes.txt places Dirty Vigilante next to the ordinary guard.
+                variant=src.rsplit('/',1)[0]+'/dic_dun01.png'
+                alternate='assets/maps/'+hashlib.sha256(variant.encode()).hexdigest()[:32]+'.png'
+                if (ROOT/alternate).is_file():
+                    img.update(local=alternate,local_source=variant,diagram='原文地图名 dic_dun0 缺末位。按 rAthena 守卫坐标 dic_dun01 284,102 使用一层底图。')
+                    continue
             from map_diagrams import MAPS
             mapped=MAPS.get(name.rsplit('.',1)[0].lower())
             if mapped and (ROOT/'assets/diagrams'/(mapped+'.png')).is_file():
                 img['local']='assets/diagrams/'+mapped+'.png'
                 img['diagram']='原图失效，按 rAthena 地图缓存绘制通行示意图，地图 '+mapped+'。'
                 if mapped=='1@ch_t':img['diagram']='社区原图失效，仅提供本服星座之塔入口层 1@ch_t 示意图。未验证与 c_tower 对应，不可套用社区坐标。'
+                if mapped=='abyss_03':img['diagram']+='国际服页面的地图拼写与本服不同，图中未标注任务点。'
                 if mapped=='job_gun':img['diagram']+='社区页写作 job_dun，此处根据反叛者转职任务的自动铁砧位置推定。'
             elif (ROOT/alternate).is_file():
                 img['local']=alternate

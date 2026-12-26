@@ -1,0 +1,689 @@
+{
+  "url": "https://irowiki.org/wiki/Acolyte",
+  "revision": 86101,
+  "history": "https://irowiki.org/wiki/Acolyte?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Acolyte"
+    ],
+    [
+      "tr",
+      "Job Base(s): | Novice"
+    ],
+    [
+      "tr",
+      "Job Type: | First (Primary)"
+    ],
+    [
+      "tr",
+      "Job Level: | 50"
+    ],
+    [
+      "tr",
+      "Race: | Human"
+    ],
+    [
+      "tr",
+      "Changes At: | Prontera Church"
+    ],
+    [
+      "tr",
+      "Number of Skills: | 14"
+    ],
+    [
+      "tr",
+      "Total Skill Points: | 90"
+    ],
+    [
+      "tr",
+      "Total Quest Skills: | 1"
+    ],
+    [
+      "tr",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "STR AGI VIT INT DEX LUK +3 +2 +3 +3 +3 +4"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "Living their life serving the Church, Acolytes are thoughtful protectors and healers of all that is good in the Rune-Midgarts Kingdom. Though they are still new to holy magic, their Heal and buffing skills ensure the party can keep fighting and their Holy Light keep Undead monsters at bay. Growing up in the Capital City, Prontera, and seeing the plights that plague their fellow man, they have learned how to use their skills to protect fellow adventurers from evil and that, sometimes, they must use force when diplomacy fails."
+    ],
+    [
+      "p",
+      "Acolytes are not able to equip any bladed weapons to fight but their dedication to all that is good allows them to fully support themselves and others with holy powers bestowed from the Gods. Acolytes are more evenly rounded in stat bonuses but will either focus on INT for MATK & SP or STR for ATK, depending on the path they chose to go down for the Church."
+    ],
+    [
+      "h2",
+      "Job Changing"
+    ],
+    [
+      "p",
+      "Once you are a Job Level 10 Novice, you have 2 methods of changing into an Acolyte:"
+    ],
+    [
+      "li",
+      "Go to the Church in northeast Prontera (prontera 234/314) prontera.png . After entering the Church, enter the first portal room on the right. Talk to the Cleric located at the end of the hall in the north part of the room at (prt_church 184/41) prt_church.png and he will change your job to Acolyte, rewarding you with a 1545.png Novice Mace [3]."
+    ],
+    [
+      "li",
+      "Pursuing this method also unlocks the Holy Light Skill for free right as you change."
+    ],
+    [
+      "li",
+      "Alternatively, go to the Acolyte Classroom on the 2nd Floor of Criatura Academy and speak to the NPC, Acolyte Leader Alice, located at (iz_ac02 156/169) iz_ac02.png . She will warn you that you will not receive the bonus Job Skills listed above if you use this method and thus it is not recommended."
+    ],
+    [
+      "h2",
+      "Builds"
+    ],
+    [
+      "h3",
+      "I. Heal & Holy Light / Support Acolyte"
+    ],
+    [
+      "p",
+      "a. GAMEPLAY: / This build focuses on an INT/MATK-focused stat layout. You will either need to play Support with a party, aiding them in battle through Heal, Blessing, and Increase Agi as they kills monsters... or you can play Solo by killing primarily Undead monsters by Heal \"bombing\" them (using Shift+Left-Click or typing /noshift) and/or using Holy Light (this will work on non-Undead monsters, offering more flexibility). This build should be used if preparing to become a Priest as your 2nd Job."
+    ],
+    [
+      "li",
+      "Alternative gameplay: Due to lack of parties and focus on solo-play, using the Mercenary System to do the killing for you is also a viable option for leveling to your 2nd Job. You can purchase 12806.png Scaraba Scroll contracts from players or get a free Mercenary from Clearchus in Eden Group HQ (moc_para01 53/30) moc_para01.png if under the VIP Buff. /"
+    ],
+    [
+      "p",
+      "b. STATS: / You may allocate certain status points depending on your preference but the idea is to focus on increasing INT and DEX status as they increase your MATK and reduce Variable Cast Time. Investing in VIT early can also help with survivability."
+    ],
+    [
+      "p",
+      "Base level 40 base status distribution suggestion:"
+    ],
+    [
+      "li",
+      "STR: 1 /"
+    ],
+    [
+      "li",
+      "AGI: 1 /"
+    ],
+    [
+      "li",
+      "VIT: 20 /"
+    ],
+    [
+      "li",
+      "INT: 50 /"
+    ],
+    [
+      "li",
+      "DEX: 24 /"
+    ],
+    [
+      "li",
+      "LUK: 1 / /"
+    ],
+    [
+      "h3",
+      "II. Auto-Attack / Battle Acolyte"
+    ],
+    [
+      "p",
+      "a. GAMEPLAY: / This build focuses on an STR/ATK-focused stat layout. The goal is to quickly whack monsters using Mace-type weapons, one-by-one, after buffing yourself. This build is best if you are a low budget player looking to kill monsters on your own while using your support skills (i.e., Heal, Blessing, and Increase Agi) to keep yourself alive and buffed, especially since you can always Stat Reset yourself when ready to choose your 2nd Job if you wish to go more magic-focused. However, this is the build you will want to use in preparation of becoming a Monk."
+    ],
+    [
+      "li",
+      "Alternative gameplay: Due to lack of AOE skills for this class, it it recommended to get any slotted Accessory carded with a 4084.png Marine Sphere Card to use Magnum Break on mobs of monsters to level. However, this will not be an option for a brand new player obviously. /"
+    ],
+    [
+      "p",
+      "b. STATS: / You may allocate certain status points depending on your preference but the idea is to focus on maintaining high STR for ATK and AGI for high ASPD, while maintaining some INT for a decent SP pool to support yourself and DEX to be able to hit monsters."
+    ],
+    [
+      "p",
+      "Base level 40 base status distribution suggestion:"
+    ],
+    [
+      "li",
+      "STR: 30 /"
+    ],
+    [
+      "li",
+      "AGI: 40 /"
+    ],
+    [
+      "li",
+      "VIT: 1 /"
+    ],
+    [
+      "li",
+      "INT: 16 /"
+    ],
+    [
+      "li",
+      "DEX: 20 /"
+    ],
+    [
+      "li",
+      "LUK: 1 /"
+    ],
+    [
+      "h2",
+      "Tips & Tactics"
+    ],
+    [
+      "h3",
+      "General Leveling Strategy"
+    ],
+    [
+      "p",
+      "Below are three suggestions to efficiently level a new character:"
+    ],
+    [
+      "li",
+      "Get gear and experience for your new character by following this Izlude tutorial guide from the forums (this guide is also listed down below in the Acolyte equipment section with additional details)."
+    ],
+    [
+      "li",
+      "Using 19163.png Catherina Von Blood [1], you can level as soon as base level 3-56 in Sunken Ship. Talk to Fisk (alberta 189/151) alberta.png and pay 250z to go to the Sunken Ship alb2trea.png . Use any AoE skill available for your class (e.g., Magnum Break, Fire Ball, Cart Revolution, etc.). You may use 4084.png Marine Sphere Card to use Magnum Break if your class does not have an AoE skill."
+    ],
+    [
+      "li",
+      "Without using 19163.png Catherina Von Blood [1], using the Payon Bounty Board Quests, kill Willows until level 21 and Bigfoot until level 41. Then, using the Eden Group Leveling Quests, kill Orcs, Orc Ladies, and Orc Babies until level 55 and Geffen Bounty Board Quests, kill Orcs and Old Ladies until level 60. You can stack the quests for Orc and Orc Lady kill counts by having both quests active!"
+    ],
+    [
+      "h3",
+      "Affordable HP Recovery"
+    ],
+    [
+      "p",
+      "When mobbing or tanking groups of monsters, especially for AOE leveling, Healing Items WILL need to be consumed and often even spammed."
+    ],
+    [
+      "p",
+      "Two popular and cheap healing items are Nepeta Cataria and Fresh Fish due to their cheap cost and low weight:"
+    ],
+    [
+      "li",
+      "11602.png Nepeta Cataria can be purchased from Cat Paw Shrimp Merchant in Izlude (izlude 117/165) izlude.png or Prontera (prontera 137/223) prontera.png (or in Lasagna (lasagna 166/117) lasagna.png if starting as a Doram) for only 15z each (11z with max Discount)."
+    ],
+    [
+      "li",
+      "579.png Fresh Fish can be purchased from Cooking Merchant (payon 167/134) payon.png in Payon or Chef's Assistant (alberta 167/134) alberta.png at the docks of Alberta, as well as other cities, for only 250z each (190z with max Discount)."
+    ],
+    [
+      "p",
+      "For a list of Healing Items, a comparison, and a list of a couple popular Healing Items, please see the main article: Healing Items."
+    ],
+    [
+      "h3",
+      "STATS DESCRIPTION"
+    ],
+    [
+      "p",
+      "It is vital that you understand how each status affects your character to play the game well. Below is a summary but go to the Primary Stats page for detailed information. /"
+    ],
+    [
+      "li",
+      "STR - increases ATK of melee weapons, increases Weight Limit, and slightly increases ATK of \"ranged-type\" weapons. /"
+    ],
+    [
+      "li",
+      "AGI - increases Flee, ASPD, and provides resistance to Bleeding and Sleep status effects. /"
+    ],
+    [
+      "li",
+      "VIT - increases Max HP, effectiveness of Healing potions, and resistance to Stun, Poison, Deadly Poison, Burning, and Freezing status effects. /"
+    ],
+    [
+      "li",
+      "INT - increases MATK, Max SP, SP Recovery, and effectiveness of SP potions, decreases Variable Cast Time (VCT), provides resistance to Blind, Silence, and Chaos status effects. /"
+    ],
+    [
+      "li",
+      "DEX - decreases Variable Cast Time (VCT), increases HIT, MATK, ATK of \"ranged-type\" weapons, and slightly increases ATK of \"melee-type\" weapons."
+    ],
+    [
+      "li",
+      "LUK - increases ATK, MATK, CRIT, HIT, Flee, Perfect Dodge, Forging, Potion Creation, Cooking, and provides resistance to Blind, Curse, Frozen, Poison, Silence, Sleep, Stone Curse, and Stun."
+    ],
+    [
+      "p",
+      "Melee Weapons - (Axes, Books, Daggers, Katars, Knuckles, Maces, and Spears) / Ranged Weapons - (Bows, Guns, Instruments, and Whips)"
+    ],
+    [
+      "h3",
+      "OVERALL TIPS AND SUGGESTIONS"
+    ],
+    [
+      "li",
+      "Your next class is either a Priest or a Monk; you may have to adjust your build accordingly. /"
+    ],
+    [
+      "li",
+      "Use Eden Group Leveling Quests and Bounty Board Quests to find (undead) monsters to kill around your level. /"
+    ],
+    [
+      "li",
+      "Use Stat Reset to reset your stats to maximize your damage. /"
+    ],
+    [
+      "li",
+      "Use Skill Reset to rest your skills to maximize your damage. /"
+    ],
+    [
+      "li",
+      "Use Heal on Undead Monsters to heal bomb them to death. (Press shift+left click to heal bomb OR type /noshift to not have to shift and just left click)."
+    ],
+    [
+      "li",
+      "Use Blessing on Undead or Demon Monsters to weaken them. (Press shift+left click to Bless OR type /noshift to not have to shift and just left click)."
+    ],
+    [
+      "li",
+      "Use Blessing to remove Curse status."
+    ],
+    [
+      "li",
+      "Useful recovery items."
+    ],
+    [
+      "li",
+      "517.png Meat /"
+    ],
+    [
+      "li",
+      "519.png Milk /"
+    ],
+    [
+      "li",
+      "579.png Fresh Fish /"
+    ],
+    [
+      "li",
+      "11602.png Nepeta Cataria /"
+    ],
+    [
+      "li",
+      "579.png Strawberry /"
+    ],
+    [
+      "li",
+      "518.png Honey /"
+    ],
+    [
+      "li",
+      "522.png Mastela Fruit /"
+    ],
+    [
+      "li",
+      "521.png Aloe Leaflet /"
+    ],
+    [
+      "li",
+      "576.png Prickly Fruit /"
+    ],
+    [
+      "li",
+      "526.png Royal Jelly /"
+    ],
+    [
+      "li",
+      "Useful INT or MATK cards:"
+    ],
+    [
+      "li",
+      "4052.png Elder Willow Card /"
+    ],
+    [
+      "li",
+      "4023.png Baby Dessert Wolf Card /"
+    ],
+    [
+      "li",
+      "4452.png Centipede Larva Card /"
+    ],
+    [
+      "li",
+      "4412.png Isilla Card /"
+    ],
+    [
+      "li",
+      "4018.png Andre Larva Card /"
+    ],
+    [
+      "li",
+      "Useful HP cards:"
+    ],
+    [
+      "li",
+      "4242.png Arc Angeling Card /"
+    ],
+    [
+      "li",
+      "4003.png Pupa Card /"
+    ],
+    [
+      "li",
+      "4382.png Yellow Novus Card /"
+    ],
+    [
+      "li",
+      "Useful Utility cards:"
+    ],
+    [
+      "li",
+      "4053.png Vitata Card /"
+    ],
+    [
+      "li",
+      "4040.png Creamy Card /"
+    ],
+    [
+      "li",
+      "4133.png Raydric Card /"
+    ],
+    [
+      "li",
+      "May use any of the following gear based on your budget:"
+    ],
+    [
+      "li",
+      "2677.png Spiritual Ring [0] /"
+    ],
+    [
+      "li",
+      "2873.png Cat Hand Glove [1] /"
+    ],
+    [
+      "li",
+      "5101.png Takius Blindfold [0] /"
+    ],
+    [
+      "li",
+      "5592.png Sigrun's Wings [0] /"
+    ],
+    [
+      "li",
+      "18539.png Skull Cap [1] /"
+    ],
+    [
+      "li",
+      "28902.png Mad Bunny Special [1] /"
+    ],
+    [
+      "li",
+      "2576.png Heroic Backpack [1] /"
+    ],
+    [
+      "h3",
+      "Stat Descriptions"
+    ],
+    [
+      "p",
+      "It is vital that you understand how each status affects your character to play the game well. Below is a summary but go to the Primary Stats page for detailed information. /"
+    ],
+    [
+      "li",
+      "STR - increases ATK of melee weapons, increases Weight Limit, and slightly increases ATK of \"ranged-type\" weapons. /"
+    ],
+    [
+      "li",
+      "AGI - increases Flee, ASPD, and provides resistance to Bleeding and Sleep status effects. /"
+    ],
+    [
+      "li",
+      "VIT - increases Max HP, effectiveness of Healing potions, and resistance to Stun, Poison, Deadly Poison, Burning, and Freezing status effects. /"
+    ],
+    [
+      "li",
+      "INT - increases MATK, Max SP, SP Recovery, and effectiveness of SP potions, decreases Variable Cast Time (VCT), provides resistance to Blind, Silence, and Chaos status effects. /"
+    ],
+    [
+      "li",
+      "DEX - decreases Variable Cast Time (VCT), increases HIT, MATK, ATK of \"ranged-type\" weapons, and slightly increases ATK of \"melee-type\" weapons."
+    ],
+    [
+      "li",
+      "LUK - increases ATK, MATK, CRIT, HIT, Flee, Perfect Dodge, Forging, Potion Creation, Cooking, and provides resistance to Blind, Curse, Frozen, Poison, Silence, Sleep, Stone Curse, and Stun."
+    ],
+    [
+      "p",
+      "Melee Weapons - (Axes, Books, Daggers, Katars, Knuckles, Maces, and Spears) / Ranged Weapons - (Bows, Guns, Instruments, and Whips)"
+    ],
+    [
+      "h2",
+      "Equipment"
+    ],
+    [
+      "h3",
+      "I. Enchanter Mounds Quest"
+    ],
+    [
+      "p",
+      "After creating a Novice character, follow the section of this Izlude tutorial guide titled \"Enchanter Mounds Quest\" which involves NPC Enchanter Mounds in Izlude at (izlude 96/125) izlude.png . This quest will allow you to enchant the 2302.png Cotton Shirt that you get the moment you created your Novice character with the enchantments Max HP+100 and Max SP+50, provided that you complete the step that requires you to speak with NPC Enchanter Almond J in Izlude at (izlude 108/139) izlude.png . This cotton shirt proves itself useful once you change your class and can no longer equip most of the novice gear provided to you when you register at the academy. It is recommended to card this cotton shirt with cards that increase HP and/or SP such as 31016.png Decorated Evil Tree Card or 4003.png Pupa Card."
+    ],
+    [
+      "p",
+      "After providing Enchanter Mounds in Izlude at (izlude 96/125) izlude.png with a review of the service they provided during the enchanting quest, you can talk to Enchanter Almond J in Izlude at (izlude 108/139) izlude.png to enchant the novice weapon you receive after you change your class from Novice to Acolyte. The two enchantments provided are random and if you aren’t happy with the result you can enchant it again endlessly. You will likely use this enchanted weapon until you can do the level 26 Eden Group Equipments Quests which is the first part of that questline which rewards a weapon. Keep in mind Enchanter Almond J won’t enchant the Novice Main Gauche that you get for registering at the academy despite it being a novice weapon."
+    ],
+    [
+      "h3",
+      "II. Eden Group Equipments Quests"
+    ],
+    [
+      "p",
+      "Starting at level 12 you can complete the Eden Group Equipments Quests to obtain free equipment for your class. This equipment is sufficient to get you to level 99."
+    ],
+    [
+      "h3",
+      "III. General Weapon Recommendations"
+    ],
+    [
+      "p",
+      "Acolytes can use Rods. Here is a short list to get you started."
+    ],
+    [
+      "li",
+      "1611.png Arc Wand [1] /"
+    ],
+    [
+      "li",
+      "1680.png Crimson Rod [1] /"
+    ],
+    [
+      "li",
+      "1615.png Evil Bone Wand [1] /"
+    ],
+    [
+      "li",
+      "1618.png Survivor's Rod (Dex) [1] /"
+    ],
+    [
+      "li",
+      "1617.png Survivor's Rod [0] /"
+    ],
+    [
+      "li",
+      "1620.png Survivor's Rod (Int) [1] /"
+    ],
+    [
+      "li",
+      "1619.png Survivor's Rod [0] /"
+    ],
+    [
+      "p",
+      "Acolytes can also use Maces. Here is a bit more information on this weapon and a short list to get you started. /"
+    ],
+    [
+      "li",
+      "Inflict 100% damage on medium and large monsters /"
+    ],
+    [
+      "li",
+      "Inflict 75% damage on small monsters /"
+    ],
+    [
+      "li",
+      "Can be used with a Shield /"
+    ],
+    [
+      "li",
+      "16040.png Crimson Mace [2] /"
+    ],
+    [
+      "li",
+      "1519.png Chain [2] /"
+    ],
+    [
+      "li",
+      "1513.png Morning Star [1] /"
+    ],
+    [
+      "li",
+      "1522.png Stunner [2] /"
+    ],
+    [
+      "li",
+      "1534.png Wrench [0] /"
+    ],
+    [
+      "h2",
+      "Class Data"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "dd",
+      "See Priest Skills or Monk Skills for second class skills."
+    ],
+    [
+      "dd",
+      "See Skill Reset for information about free skill resets."
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Angelus | Increase Soft DEF by 5~50 % and Max HP by 50~500 for the user and all party members nearby for 30~300 seconds. | 10 | Supportive"
+    ],
+    [
+      "tr",
+      "Aqua Benedicta | Create 1 Holy Water while standing in shallow water. Each use consumes an Empty Bottle . | 1 | Active"
+    ],
+    [
+      "tr",
+      "Blessing | For 60~240 seconds, target has + 1~10 STR , DEX , INT , and + 2~20 HIT . When used on Undead or Demons , reduces their DEX and INT by 50%. | 10 | Supportive"
+    ],
+    [
+      "tr",
+      "Cure | Cures a target from Silence, Blind and Chaos statuses. | 1 | Supportive"
+    ],
+    [
+      "tr",
+      "Decrease AGI | Attempts to lower a target's AGI by 3~12 with 42~60 % chance of success. ( 30~120 seconds vs. monsters, 20~65 seconds vs. players) | 10 | Active"
+    ],
+    [
+      "tr",
+      "Demon Bane | Increases attack against against Demons and Undead monsters by 3~30 . | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Divine Protection | Increases VIT defense against Demons and Undead monsters by 3~30 . | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Heal | Restore a target's HP , or damage Undead targets. (Base factor 12~84 ) | 10 | Supportive"
+    ],
+    [
+      "tr",
+      "Increase AGI | For 60~240 seconds, increase target's movement speed, AGI by + 3~12 , and Aspd by + 1~10 %. | 10 | Supportive"
+    ],
+    [
+      "tr",
+      "Pneuma | Protects a 3×3 area from incoming ranged attacks. | 1 | Supportive"
+    ],
+    [
+      "tr",
+      "Ruwach | Reveal hidden enemies in a 5×5 area around the user and deal 145% MATK damage to them. | 1 | Offensive"
+    ],
+    [
+      "tr",
+      "Signum Crucis | Decrease Undead -element and Demon monsters' DEF by 14~50 % in a wide radius around the user, with 27~63 % success chance. | 10 | Supportive"
+    ],
+    [
+      "tr",
+      "Teleport | Instantly move to a random spot on the map or the user's save spot. Does not work in PvP environments. | 2 | Supportive"
+    ],
+    [
+      "tr",
+      "Warp Portal | Use a Blue Gemstone to open a portal to the user's save spot or an area memorized earlier for up to 8 players to pass through. ( 0~3 memo points, 10~25 seconds) | 4 | Supportive"
+    ],
+    [
+      "h4",
+      "Quest Skills"
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type | Job Level / Requirement | Quest"
+    ],
+    [
+      "tr",
+      "Holy Light | Holy -element attack that deals 125% MATK damage to a single target. Cancels Kyrie Eleison on target. | 1 | Offensive | 30 | Holy Light Quest"
+    ],
+    [
+      "h3",
+      "Job Bonuses"
+    ],
+    [
+      "tr",
+      "Stat\\Amount | +1 | +2 | +3 | +4"
+    ],
+    [
+      "tr",
+      "STR | 26 | 42 | 49 | "
+    ],
+    [
+      "tr",
+      "AGI | 22 | 40 |  | "
+    ],
+    [
+      "tr",
+      "VIT | 6 | 30 | 44 | "
+    ],
+    [
+      "tr",
+      "INT | 10 | 33 | 46 | "
+    ],
+    [
+      "tr",
+      "DEX | 14 | 36 | 46 | "
+    ],
+    [
+      "tr",
+      "LUK | 2 | 18 | 38 | 50"
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "tr",
+      "Equip Attack Speed From Novice Bare Handed 156 0 Shield -7 +3 Mace -5 +5 Rod (One Handed) -20 +5 | ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✘ 657.png Berserk ✘"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}
