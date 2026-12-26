@@ -35,14 +35,12 @@ def bitmap(folder,name):
  k=ui+folder+b'\\'+name.lower()+b'.bmp'
  if k not in files:return
  im=Image.open(io.BytesIO(read(k))).convert('RGBA')
- if folder==b'map':
+ if im:
   from PIL import ImageChops
   diff=ImageChops.difference(im.convert('RGB'),Image.new('RGB',im.size,(255,0,255)))
   r,g,b=diff.split()
   im.putalpha(ImageChops.lighter(ImageChops.lighter(r,g),b).point(lambda v:255 if v else 0))
- else:
-  im.putdata([(0,0,0,0) if r==255 and g==0 and b==255 else (r,g,b,a) for r,g,b,a in im.get_flattened_data()])
-  im=im.crop(im.getbbox())
+  if folder!=b'map':im=im.crop(im.getbbox())
  return im
 manifest=defaultdict(dict)
 def sheet(group,images,size):
@@ -66,7 +64,16 @@ def items(folder):
   if im:
    seen[name]=len(seen)
    yield key,im
-names={i.decode():s for i,s in re.findall(rb'\[(\d+)\]\s*=\s*\{(?:(?!\[\d+\]\s*=\s*\{)[\s\S])*?\bidentifiedResourceName\s*=\s*"([^"]+)"',(patch/'System/iteminfo.lub').read_bytes())}
+sys.path.insert(0,str(root/'tools/import'))
+from item_descriptions import pools,read_pool
+def resources(patch):
+ seen=set()
+ for f in pools(patch):
+  if not f.exists():continue
+  for key,_,__,block in read_pool(f,seen):
+   m=re.search(r'\bidentifiedResourceName\s*=\s*"([^"]+)"',block)
+   if m:yield str(key),m[1].encode('gbk')
+names=dict(resources(patch))
 for folder,size in [('item',28),('collection',84)]:
  sheet(folder,items(folder),size)
  print(folder,len(manifest[folder]),flush=True)

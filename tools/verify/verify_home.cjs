@@ -60,7 +60,11 @@ async function test(lang){
   const sorted="matches.every((r,i)=>!i||Number(matches[i-1][3])<Number(r[3]))"
   assert(run(sorted))
   assert.equal(run('matches.length'),run('new Set(records.map(r=>r[3])).size'))
-  assert.equal(run('catalogue.total'),run('Object.values(catalogue.counts).reduce((a,b)=>a+b)-records.length+matches.length'))
+  assert.equal(run('catalogue.total'),run("Object.values(catalogue.counts).reduce((a,b)=>a+b)-records.length+matches.length-chunks.mobs.length+new Set(chunks.mobs.map(r=>r[3])).size"))
+  await run('buttons.mobs.onclick()')
+  assert(run(sorted))
+  assert.equal(run("matches.filter(r=>r[3]==='1002').length"),1)
+  await run('buttons.items.onclick()')
   for(const source of ['','iRO','rAthena']){
     dom.src.value=source;dom.q.value='苹果';await run('render()')
     assert(run(sorted))

@@ -92,15 +92,16 @@ function related(dl,source,key,val){
   }
   return true
 }
-// Retain source-specific records for lookup and filtering. Collapse only item IDs.
+// Retain source-specific records for lookup and filtering. Merge item and monster IDs within each category.
 function itemList(rows,sort){
   const seen=new Set(),items=[],positions=[],result=[]
   for(const row of rows){
     const id=row[3]
-    if(row[0]!=='items'||!id){result.push(row);continue}
-    if(seen.has(id))continue
-    seen.add(id)
-    const primary=src.value?row:byKey.get('rAthena/items/'+id)||row
+    if(!['items','mobs'].includes(row[0])||!id){result.push(row);continue}
+    const identity=row[0]+"/"+id
+    if(seen.has(identity))continue
+    seen.add(identity)
+    const primary=src.value?row:byKey.get('rAthena/'+row[0]+'/'+id)||row
     positions.push(result.length)
     items.push(primary)
     result.push(primary)
@@ -134,6 +135,7 @@ function show(row,button){
  add(head,'h2',titles(row))
  add(head,'p',[id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '),'muted')
  if(group==='maps')illustrate(detail,row,false)
+ if(group==='items'&&source==='rAthena')globalThis.wikiItems?.show(detail,id,fields.类型,en)
  const sets=new Map(),links=[]
  for(const [key,val] of Object.entries(fields)){
   if(key==='ingredients'&&!en||key==='材料'&&en&&fields.ingredients)continue
@@ -152,8 +154,9 @@ function show(row,button){
   const dl=add(detail,'dl','','facts')
   for(const [key,val] of entries){
    const cell=add(dl,'div','')
-   add(cell,'dt',key==='ingredients'?'Ingredients':key)
-   add(cell,'dd',Array.isArray(val)?val.map(fmt).join(['步骤','材料','ingredients'].includes(key)?'\n':key==='坐标'?', ':' · '):fmt(val))
+   add(cell,'dt',key==='ingredients'?'Ingredients':key==='重量'&&en?'Weight':key)
+   const display=key==='类型'&&!en?({Healing:'恢复道具',Usable:'消耗品',Etc:'材料及其他',Armor:'防具',Weapon:'武器',Ammo:'弹药',Card:'卡片',PetEgg:'宠物蛋',PetArmor:'宠物装备',Delayconsume:'延迟消耗品',DelayConsume:'延迟消耗品',ShadowGear:'影子装备',Shadowgear:'影子装备',Petegg:'宠物蛋',Petarmor:'宠物装备',Cash:'商城道具'}[val]||val):val
+   add(cell,'dd',Array.isArray(val)?val.map(fmt).join(['步骤','材料','ingredients'].includes(key)?'\n':key==='坐标'?', ':' · '):fmt(display))
   }
  }
  if(group==='npcs')globalThis.wikiPicture?.(detail,'maps',fields.地图,false,fields.坐标)
@@ -181,7 +184,7 @@ function page(){
   list.replaceChildren();detail.replaceChildren()
   for(const row of matches.slice(offset,offset+size)){
     const [key,s,title,id,hint]=row,b=add(list,'button','','entry')
-    const both=key==='items'&&!src.value&&byKey.has('rAthena/items/'+id)&&byKey.has('iRO/items/'+id)
+    const both=['items','mobs'].includes(key)&&!src.value&&byKey.has('rAthena/'+row[0]+'/'+id)&&byKey.has('iRO/'+key+'/'+id)
     illustrate(b,row,true)
     add(b,'b',titles(row));add(b,'span',both?'rAthena · iRO':s,'tag')
     add(b,'small',[t(groups[key][0]),id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '))
@@ -224,7 +227,7 @@ async function render(){
     ;(hit?exact:other).push(r)
   })
   // Global search preserves exact hits across categories. The item list is always numeric.
-  matches=itemList(exact.concat(other),category==='items')
+  matches=itemList(exact.concat(other),['items','mobs'].includes(category))
   $('heading').textContent=home?(en?'Featured':'精选条目'):t(category==='all'?(term?'搜索结果':'全部资料'):groups[category][0])
   const total=home?catalogue.total:matches.length
   $('count').textContent=en?total.toLocaleString('en')+' entries':(home?'全站 ':'共 ')+total.toLocaleString('zh-CN')+' 条'

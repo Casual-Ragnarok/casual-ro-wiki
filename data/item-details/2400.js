@@ -1,0 +1,1 @@
+wikiItems.register(2400,{"1200000":{"bonus":{},"desc":["搭配IDTest_bow时, DEX +1","系列 : 箭矢 攻击 : 10","重量 : 1 属性 : 无属性"],"effect":"","state":"matched","trade":[],"use":["BuyingStore"],"slots":0,"refine":false,"max":0,"cooldown":0}});

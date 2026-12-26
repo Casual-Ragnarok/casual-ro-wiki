@@ -9,18 +9,18 @@ nav,.tags{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}input,select,button{
 article{background:white;border:1px solid #eee2e5;padding:22px 25px;border-radius:18px;display:flex;flex-direction:column;overflow-wrap:anywhere}article small{font-size:13px}ol{padding-left:22px;margin:10px 0}footer{margin-top:auto;padding-top:14px;border-top:1px solid #f3eaec;display:flex;justify-content:space-between}a{text-underline-offset:4px}#more{display:block;margin:auto}#more[hidden]{display:none}header main{padding-bottom:20px}header+main{padding-top:22px}
 details{border-top:1px solid #f0dfe4;padding:8px 0}summary{cursor:pointer;color:#9c365b}details div{font-size:14px;margin:4px 0}
 figure{margin:10px 0;padding:8px;background:#fcf7f8}figure img{display:block;max-width:100%;margin:auto}figcaption{font-size:14px}figure a{margin-right:12px}
-</style><div style="float:right;position:relative;z-index:2;margin:12px"><select id="language" aria-label="语言 / Language" style="font-size:14px;color:#944366;background:white;border:1px solid #ebccda;border-radius:10px;padding:7px 12px"><option value="zh-CN">简体中文</option><option value="en">English</option></select></div>
+</style><link rel="stylesheet" href="web/pictures.css"><div style="float:right;position:relative;z-index:2;margin:12px"><select id="language" aria-label="语言 / Language" style="font-size:14px;color:#944366;background:white;border:1px solid #ebccda;border-radius:10px;padding:7px 12px"><option value="zh-CN">简体中文</option><option value="en">English</option></select></div>
 <header><main><b>✿　CASUAL RO　 /　冒险者资料馆</b><h1>攻略书</h1><a href="index.html">← 百科首页</a>　
 <a href="lookup.html">查询道具获取途径、魔物分布与 NPC 商店 →</a><div>按职业、地图或材料查找。不同地区的任务条件可能有差异，外链需要联网阅读。</div>
 <nav><input type="search" id="q" aria-label="关键词" placeholder="搜索名称、别名、材料、地图或坐标…"><select id="src" aria-label="来源"><option value="">全部来源</option></select><select id="cat" aria-label="分类"><option value="">全部分类</option></select><select id="mode" aria-label="收录方式"><option value="">全部收录方式</option><option>摘要</option><option>结构数据</option><option>目录索引</option><option>外链</option></select></nav>
 <div class="tags" id="examples"></div></main></header>
 <main><div id="count" role="status"></div><section id="results"></section><button id="more">查看更多</button></main>
-<script src="web/lang.js"></script>
+<script src="assets/wiki/index.js"></script><script src="web/pictures.js"></script><script src="web/lang.js"></script>
 <script>
 const rows=/*RECORDS*/;
 const $=id=>document.getElementById(id), q=$('q'),src=$('src'),cat=$('cat'),mode=$('mode'),results=$('results');
 function add(parent,tag,text){const e=document.createElement(tag);e.textContent=locale.t(text);if(tag==='option')e.value=text;parent.append(e);return e}
-function quick(parent,name,label=name){add(parent,'button',label).onclick=()=>{src.value=mode.value=cat.value='';q.value=name;render();window.scrollTo(0,0)}}
+function quick(parent,name,label=name){add(parent,'button',label).onclick=()=>{src.value=mode.value=cat.value='';q.value=name;render();window.scrollTo(0,0)};return parent.children[parent.children.length-1]}
 for(const [field,select] of [['source',src],['category',cat]]) for(const s of new Set(rows.map(r=>r[field])))add(select,'option',s)
 for(const word of ['帝国圣卫军','十字军','强酸瓶','仙人掌刺','圣水','四转','item:523','Eden Group',''])quick($('examples'),word,word||'清除筛选')
 const index=rows.map(({url,...r})=>JSON.stringify(r,(k,v)=>['images','relations'].includes(k)?undefined:v).toLowerCase()+' '+Object.entries(r.facts?.entities||{}).flatMap(([k,v])=>Object.keys(v).map(id=>k+':'+id)).join(' '))
@@ -32,7 +32,7 @@ function card(r){
  if(r.review)add(a,'b','⚠ '+r.review)
  if(r.requires)add(a,'div',locale.en?r.requires:r.requiresZh||r.requires)
  if(r.start)add(a,'b',r.start.map+'　('+r.start.x+', '+r.start.y+')')
- if(r.inputs){const box=add(a,'div','单次消耗 ');box.className='tags';for(const [id,n,zh,en] of r.inputLabels){const name=(locale.en?en:zh)+' #'+id;quick(box,locale.en?en:zh,name+' × '+n)}}
+ if(r.inputs){const box=add(a,'div','单次消耗 ');box.className='tags materials';for(const [id,n,zh,en] of r.inputLabels){const name=(locale.en?en:zh)+' #'+id;const btn=quick(box,locale.en?en:zh,name+' × '+n);globalThis.wikiPicture?.(btn,'items',id,true)}}
  if(r.steps){const ol=add(a,'ol','');for(const s of r.steps)add(ol,'li',s)}
  if(r.item_id)add(a,'a','查询原料和成品来源 →').href='lookup.html#items='+r.item_id
  for(const [n,grid] of (r.facts?.grids||[]).entries()){

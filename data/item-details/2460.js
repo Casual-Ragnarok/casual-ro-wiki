@@ -1,0 +1,1 @@
+wikiItems.register(2460,{"1230000":{"bonus":{},"desc":["搭配 IDTest_gun 时, DEX +1","系列 : 子弹 攻击 : 10","重量 : 1 属性 : 无属性"],"effect":"","state":"matched","trade":[],"use":["BuyingStore"],"slots":0,"refine":false,"max":0,"cooldown":0}});

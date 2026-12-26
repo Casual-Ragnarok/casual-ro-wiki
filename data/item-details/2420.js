@@ -1,0 +1,1 @@
+wikiItems.register(2420,{"1210000":{"bonus":{},"desc":["机械工匠与基因学者的消耗道具。","系列 : 炮弹 攻击 : 10","重量 : 1 属性 : 无属性"],"effect":"","state":"matched","trade":[],"use":["BuyingStore"],"slots":0,"refine":false,"max":0,"cooldown":0}});

@@ -242,3 +242,31 @@ MCP 的 iro_table 支持 Base_EXP_Chart、Job_EXP_Chart、Experience 和 Element
 其中 36 页有步骤索引。EDDA_Fall_of_Glast_Heim、Sanctuary_Purification、Airship_Crash、Infinity_Space 和 Tomb_of_Remorse 暂仅收录可验证的来源、表格或配图，缺少步骤。原站失效的六张魔物图片使用同编号 Divine Pride 配图并标注来源。悔恨之墓的外链 YVQO715.jpeg 因限流未缓存，保留原链接。
 
 这五页的 iRO 步骤仍为空。除 Airship_Crash 外，其余四页另提供 casualro_reference，单列本服脚本路径、接待坐标和玩法，需核实相应 DLC 是否启用。Airship_Crash 已补充选装脚本说明，开发服联测标为 development，提供本服入口与强度提示。
+
+## 离线图档
+
+页面通过 `assets/wiki/index.js` 按编号查找 WebP。图档来自本地客户端，仅作外观参考，属性及掉落以所选数据源为准。浏览时无需客户端或 GRF。请勿把完整客户端、GRF 或解包目录放入仓库。
+
+更新图档时先运行 `python -X utf8 wiki.py build`，再使用安装了 Pillow 13 的 Python 执行以下命令。三个参数分别指向含 data.grf 和 rdata.grf 的目录、含 System 和 data 的客户端补丁目录、含 npc 和 db 的服务端根目录。
+
+```text
+python -X utf8 tools/build/art.py <客户端目录> <补丁目录> <服务端目录>
+python -X utf8 tools/verify/verify_art.py
+```
+
+构建器只读取索引匹配的资源。道具图标和大图按资源名复用，每页图集最多 100 张。魔物和 NPC 使用可解析的待机帧，复杂动作使用静态预览。NPC 通过脚本路径、地图、坐标和名称匹配。地图定位使用地图缓存尺寸，缺少尺寸时隐藏坐标标记。地图上的魔物列表表示该地图有对应刷新记录，不代表魔物实时位置。
+
+## 道具说明与交易限制
+
+道具页的数值和限制来自 `database/rathena/source.json` 指定版本的 Renewal 数据库，按未绑定物品和普通玩家权限展示。原生拍卖、邮件、玩家交易各用自己的标志。插卡、绑定、租赁、地图限制及自定义市场可额外限制操作。介绍和道具图片按客户端补丁的 `System/_/iis.lua` 顺序读取，同号以首次生效为准。未使用外层道具文件。
+
+以下命令在 Wiki 根目录运行，要求补丁来自可信来源。核对工具需要 PyYAML 和包含上游指定提交的服务端仓库，离线加载检查使用补丁自带 Lua 工具。第一步不会修改客户端，候选差异写入 `.deps/item-changes.json`。确认候选后再加 `--apply` 更新客户端说明与 Wiki 来源摘要。
+
+```text
+python -X utf8 tools/import/item_descriptions.py <服务端目录> <客户端补丁目录>
+python -X utf8 tools/import/item_descriptions.py <服务端目录> <客户端补丁目录> --apply
+python -X utf8 wiki.py build
+python -X utf8 tools/verify/verify_items.py <客户端补丁目录>
+```
+
+`sources/item-review.json` 分别记录缺失模块、客户端缺号、同号身份待核、效果待核和复杂脚本。只有识别到的静态字段、白名单效果及已逐项检查的说明才可自动修正。离线文本比对仅检验 Wiki 与道具池一致，无法证明动态脚本的全部效果。

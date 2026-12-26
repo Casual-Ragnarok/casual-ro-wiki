@@ -2,7 +2,7 @@
 <title>获取途径 · 随缘仙境</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1140px;color:#443144;font:15px/1.75 system-ui,"Microsoft YaHei",sans-serif;background:#fcf8f7;padding:30px 4%}a,b{color:#9d365f}h1,h2,h3,p{margin:8px 0}small{color:#7b6170}input,button,select{font:inherit;background:white;color:inherit;border:1px solid #e5d7de;border-radius:12px;padding:7px 12px;max-width:100%}input{width:72%}button{cursor:pointer;margin:3px;font-size:14px;text-align:left}button:hover,button:focus,.chosen{background:#fce4ed;border-color:#cd7c9f}main{display:grid;grid-template-columns:28% 1fr;gap:22px;margin-top:18px}article{background:white;padding:24px;border:1px solid #eddce2;border-radius:22px;min-width:0;overflow-wrap:anywhere}aside button{display:block;width:98%}aside{max-height:76vh;overflow:auto}header{padding:12px 0}section{border-top:1px solid #eee2e6;padding:10px 0;margin-top:14px}details{padding:7px}summary{cursor:pointer;color:#993d63}img{max-width:100%;height:auto} @media(max-width:720px){main{display:block}aside{max-height:180px;margin-bottom:12px}input{width:100%}}
-</style><div style="float:right;position:relative;z-index:2;margin:12px"><select id="language" aria-label="语言 / Language" style="font-size:14px;color:#944366;background:white;border:1px solid #ebccda;border-radius:10px;padding:7px 12px"><option value="zh-CN">简体中文</option><option value="en">English</option></select></div>
+</style><link rel="stylesheet" href="web/pictures.css"><div style="float:right;position:relative;z-index:2;margin:12px"><select id="language" aria-label="语言 / Language" style="font-size:14px;color:#944366;background:white;border:1px solid #ebccda;border-radius:10px;padding:7px 12px"><option value="zh-CN">简体中文</option><option value="en">English</option></select></div>
 <a href="index.html">← 百科首页</a><h1>道具与获取途径</h1>
 <small>掉落、出售和地图来自国际服社区数据库。制作按各自来源列出。数量、掉率和售价可能与本服不同。</small>
 <header><input id="q" aria-label="查询" type="search" placeholder="名称、编号或地图，例如 929、木乃伊犬、moc_pryd03">
@@ -18,7 +18,7 @@ const $=id=>document.getElementById(id),q=$('q'),type=$('type'),panel=$('panel')
 function add(p,tag,s){const n=document.createElement(tag);n.textContent=locale.t(s);p.append(n);return n}
 function link(p,s,url){if(!/^https?:\/\//.test(url))return;const a=add(p,'a',s);a.href=url;a.target='_blank';a.rel='noopener noreferrer'}
 function label(k,id){const o=db[k][id];return ((locale.en?o.name:o.zh)||o.aliases?.[0]||o.name||o.display_hint||'名称待核')+' #'+id}
-function jump(p,k,id,s){const b=add(p,'button',s||label(k,id));b.onclick=()=>{const hash=k+'='+encodeURIComponent(id);if(location.hash==='#'+hash)openHash();else location.hash=hash};return b}
+function jump(p,k,id,s){const b=add(p,'button',s||label(k,id));globalThis.wikiPicture?.(b,k==='monsters'?'mobs':k,id,true);b.onclick=()=>{const hash=k+'='+encodeURIComponent(id);if(location.hash==='#'+hash)openHash();else location.hash=hash};return b}
 function block(title){const p=add(panel,'section','');add(p,'h3',title);return p}
 function locations(p,r){for(const [map,desc] of r.locations)add(p,'div',map+' · '+desc)}
 function maps(p,r){

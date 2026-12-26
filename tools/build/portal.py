@@ -4,6 +4,7 @@ from urllib.parse import quote
 from wiki_index import ROOT, connect, closing, pack, read, source
 from casual_instances import GUIDES
 import json
+from item_details import export_items, item_fields
 from localize import NAMES, guide, export, prepare
 
 GROUPS = {
@@ -43,6 +44,7 @@ def build():
     world = defaultdict(list)
     links = defaultdict(lambda: defaultdict(list))
     with closing(connect()) as c:
+        export_items(c)
         for src, m, mob, detail in c.execute('SELECT src,map,mob,detail FROM spawns ORDER BY src,map,mob'):
             world[src,m].append(mob)
             if src == 'ra':
@@ -73,8 +75,10 @@ def build():
                     '最高等级':'MaxLevel','装备等级':'EquipLevelMin','攻击':'Attack','防御':'Defense'}
             aliases = names.get(id_,[]) if k=='item' else []
             hint = ' · '.join(dict.fromkeys(x for x in [title,d.get('AegisName'),d.get('Name'),*aliases] if x))
+            detail={label:d[key] for label,key in fields.items() if key in d} | links[k,id_]
+            if k=='item':item_fields(d,detail)
             add({'item':'items','monster':'mobs','skill':'skills'}[k],'rAthena',
-                (aliases or [title])[0],id_,hint,{label:d[key] for label,key in fields.items() if key in d} | links[k,id_],english=title)
+                (aliases or [title])[0],id_,hint,detail,english=title)
         for name,m,x,y,file,line,kind in c.execute("SELECT name,map,x,y,file,line,kind FROM npc WHERE map!='' AND x>0 AND y>0 AND name NOT LIKE '#%' ORDER BY map,name,x,y"):
             zh=NAMES['npcs'].get(f'{m},{x},{y},{name}',name)
             typ = '传送点' if kind in ('warp','warp2') else '复制节点' if kind.startswith('duplicate(') else '脚本节点'

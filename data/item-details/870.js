@@ -1,0 +1,1 @@
+wikiItems.register(870,{"435000":{"bonus":{},"desc":["看起来像素食主义者公主(?)的帽子。","给人一种美味的感觉。","因为粘稠的液体散发出扑鼻的香味，所以小心不要轻易吃掉。","材料 ：异常材料 防御: 0","位置 ：头上 重量 : 0","要求等级 : 1","职业类别 ：全职业"],"effect":"","state":"matched","trade":["NoDrop","NoTrade","NoCart","NoGuildStorage","NoMail","NoAuction"],"use":[],"slots":0,"refine":false,"max":0,"cooldown":0}});

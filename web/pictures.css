@@ -1,3 +1,11 @@
+
+.itemInfo .itemText{padding:12px 15px;background:#fff8fb;border-radius:12px;font-size:14px;line-height:1.8}
+.itemText strong{color:#9c365f}.itemText p{margin:1px 0}.itemText details{margin:5px 0 0}
+.itemInfo .itemHint{display:block;color:#846b7b;font-size:12px;line-height:1.55;margin-top:7px}
+.tradeRules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:6px 12px}
+.tradeRules>span{display:flex;align-items:center;justify-content:space-between;gap:5px;font-size:13px;padding:5px 0;border-bottom:1px solid #f6edf2}
+.tradeRules b{color:#307052;background:#eef8f2;border-radius:6px;font-size:12px;padding:2px 7px;white-space:nowrap}
+.tradeRules .blocked b{color:#a03b5b;background:#fff0f4}
 .illustration{display:inline-grid;place-items:center;background-size:1000% 1000%;background-repeat:no-repeat;border-radius:8px;background-color:#fbf6f8;position:relative}
 .illustration img{max-width:100%;max-height:100%;object-fit:contain}
 .thumb{width:28px;height:28px;grid-column:1;grid-row:1/3;align-self:center}
@@ -23,3 +31,14 @@ article .resources{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin
 article .resources a{margin:0;padding:7px 10px}
 article .resources a:not(.primary){color:#9d416b;background:#fff1f6;border-radius:8px}
 @media(min-width:961px){main .grid{grid-template-columns:minmax(275px,2fr) minmax(350px,3fr)}}
+
+.thumb img{max-width:28px;max-height:28px}
+button:has(>.thumb):not(.entry){display:inline-flex;gap:7px;align-items:center;text-align:left}
+button:not(.entry)>.thumb{order:-1;flex:none}
+#panel section{clear:both;padding:16px 0;border-top:1px solid #eee2e8}
+#panel h3{margin:0 0 12px;border-left:3px solid #da80a4;padding-left:10px}
+#panel section>button:has(.thumb),.materials button{width:calc(50% - 12px);margin:3px;border-radius:10px;padding:8px;font-size:14px;background:#fff9fb}
+.materials{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:6px}
+.materials button{width:100%;margin:0}
+.materials button:first-of-type{grid-column-start:1}
+@media(max-width:800px){#panel section>button:has(.thumb){width:100%;margin-inline:0}}

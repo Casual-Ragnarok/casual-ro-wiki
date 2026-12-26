@@ -92,16 +92,17 @@ def export(rows):
     files={}
     for group,records in sorted(groups.items()):
         files[group]=[]
-        for start in range(0,len(records),2000):
-            path=out/f'{group}-{start//2000}.js'
+        size=1500 if group=='items' else 2000
+        for start in range(0,len(records),size):
+            path=out/f'{group}-{start//size}.js'
             files[group].append(path.name)
-            path.write_text('register('+pack(group)+','+str(start)+','+pack(records[start:start+2000])+');\n','utf8',newline='\n')
+            path.write_text('register('+pack(group)+','+str(start)+','+pack(records[start:start+size])+');\n','utf8',newline='\n')
     current={f for parts in files.values() for f in parts}
     for p in out.glob('*.js'):
         if re.fullmatch('[a-z]+-[0-9]+[.]js',p.name) and p.name not in current:
             p.unlink()
     featured=[r for r in rows if r[2] in ('帝国圣卫军转职','毒药瓶','飞空艇坠落地','圣水','毕莱特','波利','十字军转职')][:12]
-    total=len(rows)-len(groups['items'])+len({r[3] for r in groups['items']})
+    total=len(rows)-sum(len(groups[k])-len({r[3] for r in groups[k]}) for k in ('items','mobs'))
     manifest=dict(files=files,total=total,counts={k:len(v) for k,v in groups.items()},featured=featured)
     (ROOT/'sources/zh-pending.json').write_text(pack(missing)+'\n','utf8',newline='\n')
     print('Pending translations:',{k:len(v) for k,v in missing.items()})
