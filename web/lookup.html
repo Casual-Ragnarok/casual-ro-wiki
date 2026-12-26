@@ -9,6 +9,8 @@
 <select id="type" aria-label="对象"><option value="items">道具</option><option value="monsters">魔物及分布</option><option value="shops">商店</option></select>
 <div id="examples"></div></header>
 <small id="count"></small><main><aside id="matches"></aside><article id="panel"></article></main>
+<script src="assets/wiki/index.js"></script>
+<script src="web/pictures.js"></script>
 <script src="web/lang.js"></script>
 <script>
 const db=/*DATA*/;
@@ -26,6 +28,7 @@ function maps(p,r){
 function show(k,id){
  const r=db[k][id];panel.replaceChildren()
  if(!r){add(panel,'p','暂无匹配数据，可尝试英文名或编号。');return}
+ globalThis.wikiPicture?.(panel,k==='monsters'?'mobs':k,id)
  add(panel,'h2',label(k,id))
  add(panel,'small',[r.name,...(r.aliases||[]).slice(1)].filter(Boolean).join(' / ')+'　')
  if(r.display_hint)add(panel,'small','名称取自页面链接文字，未核对正式名称。')

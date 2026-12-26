@@ -86,9 +86,8 @@ function related(dl,source,key,val){
     const [id,rate]=Array.isArray(pair)?pair:[pair,null]
     const ref=byKey.get([source,group,id].join('/'))
     const title=ref?titles(ref):String(id)
-    const label=title+(rate==null?'':group==='maps'?' × '+rate:' · '+rate)
-
-    const link=add(dd,'a',label,'chip')
+    const link=add(dd,'a',title,'chip')
+    if(rate!=null)add(link,'span',(group==='maps'?'× ':'')+rate)
     link.href='?'+new URLSearchParams({group,source,q:String(id)})
   }
   return true
@@ -116,30 +115,65 @@ function subtitle(row){
   const parts=row[4].split(' · ').filter(x=>x&&x!==titles(row))
   return [...new Set(parts)].map(t).join(' · ')
 }
+function illustrate(parent,row,small){
+ const [group,,title,id,,fields,,english]=row
+ const map=fields.地图
+ if(group==='npcs'){
+  const actor=globalThis.wikiArt?.actors[[map,...fields.坐标,english].join('|')]
+  if(actor)globalThis.wikiPicture?.(parent,'npc',actor,small)
+ }else globalThis.wikiPicture?.(parent,group,id||title,small)
+}
 function show(row,button){
-  for(const el of list.children)el.className='entry'
-  button.className='entry selected'
-  detail.replaceChildren()
-  const [group,source,title,id,hint,fields,url]=row
-  add(detail,'span',source+'　/　'+t(groups[group][0]),'tag')
-  add(detail,'h2',titles(row))
-  add(detail,'p',[id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '),'muted')
-  const dl=add(detail,'dl','')
-  for(const [key,val] of Object.entries(fields)){
-    if(key==='ingredients'&&!en||key==='材料'&&en&&fields.ingredients)continue
-    if(val==null||val===''||Array.isArray(val)&&!val.length)continue
-    add(dl,'dt',key==='ingredients'?'Ingredients':key)
-    if(related(dl,source,key,val))continue
-    const fmt=v=>v!=null&&typeof v==='object'?Object.entries(v).map(([k,x])=>k+' '+fmt(x)).join(' · '):t(String(v))
-    add(dl,'dd',Array.isArray(val)?val.map(fmt).join(['步骤','材料','ingredients'].includes(key)?'\n':' · '):fmt(val))
+ for(const el of list.children)el.className='entry'
+ button.className='entry selected'
+ detail.replaceChildren()
+ const [group,source,title,id,hint,fields,url]=row
+ const head=add(detail,'div','','profile')
+ if(group!=='maps')illustrate(head,row,false)
+ add(head,'span',source+'　/　'+t(groups[group][0]),'tag')
+ add(head,'h2',titles(row))
+ add(head,'p',[id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '),'muted')
+ if(group==='maps')illustrate(detail,row,false)
+ const sets=new Map(),links=[]
+ for(const [key,val] of Object.entries(fields)){
+  if(key==='ingredients'&&!en||key==='材料'&&en&&fields.ingredients)continue
+  if(val==null||val===''||Array.isArray(val)&&!val.length)continue
+  if(['掉落魔物','掉落道具','栖息地图','魔物编号'].includes(key)){links.push([key,val]);continue}
+  const section=['基础经验','职业经验'].includes(key)?(en?'Experience':'经验奖励'):
+    ['攻击','防御','生命值'].includes(key)?(en?'Combat stats':'战斗属性'):
+    ['买价','卖价'].includes(key)?(en?'NPC prices · Zeny':'NPC 价格 · Zeny'):
+    ['步骤','材料','ingredients','目标','脚本'].includes(key)?(en?'Details':'详细资料'):(en?'Overview':'基本信息')
+  if(!sets.has(section))sets.set(section,[])
+  sets.get(section).push([key,val])
+ }
+ const fmt=v=>v!=null&&typeof v==='object'?Object.entries(v).map(([k,x])=>k+' '+fmt(x)).join(' · '):t(String(v))
+ for(const [section,entries] of sets){
+  add(detail,'h3',section,'sectionTitle')
+  const dl=add(detail,'dl','','facts')
+  for(const [key,val] of entries){
+   const cell=add(dl,'div','')
+   add(cell,'dt',key==='ingredients'?'Ingredients':key)
+   add(cell,'dd',Array.isArray(val)?val.map(fmt).join(['步骤','材料','ingredients'].includes(key)?'\n':key==='坐标'?', ':' · '):fmt(val))
   }
-  if(url)add(detail,'a',url.startsWith('guides')?'阅读攻略 →':'查看关联资料 →','primary').href=url
+ }
+ if(group==='npcs')globalThis.wikiPicture?.(detail,'maps',fields.地图,false,fields.坐标)
+ for(const [key,val] of links){
+  add(detail,'h3',t(key)+' · '+val.length,'sectionTitle')
+  related(add(detail,'dl','','linksBlock'),source,key,val.slice(0,6))
+  if(val.length>6){
+   const more=add(detail,'details','')
+   add(more,'summary',(en?'Show more':'查看更多')+' ('+(val.length-6)+')')
+   related(add(more,'dl','','linksBlock'),source,key,val.slice(6))
+  }
+ }
+ const resources=add(detail,'div','','resources')
+  if(url)add(resources,'a',url.startsWith('guides')?'阅读攻略 →':'查看关联资料 →','primary').href=url
   if(source==='rAthena')add(detail,'p','上游静态资料，实际开放情况以服务器为准。','muted')
   if(group==='items'||group==='mobs'){
     const key=group==='items'?'items':'monsters'
     if(source==='rAthena'&&byKey.has(['iRO',group,id].join('/')))
-      add(detail,'a','对照 iRO 同编号 →','primary').href='lookup.html#'+key+'='+id
-    add(detail,'a','查关联攻略').href='guides.html?q='+({items:'item:',mobs:'monster:'})[group]+id
+      add(resources,'a','对照 iRO 同编号 →','primary').href='lookup.html#'+key+'='+id
+    add(resources,'a','查关联攻略').href='guides.html?q='+({items:'item:',mobs:'monster:'})[group]+id
   }
   detail.scrollTop=0
 }
@@ -148,6 +182,7 @@ function page(){
   for(const row of matches.slice(offset,offset+size)){
     const [key,s,title,id,hint]=row,b=add(list,'button','','entry')
     const both=key==='items'&&!src.value&&byKey.has('rAthena/items/'+id)&&byKey.has('iRO/items/'+id)
+    illustrate(b,row,true)
     add(b,'b',titles(row));add(b,'span',both?'rAthena · iRO':s,'tag')
     add(b,'small',[t(groups[key][0]),id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '))
     b.onclick=()=>{show(row,b);if(matchMedia('(max-width:720px)').matches)detail.scrollIntoView({block:'start'})}
