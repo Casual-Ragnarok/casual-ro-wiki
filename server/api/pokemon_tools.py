@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 CATALOG = ROOT/'data/pokemon.js'
 DB = ROOT/'data/dlc.sqlite'
-SOURCE = 'CasualRO DLC 0307 脚本配置，非在线状态。栖息地按地图等级，stats 为数据库基准。'
+SOURCE = 'CasualRO DLC 0307 脚本配置，非在线状态。annual 为每年活动首日（月-日），按服务器本地日期从当天零点起连续开放 durationDays 个自然日，eventMap 为活动地点。栖息地按地图等级，stats 为数据库基准。'
 
 
 def index_pokemon(c):
@@ -49,7 +49,7 @@ def pokemon_search(query:str='',group:str='all',map_name:str='',limit:int=3,offs
     if map_name:
         where.append("""((p.group_id='maps' and p.id=?) or exists
             (select 1 from poke_links l where l.group_id=p.group_id and l.id=p.id
-             and target='maps' and key=? and relation in ('栖息地','所在地图')))""")
+             and target='maps' and key=? and relation in ('栖息地','所在地图','活动地点')))""")
         args.extend([map_name,map_name])
     sql = ' from pokemon p where '+' and '.join(where)
     size,start,cursor = min(6,max(1,limit)),max(0,offset),max(0,link_offset)

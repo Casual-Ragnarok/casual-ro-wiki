@@ -59,7 +59,11 @@ pokemon = data['pokemon']
 assert pokemon['prontera']['art'] == 'prontera2' and pokemon['prontera']['name'] == '和风首都'
 assert len(pokemon) == 516 and len(data['species']) == 1941
 assert sum(m['town'] for m in pokemon.values()) == 49
-assert {str(s[0]) for m in pokemon.values() for s in m['spawns']} == data['species'].keys()
+event_ids = {k for k,v in data['species'].items() if v.get('festival')}
+assert len(event_ids)==340
+assert all(data['species'][k]['durationDays']==7 for k in event_ids)
+assert {data['species'][k]['annual'] for k in event_ids}=={'02-26', '03-21'}
+assert {str(s[0]) for m in pokemon.values() for s in m['spawns']} == data['species'].keys() - event_ids
 for code, entry in pokemon.items():
     assert entry['town'] == (not entry['spawns']), code
     for name, x, y in entry['npcs']:
@@ -82,7 +86,8 @@ assert '1500007' not in dex['items']
 for key,row in dex['mobs'].items():
     assert {e[2] for e in row['links'] if e[0]=='捕捉道具'}==(balls if row['catchable'] else set()),key
     rels = [edge[0] for edge in row['links']]
-    assert '栖息地' in rels and '宠物蛋' in rels and ('捕捉道具' in rels)==row['catchable'], key
+    assert ('栖息地' in rels)==(key not in event_ids) and ('活动地点' in rels)==(key in event_ids)
+    assert '宠物蛋' in rels and ('捕捉道具' in rels)==row['catchable'], key
 for group,rows in dex.items():
     for key,row in rows.items():
         for relation,target,reference,note in row['links']:

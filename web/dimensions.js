@@ -159,16 +159,46 @@ globalThis.wikiLayers=(()=>{
   const href=(group,id)=>'index.html?'+new URLSearchParams(group==='base'?
     {group:'items',source:'rAthena',q:id}:{group,world:'pokemon',q:id})
   const actors={gate:435,guide:621,supplies:840}
+  // Distinguish artwork within a species without changing its colour, rarity or event.
+  let variants
+  function variantLabel(id){
+    if(!variants){
+      variants=new Map()
+      const groups=new Map()
+      for(const [mob,dex,shape] of Object.values(wikiPokemonEggs)){
+        const record=wikiPokemon.mobs[mob]
+        if(!record)continue
+        const key=[dex,record.festival||'',record.name].join('|')
+        if(!groups.has(key))groups.set(key,[])
+        groups.get(key).push([mob,shape])
+      }
+      for(const forms of groups.values()){
+        const ordinary=forms.filter(([,shape])=>!shape.includes('_hd2024'))
+        ordinary.sort(([a],[b])=>Number(a)-Number(b))
+        for(const [mob,shape] of forms){
+          if(shape.includes('_hd2024'))variants.set(mob,zh('高清版','HD'))
+          else if(ordinary.length>1){
+            const letter=String.fromCharCode(65+ordinary.findIndex(([key])=>key===mob))
+            variants.set(mob,zh('造型 ','Style ')+letter)
+          }else if(forms.length>1)variants.set(mob,zh('标准版','Standard'))
+        }
+      }
+    }
+    return variants.get(id)
+  }
   function entries(group){
     if(mode!=='pokemon'||!searchable(group))return
     if(!groupsCache[group])groupsCache[group]=Object.entries(wikiPokemon[group]).map(([id,r])=>{
       const hint=group==='npcs'?[r.world?modes.pokemon:modes.ro,r.location,r.map,r.coords.join(', ')]:
         group==='mobs'?[categoryName(r.kind),r.types.split('/').map(k=>zh(types[k]||k,k)).join(' / '),r.catchable?zh('可捕捉','Catchable'):zh('不可捕捉','Not catchable')]:[r.kind]
+      if(r.festival)hint.unshift(zh(r.festival,r.festival.split('怀')[0]+' Festival')+' · '+zh('每年 '+r.annual+' 起连续 '+r.durationDays+' 天',r.durationDays+' days from '+r.annual+' each year'))
       const egg=group==='items'&&wikiPokemonEggs[id]
+      const variant=group==='mobs'?variantLabel(id):egg&&variantLabel(egg[0])
+      if(variant)hint.unshift(variant)
       if(egg)hint.push(zh('全国','Dex')+' #'+String(egg[1]).padStart(4,'0'),zh('魔物','Mob')+' #'+egg[0])
       const english=group==='npcs'?({gate:'Dimension gate',guide:'Travel guide',supplies:'Supplies'})[id.split('-')[0]]:r.alias
       const row=[group,'CasualRO',r.name,id,hint.join(' · '),{pokemon:r},'',english]
-      const maps=r.links.filter(l=>l[0]==='栖息地').map(l=>l[2]+' '+wikiPokemon.maps[l[2]].name)
+      const maps=r.links.filter(l=>['栖息地','活动地点'].includes(l[0])).map(l=>l[2]+' '+wikiPokemon.maps[l[2]].name)
       const aliases=egg?['精灵蛋','egg',egg[2],wikiPokemon.mobs[egg[0]].name]:[]
       terms.set(row,[id,r.name,r.alias,r.types,english,...hint,...maps,...aliases].join(' ').toLowerCase())
       return row

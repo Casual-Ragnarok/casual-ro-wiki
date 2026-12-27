@@ -62,6 +62,10 @@ def export_pokemon(dlc, data, monsters):
             desc = {'guide':'免费传送至次元城镇和练级地图','gate':'返回原世界','supplies':'购买捕捉、喂养与进化用品'}[role]
             npc = add('npcs',role+'-'+code,title,desc,map=code,coords=[x,y],world=1,location=catalog['maps'][code]['name'])
             pair(npc,location,'所在地图','次元服务',f'{x}, {y}')
+    for key,m in data['species'].items():
+        if 'annual' in m:
+            note = f"{m['festival']} · 每年 {m['annual']} 起连续 {m['durationDays']} 天 · Lv. {m['eventLevel']} ×{m['eventCount']}"
+            pair(('mobs',str(key)),('maps',m['eventMap']),'活动地点','活动限定',note)
     gate = text('npc/warps/dimension_gate.txt')
     assert 'prontera,154,185,' in gate and 'dimensionwarp(1,"prontera",156,185)' in gate
     entry = add('npcs','gate-ro','异空间引路人','进入宝可梦世界',map='prontera',world=0,coords=[154,185],location='普隆德拉')

@@ -114,7 +114,18 @@ def build(dlc, patch, grf, client=None):
         assert m['Name'] == r['形态'] and m['Level'] == int(r['等级'])
         species[code] = dict(name=m['Name'], dex=int(r['全国编号']), types=r['属性'],
                              kind=r['野外定位'], catchable=r['可捕捉']=='是')
+        if r['怀旧祭地图']:
+            species[code].update(festival=r['出没方式'], eventMap=r['怀旧祭地图'])
     assert species.keys() == monsters.keys()
+    event = text('npc/mobs/pokemon_festivals.txt')
+    days = {226: '02-26', 321: '03-21'}
+    duration = int(re.search(r'\.@duration\s*=\s*(\d+);', event)[1])
+    def limited(key, date, code, lv, count):
+        m = species[key]
+        assert m['eventMap']==code and 'annual' not in m
+        m.update(annual=days[date], durationDays=duration, eventLevel=lv, eventCount=count)
+    for args in zip(*(arrays(event,k) for k in ('species','date','map$','level','quantity')), strict=True):
+        limited(*args)
     for file in ['habitats','training']:
         for line in text('npc/mobs/pokemon_'+file+'.txt').splitlines():
             if not line or line.startswith('//') or '\t' not in line:
@@ -129,11 +140,18 @@ def build(dlc, patch, grf, client=None):
     shiny = text('npc/mobs/pokemon_shiny.txt')
     places, offsets, pool, delay, spread = [arrays(shiny,k) for k in ('maps$','offset','pool','delay','spread')]
     assert len(places)+1 == len(offsets) and offsets[-1] == len(pool) == len(delay) == len(spread)
+    festival = arrays(shiny, 'festival')
+    assert len(festival)==len(pool)
     for i, code in enumerate(places):
         for j in range(offsets[i],offsets[i+1]):
             key = pool[j]
             assert species[key]['kind']=='闪光小首领'
+            if festival[j]:
+                limited(key, festival[j], code, monsters[key]['Level'], 1)
+                continue
             world[code]['spawns'].append([key,monsters[key]['Level'],1,delay[j],spread[j]])
+    assert all(('festival' in m)==('annual' in m) for m in species.values())
+    assert {k for r in world.values() for k,*_ in r['spawns']}=={k for k,m in species.items() if 'annual' not in m}
     for code, record in world.items():
         levels = [lv for key,lv,*_ in record['spawns'] if species[key]['kind']=='普通']
         if record['town']:

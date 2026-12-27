@@ -154,6 +154,12 @@ def save_atlas(atlas):
         atlas,separators=(',',':'))+';\n','utf8',newline='\n')
 
 
+def check_sprite(key, record, look):
+    # A different art style (e.g. normal_hd2024) does not imply a shiny palette.
+    if record['kind'].startswith('闪光') != (b'shiny' in look.lower().split(b'_')):
+        raise ValueError(f"Shiny sprite mismatch for #{key}: {look!r}")
+
+
 def build(dlc, patch, archive, source=None):
     index(archive)
     dex = load_js('data/pokemon.js')
@@ -167,6 +173,11 @@ def build(dlc, patch, archive, source=None):
     for group in ('mobs','cards','item','collection'):
         (OUT/group).mkdir(exist_ok=True,parents=True)
     db = yaml.load((dlc/'db/mob_db.yml').read_text('utf-8-sig'),Loader=getattr(yaml,'CSafeLoader',yaml.SafeLoader))['Body']
+    # Validate all mappings before writing any portrait.
+    for mob in db:
+        key = str(mob['Id'])
+        view = str(mob.get('ClientId',mob['Id'])).encode()
+        check_sprite(key, dex['mobs'][key], looks[view])
     seen = set()
     for mob in db:
         key = str(mob['Id'])
