@@ -1,0 +1,41 @@
+{
+  "dlc": "0206",
+  "status": "configured",
+  "title": "赚钱攻略 · 挣 P 点与兑换 Zeny",
+  "aliases": [
+    "转生缺钱怎么办 · 挣 P 点与兑换 Zeny",
+    "赚钱攻略", "赚钱", "怎么赚钱", "如何赚钱转生", "挣钱方法", "怎么挣钱", "打钱", "赚金币", "转生没钱", "转生费", "转生筹款", "转生捐款", "转生卡钱", "伊美乐之书",
+    "P点", "挣取P点", "挣取 P 点", "赚P点", "赚取 P 点", "P点怎么获得", "在线奖励", "卡普拉点数", "P点换钱", "P点换金币", "P点兑换Zeny", "P点换Zeny", "P 点换 Zeny", "兑换 Zeny", "朱诺老爷爷", "老爷爷", "Zeny"
+  ],
+  "requirements": "本服脚本配置，先看朱诺老爷爷有没有「1 P 点换 10,000 Zeny」。普通二转 Base 99、Job 50 起，首次转生捐 1,285,000 Zeny，已捐款就跳过筹款。先扣除路费、药费再算缺口。",
+  "reward": "赏金任务每轮 100 万 Zeny 和 2 P 点。兑换开放时，每缺 10,000 Zeny 用 1 P 点，不足 10,000 也算 1 点。零现金需 129 P 点，已有 100 万只需 29 P 点。两种情况都多出 5,000 Zeny。",
+  "steps": [
+    {
+      "map": "prontera", "x": 157, "y": 121, "display": "思念向导", "moving": true,
+      "goal": "点数够就直接去朱诺。否则在普隆德拉找走动的向导，选「赏金任务」→「接受任务」，1 小时内击杀 50 只指定魔物，回去选「赏金任务」→「领取」。没有兑换菜单时可做两轮，合计 200 万 Zeny。主动放弃要付 50 万，超时可免费重接。"
+    },
+    {
+      "map": "yuno", "x": 145, "y": 90, "display": "老爷爷",
+      "goal": "对话查看账号 P 点余额。Base 90 起每在线 1 分钟得 1 P 点，有效高级会员得 2 点，摆摊暂停，无需找 NPC 领取。若一轮赏金后有 100 万和 2 P 点，还差 27 点，普通账号再有效在线 27 分钟即可。"
+    },
+    {
+      "map": "yuno", "x": 145, "y": 90, "display": "老爷爷",
+      "goal": "选「1 P 点换 10,000 Zeny」，输入要花的 P 点数，核对到账金额后选「确认兑换」。输入 0 可取消。兑换不可逆，受点数余额和 Zeny 上限限制。若菜单或比例不同就取消，改做赏金。"
+    },
+    {
+      "map": "yuno_in02", "x": 88, "y": 164, "display": "玫泰武司 西芙",
+      "goal": "在朱诺图书馆捐款前只留 1,285,000 Zeny，先存好余款。已捐过就清空现金，直接读伊美乐之书。见巴琪莉时现金和负重都要为零。"
+    }
+  ],
+  "training": [
+    "向导的「积分兑换」用的是角色积分。斐扬 P 点抽奖有可能只得道具。要凑转生费，请核对朱诺的固定汇率菜单。"
+  ],
+  "reviewed": {
+    "_cro/dlc/0206-equipment/npc/merchants/equipment_attributes.txt": "c5c8d6d8200d4343b1ce0ad6f340d15a5d25c5dbe43bac909213899c502a07ff",
+    "_cro/dlc/0212-rewards/npc/events/online_points.txt": "965b2e2bffe231e7672872a90fc759188dec22bb394cddcfa5a7ca48bcbde693",
+    "_cro/dlc/0217-player-svc/npc/re/guides/walking_guide.txt": "21b7c9aada047857a92940675a07f2318236367574e603982ef817973e8a5458",
+    "_cro/dlc/0217-player-svc/npc/other/service_hub.txt": "384debfd9b71716a584262900e4f161f363f85b00eaa1f2129e884f3b86c3aba",
+    "_cro/dlc/0208-quests/npc/quests/points_hunt.txt": "0c4dbec6bc9f41b6064a7ded238030561659a3d5e820bb851e3fae261e4d5c42",
+    "_cro/dlc/0101-zh-cn/npc/jobs/valkyrie.txt": "b515a8250a9987eeaf80af50c1c7b553a6d26a4036440bc8b933ba900fceb2bf"
+  }
+}

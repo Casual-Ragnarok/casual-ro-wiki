@@ -5,6 +5,7 @@ const locale = (() => {
   try{saved=localStorage.getItem('cro.wiki.lang')}catch{}
   const en=(url.searchParams.get('lang')||saved)==='en'
   const labels={
+    '冒险者资料馆　/　Casual RO':'Field Guide / Casual RO','分步攻略目录':'Walkthroughs','转生筹款与 P 点兑换':'Rebirth costs & P points',
     '随缘仙境百科':'RO Encyclopedia','随缘仙境 · 冒险者百科':'Casual RO · Encyclopedia','冒险者百科':'Adventurer’s Encyclopedia',
     '冒险者资料馆　/　离线版':'Field Guide / Offline','资料查询':'Database','冒险手册':'Adventures','本服':'Our server','常用查询':'Popular',
     '攻略书 ↗':'Guides ↗','获取途径 ↗':'Item sources ↗','百科首页':'Home','新手指南':'Getting started','职业与转职':'Jobs & promotion',
@@ -65,8 +66,8 @@ const locale = (() => {
     control.value=en?'en':'zh-CN'
     control.onchange=()=>setLanguage(control.value)
     if(!en)return
-    document.title=t(document.title)
-    for(const el of document.querySelectorAll('header,header *,h1,.logo span,.links,.foot button,#clear,#more,body>a,body>small,#src option,#cat option,#mode option')){
+    document.title=document.querySelector?.('title')?.dataset.en||t(document.title)
+    for(const el of document.querySelectorAll('header,header *,h1,.logo span,#quick span,.foot button,#clear,#more,body>a,body>small,footer a,#src option,#cat option,#mode option')){
       if(el.closest('#language'))continue
       if(el.tagName==='OPTION'&&!el.hasAttribute('value'))el.value=el.textContent
       for(const n of el.childNodes)if(n.nodeType===3)n.nodeValue=t(n.nodeValue.trim())||n.nodeValue

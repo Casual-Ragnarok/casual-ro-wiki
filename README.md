@@ -35,6 +35,7 @@
 - `lookup.html` 可逐层查看掉落、配方、魔物分布和商店。
 - 推送到 `main` 后，[GitHub Actions](.github/workflows/pages.yml) 从已跟踪的静态页面和资源生成 `_site/`，在无损转换能减小体积时将部分 PNG 转为 WebP。仓库中的离线原图保持不变。
 - GitHub Pages 仅提供静态网页。Bot 查询使用本机 Python MCP 和 SQLite 索引，启动方式见[快速维护](#快速维护)和[本机 HTTP 查询](#本机-http-查询)。
+- 首页按编号统计道具和魔物，按代码统计地图。Pages 构建会合并分类数据，按需加载攻略正文和图集，另生成 `guides/` 分步阅读页和 `sitemap.xml`。站点前缀在 `tools/build/pages_seo.py` 设置，离线版仍可双击打开。
 
 ## 离线流程和 Bot 查询
 
@@ -136,6 +137,8 @@ node tools/verify/verify_lookup.cjs
 ### 开发服 DLC 查询
 
 本服数据与官方、社区资料分开保存。只读工具 `dlc_search` 以启动快照为准。guides 另含当前脚本整理的 configured 条目，按 loaded 过滤时会排除这些条目。
+
+Bot 可用 `dlc:转生没钱`、`dlc:挣钱方法` 或 `dlc:P点兑换Zeny`，对应 `dlc_search(view="guides", query="转生没钱", limit=1)`。攻略保存在 `content/casualro/points.json`，朱诺老爷爷的兑换比例按新版脚本记录，使用前核对现场菜单。运行 `python -X utf8 wiki.py verify_routes ../casualro-server` 可检查引用脚本是否变更。
 
 | view | 用途 | 查询示例 |
 |---|---|---|

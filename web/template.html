@@ -20,12 +20,26 @@ figure{margin:10px 0;padding:8px;background:#fcf7f8}figure img{display:block;max
 <script src="assets/wiki/index.js"></script><script src="web/pictures.js"></script><script src="web/lang.js"></script>
 <script>
 const rows=/*RECORDS*/;
+// Offline builds embed every record. Pages embeds the first screen and a directory.
+const directory=Array.isArray(rows)?null:rows
+let records=directory?directory.first:rows, index
+const batches=new Map()
+function loadBatch(file){
+ if(!batches.has(file))batches.set(file,fetch(file).then(response=>{
+   if(!response.ok)throw Error(file)
+   return response.json()
+ }).catch(err=>{batches.delete(file);throw err}))
+ return batches.get(file)
+}
+const failed=locale.en?'Load failed. Click to retry.':'加载失败，点击重试。'
 const $=id=>document.getElementById(id), q=$('q'),src=$('src'),cat=$('cat'),mode=$('mode'),results=$('results');
 function add(parent,tag,text){const e=document.createElement(tag);e.textContent=locale.t(text);if(tag==='option')e.value=text;parent.append(e);return e}
 function quick(parent,name,label=name){add(parent,'button',label).onclick=()=>{src.value=mode.value=cat.value='';q.value=name;render();window.scrollTo(0,0)};return parent.children[parent.children.length-1]}
-for(const [field,select] of [['source',src],['category',cat]]) for(const s of new Set(rows.map(r=>r[field])))add(select,'option',s)
+for(const [field,select] of [['source',src],['category',cat]]) for(const s of directory?directory[field]:new Set(rows.map(r=>r[field])))add(select,'option',s)
 for(const word of ['剑士转职','十字军','进阶转生','游侠转职','帝国圣卫军','强酸瓶','仙人掌刺','圣水','四转','item:523','Eden Group',''])quick($('examples'),word,word||'清除筛选')
-const index=rows.map(({url,...r})=>JSON.stringify(r,(k,v)=>['images','relations'].includes(k)?undefined:v).toLowerCase()+' '+Object.entries(r.facts?.entities||{}).flatMap(([k,v])=>Object.keys(v).map(id=>k+':'+id)).join(' '))
+function searchIndex({url,...r}){
+ return JSON.stringify(r,(k,v)=>['images','relations'].includes(k)?undefined:v).toLowerCase()+' '+Object.entries(r.facts?.entities||{}).flatMap(([k,v])=>Object.keys(v).map(id=>k+':'+id)).join(' ')
+}
 function card(r){
  const a=add(results,'article','')
  add(a,'small',[r.source,r.region,r.category,r.walkthroughs?.length?(locale.en?'Walkthrough':'离线流程'):r.mode].map(locale.t).join('　·　'))
@@ -94,13 +108,25 @@ function card(r){
   add(related,'summary',(locale.en?'Related · ':'相关条目 · ')+r.facts.topics.length)
   for(const t of r.facts.topics)quick(related,t.replaceAll('_',' '),t.replaceAll('_',' '))
  }
- const images=r.images||r.facts?.images
+ let images=r.images||r.facts?.images
  if(images?.length){
   const box=add(a,'details','')
-  add(box,'summary',(locale.en?'Images ':'攻略配图 ')+images.length+(locale.en?' · Offline ':' 张 · 本地 ')+images.filter(i=>i.local).length+(locale.en?'':' 张')+(images.some(i=>i.itemIcon)?(locale.en?' · Client icons ':' · 客户端替代图标 ')+images.filter(i=>i.itemIcon).length:''))
-  box.ontoggle=()=>{
+  const local=images.local??images.filter(i=>i.local).length, icons=images.icons??images.filter(i=>i.itemIcon).length
+  add(box,'summary',(locale.en?'Images ':'攻略配图 ')+images.length+(locale.en?' · Offline ':' 张 · 本地 ')+local+(locale.en?'':' 张')+(icons?(locale.en?' · Client icons ':' · 客户端替代图标 ')+icons:''))
+  box.ontoggle=async ()=>{
    if(!box.open||box.ready)return
    box.ready=true
+   if(images.file){
+    const status=add(box,'p',locale.t('正在加载…'))
+    try{images=await loadBatch(images.file)}
+    catch{
+     status.textContent=''
+     add(status,'button',failed).onclick=()=>{status.remove();box.ready=false;box.ontoggle()}
+     return
+    }
+    status.remove()
+    if(!box.open){box.ready=false;return}
+   }
    const other=add(box,'details','')
    const opt=add(other,'summary','')
    let count=0
@@ -148,23 +174,51 @@ function card(r){
  add(foot,'small',r.facts?(locale.en?'iRO Wiki · Rev. ':'iRO Wiki · 修订 ')+r.facts.revision+' · '+r.facts.fetched.slice(0,10):r.checked?(locale.en?'Checked ':'整理于 ')+r.checked:'目录收录 · 未逐页核对')
  const link=add(foot,'a','查看原文 ↗');link.href=r.url;link.target='_blank';link.rel='noopener noreferrer'
 }
-let limit=18;
-function render(append=false){
+let limit=18, generation=0
+async function render(append=false,id=null){
+ const ticket=++generation
  if(append!==true)limit=18
  const term=q.value.trim().toLowerCase(),words=term.split(/\s+/)
- const found=rows.filter((r,i)=>(!src.value||r.source===src.value)&&(!cat.value||r.category===cat.value||(cat.value==='四转'&&r.routeCategory==='四转'))&&(!mode.value||(mode.value==='离线流程'?r.walkthroughs?.length:r.mode===mode.value))&&words.every(w=>index[i].includes(w)))
+ const filtered=term||src.value||cat.value||mode.value
+ let exact=records.find(r=>r.id===id)
+ if(directory&&records.length<directory.total&&!exact){
+  const file=directory.files[directory.byId[id]]
+  if(file||filtered||limit>records.length){
+   $('more').hidden=true
+   $('count').textContent=locale.t('正在加载…')
+   try{
+    const files=filtered?directory.files:directory.files.slice(0,Math.ceil((limit-directory.first.length)/directory.batchSize))
+    const parts=await Promise.all((file?[file]:files).map(loadBatch))
+    if(ticket!==generation)return
+    if(file)exact=parts[0].find(r=>r.id===id)
+    else records=directory.first.concat(...parts)
+   }catch{
+    if(ticket!==generation)return
+    $('count').textContent=''
+    add($('count'),'button',failed).onclick=()=>render(append,id)
+    return
+   }
+  }
+ }
+ if(exact){
+  q.value=exact.title;results.replaceChildren();card(exact)
+  $('more').hidden=true;$('count').textContent=locale.t('已打开指定攻略')
+  return
+ }
+ if(term&&!index)index=records.map(searchIndex)
+ const found=records.filter((r,i)=>(!src.value||r.source===src.value)&&(!cat.value||r.category===cat.value||(cat.value==='四转'&&r.routeCategory==='四转'))&&(!mode.value||(mode.value==='离线流程'?r.walkthroughs?.length:r.mode===mode.value))&&(!term||words.every(w=>index[i].includes(w))))
  const rank=r=>4*Number(r.mode==='外链')+Number(!r.walkthroughs?.length)+2*Number(![r.title,r.zh,r.en,r.title.replace(/转职$/,''),...r.aliases].some(t=>t.toLowerCase()===term))
  if(term)found.sort((a,b)=>rank(a)-rank(b))
  results.replaceChildren();found.slice(0,limit).forEach(card)
- $('count').textContent=found.length?'找到 '+found.length+' 条　·　其中 '+found.filter(r=>r.walkthroughs?.length).length+' 条有分步流程':'没有匹配的记录，试试其他译名或清除筛选。'
- if(locale.en)$('count').textContent=found.length+' results · '+found.filter(r=>r.walkthroughs?.length).length+' with walkthroughs'
- $('more').hidden=limit>=found.length
+ const initial=directory&&records.length<directory.total
+ const total=initial?directory.total:found.length, routes=initial?directory.routes:found.filter(r=>r.walkthroughs?.length).length
+ $('count').textContent=total?'找到 '+total+' 条　·　其中 '+routes+' 条有分步流程':'没有匹配的记录，试试其他译名或清除筛选。'
+ if(locale.en)$('count').textContent=total+' results · '+routes+' with walkthroughs'
+ $('more').hidden=limit>=total
 }
 $('more').onclick=()=>{limit+=18;render(true)}
 for(const el of [q,cat,src,mode])el.oninput=render
 const params=new URLSearchParams(location.search)
-const exact=rows.find(r=>r.id===params.get('id'))
 for(const [el,key] of [[src,'source'],[mode,'mode'],[cat,'cat']])el.value=params.get(key)||''
-q.value=exact?.title||params.get('q')||'';render()
-if(exact){results.replaceChildren();card(exact);$('more').hidden=true;$('count').textContent=locale.t('已打开指定攻略')}
+q.value=params.get('q')||'';render(false,params.get('id'))
 </script></html>

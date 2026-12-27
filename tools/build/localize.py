@@ -106,9 +106,11 @@ def export(rows):
     for p in out.glob('*.js'):
         if re.fullmatch('[a-z]+-[0-9]+[.]js',p.name) and p.name not in current:
             p.unlink()
-    featured=[r for r in rows if r[2] in ('剑士转职','帝国圣卫军转职','毒药瓶','飞空艇坠落地','圣水','毕莱特','波利','十字军转职')][:12]
-    total=len(rows)-sum(len(groups[k])-len({r[3] for r in groups[k]}) for k in ('items','mobs','maps'))
-    manifest=dict(files=files,total=total,counts={k:len(v) for k,v in groups.items()},featured=featured)
+    counts={k:len(v) for k,v in groups.items()}
+    totals=counts.copy()
+    for key in ('items','mobs','maps'):
+        totals[key]=len({r[3] for r in groups[key]})
+    manifest=dict(files=files,total=sum(totals.values()),counts=counts,totals=totals)
     (ROOT/'sources/zh-pending.json').write_text(pack(missing)+'\n','utf8',newline='\n')
     print('Pending translations:',{k:len(v) for k,v in missing.items()})
     return pack(manifest).replace('<',r'\u003c')

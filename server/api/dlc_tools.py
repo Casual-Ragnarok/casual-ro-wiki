@@ -8,8 +8,12 @@ SOURCE=ROOT/'database/casualro-dlc.json'
 DB=ROOT/'data/dlc.sqlite'
 
 def feature_guides():
-    return [json.loads((ROOT/'content/casualro/pokemon.json').read_text('utf8')),
-            *json.loads(SOURCE.read_text('utf8'))['guides']]
+    configured = []
+    for name in ('pokemon', 'points'):
+        guide = json.loads((ROOT/f'content/casualro/{name}.json').read_text('utf8'))
+        guide.pop('reviewed', None)
+        configured.append(guide)
+    return configured + json.loads(SOURCE.read_text('utf8'))['guides']
 
 
 def build_catalog():

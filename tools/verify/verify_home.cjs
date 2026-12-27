@@ -1,7 +1,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
 const root=__dirname+'/../../'
 class Element {
-  children=[];value='';textContent=''
+  children=[];value='';textContent='';style={}
   append(el){this.children.push(el)}
   replaceChildren(){this.children=[]}
 }
@@ -40,8 +40,13 @@ async function test(lang){
     assert.equal(url.searchParams.get('q'),'圣水')
   }
   dom.language.onchange()
-  assert(dom.list.children.length>0)
+  assert.equal(dom.stats.children.length,4)
+  assert.equal(dom.directories.children.length,2)
+  assert.equal(dom.browse.hidden,true)
+  assert.equal(dom.stats.children[0].href,'?group=items')
+  assert.equal(run('Object.values(catalogue.totals).reduce((a,b)=>a+b)'),run('catalogue.total'))
   await run('buttons.jobs.onclick()')
+  assert.equal(dom.overview.hidden,true)
   assert.equal(loaded.size,1)
   for(const key of run('Object.keys(groups)')){
     await run('buttons.'+key+'.onclick()')
@@ -88,6 +93,8 @@ async function test(lang){
     assert.equal(run("matches.find(r=>r[3]==='512')[1]"),source||'rAthena')
   }
   await run('buttons.local.onclick()')
+  await dom.quick.children.find(b=>b.textContent===(lang==='en'?'Rebirth costs':'转生筹款')).onclick()
+  assert(run("matches[0][3]==='0206'&&matches[0][5].奖励.includes('129 P 点')"))
   for(const dlc of ['0307','0308','0208']){
     dom.q.value=dlc;await run('render()')
     assert(run("matches.some(r=>r[0]==='local'&&r[3]===q.value&&r[5].步骤.length>=3)"))

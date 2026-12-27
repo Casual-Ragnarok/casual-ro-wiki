@@ -39,22 +39,30 @@ function register(group,start,rows){
   rows.forEach((r,i)=>target[start+i]=r)
   indexRows(rows)
 }
+function loadScript(name){
+  return new Promise((resolve,reject)=>{
+    const script=document.createElement('script')
+    script.onload=resolve
+    script.onerror=()=>reject(Error(name))
+    script.src='data/portal/'+name
+    document.head.append(script)
+  })
+}
 function fetchGroup(group){
   if(!pending.has(group)){
-    const jobs=catalogue.files[group].map(name=>new Promise((resolve,reject)=>{
-      const script=document.createElement('script')
-      script.onload=resolve
-      script.onerror=()=>reject(Error(name))
-      script.src='data/portal/'+name
-      document.head.append(script)
-    }))
+    const jobs=catalogue.files[group].map(loadScript)
     pending.set(group,Promise.all(jobs).then(()=>{
       if(chunks[group]?.filter(Boolean).length!==catalogue.counts[group])throw Error(group)
     }).catch(err=>{pending.delete(group);throw err}))
   }
   return pending.get(group)
 }
-indexRows(catalogue.featured)
+function fetchArt(group){
+  const file=catalogue.art?.[group]
+  if(!file)return
+  if(!pending.has(file))pending.set(file,loadScript(file).catch(err=>{pending.delete(file);throw err}))
+  return pending.get(file)
+}
 function add(parent,tag,text,cls=''){
   const el=document.createElement(tag)
   el.className=cls
@@ -78,8 +86,38 @@ for(const [key,[name,path]] of Object.entries(groups)){
 add($('quick'),'button',en?'Earn Zeny':'赚钱攻略','chip').onclick=()=>{
   category='local';src.value='CasualRO';q.value='赚钱';return render()
 }
-for(const name of ['帝国圣卫军','圣水','毒药瓶','毕莱特','飞空艇坠落地']){
-  add($('quick'),'button',name,'chip').onclick=()=>reset(t(name))
+add($('quick'),'button',en?'Rebirth costs':'转生筹款','chip').onclick=()=>{
+  category='local';src.value='CasualRO';q.value='转生筹款';return render()
+}
+add($('quick'),'a',en?'Job changes':'转职流程','chip').href='guides.html?q=转职&mode=离线流程'
+add($('quick'),'a',en?'Item sources':'道具来源','chip').href='lookup.html'
+function statLink(parent,key,icon){
+  const link=add(parent,'a','')
+  link.href='?group='+key
+  link.innerHTML=icon
+  add(link,'span',groups[key][0])
+  add(link,'b',catalogue.totals[key].toLocaleString(en?'en':'zh-CN'))
+  return link
+}
+function overview(){
+  if($('stats').children.length)return
+  const art={
+    items:['#fff0d8','#996126','M11 31Q11 17 24 17H48Q61 17 61 31V55Q61 59 57 59H15Q11 59 11 55Z M11 34H61 M21 18V58 M51 18V58 M30 31H42V44H30Z M36 36V39'],
+    mobs:['#fde7f0','#b44976','M36 11C35 23 10 25 10 44C10 66 62 66 62 44Q62 30 43 21Z M26 39V43 M46 39V43 M31 48Q36 54 41 48 M19 35L23 31'],
+    maps:['#dff4ed','#307b6c','M10 18L27 12L45 18L62 12V53L45 60L27 54L10 60Z M27 12V54 M45 18V60 M16 45Q23 30 35 39T55 29 M51 20L58 27 M51 27L58 20'],
+    npcs:['#ede9fd','#7054a2','M13 58V54Q13 41 33 41T53 54V58Z M46 28A13 13 0 1 1 20 28A13 13 0 1 1 46 28Z M21 27Q30 28 34 21Q40 28 46 26 M48 9H65V23H58L52 29V23H48Z M54 16H59']
+  }
+  for(const [key,[tint,ink,path]] of Object.entries(art)){
+    const link=statLink($('stats'),key,'<svg aria-hidden="true" viewBox="0 0 72 72"><path d="'+path+'"/></svg>')
+    link.style.cssText='--tint:'+tint+';--ink:'+ink
+  }
+  for(const [title,keys] of [[en?'Character & skills':'角色与养成',['start','jobs','skills','recipes','shops']],
+                            [en?'Adventure guide':'冒险手册',['quests','instances','events','episodes','local']]]){
+    const section=add($('directories'),'section','')
+    add(section,'h3',title)
+    for(const key of keys)statLink(section,key,'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+groups[key][1]+'"/></svg>')
+  }
+  $('countNote').textContent=en?'Items and monsters are counted by ID, maps by code. NPCs include portals.':'道具和魔物按编号去重，地图按地图代码去重。NPC 数量包含传送点。'
 }
 function related(dl,source,key,val){
   const group=({'掉落魔物':'mobs','掉落道具':'items','任务限定魔物':'mobs','任务限定掉落':'items','栖息地图':'maps','魔物编号':'mobs','商店编号':'shops'})[key]
@@ -87,8 +125,9 @@ function related(dl,source,key,val){
   const dd=add(dl,'dd','')
   for(const pair of val){
     const [id,rate]=Array.isArray(pair)?pair:[pair,null]
-    const ref=byKey.get([source,group,id].join('/'))
-    const title=ref?titles(ref):String(id)
+    const key=[source,group,id].join('/')
+    const ref=byKey.get(key)
+    const title=ref?titles(ref):catalogue.labels?.[key]?.[en?1:0]||String(id)
     const link=add(dd,'a',title,'chip')
     if(rate!=null)add(link,'span',(group==='maps'?'× ':'')+rate)
     link.href='?'+new URLSearchParams({group,source,q:String(id)})
@@ -247,16 +286,22 @@ async function render(){
   for(const [k,b] of Object.entries(buttons))b.className=k===category?'active':''
   const ticket=++generation
   const home=category==='all'&&!src.value&&!term
-  const keys=category==='local'||(category==='all'&&src.value==='CasualRO')?['local','instances']:category==='all'?Object.keys(catalogue.files):[category]
+  const localOnly=category==='local'||(category==='all'&&src.value==='CasualRO')
+  const keys=localOnly?['local','instances']:category==='all'?(catalogue.sources?.[src.value]||Object.keys(catalogue.files)):[category]
   const required=new Set(keys)
   const usePokemon=globalThis.wikiLayers?.mode==='pokemon'&&['items','mobs','npcs'].includes(category)
-  if(!home&&!usePokemon){
-    if(keys.includes('items')||keys.includes('maps'))required.add('mobs')
-    if(keys.includes('mobs'))required.add('items')
-    if(keys.includes('mobs')||keys.includes('npcs'))required.add('maps')
-    if(keys.includes('maps'))required.add('shops')
+  if(!home){
+    // Pages bundles the names of referenced drops with monsters.
+    if(usePokemon)required.clear()
+    else{
+      if(keys.includes('items')||keys.includes('maps'))required.add('mobs')
+      if(keys.includes('mobs')&&!catalogue.labels)required.add('items')
+      if(keys.includes('mobs')||keys.includes('npcs'))required.add('maps')
+      if(keys.includes('maps'))required.add('shops')
+    }
     $('count').textContent=t('正在加载…')
-    try{await Promise.all([...required].map(fetchGroup))}
+    const art=usePokemon?['items']:keys
+    try{await Promise.all([...Array.from(required,fetchGroup),...art.map(fetchArt)])}
     catch{
       if(ticket===generation)$('count').textContent=t('资料文件加载失败，请确认 data/portal 目录完整。')
       return
@@ -270,8 +315,16 @@ async function render(){
   }
   const layer=category==='maps'&&globalThis.wikiLayers?.data
   globalThis.wikiAtlas?.setLayer(layer)
+  $('overview').hidden=!home
+  $('browse').hidden=$('clear').hidden=home
+  if(home){
+    globalThis.wikiAtlas?.sync(false,'')
+    $('heading').textContent=en?'Wiki overview':'收录统计'
+    $('count').textContent=en?catalogue.total.toLocaleString('en')+' entries':'全站 '+catalogue.total.toLocaleString('zh-CN')+' 条'
+    return overview()
+  }
   const pokemon=globalThis.wikiLayers?.entries(category)
-  records=pokemon||(layer?[...layer.rows.values()]:home?catalogue.featured:keys.flatMap(k=>chunks[k]))
+  records=pokemon||(layer?[...layer.rows.values()]:keys.flatMap(k=>chunks[k]))
   if(!layer&&category==='maps')globalThis.wikiAtlas?.includeClientMaps(records)
   const exact=[],other=[]
   records.forEach(r=>{
@@ -285,9 +338,8 @@ async function render(){
   // Global search preserves exact hits across categories. The item list is always numeric.
   matches=(layer||pokemon)?exact.concat(other):itemList(exact.concat(other),['items','mobs'].includes(category))
   if(pokemon&&category==='items')matches=wikiLayers.filterEggs(matches)
-  $('heading').textContent=home?(en?'Featured':'精选条目'):t(category==='all'?(term?'搜索结果':'全部资料'):groups[category][0])
-  const total=home?catalogue.total:matches.length
-  $('count').textContent=en?total.toLocaleString('en')+' entries':(home?'全站 ':'共 ')+total.toLocaleString('zh-CN')+' 条'
+  $('heading').textContent=t(category==='all'?(term?'搜索结果':'全部资料'):groups[category][0])
+  $('count').textContent=en?matches.length.toLocaleString('en')+' entries':'共 '+matches.length.toLocaleString('zh-CN')+' 条'
   offset=0;page()
   globalThis.wikiAtlas?.sync(category==='maps',term)
 }
