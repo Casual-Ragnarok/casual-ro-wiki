@@ -131,6 +131,8 @@ def optimize(names):
             return '<style>' + code + '</style>'
         return '<script>' + code.replace('</script', r'<\/script') + '</script>'
 
+    import egg_guide
+    write('eggs.html',egg_guide.render(SITE))
     local_guides = []
     for name, variable in [('index.html', 'catalogue'), ('guides.html', 'rows'), ('lookup.html', 'db')]:
         html = (SITE / name).read_text('utf8')

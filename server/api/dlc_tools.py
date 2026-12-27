@@ -9,9 +9,12 @@ DB=ROOT/'data/dlc.sqlite'
 
 def feature_guides():
     configured = []
-    for name in ('pokemon', 'points'):
+    for name in ('pokemon', 'pokemon-eggs', 'points'):
         guide = json.loads((ROOT/f'content/casualro/{name}.json').read_text('utf8'))
         guide.pop('reviewed', None)
+        if name=='pokemon-eggs':
+            eggs=json.loads((ROOT/'data/pokemon_eggs.js').read_text('utf8').split('=',1)[1].strip().removesuffix(';'))
+            guide['coverage']=f"{len({dex for _,dex,_ in eggs.values()})} 种宝可梦，共 {len(eggs):,} 颗精灵蛋。"
         configured.append(guide)
     return configured + json.loads(SOURCE.read_text('utf8'))['guides']
 

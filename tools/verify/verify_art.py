@@ -57,10 +57,10 @@ print(len(world['regions']), 'world sheets,', len(codes), 'maps, missing minimap
 data = json.loads((base.parents[1]/'data/dimensions.js').read_text('utf8').split('=',1)[1].strip().rstrip(';'))
 pokemon = data['pokemon']
 assert pokemon['prontera']['art'] == 'prontera2' and pokemon['prontera']['name'] == '和风首都'
-assert len(pokemon) == 516 and len(data['species']) == 1941
+assert len(pokemon) == 516 and len(data['species']) == 1934
 assert sum(m['town'] for m in pokemon.values()) == 49
 event_ids = {k for k,v in data['species'].items() if v.get('festival')}
-assert len(event_ids)==340
+assert len(event_ids)==337
 assert all(data['species'][k]['durationDays']==7 for k in event_ids)
 assert {data['species'][k]['annual'] for k in event_ids}=={'02-26', '03-21'}
 assert {str(s[0]) for m in pokemon.values() for s in m['spawns']} == data['species'].keys() - event_ids
@@ -79,7 +79,7 @@ print(len(pokemon.keys() & codes),'Pokémon atlas maps,',len(pokemon.keys()-code
 
 dex = json.loads((base.parents[1]/'data/pokemon.js').read_text('utf8').split('=',1)[1].strip().rstrip(';'))
 assert dex['mobs'].keys()==data['species'].keys() and dex['maps'].keys()==pokemon.keys()
-assert len(dex['items'])==2672 and dex['npcs']['gate-ro']['world']==0
+assert len(dex['items'])==2665 and dex['npcs']['gate-ro']['world']==0
 assert sum(r['world']==1 for r in dex['npcs'].values())==sum(len(r['npcs']) for r in pokemon.values())
 balls = {str(i) for i in range(1500001,1500007)}
 assert '1500007' not in dex['items']
@@ -98,6 +98,7 @@ print('Pokémon items, forms, services and map references verified')
 icons = json.loads((base.parents[1]/'data/pokemon_art.js').read_text('utf8').split('=',1)[1].strip().rstrip(';'))
 assert icons.keys()==dex['items'].keys()
 eggs = json.loads((base.parents[1]/'data/pokemon_eggs.js').read_text('utf8').split('=',1)[1].strip().rstrip(';'))
+assert len(eggs)==1934 and len({number for _,number,_ in eggs.values()})==708
 assert eggs.keys()=={key for key,row in dex['items'].items() if row['kind']=='宠物蛋'}
 assert {mob for mob,num,form in eggs.values()}==dex['mobs'].keys()
 for key,(mob,num,form) in eggs.items():

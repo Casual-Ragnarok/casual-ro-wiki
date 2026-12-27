@@ -264,7 +264,9 @@ def build():
              r['category'] in ('一转','二转','三转','四转','转职','扩展职业','副本相关','任务相关','日常相关','准入相关','任务技能','活动相关')]
     report['walkthroughs']['without_route_by_category']=dict(Counter(r['category'] for r in missing))
     missing=[r for r in missing if r.get('iroCoverage')!='reference']
-    missing.extend(r for r in rows if r.get('iroCoverage')=='partial')
+    # Incomplete iRO evidence remains in iro_text.partial_routes even if a server route is available.
+    missing.extend(r for r in rows if r.get('iroCoverage')=='partial'
+                   and not any(w['source'].startswith('本服流程') for w in r.get('walkthroughs',[])))
     report['walkthroughs']['pending_by_category']=dict(Counter(r['category'] for r in missing))
     (ROOT/'sources/coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf8',newline='\n')
     raw=json.dumps(rows,ensure_ascii=False,indent=2)+'\n'

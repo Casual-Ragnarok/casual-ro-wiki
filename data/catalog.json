@@ -183459,11 +183459,11 @@
         ],
         "requires": "本服 0101 脚本。Base 40 起，至少 1,000 Zeny，预留背包重量和空间。",
         "steps": [
-          "到艾音贝希 einbech 97,167 找沙比塔，选「我可以帮你。」再选「那我该怎么帮你？」和「帮助他。」。通过负重检查后进入分支。",
-          "特殊分支只在全服计数等于 60 时才有 1/3 机会触发。扣 1,000 Zeny，随机获得七种矿石之一，此角色完成委托。其余情况继续选择是否帮忙收材料。",
+          "到艾音贝希 einbech 97,167 找沙比塔，选「我可以帮你。」再选「那我该怎么帮你？」和「帮助他。」。接取时需通过 10 个 #908 的负重和空间检查，无须上交 #908。",
+          "特殊分支只在全服计数等于 60 时才有 1/3 机会触发。扣 1,000 Zeny，随机获得 #7290、#7291、#7293、#7294、#7295、#7296 或 #7289 中的 1 个，角色进入完成状态。其余情况继续选择是否帮忙收材料。",
           "一般分支选「不了，谢谢。」会扣 1,000 Zeny 并获得 #1010。选「当然~！」则扣 1,000 Zeny 并开始收集材料。",
           "带煤矿 #1003 ×3、巨大杰勒比结晶 #7126 ×40、强化武器金属 2 级 #1011 ×10、刹勒空结晶 #912 ×10 回去选「是的。」。脚本要求 MaxWeight − Weight 大于 2399。",
-          "交材料后任务重置。对话写神之金属，实际脚本发放 #615 Oridecon Hammer ×1。"
+          "交材料后获得神之金属锤子 #615（Oridecon Hammer）×1，任务状态重置，可重新接取。对话中提到的神之金属与实际发放物不同。"
         ],
         "source": "本服流程 · CasualRO 0101"
       },
@@ -856404,7 +856404,18 @@
     "id": "iro.link.WoE_Coin_Daily_Quests",
     "title": "WoE Coin Daily Quests",
     "aliases": [
+      "WoE 公会币日常 · 格洛丽亚",
       "WoE 公会币日常",
+      "WoE Coin Daily Quests",
+      "公会地下城每日任务",
+      "Gloria Challenge",
+      "攻城公会纪念币",
+      "格洛丽亚任务",
+      "幸运之颂歌挑战任务",
+      "阿克鲁克斯",
+      "6615",
+      "7541",
+      "7542",
       "国际服WoE 公会币日常",
       "iRO WoE 公会币日常",
       "国际服WoE Coin Daily Quests",
@@ -856440,16 +856451,45 @@
       "coordinates": [],
       "entities": {}
     },
-    "iroCoverage": "partial",
-    "reading": {
-      "path": "data/iro-reading/d052b88d1489fbc2da51b796.html",
-      "revision": 48723,
-      "blocks": 6,
-      "zhBlocks": 6,
-      "checkedBlocks": 6,
-      "normalizedBlocks": 1
-    },
     "walkthroughs": [
+      {
+        "title": "WoE 公会币日常 · 格洛丽亚",
+        "file": "npc/re/guild/mission_main.txt",
+        "relatedFiles": [
+          "npc/re/guild/mission_npc.txt",
+          "npc/re/warps/guildcastles.txt",
+          "npc/re/guild3/agit_main_te.txt",
+          "npc/re/guild3/te_prtcas01.txt",
+          "npc/re/guild3/te_prtcas02.txt",
+          "npc/re/guild3/te_prtcas03.txt",
+          "npc/re/guild3/te_prtcas04.txt",
+          "npc/re/guild3/te_prtcas05.txt",
+          "npc/re/mobs/dungeons/teg_dun.txt"
+        ],
+        "aliases": [
+          "WoE 公会币日常",
+          "WoE Coin Daily Quests",
+          "公会地下城每日任务",
+          "Gloria Challenge",
+          "攻城公会纪念币",
+          "格洛丽亚任务",
+          "幸运之颂歌挑战任务",
+          "阿克鲁克斯",
+          "6615",
+          "7541",
+          "7542"
+        ],
+        "requires": "本服 Base 70 起，预留背包空间。接日常无需会长身份。通过城堡拉杆进地下城需符合 TE 职业限制且本公会占有该城。每项奖励攻城公会纪念币 #6615 ×1，两项独立，每天服务器时间 04:00 重置。",
+        "steps": [
+          "从 prt_gld 120,153 前往格洛丽亚，在 te_prt_gld 112,150 找 Gloria Training Instructor（阿克鲁克斯）。选「公会地下城每日任务」→「格洛丽亚任务1」或「格洛丽亚任务2」→「接受。」。可分别接下两项。",
+          "在 teg_dun01 完成任务 1（#7541），暗●骑士 #2415、暗●刺客 #2416、暗●铁匠 #2417 各 30 只。任务 2（#7542）要暗●猎人 #2418、暗●巫师 #2419、暗●祭司 #2420 各 30 只。下方列出五座城堡的进入方法。",
+          "回 te_prt_gld 112,150 选原任务的「确认结果」。每项发放经验和攻城公会纪念币 #6615 ×1，两项合计 2 枚。若提示冷却已结束，先让 NPC 清除旧记录，再对话接取。",
+          "选择本公会占领的城堡。入口会检查 TE 职业资格，进城后找到隐藏拉杆，选「拉动。」。一号城入口 te_prt_gld 129,65，拉杆 te_prtcas01 94,200。二号城入口 te_prt_gld 240,124，拉杆 te_prtcas02 84,72。",
+          "三号城入口 te_prt_gld 153,141，拉杆 te_prtcas03 5,70。四号城入口 te_prt_gld 107,240，拉杆 te_prtcas04 56,283。五号城入口 te_prt_gld 212,240，拉杆 te_prtcas05 212,95。",
+          "两项交付后分别记录 #7559 和 #7560。任务库中的 4h 指下一次服务器当地时间 04:00。未完成时选择「放弃任务。」会清除该项讨伐进度。"
+        ],
+        "source": "本服流程 · CasualRO 0101"
+      },
       {
         "title": "国际服WoE 公会币日常",
         "source": "iRO 社区数据库 · RagnaPlace 与历史玩家记录",
@@ -856473,7 +856513,16 @@
         },
         "origin": "iro.link.War_of_Emperium_Training_Edition"
       }
-    ]
+    ],
+    "iroCoverage": "partial",
+    "reading": {
+      "path": "data/iro-reading/d052b88d1489fbc2da51b796.html",
+      "revision": 48723,
+      "blocks": 6,
+      "zhBlocks": 6,
+      "checkedBlocks": 6,
+      "normalizedBlocks": 1
+    }
   },
   {
     "id": "iro.link.WoE_Point_System",

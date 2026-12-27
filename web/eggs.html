@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--META-->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fbf7f6;color:#413447;font:16px/1.5 "Microsoft YaHei",system-ui,sans-serif}
+main{max-width:1720px;margin:auto;padding:24px 16px 36px}
+a{text-decoration:none;color:#ab416b}a:hover{text-decoration:underline}
+header,.tools,.pager{display:flex;align-items:center;gap:12px}
+header{flex-wrap:wrap;gap:6px 18px;margin-bottom:25px}
+h1{font:700 34px/1.4 "Songti SC",SimSun,serif;letter-spacing:1px;margin:0}
+header a{font-size:15px;color:#826b79}
+#count{color:#a83e68;font-variant-numeric:tabular-nums}
+input,select,button{font:inherit;color:inherit;background:white;border:1px solid #e7d7de;border-radius:12px;min-height:46px;padding:8px 14px}
+input{flex:1;min-width:0}select,button{cursor:pointer}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #ca648a;outline-offset:2px}
+button:enabled:hover{background:#fff0f5;border-color:#df95b2}
+button:disabled{opacity:.48;cursor:default}
+.pager[hidden]{display:none}.pager{justify-content:center;white-space:nowrap;font-variant-numeric:tabular-nums}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(198px,1fr));gap:14px;margin:22px 0}
+article{text-align:center;border:1px solid #efe1e6;background:white;border-radius:16px;padding:11px 6px 10px;display:flex;flex-direction:column;align-items:center;gap:4px}
+article:hover,article:focus-within{border-color:#df9fba;box-shadow:0 5px 18px #a54a7210}
+small,article .mob{font-size:14px;color:#886f7e}
+.art{display:flex;align-items:center;justify-content:center;height:120px;gap:10px}
+.art img{object-fit:contain}
+.art img+img{background:#f6eef3;padding:6px;border-radius:8px;image-rendering:pixelated}
+.name{color:inherit;font-weight:700;overflow-wrap:anywhere;max-width:100%}
+.egg{font-size:15px}
+#empty{text-align:center;margin:54px auto}
+footer{text-align:center;color:#806c78;font-size:14px;margin-top:28px}
+@media(max-width:850px){
+  .tools{flex-wrap:wrap;justify-content:space-between;gap:10px}
+  input{flex-basis:100%}
+  #grid{grid-template-columns:repeat(auto-fill,minmax(154px,1fr));gap:10px}
+}
+@media(max-width:540px){
+  main{padding:18px 10px}h1{font-size:28px;width:100%}header{margin-bottom:17px;gap:6px 12px}
+  header a,#count{font-size:14px}#grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px}
+  .pager{gap:8px}button,select{padding:6px 9px;font-size:14px;min-height:42px}
+  .art{gap:3px;height:106px}.art img:first-child{width:76px;height:101px}
+  .name{font-size:15px}article{padding:10px 3px}
+}
+@media(max-width:360px){.tools{justify-content:center}.art img:first-child{width:66px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>精灵蛋图鉴</h1>
+<a href="index.html?group=local&amp;q=精灵蛋图鉴" title="返回随缘仙境特色">随缘仙境 · 宝可梦世界</a>
+<span id="count" aria-live="polite"><!--COUNT--></span>
+</header>
+<div class="tools">
+<input type="search" id="query" aria-label="搜索精灵蛋" placeholder="输入名称、全国编号、魔物编号或蛋编号">
+<select id="mode" aria-label="展示形态"><option value="species">每种一颗</option><option value="all">全部形态</option></select>
+<nav class="pager" aria-label="页码"><button type="button" class="prev">上一页</button><span></span><button type="button" class="next">下一页</button></nav>
+</div>
+<section id="grid" aria-label="精灵蛋列表"></section>
+<p id="empty" hidden>没有找到匹配的精灵蛋。<button type="button" id="reset">清空搜索</button></p>
+<noscript>请启用 JavaScript 查看图鉴。</noscript>
+<footer>本服 DLC 0307 · 点击魔物查看栖息地，点击精灵蛋查看孵化对象。　<a href="index.html?group=local">随缘仙境特色</a></footer>
+</main>
+<template id="card">
+<article>
+<small></small>
+<a class="art"><img width="90" height="120" loading="lazy" alt=""><img width="36" height="36" loading="lazy" alt=""></a>
+<a class="name"></a>
+<a class="mob"></a>
+<a class="egg"></a>
+</article>
+</template>
+<script>
+'use strict'
+const eggs=/*EGGS*/
+const size=60
+const $=id=>document.getElementById(id)
+const grid=$('grid'),input=$('query'),mode=$('mode')
+const params=new URLSearchParams(location.search)
+input.value=params.get('q')||''
+if(params.get('mode')==='all')mode.value='all'
+const pager=document.querySelector('.pager')
+const bottom=pager.cloneNode(true)
+bottom.setAttribute('aria-label','页末翻页')
+grid.after(bottom)
+let page=Number(params.get('page'))||1
+function card([dex,name,mob,id,form]){
+  const el=$('card').content.firstElementChild.cloneNode(true)
+  el.querySelector('small').textContent='全国 #'+String(dex).padStart(4,'0')
+  const art=el.querySelector('.art'),egg=el.querySelector('.egg')
+  const title=el.querySelector('.name'),monster=el.querySelector('.mob')
+  art.href=egg.href='index.html?group=items&world=pokemon&q='+id
+  art.title=form
+  art.setAttribute('aria-label',name+' 精灵蛋 #'+id)
+  art.firstElementChild.src='assets/wiki/pokemon/collection/'+id+'.webp'
+  art.lastElementChild.src='assets/wiki/pokemon/item/'+id+'.webp'
+  title.href=monster.href='index.html?group=mobs&world=pokemon&q='+mob
+  title.textContent=name
+  monster.textContent='魔物 '+mob
+  egg.textContent='蛋 #'+id+' ↗'
+  return el
+}
+function render(){
+  const terms=input.value.trim().toLowerCase().replace(/(全国|魔物|蛋)(?:编号)?\s*#?\s*(?=\d)/g,'$1:').split(/\s+/)
+  const seen=new Set(),rows=[]
+  for(const row of eggs){
+    const [dex,name,mob,id,form]=row
+    if(!terms.every(term=>{
+      const m=term.match(/^(?:(全国|魔物|蛋):)?#?(\d+)$/)
+      if(!m)return (name+' '+form).toLowerCase().includes(term)
+      const ids=m[1]?[{全国:dex,魔物:mob,蛋:id}[m[1]]]:[dex,mob,id]
+      return ids.includes(Number(m[2]))
+    }))continue
+    if(mode.value==='species'&&seen.has(dex))continue
+    rows.push(row)
+    seen.add(dex)
+  }
+  const total=Math.ceil(rows.length/size)
+  page=Math.max(1,Math.min(total,Math.floor(page)))
+  $('count').textContent=seen.size+' 种 · '+rows.length+' 颗蛋'
+  $('empty').hidden=rows.length!==0
+  bottom.hidden=total<2
+  for(const nav of [pager,bottom]){
+    nav.querySelector('.prev').disabled=page<=1
+    nav.querySelector('.next').disabled=page>=total
+    nav.querySelector('span').textContent=(total?page:0)+' / '+total
+  }
+  grid.replaceChildren(...rows.slice((page-1)*size,page*size).map(card))
+  const state=new URLSearchParams()
+  if(input.value)state.set('q',input.value)
+  if(mode.value==='all')state.set('mode','all')
+  if(page>1)state.set('page',page)
+  if(location.protocol!=='file:')history.replaceState(null,'',location.pathname+(state.size?'?'+state:''))
+}
+for(const nav of [pager,bottom]){
+  for(const direction of ['prev','next']){
+    nav.querySelector('.'+direction).onclick=()=>{
+      page+=direction==='next'?1:-1
+      render()
+      window.scrollTo(0,0)
+    }
+  }
+}
+input.oninput=mode.onchange=()=>{page=1;render()}
+$('reset').onclick=()=>{input.value='';input.oninput();input.focus()}
+render()
+</script>
+</body>
+</html>

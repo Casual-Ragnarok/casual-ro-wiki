@@ -21,16 +21,18 @@
 | --- | ---: |
 | iRO Wiki 离线中英对照正文 | 2,385 篇 |
 | 有逐段校对记录的中文正文 | 343 篇，共 3,615 段 |
-| 分步攻略与原文分段 | 810 个页面，897 条，其中 450 条含中文要点和英文分段 |
+| 分步攻略与原文分段 | 810 个页面，898 条，其中 450 条含中文要点和英文分段 |
 | 其中 iRO 中文流程 | 285 条，包含技能页关联的学习步骤 |
-| 其中本服流程 | 156 条，含 35 项任务技能 |
+| 其中本服流程 | 157 条，含 35 项任务技能 |
 | 本地攻略配图和替代示意图 | 8,803 张 |
 
 已分类的 673 个 iRO 入口包括 36 篇社区中文整理、14 篇官方公告整理、34 个技能学习入口、450 篇中文要点、36 个关联或重定向入口、101 篇资料索引和 2 篇局部记录。450 篇要点包括此前只有英文分段的 429 篇和新增的 21 篇活动相关攻略。另有 3 篇活动档案计入资料索引。
 
 查询 `guide_search(keywords="国际服吉芬魔法大赛")` 时，前 `summarySteps` 段是中文要点及原文坐标，后续保留英文选项、地图代码和物品编号。用 `nextStep` 续读。分段序号表示阅读顺序，坐标可能来自不同分支。查询 `guide_search(keywords="正文 Geffen Magic Tournament")` 可读中文对照，改用「原文」前缀可读英文正文。
 
-[沙比塔](https://ragnaplace.com/en/ro/international/item/1010)只核实了国际服 NPC 和交易记录。本服可单独查询「本服沙比塔」。WoE 公会币日常的[第一组 #7541](https://ragnaplace.com/es/ro/international/mob/2416/assassin-eremes)和[第二组 #7542](https://ragnaplace.com/es/ro/international/mob/2420/priest-margaretha)已按国际服社区数据库区分。详细页列出六个魔物各自的记录。[历史玩家视频](https://www.youtube.com/watch?v=GLm0f_7vMEY)仅供参考，接交位置、开放状态、刷新时间和现行奖励尚待核实。两页都列入构建报告的 `iro_text.partial_routes`。
+[沙比塔](https://ragnaplace.com/en/ro/international/item/1010)只核实了国际服 NPC 和交易记录。国际服 WoE 公会币日常的[第一组 #7541](https://ragnaplace.com/es/ro/international/mob/2416/assassin-eremes)和[第二组 #7542](https://ragnaplace.com/es/ro/international/mob/2420/priest-margaretha)已按国际服社区数据库区分。详细页列出六个魔物各自的记录。[历史玩家视频](https://www.youtube.com/watch?v=GLm0f_7vMEY)仅供参考，接交位置、开放状态、刷新时间和现行奖励尚待核实。两页都列入构建报告的 `iro_text.partial_routes`。已有本服流程的入口不再计入 `walkthroughs.pending_by_category`。
+
+本服以 rAthena 复兴版任务库、DLC 0101 脚本和开发服加载快照为准。[沙比塔的委托](guides.html?id=iro.link.Cavitar_Quest)交材料后实际得到神之金属锤子 #615。[格洛丽亚公会币日常](guides.html?id=iro.link.WoE_Coin_Daily_Quests)在 `te_prt_gld 112,150` 接交，Base 70 起。两项各给 1 枚攻城公会纪念币 #6615，按服务器当地时间 04:00 分别重置。Bot 可用 `guide_search(keywords="本服公会币日常")`。以上为脚本核对，未进行角色通关测试。
 
 同一页面可以同时列出本服与国际服的不同走法。中文正文仍有机译部分，可打开中英对照核实。114 篇国际服原页标注未开放，保留历史正文和道具检索，但不把这些页面列作当前任务奖励或材料需求。此标记只适用于国际服。
 
@@ -424,6 +426,10 @@ python -X utf8 tools/verify/verify_items.py <客户端补丁目录>
 先导入次元资料。魔物编号按 mob_db 中的 ClientId、客户端 npcidentity 和 jobname 逐层匹配。只导出 ACT 第一帧站姿，包含多层精灵。道具按 System/_/iis.lua 载入顺序使用已鉴定资源名，相同图档只保存一套。卡片另按 num2cardillustnametable.txt 取插图。图档位于 assets/wiki/pokemon，网页按需加载，MCP 查询不传图像数据。原始 GRF 不随 Wiki 保存。
 
 ### 宝可梦精灵蛋
+
+[宝可梦世界 · 精灵蛋图鉴](eggs.html) 位于「随缘仙境特色」。默认按全国编号展示 708 种宝可梦，切换「全部形态」可查看 1,934 颗蛋。点蛋编号查看道具，点魔物编号查看对应形态。Bot 可用 `dlc_search(view="guides", query="精灵蛋图鉴")` 查说明，用 `pokemon_search(group="eggs", query="0001")` 查具体形态，名称、魔物编号和蛋编号也可作为查询词。
+
+运行 `wiki.py build` 会从现有宠物、道具和图标映射重建 `eggs.html`。运行 `wiki.py verify_routes ../casualro-server` 时需要 PyYAML，会逐颗对照本服 DLC 0307 的宠物、魔物和道具库。
 
 [道具数据库 · 宝可梦世界 · 精灵蛋](index.html?group=items&world=pokemon&eggs=all) 可切换全部形态和每种一颗。道具名沿用本服数据库，搜索也支持精灵蛋、形态、全国编号、魔物编号。魔物详情与孵化道具可互相跳转。
 

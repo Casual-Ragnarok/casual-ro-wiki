@@ -187,6 +187,16 @@ function show(row,button){
  add(head,'span',source+'　/　'+t(groups[group][0]),'tag')
  add(head,'h2',titles(row))
  add(head,'p',[group!=='maps'&&id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '),'muted')
+ if(url==='eggs.html'){
+   const preview=add(head,'a','','eggPreview')
+   preview.href=url
+   for(const id of [9150,9153,1831139,1831159]){
+     const image=add(preview,'img','')
+     image.src='assets/wiki/pokemon/collection/'+id+'.webp'
+     image.alt=''
+   }
+   add(preview,'b',en?'Open egg gallery →':'打开精灵蛋图鉴 →')
+ }
  if(group==='maps')illustrate(detail,row,false)
  if(group==='items'&&source==='rAthena')globalThis.wikiItems?.show(detail,id,fields.类型,en)
  const sets=new Map(),links=[]
@@ -231,6 +241,7 @@ function show(row,button){
  }
  const resources=add(detail,'div','','resources')
   if(group==='local'&&id==='0307'){
+    if(!url)add(resources,'a',en?'Egg gallery →':'精灵蛋图鉴 →','primary').href='eggs.html'
     for(const k of ['maps','mobs','items','npcs'])
       add(resources,'a',t(groups[k][0]),k==='maps'?'primary':'').href='index.html?group='+k+'&world=pokemon'
   }
@@ -249,7 +260,7 @@ function show(row,button){
       link.href='?'+new URLSearchParams({group:'maps',source:other,q:id})
     }
   }
-  if(url)add(resources,'a',url.startsWith('guides')?'阅读攻略 →':'查看关联资料 →','primary').href=url
+  if(url&&url!=='eggs.html')add(resources,'a',url.startsWith('guides')?'阅读攻略 →':'查看关联资料 →','primary').href=url
   if(source==='rAthena')add(detail,'p','上游静态资料，实际开放情况以服务器为准。','muted')
   if(group==='items'||group==='mobs'){
     const key=group==='items'?'items':'monsters'

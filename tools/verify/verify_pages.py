@@ -48,8 +48,11 @@ for row in rows:
         assert all((SITE / img['local']).is_file() for img in images if img.get('local'))
 
 urls = [node.text for node in ElementTree.parse(SITE / 'sitemap.xml').iterfind('.//{*}loc')]
-assert len(set(urls)) == len(urls) == guides['routes'] + 5
+assert len(set(urls)) == len(urls) == guides['routes'] + 6
 base = urls[0]
+assert base+'eggs.html' in urls
+assert (SITE/'eggs.html').read_bytes()==(ROOT/'eggs.html').read_bytes()
+assert 'href="../eggs.html"' in (SITE/'guides/index.html').read_text('utf8')
 for url in urls:
     assert url.startswith(base)
     path = url[len(base):] + ('index.html' if url.endswith('/') else '')

@@ -118,9 +118,14 @@ assert 'casualro_reference' in flight and 'id=358' in flight['international_guid
 assert 'dali02 137/86' in guide_search(flight['international_guide']['keywords'],1)[0]['walkthrough']['steps'][0]
 assert '沙比塔' in guide_search('本服沙比塔',1)[0]['walkthrough']['title']
 assert 'RagnaPlace' in guide_search('国际服沙比塔所在位置',1)[0]['walkthrough']['source']
-woe=guide_search('WoE_Coin_Daily_Quests',1)[0]['walkthrough']
+for label in ('WoE_Coin_Daily_Quests','本服公会币日常','本服攻城公会纪念币','本服7541','本服7542'):
+    daily=guide_search(label,1)[0]['walkthrough']
+    assert '本服流程' in daily['source'] and '04:00' in daily['requires'],label
+    assert 'te_prt_gld 112,150' in daily['steps'][0] and '#6615' in daily['steps'][2]
+    assert not daily.get('partial') and all(f'#{mob}' in daily['steps'][1] for mob in range(2415,2421))
+woe=guide_search('国际服WoE 公会币日常',1)[0]['walkthrough']
 assert '未核实' in woe['requires'] and 'GLm0f_7vMEY' in woe['community']
-targets=skill_pages['WoE_Coin_Daily_Quests']['walkthroughs'][0]['targets']
+targets=next(w['targets'] for w in skill_pages['WoE_Coin_Daily_Quests']['walkthroughs'] if 'targets' in w)
 for mob in range(2415,2421):
     assert f'/international/mob/{mob}/' in targets[str(mob)]
     assert f'#{mob}' in woe['steps'][1+(mob-2415)//3]

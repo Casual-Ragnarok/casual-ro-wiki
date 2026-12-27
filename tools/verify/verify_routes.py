@@ -4,6 +4,7 @@ import json
 import hashlib
 import re
 import sys
+import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 server = Path(sys.argv[1])
@@ -46,3 +47,58 @@ for w in routes:
         else:errors.append((w['title'],point))
 print(len(routes),'routes,',direct,'placements,',other,'other script references')
 if errors:raise SystemExit(str(errors))
+
+# Match the two local alternatives to the loaded 0101 scripts, not the iRO stubs.
+def records(path):
+    return yaml.load(path.read_text('utf-8-sig'),Loader=getattr(yaml,'CSafeLoader',yaml.SafeLoader))['Body']
+
+snapshot=json.loads((ROOT/'database/casualro-dlc.json').read_text('utf8'))
+scripts={r['source']:r for r in snapshot['scripts']}
+for w in routes:
+    if w['file'] not in ('npc/quests/quests_ein.txt','npc/re/guild/mission_main.txt'):
+        continue
+    for filename in [w['file'],*w.get('relatedFiles',[])]:
+        ref='_cro/dlc/0101-zh-cn/'+filename
+        script=(server/ref).read_text('utf-8-sig')
+        assert scripts[ref]['status']=='formal',ref
+        assert scripts[ref]['sha256']==hashlib.sha256(script.encode()).hexdigest(),ref
+
+quests={r['Id']:r for r in records(server/'db/re/quest_db.yml')}
+for quest,cooldown,targets in [(7541,7559,{'L_SEYREN','L_EREMES','L_HARWORD'}),(7542,7560,{'L_KATRINN','L_MAGALETA','L_SHECIL'})]:
+    assert {r['Mob']:r['Count'] for r in quests[quest]['Targets']}==dict.fromkeys(targets,30)
+    assert quests[cooldown]['TimeLimit']=='4h'
+print('Cavitar and Gloria scripts, Renewal targets and daily resets verified')
+
+# An egg ID must hatch exactly the mapped DLC monster, even for alternate artwork.
+db=dlc/'0307-pokemon/db'
+items={r['AegisName']:r for r in records(db/'item_db.yml')}
+mobs={r['AegisName']:r for r in records(db/'mob_db.yml')}
+pets=records(db/'pet_db.yml')
+def pokemon_data(name):
+    return json.loads((ROOT/'data'/name).read_text('utf8').split('=',1)[1].strip().removesuffix(';'))
+
+eggs=pokemon_data('pokemon_eggs.js')
+dex=pokemon_data('pokemon.js')
+assert len(eggs)==len(pets)==len({p['EggItem'] for p in pets})
+for pet in pets:
+    item=items[pet['EggItem']]
+    mob=mobs[pet['Mob']]
+    key=str(item['Id'])
+    target,number,form=eggs[key]
+    assert target==str(mob['Id']) and form,key
+    assert dex['items'][key]['name']==item['Name'],key
+    assert dex['mobs'][target]['name']==mob['Name'],key
+    match=re.match(r'(?:No\.|PKM_)(\d+)_',pet['Mob'])
+    assert match and int(match[1])==number,(key,pet['Mob'])
+    assert dex['items'][key]['alias']==pet['EggItem'],key
+    assert ['孵化','mobs',target,''] in dex['items'][key]['links'],key
+print(len(eggs),'DLC 0307 eggs checked against pet, monster and item databases')
+
+# Some festival-only forms live in the shiny rotation instead of the festival script.
+from import_dimensions import arrays
+festival=(db.parent/'npc/mobs/pokemon_festivals.txt').read_text('utf-8-sig')
+shiny=(db.parent/'npc/mobs/pokemon_shiny.txt').read_text('utf-8-sig')
+events=dict(zip(arrays(festival,'species'),arrays(festival,'date'),strict=True))
+events.update((mob,day) for mob,day in zip(arrays(shiny,'pool'),arrays(shiny,'festival'),strict=True) if day)
+assert events=={int(key):int(m['annual'].replace('-','')) for key,m in dex['mobs'].items() if m.get('festival')}
+print(len(events),'festival forms checked against both spawn scripts')

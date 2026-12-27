@@ -48,11 +48,19 @@ def build():
         steps = []
         for n,s in enumerate(r['steps'],1):
             world = {0:'原世界 · ',1:'宝可梦世界 · '}.get(s.get('world'),'')
+            if 'map' not in s:
+                steps.append(f"{n}. {s['display']}\n{s['goal']}")
+                continue
             steps.append(f"{n}. {world}{s['display']} · {s['map']} ({s['x']}, {s['y']})\n{s['goal']}")
-        add('local','CasualRO',r['title'],r['dlc'],' · '.join(r['aliases']),
-            {'来源':'DLC '+r['dlc']+' · '+status.get(r['status'],r['status']),
-             '条件':r['requirements'],'奖励':r['reward'],'步骤':steps,'提示':r.get('training')},
-            english={'0307':'Pokémon World','0308':'Hidden World Quest','0208':'Artifact Awakening'}.get(r['dlc']))
+        fields={'来源':'DLC '+r['dlc']+' · '+status.get(r['status'],r['status'])}
+        english={'0307':'Pokémon World','0308':'Hidden World Quest','0208':'Artifact Awakening'}.get(r['dlc'])
+        if r.get('href')=='eggs.html':
+            fields.update(收录=r['coverage'],读图=r['requirements'])
+            english='Pokémon World · Egg Gallery'
+        else:
+            fields.update(条件=r['requirements'],奖励=r['reward'])
+        fields.update(步骤=steps,提示=r.get('training'))
+        add('local','CasualRO',r['title'],r['dlc'],' · '.join(r['aliases']),fields,r.get('href',''),english)
     for slug, r in GUIDES.items():
         name = {'Airship_Crash':'飞空艇坠落地','Tomb_of_Remorse':'悔恨之墓',
                 'Infinity_Space':'无限空间','Sanctuary_Purification':'圣域净化',
@@ -126,6 +134,8 @@ def build():
             {'时限':q.get('TimeLimit'),'目标':q.get('Targets')})
     tpl = (ROOT/'web/home.html').read_text('utf8')
     (ROOT/'index.html').write_text(tpl.replace('/*PORTAL*/',export(rows)),encoding='utf8',newline='\n')
+    import egg_guide
+    (ROOT/'eggs.html').write_text(egg_guide.render(ROOT),encoding='utf8',newline='\n')
     print(len(rows),'portal records')
 
 

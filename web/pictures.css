@@ -23,6 +23,10 @@
 .entry:has(.thumb) b{grid-column:2;grid-row:1}
 .entry:has(.thumb) .tag{grid-column:3;grid-row:1}
 .entry:has(.thumb) small{grid-column:2/-1;grid-row:2}
+.profile .eggPreview{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:12px 0 0;padding:10px 12px;border:1px solid #f0dce5;background:#fff8fb;border-radius:12px}
+.profile .eggPreview:hover{background:#fff0f6}
+.eggPreview img{width:clamp(35px,3.6vw,55px);height:auto}
+.eggPreview b{margin-left:auto;font-size:14px}
 article .profile{display:flow-root;padding-bottom:14px;border-bottom:1px solid #efe6eb}
 .profile p{font-size:13px;margin:4px 0}
 article .sectionTitle{clear:both;font-size:15px;margin:22px 0 10px;border-left:3px solid #d86895;padding-left:10px;line-height:1.3}

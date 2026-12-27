@@ -57,7 +57,7 @@ li{margin:.6rem 0}li::marker{color:#a23760;font-weight:bold}ol,ul{padding-left:1
 
 
 def publish_guides(rows, local_guides, write):
-    paths = ['', 'guides.html', 'lookup.html', 'guides/']
+    paths = ['', 'guides.html', 'lookup.html', 'guides/', 'eggs.html']
     groups = defaultdict(list)
     seen = set()
 
@@ -80,7 +80,9 @@ def publish_guides(rows, local_guides, write):
         groups[category].append(f'<li><a href="{file}">{escape(name)}</a> <small>{escape(source)}</small></li>')
         page(file, name, name + ' · ' + source, summary, body)
 
-    for _, _, name, code, _, fields, *_ in local_guides:
+    for _, _, name, code, _, fields, link, _ in local_guides:
+        if link=='eggs.html':
+            groups['随缘仙境'].append(f'<li><a href="../eggs.html">{escape(name)}</a> <small>本服宠物库</small></li>')
         if code != '0206':
             continue
         steps = ''.join('<li>' + escape(step.split('. ', 1)[-1]).replace('\n', '<br>') + '</li>'

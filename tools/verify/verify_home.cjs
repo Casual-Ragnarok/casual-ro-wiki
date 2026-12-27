@@ -95,6 +95,8 @@ async function test(lang){
   await run('buttons.local.onclick()')
   await dom.quick.children.find(b=>b.textContent===(lang==='en'?'Rebirth costs':'转生筹款')).onclick()
   assert(run("matches[0][3]==='0206'&&matches[0][5].奖励.includes('129 P 点')"))
+  dom.q.value='精灵蛋图鉴';await run('render()')
+  assert(run("matches.length===1&&matches[0][6]==='eggs.html'&&matches[0][2]==='宝可梦世界 · 精灵蛋图鉴'"))
   for(const dlc of ['0307','0308','0208']){
     dom.q.value=dlc;await run('render()')
     assert(run("matches.some(r=>r[0]==='local'&&r[3]===q.value&&r[5].步骤.length>=3)"))
@@ -118,6 +120,6 @@ async function test(lang){
   await run('reset("impossible-empty-result-test")')
   assert.equal(run('matches.length'),0)
   assert(run('records.length===Object.values(catalogue.counts).reduce((a,b)=>a+b)'))
-  assert(run('records.every(r=>!r[6]||/^(guides|lookup)\\.html[?#]/.test(r[6]))'))
+  assert(run('records.every(r=>!r[6]||(r[0]==="local"&&r[6]==="eggs.html")||/^(guides|lookup)\\.html[?#]/.test(r[6]))'))
 }
 test('zh-CN').then(()=>test('en')).then(()=>console.log('Bilingual portal and lazy loading passed'))
