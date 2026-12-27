@@ -1,4 +1,4 @@
-globalThis.wikiPicture=function(parent,group,id,small=false,point){
+globalThis.wikiPicture=function(parent,group,id,small=false,point,localMap){
  if(!['items','mobs','npc','maps'].includes(group))return
  const table=group==='items'?(small?'item':'collection'):group
  const entries=globalThis.wikiArt?.[table]
@@ -14,8 +14,8 @@ globalThis.wikiPicture=function(parent,group,id,small=false,point){
   frame.title=document.documentElement.lang==='en'?'Image unavailable':'暂无配图'
  }
  const extraMap=group==='maps'&&globalThis.wikiWorld?.extra.includes(id)
- if(!extraMap&&(id==null||!Object.hasOwn(entries||{},id)||entries[id]==null))return missing()
- const value=entries?.[id]||[]
+ if(!localMap?.customArt&&!extraMap&&(id==null||!Object.hasOwn(entries||{},id)||entries[id]==null))return missing()
+ const value=localMap?.size||entries?.[id]||[]
  const im=document.createElement('img')
  im.alt=mapView?id:''
  im.onerror=missing
@@ -27,7 +27,7 @@ globalThis.wikiPicture=function(parent,group,id,small=false,point){
   im.style.top=-(Math.floor(value/10)%10)*100+'%'
   im.src='assets/wiki/'+table+Math.floor(value/100)+'.webp'
  }else{
-  im.src=extraMap?'assets/wiki/world/'+id+'.bmp':'assets/wiki/'+(group==='maps'?'map-':group)+id+'.webp'
+  im.src=localMap?.customArt?'assets/wiki/dimensions/'+id+'.bmp':extraMap?'assets/wiki/world/'+id+'.bmp':'assets/wiki/'+(group==='maps'?'map-':group)+id+'.webp'
   if(mapView&&point?.length===2&&value.length===2&&point.every((n,i)=>n>=0&&n<value[i])){
    const pin=document.createElement('i')
    pin.style.left=(point[0]+.5)*100/value[0]+'%'

@@ -9,9 +9,12 @@ async def run():
         async with ClientSession(reader,writer) as client:
             await client.initialize()
             tools=(await client.list_tools()).tools
-            assert len(tools)==14 and all(t.annotations.readOnlyHint for t in tools)
+            assert len(tools)==15 and all(t.annotations.readOnlyHint for t in tools)
             for name,args,expected in [
                 ('dlc_search',dict(query='0209-0042',view='modules'),'战神之塔'),
+                ('pokemon_search',dict(query='31159',group='mobs',map_name='um_fild04'),'Lv. 67'),
+                ('pokemon_search',dict(query='宝可梦补给员',group='npcs'),'1,000 Zeny'),
+                ('dlc_search',dict(query='0307',view='guides'),'prontera2'),
                 ('dlc_search',dict(query='0308'),'世界隐藏任务'),
                 ('dlc_search',dict(query='如来神掌',view='guides'),'prt_fild05'),
                 ('dlc_search',dict(query='三十二溯月',view='guides'),'DivineSealTrial'),

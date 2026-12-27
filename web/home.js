@@ -113,6 +113,7 @@ function itemList(rows,sort){
   return result
 }
 function subtitle(row){
+  if(row[5].layer)return wikiLayers.subtitle(row)
   if(row[0]==='maps'){
     const data=row[5],mobs=data.魔物编号.length,npcs=data['NPC 与传送点'],shops=data.商店编号?.length
     return [!en&&row[3],mobs&&(en?mobs+' monster species':mobs+' 种魔物'),
@@ -122,6 +123,8 @@ function subtitle(row){
   return [...new Set(parts)].map(t).join(' · ')
 }
 function illustrate(parent,row,small){
+ if(row[5].pokemon)return wikiLayers.portrait(parent,row,small)
+ if(row[5].layer)return wikiLayers.picture(parent,row,small)
  const [group,,title,id,,fields,,english]=row
  const map=fields.地图
  if(group==='npcs'){
@@ -133,6 +136,8 @@ function show(row,button){
  for(const el of list.children)el.className='entry'
  if(button)button.className='entry selected'
  detail.replaceChildren()
+ if(row[5].pokemon){wikiLayers.showEntry(row);detail.scrollTop=0;return}
+ if(row[5].layer){wikiLayers.showMap(row,button);detail.scrollTop=0;return}
  const [group,source,title,id,hint,fields,url]=row
  const head=add(detail,'div','','profile')
  if(group!=='maps')illustrate(head,row,false)
@@ -182,6 +187,14 @@ function show(row,button){
   }
  }
  const resources=add(detail,'div','','resources')
+  if(group==='local'&&id==='0307'){
+    for(const k of ['maps','mobs','items','npcs'])
+      add(resources,'a',t(groups[k][0]),k==='maps'?'primary':'').href='index.html?group='+k+'&world=pokemon'
+  }
+  if(group==='local'&&id!=='0307'){
+    const maps=new Set(fields.步骤.map(s=>s.match(/ · ([a-z0-9_@]+) \(/)?.[1]).filter(Boolean))
+    for(const code of maps)add(resources,'a',code+' →').href='index.html?group=maps&q='+encodeURIComponent(code)
+  }
   if(group==='maps'&&fields['NPC 与传送点']){
     const link=add(resources,'a',en?'NPCs and portals →':'查看本图 NPC 和传送点 →','primary')
     link.href='?'+new URLSearchParams({group:'npcs',source,q:id,map:id})
@@ -208,10 +221,10 @@ function page(){
   list.replaceChildren();detail.replaceChildren()
   for(const row of matches.slice(offset,offset+size)){
     const [key,s,title,id,hint]=row,b=add(list,'button','','entry')
-    const both=['items','mobs','maps'].includes(key)&&!src.value&&byKey.has('rAthena/'+row[0]+'/'+id)&&byKey.has('iRO/'+key+'/'+id)
+    const both=!row[5].pokemon&&!row[5].layer&&['items','mobs','maps'].includes(key)&&!src.value&&byKey.has('rAthena/'+row[0]+'/'+id)&&byKey.has('iRO/'+key+'/'+id)
     illustrate(b,row,true)
     add(b,'b',titles(row));add(b,'span',both?'rAthena · iRO':s,'tag')
-    add(b,'small',[t(groups[key][0]),key!=='maps'&&id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '))
+    add(b,'small',[t(groups[key][0]),key!=='maps'&&!(key==='npcs'&&row[5].pokemon)&&id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '))
     b.onclick=()=>{show(row,b);if(matchMedia('(max-width:720px)').matches)detail.scrollIntoView({block:'start'})}
     if(list.children.length===1)show(row,b)
   }
@@ -230,9 +243,10 @@ async function render(){
   for(const [k,b] of Object.entries(buttons))b.className=k===category?'active':''
   const ticket=++generation
   const home=category==='all'&&!src.value&&!term
-  const keys=category==='local'||(category==='all'&&src.value==='CasualRO')?['instances']:category==='all'?Object.keys(catalogue.files):[category]
+  const keys=category==='local'||(category==='all'&&src.value==='CasualRO')?['local','instances']:category==='all'?Object.keys(catalogue.files):[category]
   const required=new Set(keys)
-  if(!home){
+  const usePokemon=globalThis.wikiLayers?.mode==='pokemon'&&['items','mobs','npcs'].includes(category)
+  if(!home&&!usePokemon){
     if(keys.includes('items')||keys.includes('maps'))required.add('mobs')
     if(keys.includes('mobs'))required.add('items')
     if(keys.includes('mobs')||keys.includes('npcs'))required.add('maps')
@@ -245,19 +259,28 @@ async function render(){
     }
     if(ticket!==generation)return
   }
-  records=home?catalogue.featured:keys.flatMap(k=>chunks[k])
-  if(category==='maps')globalThis.wikiAtlas?.includeClientMaps(records)
+  if(globalThis.wikiLayers){
+    try{await wikiLayers.prepare(category)}
+    catch{if(ticket===generation)$('count').textContent=t('资料文件加载失败，请确认次元资料文件完整。');return}
+    if(ticket!==generation)return
+  }
+  const layer=category==='maps'&&globalThis.wikiLayers?.data
+  globalThis.wikiAtlas?.setLayer(layer)
+  const pokemon=globalThis.wikiLayers?.entries(category)
+  records=pokemon||(layer?[...layer.rows.values()]:home?catalogue.featured:keys.flatMap(k=>chunks[k]))
+  if(!layer&&category==='maps')globalThis.wikiAtlas?.includeClientMaps(records)
   const exact=[],other=[]
   records.forEach(r=>{
     if(src.value&&src.value!==r[1])return
-    if(category==='npcs'&&term&&term===params.get('map')&&r[5].地图!==term)return
-    const onMap=r[0]==='npcs'?byKey.get(r[1]+'/maps/'+r[5].地图):null
+    if(!pokemon&&category==='npcs'&&term&&term===params.get('map')&&r[5].地图!==term)return
+    const onMap=!pokemon&&r[0]==='npcs'?byKey.get(r[1]+'/maps/'+r[5].地图):null
     if(term&&!words.every(w=>terms.get(r).includes(w)||(onMap&&terms.get(onMap).includes(w))))return
     const hit=term?(r[2].toLowerCase()===term||r[7]?.toLowerCase()===term||r[3]===term||category==='npcs'&&onMap&&(onMap[2]===term||onMap[3]===term)):(!src.value&&category==='all'&&['帝国圣卫军转职','毒药瓶','飞空艇坠落地','圣水'].includes(r[2]))
     ;(hit?exact:other).push(r)
   })
   // Global search preserves exact hits across categories. The item list is always numeric.
-  matches=itemList(exact.concat(other),['items','mobs'].includes(category))
+  matches=(layer||pokemon)?exact.concat(other):itemList(exact.concat(other),['items','mobs'].includes(category))
+  if(pokemon&&category==='items')matches=wikiLayers.filterEggs(matches)
   $('heading').textContent=home?(en?'Featured':'精选条目'):t(category==='all'?(term?'搜索结果':'全部资料'):groups[category][0])
   const total=home?catalogue.total:matches.length
   $('count').textContent=en?total.toLocaleString('en')+' entries':(home?'全站 ':'共 ')+total.toLocaleString('zh-CN')+' 条'
@@ -265,8 +288,9 @@ async function render(){
   globalThis.wikiAtlas?.sync(category==='maps',term)
 }
 $('clear').onclick=()=>{
-  if(category!=='maps')return reset()
-  q.value='';src.value='';render()
+  if(!['items','mobs','npcs','maps','local'].includes(category))return reset()
+  globalThis.wikiLayers?.clearFilter()
+  q.value='';src.value=category==='local'?'CasualRO':'';render()
 }
 $('next').onclick=()=>{offset+=size;page()}
 $('prev').onclick=()=>{offset-=size;page()}

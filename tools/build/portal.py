@@ -37,6 +37,17 @@ def build():
             ' · '.join([r['category'],'离线流程' if routes else r['mode'],*r['aliases']]),
             {'来源':routes[0]['source'] if routes else r['source'], '步骤':steps or r.get('steps'), '起点':None if routes else r.get('start')},
             'guides.html?id='+quote(r['id'],safe=''),guide(r)[1])
+    from dlc_tools import feature_guides
+    for r in feature_guides():
+        status = {'configured':'脚本配置，开放情况以游戏内为准','formal':'正式入口','sweep':'走访测试','off':'未加载'}
+        steps = []
+        for n,s in enumerate(r['steps'],1):
+            world = {0:'原世界 · ',1:'宝可梦世界 · '}.get(s.get('world'),'')
+            steps.append(f"{n}. {world}{s['display']} · {s['map']} ({s['x']}, {s['y']})\n{s['goal']}")
+        add('local','CasualRO',r['title'],r['dlc'],' · '.join(r['aliases']),
+            {'来源':'DLC '+r['dlc']+' · '+status.get(r['status'],r['status']),
+             '条件':r['requirements'],'奖励':r['reward'],'步骤':steps,'提示':r.get('training')},
+            english={'0307':'Pokémon World','0308':'Hidden World Quest','0208':'Artifact Awakening'}.get(r['dlc']))
     for slug, r in GUIDES.items():
         name = {'Airship_Crash':'飞空艇坠落地','Tomb_of_Remorse':'悔恨之墓',
                 'Infinity_Space':'无限空间','Sanctuary_Purification':'圣域净化',

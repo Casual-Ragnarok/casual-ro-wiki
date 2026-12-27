@@ -10,6 +10,7 @@ import httpx
 BASE = 'http://127.0.0.1:20812'
 cases = {
     'item_lookup':dict(query='ra:item:6008'),
+    'pokemon_search':dict(group='mobs',query='31159'),
     'dlc_search':dict(query='0308',view='guides'),
     'recipe':dict(item_id=7136),
     'find_npc':dict(name='Tool Dealer',map_name='alb2trea'),

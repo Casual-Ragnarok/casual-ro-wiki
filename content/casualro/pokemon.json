@@ -1,0 +1,15 @@
+{
+  "dlc": "0307",
+  "status": "configured",
+  "title": "宝可梦世界 · 和风首都",
+  "aliases": ["宝可梦次元", "Pokemon", "Pokémon", "精灵球", "次元向导", "prontera2"],
+  "requirements": "在原世界普隆德拉找异空间引路人，通道开放时可进入。以下坐标为当前脚本配置，抵达后核对世界和 NPC。",
+  "reward": "捕捉可驯服的宝可梦，收集卡片和进化材料。城镇没有野生宝可梦。",
+  "steps": [
+    {"world":0,"map":"prontera","x":154,"y":185,"display":"异空间引路人","goal":"进入宝可梦世界，抵达和风首都（156，185）。地图代码仍是 prontera，图档为 prontera2。"},
+    {"world":1,"map":"prontera","x":160,"y":185,"display":"宝可梦补给员","goal":"按需购买捕捉道具、食物或进化用品。"},
+    {"world":1,"map":"prontera","x":158,"y":185,"display":"次元向导","goal":"免费前往次元城镇或野外。按栖息地的实际等级选择练级地图。"},
+    {"world":1,"map":"prontera","x":154,"y":185,"display":"异空间引路人","goal":"返回原世界。也可使用其他次元城镇的引路人。"}
+  ],
+  "training": ["闪光小首领按地图轮换，同图最多一只。闪光 MVP 独立刷新。", "通过 pokemon_search 查询栖息地、捕捉、进化和掉落，清单不能证明目标当前存活。"]
+}

@@ -2,12 +2,19 @@
 from contextlib import closing
 from pathlib import Path
 import sqlite3,json,os
+from pokemon_tools import index_pokemon
 ROOT=Path(__file__).resolve().parents[2]
 SOURCE=ROOT/'database/casualro-dlc.json'
 DB=ROOT/'data/dlc.sqlite'
 
+def feature_guides():
+    return [json.loads((ROOT/'content/casualro/pokemon.json').read_text('utf8')),
+            *json.loads(SOURCE.read_text('utf8'))['guides']]
+
+
 def build_catalog():
     data=json.loads(SOURCE.read_text(encoding='utf8'))
+    data['guides']=feature_guides()
     DB.parent.mkdir(exist_ok=True)
     temp=DB.with_suffix('.sqlite.building')
     temp.unlink(missing_ok=True)
@@ -22,14 +29,15 @@ def build_catalog():
                     words=' '.join(str(v) for k,v in r.items() if k not in ('sha256','status'))
                     c.execute('insert into dlc values (?,?,?,?,?)',(view,r['dlc'],r.get('status'),words.casefold(),body))
             c.execute('create index by_dlc on dlc(view,dlc,status)')
+            index_pokemon(c)
             c.commit()
         os.replace(temp,DB)
     finally:
         temp.unlink(missing_ok=True)
 
 def dlc_search(query:str='',view:str='packages',status:str='all',map_name:str='',offset:int=0,limit:int=8):
-    """查询本服开发服启动快照。packages 列各包和覆盖率，modules 查独立子编号，scripts 查脚本、NPC、地图或未加载原因，guides 查已校对步骤。status 可用 all、loaded、formal、sweep、off。仅为加载证据，不能证明已通关。"""
-    if view not in ('packages','scripts','guides','modules') or status not in ('all','loaded','formal','sweep','off'):
+    """查询本服开发服启动快照。packages 列各包和覆盖率，modules 查独立子编号，scripts 查脚本、NPC、地图或未加载原因，guides 查已校对步骤。status 可用 all、loaded、formal、sweep、off、configured（仅脚本配置）。宝可梦详情查 pokemon_search。仅为加载证据，不能证明已通关。"""
+    if view not in ('packages','scripts','guides','modules') or status not in ('all','loaded','formal','sweep','off','configured'):
         raise ValueError('无效的视图或加载状态')
     if len(query)>120 or len(map_name)>40:raise ValueError('查询过长')
     if map_name and view in ('packages','modules'):raise ValueError('按地图查询请用 scripts 或 guides')
@@ -63,4 +71,4 @@ def dlc_search(query:str='',view:str='packages',status:str='all',map_name:str=''
             if map_name:npcs=[n for n in npcs if n['map']==map_name]
             npcs.sort(key=lambda n:query.casefold() not in str(n).casefold())
             r.update(npcs=npcs[:8],npc_count=len(npcs))
-    return dict(source='CasualRO 开发服加载快照',snapshot=snapshot,total=total,rows=rows,next_offset=start+size if start+size<total else None)
+    return dict(source='CasualRO 开发服加载快照，configured 仅代表脚本配置' if view=='guides' else 'CasualRO 开发服加载快照',snapshot=snapshot,total=total,rows=rows,next_offset=start+size if start+size<total else None)

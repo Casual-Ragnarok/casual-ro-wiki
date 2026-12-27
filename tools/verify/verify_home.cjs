@@ -87,6 +87,11 @@ async function test(lang){
     assert.equal(run("matches.filter(r=>r[3]==='512').length"),1)
     assert.equal(run("matches.find(r=>r[3]==='512')[1]"),source||'rAthena')
   }
+  await run('buttons.local.onclick()')
+  for(const dlc of ['0307','0308','0208']){
+    dom.q.value=dlc;await run('render()')
+    assert(run("matches.some(r=>r[0]==='local'&&r[3]===q.value&&r[5].步骤.length>=3)"))
+  }
   await run('reset("512")')
   assert.equal(run("matches.filter(r=>r[0]==='items'&&r[3]==='512').length"),1)
   assert(run("matches.some(r=>r[0]==='skills'&&r[3]==='512')"))

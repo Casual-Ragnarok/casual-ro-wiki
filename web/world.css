@@ -59,3 +59,38 @@
 .atlasNPC{margin:8px 0 14px;background:#fcf4f7;padding:8px 12px;border-radius:10px;color:#9e4169;font-size:13px}
 .atlasNPC summary{cursor:pointer}
 .atlasNPC select{margin-top:7px;border:1px solid #eedce5;border-radius:7px;width:100%;text-overflow:ellipsis}
+
+#mapLayers{padding:3px;border:1px solid #efdae3;border-radius:12px;background:white}
+#mapLayers button{margin:0;padding:5px 11px;color:#885069;border-radius:9px;font-size:13px}
+#mapLayers button[aria-pressed=true]{background:#a53965;color:white;font-weight:600}
+.pokeSpawn{padding:7px 2px;border-bottom:1px solid #f1e4eb;font-size:14px}
+.pokeSpawn summary{cursor:pointer}
+.pokeSpawn p{margin:4px 0 2px 16px;font-size:12px;color:#806679}
+.pokeLv{float:right;color:#93426b;font:600 13px/1.9 system-ui}
+.pokeSpawn:last-of-type{margin-bottom:12px}
+@media(max-width:720px){
+ #mapLayers{order:1;width:100%;text-align:center}
+ #mapLayers button{padding-inline:8px}
+ .floorChoices{grid-template-columns:repeat(auto-fit,minmax(min(100px,100%),1fr))}
+}
+
+.pokeLinks{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.pokeLinks a{background:#fff2f6;padding:5px 10px;border-radius:9px;font-size:14px}
+.pokeLinks a:hover{background:#f9dfeb}
+.pokeLinks .chip{display:inline-flex;align-items:center;gap:6px;max-width:100%}
+.pokeLinks .pokeName{overflow-wrap:anywhere}
+.pokeLinks .pokeName span{color:#83586f}
+.pokeLinks .thumb,.pokeSpawn .thumb{width:24px;height:24px;flex-shrink:0;background:transparent}
+.pokeSpawn .thumb{vertical-align:middle;margin-right:7px}
+.pokeLinks .pokeHatch .thumb{width:68px;height:68px}
+.pokeCard{display:grid;margin:16px auto;width:min(300px,100%);aspect-ratio:3/4;overflow:hidden}
+.pokeCard img{display:block;width:100%;height:auto}
+.profile:has(.portrait){display:flow-root}
+.pokeCode{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
+#mapLayers button[hidden]{display:none}
+.pokeServices{display:block;width:fit-content;margin:10px 0;font-size:14px}
+.portrait .pokeSprite,.pokeHatch .pokeSprite{width:100%;height:100%;object-fit:contain;image-rendering:pixelated}
+
+.pokeLinks .eggPreview{float:none;margin:0;width:60px;height:80px;background:transparent;flex-shrink:0}
+.pokeLinks .eggPreview img{width:100%;height:100%;object-fit:contain}
+#eggFilter[hidden]{display:none}

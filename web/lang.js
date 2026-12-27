@@ -51,6 +51,7 @@ const locale = (() => {
     url.search=location.search
     url.searchParams.set('lang',lang)
     url.hash=location.hash
+    if(globalThis.wikiLayers)url.searchParams.set('world',wikiLayers.mode)
     if(typeof category==='string')url.searchParams.set('group',category)
     for(const id of ['q','src','cat','mode','type']){
       const input=document.getElementById(id)

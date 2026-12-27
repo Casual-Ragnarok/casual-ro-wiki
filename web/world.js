@@ -2,14 +2,26 @@
 // The client draws fields in sheet coordinates and stacks multiple destinations
 // at a single entrance. Keep the index by map code independent of UI language.
 if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
-  const {regions}=wikiWorld
+  let regions=wikiWorld.regions,layer
   const locations=new Map(), clientRows=new Map()
-  for(const region of regions)for(const cell of region.cells){
-    for(const map of cell.maps)locations.set(map.id,{region,cell,map})
+  function setLayer(next){
+    if(locations.size&&next===layer)return
+    layer=next
+    regions=layer?.regions||wikiWorld.regions
+    region=null
+    locations.clear()
+    for(const r of regions)for(const cell of r.cells){
+      for(const map of cell.maps)locations.set(map.id,{region:r,cell,map})
+    }
+    if(regionMenu)fillRegions()
+  }
+  function fillRegions(){
+    regionMenu.replaceChildren()
+    for(const r of regions)add(regionMenu,'option',regionName(r)).value=r.image
   }
   const label=(zh,english)=>locale.en?english:zh
   const regionName=r=>locale.en?r.en:r.name
-  const rowFor=id=>byKey.get('rAthena/maps/'+id)||byKey.get('iRO/maps/'+id)||clientRows.get(id)
+  const rowFor=id=>layer?.rows.get(id)||byKey.get('rAthena/maps/'+id)||byKey.get('iRO/maps/'+id)||clientRows.get(id)
   function includeClientMaps(rows){
     for(const [id,{map}] of locations){
       if(byKey.has('rAthena/maps/'+id)||byKey.has('iRO/maps/'+id))continue
@@ -32,7 +44,8 @@ if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
   }
   function name(map){
     const title=titles(rowFor(map.id))
-    return title===map.id?title:title+' · '+map.id
+    const code=layer?.rows.get(map.id)?.[5].record.art||map.id
+    return title===code?title:title+' · '+code
   }
   function createMenu(parent,title){
     const menu=add(parent,'select','')
@@ -47,7 +60,7 @@ if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
     listing.onclick=()=>{switchView(false);page()}
     const bar=add(atlas,'div','','atlasBar')
     regionMenu=createMenu(bar,label('切换地区','Select region'))
-    for(const r of regions)add(regionMenu,'option',regionName(r)).value=r.image
+    fillRegions()
     regionMenu.onchange=()=>{
       const next=regions[regionMenu.selectedIndex]
       const maps=next.cells.flatMap(c=>c.maps)
@@ -184,6 +197,7 @@ if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
   }
   function summary(){
     const {map}=locations.get(selected)
+    if(layer)return map.level
     return map.level?label('客户端标注等级 ','Client level ')+map.level:
       label('本区 ','Region · ')+areaMenu.options.length+label(' 张地图',' maps')
   }
@@ -234,10 +248,11 @@ if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
       b.title=name(map)
       b.setAttribute('aria-label',[short,map.id,map.level&&label('客户端标注等级 ','Client level ')+map.level].filter(Boolean).join(' · '))
       if(map.id===id)b.setAttribute('aria-current','true')
-      wikiPicture(b,'maps',map.id,true)
+      if(layer)wikiLayers.picture(b,rowFor(map.id),true)
+      else wikiPicture(b,'maps',map.id,true)
       const text=add(b,'span','')
       add(text,'b',short)
-      if(map.level)add(text,'small','Lv. '+map.level)
+      if(map.level)add(text,'small',layer?map.level:'Lv. '+map.level)
       b.onclick=()=>{
         if(map.id===id)return
         const keyboard=document.activeElement===b
@@ -260,7 +275,7 @@ if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
     if(recenter)center()
     const row=rowFor(id)
     show(row)
-    npcLocator(id,row)
+    if(!layer)npcLocator(id,row)
     if(cell.heading)floorPicker(cell,id)
     const [x,y,w,h]=cell.box
     for(const note of region.cells.filter(c=>!c.maps.length)){
@@ -269,7 +284,7 @@ if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
         add(detail,'p',label('客户端在此标注「'+note.label+'」，未提供独立地图代码。',
           'Prontera Market is marked here without a separate map code.'),'muted')
     }
-    if(clientRows.has(id))add(detail,'p',label('仅有客户端地图资料，尚无对应的魔物和 NPC 记录。','Client map only. Monster and NPC data are unavailable.'),'muted')
+    if(!layer&&clientRows.has(id))add(detail,'p',label('仅有客户端地图资料，尚无对应的魔物和 NPC 记录。','Client map only. Monster and NPC data are unavailable.'),'muted')
     if(jump&&matchMedia('(max-width:720px)').matches)detail.scrollIntoView({block:'start'})
   }
   function switchView(on){
@@ -294,11 +309,12 @@ if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
     else layoutMarkers()
   }
   function sync(isMaps,term){
-    mode.hidden=!isMaps
+    mode.hidden=!isMaps||!regions.length
     document.body.classList.toggle('mapsPage',isMaps)
     if(!isMaps&&!toggle)return
     if(!toggle)setup()
-    if(!isMaps||term||src.value)return switchView(false)
+    if(!isMaps||!regions.length||term||src.value)return switchView(false)
+    if(!locations.has(selected))selected='prontera'
     open(selected||'prontera')
   }
   function locate(parent,id){
@@ -307,5 +323,5 @@ if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
     button.dataset.map=id
     button.onclick=async()=>{await open(id);atlas.scrollIntoView({block:'nearest'})}
   }
-  return {sync,locate,includeClientMaps}
+  return {sync,locate,includeClientMaps,setLayer,open}
 })()

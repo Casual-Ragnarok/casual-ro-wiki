@@ -98,7 +98,7 @@ node tools/verify/verify_lookup.cjs
 
 ### 开发服 DLC 查询
 
-本服数据与官方、社区资料分开保存。只读工具 `dlc_search` 的四种视图共用一份启动快照。
+本服数据与官方、社区资料分开保存。只读工具 `dlc_search` 以启动快照为准。guides 另含当前脚本整理的 configured 条目，按 loaded 过滤时会排除这些条目。
 
 | view | 用途 | 查询示例 |
 |---|---|---|
@@ -108,6 +108,15 @@ node tools/verify/verify_lookup.cjs
 | guides | 按本服脚本核对的步骤、消耗、风险和奖励 | `query=世界隐藏任务` |
 
 `status=loaded` 包括正式入口 formal 和开发走访 sweep。off 表示未加载，mixed 表示汇总中有多种状态。no_npc 表示本包无独立脚本，应另看功能说明或依赖。位置来自静态声明，重叠点标注 shared_tile，脚本加载不保证 NPC 当前可见或任务已验证。用 next_offset 分页。优先查 guides，尚无分步流程时查 scripts，按现场对白确认。不要根据配置开关或脚本标题推断通关条件。
+
+#### 宝可梦世界
+
+道具、魔物、NPC、世界地图页面都能切换到宝可梦世界。在随缘仙境特色里可以查询次元出入口、世界隐藏任务和神器觉醒。重跑 import_dimensions 时同步生成 data/pokemon.js。执行 wiki.py build 将同一份关联数据写入 data/dlc.sqlite。
+
+- 用 dlc_search(view="guides", query="宝可梦世界") 查入口、条件和返回方式。
+- 用 pokemon_search(group="mobs", query="31159", relation="栖息地") 查皮卡丘的地图等级。stats 是基础模板，出没记录是刷怪配置，不表示实时存活。
+- 用 pokemon_search(group="items", query="1550000", relation="购买地点") 查电气珠价格。next_offset 翻条目，next_link_offset 翻关联记录。
+- 0301 可查询 dlc:世界隐藏任务、pokemon:maps:prontera、pokemon:npcs:宝可梦补给员、pokemon:mobs:31159:栖息地。原世界入口为 world=0。次元为 world=1，和风首都使用 prontera2 图档，地图代码仍为 prontera。
 
 #### 更新原服快照
 
@@ -336,6 +345,15 @@ python -X utf8 wiki.py verify_art
 
 `data/world.js` 保存地图代码、格子、楼层与标记。仅将用到的地区底图和缺少的小地图提取到 `assets/wiki/world/`，无需启动游戏客户端。
 
+### 宝可梦次元与自定义地图
+
+[宝可梦次元](index.html?group=maps&world=pokemon)沿用世界地图的地理位置，按 DLC 0307 次元向导筛选开放路线。地图列表也收录没有世界坐标的目的地，可搜索宝可梦名称、魔物编号、地图名或代码。普通种群等级以每张地图的出生参数为准。展开条目可查看属性、捕捉标记和刷新间隔。闪光轮换展示候选池，MVP 另列，均为脚本配置，不提供实时存活状态。
+
+原世界和次元均以 prontera 作为逻辑地图代码。次元首都单独使用 prontera2 的小地图和碰撞尺寸。自定义地图按本地 GRF 内成套的场景和地形文件收录，只保存小地图，不推定开放状态。按以下顺序传入 0307 目录、客户端补丁、特色地图文件和可选的完整客户端目录。
+
+    python -X utf8 wiki.py import_dimensions <0307-pokemon> <casual-ro-client-patch> <data_maps_custom.grf> <客户端目录>
+    python -X utf8 wiki.py verify_art
+
 ## 道具说明与交易限制
 
 道具页的数值和限制来自 `database/rathena/source.json` 指定版本的 Renewal 数据库，按未绑定物品和普通玩家权限展示。原生拍卖、邮件、玩家交易各用自己的标志。插卡、绑定、租赁、地图限制及自定义市场可额外限制操作。介绍和道具图片按客户端补丁的 `System/_/iis.lua` 顺序读取，同号以首次生效为准。未使用外层道具文件。
@@ -350,3 +368,21 @@ python -X utf8 tools/verify/verify_items.py <客户端补丁目录>
 ```
 
 `sources/item-review.json` 分别记录缺失模块、客户端缺号、同号身份待核、效果待核和复杂脚本。只有识别到的静态字段、白名单效果及已逐项检查的说明才可自动修正。离线文本比对仅检验 Wiki 与道具池一致，无法证明动态脚本的全部效果。
+
+
+#### 宝可梦离线图档
+
+    python -X utf8 wiki.py import_pokemon_art <0307-pokemon> <客户端补丁> <pokemon_merged.grf>
+
+先导入次元资料。魔物编号按 mob_db 中的 ClientId、客户端 npcidentity 和 jobname 逐层匹配。只导出 ACT 第一帧站姿，包含多层精灵。道具按 System/_/iis.lua 载入顺序使用已鉴定资源名，相同图档只保存一套。卡片另按 num2cardillustnametable.txt 取插图。图档位于 assets/wiki/pokemon，网页按需加载，MCP 查询不传图像数据。原始 GRF 不随 Wiki 保存。
+
+### 宝可梦精灵蛋
+
+[道具数据库 · 宝可梦世界 · 精灵蛋](index.html?group=items&world=pokemon&eggs=all) 可切换全部形态和每种一颗。道具名沿用本服数据库，搜索也支持精灵蛋、形态、全国编号、魔物编号。魔物详情与孵化道具可互相跳转。
+
+图档按道具编号关联，覆盖客户端共用的精灵球图。普通 import_pokemon_art 会保留已导入的独立图档。更新原图时执行以下命令，核对编号、孵化关系、尺寸和原图摘要后生成离线 WebP 与映射。
+
+    python -X utf8 wiki.py import_pokemon_art --eggs <pokeegg目录>
+    python -X utf8 wiki.py verify_art
+
+绘制源文件和 eggs.tsv 位于 tools/art/pokemon_eggs。需要重绘时使用已安装 playwright-core 和 Chrome 的环境执行 node tools/art/pokemon_eggs/export.cjs <pokeegg目录>，沿用目录内皮卡丘确认稿与 ACT 模板。导出目录仅含一棵 data，直接对应 GRF 内的 item、collection 和地面精灵路径。皮丘、皮卡丘、雷丘的原有专用图档沿用原名，其他图档沿用对应形态的原始魔物资源名。该操作不会更新客户端道具表。

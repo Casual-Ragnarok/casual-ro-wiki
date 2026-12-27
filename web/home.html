@@ -58,7 +58,7 @@ dd .chip{display:inline-block;background:#fff2f6;margin:3px 5px 3px 0;font-size:
 <h1>冒险者百科</h1>
 <div class="search"><input id="q" type="search" aria-label="全局搜索" placeholder="搜索道具、职业、地图、NPC 或编号"><select id="src" aria-label="资料来源"><option value="">全部来源</option><option>kRO</option><option>iRO</option><option>rAthena</option><option>CasualRO</option><option>RO321</option></select></div>
 <div class="links" id="quick">常用查询</div></div>
-<div class="bar"><h2 id="heading"></h2><span id="count" role="status"></span><div id="mapMode" hidden></div><button id="clear">清除筛选</button></div>
+<div class="bar"><h2 id="heading"></h2><span id="count" role="status"></span><div id="mapLayers" hidden></div><div id="mapMode" hidden></div><button id="clear">清除筛选</button></div>
 <div class="grid"><section id="atlas" hidden></section><section id="results"><div id="list"></div><div class="foot"><button id="prev">‹ 上一页</button><span id="page"></span><button id="next">下一页 ›</button></div></section>
 <article id="detail" aria-live="polite"></article></div></main>
 <script src="assets/wiki/index.js"></script>
@@ -67,6 +67,7 @@ dd .chip{display:inline-block;background:#fff2f6;margin:3px 5px 3px 0;font-size:
 <script>const catalogue=/*PORTAL*/;</script>
 <script src="web/item-details.js"></script>
 <script src="data/world.js"></script>
+<script src="web/dimensions.js"></script>
 <script src="web/world.js"></script>
 <script src="web/home.js"></script>
 </body></html>

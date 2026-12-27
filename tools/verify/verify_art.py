@@ -53,3 +53,75 @@ for key in world['extra']:
         image.load()
 missing = codes - set(art['maps']) - set(world['extra'])
 print(len(world['regions']), 'world sheets,', len(codes), 'maps, missing minimaps:', sorted(missing))
+
+data = json.loads((base.parents[1]/'data/dimensions.js').read_text('utf8').split('=',1)[1].strip().rstrip(';'))
+pokemon = data['pokemon']
+assert pokemon['prontera']['art'] == 'prontera2' and pokemon['prontera']['name'] == '和风首都'
+assert len(pokemon) == 516 and len(data['species']) == 1941
+assert sum(m['town'] for m in pokemon.values()) == 49
+assert {str(s[0]) for m in pokemon.values() for s in m['spawns']} == data['species'].keys()
+for code, entry in pokemon.items():
+    assert entry['town'] == (not entry['spawns']), code
+    for name, x, y in entry['npcs']:
+        assert 0 <= x < entry['size'][0] and 0 <= y < entry['size'][1], (code, name)
+    for key, level, count, delay, spread in entry['spawns']:
+        assert min(level,count)>0 and min(delay,spread)>=0
+for name in data['custom'].keys() | {m['art'] for m in pokemon.values() if 'art' in m}:
+    with Image.open(base/'dimensions'/(name+'.bmp')) as im:
+        im.load()
+        if name in data['custom']:
+            assert list(im.size) == data['custom'][name]['size']
+print(len(pokemon.keys() & codes),'Pokémon atlas maps,',len(pokemon.keys()-codes),'list only,',len(data['custom']),'custom maps')
+
+dex = json.loads((base.parents[1]/'data/pokemon.js').read_text('utf8').split('=',1)[1].strip().rstrip(';'))
+assert dex['mobs'].keys()==data['species'].keys() and dex['maps'].keys()==pokemon.keys()
+assert len(dex['items'])==2672 and dex['npcs']['gate-ro']['world']==0
+assert sum(r['world']==1 for r in dex['npcs'].values())==sum(len(r['npcs']) for r in pokemon.values())
+balls = {str(i) for i in range(1500001,1500007)}
+assert '1500007' not in dex['items']
+for key,row in dex['mobs'].items():
+    assert {e[2] for e in row['links'] if e[0]=='捕捉道具'}==(balls if row['catchable'] else set()),key
+    rels = [edge[0] for edge in row['links']]
+    assert '栖息地' in rels and '宠物蛋' in rels and ('捕捉道具' in rels)==row['catchable'], key
+for group,rows in dex.items():
+    for key,row in rows.items():
+        for relation,target,reference,note in row['links']:
+            assert reference in dex[target],(group,key,relation,reference)
+print('Pokémon items, forms, services and map references verified')
+
+
+icons = json.loads((base.parents[1]/'data/pokemon_art.js').read_text('utf8').split('=',1)[1].strip().rstrip(';'))
+assert icons.keys()==dex['items'].keys()
+eggs = json.loads((base.parents[1]/'data/pokemon_eggs.js').read_text('utf8').split('=',1)[1].strip().rstrip(';'))
+assert eggs.keys()=={key for key,row in dex['items'].items() if row['kind']=='宠物蛋'}
+assert {mob for mob,num,form in eggs.values()}==dex['mobs'].keys()
+for key,(mob,num,form) in eggs.items():
+    assert icons[key]==int(key) and dex['mobs'][mob]['dex']==num and form,key
+    assert ['孵化','mobs',mob,''] in dex['items'][key]['links'],key
+    assert ['宠物蛋','items',key,''] in dex['mobs'][mob]['links'],key
+print(len(eggs),'individual egg pairs')
+cards = {key for key,row in dex['items'].items() if row['kind']=='卡片'}
+for group,keys in [('mobs',dex['mobs'].keys()),('cards',cards)]:
+    folder = base/'pokemon'/group
+    assert {f.stem for f in folder.glob('*.webp')}==set(keys)
+    for key in keys:
+        with Image.open(folder/f'{key}.webp') as im:
+            im.load()
+            if group=='mobs':
+                assert max(im.size)<=152 and im.convert('RGBA').getchannel('A').getextrema()[0]==0, key
+                assert im.getbbox(), key
+            else:
+                assert im.size==(300,400),key
+for ref in set(icons.values()):
+    for group in ('item','collection'):
+        if ref<0:
+            assert str(-ref) in art[group]
+        else:
+            with Image.open(base/'pokemon'/group/f'{ref}.webp') as im:
+                im.load()
+                assert im.getbbox(),ref
+                if str(ref) in eggs:
+                    assert im.size==((24,24) if group=='item' else (75,100)),ref
+                    if group=='item':
+                        assert im.convert('RGBA').getchannel('A').getextrema()==(0,255),ref
+print(len(dex['mobs']),'standing portraits,',len(cards),'card illustrations,',len(icons),'item mappings')
