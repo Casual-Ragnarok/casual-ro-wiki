@@ -5,6 +5,12 @@ from wiki import read,ROOT
 from lookup import query
 d=read('data/acquisition.json')
 assert '0' not in d['items']
+archived=set(read('sources/coverage.json')['iro_unavailable'])
+assert 'iro.link.The_Tome_of_the_Dark_Lord' in archived
+assert d['guides']['iro.link.The_Tome_of_the_Dark_Lord']['iroUnavailable']
+assert ['iro.link.The_Tome_of_the_Dark_Lord','Empty Bottle'] in d['items']['713']['mentions']
+assert ['iro.link.The_Tome_of_the_Dark_Lord','Mixture'] in d['items']['974']['mentions']
+assert 'iro.link.Geffen_Bard_Quest' in d['guides']
 for key,m in d['monsters'].items():
     for i,name,rate,section in m.get('special',[]):
         assert [key,rate,section] in d['items'][i]['special'] and section!='Drops'
@@ -19,6 +25,7 @@ for key,v in d['items'].items():
         assert any(i==key and cost==prices for i,n,*cost in d['shops'][shop]['stock'])
     for group in ['rewards','required']:
         for guide,idx,field,value in v.get(group,[]):
+            assert guide not in archived
             assert guide in d['guides'] and idx>0 and value
     if 'recipe' in v:
         t=v['recipe']

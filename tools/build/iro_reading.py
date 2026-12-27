@@ -185,6 +185,8 @@ def attach(c, rows):
         title=w['title']
         route=dict(title='国际服'+title,source='iRO Wiki · 国际服社区资料',file=src.relative_to(ROOT).as_posix(),
                    revision=a['revision'],requires=expand(w['requires']),steps=[expand(s) for s in w['steps']])
+        if r.get('iroUnavailable'):
+            route['requires']='国际服原页标注未开放，仅供查阅。'+route['requires']
         r.setdefault('walkthroughs',[])[:]=[x for x in r.get('walkthroughs',[]) if x['source']!=route['source']]+[route]
         for alias in (title,route['title'],'iRO '+title):
             if alias not in r['aliases']:

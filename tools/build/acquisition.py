@@ -184,7 +184,11 @@ def build(rows,report):
         f=r.get('facts',{})
         for i,label in f.get('entities',{}).get('item',{}).items():
             guides[r['id']]={'url':r['url'],'title':r['title'],'revision':f['revision']}
+            if r.get('iroUnavailable'):
+                guides[r['id']]['iroUnavailable']=True
             item(i).setdefault('mentions',[]).append([r['id'],label])
+        # Retain historical mentions for search, without suggesting a current source or sink.
+        if r.get('iroUnavailable'):continue
         for rel in f.get('relations',[]):
             guides[r['id']]={'url':r['url'],'title':r['title'],'revision':f['revision']}
             key='rewards' if rel['group']=='Rewards' else 'required'

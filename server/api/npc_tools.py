@@ -204,6 +204,8 @@ def guide_search(keywords:str,limit:int=5,step:int=1):
             meta=r['reading']
             source='iRO Wiki · '+('机译参考' if r['_machine'] else '英文原文')+' · '+str(meta['revision'])
             walks=[dict(title=r['title'],source=source,requires='原站短条目，缺少操作步骤。' if meta.get('brief') else '国际服社区参考，按段续读。机译须对照原文和本服脚本。',steps=r['_blocks'])]
+            if r.get('iroUnavailable'):
+                walks[0]['requires']='国际服原页标注未开放，仅供查阅。'+walks[0]['requires']
         if walks:
             chosen=next((w for w in walks if keywords.strip().casefold() in
                          (w['title'].casefold(),w.get('skill','').casefold(),*(s.casefold() for s in w.get('aliases',[])))),None)

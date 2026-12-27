@@ -43,6 +43,7 @@ function card(r){
      link.href=doc.path
    }
  }
+ if(r.iroUnavailable)add(a,'b',locale.en?'iRO marks this quest as unavailable. Local routes are listed separately.':'国际服原页标注未开放。下方如有本服流程，请按本服条件查询。')
  if(r.reading){
    const link=add(a,'a',(locale.en?'Offline text & tables':r.reading.brief?'离线短条目':r.reading.zhBlocks?'离线中英对照 · 机译参考':'离线英文正文与题表')+' · r'+r.reading.revision)
    link.href=r.reading.path

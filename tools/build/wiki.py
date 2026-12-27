@@ -117,6 +117,13 @@ def records():
         if path.exists():
             raw=read(path)
             if raw.get('url')!=url or not isinstance(raw['revision'],int):raise ValueError(path)
+            # Revision 59478 links both Mixture and Empty Bottle to 974. Preserve the raw source.
+            if slug=='The_Tome_of_the_Dark_Lord' and raw['revision']==59478:
+                items=raw['entities']['item']
+                items.update({'974':'Mixture','713':'Empty Bottle'})
+                for rel in raw.get('relations',[]):
+                    if 'Empty Bottle' in rel['condition'] and 'Mixture' in rel['condition']:
+                        rel['items'].update({'974':'Mixture','713':'Empty Bottle'})
             acquisition.media(raw)
             raw.pop('url')
             if raw.get('grids') or raw.get('sections') or raw.get('topics') or raw.get('images') or raw['fields'] or raw['coordinates'] or raw['entities']:
@@ -161,7 +168,9 @@ def records():
         if slug in ('Dye_Ingredients','Tame_Ingredients','Cute_Pet_Equipment','Juice_Ingredients',
                     'Juice_Quest','Counteragent_and_Mixture_Quest'):cat='NPC 制作'
         if slug in ('Rock_Ridge_Culvert','Jawaii','Dewata','Bifrost','Ash_Vacuum'):cat='准入相关'
-        if slug=='Undying':cat='任务相关'
+        if slug in ('Undying','The_Tome_of_the_Dark_Lord','Geffen_Bard_Quest'):cat='任务相关'
+        if slug in ('Nightmare_Glast_Heim','Byalan_Island'):cat='准入相关'
+        if slug=='Izlude_Arena':cat='活动相关'
         if slug.endswith('_Enchants') or slug in (
             'Hidden_Enchant','Norman_Enchanter',"Jekyll_the_Genie_of_Keys'_Enchantments",
             'Nightmare_Biolabs_Headgear_Quests',
@@ -188,6 +197,16 @@ def records():
                    mode=('结构数据' if any(raw.get(k) for k in ('images','fields','coordinates','entities','grids','step_index')) else '目录索引') if facts else '外链',refs=refs,url=url,indexed=extra[slug]['indexed'] if slug in extra else '2026-12-26' if meta else '2026-12-25',**facts)
 def build():
     rows=list(records())
+    # Only the original iRO page is affected. Local NPC routes keep their own status.
+    for row in rows:
+        if not row['id'].startswith('iro.link.'):continue
+        key=hashlib.sha256(row['url'].encode()).hexdigest()[:24]
+        src=ROOT/'database/iro-text'/(key+'.json')
+        if not src.exists():continue
+        blocks=read(src)['blocks']
+        if blocks and blocks[0][0]=='div' and blocks[0][1].startswith('This quest or event is currently not implemented.'):
+            row['iroUnavailable']=True
+
     ids=set()
     for r in rows:
         if not r['title'] or not r['id'] or r['id'] in ids: raise ValueError(r)
@@ -209,6 +228,7 @@ def build():
     recipes=acquisition.build(rows,report)
     wiki_index.build(rows)
     report['counts']=dict(Counter(r['mode'] for r in rows))
+    report['iro_unavailable']=sorted(r['id'] for r in rows if r.get('iroUnavailable'))
     articles=[r for r in rows if 'reading' in r]
     merged=sum(len(r.get('alternatePages',[])) for r in articles)+sum('redirectFrom' in r for r in articles)
     report['iro_text']={

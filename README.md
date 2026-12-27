@@ -1,21 +1,54 @@
 # 随缘仙境 · 冒险者百科
 
-[在线浏览百科](https://casual-ragnarok.github.io/casual-ro-wiki/) · [攻略书](https://casual-ragnarok.github.io/casual-ro-wiki/guides.html) · [获取途径](https://casual-ragnarok.github.io/casual-ro-wiki/lookup.html)
+[在线百科](https://casual-ragnarok.github.io/casual-ro-wiki/) · [攻略书](https://casual-ragnarok.github.io/casual-ro-wiki/guides.html) · [道具获取途径](https://casual-ragnarok.github.io/casual-ro-wiki/lookup.html) · [世界地图](https://casual-ragnarok.github.io/casual-ro-wiki/index.html?group=maps) · [发布记录](https://github.com/Casual-Ragnarok/casual-ro-wiki/actions/workflows/pages.yml)
 
-推送到 `main` 后，GitHub Actions 自动发布静态页面。发布时从已跟踪的网页和资源生成 `_site/`，仅将无损转换后更小的静态 PNG 替换为 WebP。离线文件保持原样。Pages 不托管本机 MCP 或数据库服务。
+按道具编号、魔物名称、地图代码或 NPC 坐标搜索。默认显示简体中文，右上角可切换英文。想查本服玩法时，打开「随缘仙境特色」，或在攻略书里优先看标有「本服流程」的步骤。
 
-双击 [index.html](index.html) 打开离线百科。保留同目录的 web、assets 和 data/portal 文件夹。按名称、编号、地图或 NPC 坐标搜索，用来源筛选器对照不同版本。选择「随缘仙境特色」查看本服独立说明。
+## 近期整理的攻略
 
-- [攻略书](guides.html) 支持全文检索、步骤、原文链接和离线插图。
-- [获取途径](lookup.html) 支持逐层查看道具、掉落、配方、魔物分布和商店。
-- 网页不要求安装 Node、Python 或启动服务。外部链接及未缓存图片需要联网。
-- 首页包含不同来源的同名记录、NPC 和任务，条数与 SQLite 的 records 表口径不同。
+| 攻略 | 可以查到什么 |
+| --- | --- |
+| [吉芬吟游诗人任务](https://casual-ragnarok.github.io/casual-ro-wiki/guides.html?id=iro.link.Geffen_Bard_Quest) | 学习惊声尖叫的前置任务、英文输入、查古书与送信两种结局 |
+| [柏伊亚岚岛与海底洞穴](https://casual-ragnarok.github.io/casual-ro-wiki/guides.html?id=iro.link.Byalan_Island) | 乘船地点、六层出入口、魔物分布及本服与国际服的准入差异 |
+| [噩梦克雷斯特汉姆古城](https://casual-ragnarok.github.io/casual-ro-wiki/guides.html?id=iro.link.Nightmare_Glast_Heim) | 修道院墓地和二楼回廊的接待坐标、票价及返回地点 |
+| [依斯鲁得竞技场](https://casual-ragnarok.github.io/casual-ro-wiki/guides.html?id=iro.link.Izlude_Arena) | 个人、五人组队和服事系赛道，房间目标、通关积分和兑换位置 |
+
+## 收录进度
+
+截至 2026 年 12 月 27 日，统计来自 [构建报告](sources/coverage.json)。
+
+| 内容 | 收录量 |
+| --- | ---: |
+| iRO Wiki 离线中英对照正文 | 2,385 篇 |
+| 已校对的中文段落 | 3,326 段 |
+| 分步攻略 | 274 个页面，360 条流程，1,637 步 |
+| 其中本服流程 | 155 条，含 35 项任务技能 |
+| 本地攻略配图和替代示意图 | 8,803 张 |
+
+同一页面可以同时列出本服与国际服的不同走法。中文正文仍有机译部分，可打开中英对照核实。114 篇国际服原页标注未开放，保留历史正文和道具检索，但不把这些页面列作当前任务奖励或材料需求。此标记只适用于国际服。
+
+## 离线阅读与在线发布
+
+下载并完整解压仓库后，双击 `index.html`。保留 `web/`、`assets/` 和整个 `data/` 目录，方便打开攻略正文、转职图文和道具详情。离线阅读无需安装 Node.js 或 Python。查看原站链接需要联网。
+
+- `guides.html` 支持全文检索、步骤、原文链接和离线插图。选「离线流程」可筛选带操作步骤的页面。
+- `lookup.html` 可逐层查看掉落、配方、魔物分布和商店。
+- 推送到 `main` 后，[GitHub Actions](.github/workflows/pages.yml) 从已跟踪的静态页面和资源生成 `_site/`，在无损转换能减小体积时将部分 PNG 转为 WebP。仓库中的离线原图保持不变。
+- GitHub Pages 仅提供静态网页。Bot 查询使用本机 Python MCP 和 SQLite 索引，启动方式见[快速维护](#快速维护)和[本机 HTTP 查询](#本机-http-查询)。
 
 ## 离线流程和 Bot 查询
 
 Bot 可以按任务脚本与 NPC 坐标查询。例如调用 `guide_search(keywords="npc/jobs/2-1/assassin.txt in_moc_16 21,165", limit=1, step=4)` 可查候场室。脚本名和坐标用于定位攻略，同一 NPC 可能涉及多个步骤，实际进度需要结合角色任务和当前菜单判断。
 
-在 [攻略书](guides.html?mode=离线流程) 选择「离线流程」可以只看附有操作步骤的页面。韩服、国际服的摘要、图片和表格保留原始来源。本服脚本和 rAthena 复兴版步骤单独署名，按对应版本使用。页面有本服攻略时优先展示本服步骤。只有原站资料的页面会明确标注缺少流程。
+同一地图在不同版本中可能有不同的入口。可用以下查询对照海底洞穴的船员位置，或从指定步骤继续阅读。
+
+| MCP 调用 | 查询内容 |
+| --- | --- |
+| `guide_search(keywords="本服海底洞穴", step=1, limit=1)` | 本服船员位于 `izlude 197,205` |
+| `guide_search(keywords="国际服柏伊亚岚岛与海底洞穴", step=1, limit=1)` | iRO 资料列出的船员位于 `izlude 201,181` |
+| `guide_search(keywords="本服惊声尖叫前置", step=2, limit=1)` | 从斐扬吟游诗人的两次英文输入开始 |
+
+韩服、国际服的摘要、图片和表格保留原始来源。本服脚本和 rAthena 复兴版步骤单独署名，按对应版本使用。页面有本服攻略时优先展示本服步骤。只有原站资料的页面会明确标注缺少流程。
 
 - [吟游诗人转职](guides.html?id=kr.job.19) 包含本服十二步和韩服图注。已完成雪人支线可跳到跟唱。
 - [进阶转生](guides.html?id=iro.link.Rebirth_Walkthrough) 包含捐款、伊美乐之书、随机传送区和女武神殿。
@@ -150,7 +183,7 @@ GF 指官服玩法。来源身份与适用地区独立判断，地区间的数�
 
 - content/official/kro 存放从韩国 Gravity 官方指南核对的中文要点。转职摘要侧重等级、起点、关键检查项。四转 start 是起始触发点，其他说明里的建筑入口不能当作 NPC 精确坐标。职业中文名为检索译名。
 - content/community/ro321 存放中文社区资料中核过的配方。地区与版本未定，不能当成国服官方发布。
-- content/community/iro 存放国际服社区资料核对的技能制作摘要。
+- `content/community/iro/` 存放社区资料。中文校对按原页修订号写入 `zh-CN/reviewed.json`，分步攻略写入 `zh-CN/walkthroughs.json`。
 - sources/iro-links.json 只保存页面标识及发现它的目录。目录可能包括历史活动、重定向、辅助页面和失效链接。分类按引用目录推断。
 - private/inbox 接收个人原件，按原目录放入即可。默认不跟踪、不扫描、不发布。以后人工确认出处和适用版本后再整理。runtime 留给 CasualRO 实际加载数据，独立维护，默认也不进入官服目录。
 

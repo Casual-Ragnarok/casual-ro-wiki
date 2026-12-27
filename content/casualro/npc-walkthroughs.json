@@ -334,5 +334,38 @@
       "五层 iz_dun04 43,46 有乐园团成员卡兰迪瓦。去 130,234 找守门人，选「放克拉肯出来！」进入六层。回四层走 26,24。",
       "六层落点为 iz_dun05 141,187。注意魔鬼大乌贼（克拉肯）。回程找 iz_dun05 142,190 的守门人，选「是的！」返回 iz_dun04 129,232。"
     ]
+  },
+  "Izlude_Arena": {
+    "title": "依斯鲁得竞技场",
+    "aliases": [
+      "伊斯鲁得竞技场",
+      "竞技场积分",
+      "竞技场点数",
+      "个人竞技场",
+      "组队竞技场",
+      "服事竞技场",
+      "竞技场积分管理员",
+      "arena_room"
+    ],
+    "file": "npc/other/arena/arena_room.txt",
+    "relatedFiles": [
+      "npc/re/warps/other/arena.txt",
+      "npc/other/arena/arena_lvl50.txt",
+      "npc/other/arena/arena_lvl60.txt",
+      "npc/other/arena/arena_lvl70.txt",
+      "npc/other/arena/arena_lvl80.txt",
+      "npc/other/arena/arena_party.txt",
+      "npc/other/arena/arena_aco.txt",
+      "npc/other/arena/arena_point.txt"
+    ],
+    "requires": "复兴版入口在 izlude 213,161。个人赛道入场费 1,000 Zeny。按自己的等级和模式选一个等候室。",
+    "steps": [
+      "由 izlude 213,161 进大厅 arena_room 100,30。可向文迪戈斯（94,93）了解规则。个人赛道按等级分组，进入相应等候室排队。",
+      "50～69 级去 arena_room 64,138，限时 5 分钟。60～79 级去 38,88，限时 6 分钟。70～89 级去 52,42，限时 7 分钟。80 级起去 147,42，限时 8 分钟，本服此档没有 99 级上限。",
+      "组队挑战找波诺克斯（arena_room 162,88），等候室要求至少 10 级，凑齐 5 人开场，每人备好 1,000 Zeny。服事系另可去 arena_room 114,102，再进 136,138 的职业等候室。",
+      "按各房提示击杀目标或穿过出口。个人赛道到达终点后在 1 分钟内领奖，常规通关 20 分，刷新纪录 50 分。五人赛常规 40 分，刷新纪录 100 分。积分上限 30,000，挑战前先留出足够额度。",
+      "去 arena_room 105,93 找传送员，兑换区内找吉布（prt_are_in 98,14）兑换消耗品、经验值或拍照。",
+      "竞速赛积分兑换找 prt_are_in 103,11 的竞技场积分管理员。单笔 2 换 1、4 换 2、6 换 2、8 换 4。批量每组 10 换 5，一次最多 20 组。兑换后余额不能超过 29,000 分。"
+    ]
   }
 }
