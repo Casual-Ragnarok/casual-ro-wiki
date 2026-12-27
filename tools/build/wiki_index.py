@@ -117,7 +117,10 @@ def populate(c,guides=None):
     by_id={r['id']:r for r in guides}
     for r in guides:
         if 'relatedRoute' in r:
-            r=dict(r,walkthroughs=by_id[r['relatedRoute']]['walkthroughs']+r.get('walkthroughs',[]))
+            linked=by_id[r['relatedRoute']]['walkthroughs']
+            if r.get('iroCoverage') in ('related','redirect'):
+                linked=[w for w in linked if w['title']==r['relatedTitle']]
+            r=dict(r,walkthroughs=linked+r.get('walkthroughs',[]))
         facts=r.get('facts',{})
         terms=pack({k:v for k,v in r.items() if k not in ('facts','images','url')})+pack({k:v for k,v in facts.items() if k not in ('images','relations')})
         terms+=' '+' '.join(f'{kind}:{num}' for kind,items in facts.get('entities',{}).items() for num in items)
@@ -192,6 +195,12 @@ def build(guides=None):
         os.replace(temp,DB)
     finally:temp.unlink(missing_ok=True)
 def find(c,src,kind,query,limit=50,*,guides=False,reading=False,server_only=False):
+    if guides and limit==1 and not reading and not server_only:
+        # A unique exact title wins independently of FTS rank, also when resuming a guide.
+        exact=c.execute('SELECT r.body FROM aliases a JOIN records r USING(src,kind,id) '
+                        'WHERE a.src=? AND a.kind=? AND a.name=? LIMIT 2',
+                        (src,kind,query.casefold())).fetchall()
+        if len(exact)==1:return [json.loads(exact[0][0])]
     words=query.casefold().split()
     sql='SELECT r.body FROM records r JOIN search_idx f ON f.rowid=r.rowid WHERE r.src=? AND r.kind=?'
     args=[src,kind]

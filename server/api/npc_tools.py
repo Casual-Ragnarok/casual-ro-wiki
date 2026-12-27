@@ -150,7 +150,7 @@ def pdf_search(c,term,limit,step):
 
 
 def guide_search(keywords:str,limit:int=5,step:int=1):
-    """查攻略。walkthrough 为可离线查询的独立流程，step 从 1 开始，每页最多 3 步。按技能名或转职名精确查询。“本服”只查已核实的本服流程。在标题前加“国际服”查中文国际服流程，加“正文 ”读中文机译参考，加“原文 ”逐段读 iRO 英文正文及题表。加“图文 ”查 ro-docs 文件名、职业、关键词或文档编号。国际服和韩服规则可能不同。"""
+    """查攻略。walkthrough 为可离线查询的独立流程，step 从 1 开始，每页最多 3 步。按技能名或转职名精确查询。“本服”只查已核实的本服流程。在标题前加“国际服”查国际服流程或标明来源的英文分段，加“正文 ”读中文机译参考，加“原文 ”逐段读 iRO 英文正文及题表。加“图文 ”查 ro-docs 文件名、职业、关键词或文档编号。国际服和韩服规则可能不同。"""
     from wiki_index import find
     with closing(connect()) as c:
         keywords=keywords.strip()
@@ -167,7 +167,7 @@ def guide_search(keywords:str,limit:int=5,step:int=1):
             if server_only:
                 r['walkthroughs']=[w for w in r['walkthroughs'] if w['source'].startswith('本服流程')]
                 continue
-            has_iro=any(w['source'].startswith('iRO Wiki') for w in r.get('walkthroughs',[]))
+            has_iro=any(w['source'].startswith(('iRO Wiki','iRO 官方','iRO 社区')) for w in r.get('walkthroughs',[]))
             if r.get('reading') and (text_mode or (international and not has_iro) or not r.get('walkthroughs') and not r.get('inputs')):
                 raw,zh=c.execute('SELECT blocks,zh FROM iro_reading WHERE id=?',(r['id'],)).fetchone()
                 r['_machine']=bool(not original and r['reading'].get('zhBlocks'))
@@ -204,13 +204,14 @@ def guide_search(keywords:str,limit:int=5,step:int=1):
             meta=r['reading']
             source='iRO Wiki · '+('机译参考' if r['_machine'] else '英文原文')+' · '+str(meta['revision'])
             walks=[dict(title=r['title'],source=source,requires='原站短条目，缺少操作步骤。' if meta.get('brief') else '国际服社区参考，按段续读。机译须对照原文和本服脚本。',steps=r['_blocks'])]
+            if r.get('iroNote'):walks[0]['requires']=r['iroNote']
             if r.get('iroUnavailable'):
                 walks[0]['requires']='国际服原页标注未开放，仅供查阅。'+walks[0]['requires']
         if walks:
             chosen=next((w for w in walks if keywords.strip().casefold() in
                          (w['title'].casefold(),w.get('skill','').casefold(),*(s.casefold() for s in w.get('aliases',[])))),None)
             if chosen is None and international:
-                chosen=next((w for w in walks if w['source'].startswith('iRO Wiki')),None)
+                chosen=next((w for w in walks if w['source'].startswith(('iRO Wiki','iRO 官方','iRO 社区'))),None)
             if chosen is None and not international and r.get('careerTitle')==keywords:
                 chosen=next((w for w in walks if w['source'].startswith('本服流程')),None)
             if chosen is None and (len(walks)==1 or r.get('relatedRoute') or sum(w['source'].startswith('本服流程') for w in walks)==1):
@@ -220,14 +221,28 @@ def guide_search(keywords:str,limit:int=5,step:int=1):
                 total=len(chosen['steps'])
                 walk=dict(title=chosen['title'],source=chosen['source'],requires=chosen['requires'],
                           stepStart=start,total=total,steps=chosen['steps'][start-1:start+2])
+                if r.get('iroCoverage')=='extract':
+                    walk['format']='excerpt'
+                if r.get('iroCoverage')=='partial' and chosen.get('community'):
+                    walk['partial']=True
+                if chosen.get('community'):walk['community']=chosen['community']
+                if chosen.get('official'):walk['official']=chosen['official']
+                if chosen.get('origin'):walk['origin']=chosen['origin']
+                if r.get('iroCoverage') in ('related','redirect') and not text_mode:
+                    walk['origin']=r['relatedRoute']
+                    walk['requires']=r['iroNote']+walk['requires']
                 if start+2<total:walk['nextStep']=start+3
                 if '_blocks' in r:
                     out['walkthrough']=walk
                     for k in ('fields','steps','requires','start','url','source','region','mode'):
                         out.pop(k,None)
                 else:
-                    results.append(dict(id=r['id'],title=r['title'],walkthrough=walk))
-                    continue
+                    if r.get('iroCoverage') and not international and not server_only and not file_query:
+                        # Keep original instance coordinates and server-specific references for page lookups.
+                        out=dict(id=r['id'],title=r['title'],walkthrough=walk)
+                    else:
+                        results.append(dict(id=r['id'],title=r['title'],walkthrough=walk))
+                        continue
             else:out['availableRoutes']=[w['title'] for w in walks]
         page=r['id'].removeprefix('iro.link.')
         if r['id'].startswith('iro.link.') and page in INSTANCES:
@@ -290,8 +305,14 @@ def _iro_steps(page,offset,limit):
     end=start+min(10,max(1,limit))
     keys=['fields','step_index','images','coordinates']
     counts={k:len(f.get(k,[])) for k in keys}
-    return dict(source='iRO Wiki',url=r['url'],revision=f.get('revision'),totals=counts,
+    result=dict(source='iRO Wiki',url=r['url'],revision=f.get('revision'),totals=counts,
                 next_offset=end if max(counts.values())>end else None,**{k:f.get(k,[])[start:end] for k in keys})
+    for w in r.get('walkthroughs',[]):
+        if w['source'].startswith(('iRO Wiki','iRO 官方','iRO 社区')):
+            result['international_guide']=dict(keywords=w['title'],source=w['source'],total=len(w['steps']))
+            if 'official' in w:result['international_guide']['official']=w['official']
+            break
+    return result
 from growth import growth_guide,quest
 def iro_table(page:str,table:int=0,row:str='',offset:int=0,limit:int=10):
     """查 iRO 社区表。page 可用 Base_EXP_Chart、Job_EXP_Chart、Experience、Element。table 为 0 列目录，从 1 选表；row 精确匹配首列，如等级或攻击属性。"""

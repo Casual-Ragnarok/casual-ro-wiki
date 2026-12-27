@@ -64,6 +64,9 @@ function card(r){
  }
  if(r.id==='iro.link.Episode_Ragnarok'){
    add(a,'small',locale.en?'The source contains only an illustration.':'原页只有一张插图，展开下方配图查看。')
+ }else if(r.iroNote){
+   const notes={related:'Related quest. See the original article for other entrances.',redirect:'Same revision as the linked guide. Check the original event date.',reference:'Reference or index, not a quest.',missing:'The source contains no verified quest instructions.'}
+   add(a,'small',locale.en?notes[r.iroCoverage]:r.iroNote)
  }else if(!r.iroRoute&&!r.relatedRoute&&!r.walkthroughs?.length&&!r.inputs&&r.category!=='技能资料'){
    add(a,'small',locale.en?'No verified step-by-step walkthrough yet.':'尚未核对分步流程，以下为参考资料。')
  }
@@ -76,7 +79,11 @@ function card(r){
  for(const w of r.walkthroughs||[]){
    a.className='has-route'
    const block=add(a,'div','');block.className='route'
-   add(block,'small',w.source+' · '+w.steps.length+(locale.en?' steps':' 步'))
+   const excerpt=r.iroCoverage==='extract'
+   add(block,'small',w.source+' · '+w.steps.length+(excerpt?(locale.en?' excerpts':' 段'):(locale.en?' steps':' 步')))
+   if(w.community)add(block,'a',locale.en?'Community source':'社区来源').href=w.community
+   if(w.official)add(block,'a',locale.en?'Official notice':'查看官方公告').href=w.official
+   if(w.origin)add(block,'a',locale.en?'Source guide':'查看流程出处').href='guides.html?id='+encodeURIComponent(w.origin)
    if(w.title!==r.title)add(block,'h3',w.title)
    add(block,'p',w.requires)
    const ol=add(block,'ol','')

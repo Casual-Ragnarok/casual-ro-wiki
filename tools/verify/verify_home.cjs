@@ -104,7 +104,11 @@ async function test(lang){
   assert.equal(dom.src.value,'CasualRO')
   assert(run("matches[0][5].奖励.includes('100 万 Zeny') && matches[0][5].步骤[0].includes('prontera (157, 121)')"))
   assert(run("matches.some(r=>r[3]==='0212'&&r[5].奖励.includes('45 万'))"))
-  assert(run("matches.some(r=>r[3]==='0205'&&subtitle(r).includes('走访测试'))"))
+  const snapshot=JSON.parse(fs.readFileSync(root+'database/casualro-dlc.json','utf8'))
+  const recycling=snapshot.guides.find(r=>r.dlc==='0205'&&r.title.includes('材料回收'))
+  const status={sweep:'走访测试',formal:'正式入口'}[recycling.status]
+  assert(status)
+  assert(run("matches.some(r=>r[3]==='0205'&&subtitle(r).includes("+JSON.stringify(status)+"))"))
   assert(run("matches.every(r=>r[0]==='local'&&r[1]==='CasualRO'&&r[5].步骤.length>=2)"))
   await run('reset("512")')
   assert.equal(run("matches.filter(r=>r[0]==='items'&&r[3]==='512').length"),1)

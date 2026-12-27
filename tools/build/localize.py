@@ -29,7 +29,7 @@ def guide(r):
     if han(title):
         return title,en+(' Job Change' if title.endswith('转职') and en!=title else '')
     for w in r.get('walkthroughs',[]):
-        if w['source'].startswith(('iRO Wiki','ro-docs')):
+        if w['source'].startswith(('iRO Wiki','iRO 官方','iRO 社区','ro-docs')):
             return w['title'].removeprefix('国际服'),title
     if r['category']=='职业相关' and title.casefold() in JOBS:
         return JOBS[title.casefold()],title

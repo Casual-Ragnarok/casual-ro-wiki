@@ -104,9 +104,15 @@ def publish_guides(rows, local_guides, write):
         if row.get('iroUnavailable'):
             body.append('<p>iRO Wiki 标记该任务在国际服未开放。请按下方来源区分各服流程。</p>')
         for w in routes:
+            credit=''
+            if w.get('community'):credit=f'<a href="{escape(w["community"])}">社区来源</a>'
+            if w.get('official'):credit=f'<a href="{escape(w["official"])}">查看官方公告</a>'
+            if w.get('origin'):credit+=f'<a href="../guides.html?id={quote(w["origin"])}">查看流程出处</a>'
+            if row.get('iroCoverage')=='extract':
+                credit=f'<a href="../{row["reading"]["path"]}">中英原文、作者与 GFDL 许可</a>'
             steps = ''.join('<li>' + escape(s) + '</li>' for s in w['steps'])
             body.append(f'<section><h2>{escape(w["title"])}</h2><b>{escape(w["source"])}</b>'
-                        f'<p>{escape(w["requires"])}</p><ol>{steps}</ol></section>')
+                        f'<p>{escape(w["requires"])}</p><ol>{steps}</ol>{credit}</section>')
         link = '../guides.html?id=' + quote(row['id'], safe='')
         body.append(f'<footer><a href="{link}">查看完整条目与配图</a>　'
                     f'参考资料　<a href="{escape(row["url"])}">{escape(row["source"])}</a></footer>')

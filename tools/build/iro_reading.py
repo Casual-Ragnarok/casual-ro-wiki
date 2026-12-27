@@ -4,6 +4,7 @@ from html import escape
 from urllib.parse import quote
 from acquisition import read_atlas
 from iro_terms import TERMS,normalize
+import iro_routes
 import hashlib
 import json
 import re
@@ -96,13 +97,15 @@ def attach(c, rows):
                'Room_of_Consciousness_Instance':'Room_of_Consciousness',
                'Continental_Guard_Quest_(Resurrection_of_Satan_Morroc)':'Continental_Guard_Quest'}
     by_id={r['id']:r for r in rows}
+    index=load(SRC+'/zh-CN/route-index.json')
+    iro_routes.prepare(index,load(SRC+'/zh-CN/supplement.json'),routes,by_id)
+    def original_text(slug):
+        url=by_id['iro.link.'+slug]['url']
+        return load('database/iro-text/'+hashlib.sha256(url.encode()).hexdigest()[:24]+'.json')
     for alias,original in redirects.items():
         if alias in routes or alias in reviewed or original not in routes:
             raise ValueError('Check iRO redirect '+alias)
         alias_row=by_id['iro.link.'+alias]
-        def original_text(slug):
-            url=by_id['iro.link.'+slug]['url']
-            return load('database/iro-text/'+hashlib.sha256(url.encode()).hexdigest()[:24]+'.json')
         left,right=original_text(alias),original_text(original)
         if left['revision']!=right['revision'] or left['blocks']!=right['blocks']:
             raise ValueError('Recheck changed iRO redirect '+alias)
@@ -152,10 +155,10 @@ def attach(c, rows):
         if changes:
             if changes['revision']!=a['revision'] or not zh:
                 raise ValueError('Review translated blocks '+slug)
-            for index,text in changes['blocks'].items():
-                i=int(index)
+            for block_index,text in changes['blocks'].items():
+                i=int(block_index)
                 if not 0<=i<len(zh) or not text.strip() or a['blocks'][i][1].count(' | ')!=text.count(' | '):
-                    raise ValueError('Invalid correction '+slug+' '+index)
+                    raise ValueError('Invalid correction '+slug+' '+block_index)
                 zh[i]=expand(text)
         render(r,a,ROOT/ref,zh)
         def chunks(lines):
@@ -177,21 +180,42 @@ def attach(c, rows):
         if edited:r['reading']['normalizedBlocks']=edited
         if len(blocks)<=3:r['reading']['brief']=True
         if changes:r['reading']['reviewedBlocks']=len(changes['blocks'])
+        if r.get('iroCoverage')=='extract':
+            routes[slug]=iro_routes.extract(index[slug],a)
         if slug not in routes:
             continue
         w=routes[slug]
         if w['revision']!=a['revision']:
             raise ValueError('Review updated iRO page '+slug)
         title=w['title']
-        route=dict(title='国际服'+title,source='iRO Wiki · 国际服社区资料',file=src.relative_to(ROOT).as_posix(),
+        route=dict(title='国际服'+title,source=w.get('source',iro_routes.COMMUNITY),file=src.relative_to(ROOT).as_posix(),
                    revision=a['revision'],requires=expand(w['requires']),steps=[expand(s) for s in w['steps']])
+        if 'community' in w:
+            if w['community'].startswith('https://ragnaplace.com/en/ro/international/'):
+                credit='iRO 社区数据库 · RagnaPlace'
+            elif w['community'].startswith('https://www.youtube.com/watch?v='):
+                credit='iRO 社区玩家记录 · 历史参考'
+            else:raise ValueError('Review community URL '+slug)
+            route.update(source=credit,community=w['community'],file=SRC+'/zh-CN/supplement.json')
+        if 'official' in w:
+            if not w['official'].startswith('https://renewal.playragnarok.com/news/'):
+                raise ValueError('Review official URL '+slug)
+            route.update(source=iro_routes.OFFICIAL,official=w['official'],file=SRC+'/zh-CN/supplement.json')
+        if 'origin' in w:
+            original=original_text(w['origin'])
+            if original['revision']!=w['originRevision']:raise ValueError('Review origin '+slug)
+            key=hashlib.sha256(original['url'].encode()).hexdigest()[:24]
+            route.update(origin='iro.link.'+w['origin'],file='database/iro-text/'+key+'.json',revision=original['revision'])
         if r.get('iroUnavailable'):
             route['requires']='国际服原页标注未开放，仅供查阅。'+route['requires']
-        r.setdefault('walkthroughs',[])[:]=[x for x in r.get('walkthroughs',[]) if x['source']!=route['source']]+[route]
-        for alias in (title,route['title'],'iRO '+title):
+        r.setdefault('walkthroughs',[])[:]=[x for x in r.get('walkthroughs',[]) if not x['source'].startswith(('iRO Wiki','iRO 官方','iRO 社区'))]+[route]
+        aliases=[title,route['title'],'iRO '+title]
+        if 'iroCoverage' in r:aliases.extend(['国际服'+r['title'],'iRO '+r['title']])
+        for alias in aliases:
             if alias not in r['aliases']:
                 r['aliases'].append(alias)
         done.add(slug)
+    iro_routes.relate(index,by_id,original_text)
     for row in rows:
         if row['id'].startswith('kr.job.') and not row.get('walkthroughs'):
             name=row['aliases'][0].replace(' ','_').replace('Rebellion','Rebel')+'_Job_Change_Guide'

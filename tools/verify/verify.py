@@ -99,6 +99,26 @@ assert '#6032 × 20' in guide_search('国际服对待新事物的姿态',1)[0]['
 assert '30 分钟' in guide_search('本服大陆的报告书',1,5)[0]['walkthrough']['steps'][0]
 assert '15 分钟' in guide_search('国际服大陆的报告书',1,4)[0]['walkthrough']['steps'][0]
 print(len(walks),'offline walkthroughs match MCP pages')
+from npc_tools import iro_instance
+for row in rows:
+    kind=row.get('iroCoverage')
+    if kind in ('related','redirect'):
+        match=guide_search(row['id'][9:],1)[0]['walkthrough']
+        assert match['title']==row['relatedTitle'] and match['origin']==row['relatedRoute'],row['id']
+    if kind in ('missing','reference'):
+        assert row['iroNote'] and not row.get('walkthroughs'),row['id']
+    if kind=='extract':
+        assert row['walkthroughs'][0]['source']=='iRO Wiki · 英文原文分段'
+        if row.get('iroUnavailable'):assert '未开放' in row['walkthroughs'][0]['requires']
+flight=iro_instance('Airship_Crash')
+assert 'casualro_reference' in flight and 'id=358' in flight['international_guide']['official']
+assert 'dali02 137/86' in guide_search(flight['international_guide']['keywords'],1)[0]['walkthrough']['steps'][0]
+assert '沙比塔' in guide_search('本服沙比塔',1)[0]['walkthrough']['title']
+assert 'RagnaPlace' in guide_search('国际服沙比塔所在位置',1)[0]['walkthrough']['source']
+woe=guide_search('WoE_Coin_Daily_Quests',1)[0]['walkthrough']
+assert '未核实' in woe['requires'] and 'GLm0f_7vMEY' in woe['community']
+assert '玩家记录' in woe['source'] and woe['origin']=='iro.link.War_of_Emperium_Training_Edition'
+assert 'RagnaPlace' in guide_search('国际服Cavitar Quest',1)[0]['walkthrough']['source']
 
 from pathlib import Path
 root=Path(wiki.ROOT)

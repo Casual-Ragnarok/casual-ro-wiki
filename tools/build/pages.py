@@ -13,6 +13,7 @@ from pages_seo import entry_metadata, publish_guides
 
 ROOT = Path(__file__).resolve().parents[2]
 SITE = ROOT / '_site'
+LICENSE = 'content/community/iro/GFDL-1.3.txt'
 ENTRY = {'index.html', 'guides.html', 'lookup.html'}
 PNG = re.compile(rb'assets/(?:iro|maps)/[0-9a-f]+\.png')
 PORTAL = re.compile(r'data/portal/[a-z]+-\d+\.js')
@@ -151,7 +152,7 @@ def optimize(names):
 
 
 def public(name):
-    return (name in ENTRY or name.startswith('assets/')
+    return (name == LICENSE or name in ENTRY or name.startswith('assets/')
             or name.startswith('data/') and name.endswith(('.js', '.html'))
             or name.startswith('web/') and name.endswith(('.js', '.css')))
 
@@ -175,7 +176,7 @@ def stage(name):
 def main():
     # Never publish untracked files, local indexes, original databases, or API sources.
     tracked = subprocess.check_output(['git', 'ls-files', '-z', '--', *sorted(ENTRY),
-                                       'assets', 'web', 'data'], cwd=ROOT).decode().split('\0')
+                                       'assets', 'web', 'data', LICENSE], cwd=ROOT).decode().split('\0')
     names = {n for n in tracked if public(n)}
     if not ENTRY <= names or any((ROOT / n).is_symlink() for n in names):
         raise ValueError('Missing entry point or unexpected symlink')

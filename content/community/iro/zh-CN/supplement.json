@@ -1,0 +1,536 @@
+{
+  "Acolyte_Job_Change_Guide/Restart": {
+    "title": "服事转职（RE:START）",
+    "revision": 56940,
+    "requires": "iRO RE:START 已关服，仅供历史查阅。初心者 Job 10。",
+    "steps": [
+      "从普隆德拉东北角 prontera 234,314 进入教堂，在右侧房间找神父。记下他指定的一位修行者，只需拜访这一位。",
+      "Marthilda 在梦罗克北门外的 moc_fild07 41,355。Yosuke 在吉芬往东两张地图的 prt_fild00 208,218。Rubalkabara 在 prt_fild03 东北角，注意避开主动攻击的 Choco。",
+      "交谈后存档点会移到修行者附近，使用蝴蝶翅膀也会回到这里。返回普隆德拉教堂向神父复命转职。"
+    ]
+  },
+  "Archer_Job_Change_Guide/Restart": {
+    "title": "弓箭手转职（RE:START）",
+    "revision": 56916,
+    "requires": "iRO RE:START 已关服，仅供历史查阅。初心者 Job 10。",
+    "steps": [
+      "从斐扬向北进入弓箭手村，到 pay_arche 145,164 的公会，向 payon_in02 64,71 的公会员申请。",
+      "到斐扬东边打树精 Willow，别把它和更强的 Elder Willow 混淆。四种树干 Trunk、Barren、Solid、Fine-grained 分别值 1、2、3、5 分。",
+      "凑够至少 25 分即可回公会交付，例如 5 根 Fine-grained Trunk。"
+    ]
+  },
+  "Mage_Job_Change_Guide/Restart": {
+    "title": "魔法师转职（RE:START）",
+    "revision": 56937,
+    "requires": "iRO RE:START 已关服，仅供历史查阅。初心者 Job 10。",
+    "steps": [
+      "进入吉芬西北角 geffen 63,177 的魔法师公会，找黑板旁的女孩领溶液编号。只准备对应的一组。书架可复查配方，催化剂只需在机器上选择。",
+      "1 号用 Jellopy ×2、Fluff ×3、牛奶 ×1、斐扬溶液，选黄魔力矿石，输入 8472。2 号用 Jellopy ×3、Fluff ×1、牛奶 ×1，不加城市溶液，选红魔力矿石，输入 3735。",
+      "3 号用 Jellopy ×6、Fluff ×1、斐扬溶液，选蓝魔力矿石，输入 2750。4 号用 Jellopy ×2、Fluff ×3、梦罗克溶液，选 1 克拉钻石，输入 5429。",
+      "斐扬溶液找弓箭手村 Dollshoi（118,100），梦罗克溶液找金字塔外的 Ponka-Hontas（88,147）。普隆德拉（76,133）可买牛奶。",
+      "回公会用中央混合机，核对材料、催化剂和代码，出错要重收材料。把制成的 Unknown Solution 交给女孩。"
+    ]
+  },
+  "Merchant_Job_Change_Guide/Restart": {
+    "title": "商人转职（RE:START）",
+    "revision": 56939,
+    "requires": "iRO RE:START 已关服，仅供历史查阅。初心者 Job 10。总费用 1,000 Zeny。",
+    "steps": [
+      "进入艾尔贝塔西南角 alberta 36,42 的商人公会，向柜台后的 Mahnsoo 报名。可以先交 500 Zeny，完成后付余款。记下随机序号和目的地。",
+      "去仓库 alberta_in 28,29 找管理员，准确输入序号和目的地。填错也会发包裹，但收件人会拒收。",
+      "按指派送到海底洞穴所在岛的卡普拉（106,58）、普隆德拉东南卡普拉（248,42）、吉芬魔法师公会眼镜男（室内 155,122）或梦罗克东北染料师家右侧房间（271,269）。",
+      "拿到收据后回仓库交给管理员，再找 Mahnsoo 结清费用并转职。"
+    ]
+  },
+  "Swordman_Job_Change_Guide/Restart": {
+    "title": "剑士转职（RE:START）",
+    "revision": 56936,
+    "requires": "iRO RE:START 已关服，仅供历史查阅。初心者 Job 10。",
+    "steps": [
+      "到依斯鲁得西侧 izlude 52,137 的剑士公会。先找中间房间柜台后的剑士，再找西侧守卫传送。",
+      "向房内守卫申请测试。第一张图走到对岸，跌落会回起点。第二张图走平行桥，分段点击前进。",
+      "第三张图有两层。上层断开时点击颜色较深的下层落下，再点击上层返回。出考场找大厅里的大个子剑士转职。"
+    ]
+  },
+  "Thief_Job_Change_Guide/Restart": {
+    "title": "盗贼转职（RE:START）",
+    "revision": 56938,
+    "requires": "iRO RE:START 已关服，仅供历史查阅。初心者 Job 10。",
+    "steps": [
+      "从梦罗克西北方的 moc_ruins 58,159 进金字塔，到 moc_prydb1 45,130 进入公会，沿走廊向下走左门（90,115）。",
+      "回答靠近传送点的 NPC 的问题，再去外面 moc_ruins 140,125 找 Irrelevant Man 进蘑菇农场。",
+      "打蘑菇并拾取掉落物。Orange Goey Mushroom 每个 1 分，Orange Net Mushroom 每个 3 分。死亡可找同一人再次进入。",
+      "集齐至少 25 分回公会，找离传送点较远的 NPC 清点并转职。"
+    ]
+  },
+  "Blacksmith_Job_Change_Guide(Classic)": {
+    "title": "铁匠转职（经典服）",
+    "revision": 62546,
+    "requires": "艾音布罗克和艾音贝赫实装前的旧流程。商人 Job 40 起。题表见中英对照原文。",
+    "steps": [
+      "从 geffen 179,61 进入建筑，向 geffen_in 110,169 的 Altiregan 申请，再去 alberta 117,41 的武器店找 alberta_in 174,22 的 Geschupenschte。",
+      "先完成十道题，按抽中的一组交材料。武器必须未精炼。第 1 组为 Iron ×8、Green Herb ×20、Animal Skin ×2 和 Ring Pommel Saber。",
+      "第 2 组为 Iron Ore ×8、Eye Patch ×1、Blue Gemstone ×2 和 Arbalest Bow。第 3 组为 Steel ×2、Rotten Bandage ×1、Blue Gemstone ×2 和 Arc Wand。",
+      "第 4 组为 Star Dust ×2、Skel-Bone ×1、Zargon ×1 和 Gladius。第 5 组为 Coal ×2、Shell ×2、Red Blood ×2 和 Tsurugi。",
+      "按指派送货给 Bismarc（comodo 158,342）、Baisulist（geffen 46,164）、Krongast（izlude 69,181）、Talpiz（payon 214,79）或 Wickebine（morocc 27,112）。",
+      "凭证交回 Geschupenschte，回吉芬找 Altiregan，随后在梦罗克（94,132）找 Mitmay 完成五道题。",
+      "把铁匠之锤交回吉芬的 Altiregan 转职。Job 50 时领钢铁 30 个，低于 50 时领 5 个。"
+    ]
+  },
+  "Novice_Skill_Quest(Classic)": {
+    "title": "初心者任务技能（经典服）",
+    "revision": 64710,
+    "requires": "旧版初心者流程。训练场外学急救需 Base 4、红色药草和三叶草各 3 个。装死需 Job 7 并已学急救。",
+    "steps": [
+      "训练场内可找武僧学习急救。场外先到普隆德拉旅馆（234,133）找 Nami。",
+      "进普隆德拉城堡向北走三次，右转上二楼找护理教官领消毒绷带。回旅馆找 Nami 学急救。",
+      "学装死时，先在普隆德拉西北的骑士团找成员（73,87）。在 10 分钟内去城堡东翼找同一名护理教官领初心者名牌，带回交给骑士团成员。"
+    ]
+  },
+  "EDDA_Arunafeltz_Half_Moon_in_the_Daylight": {
+    "title": "EDDA 阿卢纳贝兹：白昼半月",
+    "revision": 84742,
+    "requires": "国际服官方公告。低级版 Base 80～139，高级版 Base 130 起，每日一次。",
+    "steps": [
+      "在拉赫 rachel 174,138 找大神官 Niruen，答应为教皇保密并进入梦境。",
+      "与教皇对话，答应找玩偶 Tilbie。跟随并保护她，调查途中的白光拾取旧玩偶。",
+      "追随教皇和 Luwmin，击败 High Priest 取得梦之碎片，再进入最终战。战后与教皇对话交还玩偶，出副本向 Niruen 报告。"
+    ],
+    "official": "https://renewal.playragnarok.com/news/updatedetail.aspx?id=334&p=2"
+  },
+  "EDDA_Fall_of_Glast_Heim": {
+    "title": "EDDA 克雷斯特汉姆的陨落",
+    "revision": 73917,
+    "requires": "国际服官方公告。剧情模式 Base 130 起，完成后解锁记忆副本。",
+    "steps": [
+      "到 glast_01 241,290 找 Oscar，先走剧情模式，见证古城陷落。",
+      "开启净化副本时，当天只能选一个难度。普通需 Base 130，冷却 1 天。高级需 Base 170，冷却 3 天。两者时限均为 60 分钟。",
+      "清除被腐化的士兵，向国王所在位置推进，挑战受诅咒的国王。"
+    ],
+    "official": "https://renewal.playragnarok.com/news/updatedetail.aspx?id=353&p=1"
+  },
+  "Sanctuary_Purification": {
+    "title": "圣域净化",
+    "revision": 75976,
+    "requires": "国际服官方公告。Base 170 起，完成 EP18 主线 Wolf Among Sheep，限时 60 分钟，冷却 1 天。",
+    "steps": [
+      "到 rachel 169,245 找普通人和神官。神官有两项委托，可选其一或两项都接，每项奖励 4 个紫水晶碎片。",
+      "清剿叛军时，每个区域都要打完才能前进。叛军与友军穿相同制服。",
+      "清理心脏猎人时，进入仓库记住守卫队长给的密码。逐室清敌，每清完一间就用密码锁门。"
+    ],
+    "official": "https://renewal.playragnarok.com/news/updatedetail.aspx?id=367&p=1"
+  },
+  "Geffen_Night_Arena": {
+    "title": "吉芬夜间竞技场",
+    "revision": 75977,
+    "requires": "国际服官方公告。Base 210 起，队伍至少 1 人，冷却 3 天。",
+    "steps": [
+      "先到 geffen_in 82,62 找 Greedy Looking Man 对话，再到 dali02 79,60 进场。",
+      "共 10 轮，每轮限时 1 分钟。靠中央站位避免边缘伤害。队友阵亡后要先把所有人救活，敌人才会重新受伤。",
+      "打完一轮后选择退出才可领取该阶段奖励。第十轮固定为午夜芬里尔，减伤 90%。竞技场币与吉芬魔法大赛币分开。"
+    ],
+    "official": "https://renewal.playragnarok.com/news/updatedetail.aspx?id=354&p=1"
+  },
+  "2021_Melon_Festival_Event": {
+    "title": "2021 甜瓜节",
+    "revision": 66019,
+    "requires": "历史活动，按国际服当年公告。Base 20 起。",
+    "steps": [
+      "在 geffen 88,35 找 Lavender。到吉芬野外打 Dalcom 或 Huge Dalcom，收集 10 个 Sweet Melon。",
+      "交回给 Lavender，领 5 杯 Dalcom Melon Juice 并解锁购买。普通果汁每杯需 1 个甜瓜和 1,000 Zeny，特制果汁每杯需 5 个和 2,500 Zeny。"
+    ],
+    "official": "https://renewal.playragnarok.com/news/eventdetail.aspx?id=510"
+  },
+  "2021_Spring_Flower_Event": {
+    "title": "2021 春花节",
+    "revision": 66009,
+    "requires": "历史活动，按国际服 2021 年公告。",
+    "steps": [
+      "在 prontera 167,291 向 Arles Orleans 接取任务。寻找有灰色闪光的树，多点几次，收集花枝 15 份。",
+      "回来听取分发要求，给三名学生各 5 份。两人在他身边，一人在发光的树旁。每人给樱花年糕 1 个和 Base、Job 经验各 10,000。"
+    ],
+    "official": "https://renewal.playragnarok.com/news/eventdetail.aspx?id=506&p=1"
+  },
+  "2022_Happy_Egg_Festival": {
+    "title": "2022 快乐彩蛋节",
+    "revision": 69225,
+    "requires": "历史活动，按国际服 2022 年公告。以下两项日常需 Base 20。",
+    "steps": [
+      "在朱诺 yuno 175,162 找 Yulata，听完介绍后打 3 个 Happy Egg，完成可得 2 张 Clover Ticket。",
+      "另一项在 yuno 165,153 找 Luluphant，打 3 只 Clover Lunatic 并交 3 个 Happy Three Leaf Clover，另得 2 张票。",
+      "活动期间可到 Happy Pet Vending Machine 换奖。"
+    ],
+    "official": "https://renewal.playragnarok.com/news/eventdetail.aspx?id=1551"
+  },
+  "2022_Spring_Flower_Event": {
+    "title": "2022 春花节",
+    "revision": 68471,
+    "requires": "历史活动，按国际服 2022 年公告。与 2021 年的送花流程不同。",
+    "steps": [
+      "去 prontera 167,291 找 Arles Orleans，摇动有灰色闪光的花树，带回 15 份花枝。",
+      "交花枝后接下归还五本书的委托。核对任务日志中的学生姓名，找头戴 King Berry 帽的学生，地图上没有标记。每还一本书可获一份樱花年糕。"
+    ],
+    "official": "https://renewal.playragnarok.com/news/eventdetail.aspx?id=1556"
+  },
+  "Once_More_Unto_the_Breach": {
+    "title": "再次冲入裂隙",
+    "revision": 64192,
+    "requires": "2020 年国际服历史活动。Base 60 起，进入次数不限，奖励计时 16 小时。",
+    "steps": [
+      "去 prontera 157,303 找 Varmundt 进入当天的平行都市。",
+      "分头守护四块守护石。治疗石头或清理周围的魔物，直到四块石头同时满血。",
+      "到城镇中心找出现的 Varmundt 返回。符合领奖条件时可领 5 枚 Cupet Coin，在 Silverhand 旁的自动售货机消费。"
+    ],
+    "official": "https://renewal.playragnarok.com/news/eventdetail.aspx?id=492&p=1"
+  },
+  "2021_Halloween_Event": {
+    "title": "2021 万圣节：杰克大冒险",
+    "revision": 66945,
+    "requires": "2021 年国际服活动。Base 20 起，每日一次。",
+    "steps": [
+      "找 Hurirong 传送，可选 prontera 161,97、payon 192,103 或 morocc 170,96。也可以直接去尼芙菲姆。",
+      "先与 Hororong 对话，再去广场（187,190）听 Jakk 讲述经过，返回报告。",
+      "打 10 只 Runaway Jakk，交回南瓜装饰 10 个和完全干燥的白茎 20 个，领取万圣节币 1 枚和 Cookies Bats 30 个。"
+    ],
+    "official": "https://renewal.playragnarok.com/news/eventdetail.aspx?id=533"
+  },
+  "2021_Popcorn_Festa_Event": {
+    "title": "2021 爆米花节",
+    "revision": 66194,
+    "requires": "2021 年国际服活动。Base 30 起，讨伐每日一次。",
+    "steps": [
+      "到 comodo 161,177 找 Dr. Corn。击败 Hot Imp 和 Hot Explosion 各 10 只，回报得 5 个 Golden Corn。",
+      "旁边的 Popcorn Master 可把 1 个 Golden Corn 做成随机 2～30 份爆米花。用 10 份爆米花加 1,000 Zeny 可换 1 份香味爆米花。"
+    ],
+    "official": "https://renewal.playragnarok.com/news/eventdetail.aspx?id=515&p=1"
+  },
+  "2022_Sweets_Festival": {
+    "title": "2022 甜品节",
+    "revision": 68111,
+    "requires": "2022 年国际服活动。Base 30 起。",
+    "steps": [
+      "在 prontera 163,98 找活动会长 Chocolate，接下讨伐 10 只 Sweet Drops 的任务。保留掉落的 Stolen Cocoa Bean。",
+      "消灭目标后先回报，再交 20 个被盗的可可豆，领 20 枚甜品节币和一份甜品。"
+    ],
+    "official": "https://renewal.playragnarok.com/news/eventdetail.aspx?id=547"
+  },
+  "Back_to_School_Event_(2006/09/19)_~_(2006/09/26)": {
+    "title": "2006 开学活动",
+    "revision": 30287,
+    "requires": "历史活动。原页只给了各角色的位置和材料，以下按地点整理，不代表交付次序。",
+    "steps": [
+      "在姜饼城圣诞树右边找父女。父亲对应 Jacket、Sandals、Poring Doll 各 1 个。女儿对应 Spawn ×3、Jellopy ×30、Empty Bottle ×10、Garlet ×5、Grasshopper’s Leg ×20、Chrysalis ×5。",
+      "在梦罗克南卡普拉右边找祖母。材料为 Dead Branch ×5、Meat ×6、Acorn ×10、Puppet ×1。",
+      "朱诺东南卡普拉北边是母子。母亲对应 Worn Out Page ×10、Memory Bookmark ×2、Lava ×3。儿子对应黄、蓝、红魔力矿石、圣水、诅咒之水、星星的角各 10 个。"
+    ]
+  },
+  "Jawaii": {
+    "title": "蜜月岛交通",
+    "revision": 53355,
+    "requires": "已婚和单身角色走不同路线。",
+    "steps": [
+      "已婚角色在依斯鲁得找能识别夫妻的 NPC，支付 100,000 Zeny 前往蜜月岛。",
+      "单身角色可在普隆德拉主酒馆找酒客喝酒，饮酒会扣 HP。签约后恢复 HP，免费传送到蜜月岛酒馆。此路线无法从酒馆进入岛上其他区域。"
+    ]
+  },
+  "Nidhoggur's_Dungeon": {
+    "title": "尼德霍格地下城出入",
+    "revision": 87248,
+    "requires": "先将「两个部族」推进至获准进入地下城的阶段。",
+    "steps": [
+      "到 spl_fild01 375,109 向东穿过蛛网，踩到隐藏传送点进入。小地图没有入口标记。",
+      "不能原路返回。离开时去一层 nyd_dun01 62,232，走到名为 Trunk of a Tree 的圆形影子旁站定。只点击会看到提示。"
+    ]
+  },
+  "Nightmare_Mode_Scaraba_Hall": {
+    "title": "噩梦甲虫洞准入",
+    "revision": 81869,
+    "requires": "噩梦层需要 Scaraba Perfume，入口在普通层守卫旁。",
+    "steps": [
+      "在卡米达隧道 dic_dun01 266,113 找 Curious Sapha 购买香水。",
+      "带香水找 Dirty Vigilante。原页给出 284,102，但地图名只写成 dic_dun0，按守卫名字定位。"
+    ]
+  },
+  "Scaraba_Hall": {
+    "title": "甲虫洞二层准入",
+    "revision": 81869,
+    "requires": "普通二层 dic_dun02，和噩梦层不同。",
+    "steps": [
+      "按「多哈的秘密命令」推进到社区原文的第 7 步。步骤号按原文计算，不能直接套用到 Bot 分页。",
+      "从卡米达隧道前往二层。这里的主要敌人为地属性、中型昆虫，有甲虫女王。"
+    ]
+  },
+  "Port_Malaya": {
+    "title": "马来港交通",
+    "revision": 86855,
+    "requires": "船费 10,000 Zeny。",
+    "steps": [
+      "在艾尔贝塔 alberta 237,71 找 Optamara Crew 付费乘船。",
+      "抵达后建议先完成 Cautious Village（戒备的村庄），这样才能听懂当地语言。"
+    ]
+  },
+  "Memories_of_Thanatos": {
+    "title": "达纳托斯的记忆入口",
+    "revision": 86503,
+    "requires": "Base 180 以上，需组队，1 人可进。服务器时间 4:00 重置。原页仅记录入口。",
+    "steps": [
+      "进入达纳托斯塔，在 thana_step 154,367 找 Lumin 开始副本。原文未记载后续战斗流程。"
+    ]
+  },
+  "Bard's_Story": {
+    "title": "维鲁斯吟游诗人的故事",
+    "revision": 87140,
+    "requires": "每 23 小时可完成一次。原页缺少毁葛学者分支、最终交付和奖励。",
+    "steps": [
+      "在维鲁斯中央广场 verus03 129,22 找 Wandering Bard，随机接到五种委托之一。不想做可再次交谈取消，冷却期间无法重新领取。",
+      "朱诺学者对应 Juperos Ruins History Quest，朱诺疯狂科学家对应 Stop Metto’s Research。",
+      "毁葛发掘队对应 Odin’s Temple Excavation Quest，里希塔乐镇大总统对应 President Quest。"
+    ]
+  },
+  "IRO_January_2011_Raffle_Event": {
+    "title": "拉斐尔抽奖规则",
+    "revision": 71113,
+    "requires": "历史活动。两个年份的链接均指向相同的通用规则页，不能据此确定当年的奖池。",
+    "steps": [
+      "在普隆德拉道具店后方 prontera 113,246 找 Lucky Raphael 买票。",
+      "号码匹配可赢得奖品，否则通常有安慰奖。有人中奖或本轮超时就会更换抽奖。"
+    ]
+  },
+  "Bifrost": {
+    "title": "彩虹桥南北通行",
+    "revision": 87145,
+    "requires": "国际服 EP14.1 地图公告。",
+    "steps": [
+      "从异世界联合驻地经过辉煌领域到彩虹桥南部。常规路线要穿过雾林迷宫副本去北部。",
+      "另一种走法是在南北两侧的观测站消耗 Mysterious Seed 移动。装备 Guardian’s Pendant 可传送到穆拉村。"
+    ],
+    "official": "https://renewal.playragnarok.com/news/updatedetail.aspx?id=186"
+  },
+  "Prontera_Invasion": {
+    "title": "被入侵的普隆德拉入口",
+    "revision": 85963,
+    "requires": "按「为英雄的宴会」主线完成意识之屋副本后进入。",
+    "steps": [
+      "离开副本后找 Nilem，沿西边走廊离开王室旧回忆房间，传送到被毁的普隆德拉。",
+      "可在 prt_q 156,326 找 Chief Guard Spiegel 开始日常。离开时在 prt_q 157,334 找 Nilem 选 Let’s get out of here!",
+      "右下角旧剑士公会前的传送门通往空中要塞，Base 145 限制针对这道门。"
+    ],
+    "origin": "The_Royal_Banquet",
+    "originRevision": 87065
+  },
+  "Prontera_Underground_Prison": {
+    "title": "普隆德拉地下监狱入口",
+    "revision": 85963,
+    "requires": "Base 140 起。出自「为英雄的宴会」地下监狱支线。",
+    "steps": [
+      "在监狱入口 prt_pri00 51,117 找 Ellond，给他签名。",
+      "继续与 Ellond 交谈，直到获准进入监狱。后续囚犯位置见「为英雄的宴会」的 Underground Prison 段落。"
+    ],
+    "origin": "The_Royal_Banquet",
+    "originRevision": 87065
+  },
+  "Cyfar_(and_Brigan)_Exchange_Event_(2006/09/19)_~_(2006/09/26)": {
+    "title": "2006 赛依伐与布里刊兑换",
+    "revision": 6793,
+    "requires": "历史活动。这里的 Cool Event Points 与本服 P 点无关。",
+    "steps": [
+      "在普隆德拉喷泉北侧找 Melissa Ma，交材料或 Zeny 兑换活动点数。",
+      "1 个 Cyfar 换 8 点，1 个 Brigan 换 10 点，200 Zeny 换 1 点。按原页奖品表消费。"
+    ]
+  },
+  "Gemstone_Exchanging": {
+    "title": "宝石交换",
+    "revision": 54986,
+    "requires": "每次要带同色宝石 2 颗。",
+    "steps": [
+      "到斐扬 payon 173,238 找 Jade。",
+      "按原页兑换表选择一种交换。2 Blue Gemstones换1 Red Gemstone。2 Red Gemstones换1 Yellow Gemstone。2 Yellow Gemstones换1 Blue Gemstone"
+    ]
+  },
+  "Airship_Crash": {
+    "title": "飞空艇坠落地",
+    "revision": 87348,
+    "requires": "2024 年国际服公告。Base 200 起，组队至少 1 人，限时 1 小时。公告写冷却 3 天，iRO Wiki 写 2 天 23 小时，按游戏计时为准。",
+    "steps": [
+      "在次元裂缝输入 /navi dali02 137/86，到指定位置找博士接入口任务，进入坠落地调查。",
+      "进入洞穴后找 Graduate Student，可选 50、100 或 150 只的讨伐委托。",
+      "击杀洞内魔物有机会掉落 Ymir Fragment。交讨伐任务本身不给碎片，记得拾取掉落物。",
+      "碎片可用于召唤强敌或兑换奖励。每双 Unknown 属性靴需 25 片，兑换 Ymir Beads 需 5 片和 30,000 Zeny。"
+    ],
+    "official": "https://renewal.playragnarok.com/news/updatedetail.aspx?id=358&p=1"
+  },
+  "Collect_Memory_Records_of_Research_Facilities": {
+    "title": "收集研究设施记忆记录",
+    "revision": 87140,
+    "requires": "维鲁斯日常，目标是 5 份记忆记录 #6757。",
+    "steps": [
+      "在 verus04 172,149 找 Commander Arquien，选 Research facilities Memory Records。",
+      "从 verus03 169,256 向北到研究区 R&D-WISH，在 verus02 61,29 附近查找散落的纸堆，收集 5 份。",
+      "回报后听她旁边的播放器，结束后获得 Base 经验 150 万、Job 经验 100 万。"
+    ]
+  },
+  "Core_Collection": {
+    "title": "收集核心",
+    "revision": 87140,
+    "requires": "维鲁斯日常。交付时会收走身上全部 Power Control Device，超过 20 个的部分先存仓。",
+    "steps": [
+      "到 verus04 144,193 找 Ian Atnad 选第一项。击杀附近地图的机器人，收集 20 个动力控制装置。",
+      "回原处选第一项交付，获得 Base 经验 150 万、Job 经验 100 万。",
+      "如果 NPC 改约在雷根贝勒总部见面，从 lighthalzen 102,245 进入总部，上二层走到最右侧，过传送点找 lhz_in01 276,234 的守卫。和里面所有 NPC 交谈完成剧情。"
+    ]
+  },
+  "Eliminating_Risks": {
+    "title": "清除隐患",
+    "revision": 87140,
+    "requires": "维鲁斯日常，Base 140 起。",
+    "steps": [
+      "在 verus04 179,165 找 Commander Louis，选第三项 Eliminating Risks。",
+      "到维鲁斯中央广场分别击杀 15 只 Explorer Robot 和 15 只 Repair Robot。",
+      "回去选第三项交付，获得 Base 经验 150 万、Job 经验 100 万。"
+    ]
+  },
+  "Passage_Cleaning": {
+    "title": "清扫通道",
+    "revision": 87140,
+    "requires": "维鲁斯日常，Base 140 起，前置 To Phantasmagorika!。",
+    "steps": [
+      "在 verus04 179,165 找 Commander Louis 接取通道清扫。",
+      "讨伐 10 只 Recon Robot。",
+      "回报时选第二项 Passage Cleaning，获得 Base 经验 150 万、Job 经验 100 万。"
+    ]
+  },
+  "New_Power_Source": {
+    "title": "新动力源",
+    "revision": 87140,
+    "requires": "维鲁斯日常，带 10 个空瓶。",
+    "steps": [
+      "到维鲁斯中央广场 verus03 103,177 找 Lloyd。",
+      "点击附近的 Machine Remnants，用空瓶收集 10 瓶 Enriched Energy。",
+      "交回 Lloyd，获得 Base 经验 150 万、Job 经验 100 万。"
+    ]
+  },
+  "Krotzel's_Request": {
+    "title": "克罗采尔的委托",
+    "revision": 87140,
+    "requires": "首次逐人汇报，完成一次后解锁日常。",
+    "steps": [
+      "在 verus02 79,31 找 Krotzel。去 verus01 172,146 找 Trapp，回来报平安。",
+      "去 verus02 134,169 找 Photo Journalist，再向 Krotzel 汇报。",
+      "去西侧地图 verus01 41,103 找 Exhausted Journalist，任务对话里说的东侧有误。回 Krotzel 处领取 Base 经验 150 万、Job 经验 100 万。",
+      "之后做日常可以先找齐三人再回报，奖励 Base 经验 100 万、Job 经验 50 万。"
+    ]
+  },
+  "Police_Chief's_Request": {
+    "title": "警长的委托",
+    "revision": 87140,
+    "requires": "冷却 23 小时。一次处理一名警员的委托，也可选 later 跳到下一名。",
+    "steps": [
+      "找警长 Kesler（verus04 133,212）询问是否需要帮助。先找 Piffs（verus04 202,258），从灌木丛收集 10 份 Gathered Herbs 交给他。",
+      "找 Gerev（verus03 116,36），与地面紫心圆影 ??? 交互，解除 10 个陷阱后汇报。",
+      "找 Salgran（verus03 36,113），打掉地上 10 个 Illegal Promotions 再回报，每击只造成 1 点伤害。",
+      "找 Seiden（verus03 81,241），从 ??? 取得 10 个 Stone 交还。最后找警长选第二项，获得 100 万 Base 经验。"
+    ]
+  },
+  "Record_Piece": {
+    "title": "记录碎片",
+    "revision": 87140,
+    "requires": "需先从收集实验室记忆记录的任务取得 Record Piece #22691。",
+    "steps": [
+      "使用记录碎片，传送到过去的地下避难所监控室。",
+      "这里有 5 种可能的遭遇。和 NPC 交谈开始事件后才开始计算 22 小时冷却，后续分支见维鲁斯每日任务。"
+    ]
+  },
+  "2nd_OS_Search": {
+    "title": "第二次 OS 搜索",
+    "revision": 87143,
+    "requires": "完成 EP17.1 Illusion，Base 110 起，冷却 16 小时。",
+    "steps": [
+      "找 Operations Officer（sp_cor 160,55），选 Ready for 2nd OS Search。再次交谈进入副本。",
+      "依次清理五个据点。第一处包含 CP1 和 CP2，之后依次为 CP3 到 CP6。清空当前批次才会刷新下一批，A103-Capute 不必击杀。",
+      "清完 CP6 后等 Miguel 出现。初期斜向站位躲避十字火球，别把他拉出出生区域。",
+      "打完找附近平台上的 Rebellion Officer 领奖，再对话离开。"
+    ]
+  },
+  "Cor_Memorial": {
+    "title": "科尔纪念馆",
+    "revision": 87143,
+    "requires": "完成 EP17.1 Illusion，Base 110 起，冷却 16 小时。",
+    "steps": [
+      "在 sp_cor 113,130 找 Rebellion 选 Ready，再交谈进入。找 Elena 听取 Eliumina 的指示。",
+      "按小地图依次开 4 个箱子，清理周围机器。Bio Battery 和 Chemical Poison 不要求击杀，留意走远的魔物。",
+      "去帐篷找 Eliumina 接替 Elena 迎战 EL1_A17T。避开 Chemical Poison，毒云会伤害玩家并治疗首领。",
+      "击败首领后找 Elena 领奖离开。"
+    ]
+  },
+  "Get_Rid_of_the_Jejeling": {
+    "title": "讨伐 Jejeling",
+    "revision": 49680,
+    "requires": "完成戒备的村庄，Base 100 起，冷却 23 小时。",
+    "steps": [
+      "到马来港 malaya 264,76 找守卫 Rodel，加入 Jejeling Hunting Team。",
+      "消灭 20 只 Jejeling，再找 Rodel 交付，领取经验和 Lesser Agimat。"
+    ]
+  },
+  "Para_Market,_the_Eden_Group_Marketplace": {
+    "title": "伊甸园市场使用方法",
+    "revision": 86163,
+    "requires": "全服共享库存。部分商人只在指定时间营业。",
+    "steps": [
+      "在伊甸园 moc_para01 106,38 找 Para Market Tout 进入市场。",
+      "向商人购买道具。商店空白可能是售罄，周三休市时仍可能有个别商店营业。"
+    ]
+  },
+  "Glitch_in_Time": {
+    "title": "时间错位",
+    "revision": 38489,
+    "requires": "旧活动仅记载搜寻地点，奖励和后续交付不详。",
+    "steps": [
+      "在下列城市寻找异常 NPC，原页没有规定顺序。",
+      "Izlude、Payon、Aldebaran、Geffen、Yuno、Hugel、Alberta、Lighthalzen、Morroc、Einbroch、Einbech。"
+    ]
+  },
+  "Weekly_Turn-In_Events": {
+    "title": "每周讨伐交付",
+    "revision": 87295,
+    "requires": "Base 70 起。原页标注资料已过期，每周目标要以当期维护公告为准。",
+    "steps": [
+      "初次参加先完成安全问答。在伊甸园总部 moc_para01 29,35 找 Gramps。",
+      "按等级选档。Low TI 为 70 至 100，Mid TI 为 101 至 125，High TI 为 126 至 150。",
+      "每项狩猎 400 只指定魔物，达标后回去交付。接取有等级范围限制，交付时不限 Base 等级。"
+    ]
+  },
+  "Cavitar_Quest": {
+    "title": "沙比塔所在位置",
+    "revision": 48724,
+    "requires": "国际服社区数据库仅确认 NPC 和交易记录。iRO Wiki 任务页为空，等级、任务分支和奖励仍待核实。",
+    "steps": [
+      "在艾音贝希用 /navi einbech 97/167 找 Cavitar。",
+      "国际服交易记录列出 Phracon #1010，价格 1,000 Zeny。该记录不能证明完整任务的做法。"
+    ],
+    "community": "https://ragnaplace.com/en/ro/international/item/1010",
+    "partial": true
+  },
+  "Hunting_Board_Quests": {
+    "title": "讨伐看板任务",
+    "revision": 56612,
+    "requires": "可重复，同时可接多个目标。",
+    "steps": [
+      "向城镇看板 NPC 领取委托，每项在周边野外或地下城讨伐 150 只指定魔物。",
+      "组队时需能在屏幕内看到队友击杀才会计数。完成后回城找看板 NPC 领取经验，具体目标见各地看板表。"
+    ]
+  },
+  "WoE_Coin_Daily_Quests": {
+    "title": "WoE 公会币日常",
+    "revision": 48723,
+    "requires": "历史玩家记录，仅限 WoE TE 的 Gloria 公会地下城。iRO Wiki 任务页无正文，接交 NPC、当前开放状态和刷新时间未核实。",
+    "steps": [
+      "按 iRO Wiki 的 WoE TE 城堡表，先到 prt_gld 120,153 的训练版城堡区域入口。按所在城堡找地下城入口，例如 Gloria 1 的讲台在 96,200。",
+      "玩家记录提到两组讨伐。一组是骑士、牧师和铁匠，另一组是巫师、猎人和刺客。",
+      "记录中两组都写了 30 和每项 1 枚公会币。没有说明每种各 30 还是合计 30，请以角色任务栏为准。"
+    ],
+    "community": "https://www.youtube.com/watch?v=GLm0f_7vMEY",
+    "origin": "War_of_Emperium_Training_Edition",
+    "originRevision": 85504,
+    "partial": true
+  }
+}

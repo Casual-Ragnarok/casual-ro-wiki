@@ -32,7 +32,12 @@ def build():
         elif any(x in title.lower() for x in ('novice training', 'eden group', 'beginner', 'newbie')):
             group = 'start'
         routes = r.get('walkthroughs') or by_id.get(r.get('relatedRoute') or r.get('iroRoute'),r).get('walkthroughs',[])
+        if r.get('iroCoverage') in ('related','redirect'):
+            routes=[w for w in routes if w['title']==r['relatedTitle']]
         steps = [text for w in routes for text in [w['source']+' · '+w['title'],w['requires'],*(f'{n}. {s}' for n,s in enumerate(w['steps'],1))]]
+        if r.get('iroCoverage') in ('extract','related','redirect') and routes:
+            # Keep the home search lightweight. The linked guide contains every section.
+            steps=[routes[0]['title'],routes[0]['requires'],'打开攻略查看完整步骤。']
         add(group, r['region'] if r['region'] in ('kRO','iRO') else r['source'], guide(r)[0], '',
             ' · '.join([r['category'],'离线流程' if routes else r['mode'],*r['aliases']]),
             {'来源':routes[0]['source'] if routes else r['source'], '步骤':steps or r.get('steps'), '起点':None if routes else r.get('start')},

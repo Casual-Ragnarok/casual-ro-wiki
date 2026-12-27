@@ -242,7 +242,11 @@ def build():
         'unique_revisions':len({r['reading']['revision'] for r in articles}),
         'bilingual':sum(bool(r['reading'].get('zhBlocks')) for r in articles),
         'short_references':[r['id'] for r in articles if r['reading'].get('brief')],
-        'zh_routes':sum(w['source'].startswith('iRO Wiki') for r in rows for w in r.get('walkthroughs',[]))
+        'supplement':dict(Counter(r['iroCoverage'] for r in rows if 'iroCoverage' in r)),
+        'evidence_gaps':{r['id']:r['iroNote'] for r in rows if r.get('iroCoverage')=='missing'},
+        'partial_routes':[r['id'] for r in rows if r.get('iroCoverage')=='partial'],
+        'reference_only':[r['id'] for r in rows if r.get('iroCoverage')=='reference'],
+        'zh_routes':sum(w['source'].startswith(('iRO Wiki','iRO 官方','iRO 社区')) and r.get('iroCoverage') not in ('extract','partial') for r in rows for w in r.get('walkthroughs',[]))
     }
     docs={doc['key']:doc for r in rows for doc in r.get('documents',[])}
     report['job_documents']={'files':len(docs),'pages':sum(doc['pages'] for doc in docs.values())}
@@ -253,6 +257,9 @@ def build():
                             'missing_job_guides':[r['id'] for r in rows if r['id'].startswith('kr.job.') and not r.get('walkthroughs')]}
     missing=[r for r in rows if not r.get('walkthroughs') and not r.get('relatedRoute') and
              r['category'] in ('一转','二转','三转','四转','转职','扩展职业','副本相关','任务相关','日常相关','准入相关','任务技能')]
+    report['walkthroughs']['without_route_by_category']=dict(Counter(r['category'] for r in missing))
+    missing=[r for r in missing if r.get('iroCoverage')!='reference']
+    missing.extend(r for r in rows if r.get('iroCoverage')=='partial')
     report['walkthroughs']['pending_by_category']=dict(Counter(r['category'] for r in missing))
     (ROOT/'sources/coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf8',newline='\n')
     raw=json.dumps(rows,ensure_ascii=False,indent=2)+'\n'

@@ -10,6 +10,9 @@ async def run():
             await client.initialize()
             tools=(await client.list_tools()).tools
             assert len(tools)==15 and all(t.annotations.readOnlyHint for t in tools)
+            snapshot=json.loads((Path(__file__).resolve().parents[2]/'database/casualro-dlc.json').read_text('utf8'))
+            recycling=next(r for r in snapshot['guides'] if r['dlc']=='0205' and '材料回收' in r['title'])
+            assert recycling['status'] in ('formal','sweep')
             for name,args,expected in [
                 ('dlc_search',dict(query='0209-0042',view='modules'),'战神之塔'),
                 ('pokemon_search',dict(query='31159',group='mobs',map_name='um_fild04'),'Lv. 67'),
@@ -22,7 +25,7 @@ async def run():
                 ('dlc_search',dict(query='P点兑换Zeny',view='guides',map_name='yuno',limit=1),'确认兑换'),
                 ('dlc_search',dict(query='挣取 P 点',view='guides',status='configured',limit=1),'摆摊暂停'),
                 ('dlc_search',dict(query='等级福利',view='guides',limit=1),'福利发放员'),
-                ('dlc_search',dict(query='材料回收',view='guides',status='sweep'),'仁慈的无名'),
+                ('dlc_search',dict(query='材料回收',view='guides',status=recycling['status']),'仁慈的无名'),
                 ('guide_search',dict(keywords='国际服赚钱攻略',limit=1),'草莓'),
                 ('guide_search',dict(keywords='本服铠甲隐藏附魔',limit=1),'36/50'),
                 ('guide_search',dict(keywords='本服惊声尖叫前置',step=2,limit=1),'181,172'),
@@ -135,6 +138,9 @@ async def run():
                 ('item_lookup',dict(query='ra:item:952'),'TF_SPRINKLESAND'),
                 ('guide_search',dict(keywords='Faceworm_Nest',limit=1),'reference_coordinates'),
                 ('iro_instance',dict(page='Airship_Crash'),'development'),
+                ('guide_search',dict(keywords='国际服清除隐患',limit=1),'verus04 179,165'),
+                ('guide_search',dict(keywords='国际服飞空艇坠落地',limit=1),'dali02 137/86'),
+                ('guide_search',dict(keywords='本服沙比塔',limit=1),'einbech 97,167'),
                 ('iro_instance',dict(page='Infinity_Space'),'cmd_fild07'),
                 ('iro_instance',dict(page='Faceworm_Nest'),'dali'),
                 ('iro_skill_quest',dict(page='Knight_Skill_Quest'),'prontera'),

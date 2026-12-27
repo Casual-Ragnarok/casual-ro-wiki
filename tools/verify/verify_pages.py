@@ -19,6 +19,7 @@ def read(name):
     return json.loads((SITE / name).read_text('utf8'))
 
 
+assert (SITE / 'content/community/iro/GFDL-1.3.txt').is_file()
 for entry in ('index.html', 'guides.html'):
     html = (SITE / entry).read_text('utf8')
     assert '<script src=' not in html and len(html.encode()) < 400_000, entry
