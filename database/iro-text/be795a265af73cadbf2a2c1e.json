@@ -1,0 +1,409 @@
+{
+  "url": "https://irowiki.org/wiki/Drop_System",
+  "revision": 86782,
+  "history": "https://irowiki.org/wiki/Drop_System?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "The Drop System is the manner in which items from monsters are randomly \"dropped\" when that monster is killed. Each monster has a maximum of 8 items in their \"Drop Table\" which they can drop. Each item has separate rate at which it is dropped. For example, a card may drop at a rate of .02% but a more common item such as an Apple may have a drop rate of 25%. Several factors affect the rate at which items are dropped: Base drop rate of the item from that monster, server drop rates, the level difference between the player and monster, and the use of any items or skills by the player that affect drop rates (Cards, Bubble Gum, etc.)."
+    ],
+    [
+      "h2",
+      "Priority"
+    ],
+    [
+      "p",
+      "When a monster is killed, the person who did the most damage to that monster has priority over others to pick up any items that dropped from it. For a period of time, only that player can pick up the items."
+    ],
+    [
+      "p",
+      "When in a Party using the item share option, items are distributed to all players in the party regardless of who picks them up, although the players doing the most damage to the monsters will get items more often than those who aren't. (Example: Player A picks up an item, but it is added to Player B's inventory)."
+    ],
+    [
+      "h2",
+      "Level Factor"
+    ],
+    [
+      "div",
+      "This feature is currently disabled on iRO. / When it becomes available again, this notice will be removed."
+    ],
+    [
+      "p",
+      "When hunting monsters for loot, the player's level will have an impact on the drop rate of items from that monster. There is only a narrow range in which the item drop rate is the same as the server's drop rate setting."
+    ],
+    [
+      "li",
+      "Note: MVP reward items and their regular drops are speculated to be unaffected."
+    ],
+    [
+      "tr",
+      "Difference in Base Level / Above/Below Monster Level | Drop Rate / From Monster"
+    ],
+    [
+      "tr",
+      "30 levels above monster or more | 50%"
+    ],
+    [
+      "tr",
+      "+ 15 ~ 29 | 60%"
+    ],
+    [
+      "tr",
+      "+ 10 ~ 14 | 75%"
+    ],
+    [
+      "tr",
+      "+ 6 ~ 9 | 90%"
+    ],
+    [
+      "tr",
+      "+ 1 ~ 5 | 100%"
+    ],
+    [
+      "tr",
+      "Equal | 100%"
+    ],
+    [
+      "tr",
+      "- 1 ~ 10 | 100%"
+    ],
+    [
+      "tr",
+      "- 11 ~ 13 | 75%"
+    ],
+    [
+      "tr",
+      "15 levels below monster or more | 50%"
+    ],
+    [
+      "h2",
+      "Other Modifiers"
+    ],
+    [
+      "h3",
+      "NPC Buffs"
+    ],
+    [
+      "li",
+      "22907.png Edward Zonda Calling Bell: 100% (30 minutes, twice a day). Will offer the 24 hours duration of the buff at a cost of 6909.png 10 Nyangvine."
+    ],
+    [
+      "li",
+      "22908.png Elise Zonda Calling Bell: 100% (30 minutes, twice a day). Will offer the 24 hours duration of the buff at a cost of 6909.png 10 Nyangvine."
+    ],
+    [
+      "h3",
+      "Consumables"
+    ],
+    [
+      "li",
+      "12210.png Bubble Gum: 100% (30 minutes)"
+    ],
+    [
+      "li",
+      "12441.png Old Bubble Gum: 100% (30 minutes)"
+    ],
+    [
+      "li",
+      "12412.png HE Bubble Gum: 200% (15 minutes)"
+    ],
+    [
+      "li",
+      "100913.png Kafra Buff (7 Days): 50% for 7 days (168 hours) stackable with gums"
+    ],
+    [
+      "h3",
+      "Equipments"
+    ],
+    [
+      "h4",
+      "Headgear Upper"
+    ],
+    [
+      "li",
+      "401019.png [S2] Issgard Helmet [1] 10% VIP"
+    ],
+    [
+      "li",
+      "19135.png Spirit of Chung E: 1% per 2 upgrade levels of the item."
+    ],
+    [
+      "h4",
+      "Headgear Middle"
+    ],
+    [
+      "li",
+      "410496.png [S2] Authority of Issgard-VG [1] 15%"
+    ],
+    [
+      "li",
+      "410493.png [S2] Authority of Issgard [1] 5%"
+    ],
+    [
+      "li",
+      "19117.png Poring Sunglasses: 5%"
+    ],
+    [
+      "li",
+      "19118.png Poring Sunglasses+ [1]: 4%"
+    ],
+    [
+      "li",
+      "22101.png Angel Poring Shoes [1] + 19117.png Poring Sunglasses: when equipped together additional item drop-rate + 5%"
+    ],
+    [
+      "li",
+      "22101.png Angel Poring Shoes [1] + 19118.png Poring Sunglasses+ [1]: when equipped together additional item drop-rate + 4%"
+    ],
+    [
+      "h4",
+      "Headgear Lower"
+    ],
+    [
+      "li",
+      "420605.png True Gangster Scarf: 15%"
+    ],
+    [
+      "li",
+      "19095.png Happy Balloon: 10%"
+    ],
+    [
+      "li",
+      "15972.png [Event] Happy Balloon: 10%. Account Bound."
+    ],
+    [
+      "li",
+      "19143.png Poring Balloon: 5%"
+    ],
+    [
+      "li",
+      "19146.png Marin Balloon: 5%"
+    ],
+    [
+      "li",
+      "19147.png Drops Balloon: 5%"
+    ],
+    [
+      "li",
+      "19148.png Santa Poring Balloon: 5%"
+    ],
+    [
+      "li",
+      "19149.png Poporing Balloon: 5%"
+    ],
+    [
+      "li",
+      "19150.png Metalring Balloon: 5%"
+    ],
+    [
+      "li",
+      "19151.png Devilring Balloon: 5%"
+    ],
+    [
+      "li",
+      "19152.png Angelring Balloon: 5%"
+    ],
+    [
+      "li",
+      "19153.png Ghostring Balloon: 5%"
+    ],
+    [
+      "li",
+      "19154.png Arch Angelring Balloon: 5%"
+    ],
+    [
+      "li",
+      "5597.png Bubble Gum in Mouth: 5% (VIP required)"
+    ],
+    [
+      "li",
+      "5394.png Chewing Gum: when receiving Physical Damage gives 75% item drop chance increase effect for 1 minute (overrides any Bubble Gum consumable effects)"
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450498.png [S2] Issgard Armor-VG [1] 10%, Grade A +20%"
+    ],
+    [
+      "li",
+      "450499.png [S2] Issgard Robe-VG [1] 10%, Grade A +20%"
+    ],
+    [
+      "li",
+      "450514.png Crimson Suit [1]: 7%."
+    ],
+    [
+      "li",
+      "450466.png 22nd Anniversary Armor [1]: 5%. Account Bound."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "Skill-enchanted 20706.png Amistr Bag: 1% per 2 upgrade levels of the item"
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "22051.png Lamor Shoes [1]: 10% (VIP required)"
+    ],
+    [
+      "li",
+      "22069.png Lian Shoes [1]: 10% (VIP required)"
+    ],
+    [
+      "li",
+      "22061.png Lumiere Shoes [1]: 10% (VIP required)"
+    ],
+    [
+      "li",
+      "22055.png Sharel Shoes [1]: 10% (VIP required)"
+    ],
+    [
+      "li",
+      "22049.png Sol Shoes [1]: 10% (VIP required)"
+    ],
+    [
+      "li",
+      "22057.png Flower Shoes [1]: 10% VIP"
+    ],
+    [
+      "h4",
+      "Shield"
+    ],
+    [
+      "li",
+      "460106.png Kitten Shield [1]: 1% every 10 levels."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490681.png Love Ring [1] + 490720.png Ring of Hatred [1]: 20% set effect."
+    ],
+    [
+      "h4",
+      "Costume"
+    ],
+    [
+      "li",
+      "31420.png Costume Shining Santa Poring: 15% (the effect is active only during the month of December)"
+    ],
+    [
+      "li",
+      "480609.png [S2] Costume Dimensional Sword [1] Season Limited 15%"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "li",
+      "Ore Discovery"
+    ],
+    [
+      "h2",
+      "Calculation"
+    ],
+    [
+      "div",
+      "This quest/feature is only available or customized on iRO.Players on other servers should note that some of the following information may not be applicable to their server."
+    ],
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "h3",
+      "Formula"
+    ],
+    [
+      "p",
+      "BaseDropRateMod"
+    ],
+    [
+      "pre",
+      "[BaseDropRateMod] = floor[[BaseDropRate] * (100% + [VIP-DropRateBonus] + [GearDropRateBonus] + [ServerDropRateBonus] + [ItemDropRateBonus])]"
+    ],
+    [
+      "p",
+      "FinalDropRate"
+    ],
+    [
+      "pre",
+      "[FinalDropRate] = [BaseDropRateMod] + 0.01%"
+    ],
+    [
+      "h3",
+      "Example"
+    ],
+    [
+      "p",
+      "Card drop rate calculation, assuming a VIP player using HE Bubble Gum with no other bonus:"
+    ],
+    [
+      "p",
+      "[BaseDropRate] = 0.01%"
+    ],
+    [
+      "p",
+      "[VIP-DropRateBonus] = 50%"
+    ],
+    [
+      "p",
+      "[GearDropRateBonus] = 0%"
+    ],
+    [
+      "p",
+      "[ServerDropRateBonus] = 0%"
+    ],
+    [
+      "p",
+      "[ItemDropRateBonus] = 200% (HE Bubble Gum)"
+    ],
+    [
+      "p",
+      "The formula then yields:"
+    ],
+    [
+      "pre",
+      "BaseDropRateMod = floor [0.01% * (100% + 50% + 0% + 0% + 200%)] = floor [0.035%] = 0.03%"
+    ],
+    [
+      "pre",
+      "FinalDropRate = 0.03% + 0.01% = 0.04%"
+    ],
+    [
+      "h3",
+      "Note"
+    ],
+    [
+      "li",
+      "There is a cap of 90% drop chance on items boosted by anything except database edits. That means if an item has a 50% chance to drop and it receives a 300% bonus, it will still be capped at 90% instead of 100%."
+    ],
+    [
+      "h2",
+      "Past Occasions Using Drop System"
+    ],
+    [
+      "li",
+      "2011 St. Patrick's Day Event."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

@@ -1,0 +1,932 @@
+{
+  "sections": [
+    {
+      "title": "New Poison Gas Research",
+      "anchor": "New_Poison_Gas_Research"
+    },
+    {
+      "title": "Unusual Mineral Research 1",
+      "anchor": "Unusual_Mineral_Research_1"
+    },
+    {
+      "title": "Unusual Mineral Research 2",
+      "anchor": "Unusual_Mineral_Research_2"
+    },
+    {
+      "title": "Abyssmal Research",
+      "anchor": "Abyssmal_Research"
+    },
+    {
+      "title": "Mine Bug Research",
+      "anchor": "Mine_Bug_Research"
+    },
+    {
+      "title": "Ores",
+      "anchor": "Ores"
+    },
+    {
+      "title": "Dynite Exchanger",
+      "anchor": "Dynite_Exchanger"
+    },
+    {
+      "title": "Refine Dynites",
+      "anchor": "Refine_Dynites"
+    },
+    {
+      "title": "Dynite Shop",
+      "anchor": "Dynite_Shop"
+    },
+    {
+      "title": "Exchange Dynite Equipment",
+      "anchor": "Exchange_Dynite_Equipment"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "HIT",
+    "Flee",
+    "ATK"
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbech.png",
+      "alt": "einbech.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbech.png",
+      "alt": "einbech.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ein_dun02.png",
+      "alt": "ein_dun02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/ff/Train.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Train.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e6/EIN3_ENTRANCE_MINIMAP.png",
+      "alt": "",
+      "section": "",
+      "caption": "F3 Dungeon Entrance",
+      "link": "https://irowiki.org/wiki/File:EIN3_ENTRANCE_MINIMAP.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/79/EIN3_ENTRANCE_ACCESS.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:EIN3_ENTRANCE_ACCESS.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/ce/EIN3_DAILY_NPC.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:EIN3_DAILY_NPC.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbech.png",
+      "alt": "einbech.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/fb/EIN3_DAILY_1.png",
+      "alt": "",
+      "section": "New Poison Gas Research",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:EIN3_DAILY_1.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c0/EIN3_DAILY_2.png",
+      "alt": "",
+      "section": "Unusual Mineral Research 1",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:EIN3_DAILY_2.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d0/EIN3_DAILY_3.png",
+      "alt": "",
+      "section": "Unusual Mineral Research 2",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:EIN3_DAILY_3.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b9/EIN3_DAILY_4.png",
+      "alt": "",
+      "section": "Abyssmal Research",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:EIN3_DAILY_4.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/62/EIN3_DAILY_5.png",
+      "alt": "",
+      "section": "Mine Bug Research",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:EIN3_DAILY_5.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20592.png",
+      "alt": "20592.png",
+      "section": "Mine Bug Research",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20593.png",
+      "alt": "20593.png",
+      "section": "Mine Bug Research",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20602.png",
+      "alt": "20602.png",
+      "section": "Mine Bug Research",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20594.png",
+      "alt": "20594.png",
+      "section": "Mine Bug Research",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20595.png",
+      "alt": "20595.png",
+      "section": "Mine Bug Research",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20596.png",
+      "alt": "20596.png",
+      "section": "Mine Bug Research",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20597.png",
+      "alt": "20597.png",
+      "section": "Mine Bug Research",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20603.png",
+      "alt": "20603.png",
+      "section": "Mine Bug Research",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20598.png",
+      "alt": "20598.png",
+      "section": "Mine Bug Research",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20600.png",
+      "alt": "20600.png",
+      "section": "Mine Bug Research",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20601.png",
+      "alt": "20601.png",
+      "section": "Mine Bug Research",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/7/75/MVP.png/50px-MVP.png",
+      "alt": "",
+      "section": "Mine Bug Research",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:MVP.png",
+      "variants": "/w/images/7/75/MVP.png 2x",
+      "original": "https://irowiki.org/w/images/7/75/MVP.png"
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/25809.png",
+      "alt": "25809.png",
+      "section": "Ores",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/25810.png",
+      "alt": "25810.png",
+      "section": "Ores",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/25811.png",
+      "alt": "25811.png",
+      "section": "Ores",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/25812.png",
+      "alt": "25812.png",
+      "section": "Ores",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/25813.png",
+      "alt": "25813.png",
+      "section": "Ores",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/9517.png",
+      "alt": "9517.png",
+      "section": "Ores",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/25814.png",
+      "alt": "25814.png",
+      "section": "Ores",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbech.png",
+      "alt": "einbech.png",
+      "section": "Dynite Exchanger",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32248.png",
+      "alt": "32248.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32250.png",
+      "alt": "32250.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32251.png",
+      "alt": "32251.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32250.png",
+      "alt": "32250.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32251.png",
+      "alt": "32251.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32249.png",
+      "alt": "32249.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32251.png",
+      "alt": "32251.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32250.png",
+      "alt": "32250.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32250.png",
+      "alt": "32250.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32251.png",
+      "alt": "32251.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32250.png",
+      "alt": "32250.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32251.png",
+      "alt": "32251.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/9514.png",
+      "alt": "9514.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/9529.png",
+      "alt": "9529.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/9514.png",
+      "alt": "9514.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/9529.png",
+      "alt": "9529.png",
+      "section": "Dynite Shop",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1867.png",
+      "alt": "1867.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2058.png",
+      "alt": "2058.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13346.png",
+      "alt": "13346.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16099.png",
+      "alt": "16099.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18190.png",
+      "alt": "18190.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/21054.png",
+      "alt": "21054.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/26162.png",
+      "alt": "26162.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/26215.png",
+      "alt": "26215.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28045.png",
+      "alt": "28045.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28140.png",
+      "alt": "28140.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28635.png",
+      "alt": "28635.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28771.png",
+      "alt": "28771.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28772.png",
+      "alt": "28772.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32026.png",
+      "alt": "32026.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32110.png",
+      "alt": "32110.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32303.png",
+      "alt": "32303.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32352.png",
+      "alt": "32352.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/550006.png",
+      "alt": "550006.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300001.png",
+      "alt": "300001.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4062.png",
+      "alt": "4062.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300002.png",
+      "alt": "300002.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4334.png",
+      "alt": "4334.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300003.png",
+      "alt": "300003.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4337.png",
+      "alt": "4337.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300004.png",
+      "alt": "300004.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4339.png",
+      "alt": "4339.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300005.png",
+      "alt": "300005.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4335.png",
+      "alt": "4335.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300006.png",
+      "alt": "300006.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4336.png",
+      "alt": "4336.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300007.png",
+      "alt": "300007.png",
+      "section": "Exchange Dynite Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Ein3",
+  "revision": 81749,
+  "fetched": "2026-12-27T11:14:58+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "180"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "20 Poisonous 20 Toxious"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "27,512,240 Base EXP"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "19,258,560 Job EXP"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "180"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "20 Green Mineral 20 Red Mineral"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "27,836,640 Base EXP"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "19,485,600 Job EXP"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "180"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "20 White Mineral 20 Purple Mineral"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "27,838,400 Base EXP"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "19,486,880 Job EXP"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "180"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "10 Abyssman"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "6,938,800 Base EXP"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "4,857,160 Job EXP"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "180"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "10 White Porcellio 10 Jeweliant"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "13,854,240 Base EXP"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "9,697,960 Job EXP"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "einbech",
+      231,
+      272
+    ],
+    [
+      "einbech",
+      138,
+      252
+    ],
+    [
+      "ein_dun02",
+      16,
+      250
+    ],
+    [
+      "einbech",
+      143,
+      244
+    ],
+    [
+      "einbech",
+      149,
+      257
+    ]
+  ],
+  "entities": {
+    "item": {
+      "32248": "Safety Pendant R [1]",
+      "32250": "Safety Epaulet R [1]",
+      "32251": "Safety Epaulet B [1]",
+      "32249": "Safety Pendant B [1]",
+      "1867": "Safety Knuckle [2]",
+      "2058": "Detecting Staff [2]",
+      "13346": "Grinder Huuma Shuriken [2]",
+      "16099": "Rubber Hammer [2]",
+      "18190": "Bolt Shooter [2]",
+      "21054": "Claw Sword [2]",
+      "26162": "Welding Wand [2]",
+      "26215": "Safety Whip [2]",
+      "28045": "Bolt Crusher [2]",
+      "28140": "Saw Axe [2]",
+      "28635": "Safety Manual [2]",
+      "28771": "Metal Detector Mk47 [2]",
+      "28772": "Jewel Detector Mk47 [2]",
+      "32026": "Blocking Spear [2]",
+      "32110": "Safety Lute [2]",
+      "32303": "Bolt Revolver [2]",
+      "32352": "Safety Saber [2]",
+      "550006": "Safety Foxtail [2]",
+      "300001": "Poisonous Card",
+      "4062": "Anacondaq Card",
+      "300002": "Toxious Card",
+      "4334": "Noxious Card",
+      "300003": "White Porcellio Card",
+      "4337": "Porcellio Card",
+      "300004": "Neo Mineral Card",
+      "4339": "Mineral Card",
+      "300005": "Abyssman Card",
+      "4335": "Pitman Card",
+      "300006": "Jeweliant Card",
+      "4336": "Ungoliant Card",
+      "300007": "Jungoliant Card"
+    }
+  }
+}

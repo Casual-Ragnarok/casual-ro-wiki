@@ -1,0 +1,33 @@
+{
+  "revision": 75115,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "本游戏中以两个核心定义来应对攻击,一个是基本攻击,另一个是批判攻击. 每次攻击都略有不同,基本上都是技能,但必须始终遵守两项规则。 攻击只能是短或长的射程,并且它只会被认为是物理攻击,这意味着它只会使用ATK作为起点. All multipliers below are considered as Tier 3 Multipliers.",
+    "基本攻击",
+    "这是指没有任何关键打击要素的攻击。",
+    "公式",
+    "短程",
+    "floor[floor[floor[floor[floor[floor[ATK × MeleeMultiplier] × DamageMultiplier] × HardDEFReduction] - SoftDEF] × FinalDamageMultiplier] × FinalDamageReduction]",
+    "长距离",
+    "floor[floor[floor[floor[floor[floor[floor[ATK × RangedMultiplier] × RangedReduction] × DamageMultiplier] × HardDEFReduction] - SoftDEF] × FinalDamageMultiplier] × FinalDamageReduction]",
+    "关键攻击",
+    "这是指含有额外破坏倍数的攻击. 也值得注意的是,一次关键的攻击将永远使用你的ATK基地的最大值. 任何与关键罢工的差别将来自 \" 超级升级 \" 差异。",
+    "公式",
+    "短程",
+    "floor[floor[floor[floor[floor[floor[floor[floor[ATK × CriticalMultiplier] × MeleeMultiplier] × DamageMultiplier] × HardDEFReduction] - SoftDEF] × BaseCriticalMultiplier] × FinalDamageMultiplier] × FinalDamageReduction]",
+    "长距离",
+    "floor[floor[floor[floor[floor[floor[floor[floor[floor[ATK × CriticalMultiplier] × RangedMultiplier] × RangedReduction] × DamageMultiplier] × HardDEFReduction] - SoftDEF] × BaseCriticalMultiplier] × FinalDamageMultiplier] × FinalDamageReduction]",
+    "备注",
+    "倍增机,见雷根贝勒铁卫卡片 #300263。",
+    "范围倍增机,见邪骸弓箭手卡片 #4094,愤懑邪骸弓箭手卡片 #27086.",
+    "幅度缩小,见锹形虫卡片 #4045。",
+    "破坏倍增机,见猎鹰眼,狂热,热巴雷尔,动力-冲力,斯皮尔迪纳摩.",
+    "硬DEF 降级,见Hard DEF.",
+    "软DEF,见Soft DEF.",
+    "最终的重复式游戏机,见Dark Claw,高级 Katar Mastery",
+    "高级 Katar 高级 Mastery 堆栈 与其他 最终 降级 多重 器 相乘( 并单独下)",
+    "最终降级,见能源大衣,精神力量,斯多普.",
+    "临界倍数器,见玩具士兵卡片 #4297.",
+    "基础多倍制,这个值被设定为1.4,是区别基本和关键攻击的破坏而没有任何临界多倍制."
+  ]
+}

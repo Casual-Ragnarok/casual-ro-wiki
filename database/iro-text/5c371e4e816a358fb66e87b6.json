@@ -1,0 +1,117 @@
+{
+  "url": "https://irowiki.org/wiki/Attacks",
+  "revision": 75115,
+  "history": "https://irowiki.org/wiki/Attacks?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "Attacks are dealt with in this game by two core definitions, a basic attack and a critical attack. Each attack is slightly different and are essentially skills unto their own right, however there are two rules that must always be followed. An attack can only be either short or long ranged and it will only ever be considered a physical attack, which means it will only use ATK as its starting point. All multipliers below are considered as Tier 3 Multipliers."
+    ],
+    [
+      "h2",
+      "Basic Attack"
+    ],
+    [
+      "p",
+      "This refers to an attack which does not contain any critical strike elements."
+    ],
+    [
+      "h3",
+      "Formula"
+    ],
+    [
+      "p",
+      "Short-Ranged"
+    ],
+    [
+      "pre",
+      "floor[floor[floor[floor[floor[floor[ATK × MeleeMultiplier] × DamageMultiplier] × HardDEFReduction] - SoftDEF] × FinalDamageMultiplier] × FinalDamageReduction]"
+    ],
+    [
+      "p",
+      "Long-Ranged"
+    ],
+    [
+      "pre",
+      "floor[floor[floor[floor[floor[floor[floor[ATK × RangedMultiplier] × RangedReduction] × DamageMultiplier] × HardDEFReduction] - SoftDEF] × FinalDamageMultiplier] × FinalDamageReduction]"
+    ],
+    [
+      "h2",
+      "Critical Attack"
+    ],
+    [
+      "p",
+      "This refers to an attack which contains additional damage multipliers. It is also worth noting that a critical attack will always use the maximum of your base ATK. Any variance from a critical strike will come from the Over Upgrade Variance."
+    ],
+    [
+      "h3",
+      "Formula"
+    ],
+    [
+      "p",
+      "Short-Ranged"
+    ],
+    [
+      "pre",
+      "floor[floor[floor[floor[floor[floor[floor[floor[ATK × CriticalMultiplier] × MeleeMultiplier] × DamageMultiplier] × HardDEFReduction] - SoftDEF] × BaseCriticalMultiplier] × FinalDamageMultiplier] × FinalDamageReduction]"
+    ],
+    [
+      "p",
+      "Long-Ranged"
+    ],
+    [
+      "pre",
+      "floor[floor[floor[floor[floor[floor[floor[floor[floor[ATK × CriticalMultiplier] × RangedMultiplier] × RangedReduction] × DamageMultiplier] × HardDEFReduction] - SoftDEF] × BaseCriticalMultiplier] × FinalDamageMultiplier] × FinalDamageReduction]"
+    ],
+    [
+      "h2",
+      "Notes"
+    ],
+    [
+      "li",
+      "MeleeMultiplier, See Rekenber Guard Card."
+    ],
+    [
+      "li",
+      "RangedMultiplier, See Archer Skeleton Card, Resentful Soldier Card."
+    ],
+    [
+      "li",
+      "RangedReduction, See Horn Card."
+    ],
+    [
+      "li",
+      "DamageMultiplier, See Falcon Eyes, Frenzy, Heat Barrel, Power-Thrust, Spear Dynamo."
+    ],
+    [
+      "li",
+      "HardDEFReduction, See Hard DEF."
+    ],
+    [
+      "li",
+      "SoftDEF, See Soft DEF."
+    ],
+    [
+      "li",
+      "FinalDamageMultiplier, See Dark Claw, Advanced Katar Mastery"
+    ],
+    [
+      "li",
+      "Advanced Katar Mastery stacks multiplicatively (and is also floored separately) with other FinalDamageMultipliers"
+    ],
+    [
+      "li",
+      "FinalDamageReduction, See Energy Coat, Mental Strength, Stoop."
+    ],
+    [
+      "li",
+      "CriticalMultiplier, See Cruiser Card."
+    ],
+    [
+      "li",
+      "BaseCriticalMultiplier, This value is set to 1.4 and is what differentiates the damage of a basic and critical attack without any CriticalMultiplier."
+    ]
+  ]
+}

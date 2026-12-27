@@ -1,0 +1,549 @@
+{
+  "url": "https://irowiki.org/wiki/Guild_Dungeon_Investment_System",
+  "revision": 66873,
+  "history": "https://irowiki.org/wiki/Guild_Dungeon_Investment_System?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "Information"
+    ],
+    [
+      "li",
+      "The investment system for Guild Dungeons was implemented on the main servers on August 7th, 2012."
+    ],
+    [
+      "li",
+      "Guilds owning a castle may invest in their castle using the Cat Paw Merchant located in their castle."
+    ],
+    [
+      "li",
+      "Players not in a guild may invest in the dungeons realms by talking to the Cat Paw Merchant located in each realm."
+    ],
+    [
+      "li",
+      "There are 2 ways to invest, with Zeny or with items."
+    ],
+    [
+      "li",
+      "Investments for Guild Dungeons are used to open floor 2 of the guild dungeon and the Hall of Abyss."
+    ],
+    [
+      "li",
+      "Floor 2 of the guild dungeon will open when a minimum of 20,000,000 Zeny has been invested for that realm."
+    ],
+    [
+      "li",
+      "Hall of Abyss will open for that realm when the minimum of 70,000,000 Zeny has been achieved."
+    ],
+    [
+      "li",
+      "The Zeny invested into each castle in the realm and by the public is added up for these achievements."
+    ],
+    [
+      "p",
+      "Notes: The investment period normally begins a few hours after maintenance (Thursday 6:00 PM PDT) and ends at Monday 1:00 PM PDT. The dungeons will open approximately 3 days later when the investment period ends."
+    ],
+    [
+      "h2",
+      "Locating Investment NPC's"
+    ],
+    [
+      "p",
+      "The location of the investment NPC's are as follows:"
+    ],
+    [
+      "tr",
+      "Realm | Coordinates |  | Realm | Coordinates"
+    ],
+    [
+      "tr",
+      "Valkyrie Realm | (prt_gld 158/96) prt_gld.png |  | Britoniah Realm | (gef_fild13 187/208) gef_fild13.png"
+    ],
+    [
+      "tr",
+      "Balder Realm / (Greenwood Lake) | (pay_gld 203/189) pay_gld.png |  | Luina Realm | (alde_gld 186/157) alde_gld.png"
+    ],
+    [
+      "p",
+      "You may refer to this section for locations of castle realms."
+    ],
+    [
+      "h2",
+      "Investing with Zeny"
+    ],
+    [
+      "li",
+      "Speak with the Cat Paw Merchant Guild in the realm you wish to invest in (prt_gld 158/96) prt_gld.png (below the fountain)."
+    ],
+    [
+      "li",
+      "Select I want to invest in this area."
+    ],
+    [
+      "li",
+      "Select Invest with Zeny."
+    ],
+    [
+      "li",
+      "You will then be given the option of units in 1, 10, 50, or another amount you can choose (1-200)."
+    ],
+    [
+      "li",
+      "Each unit will be rewarded as a Thanks Invest Ticket."
+    ],
+    [
+      "li",
+      "Each unit represents 10,000 Zeny"
+    ],
+    [
+      "li",
+      "These tickets are account-bound and can be redeemed for items later on."
+    ],
+    [
+      "h2",
+      "Investing with Items"
+    ],
+    [
+      "li",
+      "Speak with Namis (prt_gld 145/255) prt_gld.png ."
+    ],
+    [
+      "li",
+      "Select What do you need? I'll invest!"
+    ],
+    [
+      "li",
+      "Select the Event_0# Items of choice."
+    ],
+    [
+      "li",
+      "Select the items you wish to invest."
+    ],
+    [
+      "li",
+      "Investing items will be rewarded as Cats Invest Certificate."
+    ],
+    [
+      "li",
+      "Certificates can be given to the Cat Paw Merchant in the realm in exchange for 10 Thanks Invest Ticket, which can be redeemed for items later on."
+    ],
+    [
+      "li",
+      "Each Cats Invest Certificate is equal to a value of 100,000 Zeny for investing."
+    ],
+    [
+      "li",
+      "Certificates and tickets are account-bound ."
+    ],
+    [
+      "li",
+      "The conversion chart for investment items to certificates is below:"
+    ],
+    [
+      "h3",
+      "Event_01 Items"
+    ],
+    [
+      "tr",
+      "Item | Amount | # of Cert. | List Name |  | Item | Amount | # of Cert. | List Name |  | Item | Amount | # of Cert. | List Name | "
+    ],
+    [
+      "tr",
+      "6326.png Piece of Queen's Wing | 2 | 1 | Wings of the Insect Queen |  | 7754.png Broken Crown | 2 | 1 | Crown of the Fly King |  | 7451.png Fire Dragon Scale | 2 | 1 | I hear Dragon Scales are tough 01"
+    ],
+    [
+      "tr",
+      "7020.png Mother's Nightmare | 3 | 1 | The meaning of the Mother's Nightmare |  | 7300.png Gemstone | 5 | 1 | To refine ore |  | 968.png Heroic Emblem | 5 | 1 | Hekekek Orcs, Orcs!!"
+    ],
+    [
+      "tr",
+      "7169.png Ba Gua | 3 | 1 | Study of Yin-Yang |  | 7113.png Broken Pharaoh Emblem 7114.png Masque of Tutankhamen | 3 | 1 | Secrets of the Pyramid King |  | 7513.png Pocket Watch | 2 | 1 | Tick-tock the time goes"
+    ],
+    [
+      "tr",
+      "7018.png Young Twig | 3 | 1 | Planting trees on Mellow Island |  | 7211.png Fragment of Rossata Stone | 5 | 1 | Ancient language research |  | 7036.png Fang of Hatii | 5 | 1 | Weapons made of sharp teeth"
+    ],
+    [
+      "tr",
+      "750.png Baphomet Doll | 3 | 1 | Toy boss doll 01 |  | 1030.png Tiger's Footskin 1029.png Tiger Skin | 1 / 5 | 1 | A tiger is just a cat after all |  | 7108.png Piece of Shield 7109.png Shining Spear Blade | 3 / 3 | 1 | The shattered spear and shield?"
+    ],
+    [
+      "tr",
+      "751.png Osiris Doll | 3 | 1 | Toy boss doll 02 |  | 7562.png Ice Scale | 1 | 1 | Best in summer! Cold scales |  | 7450.png Skeletal Armor Piece | 1 | 1 | Piece of Thanatos' armor"
+    ],
+    [
+      "tr",
+      "6091.png Darkred Scale Piece | 1 | 1 | I hear Dragon Scales are tough 02 |  | 7566.png Will of Red Darkness | 2 | 1 | The identity of the creepy eye |  | 7021.png Foolishness of the Blind | 2 | 1 | If only I could see"
+    ],
+    [
+      "h2",
+      "Rewards"
+    ],
+    [
+      "p",
+      "With the Thanks Invest Ticket you may go to the Thanks Ticket Machine (prt_gld 165/50) prt_gld.png and redeem for items. Tickets can directly purchase items or for different colored Paw Jelly Bags; bags give random items."
+    ],
+    [
+      "h3",
+      "Purchasable Items"
+    ],
+    [
+      "p",
+      "By choosing Purchase you may directly purchase items from the list below:"
+    ],
+    [
+      "tr",
+      "Item Name | Quantity | Ticket Cost"
+    ],
+    [
+      "tr",
+      "12678.png WoE Arrow Quiver A | 1 | 2"
+    ],
+    [
+      "tr",
+      "12677.png WoE Arrow Quiver S | 1 | 2"
+    ],
+    [
+      "tr",
+      "504.png White Potion | 30 | 12"
+    ],
+    [
+      "tr",
+      "547.png Condensed Potion | 30 | 14"
+    ],
+    [
+      "tr",
+      "12020.png Cursed Water | 10 | 20"
+    ],
+    [
+      "tr",
+      "11547.png WoE Violet Potion | 20 | 30"
+    ],
+    [
+      "tr",
+      "12119.png Coldproof Potion | 10 | 30"
+    ],
+    [
+      "tr",
+      "12121.png Thunderproof Potion | 10 | 30"
+    ],
+    [
+      "tr",
+      "12120.png Earthproof Potion | 10 | 30"
+    ],
+    [
+      "tr",
+      "12118.png Fireproof Potion | 10 | 30"
+    ],
+    [
+      "tr",
+      "12114.png Elemental Converter (Fire) | 10 | 30"
+    ],
+    [
+      "tr",
+      "12115.png Elemental Converter (Water) | 10 | 30"
+    ],
+    [
+      "tr",
+      "12117.png Elemental Converter (Wind) | 10 | 30"
+    ],
+    [
+      "tr",
+      "12116.png Elemental Converter (Earth) | 10 | 30"
+    ],
+    [
+      "h3",
+      "Paw Jelly Bags Rewards List"
+    ],
+    [
+      "p",
+      "The other two options are Paw Jelly Bags in two different colors:"
+    ],
+    [
+      "li",
+      "Red Paw Jelly Bag (5 Tickets)"
+    ],
+    [
+      "li",
+      "Black Paw Jelly Bag (50 Tickets)"
+    ],
+    [
+      "p",
+      "Paw Jelly Bags give random items used for making Guillotine Cross poisons, Genetic Stat foods and other various necessities."
+    ],
+    [
+      "li",
+      "Red Paw Jelly Bag and Black Paw Jelly Bag give the same rewards except for the WoE Armor Set, which is given only by the Black Paw Jelly Bag."
+    ],
+    [
+      "li",
+      "Black Paw Jelly Bag give double the quantities Red Paw Jelly Bag do, generally, with the exception being \"boxed\" items."
+    ],
+    [
+      "p",
+      "Potential Items:"
+    ],
+    [
+      "tr",
+      "Item Name | Red Paw / Quantity | Black Paw / Quantity | Red Paw / Chance | Known Usage"
+    ],
+    [
+      "tr",
+      "7937.png Poison Herb Amoena | 20 | 40 | 2% | Guillotine Cross Poison"
+    ],
+    [
+      "tr",
+      "7934.png Poison Herb Makulata | 20 | 40 | 2% | Guillotine Cross Poison"
+    ],
+    [
+      "tr",
+      "7932.png Poison Herb Nerium | 20 | 40 | 2% | Guillotine Cross Poison"
+    ],
+    [
+      "tr",
+      "7933.png Poison Herb Rantana | 20 | 40 | 2% | Guillotine Cross Poison"
+    ],
+    [
+      "tr",
+      "7936.png Poison Herb Scopolia | 20 | 40 | 2% | Guillotine Cross Poison"
+    ],
+    [
+      "tr",
+      "7935.png Poison Herb Seratum | 20 | 40 | 2% | Guillotine Cross Poison"
+    ],
+    [
+      "tr",
+      "709.png Izidor | 10 | 20 | 1.75% | Guillotine Cross Poison"
+    ],
+    [
+      "tr",
+      "621.png Bitter Herb | 10 | 20 | 1.75% | Poporing Taming Item"
+    ],
+    [
+      "tr",
+      "707.png Singing Plant | 10 | 20 | 1.75% | Headgear Ingredients"
+    ],
+    [
+      "tr",
+      "710.png Illusion Flower | 2 | 4 | 1.75% | Alchemist Job Change Item"
+    ],
+    [
+      "tr",
+      "6253.png Cold Ice | 10 | 20 | 1.5% | Geneticist +20 Stats Foods"
+    ],
+    [
+      "tr",
+      "6257.png Ice Crystal | 10 | 20 | 1.5% | Geneticist +20 Stats Foods"
+    ],
+    [
+      "tr",
+      "6252.png Blood of Wolf | 10 | 20 | 1.5% | Geneticist +20 Stats Foods"
+    ],
+    [
+      "tr",
+      "6254.png Beef Head | 10 | 20 | 1.5% | Geneticist +20 Stats Foods"
+    ],
+    [
+      "tr",
+      "6249.png Savage Meat | 10 | 20 | 1.5% | Geneticist +20 Stats Foods"
+    ],
+    [
+      "tr",
+      "6260.png Petite's Tail | 10 | 20 | 1.5% | Geneticist +20 Stats Foods"
+    ],
+    [
+      "tr",
+      "6256.png Ice Piece | 10 | 20 | 1.5% | Geneticist +20 Stats Foods"
+    ],
+    [
+      "tr",
+      "6259.png Drosera Tentacle | 8 | 16 | 1.5% | Geneticist +20 Stats Foods"
+    ],
+    [
+      "tr",
+      "6217.png Mandragora Flowerpot | 20 | 40 | 2% | Mandragora Howling Catalyst"
+    ],
+    [
+      "tr",
+      "576.png Prickly Fruit | 20 | 40 | 2% | Thorn Plant Seed Ingredient"
+    ],
+    [
+      "tr",
+      "1059.png Fabric | 20 | 40 | 1.5% | Bottle Grenade Ingredient"
+    ],
+    [
+      "tr",
+      "929.png Immortal Heart | 20 | 40 | 1.5% | Acid Bottle Ingredient"
+    ],
+    [
+      "tr",
+      "905.png Stem | 20 | 40 | 1.5% | Alcohol Ingredient"
+    ],
+    [
+      "tr",
+      "605.png Anodyne | 10 | 20 | 1.75% | Cast Endure"
+    ],
+    [
+      "tr",
+      "606.png Aloevera | 10 | 20 | 1.75% | Cast Provoke on Self"
+    ],
+    [
+      "tr",
+      "521.png Aloe Leaflet | 10 | 20 | 1.75% | Healing Item"
+    ],
+    [
+      "tr",
+      "609.png Amulet | 10 | 20 | 1.75% | Use it to summon undeads"
+    ],
+    [
+      "tr",
+      "706.png Four-Leaf Clover | 10 | 20 | 2% | Used to evolve pet Lunatic to Leaf Lunatic"
+    ],
+    [
+      "tr",
+      "12549.png Condensed Potion Box (200) | 1 | 1 | 1% | Healing Item"
+    ],
+    [
+      "tr",
+      "12679.png WoE White Potion Box (30) | 1 | 1 | 1% | WoE consumables"
+    ],
+    [
+      "tr",
+      "12680.png WoE Blue Potion Box (10) | 1 | 1 | 1% | WoE consumables"
+    ],
+    [
+      "tr",
+      "12676.png WoE Violet Potion Box (50) | 1 | 1 | 0.35% | WoE consumables"
+    ],
+    [
+      "tr",
+      "12531.png White Potion Box (100) | 1 | 1 | 1% | Healing Item"
+    ],
+    [
+      "tr",
+      "11548.png WoE White Potion | 10 | 20 | 1% | WoE consumables"
+    ],
+    [
+      "tr",
+      "11549.png WoE Blue Potion | 10 | 20 | 1% | WoE consumables"
+    ],
+    [
+      "tr",
+      "603.png Old Blue Box | 1 | 1 | 2.5% | Item Giver"
+    ],
+    [
+      "tr",
+      "617.png Old Purple Box | 1 | 1 | 5% | Item Giver, Change 5 into Eden Merit Badge"
+    ],
+    [
+      "tr",
+      "644.png Gift Box | 1 | 1 | 3.5% | Item Giver"
+    ],
+    [
+      "tr",
+      "12532.png Royal Jelly Box (100) | 1 | 1 | 0.75% | Healing Item"
+    ],
+    [
+      "tr",
+      "12533.png Blue Herb Box (100) | 1 | 1 | 0.75% | Healing Item"
+    ],
+    [
+      "tr",
+      "12550.png Deadly Poison Box (30) | 1 | 1 | 1.25% | Enchant Deadly Poison Catalyst"
+    ],
+    [
+      "tr",
+      "610.png Yggdrasil Leaf | 10 | 20 | 1.5% | Resurrection Item"
+    ],
+    [
+      "tr",
+      "608.png Yggdrasil Seed | 2 | 4 | 0.5% | Healing Item"
+    ],
+    [
+      "tr",
+      "607.png Yggdrasilberry | 1 | 2 | 0.5% | Healing Item"
+    ],
+    [
+      "tr",
+      "12293.png Dried Yggdrasilberry | 5 | 10 | 0.05% | Recovers 20% SP"
+    ],
+    [
+      "tr",
+      "12292.png Unripe Yggdrasilberry | 5 | 10 | 0.05% | Recovers 20% HP"
+    ],
+    [
+      "tr",
+      "505.png Blue Potion | 5 | 10 | 0.5% | Healing Item"
+    ],
+    [
+      "tr",
+      "12016.png Speed Potion | 10 | 20 | 2.5% | Raise Movement Speed to 250%"
+    ],
+    [
+      "tr",
+      "12119.png Coldproof Potion | 5 | 10 | 1.75% | Elemental Resist Consumable"
+    ],
+    [
+      "tr",
+      "12120.png Earthproof Potion | 5 | 10 | 1.75% | Elemental Resist Consumable"
+    ],
+    [
+      "tr",
+      "12118.png Fireproof Potion | 5 | 10 | 1.75% | Elemental Resist Consumable"
+    ],
+    [
+      "tr",
+      "12121.png Thunderproof Potion | 5 | 10 | 1.75% | Elemental Resist Consumable"
+    ],
+    [
+      "tr",
+      "12020.png Cursed Water | 10 | 20 | 1.75% | Weapon Element Converter"
+    ],
+    [
+      "tr",
+      "12114.png Elemental Converter (Fire) | 5 | 10 | 2.5% | Weapon Element Converter"
+    ],
+    [
+      "tr",
+      "12115.png Elemental Converter (Water) | 5 | 10 | 2.5% | Weapon Element Converter"
+    ],
+    [
+      "tr",
+      "12117.png Elemental Converter (Wind) | 5 | 10 | 2.5% | Weapon Element Converter"
+    ],
+    [
+      "tr",
+      "12116.png Elemental Converter (Earth) | 5 | 10 | 2.5% | Weapon Element Converter"
+    ],
+    [
+      "tr",
+      "12031.png Box of Drowsiness | 5 | 10 | 2.5% | Cast Buffs"
+    ],
+    [
+      "tr",
+      "12030.png Box of Resentment | 5 | 10 | 2.5% | Cast Buffs"
+    ],
+    [
+      "tr",
+      "12033.png Box of Sunlight | 2 | 4 | 2.5% | Cast Buffs"
+    ],
+    [
+      "p",
+      "About the Chance Column: Percent chance are approximated based on large samples of items acquired from investing. The Black Paw Jelly Bag also includes the WoE equipment (Manteau, Boots, Shoes, Robe, etc) so the actual chance to get another item is very different. However, the chances seem to be proportionately the same."
+    ],
+    [
+      "h2",
+      "Entering the New Dungeons"
+    ],
+    [
+      "p",
+      "To enter the new dungeons you may speak with the Gate Manager NPC near the NPC you used to invest in the realm. You may only do this after the investment period is over and the gate has been connected. This NPC will then allow access to floor 1 and 2 of the Guild Dungeons. Members of guilds owning a castle in the realm may use the same NPC that allows them to invest inside of their current castle. There is also a status board near each of these Gate Managers to show the current investment status in that realm."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

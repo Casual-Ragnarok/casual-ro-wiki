@@ -1,0 +1,113 @@
+{
+  "url": "https://irowiki.org/wiki/Restoration_Calculation",
+  "revision": 50610,
+  "history": "https://irowiki.org/wiki/Restoration_Calculation?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "This article covers the calculation of the healing amount of the Healing Items."
+    ],
+    [
+      "h2",
+      "Regular Consumption"
+    ],
+    [
+      "p",
+      "For SP healing items, replace 2% for each VIT with 1% for each INT and Increase HP Recovery with Increase SP Recovery."
+    ],
+    [
+      "pre",
+      "Restored Amount = Floor{ Floor[ Healing_Value × ( 1 + User_VIT × 0.02 + HP_Recovery_Lv × 0.1 ) ] × ( 1 + Pot_Research_Lv × 0.05 ) }"
+    ],
+    [
+      "li",
+      "Healing_Value is a random value from the used item's Healing Value."
+    ],
+    [
+      "li",
+      "User_VIT is the user's total VIT."
+    ],
+    [
+      "li",
+      "HP_Recovery_Lv is the user's skill level in Increase HP Recovery."
+    ],
+    [
+      "li",
+      "Pot_Research_Lv is the user's skill level in Potion Research."
+    ],
+    [
+      "p",
+      "/ In English:"
+    ],
+    [
+      "li",
+      "Pick a random value from the item's Healing Value."
+    ],
+    [
+      "li",
+      "Increase by 2% per point of VIT or 1% per point of INT, and increase by 10% per level of Increase HP Recovery. Round down."
+    ],
+    [
+      "li",
+      "Increase by 5% per level of Potion Research. Round down."
+    ],
+    [
+      "h2",
+      "Aid Potion"
+    ],
+    [
+      "p",
+      "This is an alchemist skill that allows the caster to throw potions on other characters for healing. It only works with red, orange, yellow, white and blue potions. For blue potions, replace 2% for each VIT with 1% for each INT and Increase HP Recovery with Increase SP Recovery."
+    ],
+    [
+      "pre",
+      "Restored Amount = Floor{ Floor[ Floor( Healing_Value × ( 1 + Pot_Research_Lv × 0.05 + Aid_Potion_Lv × 0.1 ) ) × ( 1 + Target_VIT × 0.02 ) ] × [ 1 + HP_Recovery_Lv × 0.1 ] }"
+    ],
+    [
+      "li",
+      "Healing_Value is a random value from the used item's Healing Value."
+    ],
+    [
+      "li",
+      "Pot_Research_Lv is the caster's skill level in Potion Research."
+    ],
+    [
+      "li",
+      "Aid_Potion_Lv is the caster's highest skill level learned in Aid Potion."
+    ],
+    [
+      "li",
+      "Target_VIT is the target's total VIT."
+    ],
+    [
+      "li",
+      "HP_Recovery_Lv is the target's level in Increase HP Recovery."
+    ],
+    [
+      "p",
+      "/ In English:"
+    ],
+    [
+      "li",
+      "Pick a random value from the item's Healing Value."
+    ],
+    [
+      "li",
+      "Increase by 5% per level of Potion Research and 10% per level of Aid Potion. Round down."
+    ],
+    [
+      "li",
+      "Increase by 2% per point of VIT or 1% per point of INT. Round down."
+    ],
+    [
+      "li",
+      "Increase by 10% per level of Increase HP Recovery. Round down."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

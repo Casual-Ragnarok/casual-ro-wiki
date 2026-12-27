@@ -1,0 +1,161 @@
+{
+  "sections": [
+    {
+      "title": "Routes",
+      "anchor": "Routes"
+    },
+    {
+      "title": "Price",
+      "anchor": "Price"
+    },
+    {
+      "title": "Airport Locations",
+      "anchor": "Airport_Locations"
+    },
+    {
+      "title": "Domestic",
+      "anchor": "Domestic"
+    },
+    {
+      "title": "International",
+      "anchor": "International"
+    },
+    {
+      "title": "See also",
+      "anchor": "See_also"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "NPC",
+    "Juno",
+    "Zeny",
+    "Rachel",
+    "Izlude",
+    "Hugel",
+    "Einbroch",
+    "Lighthalzen",
+    "How_the_Airship_Works_Quest",
+    "Airship_Ticket_Quest",
+    "Acolyte",
+    "Warp_Portal",
+    "Veins",
+    "Heart_Fragment_Quest",
+    "Super_Novice_Expansion_Quest"
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/hugel.png",
+      "alt": "hugel.png",
+      "section": "Domestic",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "Domestic",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbroch.png",
+      "alt": "einbroch.png",
+      "section": "Domestic",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lighthalzen.png",
+      "alt": "lighthalzen.png",
+      "section": "Domestic",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/yuno.png",
+      "alt": "yuno.png",
+      "section": "International",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ra_fild12.png",
+      "alt": "ra_fild12.png",
+      "section": "International",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/veins.png",
+      "alt": "veins.png",
+      "section": "International",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/izlude.png",
+      "alt": "izlude.png",
+      "section": "International",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Airship",
+  "revision": 50046,
+  "fetched": "2026-12-27T13:29:01+00:00",
+  "fields": [],
+  "coordinates": [
+    [
+      "hugel",
+      178,
+      145
+    ],
+    [
+      "yuno",
+      53,
+      212
+    ],
+    [
+      "einbroch",
+      64,
+      205
+    ],
+    [
+      "lighthalzen",
+      265,
+      75
+    ],
+    [
+      "ra_fild12",
+      295,
+      208
+    ],
+    [
+      "veins",
+      295,
+      334
+    ],
+    [
+      "izlude",
+      202,
+      75
+    ]
+  ],
+  "entities": {
+    "item": {
+      "7311": "Free Ticket for Flyship",
+      "717": "Blue Gemstone"
+    }
+  }
+}

@@ -182,13 +182,25 @@ def guide_search(keywords:str,limit:int=5,step:int=1):
         out['fields']=facts.get('fields',[])[:2]
         walks=r.get('walkthroughs',[])
         script,_,point=keywords.partition(' ')
-        if script.startswith('npc/') and script.endswith('.txt'):
+        file_query=script.startswith(('npc/','_cro/dlc/')) and script.endswith('.txt')
+        if file_query:
             # A file lookup must not silently substitute a fuzzy match from another script.
             walks=[w for w in walks if script in (w['file'],*w.get('relatedFiles',[]))
                    and w['source'].startswith('本服流程')
                    and (not point or any(point in step_text for step_text in w['steps']))]
             if not walks:continue
-        if '_blocks' in r:
+        if file_query or server_only:
+            # A shared article can hold different regional requirements and rewards.
+            # Only expose the applicable choices until the player picks one.
+            if not walks:continue
+            matches=[w for w in walks if keywords.casefold() in
+                     {s.casefold() for s in (w['title'],*w.get('aliases',[]))}]
+            if matches:walks=matches
+            if len(walks)>1 and r.get('careerTitle')!=keywords:
+                results.append(dict(id=r['id'],title=r.get('zhTitle') or r['title'],
+                                    source='本服流程',availableRoutes=[w['title'] for w in walks]))
+                continue
+        elif '_blocks' in r:
             meta=r['reading']
             source='iRO Wiki · '+('机译参考' if r['_machine'] else '英文原文')+' · '+str(meta['revision'])
             walks=[dict(title=r['title'],source=source,requires='原站短条目，缺少操作步骤。' if meta.get('brief') else '国际服社区参考，按段续读。机译须对照原文和本服脚本。',steps=r['_blocks'])]

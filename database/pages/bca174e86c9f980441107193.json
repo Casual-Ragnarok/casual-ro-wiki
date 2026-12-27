@@ -1,0 +1,856 @@
+{
+  "sections": [
+    {
+      "title": "Overview",
+      "anchor": "Overview"
+    },
+    {
+      "title": "Artifact Crafter (Warlock)",
+      "anchor": "Artifact_Crafter_(Warlock)"
+    },
+    {
+      "title": "Master of Relics (Arch Bishop)",
+      "anchor": "Master_of_Relics_(Arch_Bishop)"
+    },
+    {
+      "title": "Artifact Collector (Arch Bishop & Warlock) (Empowerment)",
+      "anchor": "Artifact_Collector_(Arch_Bishop_&_Warlock)_(Empowerment)"
+    },
+    {
+      "title": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "anchor": "Artifact_Researcher_(Ranger,_Guillotine_Cross_&_Rune_Knight)"
+    },
+    {
+      "title": "Possible Enchantments",
+      "anchor": "Possible_Enchantments"
+    },
+    {
+      "title": "Other Enchants",
+      "anchor": "Other_Enchants"
+    },
+    {
+      "title": "Artifact Panhandler",
+      "anchor": "Artifact_Panhandler"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "NPC",
+    "Mora_Village",
+    "Stat",
+    "HP",
+    "INT",
+    "High_Heal",
+    "Coluseo_Heal",
+    "Enchantment",
+    "Warlock",
+    "MATK",
+    "Arch_Bishop",
+    "DEX",
+    "ATK",
+    "STR",
+    "VIT",
+    "DEF",
+    "Fighting_Spirit",
+    "LUK",
+    "AGI",
+    "ASPD",
+    "CRIT",
+    "Sharp",
+    "Flee",
+    "Expert_Archer",
+    "SP",
+    "MDEF",
+    "Spell"
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2007.png",
+      "alt": "2007.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2008.png",
+      "alt": "2008.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2009.png",
+      "alt": "2009.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2010.png",
+      "alt": "2010.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15025.png",
+      "alt": "15025.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15026.png",
+      "alt": "15026.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15027.png",
+      "alt": "15027.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15028.png",
+      "alt": "15028.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2859.png",
+      "alt": "2859.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2860.png",
+      "alt": "2860.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2861.png",
+      "alt": "2861.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2862.png",
+      "alt": "2862.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2467.png",
+      "alt": "2467.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2468.png",
+      "alt": "2468.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2469.png",
+      "alt": "2469.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2470.png",
+      "alt": "2470.png",
+      "section": "Artifact Crafter (Warlock)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "Master of Relics (Arch Bishop)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "Master of Relics (Arch Bishop)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2156.png",
+      "alt": "2156.png",
+      "section": "Master of Relics (Arch Bishop)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2864.png",
+      "alt": "2864.png",
+      "section": "Master of Relics (Arch Bishop)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2865.png",
+      "alt": "2865.png",
+      "section": "Master of Relics (Arch Bishop)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2866.png",
+      "alt": "2866.png",
+      "section": "Master of Relics (Arch Bishop)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1657.png",
+      "alt": "1657.png",
+      "section": "Master of Relics (Arch Bishop)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16013.png",
+      "alt": "16013.png",
+      "section": "Master of Relics (Arch Bishop)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2471.png",
+      "alt": "2471.png",
+      "section": "Master of Relics (Arch Bishop)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2472.png",
+      "alt": "2472.png",
+      "section": "Master of Relics (Arch Bishop)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15029.png",
+      "alt": "15029.png",
+      "section": "Master of Relics (Arch Bishop)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15030.png",
+      "alt": "15030.png",
+      "section": "Master of Relics (Arch Bishop)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2569.png",
+      "alt": "2569.png",
+      "section": "Master of Relics (Arch Bishop)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2570.png",
+      "alt": "2570.png",
+      "section": "Master of Relics (Arch Bishop)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "Artifact Collector (Arch Bishop & Warlock) (Empowerment)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2007.png",
+      "alt": "2007.png",
+      "section": "Artifact Collector (Arch Bishop & Warlock) (Empowerment)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2011.png",
+      "alt": "2011.png",
+      "section": "Artifact Collector (Arch Bishop & Warlock) (Empowerment)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2008.png",
+      "alt": "2008.png",
+      "section": "Artifact Collector (Arch Bishop & Warlock) (Empowerment)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2012.png",
+      "alt": "2012.png",
+      "section": "Artifact Collector (Arch Bishop & Warlock) (Empowerment)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2009.png",
+      "alt": "2009.png",
+      "section": "Artifact Collector (Arch Bishop & Warlock) (Empowerment)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2013.png",
+      "alt": "2013.png",
+      "section": "Artifact Collector (Arch Bishop & Warlock) (Empowerment)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2010.png",
+      "alt": "2010.png",
+      "section": "Artifact Collector (Arch Bishop & Warlock) (Empowerment)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2014.png",
+      "alt": "2014.png",
+      "section": "Artifact Collector (Arch Bishop & Warlock) (Empowerment)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1657.png",
+      "alt": "1657.png",
+      "section": "Artifact Collector (Arch Bishop & Warlock) (Empowerment)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1660.png",
+      "alt": "1660.png",
+      "section": "Artifact Collector (Arch Bishop & Warlock) (Empowerment)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16013.png",
+      "alt": "16013.png",
+      "section": "Artifact Collector (Arch Bishop & Warlock) (Empowerment)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16018.png",
+      "alt": "16018.png",
+      "section": "Artifact Collector (Arch Bishop & Warlock) (Empowerment)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2475.png",
+      "alt": "2475.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2476.png",
+      "alt": "2476.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2574.png",
+      "alt": "2574.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2575.png",
+      "alt": "2575.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15036.png",
+      "alt": "15036.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15037.png",
+      "alt": "15037.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2883.png",
+      "alt": "2883.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2884.png",
+      "alt": "2884.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2479.png",
+      "alt": "2479.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2480.png",
+      "alt": "2480.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2580.png",
+      "alt": "2580.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2581.png",
+      "alt": "2581.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15042.png",
+      "alt": "15042.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15043.png",
+      "alt": "15043.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2890.png",
+      "alt": "2890.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2891.png",
+      "alt": "2891.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2477.png",
+      "alt": "2477.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2478.png",
+      "alt": "2478.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2577.png",
+      "alt": "2577.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2578.png",
+      "alt": "2578.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15038.png",
+      "alt": "15038.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15039.png",
+      "alt": "15039.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2886.png",
+      "alt": "2886.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2887.png",
+      "alt": "2887.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1660.png",
+      "alt": "1660.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16018.png",
+      "alt": "16018.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2011.png",
+      "alt": "2011.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2012.png",
+      "alt": "2012.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2013.png",
+      "alt": "2013.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2014.png",
+      "alt": "2014.png",
+      "section": "Artifact Researcher (Ranger, Guillotine Cross & Rune Knight)",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15024.png",
+      "alt": "15024.png",
+      "section": "Other Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "Other Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2858.png",
+      "alt": "2858.png",
+      "section": "Other Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "Other Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2568.png",
+      "alt": "2568.png",
+      "section": "Other Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "Other Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "Artifact Panhandler",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Mora_Enchants",
+  "revision": 65971,
+  "fetched": "2026-12-27T11:14:13+00:00",
+  "fields": [],
+  "coordinates": [
+    [
+      "mora",
+      99,
+      93
+    ],
+    [
+      "mora",
+      104,
+      76
+    ],
+    [
+      "mora",
+      96,
+      74
+    ],
+    [
+      "mora",
+      88,
+      89
+    ],
+    [
+      "mora",
+      124,
+      82
+    ],
+    [
+      "mora",
+      148,
+      98
+    ],
+    [
+      "mora",
+      105,
+      176
+    ],
+    [
+      "mora",
+      123,
+      177
+    ],
+    [
+      "mora",
+      134,
+      166
+    ],
+    [
+      "mora",
+      119,
+      75
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6380": "Mora Coins",
+      "2007": "Golden Rod Staff",
+      "2008": "Aqua Staff",
+      "2009": "Crimson Staff",
+      "2010": "Forest Staff",
+      "15025": "Golden Rod Robe",
+      "15026": "Aqua Robe",
+      "15027": "Crimson Robe",
+      "15028": "Forest Robe",
+      "2859": "Golden Rod Orb",
+      "2860": "Aqua Orb",
+      "2861": "Crimson Orb",
+      "2862": "Forest Orb",
+      "2467": "Golden Rod Shoes",
+      "2468": "Aqua Shoes",
+      "2469": "Crimson Shoes",
+      "2470": "Forest Shoes",
+      "2156": "Bible of Promise (1st Vol.)",
+      "2864": "Light Of Cure",
+      "2865": "Seal Of Cathedral",
+      "2866": "Ring Of Archbishop",
+      "1657": "Wand of Affection",
+      "16013": "Mace of Judgement",
+      "2471": "Shoes of Affection",
+      "2472": "Shoes of Judgement",
+      "15029": "Robe of Affection",
+      "15030": "Robe of Judgement",
+      "2569": "Shawl of Affection",
+      "2570": "Shawl of Judgement",
+      "2011": "Empowered Golden Rod Staff",
+      "2012": "Empowered Aqua Staff",
+      "2013": "Empowered Crimson Staff",
+      "2014": "Empowered Forest Staff",
+      "1660": "Empowered Wand of Affection",
+      "16018": "Empowered Mace of Judgement",
+      "2475": "Ur's Greaves",
+      "2476": "Peuz's Greaves",
+      "2574": "Ur's Manteau",
+      "2575": "Peuz's Manteau",
+      "15036": "Ur's Plate",
+      "15037": "Peuz's Plate",
+      "2883": "Ur's Seal",
+      "2884": "Peuz's Seal",
+      "2479": "White Wing Boots",
+      "2480": "Black Wing Boots",
+      "2580": "White Wing Manteau",
+      "2581": "Black Wing Manteau",
+      "15042": "White Wing Suit",
+      "15043": "Black Wing Suit",
+      "2890": "White Wing Brooch",
+      "2891": "Black Wing Brooch",
+      "2477": "Sapha Shoes",
+      "2478": "Nab Shoes",
+      "2577": "Sapha Hood",
+      "2578": "Nab Hood",
+      "15038": "Sapha's Cloth",
+      "15039": "Nab's Cloth",
+      "2886": "Sapha Ring",
+      "2887": "Nab Ring",
+      "15024": "Army Padding",
+      "2858": "Pendant of Guardian",
+      "2568": "Loki's Muffler"
+    }
+  }
+}

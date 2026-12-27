@@ -1,0 +1,659 @@
+{
+  "sections": [
+    {
+      "title": "One-Handed Rod",
+      "anchor": "One-Handed_Rod"
+    },
+    {
+      "title": "Two-Handed Rod",
+      "anchor": "Two-Handed_Rod"
+    },
+    {
+      "title": "Related Links",
+      "anchor": "Related_Links"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Priest",
+    "Acolyte",
+    "Mage",
+    "Wizard",
+    "Super_Novice",
+    "Sage",
+    "Soul_Linker",
+    "Summoner",
+    "ATK",
+    "MATK",
+    "INT",
+    "DEX",
+    "NPC",
+    "Small",
+    "Medium",
+    "Large",
+    "Weight",
+    "Novice",
+    "Blessing",
+    "Heal",
+    "Sanctuary",
+    "STR",
+    "SP",
+    "MDEF",
+    "Storm_Gust",
+    "NPC_WIDECURSE",
+    "Variable_cast_time",
+    "Psychic_Wave",
+    "HP",
+    "Sorcerer",
+    "Demi_Human",
+    "Stun",
+    "Max_HP",
+    "Max_SP",
+    "Sacrament",
+    "Lauda_Agnus",
+    "Lauda_Ramus",
+    "Arch_Bishop",
+    "NPC_WIDESOULDRAIN",
+    "Holy_Light",
+    "Turn_Undead",
+    "Magnus_Exorcismus",
+    "High_Heal",
+    "Coluseo_Heal",
+    "Dragonology",
+    "LUK",
+    "Cast_Time",
+    "VIT",
+    "AGI",
+    "Cold_Bolt",
+    "Frost_Diver",
+    "Water",
+    "Element",
+    "Wind",
+    "Warlock",
+    "Fire_Bolt",
+    "Fire_Ball",
+    "Fire",
+    "Undead",
+    "Demon",
+    "Earth_Spike",
+    "Heaven%27s_Drive",
+    "Earth",
+    "Jupitel_Thunder",
+    "DEF",
+    "Safety_Wall",
+    "Lord_of_Vermilion",
+    "Meteor_Storm",
+    "High_Wizard",
+    "Mystical_Amplification",
+    "WoE",
+    "PvP",
+    "Fixed_Cast_Time"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/b/b4/Clockimportant.png/30px-Clockimportant.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Clockimportant.png",
+      "variants": "/w/images/thumb/b/b4/Clockimportant.png/60px-Clockimportant.png 2x",
+      "original": "https://irowiki.org/w/images/b/b4/Clockimportant.png"
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1639.png",
+      "alt": "1639.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1601.png",
+      "alt": "1601.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1650.png",
+      "alt": "1650.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1651.png",
+      "alt": "1651.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1607.png",
+      "alt": "1607.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1604.png",
+      "alt": "1604.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1610.png",
+      "alt": "1610.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1647.png",
+      "alt": "1647.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1658.png",
+      "alt": "1658.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1615.png",
+      "alt": "1615.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1625.png",
+      "alt": "1625.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1621.png",
+      "alt": "1621.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1613.png",
+      "alt": "1613.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1646.png",
+      "alt": "1646.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1624.png",
+      "alt": "1624.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1654.png",
+      "alt": "1654.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1613.png",
+      "alt": "1613.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1626.png",
+      "alt": "1626.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1630.png",
+      "alt": "1630.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1635.png",
+      "alt": "1635.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1634.png",
+      "alt": "1634.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1617.png",
+      "alt": "1617.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1619.png",
+      "alt": "1619.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1669.png",
+      "alt": "1669.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1614.png",
+      "alt": "1614.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1633.png",
+      "alt": "1633.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1632.png",
+      "alt": "1632.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1643.png",
+      "alt": "1643.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1660.png",
+      "alt": "1660.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1637.png",
+      "alt": "1637.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1629.png",
+      "alt": "1629.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1640.png",
+      "alt": "1640.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1641.png",
+      "alt": "1641.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1631.png",
+      "alt": "1631.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1659.png",
+      "alt": "1659.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1648.png",
+      "alt": "1648.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1636.png",
+      "alt": "1636.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1657.png",
+      "alt": "1657.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1616.png",
+      "alt": "1616.png",
+      "section": "One-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2005.png",
+      "alt": "2005.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1472.png",
+      "alt": "1472.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2008.png",
+      "alt": "2008.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2009.png",
+      "alt": "2009.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2001.png",
+      "alt": "2001.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2012.png",
+      "alt": "2012.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2013.png",
+      "alt": "2013.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2014.png",
+      "alt": "2014.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2011.png",
+      "alt": "2011.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2010.png",
+      "alt": "2010.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2002.png",
+      "alt": "2002.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2007.png",
+      "alt": "2007.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2004.png",
+      "alt": "2004.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1661.png",
+      "alt": "1661.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2027.png",
+      "alt": "2027.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2023.png",
+      "alt": "2023.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2000.png",
+      "alt": "2000.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2016.png",
+      "alt": "2016.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1473.png",
+      "alt": "1473.png",
+      "section": "Two-Handed Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Staff",
+  "revision": 62121,
+  "fetched": "2026-12-27T12:03:51+00:00",
+  "fields": [],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1639": "Novice Rod",
+      "1601": "Rod",
+      "1602": "4",
+      "1650": "Eden Staff I",
+      "1651": "Eden Staff II",
+      "1607": "Staff",
+      "1608": "3",
+      "1604": "Wand",
+      "1605": "3",
+      "1610": "Arc Wand",
+      "1611": "2",
+      "1647": "Croce Staff",
+      "1658": "Eden Group Staff III",
+      "1615": "Evil Bone Wand",
+      "1625": "Healing Staff",
+      "1621": "Hypnotist's Staff",
+      "1622": "2",
+      "1613": "Mighty Staff",
+      "1646": "La'cryma Stick",
+      "1624": "Lich's Bone Wand",
+      "1654": "Mental Stick",
+      "1626": "Piercing Staff",
+      "1630": "Release of Wish",
+      "1635": "Speedy Recovery Wand",
+      "1634": "Strong Recovery Wand",
+      "1617": "Survivor's Rod (DEX)",
+      "1618": "1",
+      "1619": "Survivor's Rod (INT)",
+      "1620": "1",
+      "1669": "Thanatos Staff",
+      "1614": "Wand of Occult",
+      "1633": "Warlock's Battle Wand",
+      "1632": "Warlock's Magic Wand",
+      "1643": "Dead Tree Cane Staff",
+      "1660": "Empowered Wand of Affection",
+      "2471": "Shoes of Affection",
+      "2569": "Shawl of Affection",
+      "15029": "Robe of Affection",
+      "1637": "Eraser",
+      "1629": "Gentleman Staff",
+      "5045": "Magician Hat",
+      "1640": "Glorious Arc Wand",
+      "1641": "Glorious Cure Wand",
+      "1631": "Holy Stick",
+      "1659": "Recovery Light",
+      "1648": "Staff Of Bordeaux",
+      "1636": "Thorn Staff of Darkness",
+      "1657": "Wand of Affection",
+      "1616": "Wing Staff",
+      "2005": "Dea Staff",
+      "1472": "Soul Staff",
+      "2008": "Aqua Staff",
+      "2468": "Aqua Shoes",
+      "2860": "Aqua Orb",
+      "15026": "Aqua Robe",
+      "2009": "Crimson Staff",
+      "2469": "Crimson Shoes",
+      "2861": "Crimson Orb",
+      "15027": "Crimson Robe",
+      "2001": "Divine Cross",
+      "2677": "Spiritual Ring",
+      "2012": "Empowered Aqua Staff",
+      "2013": "Empowered Crimson Staff",
+      "2014": "Empowered Forest Staff",
+      "2470": "Forest Shoes",
+      "2862": "Forest Orb",
+      "15028": "Forest Robe",
+      "2011": "Empowered Golden Rod Staff",
+      "2467": "Golden Rod Shoes",
+      "2859": "Golden Rod Orb",
+      "15025": "Golden Rod Robe",
+      "2010": "Forest Staff",
+      "2002": "Glorious Destruction Staff",
+      "2007": "Golden Rod Staff",
+      "2004": "Kronos",
+      "1661": "Mental Destroyer",
+      "2027": "Sunflower Boy",
+      "2023": "Thanatos Two-handed Staff",
+      "2000": "Staff of Destruction",
+      "2016": "Vellum Arc Wand",
+      "1473": "Wizardry Staff"
+    }
+  }
+}

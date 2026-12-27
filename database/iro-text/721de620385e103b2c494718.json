@@ -1,0 +1,453 @@
+{
+  "url": "https://irowiki.org/wiki/Atk",
+  "revision": 78910,
+  "history": "https://irowiki.org/wiki/Atk?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "Overview"
+    ],
+    [
+      "p",
+      "ATK is the total physical damage output before factoring in Attacks or Skills. It is broken into five parts: StatusATK, WeaponATK, ExtraATK, MasteryATK, and BuffATK. /"
+    ],
+    [
+      "p",
+      "Calculation Note: Decimals do not actually exist in the game, so every calculation is immediately rounded down (floored). For readability, floor() is not written in the formulas. To see an example, check the Flooring Example"
+    ],
+    [
+      "h2",
+      "StatusATK"
+    ],
+    [
+      "p",
+      "This is derived from the player's Base Level, Str, Dex, and Luk. This is always considered as Neutral property unless the player uses Mild Wind."
+    ],
+    [
+      "h3",
+      "Formula"
+    ],
+    [
+      "pre",
+      "StatusATK = (BaseLevel ÷ 4) + Str + (Dex ÷ 5) + (Luk ÷ 3)"
+    ],
+    [
+      "p",
+      "When using a Bow, Gun, Instrument or Whip."
+    ],
+    [
+      "pre",
+      "StatusATK = (BaseLevel ÷ 4) + (Str ÷ 5) + Dex + (Luk ÷ 3)"
+    ],
+    [
+      "h2",
+      "WeaponATK"
+    ],
+    [
+      "p",
+      "This is derived from a player's equiped Weapon and Str or Dex depending on your weapon type. Variance, StatBonus, and OverUpgradeBonus is not shown in the Status Window."
+    ],
+    [
+      "h3",
+      "Formula"
+    ],
+    [
+      "pre",
+      "WeaponATK = (BaseWeaponDamage + Variance + StatBonus + RefinementBonus + OverUpgradeBonus) × SizePenalty"
+    ],
+    [
+      "li",
+      "Variance"
+    ],
+    [
+      "pre",
+      "Variance = ± 0.05 × WeaponLevel × BaseWeaponDamage"
+    ],
+    [
+      "dd",
+      "Example: A level 4 weapon have a 0.05 * 4 = 20% variance. This means a level 4 weapon can do 20% less or 20% more than its base damage value. For a weapon with 100 base damage, this translate to 20% * 100 = 20 damage variance. So for each hit, the player will actually deal a random damage between 80 and 120. Power Maximize will set the damage variance to the highest, so each hit will deal 120 damage."
+    ],
+    [
+      "li",
+      "StatBonus"
+    ],
+    [
+      "pre",
+      "StatBonus = BaseWeaponDamage × Str ÷ 200"
+    ],
+    [
+      "dd",
+      "This bonus is pseudo-elemental"
+    ],
+    [
+      "li",
+      "StatBonus when using a Bow, Gun, Instrument or Whip."
+    ],
+    [
+      "pre",
+      "StatBonus = BaseWeaponDamage × Dex ÷ 200"
+    ],
+    [
+      "dd",
+      "This bonus is pseudo-elemental"
+    ],
+    [
+      "li",
+      "RefinementBonus and OverUpgradeBonus"
+    ],
+    [
+      "li",
+      "See Refinement Effects."
+    ],
+    [
+      "li",
+      "SizePenalty"
+    ],
+    [
+      "li",
+      "See Size Table."
+    ],
+    [
+      "h2",
+      "ExtraATK"
+    ],
+    [
+      "p",
+      "This refers to sum of EquipATK, ConsumableATK, AmmunitionATK, and PseudoBuffATK. While Cannon Balls are considered Ammunition, they are not added to AmmunitionATK."
+    ],
+    [
+      "h3",
+      "Formula"
+    ],
+    [
+      "pre",
+      "ExtraATK = (EquipATK + ConsumableATK + AmmunitionATK + PseudoBuffATK)"
+    ],
+    [
+      "h2",
+      "P.ATK"
+    ],
+    [
+      "p",
+      "P.ATK is a final multiplier that applies to all the ATK calculation above."
+    ],
+    [
+      "h2",
+      "MasteryATK"
+    ],
+    [
+      "p",
+      "This is a special kind of ATK that has no elemental properties. This ATK mostly comes from Passive Skills such as Beast Bane, Katar Mastery, Madogear License, Gatling Fever, and Weaponry Research; also, any weapons Forged with Star Crumbs will also provide additional MasteryATK."
+    ],
+    [
+      "h2",
+      "BuffATK"
+    ],
+    [
+      "p",
+      "This is a special kind of ATK that has no elemental properties. This ATK mostly comes from Skills such as Camouflage. Note that even though some buffs like Impositio Manus, Odin's Power, and Shield Spell are buffs, they strangely behave as ExtraATK instead."
+    ],
+    [
+      "h2",
+      "Multipliers"
+    ],
+    [
+      "p",
+      "These refer to increasing/decreasing specific terms by a percentage. Additional ATK gained is not shown in the Status Window."
+    ],
+    [
+      "h3",
+      "Group A"
+    ],
+    [
+      "p",
+      "This multiplier has no elemental properties. This multiplier is applicable only to WeaponATK and ExtraATK."
+    ],
+    [
+      "p",
+      "Formula Usage:"
+    ],
+    [
+      "pre",
+      "(WeaponATK + ExtraATK) × ATKMultiplier"
+    ],
+    [
+      "li",
+      "Only ATKMultiplier fits this tier. It is written as ATK% in item descriptions and in some items after EP 15.2."
+    ],
+    [
+      "li",
+      "This wiki will refer to it as ATK% for item descriptions."
+    ],
+    [
+      "li",
+      "This multiplier does not stack with multipliers in Group B."
+    ],
+    [
+      "li",
+      "Check Example Calculations for an example."
+    ],
+    [
+      "h3",
+      "Group B"
+    ],
+    [
+      "p",
+      "These multipliers are applicable only to WeaponATK and ExtraATK."
+    ],
+    [
+      "p",
+      "Formula Usage:"
+    ],
+    [
+      "pre",
+      "(WeaponATK + ExtraATK) × (1 + RaceMultiplier) × (1 + SizeMultiplier) × (1 + TargetPropertyMultiplier) × (EDPMultiplier) × (1 + ClassMultiplier) × (1 + MonsterMultiplier)"
+    ],
+    [
+      "li",
+      "SizeReduction, RaceReduction, ClassReduction, PropertyReduction are applied in this particular order."
+    ],
+    [
+      "li",
+      "Note: Sadly iRO's item descriptions that say ATK% do not clarify if it's ATKMultiplier or ClassMultiplier. However, they are properly labeled in jRO, twRO, bRO, thRO and kRO."
+    ],
+    [
+      "h2",
+      "Finalizing"
+    ],
+    [
+      "p",
+      "This refers to putting the final touches to the ATK calculation to produce a value ready for Attacks or Skills. /"
+    ],
+    [
+      "h3",
+      "Formula"
+    ],
+    [
+      "pre",
+      "ATK = {(StatusATK × 2) + [(GroupA) + (GroupB)] × (ElementalAdvantage) × (Elemental_Resist_Reduction_Bonus*)} × (1 + P.ATK ÷ 100) + MasteryATK + BuffATK"
+    ],
+    [
+      "p",
+      "Mild Wind"
+    ],
+    [
+      "pre",
+      "ATK = {(StatusATK × ElementalAdvantage × 2) + [(GroupA) + (GroupB)] × (ElementalAdvantage) × (Elemental_Resist_Reduction_Bonus*)} × (1 + P.ATK ÷ 100) + MasteryATK + BuffATK"
+    ],
+    [
+      "li",
+      "*Venom Impression, Comet, etc"
+    ],
+    [
+      "h2",
+      "Notes"
+    ],
+    [
+      "li",
+      "EquipATK, See Andre Card or Orc Warrior Egg."
+    ],
+    [
+      "li",
+      "ConsumableATK, See Poring Pretzel."
+    ],
+    [
+      "li",
+      "AmmunitionATK, See Ammunition."
+    ],
+    [
+      "li",
+      "PseudoBuffATK, See Striking or Occult Impaction effect items like Ice Pick and Memory of Thanatos Card."
+    ],
+    [
+      "li",
+      "ATKMultiplier, See Mettle Enchant or Vicious Cookie Card"
+    ],
+    [
+      "li",
+      "RaceMultiplier, See Hydra Card."
+    ],
+    [
+      "li",
+      "SizeMultiplier, See Skeleton Worker Card."
+    ],
+    [
+      "li",
+      "TargetPropertyMultiplier, See Vadon Card."
+    ],
+    [
+      "li",
+      "MonsterMultiplier, See Kobold Leader Card."
+    ],
+    [
+      "li",
+      "ClassMultiplier, See The Sign or Abysmal Knight Card."
+    ],
+    [
+      "li",
+      "PropertyMultiplier, See Property."
+    ],
+    [
+      "li",
+      "RaceReduction, See Thara Frog Card."
+    ],
+    [
+      "li",
+      "SizeReduction, See Ogretooth Card."
+    ],
+    [
+      "li",
+      "PropertyReduction, See Raydric Card."
+    ],
+    [
+      "li",
+      "TargetPropertyReduction, See Tatacho Card."
+    ],
+    [
+      "li",
+      "CometAmpMultiplier, See Comet."
+    ],
+    [
+      "p",
+      "/ The next step in damage calculation method is to calculate the ATK value with various Damage multipliers like skill, critical, enemy defense, etc. To see how ATK interacts with those, check out the Attacks page."
+    ],
+    [
+      "h3",
+      "Calculating nonClass ATK%"
+    ],
+    [
+      "p",
+      "Thank you @Mayo for giving Step by Step guide. Step 1 Calculate your Actual Damage Exactly a. Recommended unequipping your weapon (so no damage variance) and most equips (makes calculation easier). Make sure you have some Equip Attack from somewhere (Crown Cinnamoroll Backpack is good for this). b. Attack dummy. Make sure the damage you see is exactly as calculated (taking into account that dummies in Prontera have a soft def of 50)"
+    ],
+    [
+      "p",
+      "Step 2 Equip anything with Size Multiplier (Other Multipliers are fine, as long as its not classATK%) a. Recommended Tyrant of Earth/Old Camoflage Scarf/Anything with just size %. Calculate damage with the multiplier and make sure dummy shows the same damage as calculations."
+    ],
+    [
+      "p",
+      "Step 3 Equip the item you're trying to figure out a. Calculate new damage based on the equipped item's stats, using Class Attack %. Attack Dummy and check if dummy shows the same number as damage calculations. If yes, good, item is Class Attack %. If damage is higher, something has gone wrong, recalculate damage based on item stats. If damage is lower, item is likely ATK% b. Double check. Recalculate damage using ATK%. Check if numbers match damage to Dummy. If yes, bad luck, item is ATK%, if not, calculation was wrong, Do it again. Alternative: Do the same thing but in newcalc, and let newcalc handle all the calculations for you. Then cross reference by smacking dummy."
+    ],
+    [
+      "h2",
+      "Example Calculations"
+    ],
+    [
+      "h3",
+      "Flooring Example"
+    ],
+    [
+      "pre",
+      "[(BaseLevel ÷ 4) + Str + (Dex ÷ 5)]"
+    ],
+    [
+      "p",
+      "is actually calculated as /"
+    ],
+    [
+      "pre",
+      "floor[floor(floor(BaseLevel ÷ 4) + Str) + floor(Dex ÷ 5)]"
+    ],
+    [
+      "h3",
+      "Multipliers Example"
+    ],
+    [
+      "p",
+      "Setup:"
+    ],
+    [
+      "li",
+      "No weapon equipped"
+    ],
+    [
+      "li",
+      "15376.png Illusion Armor Type A [1]"
+    ],
+    [
+      "dd",
+      "ExtraATK +100"
+    ],
+    [
+      "li",
+      "20963.png +8 Temporal Str Manteau [1]"
+    ],
+    [
+      "dd",
+      "ExtraATK +40"
+    ],
+    [
+      "dd",
+      "ATKMultiplier +(4+7)%"
+    ],
+    [
+      "dd",
+      "SizeMultiplier +10%"
+    ],
+    [
+      "li",
+      "2963.png Physical Enhancer Ring [1] x2"
+    ],
+    [
+      "dd",
+      "ClassMultiplier +(5*2)%"
+    ],
+    [
+      "li",
+      "Holy element skill vs Undead 4"
+    ],
+    [
+      "dd",
+      "PropertyMultiplier +100%"
+    ],
+    [
+      "li",
+      "Note: For the sake of simplicity, floor() is not included in this example."
+    ],
+    [
+      "pre",
+      "= [(WeaponATK + ExtraATK) x ATKMultiplier] + [(WeaponATK + ExtraATK) x (1 + SizeMultiplier) x (1 + ClassMultiplier) x (1 + PropertyMultiplier)] / = [(0 + 100 + 40) x 11%] + [(0 + 100 + 40) x (1 + 10%) x (1 + 10%) + (1 + 100%)] / = [140 x 11%] + [140 x 110% x 110% x 200%] / = [15.4] + [338.8] / = 354.2 ≈ 354"
+    ],
+    [
+      "h3",
+      "Multipliers Example 2"
+    ],
+    [
+      "p",
+      "This is a very simplified example to show how multipliers work. Note that Earth Drive Damage +% is a (better) Damage Multiplier and not an ATK Multiplier. / Setup:"
+    ],
+    [
+      "li",
+      "1449.png +10 Gelerdria [3]"
+    ],
+    [
+      "li",
+      "28922.png +12 Illusion Sacred Mission [1] - Earth Drive Damage +84%"
+    ],
+    [
+      "li",
+      "24060.png +10 Royal Guard Shield Shadow - Earth Drive Damage +70%"
+    ],
+    [
+      "p",
+      "/ If 1 weapon card is added to the setup, which is stronger: 4690.png True Randel Lawrence Card (Earth Drive Damage +60%) or 4001.png Polluted Wander Man Card (Size Damage +30%) ? / With True Randel Lawrence Card: (1 + 84% + 70% + 60%) = 314% / With Polluted Wander Man Card: (1 + 84% + 70%) x (1 + 30%) ≈ 330% / Therefore, adding 1 Polluted Wander Man Card would result in higher damage."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "li",
+      "This page has the previous formula before Size Penalty applied to ExtraATK."
+    ],
+    [
+      "li",
+      "This page has the previous formula before ATKMultiplier was discovered."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

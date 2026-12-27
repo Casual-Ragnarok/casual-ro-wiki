@@ -45,7 +45,7 @@ Bot 可以按任务脚本与 NPC 坐标查询。例如调用 `guide_search(keywo
 
 ### 扩充 iRO 目录
 
-1. 执行 `python -X utf8 wiki.py sync_articles --scan --categories 50 --limit 0` 读取任务、职业、技能和副本目录。后续批次省略 `--scan`。待收录页面和来源分类保存在 `sources/iro-frontier.json`，未抓取的链接不计入攻略。
+1. 执行 `python -X utf8 wiki.py sync_articles --scan --categories 50 --limit 0` 读取任务、职业、技能和副本目录。后续批次省略 `--scan`。待收录页面和来源分类保存在 `sources/iro-frontier.json`，未抓取的链接不计入攻略。也可用 `python -X utf8 wiki.py sync_articles --from-pages Honor_Token Grace_Equipment --limit 0` 从已收录的指定条目补查一层链接，再按原流程分批收录。
 2. 执行 `python -X utf8 wiki.py sync_offline --publish-first --batch 128` 处理队列。每批下载后在本地翻译、重建网页和 SQLite，再检查网页与 MCP。命令中的 publish 仅指更新本地文件。一次运行只处理启动时队列中的数量，失败的链接保留到下一轮。创建空文件 `.pause-sync` 可以暂停抓取。移除标记后用原命令继续。
 3. 执行 `python -X utf8 wiki.py sync_reference_images --all` 增量保存插图。创建 `.pause-iro-images` 可暂停。图片按内容去重，独立保存来源链接。不要同时运行两个写入同一图片清单的任务。若抓图晚于最后一次构建，重跑 `python -X utf8 wiki.py build` 和验证。遇到访问限制停止该批下载。
 4. `sources/iro-expanded.json` 记录已取回的原页和修订号。只有中英数据齐全的新增正文才进入成品。相同修订且正文相同的新增链接并入已有页面的检索别名。正文和修订号均来自 iRO，技能异名在 `sources/zh-CN/iro-skill-ids.json` 对应技能编号，其余译名在 `sources/zh-CN/iro-guides.json` 维护。正文校对在 `content/community/iro/zh-CN/reviewed.json` 按修订号及段落编号记录。

@@ -16,7 +16,7 @@ names={k:read('sources/zh-CN/'+k+'.json') for k in ['jobs','items','mobs','skill
 base={**names['jobs'],**names['instances'],'prontera':'普隆德拉','geffen':'吉芬','alberta':'艾尔贝塔','morroc':'梦罗克','izlude':'依斯鲁得',
       'payon':'斐扬','comodo':'克魔岛','lighthalzen':'里希塔乐镇','juno':'朱诺','al de baran':'艾尔帕兰','kafra':'卡普拉',
       'zeny':'Zeny','base level':'Base 等级','job level':'Job 等级','job class':'职业','base experience':'基础经验','job experience':'职业经验',
-      'experience':'经验','job change':'转职','npc':'NPC','skill points':'技能点','quest log':'任务日志','quest window':'任务窗口',
+      'experience':'经验','job change':'转职','npc':'NPC','npcs':'NPC','skill points':'技能点','quest log':'任务日志','quest window':'任务窗口',
       'quest':'任务','hunts':'狩猎','quest reward(s)':'任务奖励','requirements':'条件','rewards':'奖励','item(s)':'道具','map':'地图',
       'item(s) (consumed)':'消耗道具','item(s) (not consumed)':'所需道具（不消耗）','location':'位置','monsters':'魔物','monster':'魔物',
       'quest prerequisite(s)':'前置任务','none':'无','amount':'数量','name':'名称','party':'队伍','skills':'技能','notes':'备注',

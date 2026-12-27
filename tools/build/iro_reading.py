@@ -93,7 +93,8 @@ def attach(c, rows):
     reviewed=load(SRC+'/zh-CN/reviewed.json')
     # Only confirmed redirects share a route. Recheck the entire article on every import.
     redirects={'Airship_Raid':'Airship_Assault', "King's_Heel":'Charleston_Crisis',
-               'Room_of_Consciousness_Instance':'Room_of_Consciousness'}
+               'Room_of_Consciousness_Instance':'Room_of_Consciousness',
+               'Continental_Guard_Quest_(Resurrection_of_Satan_Morroc)':'Continental_Guard_Quest'}
     by_id={r['id']:r for r in rows}
     for alias,original in redirects.items():
         if alias in routes or alias in reviewed or original not in routes:
@@ -109,7 +110,7 @@ def attach(c, rows):
             reviewed[alias]=reviewed[original]
         alias_row.update(relatedRoute='iro.link.'+original,relatedTitle='国际服'+routes[original]['title'])
     def expand(text):
-        return re.sub(r'@(\d+)',lambda m:names[m[1]]+' #'+m[1],text)
+        return re.sub(r'(?<![0-9A-Za-z_])@(\d+)(?![0-9A-Za-z_])',lambda m:names[m[1]]+' #'+m[1],text)
     labels=load('sources/zh-CN/instances.json') | load('sources/zh-CN/jobs.json')
     c.execute('CREATE TABLE iro_reading(id TEXT PRIMARY KEY, revision INTEGER, blocks TEXT,zh TEXT)')
     terms={r['title']:r['zhTitle'] for r in rows if r.get('zhTitle') and r['category']=='技能资料'} | TERMS

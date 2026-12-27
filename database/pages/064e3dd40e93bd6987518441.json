@@ -1,0 +1,165 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Lighthalzen_Spotlight"
+  ],
+  "images": [],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "726": "Sapphire",
+        "991": "Crystal Blue",
+        "1001": "Star Dust",
+        "12113": "Vermilion on the Beach",
+        "518": "Honey",
+        "7098": "Live Coal",
+        "12065": "Green Salad",
+        "994": "Flame Heart",
+        "995": "Mystic Frozen",
+        "997": "Great Nature",
+        "1035": "Dragon Canine",
+        "7565": "Sticky Poison",
+        "7110": "Broken Sword",
+        "7197": "Tough Vines",
+        "974": "Empty Bottle",
+        "975": "Scarlet Dyestuff",
+        "943": "Solid Shell",
+        "985": "Elunium",
+        "1059": "Fabric",
+        "1049": "Skirt of Virgin",
+        "7215": "Broken Needle",
+        "1061": "Witch Starsand",
+        "712": "Flower",
+        "710": "Illusion Flower",
+        "708": "Ment",
+        "739": "Rouge",
+        "981": "Violet Dyestuffs",
+        "982": "White Dyestuffs",
+        "7117": "Torn Magic Book",
+        "7099": "Worn-Out Magic Scroll",
+        "7001": "Mould Powder",
+        "715": "Yellow Gemstone"
+      },
+      "condition": "1+ Sapphire , 5+ Crystal Blue , 3+ Star Dust , 1 Vermilion on the Beach , 5 Honey , 10+ Live Coal , 1 Green Salad , 5 Flame Heart , 5 Mystic Frozen , 5 Great Nature , 1 Dragon Canine , 250 Sticky Poison ; 10 Broken Sword , 25 Tough Vines ; 2 Mixture , 2 Scarlet Dyestuff , 100 Solid Shell , 10 Elunium -OR- 50 Fabric , 3 Skirt of Virgin , 10 Broken Needle , 30 Witch Starsand -OR- 50 Flower , 5 Illusion Flower , 5 Ment , 30 Empty Bottle -OR- 3 Rouge , 3 Scarlet Dyestuff , 2 Violet Dyestuffs , 1 White Dyestuffs ; 1 Torn Magic Book , 5 Worn-Out Magic Scroll , 25 Mould Powder , 25 Yellow Gemstone , 1 Vermilion on the Beach ;"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "2278": "Mr. Smile",
+        "11002": "Chef King Orleans Vol.1",
+        "11003": "Kafra Legend Vol.1"
+      },
+      "condition": "1 Mr. Smile ; 1 Chef King Orleans Vol.1 -OR- 1 Kafra Legend Vol.1 ; 1 Level 4 Weapon"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "717": "Blue Gemstone"
+      },
+      "condition": "10 Blue Gemstone , 1 Tome of the Dark Lord (Accessory)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/The_Tome_of_the_Dark_Lord",
+  "revision": 59478,
+  "fetched": "2026-12-27T13:29:07+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "50"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "1 Mr. Smile ; 1 Chef King Orleans Vol.1 -OR- 1 Kafra Legend Vol.1 ; 1 Level 4 Weapon"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "30 Megalodon , 10 Mantis ; 20 (Instanced) Isilla , 20 (Instanced) Vanberk , 20 (Instanced) Pasana , 10 (Instanced) Echio , 10 (Instanced) Agav , 1 (Instanced) Pharaoh ; 50 Horong"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Rekenber's Weapon"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "6,000,000 (VIP) 4,000,000 (Non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "4,500,000 (VIP) 3,000,000 (Non-VIP)"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "10 Blue Gemstone , 1 Tome of the Dark Lord (Accessory)"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "726": "Sapphire",
+      "991": "Crystal Blue",
+      "1001": "Star Dust",
+      "12113": "Vermilion on the Beach",
+      "518": "Honey",
+      "7098": "Live Coal",
+      "12065": "Green Salad",
+      "994": "Flame Heart",
+      "995": "Mystic Frozen",
+      "997": "Great Nature",
+      "1035": "Dragon Canine",
+      "7565": "Sticky Poison",
+      "7110": "Broken Sword",
+      "7197": "Tough Vines",
+      "974": "Mixture",
+      "975": "Scarlet Dyestuff",
+      "943": "Solid Shell",
+      "985": "Elunium",
+      "1059": "Fabric",
+      "1049": "Skirt of Virgin",
+      "7215": "Broken Needle",
+      "1061": "Witch Starsand",
+      "712": "Flower",
+      "710": "Illusion Flower",
+      "708": "Ment",
+      "739": "Rouge",
+      "981": "Violet Dyestuffs",
+      "982": "White Dyestuffs",
+      "7117": "Torn Magic Book",
+      "7099": "Worn-Out Magic Scroll",
+      "7001": "Mould Powder",
+      "715": "Yellow Gemstone",
+      "2278": "Mr. Smile",
+      "11002": "Chef King Orleans Vol.1",
+      "11003": "Kafra Legend Vol.1",
+      "717": "Blue Gemstone"
+    },
+    "monster": {
+      "1064": "Megalodon",
+      "1139": "Mantis",
+      "1772": "Isilla",
+      "1771": "Vanberk",
+      "1154": "Pasana",
+      "1770": "Echio",
+      "1769": "Agav",
+      "11157": "Pharaoh",
+      "1129": "Horong"
+    }
+  }
+}

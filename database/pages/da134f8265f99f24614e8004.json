@@ -1,0 +1,192 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Dye_Ingredients",
+    "Alberta",
+    "Geffen",
+    "Kafra",
+    "Blacksmith"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/971.png",
+      "alt": "971.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/972.png",
+      "alt": "972.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/970.png",
+      "alt": "970.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/973.png",
+      "alt": "973.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/974.png",
+      "alt": "974.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta.png",
+      "alt": "alberta.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta_in.png",
+      "alt": "alberta_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/9/98/Counteragent_and_Mixture_Quest_Louitz.jpg/250px-Counteragent_and_Mixture_Quest_Louitz.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Counteragent_and_Mixture_Quest_Louitz.jpg",
+      "variants": "/w/images/9/98/Counteragent_and_Mixture_Quest_Louitz.jpg 2x",
+      "original": "https://irowiki.org/w/images/9/98/Counteragent_and_Mixture_Quest_Louitz.jpg"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen.png",
+      "alt": "geffen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/a/a3/Counteragent_and_Mixture_Quest_AureDupon.jpg/250px-Counteragent_and_Mixture_Quest_AureDupon.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Counteragent_and_Mixture_Quest_AureDupon.jpg",
+      "variants": "/w/images/a/a3/Counteragent_and_Mixture_Quest_AureDupon.jpg 2x",
+      "original": "https://irowiki.org/w/images/a/a3/Counteragent_and_Mixture_Quest_AureDupon.jpg"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen.png",
+      "alt": "geffen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen_in.png",
+      "alt": "geffen_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/6/62/Counteragent_and_Mixture_Quest_Morgenstein.jpg/250px-Counteragent_and_Mixture_Quest_Morgenstein.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Counteragent_and_Mixture_Quest_Morgenstein.jpg",
+      "variants": "/w/images/6/62/Counteragent_and_Mixture_Quest_Morgenstein.jpg 2x",
+      "original": "https://irowiki.org/w/images/6/62/Counteragent_and_Mixture_Quest_Morgenstein.jpg"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "971": "Detrimindexta",
+        "972": "Karvodailnirol",
+        "970": "Alcohol"
+      },
+      "condition": "Not consumed 1 Detrimindexta , 1 Karvodailnirol , 1 Alcohol"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Counteragent_and_Mixture_Quest",
+  "revision": 67111,
+  "fetched": "2026-12-27T12:03:49+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "N/A (None?)"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Not consumed 1 Detrimindexta , 1 Karvodailnirol , 1 Alcohol"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to make: (Repeatable) Counteragent , Mixture"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "alberta",
+      93,
+      202
+    ],
+    [
+      "alberta_in",
+      130,
+      54
+    ],
+    [
+      "geffen",
+      181,
+      114
+    ],
+    [
+      "geffen",
+      179,
+      62
+    ],
+    [
+      "geffen_in",
+      141,
+      140
+    ]
+  ],
+  "entities": {
+    "item": {
+      "971": "Detrimindexta",
+      "972": "Karvodailnirol",
+      "970": "Alcohol",
+      "973": "Counteragent",
+      "974": "Mixture"
+    }
+  }
+}

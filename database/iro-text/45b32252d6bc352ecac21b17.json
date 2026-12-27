@@ -1,0 +1,361 @@
+{
+  "url": "https://irowiki.org/wiki/Earthquake",
+  "revision": 86141,
+  "history": "https://irowiki.org/wiki/Earthquake?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Earthquake"
+    ],
+    [
+      "tr",
+      "Type | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels | 10"
+    ],
+    [
+      "tr",
+      "Target | Self"
+    ],
+    [
+      "tr",
+      "Area | 11x11 ~ 27x27"
+    ],
+    [
+      "tr",
+      "Property: | Neutral"
+    ],
+    [
+      "figcaption",
+      "Earthquake"
+    ],
+    [
+      "p",
+      "Earthquake (Alt: Earthquake) is an offensive skill exclusive to monsters."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts 3 separate instances of Neutral property magic damage, based on the user's Physical Attack, to all players in a set area around the user. The damage inflicted is split across all players hit by this skill."
+    ],
+    [
+      "tr",
+      "Level | Damage (ATK) | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 300% | 11x11"
+    ],
+    [
+      "tr",
+      "2 | 500% | 15x15"
+    ],
+    [
+      "tr",
+      "3 | 600% | 19x19"
+    ],
+    [
+      "tr",
+      "4 | 800% | 23x23"
+    ],
+    [
+      "tr",
+      "5 | 1,000% | 27x27"
+    ],
+    [
+      "tr",
+      "6 | 1,200% | 11x11"
+    ],
+    [
+      "tr",
+      "7 | 1,300% | 15x15"
+    ],
+    [
+      "tr",
+      "8 | 1,500% | 19x19"
+    ],
+    [
+      "tr",
+      "9 | 1,600% | 23x23"
+    ],
+    [
+      "tr",
+      "10 | 1,800% | 27x27"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "When the monster using the skill goes into Power Up, the damage of this skill is also multiplied by 3."
+    ],
+    [
+      "li",
+      "This skill works by targeting its caster and will take elemental weakness into account, before splashing it as Neutral damage as single-targeted magic to each enemy in range. Damage can be increased by its caster wearing an armor with weakness to the caster's elemental weapon, e.g. water armor with a wind weapon."
+    ],
+    [
+      "li",
+      "Alice-carded shield will also amplify the damage if the caster has that equipped and caster is not boss type."
+    ],
+    [
+      "li",
+      "Having the most players possible in the area is ideal, as the damage will be more spread out."
+    ],
+    [
+      "li",
+      "Mercenaries and homunculi also count as valid targets and will reduce the damage taken."
+    ],
+    [
+      "li",
+      "Damage is recalculated on each of the three hits. If characters die during the first or second hit of this skill, the damage of subsequent hits will no longer be divided amongst them."
+    ],
+    [
+      "li",
+      "Neutral element (non-armor), ranged, hard M.Def, Race, Size, and boss type reductions do not reduce Earthquake damage received:"
+    ],
+    [
+      "li",
+      "Raydric Card"
+    ],
+    [
+      "li",
+      "Noxious Card"
+    ],
+    [
+      "li",
+      "Wedding Dress"
+    ],
+    [
+      "li",
+      "Alice Card"
+    ],
+    [
+      "h2",
+      "Tips"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "p",
+      "The following skills reduce Earthquake damage:"
+    ],
+    [
+      "li",
+      "Energy Coat"
+    ],
+    [
+      "li",
+      "Mental Strength"
+    ],
+    [
+      "li",
+      "Stoop"
+    ],
+    [
+      "p",
+      "The following skills do not block Earthquake:"
+    ],
+    [
+      "li",
+      "Magnetic Earth"
+    ],
+    [
+      "li",
+      "Pneuma"
+    ],
+    [
+      "li",
+      "Safety Wall"
+    ],
+    [
+      "li",
+      "Magic Rod"
+    ],
+    [
+      "li",
+      "Blinding Mist"
+    ],
+    [
+      "p",
+      "The following skills can block one hit of Earthquake: / Note that these skills can only prevent the first hit, leaving them vulnerable for the next two hits."
+    ],
+    [
+      "li",
+      "Kaupe"
+    ],
+    [
+      "li",
+      "Tumbling"
+    ],
+    [
+      "p",
+      "The following skills can dodge Earthquake by chance: / It's possible to dodge all waves by chance"
+    ],
+    [
+      "li",
+      "Hallucination Walk"
+    ],
+    [
+      "li",
+      "Prestige"
+    ],
+    [
+      "p",
+      "The following skills can block Earthquake: /"
+    ],
+    [
+      "li",
+      "Maelstrom - You must place this under the caster not on yourself. Not working, bugged since April 2023."
+    ],
+    [
+      "li",
+      "White Imprison - You must cast this skill on yourself to work."
+    ],
+    [
+      "li",
+      "Rune Mastery - Using Millenium Shield with 12727.png Verkana Runestone. Partial or full block depending on the amount of shields."
+    ],
+    [
+      "li",
+      "King's Grace - All players in the buff will be protected from earthquake damage."
+    ],
+    [
+      "li",
+      "Earth Drive - Up to 3 hits can be blocked if each are timed correctly, much easier done with high ASPD and no cast delay nor cooldown."
+    ],
+    [
+      "p",
+      "The following skills can nullify, reduce, or amplify Earthquake depending on the Earthquake caster's armor element: / Sorcerer places the elemental insignia level 2 under the Earthquake caster to change caster's weapon element. For example, placing Fire Insignia level 2 under Ifrit will make his Earthquake do 0 damage."
+    ],
+    [
+      "li",
+      "Fire Insignia , Water Insignia , Wind Insignia, Earth Insignia"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Equips"
+    ],
+    [
+      "p",
+      "Ghost armor element can reduce Earthquake damage: /"
+    ],
+    [
+      "li",
+      "Ghostring Card's Ghost property reduces Neutral skill damage by 30%"
+    ],
+    [
+      "li",
+      "Some armors can be enchanted with Ghost property such as Overwelm Stat Armors or Geffen Magic Tournament armors."
+    ],
+    [
+      "p",
+      "Single-target magic reflecting equips can block Earthquake damage: / It's possible to dodge all waves by chance"
+    ],
+    [
+      "li",
+      "Magic Reflector [1] - 5% chance"
+    ],
+    [
+      "li",
+      "Frus Card - 2% chance per armor refine"
+    ],
+    [
+      "li",
+      "Maya Card - 50% chance"
+    ],
+    [
+      "p",
+      "Magic nullifying equip blocks Earthquake damage: /"
+    ],
+    [
+      "li",
+      "Golden Thiefbug Card nullifies magic damage"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Ifrit Card - Level 2; Autocast on enemy when physically attacked"
+    ],
+    [
+      "li",
+      "Sealed Ifrit Card - Level 2; Autocast on enemy when physically attacked"
+    ],
+    [
+      "li",
+      "Faceworm Queen Leg - Level 1; Autocast on enemy when physically attacking"
+    ],
+    [
+      "h3",
+      "Known by"
+    ],
+    [
+      "li",
+      "Baphomet"
+    ],
+    [
+      "li",
+      "Orc Lord"
+    ],
+    [
+      "li",
+      "RSX 0806"
+    ],
+    [
+      "li",
+      "Valkyrie Randgris"
+    ],
+    [
+      "li",
+      "Ifrit"
+    ],
+    [
+      "li",
+      "Wounded Morocc"
+    ],
+    [
+      "li",
+      "Incarnation of Morocc (Golem)"
+    ],
+    [
+      "li",
+      "Hardrock Mammoth"
+    ],
+    [
+      "li",
+      "Nidhoggur's Shadow"
+    ],
+    [
+      "li",
+      "Wandering Purple Dragon"
+    ],
+    [
+      "li",
+      "Kraken"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

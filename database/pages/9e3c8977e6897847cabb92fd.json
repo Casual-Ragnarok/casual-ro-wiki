@@ -1,0 +1,4429 @@
+{
+  "sections": [
+    {
+      "title": "Overview",
+      "anchor": "Overview"
+    },
+    {
+      "title": "Shadow Refinement",
+      "anchor": "Shadow_Refinement"
+    },
+    {
+      "title": "Shadow Enchantment (Non-Class)",
+      "anchor": "Shadow_Enchantment_(Non-Class)"
+    },
+    {
+      "title": "Shadow Enchantment (Class)",
+      "anchor": "Shadow_Enchantment_(Class)"
+    },
+    {
+      "title": "Primary Status Set",
+      "anchor": "Primary_Status_Set"
+    },
+    {
+      "title": "Shadow Set",
+      "anchor": "Shadow_Set"
+    },
+    {
+      "title": "Power Set",
+      "anchor": "Power_Set"
+    },
+    {
+      "title": "Athletic Set",
+      "anchor": "Athletic_Set"
+    },
+    {
+      "title": "Vital Set",
+      "anchor": "Vital_Set"
+    },
+    {
+      "title": "Intelligent Set",
+      "anchor": "Intelligent_Set"
+    },
+    {
+      "title": "Dexterous Set",
+      "anchor": "Dexterous_Set"
+    },
+    {
+      "title": "Lucky Set",
+      "anchor": "Lucky_Set"
+    },
+    {
+      "title": "Almighty Shadow",
+      "anchor": "Almighty_Shadow"
+    },
+    {
+      "title": "Sub Status Set",
+      "anchor": "Sub_Status_Set"
+    },
+    {
+      "title": "Enhance Force Shadow",
+      "anchor": "Enhance_Force_Shadow"
+    },
+    {
+      "title": "Force Shadow",
+      "anchor": "Force_Shadow"
+    },
+    {
+      "title": "Physical Set",
+      "anchor": "Physical_Set"
+    },
+    {
+      "title": "Magical Set",
+      "anchor": "Magical_Set"
+    },
+    {
+      "title": "Enhance Spirit",
+      "anchor": "Enhance_Spirit"
+    },
+    {
+      "title": "Healing Shadow",
+      "anchor": "Healing_Shadow"
+    },
+    {
+      "title": "Spirit",
+      "anchor": "Spirit"
+    },
+    {
+      "title": "Champion Set",
+      "anchor": "Champion_Set"
+    },
+    {
+      "title": "Spellflow Set",
+      "anchor": "Spellflow_Set"
+    },
+    {
+      "title": "Critical Set",
+      "anchor": "Critical_Set"
+    },
+    {
+      "title": "Kingbird Set",
+      "anchor": "Kingbird_Set"
+    },
+    {
+      "title": "Neutral Shadow",
+      "anchor": "Neutral_Shadow"
+    },
+    {
+      "title": "Unfreezing Set",
+      "anchor": "Unfreezing_Set"
+    },
+    {
+      "title": "Malicious Set",
+      "anchor": "Malicious_Set"
+    },
+    {
+      "title": "Breeze Shadow",
+      "anchor": "Breeze_Shadow"
+    },
+    {
+      "title": "Caster Shadow",
+      "anchor": "Caster_Shadow"
+    },
+    {
+      "title": "Rapid Shadow",
+      "anchor": "Rapid_Shadow"
+    },
+    {
+      "title": "Hard Shadow",
+      "anchor": "Hard_Shadow"
+    },
+    {
+      "title": "Wise Shadow",
+      "anchor": "Wise_Shadow"
+    },
+    {
+      "title": "Sentimental Set",
+      "anchor": "Sentimental_Set"
+    },
+    {
+      "title": "Tension Set",
+      "anchor": "Tension_Set"
+    },
+    {
+      "title": "Enchanting Set",
+      "anchor": "Enchanting_Set"
+    },
+    {
+      "title": "Elegant Set",
+      "anchor": "Elegant_Set"
+    },
+    {
+      "title": "Bearer's Set",
+      "anchor": "Bearer's_Set"
+    },
+    {
+      "title": "Bearer's II Set",
+      "anchor": "Bearer's_II_Set"
+    },
+    {
+      "title": "Blitz Set",
+      "anchor": "Blitz_Set"
+    },
+    {
+      "title": "Mega Blitz Shadow",
+      "anchor": "Mega_Blitz_Shadow"
+    },
+    {
+      "title": "Hasty Set",
+      "anchor": "Hasty_Set"
+    },
+    {
+      "title": "Reload Set",
+      "anchor": "Reload_Set"
+    },
+    {
+      "title": "Gemstone Set",
+      "anchor": "Gemstone_Set"
+    },
+    {
+      "title": "Mammoth Set",
+      "anchor": "Mammoth_Set"
+    },
+    {
+      "title": "Maximum Mammoth Set",
+      "anchor": "Maximum_Mammoth_Set"
+    },
+    {
+      "title": "Maximum Mammoth (Armor & Shoes) Set",
+      "anchor": "Maximum_Mammoth_(Armor_&_Shoes)_Set"
+    },
+    {
+      "title": "Maximum Mammoth (Earring & Pendant) Set",
+      "anchor": "Maximum_Mammoth_(Earring_&_Pendant)_Set"
+    },
+    {
+      "title": "Talent Status Set",
+      "anchor": "Talent_Status_Set"
+    },
+    {
+      "title": "Physical Power Set",
+      "anchor": "Physical_Power_Set"
+    },
+    {
+      "title": "Magical Spell Set",
+      "anchor": "Magical_Spell_Set"
+    },
+    {
+      "title": "Concentration Set",
+      "anchor": "Concentration_Set"
+    },
+    {
+      "title": "Creative Set",
+      "anchor": "Creative_Set"
+    },
+    {
+      "title": "Lord Bearer's Set",
+      "anchor": "Lord_Bearer's_Set"
+    },
+    {
+      "title": "Lord Bearer's Armor and Shoes Set",
+      "anchor": "Lord_Bearer's_Armor_and_Shoes_Set"
+    },
+    {
+      "title": "Lord Bearer's Earring and Pendant Set",
+      "anchor": "Lord_Bearer's_Earring_and_Pendant_Set"
+    },
+    {
+      "title": "Elemental Set",
+      "anchor": "Elemental_Set"
+    },
+    {
+      "title": "Basis Set",
+      "anchor": "Basis_Set"
+    },
+    {
+      "title": "Immune Set",
+      "anchor": "Immune_Set"
+    },
+    {
+      "title": "Resist Spell Power and Athena Set",
+      "anchor": "Resist_Spell_Power_and_Athena_Set"
+    },
+    {
+      "title": "Divine Set",
+      "anchor": "Divine_Set"
+    },
+    {
+      "title": "Damned Set",
+      "anchor": "Damned_Set"
+    },
+    {
+      "title": "Envenom Set",
+      "anchor": "Envenom_Set"
+    },
+    {
+      "title": "Flame Set",
+      "anchor": "Flame_Set"
+    },
+    {
+      "title": "Geist Set",
+      "anchor": "Geist_Set"
+    },
+    {
+      "title": "Hallowed Set",
+      "anchor": "Hallowed_Set"
+    },
+    {
+      "title": "Saharic Set",
+      "anchor": "Saharic_Set"
+    },
+    {
+      "title": "Underneath Set",
+      "anchor": "Underneath_Set"
+    },
+    {
+      "title": "Windy Set",
+      "anchor": "Windy_Set"
+    },
+    {
+      "title": "Racial Set",
+      "anchor": "Racial_Set"
+    },
+    {
+      "title": "Beholder Set",
+      "anchor": "Beholder_Set"
+    },
+    {
+      "title": "Bloody Set",
+      "anchor": "Bloody_Set"
+    },
+    {
+      "title": "Chemical Set",
+      "anchor": "Chemical_Set"
+    },
+    {
+      "title": "Clamorous Set",
+      "anchor": "Clamorous_Set"
+    },
+    {
+      "title": "Divine Set",
+      "anchor": "Divine_Set_2"
+    },
+    {
+      "title": "Dragoon Set",
+      "anchor": "Dragoon_Set"
+    },
+    {
+      "title": "Fisher Set",
+      "anchor": "Fisher_Set"
+    },
+    {
+      "title": "Insecticide Set",
+      "anchor": "Insecticide_Set"
+    },
+    {
+      "title": "Seraphim Set",
+      "anchor": "Seraphim_Set"
+    },
+    {
+      "title": "All Race Set",
+      "anchor": "All_Race_Set"
+    },
+    {
+      "title": "Size Set",
+      "anchor": "Size_Set"
+    },
+    {
+      "title": "Small Set",
+      "anchor": "Small_Set"
+    },
+    {
+      "title": "Medium Set",
+      "anchor": "Medium_Set"
+    },
+    {
+      "title": "Large Set",
+      "anchor": "Large_Set"
+    },
+    {
+      "title": "Infinity Shadow",
+      "anchor": "Infinity_Shadow"
+    },
+    {
+      "title": "Perfect Size Set",
+      "anchor": "Perfect_Size_Set"
+    },
+    {
+      "title": "Bypass Racial, DEF & MDEF Set",
+      "anchor": "Bypass_Racial,_DEF_&_MDEF_Set"
+    },
+    {
+      "title": "Penetration Set",
+      "anchor": "Penetration_Set"
+    },
+    {
+      "title": "Full Penetration Set",
+      "anchor": "Full_Penetration_Set"
+    },
+    {
+      "title": "Full Penetration Armor and Shoes Set",
+      "anchor": "Full_Penetration_Armor_and_Shoes_Set"
+    },
+    {
+      "title": "Full Penetration Earring and Pendant Set",
+      "anchor": "Full_Penetration_Earring_and_Pendant_Set"
+    },
+    {
+      "title": "Racial Defense Bypass Shadow",
+      "anchor": "Racial_Defense_Bypass_Shadow"
+    },
+    {
+      "title": "Dual Racial Defense Bypass Shadow",
+      "anchor": "Dual_Racial_Defense_Bypass_Shadow"
+    },
+    {
+      "title": "Tempest Set",
+      "anchor": "Tempest_Set"
+    },
+    {
+      "title": "Full Tempest Set",
+      "anchor": "Full_Tempest_Set"
+    },
+    {
+      "title": "Full Tempest Armor and Shoes Set",
+      "anchor": "Full_Tempest_Armor_and_Shoes_Set"
+    },
+    {
+      "title": "Full Tempest Earring and Pendant Set",
+      "anchor": "Full_Tempest_Earring_and_Pendant_Set"
+    },
+    {
+      "title": "Racial Magic Defense Bypass Shadow",
+      "anchor": "Racial_Magic_Defense_Bypass_Shadow"
+    },
+    {
+      "title": "Dual Racial Magic Defense Bypass Shadow",
+      "anchor": "Dual_Racial_Magic_Defense_Bypass_Shadow"
+    },
+    {
+      "title": "Liberation Set",
+      "anchor": "Liberation_Set"
+    },
+    {
+      "title": "Experience Set",
+      "anchor": "Experience_Set"
+    },
+    {
+      "title": "Beginner's Shadow Set",
+      "anchor": "Beginner's_Shadow_Set"
+    },
+    {
+      "title": "Rookie's Shadow Set",
+      "anchor": "Rookie's_Shadow_Set"
+    },
+    {
+      "title": "Advanced Shadow Set",
+      "anchor": "Advanced_Shadow_Set"
+    },
+    {
+      "title": "Experience Shadow",
+      "anchor": "Experience_Shadow"
+    },
+    {
+      "title": "Skill Boosting Set",
+      "anchor": "Skill_Boosting_Set"
+    },
+    {
+      "title": "Swordman Class",
+      "anchor": "Swordman_Class"
+    },
+    {
+      "title": "Swordman Set",
+      "anchor": "Swordman_Set"
+    },
+    {
+      "title": "Knight Set",
+      "anchor": "Knight_Set"
+    },
+    {
+      "title": "Firebreath Set",
+      "anchor": "Firebreath_Set"
+    },
+    {
+      "title": "Firebreath Weapon and Rune Knight Shield Set",
+      "anchor": "Firebreath_Weapon_and_Rune_Knight_Shield_Set"
+    },
+    {
+      "title": "Rune Knight Set",
+      "anchor": "Rune_Knight_Set"
+    },
+    {
+      "title": "Crusader Set",
+      "anchor": "Crusader_Set"
+    },
+    {
+      "title": "Royal Guard Set",
+      "anchor": "Royal_Guard_Set"
+    },
+    {
+      "title": "Mage Class",
+      "anchor": "Mage_Class"
+    },
+    {
+      "title": "Mage Set",
+      "anchor": "Mage_Set"
+    },
+    {
+      "title": "Wizard Set",
+      "anchor": "Wizard_Set"
+    },
+    {
+      "title": "Sage Set",
+      "anchor": "Sage_Set"
+    },
+    {
+      "title": "Warlock Set",
+      "anchor": "Warlock_Set"
+    },
+    {
+      "title": "Sorcerer Set",
+      "anchor": "Sorcerer_Set"
+    },
+    {
+      "title": "Archer Class",
+      "anchor": "Archer_Class"
+    },
+    {
+      "title": "Archer Set",
+      "anchor": "Archer_Set"
+    },
+    {
+      "title": "Hunter Set",
+      "anchor": "Hunter_Set"
+    },
+    {
+      "title": "Bard Set",
+      "anchor": "Bard_Set"
+    },
+    {
+      "title": "Dancer Set",
+      "anchor": "Dancer_Set"
+    },
+    {
+      "title": "Ranger Set",
+      "anchor": "Ranger_Set"
+    },
+    {
+      "title": "Maestro Set",
+      "anchor": "Maestro_Set"
+    },
+    {
+      "title": "Wanderer Set",
+      "anchor": "Wanderer_Set"
+    },
+    {
+      "title": "Merchant Class",
+      "anchor": "Merchant_Class"
+    },
+    {
+      "title": "Merchant Set",
+      "anchor": "Merchant_Set"
+    },
+    {
+      "title": "Blacksmith Set",
+      "anchor": "Blacksmith_Set"
+    },
+    {
+      "title": "Alchemist Set",
+      "anchor": "Alchemist_Set"
+    },
+    {
+      "title": "Mechanic Set",
+      "anchor": "Mechanic_Set"
+    },
+    {
+      "title": "Geneticist Set",
+      "anchor": "Geneticist_Set"
+    },
+    {
+      "title": "Thief Class",
+      "anchor": "Thief_Class"
+    },
+    {
+      "title": "Thief Set",
+      "anchor": "Thief_Set"
+    },
+    {
+      "title": "Assassin Set",
+      "anchor": "Assassin_Set"
+    },
+    {
+      "title": "Ripperslasher Set",
+      "anchor": "Ripperslasher_Set"
+    },
+    {
+      "title": "Rolling Set",
+      "anchor": "Rolling_Set"
+    },
+    {
+      "title": "Guillotine Cross Set",
+      "anchor": "Guillotine_Cross_Set"
+    },
+    {
+      "title": "Rogue Set",
+      "anchor": "Rogue_Set"
+    },
+    {
+      "title": "Shadow Chaser Set",
+      "anchor": "Shadow_Chaser_Set"
+    },
+    {
+      "title": "Acolyte Class",
+      "anchor": "Acolyte_Class"
+    },
+    {
+      "title": "Acolyte Set",
+      "anchor": "Acolyte_Set"
+    },
+    {
+      "title": "Priest Set",
+      "anchor": "Priest_Set"
+    },
+    {
+      "title": "Arch Bishop Set",
+      "anchor": "Arch_Bishop_Set"
+    },
+    {
+      "title": "Monk Set",
+      "anchor": "Monk_Set"
+    },
+    {
+      "title": "Sura Set",
+      "anchor": "Sura_Set"
+    },
+    {
+      "title": "Gunslinger Class",
+      "anchor": "Gunslinger_Class"
+    },
+    {
+      "title": "Gunslinger Set",
+      "anchor": "Gunslinger_Set"
+    },
+    {
+      "title": "Rebellion Set",
+      "anchor": "Rebellion_Set"
+    },
+    {
+      "title": "Gunslinger & Rebellion Set",
+      "anchor": "Gunslinger_&_Rebellion_Set"
+    },
+    {
+      "title": "Ninja Class",
+      "anchor": "Ninja_Class"
+    },
+    {
+      "title": "Ninja Set",
+      "anchor": "Ninja_Set"
+    },
+    {
+      "title": "Kagerou Set",
+      "anchor": "Kagerou_Set"
+    },
+    {
+      "title": "Ninja & Kagerou Set",
+      "anchor": "Ninja_&_Kagerou_Set"
+    },
+    {
+      "title": "Oboro Set",
+      "anchor": "Oboro_Set"
+    },
+    {
+      "title": "Ninja & Oboro Set",
+      "anchor": "Ninja_&_Oboro_Set"
+    },
+    {
+      "title": "Super Novice Set",
+      "anchor": "Super_Novice_Set"
+    },
+    {
+      "title": "Super Novice Set",
+      "anchor": "Super_Novice_Set_2"
+    },
+    {
+      "title": "Super Novice Shadow Weapon & Super Magic Shadow Shield Set",
+      "anchor": "Super_Novice_Shadow_Weapon_&_Super_Magic_Shadow_Shield_Set"
+    },
+    {
+      "title": "Super Magic Set",
+      "anchor": "Super_Magic_Set"
+    },
+    {
+      "title": "Super Power Shadow Weapon and Super Novice Shadow Shield Set",
+      "anchor": "Super_Power_Shadow_Weapon_and_Super_Novice_Shadow_Shield_Set"
+    },
+    {
+      "title": "Super Power Shadow Weapon and Super Novice Shadow Shield Set",
+      "anchor": "Super_Power_Shadow_Weapon_and_Super_Novice_Shadow_Shield_Set_2"
+    },
+    {
+      "title": "Taekwon Set",
+      "anchor": "Taekwon_Set"
+    },
+    {
+      "title": "Doram Class",
+      "anchor": "Doram_Class"
+    },
+    {
+      "title": "Doram Physical Set",
+      "anchor": "Doram_Physical_Set"
+    },
+    {
+      "title": "Doram Magical Set",
+      "anchor": "Doram_Magical_Set"
+    },
+    {
+      "title": "Skill Enabling Shadow",
+      "anchor": "Skill_Enabling_Shadow"
+    },
+    {
+      "title": "Greed Shadow",
+      "anchor": "Greed_Shadow"
+    },
+    {
+      "title": "Heal Shadow",
+      "anchor": "Heal_Shadow"
+    },
+    {
+      "title": "Steal Shadow",
+      "anchor": "Steal_Shadow"
+    },
+    {
+      "title": "Teleport Shadow",
+      "anchor": "Teleport_Shadow"
+    },
+    {
+      "title": "Master Shadow",
+      "anchor": "Master_Shadow"
+    },
+    {
+      "title": "M. Dragon Knight Set",
+      "anchor": "M._Dragon_Knight_Set"
+    },
+    {
+      "title": "M. Imperial Guard Set",
+      "anchor": "M._Imperial_Guard_Set"
+    },
+    {
+      "title": "M. Windhawk Set",
+      "anchor": "M._Windhawk_Set"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Shadow_Item_Quest",
+    "Kachua%27s_Secret_Key",
+    "Kachua_Mileage_Coupon",
+    "Refinement_System",
+    "Zeny",
+    "LUK",
+    "Max_HP",
+    "DEX",
+    "ATK",
+    "MATK",
+    "VIT",
+    "AGI",
+    "INT",
+    "STR",
+    "FLEE",
+    "Stats",
+    "DEF",
+    "HIT",
+    "CRIT",
+    "ASPD",
+    "Cast_Time",
+    "Max_SP",
+    "Matk",
+    "SP_Recovery",
+    "Hit",
+    "Stun",
+    "Frozen",
+    "Bleeding",
+    "Curse",
+    "Kafra_Shop_Box_Archives",
+    "Flee",
+    "Aspd",
+    "Endure",
+    "MDEF",
+    "SP",
+    "P.ATK",
+    "S.MATK",
+    "C.RATE",
+    "Skills",
+    "Crit",
+    "MAtk",
+    "Perfect_Hit",
+    "POW",
+    "SPL",
+    "CON",
+    "H.PLUS",
+    "CRT",
+    "Neutral",
+    "MDef",
+    "Def",
+    "Undead",
+    "Holy",
+    "Poison",
+    "Fire",
+    "Ghost",
+    "Shadow",
+    "Water",
+    "Earth",
+    "Wind",
+    "Formless",
+    "Demi_Human",
+    "Plant",
+    "Brute",
+    "Undead_(race)",
+    "Dragon",
+    "Fish",
+    "Insect",
+    "Angel",
+    "Small",
+    "Medium",
+    "Large",
+    "Boss",
+    "Bash",
+    "Magnum_Break",
+    "Pierce",
+    "Bowling_Bash",
+    "Enchant_Blade",
+    "Sonic_Wave",
+    "Ignition_Break",
+    "Grand_Cross",
+    "Holy_Cross",
+    "Cannon_Spear",
+    "Synthesized_Shield",
+    "Earth_Drive",
+    "Variable_Casting_Time",
+    "Fire_Bolt",
+    "Cold_Bolt",
+    "Lightning_Bolt",
+    "Fire_Wall",
+    "Meteor_Storm",
+    "Storm_Gust",
+    "Lord_of_Vermilion",
+    "Jupitel_Thunder",
+    "Heaven%27s_Drive",
+    "Sage",
+    "Hindsight",
+    "Drain_Life",
+    "Earth_Strain",
+    "Diamond_Dust",
+    "Earth_Grave",
+    "Double_Strafe",
+    "Arrow_Shower",
+    "Claymore_Trap",
+    "Hunter",
+    "Size",
+    "Land_Mine",
+    "Blitz_Beat",
+    "Amp",
+    "Movement_Speed",
+    "Unchained_Serenade",
+    "Magic_Strings",
+    "Impressive_Riff",
+    "Song_of_Lutie",
+    "Perfect_Tablature",
+    "Music_Lessons",
+    "Slow_Grace",
+    "Gypsy%27s_Kiss",
+    "Lady_Luck",
+    "Focus_Ballet",
+    "Hip_Shaker",
+    "Dance_Lessons",
+    "Aimed_Bolt",
+    "Bomb_Cluster",
+    "Echo_Song",
+    "Harmonize",
+    "Windmill_Rush",
+    "Moonlight_Serenade",
+    "Swing_Dance",
+    "Lover_Symphony",
+    "Mammonite",
+    "Cart_Revolution",
+    "Cart_Tornado",
+    "VCT",
+    "Geneticist_Cart_Boost",
+    "Cart_Cannon",
+    "Stone_Fling",
+    "Envenom",
+    "Grimtooth",
+    "Sonic_Blow",
+    "Cross_Ripper_Slasher",
+    "Rolling_Cutter",
+    "Dark_Illusion",
+    "Dark_Claw",
+    "Heal",
+    "Holy_Light",
+    "Magnus_Exorcismus",
+    "Lex_Aeterna",
+    "Kyrie_Eleison",
+    "Duple_Light",
+    "Adoramus",
+    "Snake_Eyes",
+    "Single_Action",
+    "Hit_Barrel",
+    "God%27s_Hammer",
+    "Kunai_Explosion",
+    "Ninja_Mastery",
+    "Dagger_Throwing_Practice",
+    "Ninja_Aura",
+    "Cross_Slash",
+    "Swirling_Petal",
+    "Kunai_Splash",
+    "Flaming_Petals",
+    "Freezing_Spear",
+    "Wind_Blade",
+    "Illusion-Shadow",
+    "HP",
+    "Sword_Mastery",
+    "Increase_SP_Recovery",
+    "Double_Attack",
+    "Owl%27s_Eye",
+    "Gravitational_Field",
+    "Water_Ball",
+    "Lord_of_Vermillion",
+    "Shattering_Strike",
+    "Weaponry_Research",
+    "Backstab",
+    "Sightless_Mind",
+    "Shield_Boomerang",
+    "Rapid_Smiting",
+    "Back_Stab",
+    "Peaceful_Break",
+    "Happy_Break",
+    "Picky_Peck",
+    "Lunatic_Carrot_Beat",
+    "Spirit_of_Land",
+    "Perfect_Dodge",
+    "Arclouse_Dash",
+    "Hiss",
+    "Catnip_Meteor",
+    "Silvervine_Stem_Spear",
+    "Spirit_of_Sea",
+    "Bunch_of_Shrimp",
+    "Chattering",
+    "Greed",
+    "Steal",
+    "Teleport"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/e/e4/SpecialEquipmentTab.png",
+      "alt": "",
+      "section": "Overview",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:SpecialEquipmentTab.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/38/Shadow_Enchantment.png",
+      "alt": "",
+      "section": "Shadow Enchantment (Non-Class)",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Shadow_Enchantment.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24013.png",
+      "alt": "24013.png",
+      "section": "Shadow Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24012.png",
+      "alt": "24012.png",
+      "section": "Shadow Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24015.png",
+      "alt": "24015.png",
+      "section": "Shadow Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24014.png",
+      "alt": "24014.png",
+      "section": "Shadow Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24016.png",
+      "alt": "24016.png",
+      "section": "Shadow Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24017.png",
+      "alt": "24017.png",
+      "section": "Shadow Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24035.png",
+      "alt": "24035.png",
+      "section": "Power Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24041.png",
+      "alt": "24041.png",
+      "section": "Power Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24039.png",
+      "alt": "24039.png",
+      "section": "Athletic Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24045.png",
+      "alt": "24045.png",
+      "section": "Athletic Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24044.png",
+      "alt": "24044.png",
+      "section": "Vital Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24038.png",
+      "alt": "24038.png",
+      "section": "Vital Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24042.png",
+      "alt": "24042.png",
+      "section": "Intelligent Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24036.png",
+      "alt": "24036.png",
+      "section": "Intelligent Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24037.png",
+      "alt": "24037.png",
+      "section": "Dexterous Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24043.png",
+      "alt": "24043.png",
+      "section": "Dexterous Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24040.png",
+      "alt": "24040.png",
+      "section": "Lucky Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24034.png",
+      "alt": "24034.png",
+      "section": "Lucky Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/23247.png",
+      "alt": "23247.png",
+      "section": "Almighty Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/101564.png",
+      "alt": "101564.png",
+      "section": "Almighty Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24339.png",
+      "alt": "24339.png",
+      "section": "Almighty Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24340.png",
+      "alt": "24340.png",
+      "section": "Almighty Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24223.png",
+      "alt": "24223.png",
+      "section": "Enhance Force Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24224.png",
+      "alt": "24224.png",
+      "section": "Force Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24019.png",
+      "alt": "24019.png",
+      "section": "Physical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24018.png",
+      "alt": "24018.png",
+      "section": "Physical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24020.png",
+      "alt": "24020.png",
+      "section": "Physical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24022.png",
+      "alt": "24022.png",
+      "section": "Magical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24021.png",
+      "alt": "24021.png",
+      "section": "Magical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24023.png",
+      "alt": "24023.png",
+      "section": "Magical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24227.png",
+      "alt": "24227.png",
+      "section": "Enhance Spirit",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24033.png",
+      "alt": "24033.png",
+      "section": "Healing Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24228.png",
+      "alt": "24228.png",
+      "section": "Spirit",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24028.png",
+      "alt": "24028.png",
+      "section": "Champion Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24025.png",
+      "alt": "24025.png",
+      "section": "Champion Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24112.png",
+      "alt": "24112.png",
+      "section": "Spellflow Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24113.png",
+      "alt": "24113.png",
+      "section": "Spellflow Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24111.png",
+      "alt": "24111.png",
+      "section": "Spellflow Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24030.png",
+      "alt": "24030.png",
+      "section": "Critical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24032.png",
+      "alt": "24032.png",
+      "section": "Critical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24029.png",
+      "alt": "24029.png",
+      "section": "Kingbird Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24031.png",
+      "alt": "24031.png",
+      "section": "Kingbird Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24104.png",
+      "alt": "24104.png",
+      "section": "Neutral Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24099.png",
+      "alt": "24099.png",
+      "section": "Unfreezing Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24090.png",
+      "alt": "24090.png",
+      "section": "Unfreezing Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24100.png",
+      "alt": "24100.png",
+      "section": "Unfreezing Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24101.png",
+      "alt": "24101.png",
+      "section": "Unfreezing Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24081.png",
+      "alt": "24081.png",
+      "section": "Malicious Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24083.png",
+      "alt": "24083.png",
+      "section": "Malicious Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24082.png",
+      "alt": "24082.png",
+      "section": "Malicious Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24024.png",
+      "alt": "24024.png",
+      "section": "Breeze Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24048.png",
+      "alt": "24048.png",
+      "section": "Caster Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24048.png",
+      "alt": "24048.png",
+      "section": "Rapid Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24049.png",
+      "alt": "24049.png",
+      "section": "Hard Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24050.png",
+      "alt": "24050.png",
+      "section": "Wise Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24380.png",
+      "alt": "24380.png",
+      "section": "Sentimental Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24381.png",
+      "alt": "24381.png",
+      "section": "Sentimental Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24382.png",
+      "alt": "24382.png",
+      "section": "Sentimental Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24360.png",
+      "alt": "24360.png",
+      "section": "Tension Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24361.png",
+      "alt": "24361.png",
+      "section": "Tension Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24362.png",
+      "alt": "24362.png",
+      "section": "Tension Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24383.png",
+      "alt": "24383.png",
+      "section": "Enchanting Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24384.png",
+      "alt": "24384.png",
+      "section": "Enchanting Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24385.png",
+      "alt": "24385.png",
+      "section": "Enchanting Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24363.png",
+      "alt": "24363.png",
+      "section": "Elegant Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24364.png",
+      "alt": "24364.png",
+      "section": "Elegant Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24365.png",
+      "alt": "24365.png",
+      "section": "Elegant Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24180.png",
+      "alt": "24180.png",
+      "section": "Bearer's Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24181.png",
+      "alt": "24181.png",
+      "section": "Bearer's Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24182.png",
+      "alt": "24182.png",
+      "section": "Bearer's Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24183.png",
+      "alt": "24183.png",
+      "section": "Bearer's Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24184.png",
+      "alt": "24184.png",
+      "section": "Bearer's Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24185.png",
+      "alt": "24185.png",
+      "section": "Bearer's Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24321.png",
+      "alt": "24321.png",
+      "section": "Bearer's Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/23249.png",
+      "alt": "23249.png",
+      "section": "Bearer's II Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24337.png",
+      "alt": "24337.png",
+      "section": "Bearer's II Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24338.png",
+      "alt": "24338.png",
+      "section": "Bearer's II Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24321.png",
+      "alt": "24321.png",
+      "section": "Bearer's II Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24232.png",
+      "alt": "24232.png",
+      "section": "Blitz Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24231.png",
+      "alt": "24231.png",
+      "section": "Blitz Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/101261.png",
+      "alt": "101261.png",
+      "section": "Mega Blitz Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24768.png",
+      "alt": "24768.png",
+      "section": "Mega Blitz Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24767.png",
+      "alt": "24767.png",
+      "section": "Mega Blitz Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24197.png",
+      "alt": "24197.png",
+      "section": "Hasty Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24196.png",
+      "alt": "24196.png",
+      "section": "Hasty Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24245.png",
+      "alt": "24245.png",
+      "section": "Reload Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24244.png",
+      "alt": "24244.png",
+      "section": "Reload Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24243.png",
+      "alt": "24243.png",
+      "section": "Reload Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24084.png",
+      "alt": "24084.png",
+      "section": "Gemstone Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24088.png",
+      "alt": "24088.png",
+      "section": "Gemstone Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24089.png",
+      "alt": "24089.png",
+      "section": "Gemstone Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24086.png",
+      "alt": "24086.png",
+      "section": "Gemstone Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24085.png",
+      "alt": "24085.png",
+      "section": "Gemstone Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24087.png",
+      "alt": "24087.png",
+      "section": "Gemstone Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24669.png",
+      "alt": "24669.png",
+      "section": "Mammoth Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24673.png",
+      "alt": "24673.png",
+      "section": "Mammoth Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24674.png",
+      "alt": "24674.png",
+      "section": "Mammoth Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24670.png",
+      "alt": "24670.png",
+      "section": "Mammoth Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24672.png",
+      "alt": "24672.png",
+      "section": "Mammoth Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24671.png",
+      "alt": "24671.png",
+      "section": "Mammoth Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/101264.png",
+      "alt": "101264.png",
+      "section": "Maximum Mammoth Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24679.png",
+      "alt": "24679.png",
+      "section": "Maximum Mammoth (Armor & Shoes) Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24680.png",
+      "alt": "24680.png",
+      "section": "Maximum Mammoth (Armor & Shoes) Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24681.png",
+      "alt": "24681.png",
+      "section": "Maximum Mammoth (Earring & Pendant) Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24682.png",
+      "alt": "24682.png",
+      "section": "Maximum Mammoth (Earring & Pendant) Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/101180.png",
+      "alt": "101180.png",
+      "section": "Talent Status Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24751.png",
+      "alt": "24751.png",
+      "section": "Physical Power Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24752.png",
+      "alt": "24752.png",
+      "section": "Physical Power Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24753.png",
+      "alt": "24753.png",
+      "section": "Magical Spell Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24754.png",
+      "alt": "24754.png",
+      "section": "Magical Spell Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24755.png",
+      "alt": "24755.png",
+      "section": "Concentration Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24756.png",
+      "alt": "24756.png",
+      "section": "Concentration Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24761.png",
+      "alt": "24761.png",
+      "section": "Creative Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24762.png",
+      "alt": "24762.png",
+      "section": "Creative Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/101257.png",
+      "alt": "101257.png",
+      "section": "Lord Bearer's Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/101260.png",
+      "alt": "101260.png",
+      "section": "Lord Bearer's Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24764.png",
+      "alt": "24764.png",
+      "section": "Lord Bearer's Armor and Shoes Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24763.png",
+      "alt": "24763.png",
+      "section": "Lord Bearer's Armor and Shoes Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24766.png",
+      "alt": "24766.png",
+      "section": "Lord Bearer's Earring and Pendant Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24765.png",
+      "alt": "24765.png",
+      "section": "Lord Bearer's Earring and Pendant Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24186.png",
+      "alt": "24186.png",
+      "section": "Basis Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24198.png",
+      "alt": "24198.png",
+      "section": "Basis Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24027.png",
+      "alt": "24027.png",
+      "section": "Immune Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24200.png",
+      "alt": "24200.png",
+      "section": "Immune Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24046.png",
+      "alt": "24046.png",
+      "section": "Resist Spell Power and Athena Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24051.png",
+      "alt": "24051.png",
+      "section": "Resist Spell Power and Athena Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24195.png",
+      "alt": "24195.png",
+      "section": "Divine Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24207.png",
+      "alt": "24207.png",
+      "section": "Divine Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24193.png",
+      "alt": "24193.png",
+      "section": "Damned Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24205.png",
+      "alt": "24205.png",
+      "section": "Damned Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24192.png",
+      "alt": "24192.png",
+      "section": "Envenom Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24204.png",
+      "alt": "24204.png",
+      "section": "Envenom Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24190.png",
+      "alt": "24190.png",
+      "section": "Flame Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24202.png",
+      "alt": "24202.png",
+      "section": "Flame Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24194.png",
+      "alt": "24194.png",
+      "section": "Geist Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24206.png",
+      "alt": "24206.png",
+      "section": "Geist Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24187.png",
+      "alt": "24187.png",
+      "section": "Hallowed Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24199.png",
+      "alt": "24199.png",
+      "section": "Hallowed Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24188.png",
+      "alt": "24188.png",
+      "section": "Saharic Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24200.png",
+      "alt": "24200.png",
+      "section": "Saharic Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24189.png",
+      "alt": "24189.png",
+      "section": "Underneath Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24201.png",
+      "alt": "24201.png",
+      "section": "Underneath Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24191.png",
+      "alt": "24191.png",
+      "section": "Windy Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24203.png",
+      "alt": "24203.png",
+      "section": "Windy Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24059.png",
+      "alt": "24059.png",
+      "section": "Beholder Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24069.png",
+      "alt": "24069.png",
+      "section": "Beholder Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24052.png",
+      "alt": "24052.png",
+      "section": "Bloody Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24062.png",
+      "alt": "24062.png",
+      "section": "Bloody Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24061.png",
+      "alt": "24061.png",
+      "section": "Chemical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24064.png",
+      "alt": "24064.png",
+      "section": "Chemical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24054.png",
+      "alt": "24054.png",
+      "section": "Clamorous Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24065.png",
+      "alt": "24065.png",
+      "section": "Clamorous Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24060.png",
+      "alt": "24060.png",
+      "section": "Divine Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24070.png",
+      "alt": "24070.png",
+      "section": "Divine Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24057.png",
+      "alt": "24057.png",
+      "section": "Dragoon Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24071.png",
+      "alt": "24071.png",
+      "section": "Dragoon Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24056.png",
+      "alt": "24056.png",
+      "section": "Fisher Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24067.png",
+      "alt": "24067.png",
+      "section": "Fisher Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24055.png",
+      "alt": "24055.png",
+      "section": "Insecticide Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24066.png",
+      "alt": "24066.png",
+      "section": "Insecticide Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24058.png",
+      "alt": "24058.png",
+      "section": "Seraphim Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24068.png",
+      "alt": "24068.png",
+      "section": "Seraphim Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24342.png",
+      "alt": "24342.png",
+      "section": "All Race Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24341.png",
+      "alt": "24341.png",
+      "section": "All Race Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24074.png",
+      "alt": "24074.png",
+      "section": "Small Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24077.png",
+      "alt": "24077.png",
+      "section": "Small Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24073.png",
+      "alt": "24073.png",
+      "section": "Medium Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24076.png",
+      "alt": "24076.png",
+      "section": "Medium Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24072.png",
+      "alt": "24072.png",
+      "section": "Large Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24075.png",
+      "alt": "24075.png",
+      "section": "Large Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/101862.png",
+      "alt": "101862.png",
+      "section": "Infinity Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/101311.png",
+      "alt": "101311.png",
+      "section": "Infinity Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24386.png",
+      "alt": "24386.png",
+      "section": "Infinity Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24733.png",
+      "alt": "24733.png",
+      "section": "Infinity Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24425.png",
+      "alt": "24425.png",
+      "section": "Perfect Size Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24426.png",
+      "alt": "24426.png",
+      "section": "Perfect Size Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24432.png",
+      "alt": "24432.png",
+      "section": "Penetration Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24433.png",
+      "alt": "24433.png",
+      "section": "Penetration Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24374.png",
+      "alt": "24374.png",
+      "section": "Penetration Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24373.png",
+      "alt": "24373.png",
+      "section": "Penetration Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24166.png",
+      "alt": "24166.png",
+      "section": "Penetration Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24167.png",
+      "alt": "24167.png",
+      "section": "Penetration Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/100572.png",
+      "alt": "100572.png",
+      "section": "Full Penetration Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/101177.png",
+      "alt": "101177.png",
+      "section": "Full Penetration Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24663.png",
+      "alt": "24663.png",
+      "section": "Full Penetration Armor and Shoes Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24664.png",
+      "alt": "24664.png",
+      "section": "Full Penetration Armor and Shoes Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24661.png",
+      "alt": "24661.png",
+      "section": "Full Penetration Earring and Pendant Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24662.png",
+      "alt": "24662.png",
+      "section": "Full Penetration Earring and Pendant Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24434.png",
+      "alt": "24434.png",
+      "section": "Dual Racial Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24438.png",
+      "alt": "24438.png",
+      "section": "Dual Racial Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24435.png",
+      "alt": "24435.png",
+      "section": "Dual Racial Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24436.png",
+      "alt": "24436.png",
+      "section": "Dual Racial Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24437.png",
+      "alt": "24437.png",
+      "section": "Dual Racial Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24423.png",
+      "alt": "24423.png",
+      "section": "Tempest Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24424.png",
+      "alt": "24424.png",
+      "section": "Tempest Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24345.png",
+      "alt": "24345.png",
+      "section": "Tempest Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24346.png",
+      "alt": "24346.png",
+      "section": "Tempest Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24168.png",
+      "alt": "24168.png",
+      "section": "Tempest Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24169.png",
+      "alt": "24169.png",
+      "section": "Tempest Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/100596.png",
+      "alt": "100596.png",
+      "section": "Full Tempest Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/101177.png",
+      "alt": "101177.png",
+      "section": "Full Tempest Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24667.png",
+      "alt": "24667.png",
+      "section": "Full Tempest Armor and Shoes Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24666.png",
+      "alt": "24666.png",
+      "section": "Full Tempest Armor and Shoes Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24665.png",
+      "alt": "24665.png",
+      "section": "Full Tempest Earring and Pendant Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24668.png",
+      "alt": "24668.png",
+      "section": "Full Tempest Earring and Pendant Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24176.png",
+      "alt": "24176.png",
+      "section": "Racial Magic Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24175.png",
+      "alt": "24175.png",
+      "section": "Racial Magic Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24170.png",
+      "alt": "24170.png",
+      "section": "Racial Magic Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24171.png",
+      "alt": "24171.png",
+      "section": "Racial Magic Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24174.png",
+      "alt": "24174.png",
+      "section": "Racial Magic Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24178.png",
+      "alt": "24178.png",
+      "section": "Racial Magic Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24172.png",
+      "alt": "24172.png",
+      "section": "Racial Magic Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24173.png",
+      "alt": "24173.png",
+      "section": "Racial Magic Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24179.png",
+      "alt": "24179.png",
+      "section": "Racial Magic Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24177.png",
+      "alt": "24177.png",
+      "section": "Racial Magic Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24431.png",
+      "alt": "24431.png",
+      "section": "Dual Racial Magic Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24427.png",
+      "alt": "24427.png",
+      "section": "Dual Racial Magic Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24430.png",
+      "alt": "24430.png",
+      "section": "Dual Racial Magic Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24429.png",
+      "alt": "24429.png",
+      "section": "Dual Racial Magic Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24428.png",
+      "alt": "24428.png",
+      "section": "Dual Racial Magic Defense Bypass Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24053.png",
+      "alt": "24053.png",
+      "section": "Liberation Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24063.png",
+      "alt": "24063.png",
+      "section": "Liberation Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24211.png",
+      "alt": "24211.png",
+      "section": "Beginner's Shadow Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24210.png",
+      "alt": "24210.png",
+      "section": "Beginner's Shadow Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24213.png",
+      "alt": "24213.png",
+      "section": "Rookie's Shadow Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24212.png",
+      "alt": "24212.png",
+      "section": "Rookie's Shadow Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24215.png",
+      "alt": "24215.png",
+      "section": "Advanced Shadow Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24214.png",
+      "alt": "24214.png",
+      "section": "Advanced Shadow Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/101309.png",
+      "alt": "101309.png",
+      "section": "Experience Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24770.png",
+      "alt": "24770.png",
+      "section": "Experience Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24683.png",
+      "alt": "24683.png",
+      "section": "Experience Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24246.png",
+      "alt": "24246.png",
+      "section": "Swordman Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24250.png",
+      "alt": "24250.png",
+      "section": "Swordman Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24269.png",
+      "alt": "24269.png",
+      "section": "Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24256.png",
+      "alt": "24256.png",
+      "section": "Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24449.png",
+      "alt": "24449.png",
+      "section": "Firebreath Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24450.png",
+      "alt": "24450.png",
+      "section": "Firebreath Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24451.png",
+      "alt": "24451.png",
+      "section": "Firebreath Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24449.png",
+      "alt": "24449.png",
+      "section": "Firebreath Weapon and Rune Knight Shield Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24301.png",
+      "alt": "24301.png",
+      "section": "Firebreath Weapon and Rune Knight Shield Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24288.png",
+      "alt": "24288.png",
+      "section": "Rune Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24301.png",
+      "alt": "24301.png",
+      "section": "Rune Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24270.png",
+      "alt": "24270.png",
+      "section": "Crusader Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24257.png",
+      "alt": "24257.png",
+      "section": "Crusader Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24289.png",
+      "alt": "24289.png",
+      "section": "Royal Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24302.png",
+      "alt": "24302.png",
+      "section": "Royal Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24249.png",
+      "alt": "24249.png",
+      "section": "Mage Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24254.png",
+      "alt": "24254.png",
+      "section": "Mage Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24277.png",
+      "alt": "24277.png",
+      "section": "Wizard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24264.png",
+      "alt": "24264.png",
+      "section": "Wizard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24265.png",
+      "alt": "24265.png",
+      "section": "Sage Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24278.png",
+      "alt": "24278.png",
+      "section": "Sage Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24296.png",
+      "alt": "24296.png",
+      "section": "Warlock Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24309.png",
+      "alt": "24309.png",
+      "section": "Warlock Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24297.png",
+      "alt": "24297.png",
+      "section": "Sorcerer Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24310.png",
+      "alt": "24310.png",
+      "section": "Sorcerer Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28392.png",
+      "alt": "28392.png",
+      "section": "Archer Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24255.png",
+      "alt": "24255.png",
+      "section": "Archer Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24279.png",
+      "alt": "24279.png",
+      "section": "Hunter Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24266.png",
+      "alt": "24266.png",
+      "section": "Hunter Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24280.png",
+      "alt": "24280.png",
+      "section": "Bard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24267.png",
+      "alt": "24267.png",
+      "section": "Bard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24281.png",
+      "alt": "24281.png",
+      "section": "Dancer Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24268.png",
+      "alt": "24268.png",
+      "section": "Dancer Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24311.png",
+      "alt": "24311.png",
+      "section": "Ranger Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24298.png",
+      "alt": "24298.png",
+      "section": "Ranger Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24299.png",
+      "alt": "24299.png",
+      "section": "Maestro Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24312.png",
+      "alt": "24312.png",
+      "section": "Maestro Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24300.png",
+      "alt": "24300.png",
+      "section": "Wanderer Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24313.png",
+      "alt": "24313.png",
+      "section": "Wanderer Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24247.png",
+      "alt": "24247.png",
+      "section": "Merchant Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24251.png",
+      "alt": "24251.png",
+      "section": "Merchant Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24272.png",
+      "alt": "24272.png",
+      "section": "Alchemist Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24259.png",
+      "alt": "24259.png",
+      "section": "Alchemist Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24291.png",
+      "alt": "24291.png",
+      "section": "Geneticist Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24304.png",
+      "alt": "24304.png",
+      "section": "Geneticist Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28392.png",
+      "alt": "28392.png",
+      "section": "Thief Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24255.png",
+      "alt": "24255.png",
+      "section": "Thief Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24275.png",
+      "alt": "24275.png",
+      "section": "Assassin Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24262.png",
+      "alt": "24262.png",
+      "section": "Assassin Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24545.png",
+      "alt": "24545.png",
+      "section": "Ripperslasher Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24547.png",
+      "alt": "24547.png",
+      "section": "Ripperslasher Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24546.png",
+      "alt": "24546.png",
+      "section": "Ripperslasher Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24536.png",
+      "alt": "24536.png",
+      "section": "Rolling Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24537.png",
+      "alt": "24537.png",
+      "section": "Rolling Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24538.png",
+      "alt": "24538.png",
+      "section": "Rolling Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24294.png",
+      "alt": "24294.png",
+      "section": "Guillotine Cross Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24307.png",
+      "alt": "24307.png",
+      "section": "Guillotine Cross Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24248.png",
+      "alt": "24248.png",
+      "section": "Acolyte Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24252.png",
+      "alt": "24252.png",
+      "section": "Acolyte Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24260.png",
+      "alt": "24260.png",
+      "section": "Priest Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24273.png",
+      "alt": "24273.png",
+      "section": "Priest Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24292.png",
+      "alt": "24292.png",
+      "section": "Arch Bishop Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24305.png",
+      "alt": "24305.png",
+      "section": "Arch Bishop Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24283.png",
+      "alt": "24283.png",
+      "section": "Gunslinger Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24319.png",
+      "alt": "24319.png",
+      "section": "Gunslinger Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24402.png",
+      "alt": "24402.png",
+      "section": "Rebellion Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24405.png",
+      "alt": "24405.png",
+      "section": "Rebellion Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24283.png",
+      "alt": "24283.png",
+      "section": "Gunslinger & Rebellion Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24319.png",
+      "alt": "24319.png",
+      "section": "Gunslinger & Rebellion Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24402.png",
+      "alt": "24402.png",
+      "section": "Gunslinger & Rebellion Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24405.png",
+      "alt": "24405.png",
+      "section": "Gunslinger & Rebellion Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24285.png",
+      "alt": "24285.png",
+      "section": "Ninja Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24314.png",
+      "alt": "24314.png",
+      "section": "Ninja Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24403.png",
+      "alt": "24403.png",
+      "section": "Kagerou Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24406.png",
+      "alt": "24406.png",
+      "section": "Kagerou Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24285.png",
+      "alt": "24285.png",
+      "section": "Ninja & Kagerou Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24314.png",
+      "alt": "24314.png",
+      "section": "Ninja & Kagerou Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24403.png",
+      "alt": "24403.png",
+      "section": "Ninja & Kagerou Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24406.png",
+      "alt": "24406.png",
+      "section": "Ninja & Kagerou Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24404.png",
+      "alt": "24404.png",
+      "section": "Oboro Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24407.png",
+      "alt": "24407.png",
+      "section": "Oboro Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24285.png",
+      "alt": "24285.png",
+      "section": "Ninja & Oboro Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24314.png",
+      "alt": "24314.png",
+      "section": "Ninja & Oboro Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24404.png",
+      "alt": "24404.png",
+      "section": "Ninja & Oboro Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24407.png",
+      "alt": "24407.png",
+      "section": "Ninja & Oboro Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24282.png",
+      "alt": "24282.png",
+      "section": "Super Novice Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24318.png",
+      "alt": "24318.png",
+      "section": "Super Novice Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24282.png",
+      "alt": "24282.png",
+      "section": "Super Novice Shadow Weapon & Super Magic Shadow Shield Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24616.png",
+      "alt": "24616.png",
+      "section": "Super Novice Shadow Weapon & Super Magic Shadow Shield Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24617.png",
+      "alt": "24617.png",
+      "section": "Super Magic Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24616.png",
+      "alt": "24616.png",
+      "section": "Super Magic Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24618.png",
+      "alt": "24618.png",
+      "section": "Super Magic Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24282.png",
+      "alt": "24282.png",
+      "section": "Super Power Shadow Weapon and Super Novice Shadow Shield Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24318.png",
+      "alt": "24318.png",
+      "section": "Super Power Shadow Weapon and Super Novice Shadow Shield Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24282.png",
+      "alt": "24282.png",
+      "section": "Super Power Shadow Weapon and Super Novice Shadow Shield Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24621.png",
+      "alt": "24621.png",
+      "section": "Super Power Shadow Weapon and Super Novice Shadow Shield Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24620.png",
+      "alt": "24620.png",
+      "section": "Super Power Shadow Weapon and Super Novice Shadow Shield Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24284.png",
+      "alt": "24284.png",
+      "section": "Taekwon Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24315.png",
+      "alt": "24315.png",
+      "section": "Taekwon Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24408.png",
+      "alt": "24408.png",
+      "section": "Doram Physical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24287.png",
+      "alt": "24287.png",
+      "section": "Doram Physical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24316.png",
+      "alt": "24316.png",
+      "section": "Doram Physical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24409.png",
+      "alt": "24409.png",
+      "section": "Doram Physical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24287.png",
+      "alt": "24287.png",
+      "section": "Doram Physical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24316.png",
+      "alt": "24316.png",
+      "section": "Doram Physical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24408.png",
+      "alt": "24408.png",
+      "section": "Doram Physical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24409.png",
+      "alt": "24409.png",
+      "section": "Doram Physical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24410.png",
+      "alt": "24410.png",
+      "section": "Doram Magical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24286.png",
+      "alt": "24286.png",
+      "section": "Doram Magical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24317.png",
+      "alt": "24317.png",
+      "section": "Doram Magical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24411.png",
+      "alt": "24411.png",
+      "section": "Doram Magical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24410.png",
+      "alt": "24410.png",
+      "section": "Doram Magical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24411.png",
+      "alt": "24411.png",
+      "section": "Doram Magical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24286.png",
+      "alt": "24286.png",
+      "section": "Doram Magical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24317.png",
+      "alt": "24317.png",
+      "section": "Doram Magical Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24117.png",
+      "alt": "24117.png",
+      "section": "Greed Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24114.png",
+      "alt": "24114.png",
+      "section": "Greed Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24123.png",
+      "alt": "24123.png",
+      "section": "Heal Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24120.png",
+      "alt": "24120.png",
+      "section": "Heal Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24147.png",
+      "alt": "24147.png",
+      "section": "Steal Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24144.png",
+      "alt": "24144.png",
+      "section": "Steal Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24141.png",
+      "alt": "24141.png",
+      "section": "Teleport Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24138.png",
+      "alt": "24138.png",
+      "section": "Teleport Shadow",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24792.png",
+      "alt": "24792.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24800.png",
+      "alt": "24800.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24792.png",
+      "alt": "24792.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24801.png",
+      "alt": "24801.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24792.png",
+      "alt": "24792.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24800.png",
+      "alt": "24800.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24801.png",
+      "alt": "24801.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24792.png",
+      "alt": "24792.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24803.png",
+      "alt": "24803.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24792.png",
+      "alt": "24792.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24802.png",
+      "alt": "24802.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24792.png",
+      "alt": "24792.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24802.png",
+      "alt": "24802.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24803.png",
+      "alt": "24803.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24792.png",
+      "alt": "24792.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24793.png",
+      "alt": "24793.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24800.png",
+      "alt": "24800.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24801.png",
+      "alt": "24801.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24802.png",
+      "alt": "24802.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24803.png",
+      "alt": "24803.png",
+      "section": "M. Dragon Knight Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24792.png",
+      "alt": "24792.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24804.png",
+      "alt": "24804.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24792.png",
+      "alt": "24792.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24805.png",
+      "alt": "24805.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24792.png",
+      "alt": "24792.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24804.png",
+      "alt": "24804.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24805.png",
+      "alt": "24805.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24792.png",
+      "alt": "24792.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24807.png",
+      "alt": "24807.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24792.png",
+      "alt": "24792.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24806.png",
+      "alt": "24806.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24792.png",
+      "alt": "24792.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24806.png",
+      "alt": "24806.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24807.png",
+      "alt": "24807.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24792.png",
+      "alt": "24792.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24793.png",
+      "alt": "24793.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24804.png",
+      "alt": "24804.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24805.png",
+      "alt": "24805.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24806.png",
+      "alt": "24806.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24807.png",
+      "alt": "24807.png",
+      "section": "M. Imperial Guard Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24792.png",
+      "alt": "24792.png",
+      "section": "M. Windhawk Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24793.png",
+      "alt": "24793.png",
+      "section": "M. Windhawk Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24832.png",
+      "alt": "24832.png",
+      "section": "M. Windhawk Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24833.png",
+      "alt": "24833.png",
+      "section": "M. Windhawk Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24834.png",
+      "alt": "24834.png",
+      "section": "M. Windhawk Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24835.png",
+      "alt": "24835.png",
+      "section": "M. Windhawk Set",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Shadow_Equipment",
+  "revision": 83660,
+  "fetched": "2026-12-27T11:42:47+00:00",
+  "fields": [],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "984": "Oridecon",
+      "985": "Elunium",
+      "7620": "Enriched Oridecon",
+      "7619": "Enriched Elunium",
+      "6240": "HD Oridecon",
+      "6241": "HD Elunium",
+      "23926": "Shadow Smelting Hammer",
+      "23436": "Holgren Shadow Hammer",
+      "23720": "Shadow Enhancement Box",
+      "23236": "Class Shadow Box (Weapon)",
+      "23237": "Class Shadow Box (Armor)",
+      "23239": "Class Shadow Box (Shield)",
+      "23238": "Class Shadow Box (Shoes)",
+      "23241": "Class Shadow Box (Earring)",
+      "23240": "Class Shadow Box (Pendant)",
+      "24013": "Shadow Armor",
+      "24012": "Shadow Weapon",
+      "24015": "Shadow Shield",
+      "24014": "Shadow Shoes",
+      "24016": "Shadow Earring",
+      "24017": "Shadow Pendant",
+      "24035": "Power Shadow Earring",
+      "24041": "Power Shadow Pendant",
+      "24039": "Athletic Shadow Shield",
+      "24045": "Athletic Shadow Shoes",
+      "24044": "Vital Shadow Shield",
+      "24038": "Vital Shadow Shoes",
+      "24042": "Intelligent Shadow Earring",
+      "24036": "Intelligent Shadow Pendant",
+      "24037": "Dexterous Shadow Armor",
+      "24043": "Dexterous Shadow Weapon",
+      "24040": "Lucky Shadow Armor",
+      "24034": "Lucky Shadow Weapon",
+      "23247": "Status Shadow Item Combiner",
+      "101564": "Almighty Shadow Spellbook",
+      "24339": "Almighty Shadow Earring",
+      "24340": "Almighty Shadow Pendant",
+      "24223": "Enhance Force Shadow Weapon",
+      "24224": "Shadow Force Weapon",
+      "24019": "Physical Shadow Weapon",
+      "24018": "Physical Shadow Earring",
+      "24020": "Physical Shadow Pendant",
+      "24022": "Magical Shadow Weapon",
+      "24021": "Magical Shadow Earring",
+      "24023": "Magical Shadow Pendant",
+      "24227": "Enhance Spirit Shadow Weapon",
+      "24033": "Healing Shadow Weapon",
+      "24228": "Spirit Shadow Weapon",
+      "24028": "Hard Shadow Armor",
+      "24025": "Champion Shadow Shoes",
+      "24112": "Spellflow Shadow Armor",
+      "24113": "Spellflow Shadow Shield",
+      "24111": "Spellflow Shadow Shoes",
+      "24030": "Critical Shadow Armor",
+      "24032": "Critical Shadow Weapon",
+      "24029": "Ancient Shadow Armor",
+      "24031": "Kingbird's Shadow Weapon",
+      "24099": "Unfreezing Shadow Weapon",
+      "24090": "Stability Shadow Shield",
+      "24100": "Unfreezing Shadow Earring",
+      "24101": "Unfreezing Shadow Pendant",
+      "24081": "Malicious Shadow Armor",
+      "24083": "Malicious Shadow Shield",
+      "24082": "Malicious Shadow Shoes",
+      "24024": "Breeze Armor (Shadow)",
+      "24048": "Caster Pendant (Shadow)",
+      "24049": "Hard Earring (Shadow)",
+      "24050": "Wise Earring (Shadow)",
+      "24380": "Sentimental Shadow Weapon",
+      "24381": "Sentimental Shadow Earring",
+      "24382": "Sentimental Shadow Pendant",
+      "24360": "Tension Shadow Weapon",
+      "24361": "Tension Shadow Earring",
+      "24362": "Tension Shadow Pendant",
+      "24383": "Enchanting Shadow Weapon",
+      "24384": "Enchanting Shadow Earring",
+      "24385": "Enchanting Shadow Pendant",
+      "24363": "Elegant Shadow Weapon",
+      "24364": "Elegant Shadow Earring",
+      "24365": "Elegant Shadow Pendant",
+      "24180": "Bearer's Shadow Armor",
+      "24181": "Bearer's Shadow Shoes",
+      "24182": "Bearer's Shadow Shield",
+      "24183": "Bearer's Shadow Weapon",
+      "24184": "Bearer's Shadow Earring",
+      "24185": "Bearer's Shadow Pendant",
+      "23249": "Bearers Shadow Mix",
+      "24232": "Blitz Shadow Shield",
+      "24231": "Blitz Shadow Shoes",
+      "101261": "Mega Blitz Shadow Spellbook",
+      "24768": "Mega Blitz Shadow Weapon",
+      "24767": "Mega Blitz Shadow Shield",
+      "24197": "Hasty Shadow Armor",
+      "24196": "Hasty Shadow Shoes",
+      "24245": "Reload Shadow Armor",
+      "24244": "Reload Shadow Shield",
+      "24243": "Reload Shadow Shoes",
+      "24084": "Gemstone Shadow Armor",
+      "24088": "Gemstone Shadow Earring",
+      "24089": "Gemstone Shadow Pendant",
+      "24086": "Gemstone Shadow Shield",
+      "24085": "Gemstone Shadow Shoes",
+      "24087": "Gemstone Shadow Weapon",
+      "101264": "Maximum Mammoth Shadow Spellbook",
+      "101257": "Lord Bearer's Shadow Mix",
+      "101260": "Lord Bearer's Shadow Spellbook",
+      "24186": "Basis Shadow Armor",
+      "24198": "Basis Shadow Shield",
+      "24027": "Immune Shadow Armor",
+      "24200": "Athena Shadow Shield",
+      "24046": "Resist Spell Power Shadow Pendant",
+      "24051": "Athena Shadow Earring",
+      "24195": "Divine Shadow Armor",
+      "24207": "Divine Shadow Shield",
+      "24193": "Damned Shadow Armor",
+      "24205": "Damned Shadow Shield",
+      "24192": "Envenom Shadow Armor",
+      "24204": "Envenom Shadow Shield",
+      "24190": "Flame Shadow Armor",
+      "24202": "Flame Shadow Shield",
+      "24194": "Geist Shadow Armor",
+      "24206": "Geist Shadow Shield",
+      "24187": "Hallowed Shadow Armor",
+      "24199": "Hallowed Shadow Shield",
+      "24188": "Saharic Shadow Armor",
+      "24189": "Underneath Shadow Armor",
+      "24201": "Underneath Shadow Shield",
+      "24191": "Windy Shadow Armor",
+      "24203": "Windy Shadow Shield",
+      "24059": "Flameguard Shadow Shield",
+      "24069": "Beholder Shadow Shoes",
+      "24052": "Cranial Shadow Shield",
+      "24062": "Bloody Shadow Shoes",
+      "24061": "Cadi Shadow Shield",
+      "24064": "Chemical Shadow Shoes",
+      "24054": "Brutal Shadow Shield",
+      "24065": "Clamorous Shadow Shoes",
+      "24060": "Requiem Shadow Shield",
+      "24070": "Divine Shadow Shoes",
+      "24057": "Dragoon Shadow Shield",
+      "24071": "Dragoon Shadow Shoes",
+      "24056": "Homers Shadow Shield",
+      "24067": "Fisher Shadow Shoes",
+      "24055": "Gargantua Shadow Shield",
+      "24066": "Insecticide Shadow Shoes",
+      "24058": "Satanic Shadow Shield",
+      "24068": "Seraphim Shadow Shoes",
+      "24342": "All Race Shadow Shield",
+      "24341": "All Race Shadow Shoes",
+      "101862": "Infinity Shadow Selection Box",
+      "101311": "Infinity Shadow Spellbook",
+      "24432": "Penetration Shadow Weapon",
+      "24433": "Penetration Shadow Armor",
+      "24374": "Penetration Shadow Shield",
+      "24373": "Penetration Shadow Shoes",
+      "24166": "Penetration Shadow Earring",
+      "24167": "Penetration Shadow Pendant",
+      "24434": "Executioner Holy Water Shadow Weapon",
+      "24438": "Exorcist Corrupt Shadow Weapon",
+      "24435": "Fishing Insect Shadow Weapon",
+      "24436": "Scissors Hunting Shadow Weapon",
+      "24437": "Vibration Dragon Killer Shadow Weapon",
+      "24423": "Tempest Shadow Weapon",
+      "24424": "Tempest Shadow Armor",
+      "24345": "Tempest Shadow Shield",
+      "24346": "Tempest Shadow Shoes",
+      "24168": "Tempest Shadow Earring",
+      "24169": "Tempest Shadow Pendant",
+      "24667": "Full Tempest Shadow Armor",
+      "24666": "Full Tempest Shadow Shoes",
+      "24665": "Full Tempest Shadow Earring",
+      "24668": "Full Tempest Shadow Pendant",
+      "24176": "Magic Corrupt Shadow Weapon",
+      "24175": "Magic Dragon Killer Shadow Weapon",
+      "24170": "Magic Executioner Shadow Weapon",
+      "24171": "Magic Exorcist Shadow Weapon",
+      "24174": "Magic Fishing Shadow Weapon",
+      "24178": "Magic Holy Water Shadow Weapon",
+      "24172": "Magic Hunting Shadow Weapon",
+      "24173": "Magic Insect Net Shadow Weapon",
+      "24179": "Magic Scissor Shadow Weapon",
+      "24177": "Magic Vibration Shadow Weapon",
+      "24431": "Magic Executioner Holy Water Shadow Weapon",
+      "24427": "Magic Exorcist Corrupt Shadow Weapon",
+      "24430": "Magic Fishing Insect Shadow Weapon",
+      "24429": "Magic Scissors Hunting Shadow Weapon",
+      "24428": "Magic Vibration Dragon Killer Shadow Weapon",
+      "24053": "Safeguard Shadow Shield",
+      "24063": "Liberation Shadow Shoes",
+      "24211": "Beginner's Shadow Shield",
+      "24210": "Beginner's Shadow Shoes",
+      "24213": "Rookie's Shadow Shield",
+      "24212": "Rookie's Shadow Shoes",
+      "24215": "Advanced Shadow Shield",
+      "24214": "Advanced Shadow Shoes",
+      "24246": "Swordman Shadow Earring",
+      "24250": "Swordman Shadow Pendant",
+      "24269": "Knight Shadow Armor",
+      "24256": "Knight Shadow Shoes",
+      "24449": "Firebreath Weapon Shadow",
+      "24450": "Firebreath Pendant Shadow",
+      "24451": "Firebreath Earring Shadow",
+      "24301": "Rune Knight Shield Shadow",
+      "24288": "Rune Knight Weapon Shadow",
+      "24270": "Crusader Shadow Armor",
+      "24257": "Crusader Shadow Shoes",
+      "24289": "Royal Guard Weapon Shadow",
+      "24302": "Royal Guard Shield Shadow",
+      "24249": "Magician Shadow Earring",
+      "24254": "Magician Shadow Pendant",
+      "24277": "Wizard Shadow Armor",
+      "24264": "Wizard Shadow Shoes",
+      "24265": "Sage Shadow Shoes",
+      "24278": "Sage Shadow Armor",
+      "24296": "Warlock Weapon Shadow",
+      "24309": "Warlock Shield Shadow",
+      "24297": "Sorcerer Weapon Shadow",
+      "24310": "Sorcerer Shield Shadow",
+      "28392": "Archer Earring Shadow",
+      "24255": "Archer Shadow Pendant",
+      "24279": "Hunter Shadow Armor",
+      "24266": "Hunter Shadow Shoes",
+      "24280": "Bard Armor Shadow",
+      "24267": "Bard Shadow Shoes",
+      "24281": "Dancer Armor Shadow",
+      "24268": "Dancer Shadow Shoes",
+      "24311": "Ranger Shield Shadow",
+      "24298": "Ranger Weapon Shadow",
+      "24299": "Maestro Weapon Shadow",
+      "24312": "Maestro Shield Shadow",
+      "24300": "Wanderer Weapon Shadow",
+      "24313": "Wanderer Shield Shadow",
+      "24247": "Merchant Shadow Earring",
+      "24251": "Merchant Shadow Pendant",
+      "24272": "Alchemist Shadow Armor",
+      "24259": "Alchemist Shadow Shoes",
+      "24291": "Geneticist Shadow Weapon",
+      "24304": "Geneticist Shadow Shield",
+      "24275": "Assassin Shadow Armor",
+      "24262": "Assassin Shadow Shoes",
+      "24536": "Rolling Shadow Armor",
+      "24537": "Rolling Shadow Shield",
+      "24538": "Rolling Shadow Shoes",
+      "24294": "Guillotine Cross Shadow Weapon",
+      "24307": "Guillotine Cross Shadow Shield",
+      "24248": "Acolyte Shadow Earring",
+      "24252": "Acolyte Shadow Pendant",
+      "24260": "Priest Shadow Shoes",
+      "24273": "Priest Shadow Armor",
+      "24292": "Arch Bishop Shadow Weapon",
+      "24305": "Arch Bishop Shadow Shield",
+      "24283": "Gunslinger Shadow Weapon",
+      "24319": "Gunslinger Shadow Shield",
+      "24402": "Rebellion Shadow Armor",
+      "24405": "Rebellion Shadow Shoes",
+      "24285": "Ninja Shadow Weapon",
+      "24314": "Ninja Shadow Shield",
+      "24403": "Kagerou Shadow Armor",
+      "24406": "Kagerou Shadow Shoes",
+      "24404": "Oboro Shadow Armor",
+      "24407": "Oboro Shadow Shoes",
+      "24282": "Super Novice Shadow Weapon",
+      "24318": "Super Novice Shadow Shield",
+      "24616": "Super Magic Shadow Shield",
+      "24617": "Super Magic Shadow Armor",
+      "24618": "Super Magic Shadow Shoes",
+      "24621": "Super Power Shadow Earring",
+      "24620": "Super Power Shadow Pendant",
+      "24284": "Taekwon Shadow Weapon",
+      "24315": "Taekwon Shadow Shield",
+      "24408": "Doram Physical Shadow Armor",
+      "24287": "Doram Physical Shadow Weapon",
+      "24316": "Doram Physical Shadow Shield",
+      "24409": "Doram Physical Shadow Shoes",
+      "24410": "Doram Magical Shadow Armor",
+      "24286": "Doram Magical Shadow Weapon",
+      "24317": "Doram Magical Shadow Shield",
+      "24411": "Doram Magical Shadow Shoes",
+      "24117": "Shadow Greed Weapon",
+      "24114": "Shadow Greed Armor",
+      "24123": "Shadow Heal Weapon",
+      "24120": "Shadow Heal Armor",
+      "24147": "Steal Shadow Weapon",
+      "24144": "Steal Shadow Armor",
+      "24141": "Teleport Shadow Weapon",
+      "24138": "Teleport Shadow Armor"
+    },
+    "monster": {
+      "2985": "Mysterious Bug"
+    }
+  }
+}

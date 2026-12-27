@@ -59,6 +59,8 @@ def verify_routes():
     with closing(connect()) as db:
         skills=[r[0] for r in db.execute('SELECT skill FROM skill_routes')]
     assert len(skills)==35
+    berserk=item_lookup('ra:skill:SM_AUTOBERSERK')['learning_route']
+    assert (berserk['job_level'],berserk['check_line'])==(30,324)
     for skill in skills:
         result=item_lookup('ra:skill:'+skill)
         route=result['learning_route']

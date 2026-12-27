@@ -1,0 +1,322 @@
+{
+  "sections": [
+    {
+      "title": "Story",
+      "anchor": "Story"
+    },
+    {
+      "title": "Structures",
+      "anchor": "Structures"
+    },
+    {
+      "title": "Buildings",
+      "anchor": "Buildings"
+    },
+    {
+      "title": "Billboards",
+      "anchor": "Billboards"
+    },
+    {
+      "title": "NPCs",
+      "anchor": "NPCs"
+    },
+    {
+      "title": "Regulars",
+      "anchor": "Regulars"
+    },
+    {
+      "title": "Store NPCs",
+      "anchor": "Store_NPCs"
+    },
+    {
+      "title": "Trade NPCs",
+      "anchor": "Trade_NPCs"
+    },
+    {
+      "title": "Quest NPCs",
+      "anchor": "Quest_NPCs"
+    },
+    {
+      "title": "Travel NPCs",
+      "anchor": "Travel_NPCs"
+    },
+    {
+      "title": "Other NPCs",
+      "anchor": "Other_NPCs"
+    },
+    {
+      "title": "Dungeons",
+      "anchor": "Dungeons"
+    },
+    {
+      "title": "Sunken Ship",
+      "anchor": "Sunken_Ship"
+    },
+    {
+      "title": "Turtle Island",
+      "anchor": "Turtle_Island"
+    },
+    {
+      "title": "Illusion of Abyss Turtle Island",
+      "anchor": "Illusion_of_Abyss_Turtle_Island"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Merchant",
+    "Amatsu",
+    "Kunlun",
+    "Louyang",
+    "Ayothaya",
+    "Moscovia",
+    "Brasilis",
+    "Dewata",
+    "Port_Malaya",
+    "Rock_Ridge",
+    "Turtle_Island",
+    "Sunken_Ship",
+    "Malangdo",
+    "Lasagna",
+    "Change_Cart",
+    "Cart_Revolution",
+    "Crazy_Uproar",
+    "Turtle_Island_Entrance_Quest",
+    "Blacksmith_Job_Change_Guide",
+    "Hair_Styling",
+    "Merchant_Job_Change_Guide",
+    "Izlude",
+    "Payon",
+    "Novice",
+    "Illusion_of_Abyss_Turtle_Island"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/0/09/Alberta_2.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Alberta_2.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/31/Alberta_update.jpg",
+      "alt": "",
+      "section": "Story",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Alberta_update.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alb2trea.png",
+      "alt": "alb2trea.png",
+      "section": "Travel NPCs",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alb2trea.png",
+      "alt": "alb2trea.png",
+      "section": "Travel NPCs",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/tur_dun01.png",
+      "alt": "tur_dun01.png",
+      "section": "Travel NPCs",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta.png",
+      "alt": "alberta.png",
+      "section": "Sunken Ship",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alb2trea.png",
+      "alt": "alb2trea.png",
+      "section": "Sunken Ship",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta.png",
+      "alt": "alberta.png",
+      "section": "Turtle Island",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/tur_dun01.png",
+      "alt": "tur_dun01.png",
+      "section": "Turtle Island",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Sunken_Ship",
+  "revision": 65164,
+  "fetched": "2026-12-27T11:15:23+00:00",
+  "fields": [],
+  "coordinates": [
+    [
+      "alberta",
+      189,
+      151
+    ],
+    [
+      "alberta",
+      247,
+      122
+    ]
+  ],
+  "entities": {
+    "item": {
+      "2101": "Guard",
+      "2103": "Buckler",
+      "2401": "Sandals",
+      "2403": "Shoes",
+      "2405": "Boots",
+      "2501": "Hood",
+      "2503": "Muffler",
+      "2505": "Manteau",
+      "2203": "Glasses",
+      "2201": "Sunglasses",
+      "2205": "Diver Goggles",
+      "2226": "Cap",
+      "2301": "Cotton Shirt",
+      "2303": "Jacket",
+      "2305": "Adventurer's Suit",
+      "2321": "Silk Robe",
+      "2328": "Wooden Mail",
+      "2332": "Silver Robe",
+      "2307": "Mantle",
+      "2309": "Coat",
+      "2312": "Padded Armor",
+      "2314": "Chain Mail",
+      "2628": "Novice Armlet [1",
+      "579": "Fresh Fish",
+      "911": "Scell",
+      "528": "Monster's Feed",
+      "1750": "Arrow",
+      "611": "Magnifier",
+      "501": "Red Potion",
+      "502": "Orange Potion",
+      "503": "Yellow Potion",
+      "504": "White Potion",
+      "506": "Green Potion",
+      "645": "Concentration Potion",
+      "656": "Awakening Potion",
+      "713": "Empty Bottle",
+      "601": "Fly Wing",
+      "602": "Butterfly Wing",
+      "2243": "Geek Glasses",
+      "1751": "Silver Arrow",
+      "1101": "Sword [3",
+      "1104": "Falchion [3",
+      "1107": "Blade [3",
+      "1201": "Knife [3",
+      "1204": "Cutter [3",
+      "1207": "Main Gauche [3",
+      "1601": "Rod [3",
+      "1701": "Bow [3",
+      "1301": "Axe [3",
+      "1351": "Battle Axe [3",
+      "1354": "Hammer [2",
+      "1357": "Buster [1",
+      "1360": "Two-Handed Axe [1",
+      "1146": "Town Sword [1",
+      "1245": "Cinquedea [1",
+      "529": "Candy",
+      "741": "Poring Doll",
+      "532": "Banana Juice",
+      "752": "Rocker Doll",
+      "530": "Candy Cane",
+      "742": "Chonchon Doll",
+      "740": "Puppet",
+      "538": "Well-baked Cookie",
+      "743": "Spore Doll",
+      "539": "Piece of Cake",
+      "754": "Smokie Doll",
+      "608": "Yggdrasil Seed",
+      "753": "Yoyo Doll",
+      "522": "Mastela Fruit",
+      "751": "Osiris Doll",
+      "525": "Panacea",
+      "750": "Baphomet Doll",
+      "5027": "Mage Hat",
+      "2252": "Wizard Hat",
+      "1036": "Dragon Scale",
+      "7001": "Mould Powder",
+      "4052": "Elder Willow Card",
+      "5045": "Magician Hat",
+      "1054": "Ancient Lips",
+      "943": "Solid Shell",
+      "5022": "Hat of the Sun God",
+      "7086": "Emblem of the Sun God",
+      "969": "Gold",
+      "999": "Steel",
+      "1003": "Coal",
+      "984": "Oridecon",
+      "5032": "Sunday Hat",
+      "1059": "Fabric",
+      "2221": "Hat [1",
+      "2227": "Cap [1",
+      "7063": "Soft Feather",
+      "2214": "Bunny Band",
+      "706": "Four Leaf Clover",
+      "722": "Pearl",
+      "2213": "Kitty Band",
+      "949": "Feather",
+      "515": "Carrot",
+      "909": "Jellopy",
+      "2278": "Mr. Smile",
+      "705": "Clover",
+      "914": "Fluff",
+      "5042": "Bao Bao",
+      "10007": "Silk Ribbon",
+      "968": "Heroic Emblem",
+      "5048": "Cresent Hairpin",
+      "5041": "Heart Hairpin",
+      "5047": "Fashionable Glasses",
+      "2271": "Jack be Dandy",
+      "975": "Scarlet Dyestuffs",
+      "7013": "Coral Reef",
+      "2284": "Antlers",
+      "923": "Evil Horn",
+      "5016": "Boy's Cap",
+      "1030": "Tiger's Footskin",
+      "973": "Counteragent",
+      "974": "Mixture",
+      "901": "Daenggie",
+      "1094": "Short Daenggie",
+      "1020": "Black Hair",
+      "1060": "Golden Hair",
+      "7152": "Glossy Hair",
+      "626": "Monster Juice",
+      "702": "Animal Gore",
+      "512": "Apple",
+      "629": "Singing Flower",
+      "707": "Singing Plant",
+      "10009": "Wild Flower",
+      "2207": "Fancy Flower",
+      "507": "Red Herb",
+      "508": "Yellow Herb",
+      "509": "White Herb",
+      "505": "Blue Potion",
+      "510": "Blue Herb",
+      "511": "Green Herb"
+    }
+  }
+}

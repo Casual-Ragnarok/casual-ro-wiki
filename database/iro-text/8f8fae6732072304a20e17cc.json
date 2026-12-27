@@ -1,0 +1,113 @@
+{
+  "url": "https://irowiki.org/wiki/Two_Hand_Staff_Mastery",
+  "revision": 82373,
+  "history": "https://irowiki.org/wiki/Two_Hand_Staff_Mastery?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Two-handed Staff Mastery"
+    ],
+    [
+      "tr",
+      "Type: | Passive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "None"
+    ],
+    [
+      "p",
+      "Two-handed Staff Mastery (Alt: Two Hand Staff Mastery) is a 4th class passive skill available as Arch Mage."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Increases S.MATK and Magic Damage when equipped with a Two-Handed Staff."
+    ],
+    [
+      "tr",
+      "Level | S.MATK Bonus | MATK Bonus"
+    ],
+    [
+      "tr",
+      "1 | 2 | 1%"
+    ],
+    [
+      "tr",
+      "2 | 4 | 2%"
+    ],
+    [
+      "tr",
+      "3 | 6 | 3%"
+    ],
+    [
+      "tr",
+      "4 | 8 | 4%"
+    ],
+    [
+      "tr",
+      "5 | 10 | 5%"
+    ],
+    [
+      "tr",
+      "6 | 12 | 6%"
+    ],
+    [
+      "tr",
+      "7 | 14 | 7%"
+    ],
+    [
+      "tr",
+      "8 | 16 | 8%"
+    ],
+    [
+      "tr",
+      "9 | 18 | 9%"
+    ],
+    [
+      "tr",
+      "10 | 20 | 10%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The MAtk% is observed to be there despite description not saying so. The bug is observed to be in kRO and all other servers."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "Nov 05th, 2024"
+    ],
+    [
+      "li",
+      "Effect changed."
+    ],
+    [
+      "li",
+      "Old: MAtk + (Skill Level)%"
+    ],
+    [
+      "li",
+      "New: S.MATK + Skill Level x 2"
+    ]
+  ]
+}

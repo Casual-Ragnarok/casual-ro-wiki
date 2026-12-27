@@ -1,0 +1,4046 @@
+{
+  "sections": [
+    {
+      "title": "Job Change Guide",
+      "anchor": "Job_Change_Guide"
+    },
+    {
+      "title": "Job Change Quest Skip",
+      "anchor": "Job_Change_Quest_Skip"
+    },
+    {
+      "title": "Alternate Job Sprite",
+      "anchor": "Alternate_Job_Sprite"
+    },
+    {
+      "title": "Class Data",
+      "anchor": "Class_Data"
+    },
+    {
+      "title": "Skills",
+      "anchor": "Skills"
+    },
+    {
+      "title": "Job Bonuses",
+      "anchor": "Job_Bonuses"
+    },
+    {
+      "title": "ASPD",
+      "anchor": "ASPD"
+    },
+    {
+      "title": "Builds",
+      "anchor": "Builds"
+    },
+    {
+      "title": "Cart Cannon (2025)",
+      "anchor": "Cart_Cannon_(2025)"
+    },
+    {
+      "title": "Cart Tornado (2025)",
+      "anchor": "Cart_Tornado_(2025)"
+    },
+    {
+      "title": "Spore Explosion (2025)",
+      "anchor": "Spore_Explosion_(2025)"
+    },
+    {
+      "title": "Potion Brewer / Cook",
+      "anchor": "Potion_Brewer_/_Cook"
+    },
+    {
+      "title": "OUTDATED: Builds and Equipment",
+      "anchor": "OUTDATED:_Builds_and_Equipment"
+    },
+    {
+      "title": "BUILDS",
+      "anchor": "BUILDS_2"
+    },
+    {
+      "title": "Cart Cannon Build",
+      "anchor": "Cart_Cannon_Build"
+    },
+    {
+      "title": "PvP/WoE Mad Scientist",
+      "anchor": "PvP/WoE_Mad_Scientist"
+    },
+    {
+      "title": "Pure Potter/Cook",
+      "anchor": "Pure_Potter/Cook"
+    },
+    {
+      "title": "EQUIPMENT",
+      "anchor": "EQUIPMENT"
+    },
+    {
+      "title": "Cart Cannon Build",
+      "anchor": "Cart_Cannon_Build_2"
+    },
+    {
+      "title": "Headgear",
+      "anchor": "Headgear"
+    },
+    {
+      "title": "Armor",
+      "anchor": "Armor"
+    },
+    {
+      "title": "Weapon",
+      "anchor": "Weapon"
+    },
+    {
+      "title": "Shield",
+      "anchor": "Shield"
+    },
+    {
+      "title": "Garment",
+      "anchor": "Garment"
+    },
+    {
+      "title": "Shoes",
+      "anchor": "Shoes"
+    },
+    {
+      "title": "Accessories",
+      "anchor": "Accessories"
+    },
+    {
+      "title": "Costume/Shadow Equipment",
+      "anchor": "Costume/Shadow_Equipment"
+    },
+    {
+      "title": "Pets",
+      "anchor": "Pets"
+    },
+    {
+      "title": "Cart Tornado Build",
+      "anchor": "Cart_Tornado_Build"
+    },
+    {
+      "title": "Headgear",
+      "anchor": "Headgear_2"
+    },
+    {
+      "title": "Weapon",
+      "anchor": "Weapon_2"
+    },
+    {
+      "title": "Armor",
+      "anchor": "Armor_2"
+    },
+    {
+      "title": "Shoes",
+      "anchor": "Shoes_2"
+    },
+    {
+      "title": "Accessories",
+      "anchor": "Accessories_2"
+    },
+    {
+      "title": "Shadow Equipment",
+      "anchor": "Shadow_Equipment"
+    },
+    {
+      "title": "Potion Brewer Set",
+      "anchor": "Potion_Brewer_Set"
+    },
+    {
+      "title": "Headgear",
+      "anchor": "Headgear_3"
+    },
+    {
+      "title": "Weapon",
+      "anchor": "Weapon_3"
+    },
+    {
+      "title": "Shield",
+      "anchor": "Shield_2"
+    },
+    {
+      "title": "Armor",
+      "anchor": "Armor_3"
+    },
+    {
+      "title": "Garment",
+      "anchor": "Garment_2"
+    },
+    {
+      "title": "Shoes",
+      "anchor": "Shoes_3"
+    },
+    {
+      "title": "Accessories",
+      "anchor": "Accessories_3"
+    },
+    {
+      "title": "Shadow Equipments",
+      "anchor": "Shadow_Equipments"
+    },
+    {
+      "title": "Potion Hunting Set",
+      "anchor": "Potion_Hunting_Set"
+    },
+    {
+      "title": "Weapon",
+      "anchor": "Weapon_4"
+    },
+    {
+      "title": "Armor",
+      "anchor": "Armor_4"
+    },
+    {
+      "title": "Accessories",
+      "anchor": "Accessories_4"
+    },
+    {
+      "title": "Homunculus S",
+      "anchor": "Homunculus_S"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Biochemist",
+    "Human",
+    "Lighthalzen",
+    "MVP",
+    "PvP",
+    "Area_of_Effect",
+    "Ghost",
+    "Cart_Cannon",
+    "Homunculus_S",
+    "Mastersmith",
+    "Merchant",
+    "Cart_Boost",
+    "High_Speed_Cart_Ram",
+    "Movement_Speed",
+    "Geneticist_Job_Change_Guide",
+    "Blood_Sucker",
+    "Cart_Boost_(Geneticist)",
+    "ATK",
+    "Cannon_Ball",
+    "Cart_Remodeling",
+    "Stats",
+    "Cart_Tornado",
+    "Change_Material",
+    "Potion_Creation",
+    "Crazy_Vines",
+    "Earth",
+    "Demonic_Fire",
+    "Status_Effects",
+    "Fire_Expansion",
+    "Item",
+    "Full_Throttle",
+    "Hallucination_Drug",
+    "Hell_Plant",
+    "Mandragora_Howling",
+    "Mixed_Cooking",
+    "Special_Pharmacy",
+    "Spore_Explosion",
+    "Sword_Training",
+    "One_Handed_Sword",
+    "Thorn_Trap",
+    "Thorn_Wall",
+    "Alchemist",
+    "Bare_Handed",
+    "Shield",
+    "Dagger",
+    "Axe",
+    "Mace",
+    "ASPD_Potion",
+    "Full_Chemical_Protection",
+    "Acid_Bomb",
+    "Summon_Flora",
+    "Prepare_Potion",
+    "Vanilmirth",
+    "PvM",
+    "Nightmare_Biolabs_Headgear_Quests",
+    "Int",
+    "Equipment_Sets",
+    "Card_Reference",
+    "Noblesse_Equipment",
+    "Imperial_Equipment",
+    "Grace_Equipment",
+    "Honor_Token",
+    "Schwartz%27s_Honor_Token",
+    "Illusion_(17.1)_Equipment_and_Enchants",
+    "Legacy_of_the_Wise_One_(17.2)_Equipment_and_Enchants",
+    "Direction_of_Prayer",
+    "Expert_Archer",
+    "Bear%27s_Power",
+    "Lucky_Day",
+    "Runaway_Magic",
+    "Hawkeye",
+    "Enchantment",
+    "Homunculus_System",
+    "Lif",
+    "Healing_Hands",
+    "Amistr",
+    "Amistr_Bulwark",
+    "Castling",
+    "Filir",
+    "S.B.R.44",
+    "Max_HP",
+    "Caprice",
+    "Element",
+    "Self-Destruction",
+    "Instruction_Change"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/8/83/Geneticist.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Geneticist.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/4/40/Genetic.png/240px-Genetic.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Genetic.png",
+      "variants": "/w/images/4/40/Genetic.png 2x",
+      "original": "https://irowiki.org/w/images/4/40/Genetic.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c2/JRO_Geneticist.png",
+      "alt": "",
+      "section": "Alternate Job Sprite",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:JRO_Geneticist.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/61/Blood_Sucker.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/80/Cart_Boost_%28Geneticist%29.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/28/Cart_Cannon.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9f/Cart_Remodeling.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/93/Cart_Tornado.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/19/Change_Material.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7c/Crazy_Vines.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c0/Demonic_Fire.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/18/Fire_Expansion.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3f/Full_Throttle.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/df/Hallucination_Drug.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/61/Hell_Plant.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/50/Mandragora_Howling.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/35/Mixed_Cooking.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/13/Special_Pharmacy.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/1b/Spore_Explosion.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3d/Sword_Training.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9d/Thorn_Trap.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cb/Thorn_Wall.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/645.png",
+      "alt": "645.png",
+      "section": "ASPD",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/656.png",
+      "alt": "656.png",
+      "section": "ASPD",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/657.png",
+      "alt": "657.png",
+      "section": "ASPD",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/410254.png",
+      "alt": "410254.png",
+      "section": "Cart Cannon Build",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/410254.png",
+      "alt": "410254.png",
+      "section": "Cart Cannon Build",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19138.png",
+      "alt": "19138.png",
+      "section": "Cart Cannon Build",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e0/Full_Chemical_Protection.png",
+      "alt": "",
+      "section": "Cart Cannon Build",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9f/Cart_Remodeling.png",
+      "alt": "",
+      "section": "Cart Cannon Build",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/28/Cart_Cannon.png",
+      "alt": "",
+      "section": "Cart Cannon Build",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/80/Cart_Boost_%28Geneticist%29.png",
+      "alt": "",
+      "section": "Cart Cannon Build",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/61/Blood_Sucker.png",
+      "alt": "",
+      "section": "Cart Cannon Build",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/18/Fire_Expansion.png",
+      "alt": "",
+      "section": "Cart Cannon Build",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cb/Thorn_Wall.png",
+      "alt": "",
+      "section": "Cart Cannon Build",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7c/Crazy_Vines.png",
+      "alt": "",
+      "section": "Cart Cannon Build",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/61/Hell_Plant.png",
+      "alt": "",
+      "section": "Cart Cannon Build",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/50/Acid_Bomb.png",
+      "alt": "",
+      "section": "Cart Cannon Build",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/50/Acid_Bomb.png",
+      "alt": "",
+      "section": "PvP/WoE Mad Scientist",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/61/Hell_Plant.png",
+      "alt": "",
+      "section": "PvP/WoE Mad Scientist",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7c/Crazy_Vines.png",
+      "alt": "",
+      "section": "PvP/WoE Mad Scientist",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/50/Mandragora_Howling.png",
+      "alt": "",
+      "section": "PvP/WoE Mad Scientist",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/61/Blood_Sucker.png",
+      "alt": "",
+      "section": "PvP/WoE Mad Scientist",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e0/Full_Chemical_Protection.png",
+      "alt": "",
+      "section": "PvP/WoE Mad Scientist",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/60/Summon_Flora.png",
+      "alt": "",
+      "section": "PvP/WoE Mad Scientist",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/13/Special_Pharmacy.png",
+      "alt": "",
+      "section": "Pure Potter/Cook",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/35/Mixed_Cooking.png",
+      "alt": "",
+      "section": "Pure Potter/Cook",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/19/Change_Material.png",
+      "alt": "",
+      "section": "Pure Potter/Cook",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e0/Full_Chemical_Protection.png",
+      "alt": "",
+      "section": "Pure Potter/Cook",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400566.png",
+      "alt": "400566.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19125.png",
+      "alt": "19125.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400738.png",
+      "alt": "400738.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5902.png",
+      "alt": "5902.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400233.png",
+      "alt": "400233.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400022.png",
+      "alt": "400022.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18977.png",
+      "alt": "18977.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400447.png",
+      "alt": "400447.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400718.png",
+      "alt": "400718.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400710.png",
+      "alt": "400710.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400142.png",
+      "alt": "400142.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/410254.png",
+      "alt": "410254.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/410333.png",
+      "alt": "410333.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19495.png",
+      "alt": "19495.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/410342.png",
+      "alt": "410342.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19138.png",
+      "alt": "19138.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/420422.png",
+      "alt": "420422.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/420388.png",
+      "alt": "420388.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/420068.png",
+      "alt": "420068.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28502.png",
+      "alt": "28502.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/420110.png",
+      "alt": "420110.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/420160.png",
+      "alt": "420160.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4529.png",
+      "alt": "4529.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4583.png",
+      "alt": "4583.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4330.png",
+      "alt": "4330.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400710.png",
+      "alt": "400710.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4258.png",
+      "alt": "4258.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400710.png",
+      "alt": "400710.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27088.png",
+      "alt": "27088.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27327.png",
+      "alt": "27327.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4403.png",
+      "alt": "4403.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4112.png",
+      "alt": "4112.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/410254.png",
+      "alt": "410254.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4148.png",
+      "alt": "4148.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/410254.png",
+      "alt": "410254.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300015.png",
+      "alt": "300015.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4480.png",
+      "alt": "4480.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450030.png",
+      "alt": "450030.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450066.png",
+      "alt": "450066.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450100.png",
+      "alt": "450100.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15147.png",
+      "alt": "15147.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15164.png",
+      "alt": "15164.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15376.png",
+      "alt": "15376.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450127.png",
+      "alt": "450127.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310101.png",
+      "alt": "310101.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310107.png",
+      "alt": "310107.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450177.png",
+      "alt": "450177.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310526.png",
+      "alt": "310526.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15204.png",
+      "alt": "15204.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15352.png",
+      "alt": "15352.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15420.png",
+      "alt": "15420.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450143.png",
+      "alt": "450143.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450356.png",
+      "alt": "450356.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450358.png",
+      "alt": "450358.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15175.png",
+      "alt": "15175.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450205.png",
+      "alt": "450205.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15278.png",
+      "alt": "15278.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15354.png",
+      "alt": "15354.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450208.png",
+      "alt": "450208.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450215.png",
+      "alt": "450215.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450338.png",
+      "alt": "450338.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4601.png",
+      "alt": "4601.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4602.png",
+      "alt": "4602.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27126.png",
+      "alt": "27126.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300021.png",
+      "alt": "300021.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4408.png",
+      "alt": "4408.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300007.png",
+      "alt": "300007.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27319.png",
+      "alt": "27319.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27334.png",
+      "alt": "27334.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4392.png",
+      "alt": "4392.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300270.png",
+      "alt": "300270.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4386.png",
+      "alt": "4386.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4105.png",
+      "alt": "4105.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27326.png",
+      "alt": "27326.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4135.png",
+      "alt": "4135.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450205.png",
+      "alt": "450205.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27354.png",
+      "alt": "27354.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27103.png",
+      "alt": "27103.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300013.png",
+      "alt": "300013.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/500026.png",
+      "alt": "500026.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/500028.png",
+      "alt": "500028.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16093.png",
+      "alt": "16093.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16040.png",
+      "alt": "16040.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/500009.png",
+      "alt": "500009.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1530.png",
+      "alt": "1530.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16007.png",
+      "alt": "16007.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13485.png",
+      "alt": "13485.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/500013.png",
+      "alt": "500013.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/500039.png",
+      "alt": "500039.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32402.png",
+      "alt": "32402.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16088.png",
+      "alt": "16088.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/590043.png",
+      "alt": "590043.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/520003.png",
+      "alt": "520003.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16028.png",
+      "alt": "16028.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/500024.png",
+      "alt": "500024.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13413.png",
+      "alt": "13413.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16041.png",
+      "alt": "16041.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4140.png",
+      "alt": "4140.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300151.png",
+      "alt": "300151.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4094.png",
+      "alt": "4094.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4115.png",
+      "alt": "4115.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27361.png",
+      "alt": "27361.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4633.png",
+      "alt": "4633.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4305.png",
+      "alt": "4305.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4608.png",
+      "alt": "4608.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/460084.png",
+      "alt": "460084.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28982.png",
+      "alt": "28982.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28941.png",
+      "alt": "28941.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/460030.png",
+      "alt": "460030.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/460066.png",
+      "alt": "460066.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/460077.png",
+      "alt": "460077.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/460078.png",
+      "alt": "460078.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/460096.png",
+      "alt": "460096.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28902.png",
+      "alt": "28902.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/460020.png",
+      "alt": "460020.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28946.png",
+      "alt": "28946.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/460052.png",
+      "alt": "460052.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4253.png",
+      "alt": "4253.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4636.png",
+      "alt": "4636.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4609.png",
+      "alt": "4609.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480012.png",
+      "alt": "480012.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480016.png",
+      "alt": "480016.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480018.png",
+      "alt": "480018.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20933.png",
+      "alt": "20933.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480020.png",
+      "alt": "480020.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480091.png",
+      "alt": "480091.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480451.png",
+      "alt": "480451.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480094.png",
+      "alt": "480094.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2589.png",
+      "alt": "2589.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480341.png",
+      "alt": "480341.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480446.png",
+      "alt": "480446.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480540.png",
+      "alt": "480540.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480504.png",
+      "alt": "480504.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480479.png",
+      "alt": "480479.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20986.png",
+      "alt": "20986.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480114.png",
+      "alt": "480114.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20963.png",
+      "alt": "20963.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20967.png",
+      "alt": "20967.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300551.png",
+      "alt": "300551.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4174.png",
+      "alt": "4174.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300270.png",
+      "alt": "300270.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4593.png",
+      "alt": "4593.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4133.png",
+      "alt": "4133.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27176.png",
+      "alt": "27176.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4588.png",
+      "alt": "4588.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470016.png",
+      "alt": "470016.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470018.png",
+      "alt": "470018.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470020.png",
+      "alt": "470020.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22196.png",
+      "alt": "22196.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470022.png",
+      "alt": "470022.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470087.png",
+      "alt": "470087.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470289.png",
+      "alt": "470289.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22195.png",
+      "alt": "22195.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470210.png",
+      "alt": "470210.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470061.png",
+      "alt": "470061.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470292.png",
+      "alt": "470292.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470254.png",
+      "alt": "470254.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470247.png",
+      "alt": "470247.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470075.png",
+      "alt": "470075.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470120.png",
+      "alt": "470120.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470180.png",
+      "alt": "470180.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470048.png",
+      "alt": "470048.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22244.png",
+      "alt": "22244.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22000.png",
+      "alt": "22000.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22004.png",
+      "alt": "22004.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470267.png",
+      "alt": "470267.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300144.png",
+      "alt": "300144.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27256.png",
+      "alt": "27256.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4352.png",
+      "alt": "4352.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300280.png",
+      "alt": "300280.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27335.png",
+      "alt": "27335.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480479.png",
+      "alt": "480479.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27321.png",
+      "alt": "27321.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4160.png",
+      "alt": "4160.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27258.png",
+      "alt": "27258.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300177.png",
+      "alt": "300177.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300184.png",
+      "alt": "300184.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300187.png",
+      "alt": "300187.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27260.png",
+      "alt": "27260.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/31017.png",
+      "alt": "31017.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32259.png",
+      "alt": "32259.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28533.png",
+      "alt": "28533.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490428.png",
+      "alt": "490428.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28438.png",
+      "alt": "28438.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490167.png",
+      "alt": "490167.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490264.png",
+      "alt": "490264.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490381.png",
+      "alt": "490381.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490207.png",
+      "alt": "490207.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490146.png",
+      "alt": "490146.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490218.png",
+      "alt": "490218.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28594.png",
+      "alt": "28594.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32208.png",
+      "alt": "32208.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490025.png",
+      "alt": "490025.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490107.png",
+      "alt": "490107.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490586.png",
+      "alt": "490586.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32228.png",
+      "alt": "32228.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490545.png",
+      "alt": "490545.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28565.png",
+      "alt": "28565.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490014.png",
+      "alt": "490014.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490017.png",
+      "alt": "490017.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490019.png",
+      "alt": "490019.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32207.png",
+      "alt": "32207.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490024.png",
+      "alt": "490024.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490106.png",
+      "alt": "490106.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490337.png",
+      "alt": "490337.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490607.png",
+      "alt": "490607.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490340.png",
+      "alt": "490340.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27322.png",
+      "alt": "27322.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/420236.png",
+      "alt": "420236.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27323.png",
+      "alt": "27323.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/420236.png",
+      "alt": "420236.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27312.png",
+      "alt": "27312.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4508.png",
+      "alt": "4508.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4991.png",
+      "alt": "4991.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4077.png",
+      "alt": "4077.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19538.png",
+      "alt": "19538.png",
+      "section": "Costume/Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18921.png",
+      "alt": "18921.png",
+      "section": "Costume/Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24563.png",
+      "alt": "24563.png",
+      "section": "Costume/Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24564.png",
+      "alt": "24564.png",
+      "section": "Costume/Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24565.png",
+      "alt": "24565.png",
+      "section": "Costume/Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24768.png",
+      "alt": "24768.png",
+      "section": "Costume/Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24767.png",
+      "alt": "24767.png",
+      "section": "Costume/Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24751.png",
+      "alt": "24751.png",
+      "section": "Costume/Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24752.png",
+      "alt": "24752.png",
+      "section": "Costume/Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24872.png",
+      "alt": "24872.png",
+      "section": "Costume/Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24873.png",
+      "alt": "24873.png",
+      "section": "Costume/Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24340.png",
+      "alt": "24340.png",
+      "section": "Costume/Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24339.png",
+      "alt": "24339.png",
+      "section": "Costume/Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24876.png",
+      "alt": "24876.png",
+      "section": "Costume/Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24877.png",
+      "alt": "24877.png",
+      "section": "Costume/Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/9091.png",
+      "alt": "9091.png",
+      "section": "Pets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/9183.png",
+      "alt": "9183.png",
+      "section": "Pets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/9087.png",
+      "alt": "9087.png",
+      "section": "Pets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/9105.png",
+      "alt": "9105.png",
+      "section": "Pets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/9052.png",
+      "alt": "9052.png",
+      "section": "Pets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/9090.png",
+      "alt": "9090.png",
+      "section": "Pets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/9055.png",
+      "alt": "9055.png",
+      "section": "Pets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19125.png",
+      "alt": "19125.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19477.png",
+      "alt": "19477.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400234.png",
+      "alt": "400234.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/590022.png",
+      "alt": "590022.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1326.png",
+      "alt": "1326.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/500008.png",
+      "alt": "500008.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/500004.png",
+      "alt": "500004.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/590024.png",
+      "alt": "590024.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4691.png",
+      "alt": "4691.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450208.png",
+      "alt": "450208.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470061.png",
+      "alt": "470061.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28533.png",
+      "alt": "28533.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490146.png",
+      "alt": "490146.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490428.png",
+      "alt": "490428.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24291.png",
+      "alt": "24291.png",
+      "section": "Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24560.png",
+      "alt": "24560.png",
+      "section": "Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24561.png",
+      "alt": "24561.png",
+      "section": "Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24562.png",
+      "alt": "24562.png",
+      "section": "Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18565.png",
+      "alt": "18565.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18785.png",
+      "alt": "18785.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18851.png",
+      "alt": "18851.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18977.png",
+      "alt": "18977.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400307.png",
+      "alt": "400307.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18599.png",
+      "alt": "18599.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19495.png",
+      "alt": "19495.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/410071.png",
+      "alt": "410071.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5596.png",
+      "alt": "5596.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/410342.png",
+      "alt": "410342.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1137.png",
+      "alt": "1137.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1223.png",
+      "alt": "1223.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1530.png",
+      "alt": "1530.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/500009.png",
+      "alt": "500009.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/460052.png",
+      "alt": "460052.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/460050.png",
+      "alt": "460050.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4277.png",
+      "alt": "4277.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450356.png",
+      "alt": "450356.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450358.png",
+      "alt": "450358.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15096.png",
+      "alt": "15096.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450338.png",
+      "alt": "450338.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15401.png",
+      "alt": "15401.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15402.png",
+      "alt": "15402.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450165.png",
+      "alt": "450165.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450355.png",
+      "alt": "450355.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450357.png",
+      "alt": "450357.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4233.png",
+      "alt": "4233.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2589.png",
+      "alt": "2589.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20718.png",
+      "alt": "20718.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480114.png",
+      "alt": "480114.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480094.png",
+      "alt": "480094.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4373.png",
+      "alt": "4373.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22071.png",
+      "alt": "22071.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4236.png",
+      "alt": "4236.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2407.png",
+      "alt": "2407.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470292.png",
+      "alt": "470292.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4330.png",
+      "alt": "4330.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4262.png",
+      "alt": "4262.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470206.png",
+      "alt": "470206.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470048.png",
+      "alt": "470048.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22004.png",
+      "alt": "22004.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470274.png",
+      "alt": "470274.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32222.png",
+      "alt": "32222.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490607.png",
+      "alt": "490607.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28565.png",
+      "alt": "28565.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490207.png",
+      "alt": "490207.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490206.png",
+      "alt": "490206.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/300125.png",
+      "alt": "300125.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4064.png",
+      "alt": "4064.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24339.png",
+      "alt": "24339.png",
+      "section": "Shadow Equipments",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24340.png",
+      "alt": "24340.png",
+      "section": "Shadow Equipments",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16001.png",
+      "alt": "16001.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13027.png",
+      "alt": "13027.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15044.png",
+      "alt": "15044.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4389.png",
+      "alt": "4389.png",
+      "section": "Accessories",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Genetic",
+  "revision": 86198,
+  "fetched": "2026-12-27T12:32:50+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Job Base(s)",
+        "Biochemist"
+      ],
+      [
+        "",
+        "Job Type",
+        "3-2"
+      ],
+      [
+        "",
+        "Job Level",
+        "70"
+      ],
+      [
+        "",
+        "Race",
+        "Human"
+      ],
+      [
+        "",
+        "Changes At",
+        "Lighthalzen"
+      ],
+      [
+        "",
+        "Number of Skills",
+        "19"
+      ],
+      [
+        "",
+        "Total Skill Points",
+        "108"
+      ],
+      [
+        "",
+        "Total Quest Skills",
+        "0"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "6211": "Blood Sucker Plant Seed",
+      "7135": "Bottle Grenade",
+      "6212": "Bomb Mushroom Spore",
+      "6210": "Thorn Plant Seed",
+      "645": "Concentration",
+      "656": "Awakening",
+      "657": "Berserk",
+      "410254": "Ancient Morocc Noble Jewelry [1]",
+      "19138": "Seraphim Coronet",
+      "19125": "Cylinder Hairband [1]",
+      "5902": "Harvester Hat [1]",
+      "400233": "Helm of Faith (Geneticist) [1]",
+      "400022": "Ignis Cap Type K [1]",
+      "18977": "Old Midas Whisper [1]",
+      "410333": "Crow Tengu Mask [1]",
+      "19495": "Diabolus Wing [1]",
+      "410342": "Purified Pigeon [1]",
+      "420422": "Bat Von Blood",
+      "420388": "Grey Wolf Cub in Mouth",
+      "420068": "Lord of Royals",
+      "28502": "Mob Scarf",
+      "420110": "Old Camouflage Scarf",
+      "420160": "Tyrant of Earth",
+      "4529": "Cruel Coelacanth Card",
+      "4583": "Engkanto Card",
+      "4330": "Evil Snake Lord Card",
+      "4258": "Evil Nymph Card",
+      "27088": "Fury Hero Card",
+      "27327": "Grim Reaper Ankou Card",
+      "4403": "Kiel-D-01 Card",
+      "4112": "Marduk Card",
+      "4148": "Pharaoh Card",
+      "300015": "Purple Ferus Card",
+      "4480": "Sealed Kiel Card",
+      "15147": "Abusive Robe [1]",
+      "15164": "Consultation Robe [1]",
+      "15376": "Illusion Armor Type A [1]",
+      "450127": "Automatic Armor Type A [1]",
+      "450177": "Gray Wolf Suit [1]",
+      "310526": "Wolf Orb (Crazy Cannon)",
+      "15204": "Abyss Dress",
+      "15352": "Nature Dress",
+      "15420": "Icefall Dress",
+      "450143": "Samael Dress",
+      "450356": "Abyss Lake Roaring Armor [1]",
+      "15175": "Fire Dragon Armor [1]",
+      "450205": "Orc Lord's Armor [1]",
+      "15278": "Overwelm Str Armor [1]",
+      "15354": "Overwelm Dex Armor [1]",
+      "450208": "Paracelsus Coat [1]",
+      "450338": "Screaming Ghost Party [1]",
+      "4601": "Amdarais Card",
+      "4602": "Amdarais H Card",
+      "27126": "Boitata Card",
+      "300021": "Bone Detardeurus Card",
+      "4408": "Gloom Under Night Card",
+      "300007": "Jewel Ungoliant Card",
+      "27319": "R48-85-BESTIA Card",
+      "27334": "Chaotic Baphomet Card",
+      "4392": "Dame of Sentinel Card",
+      "300270": "Empathizer Card",
+      "4386": "Detardeurus Card",
+      "4105": "Marc Card",
+      "27326": "Morocc's Minion Card",
+      "4135": "Orc Lord Card",
+      "27354": "Polluted Raydric Card",
+      "27103": "Restless Dead Card",
+      "300013": "Reginleif Card",
+      "500026": "Adulter Fides Rapier [2]",
+      "500028": "Vivatus Fides Rapier [2]",
+      "16093": "Coolant Injection [2]",
+      "16040": "Crimson Mace [2]",
+      "500009": "Dragon Slayer's Longsword [1]",
+      "1530": "Mjolnir",
+      "16007": "Ephemeral Mjolnir",
+      "13485": "Red Lotus Sword [2]",
+      "500013": "Awakened Red Lotus Sword [2]",
+      "500039": "Red Lotus Sword-LT [2]",
+      "32402": "Royal Syringe [2]",
+      "16088": "Saphir Hall-OS [2]",
+      "590043": "Saphir Mace-OSAD [2]",
+      "520003": "Scythe of Ice Flame [1]",
+      "16028": "Thanatos Hammer [1]",
+      "500024": "Thanatos Sword-AD [2]",
+      "13413": "Twin Edge of Naght Sieger [3]",
+      "16041": "Vicious Mind Mace [1]",
+      "4140": "Abysmal Knight Card",
+      "300151": "Abysmal Kraken Card",
+      "4094": "Archer Skeleton Card",
+      "4115": "Hunter Fly Card",
+      "27361": "Polluted Wander Man Card",
+      "4633": "Powerful Archer Skeleton Card",
+      "4305": "Turtle General Card",
+      "4608": "White Knight Card",
+      "28982": "Angel's Shield [1]",
+      "28941": "Excelion Shield [1]",
+      "28902": "Mad Bunny Special [1]",
+      "460020": "Mad Bunny-LT [1]",
+      "28946": "Purified Knight's Shield [1]",
+      "460052": "Striking Armguard [1]",
+      "4253": "Alice Card",
+      "4636": "Bijou Card",
+      "4609": "Khalitzburg Knight Card",
+      "20933": "Illusion Engine Wing Type A [1]",
+      "480020": "Automatic Engine Wing Type A [1]",
+      "480091": "Gray Wolf Manteau [1]",
+      "480451": "Automatic Engine Wing Type C [1]",
+      "2589": "Fallen Angel Wing [1]",
+      "480341": "Kiel Hyre's Darkness [1]",
+      "480446": "Moonlight Bell [1]",
+      "480504": "Royal Payon Cape [1]",
+      "480479": "Royal Prontera Cape [1]",
+      "20986": "Scientists Mantle [1]",
+      "480114": "Striking Mikoshi [1]",
+      "20963": "Temporal Str Manteau [1]",
+      "20967": "Temporal Dex Manteau [1]",
+      "300551": "A-Ji and Geffen Card",
+      "4174": "Deviling Card",
+      "4593": "Menblatt Card",
+      "4133": "Raydric Card",
+      "27176": "Rockridge Cramp Card",
+      "4588": "Wakwak Card",
+      "22196": "Illusion Leg Type A [1]",
+      "470022": "Automatic Leg Type A [1]",
+      "470087": "Gray Wolf Boots [1]",
+      "22195": "Booster Shoes",
+      "470061": "Cylinder Boots [1]",
+      "470254": "Kenzen Ichinyo [1]",
+      "470075": "Peep Toe Sandals [1]",
+      "470180": "Starry Sky Twin Prime [1]",
+      "470048": "Striking Shoes",
+      "22244": "Stylish Silent Shoes [1]",
+      "22000": "Temporal Str Boots",
+      "22004": "Temporal Dex Boots",
+      "470267": "Zodiac Boots(Merchant) [1]",
+      "300144": "Abysmal Merman Card",
+      "27256": "Blut Hase Card",
+      "4352": "Boss Egnigem Card",
+      "300280": "Broken Memory of Thanatos Card",
+      "27335": "Chaotic Baphomet Junior Card",
+      "27321": "Despair God Morocc Card",
+      "4160": "Firelock Soldier Card",
+      "27258": "Hyper Death Card",
+      "300177": "Midnight Arhi Card",
+      "300184": "Midnight Blut Hase Card",
+      "300187": "Midnight Odoric Card",
+      "27260": "Odorico Card",
+      "31017": "Vicious Cookie Card",
+      "28533": "Chemical Glove [1]",
+      "490428": "Chemical Resistance Glove [1]",
+      "28438": "Fairy Leaf Powder [1]",
+      "490381": "Majesty of Yggdrasil [1]",
+      "490207": "Memento Mori [1]",
+      "490146": "Paracelsus Glove [1]",
+      "28594": "Temporal Ring [1]",
+      "32208": "Illusion Booster L [1]",
+      "490025": "Automatic Booster L [1]",
+      "490107": "Gray Wolf Ring [1]",
+      "490586": "Black Eagle Ring [1]",
+      "32228": "King Schmidt's Insignia (Str) [1]",
+      "490545": "Overdrive Rampage [1]",
+      "28565": "Perverse Demon Mask [1]",
+      "32207": "Illusion Booster R [1]",
+      "490024": "Automatic Booster R [1]",
+      "490106": "Gray Wolf Pendant [1]",
+      "490337": "Amulet of Asteria [1]",
+      "490340": "Illegal Chip [1]",
+      "27322": "Demon God's Apostle Ahat Card",
+      "420236": "Loyal Servant of Morroc",
+      "27323": "Demon God's Apostle Shnaim Card",
+      "27312": "Dolor Card",
+      "4508": "Gold Scaraba Card",
+      "4991": "Kafra Blossom Card",
+      "4077": "Phen Card",
+      "19538": "Costume: Full Moon",
+      "18921": "Costume: Tarnished Lamp",
+      "9052": "Incubus Egg",
+      "9055": "Succubus Egg",
+      "19477": "Circlet of Time(Genetic) [1]",
+      "400234": "Helm of Faith II (Geneticist) [1]",
+      "590022": "Adulter Fides Scepter [2]",
+      "1326": "Illusion War Axe [2]",
+      "500008": "Invidia Bundle [2]",
+      "500004": "Slate Sword [2]",
+      "590024": "Vivatus Fides Scepter [2]",
+      "4691": "True Flamel Emure Card",
+      "24291": "Geneticist Shadow Weapon",
+      "24560": "Cart Tornado Shadow Armor",
+      "24561": "Cart Tornado Shadow Shield",
+      "24562": "Cart Tornado Shadow Shoes",
+      "18565": "St. Patrick's Hat",
+      "18785": "King Poring Hat [1]",
+      "18851": "Valentine Heart Hairband",
+      "400307": "Ally of the Demons [1]",
+      "18599": "Black Devil's Mask",
+      "410071": "Demon's Familiar [1]",
+      "5596": "Four Leaf Clover",
+      "1137": "Excalibur",
+      "1223": "Fortune Sword",
+      "460050": "Symbol of Eden [1]",
+      "4277": "Zealotus Card",
+      "450358": "Abyss Lake Roaring Armor-LT [1]",
+      "15096": "Hero Trade Mail [1]",
+      "15401": "Soutane of intelligence [1]",
+      "15402": "Soutane of Luck [1]",
+      "450165": "Striking Mail [1]",
+      "450355": "Violent Dragon Shadow Armor [1]",
+      "450357": "Violent Dragon Shadow Armor -LT [1]",
+      "4233": "Baby Leopard Card",
+      "20718": "Giant Faceworm Snake Skin [1]",
+      "480094": "Erymanthian Skin [1]",
+      "4373": "Green Maiden Card",
+      "22071": "Applause Sandals [1]",
+      "4236": "Amon Ra Card",
+      "2407": "Crystal Pumps",
+      "470292": "Evil Hermit Shoes [1]",
+      "4262": "Cloud Hermit Card",
+      "470206": "Prana Boots [1]",
+      "470274": "Twinhead Dragon Boots [1]",
+      "32222": "Brooch of Hero [1]",
+      "490206": "Noblesse Oblige [1]",
+      "300125": "Green Pitaya Card",
+      "4064": "Zerom Card",
+      "24339": "Almighty Shadow Earring",
+      "24340": "Almighty Shadow Pendant",
+      "16001": "Red Square Bag [2]",
+      "13027": "Scalpel [3]",
+      "15044": "Green Operation Coat [1]",
+      "4389": "Plasma Card"
+    }
+  }
+}

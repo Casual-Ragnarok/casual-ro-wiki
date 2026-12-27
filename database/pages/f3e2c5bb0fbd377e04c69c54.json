@@ -1,0 +1,187 @@
+{
+  "sections": [
+    {
+      "title": "Story",
+      "anchor": "Story"
+    },
+    {
+      "title": "Quests",
+      "anchor": "Quests"
+    },
+    {
+      "title": "First & Second Floor",
+      "anchor": "First_&_Second_Floor"
+    },
+    {
+      "title": "Third Floor",
+      "anchor": "Third_Floor"
+    },
+    {
+      "title": "Fourth Floor",
+      "anchor": "Fourth_Floor"
+    },
+    {
+      "title": "Fifth Floor",
+      "anchor": "Fifth_Floor"
+    },
+    {
+      "title": "Backstory",
+      "anchor": "Backstory"
+    },
+    {
+      "title": "Access",
+      "anchor": "Access"
+    },
+    {
+      "title": "Main Entrance",
+      "anchor": "Main_Entrance"
+    },
+    {
+      "title": "Alternate Entrance",
+      "anchor": "Alternate_Entrance"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Priest",
+    "Airship",
+    "Juno",
+    "Rekenber_Corporation",
+    "Alchemist",
+    "Quests",
+    "Biolabs_Entrance_Quest",
+    "Jupitel_Thunder",
+    "Cursed_Spirit_Quest"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/e/e0/Lighthalzen.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Lighthalzen.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/af/Lhz_guide.gif",
+      "alt": "",
+      "section": "Quests",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Lhz_guide.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/73/Biolab.jpg",
+      "alt": "",
+      "section": "Quests",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Biolab.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lhz_dun01.png",
+      "alt": "lhz_dun01.png",
+      "section": "First & Second Floor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lhz_dun02.png",
+      "alt": "lhz_dun02.png",
+      "section": "First & Second Floor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lhz_dun03.png",
+      "alt": "lhz_dun03.png",
+      "section": "Third Floor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lhz_dun04.png",
+      "alt": "lhz_dun04.png",
+      "section": "Fourth Floor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lighthalzen.png",
+      "alt": "lighthalzen.png",
+      "section": "Main Entrance",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lighthalzen.png",
+      "alt": "lighthalzen.png",
+      "section": "Alternate Entrance",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Lighthalzen",
+  "revision": 70105,
+  "fetched": "2026-12-27T11:14:35+00:00",
+  "fields": [],
+  "coordinates": [
+    [
+      "lighthalzen",
+      320,
+      220
+    ],
+    [
+      "lighthalzen",
+      320,
+      203
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "1635": "Eremes Guile",
+      "1647": "Assassin Cross Eremes",
+      "1637": "Margaretha Sorin",
+      "1649": "High Priest Margaretha",
+      "1639": "Kathryne Keyron",
+      "1651": "High Wizard Kathryne",
+      "1634": "Seyren Windsor",
+      "1646": "Lord Knight Seyren",
+      "1636": "Howard Alt-Eisen",
+      "1648": "Master Smith Howard",
+      "1638": "Cecil Damon",
+      "1650": "Sniper Cecil",
+      "2225": "Gertie",
+      "2224": "Chen Lio",
+      "2223": "Celia Alde",
+      "2221": "Randel Lawrence",
+      "2222": "Flamel Emure",
+      "2227": "Trentini",
+      "2226": "Alphoccio",
+      "3213": "Seyren Windsor",
+      "3210": "Kathryne Keyron",
+      "3211": "Cecil Damon",
+      "3212": "Howard Alt-Eisen",
+      "3208": "Eremes Guile",
+      "3209": "Margaretha Sorin",
+      "3226": "Randell Lawrence",
+      "3228": "Celia Alde",
+      "3231": "Alphoccio Basil",
+      "3232": "Trentini",
+      "3227": "Flamel Emule",
+      "3230": "Gertie Wie",
+      "3229": "Chen Lio"
+    },
+    "item": {
+      "7347": "Research Charts"
+    }
+  }
+}

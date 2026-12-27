@@ -1,0 +1,65 @@
+{
+  "sections": [
+    {
+      "title": "Monsters",
+      "anchor": "Monsters"
+    },
+    {
+      "title": "The Monastery Cemetery",
+      "anchor": "The_Monastery_Cemetery"
+    },
+    {
+      "title": "2nd Floor Corridor",
+      "anchor": "2nd_Floor_Corridor"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Old_Glast_Heim"
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/glast_01.png",
+      "alt": "glast_01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Nightmare_Glast_Heim",
+  "revision": 87020,
+  "fetched": "2026-12-27T13:54:24+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Zeny",
+        "5,000z (1f) 10,000z (2f)"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "glast_01",
+      196,
+      273
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "2481": "Grave Keeper with Hatre (Wraith)",
+      "1291": "Wraith Dead",
+      "2733": "Elusive Wraith Dead",
+      "2480": "Corrupted Priest",
+      "2479": "Cursed Box",
+      "1272": "Dark Lord",
+      "2477": "Wandering Man (Cursed Wanderer)",
+      "2734": "Swift Wanderer",
+      "2478": "Cursed Book",
+      "1275": "Alice"
+    }
+  }
+}

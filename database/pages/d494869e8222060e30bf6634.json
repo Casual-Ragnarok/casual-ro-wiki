@@ -1,0 +1,1034 @@
+{
+  "sections": [
+    {
+      "title": "Job Change Guide",
+      "anchor": "Job_Change_Guide"
+    },
+    {
+      "title": "Builds",
+      "anchor": "Builds"
+    },
+    {
+      "title": "Considerations",
+      "anchor": "Considerations"
+    },
+    {
+      "title": "I. Tornado Kick",
+      "anchor": "I._Tornado_Kick"
+    },
+    {
+      "title": "II. Counter Kick & Roundhouse",
+      "anchor": "II._Counter_Kick_&_Roundhouse"
+    },
+    {
+      "title": "TaeKwon Ranker",
+      "anchor": "TaeKwon_Ranker"
+    },
+    {
+      "title": "Pure PvM",
+      "anchor": "Pure_PvM"
+    },
+    {
+      "title": "Hybrid PvP/PvM/WoE",
+      "anchor": "Hybrid_PvP/PvM/WoE"
+    },
+    {
+      "title": "Pure PvP/WoE",
+      "anchor": "Pure_PvP/WoE"
+    },
+    {
+      "title": "Building a Ranker's Skills",
+      "anchor": "Building_a_Ranker's_Skills"
+    },
+    {
+      "title": "Choosing your kicks",
+      "anchor": "Choosing_your_kicks"
+    },
+    {
+      "title": "Order of Skills",
+      "anchor": "Order_of_Skills"
+    },
+    {
+      "title": "Tips & Tactics",
+      "anchor": "Tips_&_Tactics"
+    },
+    {
+      "title": "General Leveling Strategy",
+      "anchor": "General_Leveling_Strategy"
+    },
+    {
+      "title": "Mild Wind and Hotkeys",
+      "anchor": "Mild_Wind_and_Hotkeys"
+    },
+    {
+      "title": "Level Up Angel",
+      "anchor": "Level_Up_Angel"
+    },
+    {
+      "title": "Happiness Status",
+      "anchor": "Happiness_Status"
+    },
+    {
+      "title": "Affordable HP Recovery",
+      "anchor": "Affordable_HP_Recovery"
+    },
+    {
+      "title": "Other Suggestions",
+      "anchor": "Other_Suggestions"
+    },
+    {
+      "title": "Stat Descriptions",
+      "anchor": "Stat_Descriptions"
+    },
+    {
+      "title": "Equipment",
+      "anchor": "Equipment"
+    },
+    {
+      "title": "Headgear",
+      "anchor": "Headgear"
+    },
+    {
+      "title": "Footgear",
+      "anchor": "Footgear"
+    },
+    {
+      "title": "Armor",
+      "anchor": "Armor"
+    },
+    {
+      "title": "Garment",
+      "anchor": "Garment"
+    },
+    {
+      "title": "Shield",
+      "anchor": "Shield"
+    },
+    {
+      "title": "Accessory",
+      "anchor": "Accessory"
+    },
+    {
+      "title": "Weapon",
+      "anchor": "Weapon"
+    },
+    {
+      "title": "Class Data",
+      "anchor": "Class_Data"
+    },
+    {
+      "title": "Skills",
+      "anchor": "Skills"
+    },
+    {
+      "title": "Stances",
+      "anchor": "Stances"
+    },
+    {
+      "title": "Kicks",
+      "anchor": "Kicks"
+    },
+    {
+      "title": "Other Skills",
+      "anchor": "Other_Skills"
+    },
+    {
+      "title": "Job Bonuses",
+      "anchor": "Job_Bonuses"
+    },
+    {
+      "title": "ASPD",
+      "anchor": "ASPD"
+    },
+    {
+      "title": "HP",
+      "anchor": "HP"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Novice",
+    "Human",
+    "Payon",
+    "STR",
+    "Sprint",
+    "ATK",
+    "Flying_Kick",
+    "Leap",
+    "Element",
+    "Mild_Wind",
+    "First_Expanded_Change_Guides",
+    "NPC",
+    "TaeKwon_Master",
+    "Soul_Linker",
+    "Accessory",
+    "Magnum_Break",
+    "Tornado_Kick",
+    "Tornado_Stance",
+    "VIT",
+    "HP",
+    "AGI",
+    "ASPD",
+    "Counter_Kick",
+    "Counter_Kick_Stance",
+    "Roundhouse_Stance",
+    "Roundhouse",
+    "Stun",
+    "FLEE",
+    "DEX",
+    "HIT",
+    "INT",
+    "LUK",
+    "TaeKwon_Mission",
+    "Archer",
+    "Sunken_Ship",
+    "Arrow_Shower",
+    "Bounty_Board_Quests",
+    "Eden_Group_Leveling_Quests",
+    "Elements",
+    "Taekwon_Master",
+    "Blessing",
+    "Increase_AGI",
+    "Happy_Break",
+    "Earth_Spike",
+    "Scroll",
+    "Healing_Items",
+    "Izlude",
+    "Prontera",
+    "Lasagna",
+    "Doram",
+    "Discount",
+    "Alberta",
+    "Stat_Reset",
+    "Skill_Reset",
+    "Create_Elemental_Converter",
+    "ASPD_Potion",
+    "Stats",
+    "Weight_Limit",
+    "Flee",
+    "Bleeding",
+    "Sleep",
+    "Max_HP",
+    "Poison",
+    "Deadly_Poison",
+    "Burning",
+    "Freezing",
+    "MATK",
+    "Max_SP",
+    "SP_Recovery",
+    "Cast_Time",
+    "Blind",
+    "Silence",
+    "Chaos",
+    "Perfect_Dodge",
+    "Forging",
+    "Potion_Creation",
+    "Cooking",
+    "Curse",
+    "Frozen",
+    "Stone_Curse",
+    "Axe",
+    "Book",
+    "Dagger",
+    "Katar",
+    "Knuckle",
+    "Mace",
+    "Spear",
+    "Bow",
+    "Gun",
+    "Instrument",
+    "Whip",
+    "DEF",
+    "MDEF",
+    "Fire",
+    "Water",
+    "Shadow",
+    "Undead",
+    "Large",
+    "Skills",
+    "Tumbling",
+    "Heel_Drop_Stance",
+    "AoE",
+    "Heel_Drop",
+    "Strength",
+    "Peaceful_Break",
+    "SP",
+    "Kihop",
+    "Taekwon_Mission",
+    "Bare_Handed",
+    "Shield"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/8/8a/TaeKwon_Kid.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:TaeKwon_Kid.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/a/ad/TaekwonKids.jpg/250px-TaekwonKids.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:TaekwonKids.jpg",
+      "variants": "/w/images/a/ad/TaekwonKids.jpg 2x",
+      "original": "https://irowiki.org/w/images/a/ad/TaekwonKids.jpg"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/iz_ac02.png",
+      "alt": "iz_ac02.png",
+      "section": "Job Change Guide",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "Job Change Guide",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2101.png",
+      "alt": "2101.png",
+      "section": "Job Change Guide",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4084.png",
+      "alt": "4084.png",
+      "section": "Considerations",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c1/Magnum_Break.png",
+      "alt": "",
+      "section": "Considerations",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19163.png",
+      "alt": "19163.png",
+      "section": "General Leveling Strategy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta.png",
+      "alt": "alberta.png",
+      "section": "General Leveling Strategy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alb2trea.png",
+      "alt": "alb2trea.png",
+      "section": "General Leveling Strategy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19163.png",
+      "alt": "19163.png",
+      "section": "General Leveling Strategy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/11602.png",
+      "alt": "11602.png",
+      "section": "Affordable HP Recovery",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/izlude.png",
+      "alt": "izlude.png",
+      "section": "Affordable HP Recovery",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Affordable HP Recovery",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lasagna.png",
+      "alt": "lasagna.png",
+      "section": "Affordable HP Recovery",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/579.png",
+      "alt": "579.png",
+      "section": "Affordable HP Recovery",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "Affordable HP Recovery",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta.png",
+      "alt": "alberta.png",
+      "section": "Affordable HP Recovery",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/517.png",
+      "alt": "517.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/579.png",
+      "alt": "579.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/11602.png",
+      "alt": "11602.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/578.png",
+      "alt": "578.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/518.png",
+      "alt": "518.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/522.png",
+      "alt": "522.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/526.png",
+      "alt": "526.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4506.png",
+      "alt": "4506.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4004.png",
+      "alt": "4004.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4064.png",
+      "alt": "4064.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4043.png",
+      "alt": "4043.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4281.png",
+      "alt": "4281.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4094.png",
+      "alt": "4094.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4003.png",
+      "alt": "4003.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4382.png",
+      "alt": "4382.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4381.png",
+      "alt": "4381.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4003.png",
+      "alt": "4003.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4053.png",
+      "alt": "4053.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4040.png",
+      "alt": "4040.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4133.png",
+      "alt": "4133.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2873.png",
+      "alt": "2873.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5649.png",
+      "alt": "5649.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5293.png",
+      "alt": "5293.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5208.png",
+      "alt": "5208.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2331.png",
+      "alt": "2331.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28902.png",
+      "alt": "28902.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2576.png",
+      "alt": "2576.png",
+      "section": "Other Suggestions",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5173.png",
+      "alt": "5173.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5177.png",
+      "alt": "5177.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5169.png",
+      "alt": "5169.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5176.png",
+      "alt": "5176.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5174.png",
+      "alt": "5174.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2405.png",
+      "alt": "2405.png",
+      "section": "Footgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2406.png",
+      "alt": "2406.png",
+      "section": "Footgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2505.png",
+      "alt": "2505.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2506.png",
+      "alt": "2506.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2101.png",
+      "alt": "2101.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2102.png",
+      "alt": "2102.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2115.png",
+      "alt": "2115.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2114.png",
+      "alt": "2114.png",
+      "section": "Shield",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/1a/Tornado_Stance.png",
+      "alt": "",
+      "section": "Stances",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b3/Heel_Drop_Stance.png",
+      "alt": "",
+      "section": "Stances",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/47/Roundhouse_Stance.png",
+      "alt": "",
+      "section": "Stances",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d1/Counter_Kick_Stance.png",
+      "alt": "",
+      "section": "Stances",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/ab/Tumbling.png",
+      "alt": "",
+      "section": "Stances",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cc/Tornado_Kick.png",
+      "alt": "",
+      "section": "Kicks",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ee/Heel_Drop.png",
+      "alt": "",
+      "section": "Kicks",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/02/Roundhouse.png",
+      "alt": "",
+      "section": "Kicks",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b3/Counter_Kick.png",
+      "alt": "",
+      "section": "Kicks",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/82/Flying_Kick.png",
+      "alt": "",
+      "section": "Kicks",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bb/Sprint.png",
+      "alt": "",
+      "section": "Other Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b8/Peaceful_Break.png",
+      "alt": "",
+      "section": "Other Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ec/Happy_Break.png",
+      "alt": "",
+      "section": "Other Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ed/Kihop.png",
+      "alt": "",
+      "section": "Other Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/af/Leap.png",
+      "alt": "",
+      "section": "Other Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/81/Taekwon_Mission.png",
+      "alt": "",
+      "section": "Other Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/0f/Mild_Wind.png",
+      "alt": "",
+      "section": "Other Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/645.png",
+      "alt": "645.png",
+      "section": "ASPD",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/656.png",
+      "alt": "656.png",
+      "section": "ASPD",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/657.png",
+      "alt": "657.png",
+      "section": "ASPD",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Taekwon",
+  "revision": 86076,
+  "fetched": "2026-12-27T12:54:28+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Job Base(s)",
+        "Novice"
+      ],
+      [
+        "",
+        "Job Type",
+        "First (Expanded)"
+      ],
+      [
+        "",
+        "Job Level",
+        "50"
+      ],
+      [
+        "",
+        "Race",
+        "Human"
+      ],
+      [
+        "",
+        "Changes At",
+        "Payon"
+      ],
+      [
+        "",
+        "Number of Skills",
+        "17"
+      ],
+      [
+        "",
+        "Total Skill Points",
+        "88"
+      ],
+      [
+        "",
+        "Total Quest Skills",
+        "0"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "iz_ac02",
+      71,
+      85
+    ],
+    [
+      "payon",
+      158,
+      140
+    ],
+    [
+      "alberta",
+      189,
+      151
+    ],
+    [
+      "izlude",
+      117,
+      165
+    ],
+    [
+      "prontera",
+      137,
+      223
+    ],
+    [
+      "lasagna",
+      166,
+      117
+    ],
+    [
+      "payon",
+      167,
+      134
+    ],
+    [
+      "alberta",
+      167,
+      134
+    ]
+  ],
+  "entities": {
+    "item": {
+      "2101": "Guard",
+      "4084": "Marine Sphere Card",
+      "19163": "Catherina Von Blood [1]",
+      "11602": "Nepeta Cataria",
+      "579": "Fresh Fish",
+      "517": "Meat",
+      "578": "Strawberry",
+      "518": "Honey",
+      "522": "Mastela Fruit",
+      "526": "Royal Jelly",
+      "4506": "Dolomedes Card",
+      "4004": "Drops Card",
+      "4064": "Zerom Card",
+      "4043": "Andre Card",
+      "4281": "Zipper Bear Card",
+      "4094": "Archer Skeleton Card",
+      "4003": "Pupa Card",
+      "4382": "Yellow Novus Card",
+      "4381": "Green Ferus Card",
+      "4053": "Vitata Card",
+      "4040": "Creamy Card",
+      "4133": "Raydric Card",
+      "2873": "Cat Hand Glove [1]",
+      "5649": "Apple of Archer [1]",
+      "5293": "Ramen Hat [0]",
+      "5208": "Rideword Hat [1]",
+      "2331": "Tights [1]",
+      "28902": "Mad Bunny Special [1]",
+      "2576": "Heroic Backpack [1]",
+      "5173": "Magistrate Hat [1]",
+      "5177": "Mythical Lion Mask [1]",
+      "5169": "Bride Mask [1]",
+      "5176": "Hahoe Mask",
+      "5174": "Ayam [1]",
+      "2405": "Boots [0]",
+      "2406": "Boots [1]",
+      "2505": "Manteau [0]",
+      "2506": "Manteau [1]",
+      "2102": "Guard [1]",
+      "2115": "Valkyrja's Shield [1]",
+      "2114": "Stone Buckler [1]",
+      "645": "Concentration",
+      "656": "Awakening",
+      "657": "Berserk"
+    },
+    "monster": {
+      "1012": "Roda Frogs",
+      "1060": "Bigfoots",
+      "1023": "Orc Warriors",
+      "1273": "Orc Ladies",
+      "1686": "Orc Babies"
+    }
+  }
+}

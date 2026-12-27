@@ -1,0 +1,31 @@
+{
+  "revision": 43184,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "忍者 //Ninja型武器,用于技能投掷胡马·舒里肯. 通常通过道具的探险获得,都是双手的. 休马·舒里肯斯的底座ASPD低,减少了他们对melee攻击的用处. 这个武器级包括忍者 //Ninja可以装备的最高基攻武器,风魔热火飞镖 #13303,用于提升掷舒里肯和掷库奈的损伤.",
+    "关于如何收购Huma Shurikens,请参看忍者 //Ninja武器查询系统。",
+    "大小 | 损害",
+    "小点 | 100%",
+    "中号 | 75%",
+    "大块 | 75%",
+    "休马·舒里肯斯",
+    "名称 | 可能的槽 | 等级 | 攻击 | 重量 | 额外 备注",
+    "伊甸园风魔飞镖I #13310 | 0 | 3 | 150 | 0 | 装药器",
+    "风魔轮飞镖 #13302 | 3 , 4 | 4 | 50 | 250 | 原因流血给用户",
+    "风魔明净飞镖 #13304 | 2 | 3 | 112 | 155 | 将休马·舒里肯扔下, 将遭受30%的伤害,",
+    "风魔翼飞镖 #13300 | 0 | 4 | 150 | 300 | 风元素, AGI-1, DEX-2",
+    "风魔飞镖之飘花 #13313 | 2 | 4 | 150 | 150 | Matk+50, 与旋瓣相撞的损坏率+20%",
+    "风魔飞镖之残影 #13311 | 0 | 3 | 170 | 150 | STR +3",
+    "风魔热火飞镖 #13303 | 0 | 4 | 185 | 230 | 火元素, DEX - 2, 有可能铸造 等级 5 火球",
+    "风魔飞镖之暴雪 #13314 | 0 | 4 | 200 | 150 | 水元素,Matk+50,在学习的等级上铸造雪花草稿的奇异之处.",
+    "风魔飞镖之暴雨 #13315 | 0 | 4 | 200 | 150 | 风元素,Matk+50,在学习的等级上铸造闪电电Jolt的机会.",
+    "威力风魔飞镖 #13316 | 0 | 3 | 55 | 150 | Atk+5永远是10个超过70个基级,每次升级:ATK+10,MATK+10,+1%的破坏范围.",
+    "战场 休马·舒里肯斯",
+    "这些是专门打击Demi人类目标的Huma Shurikens, 是通过参加战场获得的。 战场武器没有空档,但造成大量破坏,无法破解,并有其他奖金。",
+    "名称 | 战场 | 攻击 | 等级 | 额外 备注",
+    "战斗风魔翼飞镖(勇猛) #13305 | 蒂拉语Name | 55 | 3 | STR+2, DEX+1, 损害对 Demi Human +95%, 忽略 Demi Human DEF 的 20%",
+    "战斗风魔翼飞镖(特攻) #13306 | 弗拉维乌斯 | 55 | 3 | STR+2, DEX+1, 损害对Demi Human+95%, / 可能增加投下休马·舒里肯和在人身攻击时将中弦杀死的伤害100%, 10秒",
+    "勇士的风魔飞镖 #13307 | 克里格·冯·米德加德 | 55 | 4 | MATK +15%, STR +2, DEX +1, Damage vs Demi Human +95%, Ignore 20% of Demi Human DEF, / Chance of increasing damage of Throw Huuma Shuriken and Killing Stroke by 100% for 10 seconds when physically attacking +6 bonus: Ignore an additional 5% of Demi Human DEF, LvL 2 Slaughtering +9 bonus: Autocast LvL 10 Heal on yourself when using Killing Stroke , / Chance to autocast LvL 2 Critical Wounds when using Throw Huuma Shuriken",
+    "相关链接"
+  ]
+}

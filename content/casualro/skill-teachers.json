@@ -1,0 +1,114 @@
+{
+  "SM_MOVINGRECOVERY": {
+    "teacher": "德·托马斯骑士",
+    "map": "izlude_in",
+    "x": 118,
+    "y": 175,
+    "tip": "点击骑士选「准备好了」。路过听到说明不算学会。本服无需携带铁制铠甲。",
+    "relatedFiles": [
+      "npc/re/quests/skills/swordman_skills.txt"
+    ]
+  },
+  "SM_FATALBLOW": {
+    "teacher": "雷文 本 葡立修",
+    "map": "prt_in",
+    "x": 75,
+    "y": 88,
+    "tip": "选「要！」。剑士 Job 25 即可学，不检查狂击等级。学会后用 6 级以上的狂击才有机会使对手晕眩。"
+  },
+  "SM_AUTOBERSERK": {
+    "teacher": "后安",
+    "map": "prt_in",
+    "x": 94,
+    "y": 57,
+    "tip": "选「呵呵，我现在就想学」。普通剑士 Job 10～29 只会听到招呼，Job 30 才能学。"
+  },
+  "AC_MAKINGARROW": {
+    "teacher": "爵纳利",
+    "map": "moc_ruins",
+    "x": 118,
+    "y": 99,
+    "tip": "备齐材料后找爵纳利交付。"
+  },
+  "AC_CHARGEARROW": {
+    "teacher": "葛豪",
+    "map": "payon",
+    "x": 103,
+    "y": 63,
+    "tip": "选第二项「教我。」。无需携带十字弓。"
+  },
+  "AL_HOLYLIGHT": {
+    "teacher": "主任服事",
+    "map": "prt_church",
+    "x": 173,
+    "y": 23,
+    "tip": "选第二项「圣光术修习」。本服坐标是 prt_church 173,23。"
+  },
+  "MG_ENERGYCOAT": {
+    "teacher": "大魔法师",
+    "map": "geffen_in",
+    "x": 151,
+    "y": 119,
+    "tip": "选第二项「学习能量外套」。"
+  },
+  "TF_BACKSLIDING": {
+    "teacher": "尔克斯库",
+    "map": "moc_prydb1",
+    "x": 154,
+    "y": 128,
+    "tip": "选第二项「后退回避」。"
+  },
+  "TF_PICKSTONE": {
+    "teacher": "尔克斯库",
+    "map": "moc_prydb1",
+    "x": 154,
+    "y": 128,
+    "tip": "选第三项「捡石头」。"
+  },
+  "TF_THROWSTONE": {
+    "teacher": "尔克斯库",
+    "map": "moc_prydb1",
+    "x": 154,
+    "y": 128,
+    "tip": "选第四项「投掷石头」。"
+  },
+  "TF_SPRINKLESAND": {
+    "teacher": "尔克斯库",
+    "map": "moc_prydb1",
+    "x": 154,
+    "y": 128,
+    "tip": "选第一项「喷砂」。先交沙，再去斐扬制袋，最后回金字塔交袋。丢袋后可找贩卖商选「请帮我补做」，重新交制袋材料。",
+    "bagSeller": "皮革袋子 贩卖商"
+  },
+  "MC_LOUD": {
+    "teacher": "内寇",
+    "map": "alberta",
+    "x": 83,
+    "y": 96,
+    "tip": "选第一项确认学习。"
+  },
+  "MC_CHANGECART": {
+    "teacher": "厦尔伦",
+    "map": "alberta",
+    "x": 119,
+    "y": 221,
+    "tip": "选第一项「我就是为这个来的。」"
+  },
+  "MC_CARTREVOLUTION": {
+    "teacher": "克商斯",
+    "map": "alberta",
+    "x": 232,
+    "y": 103,
+    "tip": "选第一项申请学习。每次随机抽一套，三套不用累加。备葡萄汁 2、铁 23、粘稠液体 32、苍蝇翅膀 23、触须 6 可覆盖全部组合。缺材料时可能另扣一杯香蕉汁。",
+    "relatedFiles": [
+      "npc/re/cities/alberta.txt"
+    ]
+  },
+  "MC_CARTDECORATE": {
+    "teacher": "手推车改良专家",
+    "map": "alberta",
+    "x": 47,
+    "y": 37,
+    "tip": "首次选「学习手推车装饰」→「确定学习」。已学过但遗忘时选「我忘了怎么装饰手推车」，补学免费，无需再次交券。"
+  }
+}

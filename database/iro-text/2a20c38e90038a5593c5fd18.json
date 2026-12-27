@@ -1,0 +1,149 @@
+{
+  "url": "https://irowiki.org/wiki/Guide:AI_Customization",
+  "revision": 77798,
+  "history": "https://irowiki.org/wiki/Guide:AI_Customization?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "This is a user-written Guide, for more information see here"
+    ],
+    [
+      "h2",
+      "Overview"
+    ],
+    [
+      "p",
+      "This guide will show how to install and customize AI."
+    ],
+    [
+      "h2",
+      "Install Instructions"
+    ],
+    [
+      "p",
+      "Kisaro's fork of AzzyAI will be used as an example since it's updated with 4th jobs: GitHub Link / Follow the instructions on his GitHub page . After finishing it, your USER_AI folder should look something like below."
+    ],
+    [
+      "h2",
+      "Homunculus"
+    ],
+    [
+      "h3",
+      "General Suggestions"
+    ],
+    [
+      "li",
+      "To use this custom AI, go in game and type /hoai until chatbox says Homunculus has been customized."
+    ],
+    [
+      "li",
+      "To configure AI settings, go into your computer's RO folder -> AI folder -> USER_AI folder and run AzzyAIConfig.exe"
+    ],
+    [
+      "li",
+      "Note: After applying changes, relogging game character is enough to have changes take effect."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Passive Behavior"
+    ],
+    [
+      "p",
+      "This will make your homunculus not attack unless you tell it to."
+    ],
+    [
+      "li",
+      "On your computer, open AzzyAIConfig.exe."
+    ],
+    [
+      "li",
+      "On the Homunculus tab, change SuperPassive to True."
+    ],
+    [
+      "li",
+      "After all done, at the bottom press Apply Settings."
+    ],
+    [
+      "li",
+      "Go to character select, then back online to see if changes take effect."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Aggressive Behavior"
+    ],
+    [
+      "p",
+      "This will make your homunculus attack anything it sees."
+    ],
+    [
+      "li",
+      "On your computer, open AzzyAIConfig.exe."
+    ],
+    [
+      "li",
+      "On the Homunculus tab, make sure SuperPassive is set to False."
+    ],
+    [
+      "li",
+      "On Homunculus Tactics tab set Basic Behavior to Attack (high) , then press Apply Settings at the bottom."
+    ],
+    [
+      "li",
+      "Go to character select, then back online to see if changes take effect."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Mercenary"
+    ],
+    [
+      "li",
+      "To make mercenary automatically attack non-moving enemies like Ant Egg:"
+    ],
+    [
+      "li",
+      "On your computer, open AzzyAIConfig.exe."
+    ],
+    [
+      "li",
+      "On the Mercenary tab, set AutoDetectPlant to False."
+    ],
+    [
+      "li",
+      "After all done, at the bottom press Apply Settings."
+    ],
+    [
+      "li",
+      "Go to character select, then back online to see if changes take effect."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

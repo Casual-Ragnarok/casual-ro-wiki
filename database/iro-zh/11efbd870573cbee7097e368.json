@@ -1,0 +1,26 @@
+{
+  "revision": 77802,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "这是用户编写的指南, 更多信息请参见此",
+    "这个 任务/ 特性只在iRO. Players上可用或定制,其他服务器上应当注意以下一些信息可能不适用于他们的服务器.",
+    "概览",
+    "这是关于如何重排或重更新游戏的指南, 用于在游戏出现错误时进行 。 如果您已经安装/ 重新安装了游戏, 请检查客户端和补丁 。",
+    "说明",
+    "For example, I want to repatch the latest patch which was Sept 7, 2023 for me.",
+    "转到这个网站填入空白: https://choobs.org/stuff/patch.php",
+    "服务器应该是: 混乱( 续订)",
+    "要得到补丁号,请输入RO文件夹,找到补丁2.txt,打开,然后向下滚动.",
+    "找补丁日期, 最早的, 你想要的。 然后先去补丁, 然后用那个号码 。",
+    "For example, I want Sept 7, and the earliest one for that is #4744. So I will pick #4743.",
+    "回到网站,放进补丁号.",
+    "遵从网站的指示.",
+    "/",
+    "无法获取补丁错误",
+    "另外,如果有人在补丁客户端时遇到YYY-MM-DD_live_data_XXX_XXX_XXXXXXXXXX.gpf/rgz错误,则会遵循这些步骤:",
+    "打开文件浏览器。 点击地址栏, 粘贴此 ftp://ropatch2. gravityus.com/ patch/。 然后按 Enter 键 。",
+    "现在看并复制您补丁中失败的文件 。 Eg: YYYY-MM-DD_live_data_XXX_XXX_XXXXXXXXXX.gpf/rgz. 复制此文件到您的 Ragnarok 根文件夹 。",
+    "运行补丁再次,它应该工作。",
+    "/"
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "url": "https://irowiki.org/wiki/Perfect_Hit",
+  "revision": 83514,
+  "history": "https://irowiki.org/wiki/Perfect_Hit?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "Description"
+    ],
+    [
+      "li",
+      "Perfect Hit allows the player's physical attack to always hit by a chance in % corresponding to the Perfect Hit value, basically ignoring accuracy check."
+    ],
+    [
+      "li",
+      "Since this is basically a normal hit, even with 100 Perfect Hit any physical (non-skill) attacks against a character with 100 Perfect Dodge value will still miss."
+    ],
+    [
+      "li",
+      "This value is not shown on Status Window."
+    ],
+    [
+      "h1",
+      "Modifiers"
+    ],
+    [
+      "h2",
+      "Headgear"
+    ],
+    [
+      "li",
+      "19082.png Bio Protector: +5"
+    ],
+    [
+      "li",
+      "19498.png Citrus Ribbon: +20"
+    ],
+    [
+      "li",
+      "15891.png Mountain Helmet [1]: If FAW Silver Sniper is at level 5, +50"
+    ],
+    [
+      "li",
+      "410140.png Hairband of Asmodeus [1]: If Sonic Wave is at level 10, +25"
+    ],
+    [
+      "li",
+      "400710.png Snake Queen Crown [1]: If refine level is +11 or higher, +15"
+    ],
+    [
+      "li",
+      "19379.png Striking Hat [1]: +10"
+    ],
+    [
+      "li",
+      "If upgrade level is +7 or higher, additional +20"
+    ],
+    [
+      "li",
+      "If upgrade level is +9 or higher, additional +20"
+    ],
+    [
+      "li",
+      "420006.png Vassalage Necklace: For every combined sum of 50 base Str and Luk, +5"
+    ],
+    [
+      "li",
+      "400582.png Wolf Rayet [1]: If refine level is +10 or higher, +25."
+    ],
+    [
+      "h2",
+      "Weapon"
+    ],
+    [
+      "li",
+      "530019.png Aquatic Spear-LT [2]: If refine level is +11 or higher, +15"
+    ],
+    [
+      "li",
+      "530006.png Awakened Aquatic Spear [2]: If refine level is +11 or higher, +7"
+    ],
+    [
+      "li",
+      "1413.png Gungnir: +25"
+    ],
+    [
+      "li",
+      "1418.png Gungnir [2]: +25"
+    ],
+    [
+      "li",
+      "520003.png Scythe of Ice Flame [1]: For every 1 upgrade level, +2"
+    ],
+    [
+      "h2",
+      "Armor"
+    ],
+    [
+      "li",
+      "450360.png Alpha Beast Armor [1]: If refine level is +8 or higher, +30"
+    ],
+    [
+      "li",
+      "15417.png Armor of Purple Thread [1]: +5"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, additional +5"
+    ],
+    [
+      "li",
+      "If refine level is +8 or higher, additional +10"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, additional +10"
+    ],
+    [
+      "li",
+      "450251.png Assault Suit [1]:"
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, +25"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, additional +25"
+    ],
+    [
+      "li",
+      "450247.png Brilliant [1]: If refine level is +11 or higher, +25"
+    ],
+    [
+      "li",
+      "450214.png Dark Triad [1]:"
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, +25"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, additional +25"
+    ],
+    [
+      "li",
+      "450252.png Death Bringer [1]:"
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, +25"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, additional +25"
+    ],
+    [
+      "li",
+      "450361.png Great Gunner Armor [1]: If refine level is +8 or higher, +30"
+    ],
+    [
+      "li",
+      "450338.png Screaming Ghost Party [1]: If refine level is +9 or higher, +25"
+    ],
+    [
+      "h2",
+      "Garment"
+    ],
+    [
+      "li",
+      "480134.png Avareco [1]: For every level of Cross Impact learned, +2"
+    ],
+    [
+      "li",
+      "480075.png Baby Boar Bib: If Power of Flock is at level 5, +20"
+    ],
+    [
+      "li",
+      "480149.png Battle Aura Manteau [1]:"
+    ],
+    [
+      "li",
+      "If upgrade level is +7 or higher, +8"
+    ],
+    [
+      "li",
+      "If upgrade level is +11 or higher, additional +7"
+    ],
+    [
+      "li",
+      "480454.png Battle Aura Manteau-LT [1]: If refine level is +11 or higher, +25"
+    ],
+    [
+      "li",
+      "480417.png Bear Aimed Bag [1]: For every level of Main Ranger learned, +10"
+    ],
+    [
+      "li",
+      "480085.png Devils Garment [1]: If Lightning Ride is at level 5, +20"
+    ],
+    [
+      "li",
+      "480077.png Magma Manteau: If FAW Magic Decoy is at level 5, +50"
+    ],
+    [
+      "li",
+      "480465.png Melody Wing [1]: For every level of Voice Lessons learned, +10"
+    ],
+    [
+      "li",
+      "20986.png Scientists Mantle: If Mandragora Howl is at level 5, +50"
+    ],
+    [
+      "li",
+      "480064.png Storm Muffler: If Infinite Humming is at level 5, +20"
+    ],
+    [
+      "li",
+      "480114.png Striking Mikoshi [1]: If upgrade level is +6 or higher, +25"
+    ],
+    [
+      "li",
+      "480251.png Mystery Wing [1]: If total base stats is 500 or higher, +25"
+    ],
+    [
+      "h2",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470025.png Cute Little Boar Shoes: If Power of Flock is at level 5, +50"
+    ],
+    [
+      "li",
+      "470180.png Starry Sky Twin Prime: For every refine level, +5"
+    ],
+    [
+      "li",
+      "470048.png Striking Shoes: +10"
+    ],
+    [
+      "li",
+      "If upgrade level is +7 or higher, additional +20"
+    ],
+    [
+      "li",
+      "If upgrade level is +9 or higher, additional +20"
+    ],
+    [
+      "h2",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490428.png Chemical Resistance Glove [1]: +25"
+    ],
+    [
+      "li",
+      "490336.png Dimension Linkage Stone [1]: +15"
+    ],
+    [
+      "li",
+      "490013.png Devil Ring: If Lightning Ride is at level 5, +15"
+    ],
+    [
+      "li",
+      "490523.png Duelist Gold Coin [1]: +25"
+    ],
+    [
+      "li",
+      "490410.png Into The Abyss [1]: +25"
+    ],
+    [
+      "li",
+      "490113.png Jasper Ring [1]: If Death Bound is at level 10, +15"
+    ],
+    [
+      "li",
+      "490146.png Paracelsus Glove [1]: If Crazy Vines is at level 10, +15"
+    ],
+    [
+      "li",
+      "490602.png Power Machine Arm [1]: +25"
+    ],
+    [
+      "li",
+      "490427.png Ring of Storm [1]: +15"
+    ],
+    [
+      "li",
+      "28575.png Verus Core [1]: +20"
+    ],
+    [
+      "li",
+      "490319.png Y.S.F.Ring [1]: +15"
+    ],
+    [
+      "h2",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310570.png Wolf Orb (HIT) Level 1:"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, +6"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, additional +6"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, additional +8"
+    ],
+    [
+      "li",
+      "310574.png Wolf Orb (HIT) Level 2:"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, +6"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, additional +8"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, additional +8"
+    ],
+    [
+      "h2",
+      "Card"
+    ],
+    [
+      "li",
+      "300151.png Abysmal Kraken Card: +5"
+    ],
+    [
+      "h2",
+      "Card Sets"
+    ],
+    [
+      "li",
+      "Archer Card Set: +20"
+    ],
+    [
+      "li",
+      "Mummy Card Set: +20"
+    ],
+    [
+      "h2",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "Phreeoni Wings & Phreeoni Card Set: +50"
+    ],
+    [
+      "li",
+      "450179.png Celine Dress [1] with 2980.png Evil Spirit Glove [1]: +10"
+    ],
+    [
+      "h2",
+      "Pet"
+    ],
+    [
+      "li",
+      "9111.png Phreeoni Egg:"
+    ],
+    [
+      "li",
+      "If intimacy is Neutral, +5"
+    ],
+    [
+      "li",
+      "If intimacy is Cordial, additional +5"
+    ],
+    [
+      "li",
+      "If intimacy is Loyal, additional +5"
+    ],
+    [
+      "li",
+      "9125.png Wandering Duck Doll Egg:"
+    ],
+    [
+      "li",
+      "If intimacy is Cordial, +5"
+    ],
+    [
+      "li",
+      "If intimacy is Loyal, additional +5"
+    ]
+  ]
+}

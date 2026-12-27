@@ -37,9 +37,40 @@ def media(raw):
              'https://irowiki.org/w/images/c/c5/WikimediaUI-Search.svg'}
     raw['images']=[i for i in raw.get('images',[]) if i['src'] not in invalid]
     if 'coordinates' in raw:
-        raw['coordinates']=[v for v in raw['coordinates'] if v[0] not in ('VIP','?')]
+        raw['coordinates']=[v for v in raw['coordinates'] if v[0] not in ('VIP','?') and v[1:]!=[0,0]]
+    # The village guide uses 'near' as a proximity note in the Skull navi template.
+    if raw.get('url')=='https://irowiki.org/wiki/Umbala':
+        raw['coordinates']=[v for v in raw.get('coordinates',[]) if v[0]!='near']
+    # Limit corrections to the exact source page and position checked against NPC scripts.
+    corrected={
+        'https://irowiki.org/wiki/Nightmare_Biolabs_Headgear_Quests':(['lhz_dun_en',145,265],'lhz_dun_n'),
+        'https://irowiki.org/wiki/Rock_Ridge':(['harboror1',324,124],'harboro1'),
+        'https://irowiki.org/wiki/Cute_Pet_Equipment':(['alde_in',168,175],'aldeba_in'),
+        'https://irowiki.org/wiki/Undying':(['jor_safy1',328,150],'jor_safty1'),
+        'https://irowiki.org/wiki/Jawaii':(['near',183,173],'jawaii'),
+    }.get(raw.get('url'))
+    if corrected:
+        wrong,actual=corrected
+        raw['coordinates']=[[actual,*v[1:]] if v==wrong else v for v in raw.get('coordinates',[])]
     for img in raw['images']:
         src=img['src']
+        # OCP 85 lists Thorn Armor [1] with a broken numeric image token.
+        # https://www.divine-pride.net/database/item/450516/iRO
+        if (src=='https://irowiki.org/images/db/item/0.png'
+                and raw.get('url')=='https://irowiki.org/wiki/Overseas_Care_Package'
+                and raw.get('revision')==86926 and img.get('section')=='Overseas Care Package 85'):
+            img['alt']='Thorn Armor [1] #450516'
+            src=img['src']='https://irowiki.org/images/db/item/450516.png'
+        if (src=='https://db.irowiki.org/image/map/normal/near.png'
+                and raw.get('url')=='https://irowiki.org/wiki/Jawaii'
+                and (ROOT/'assets/wiki/map-jawaii.webp').is_file()):
+            img.update(local='assets/wiki/map-jawaii.webp',diagram='蜜月岛客户端底图。原文 near 表示冰淇淋商人在 jawaii 183,173 附近。')
+            continue
+        if (src=='https://db.irowiki.org/image/map/normal/near.png'
+                and raw.get('url')=='https://irowiki.org/wiki/Umbala'
+                and (ROOT/'assets/wiki/map-umbala.webp').is_file()):
+            img.update(local='assets/wiki/map-umbala.webp',diagram='汶巴拉客户端底图。原页的 near 表示附近，骷髅门在 umbala 219,191 一带，底图无标记。')
+            continue
         if src in local and (ROOT/local[src]['local']).is_file():
             img.update(local[src])
             continue

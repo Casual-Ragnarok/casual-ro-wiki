@@ -1,0 +1,349 @@
+{
+  "url": "https://irowiki.org/wiki/MDef",
+  "revision": 72522,
+  "history": "https://irowiki.org/wiki/MDef?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "Magic Defense is the total magical defense that is factored upon magic damage, which is generally based on MATK as whole or partially. However, there are exceptions."
+    ],
+    [
+      "p",
+      "The descriptions used here refer to Hard and Soft MDEF. These names are used for clarity. The vast majority of players do not use these terms in general conversation, and instead refer Armor Mdef (hard) and INT Mdef (soft). Hard MDEF works as a relative reduction, whereas Soft MDEF is a subtractive reduction."
+    ],
+    [
+      "p",
+      "To obtain the final damage,apply Hard MDEF first and then apply soft MDEF."
+    ],
+    [
+      "p",
+      "It is shown as A + B in the Status Window, where A represents the Soft MDEF and B represents the Hard MDEF."
+    ],
+    [
+      "h2",
+      "Hard MDEF"
+    ],
+    [
+      "figcaption",
+      "Effects of Hard MDEF on incoming damage"
+    ],
+    [
+      "p",
+      "Hard m. defense, also known as \"armor\" or \"equipment\" m. defense reduces, incoming magic damage multiplicatively."
+    ],
+    [
+      "li",
+      "Damage after Hard MDEF = Damage × [(1,000 + HardMDEF) ÷ (1,000 + HardMDEF × 10)]"
+    ],
+    [
+      "p",
+      "For example, a player with a Hard MDEF of 60 will have incoming m. damage reduced by about ⅓, and a player with a Hard MDEF of 125 will have incoming damage reduced by half."
+    ],
+    [
+      "p",
+      "Hard m. defense has a base value of 0, and is increased by equipment, some skills, and items."
+    ],
+    [
+      "p",
+      "Every 1 Hard M.DEF provides resistance vs. the following Status Effects:"
+    ],
+    [
+      "li",
+      "Decrease AGI: Decreases chance from being inflicted"
+    ],
+    [
+      "li",
+      "Frozen: -1% chance from being inflicted"
+    ],
+    [
+      "li",
+      "Stone: -1% chance from being inflicted"
+    ],
+    [
+      "h3",
+      "Additive Bonuses"
+    ],
+    [
+      "tr",
+      "Item/Skill | Max Modifier | Additional notes"
+    ],
+    [
+      "tr",
+      "4240.png Arclouze Card | +3 | Shield. Only if refined to +5 or lower."
+    ],
+    [
+      "tr",
+      "4290.png Cat O' Nine Tails Card | +3 | Footgear. May reflect magic back to the caster."
+    ],
+    [
+      "tr",
+      "4386.png Detardeurus Card | +1 | Armor. Gives immunity to Frozen ."
+    ],
+    [
+      "tr",
+      "4405.png Frus Card | +3 | Armor. Mage class only. May reflect magic back to the caster."
+    ],
+    [
+      "tr",
+      "4278.png Gibbet Card | +5 | Headgear. Only if refined to +5 or lower."
+    ],
+    [
+      "tr",
+      "4150.png Goat Card | +5 | Armor. Only if refined to +5 or lower."
+    ],
+    [
+      "tr",
+      "4287.png Kapha Card | +8 | Garment. Only if refined to +5 or lower."
+    ],
+    [
+      "tr",
+      "1646.png La'cryma Stick | Var | + UpgradeLv"
+    ],
+    [
+      "tr",
+      "4200.png Megalith Card | +7 | Footgear. Only if refined to +5 or lower."
+    ],
+    [
+      "tr",
+      "1661.png Mental Destroyer | +20 | "
+    ],
+    [
+      "tr",
+      "4150.png Rideword Card | +1 | Headgear. Acolyte class only."
+    ],
+    [
+      "tr",
+      "4414.png Seeker Card | +10 | Shield."
+    ],
+    [
+      "tr",
+      "4220.png Solider Card | +2 | Armor."
+    ],
+    [
+      "tr",
+      "4226.png Sting Card | +5 | Shield. Only if refined to +9 or higher."
+    ],
+    [
+      "tr",
+      "4211.png Vocal Card | +3 | Garment."
+    ],
+    [
+      "tr",
+      "4678.png Warlock Kathryne Card | +80 | Garment. If used by Warlock."
+    ],
+    [
+      "h3",
+      "Multiplicative Bonuses"
+    ],
+    [
+      "tr",
+      "Item/Skill | Max Modifier | Additional notes"
+    ],
+    [
+      "tr",
+      "Nyang Grass | -50% / -100% | Monsters: -50%. Players: -100%."
+    ],
+    [
+      "tr",
+      "4302.png Tao Gunka Card | -50% | Armor. Doubles Max HP ."
+    ],
+    [
+      "h2",
+      "Soft MDEF"
+    ],
+    [
+      "tr",
+      "This section is incomplete . / This section is still under construction. There may be more entries that have not been noted. See the Talk Page for more information. /"
+    ],
+    [
+      "p",
+      "Soft magic defense, also known as \"INT\" magic defense, reduces incoming magic damage directly."
+    ],
+    [
+      "pre",
+      "SoftMDEF = floor((INT + (VIT ÷ 5) + (DEX ÷ 5) + (BaseLv ÷ 4)) TotalSoftMDEF = [(SoftMDEF + BonusA) × (1 + BonusB ÷ 100)]"
+    ],
+    [
+      "li",
+      "BonusA is the sum of additive bonuses."
+    ],
+    [
+      "li",
+      "BonusB is the sum of multiplicative bonuses."
+    ],
+    [
+      "p",
+      "Monsters use a different SoftMDEF formula."
+    ],
+    [
+      "pre",
+      "SoftMDEF = floor(BaseLvl ÷ 4) + floor (VIT ÷ 10) + floor(INT ÷ 5)"
+    ],
+    [
+      "h3",
+      "Additive Modifiers"
+    ],
+    [
+      "h3",
+      "Multiplicative Modifiers"
+    ],
+    [
+      "h2",
+      "Bypassing MDEF"
+    ],
+    [
+      "h3",
+      "Calculation"
+    ],
+    [
+      "pre",
+      "Final MDEF = (Total_Mdef - Sum_MdefReduceValues) × (1 − Sum_MdefBypassPercent ÷ 100)"
+    ],
+    [
+      "li",
+      "Total_Mdef = Total Hard MDEF shown in the Status Window."
+    ],
+    [
+      "li",
+      "Sum_MdefReduceValues = sum of flat values that reduce MDEF, like Odin's Power."
+    ],
+    [
+      "li",
+      "Sum_MdefBypassPercent = sum of modifiers that bypass MDEF by a percent, like Expiatio and Armor of White Thread [1]."
+    ],
+    [
+      "li",
+      "For example, if a player has 25% MDEF Bypass from Expiatio buff, 70% MDEF Bypass from Armor of White Thread [1], and Odin's Power Level 2 (-40 MDEF) is casted on an enemy with 100 Hard MDEF, the enemy's final MDEF is calculated as:"
+    ],
+    [
+      "li",
+      "Final MDEF = (100 - 40) x (1 - (25+70) ÷ 100) / /"
+    ],
+    [
+      "p",
+      "The skills and equipment below are known to bypass MDEF. All effects stack additively."
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "tr",
+      "Skill | Notes"
+    ],
+    [
+      "tr",
+      "Expiatio | Bypass 5% MDEF per skill level (Up to 25% at level 5)"
+    ],
+    [
+      "h3",
+      "Weapons"
+    ],
+    [
+      "tr",
+      "Weapon | Notes"
+    ],
+    [
+      "tr",
+      "1665.png Piercing Staff [2] | Bypass 10% of hard magic defense of normal monsters and boss monsters when performing a magical attack. Bypass an additional 1% of hard magic defense of normal monsters and boss monsters when performing a magical attack per upgrade level of the item."
+    ],
+    [
+      "tr",
+      "1636.png Thorn Staff of Darkness | Bypass 1% of Mdef of Normal, Boss, Player targets when performing a magical attack per upgrade level of the item."
+    ],
+    [
+      "h3",
+      "Armor"
+    ],
+    [
+      "tr",
+      "Name | Notes"
+    ],
+    [
+      "tr",
+      "19426.png King of Spirit Circlet | If upgrade level is +10 or higher, bypass 100% of hard magic defense of All race targets when performing a magical attack."
+    ],
+    [
+      "tr",
+      "28507.png Magician's Gloves [1] | Bypass 50% of hard magic defense of All Races when performing a magical attack."
+    ],
+    [
+      "tr",
+      "18794.png Ordinary Black Magician Hat [1] | Bypass 10% of hard magic defense of normal class monsters when performing a magical attack. / Bypass an additional 4% of hard magic defense of normal class monsters when performing a magical attack per upgrade level of the item, where the effect caps out at 30%."
+    ],
+    [
+      "tr",
+      "15419.png Armor of White Thread [1] | Bypass 10% of hard magic defense of all race targets when performing a magical attack. / If upgrade level is +7 or higher, bypass an additional 20% of hard magic defense of all race targets when performing a magical attack. / If upgrade level is +8 or higher, bypass an additional 20% of hard magic defense of all race targets when performing a magical attack. / If upgrade level is +9 or higher, bypass an additional 20% of hard magic defense of all race targets when performing a magical attack."
+    ],
+    [
+      "tr",
+      "400047.png Runaway Accelerator [1] | If upgrade level is +7 or higher, bypass 25% of hard defense of all class monsters. / If upgrade level is +9 or higher, bypass an additional 25% of hard defense of all class monsters."
+    ],
+    [
+      "tr",
+      "5360.png Wickebine's Black Cat Ears | Adds a 5% chance to bypass 25% of hard magic defense on normal monsters and players for 5 seconds when performing a magical attack."
+    ],
+    [
+      "tr",
+      "20963.png Temporal Str Manteau [1] / 20963.png Temporal Agi Manteau [1] / 20963.png Temporal Vit Manteau [1] / 20963.png Temporal Int Manteau [1] / 20963.png Temporal Dex Manteau [1] / 20963.png Temporal Luk Manteau [1] | "
+    ],
+    [
+      "tr",
+      "28565.png Perverse Demon Mask [1] | Bypass 15% of hard magic defense of normal monsters, Boss monsters and players when performing a magical attack for every 18 base STR ."
+    ],
+    [
+      "tr",
+      "La'cryma Stick & Pororoca Shoes Set | Bypass 5% of hard magic defense of normal monsters and boss monsters when performing a magical attack per level of Frost Nova known."
+    ],
+    [
+      "tr",
+      "Survivor's Shoes & Survivor's Rod Set | Bypass 50% of hard magic defense of normal monsters and boss monsters when performing a magical attack."
+    ],
+    [
+      "tr",
+      "450132.png Magical Cloth [1] & True Celia Alde Card Set | Ignores magical defense of all races by 50%. / Warning : Card requirement may be wrong, needs testing"
+    ],
+    [
+      "h3",
+      "Cards"
+    ],
+    [
+      "tr",
+      "Card | Notes"
+    ],
+    [
+      "tr",
+      "4365.png High Wizard Card | Bypass 100% of hard magic defense of normal monsters when performing a magical attack."
+    ],
+    [
+      "tr",
+      "4440.png Necromancer Card | When compounded to a Rod, Int +1 and ignores 2% of the MDEF of enemies."
+    ],
+    [
+      "tr",
+      "4374.png Vesper Card | Bypass 30% of hard magic defense of Boss monsters when performing a magical attack."
+    ],
+    [
+      "tr",
+      "Neo Punk Card & Big Ben Card Set | Bypass 50% of hard magic defense of Formless and Demon race targets when performing a magical attack."
+    ],
+    [
+      "tr",
+      "Nightmare Arclouse Card & Nightmare Mimic Card Set | Bypass 50% of hard magic defense of Brute and Undead race targets when performing a magical attack."
+    ],
+    [
+      "h2",
+      "See Also"
+    ],
+    [
+      "li",
+      "DEF"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

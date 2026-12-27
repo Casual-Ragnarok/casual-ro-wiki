@@ -1,0 +1,142 @@
+{
+  "sections": [
+    {
+      "title": "General",
+      "anchor": "General"
+    },
+    {
+      "title": "Guide",
+      "anchor": "Guide"
+    },
+    {
+      "title": "Structures",
+      "anchor": "Structures"
+    },
+    {
+      "title": "Buildings",
+      "anchor": "Buildings"
+    },
+    {
+      "title": "Billboards",
+      "anchor": "Billboards"
+    },
+    {
+      "title": "NPCs",
+      "anchor": "NPCs"
+    },
+    {
+      "title": "Regulars",
+      "anchor": "Regulars"
+    },
+    {
+      "title": "Store NPCs",
+      "anchor": "Store_NPCs"
+    },
+    {
+      "title": "Trade NPCs",
+      "anchor": "Trade_NPCs"
+    },
+    {
+      "title": "Quest NPCs",
+      "anchor": "Quest_NPCs"
+    },
+    {
+      "title": "Travel NPCs",
+      "anchor": "Travel_NPCs"
+    },
+    {
+      "title": "Other NPCs",
+      "anchor": "Other_NPCs"
+    },
+    {
+      "title": "Other",
+      "anchor": "Other"
+    },
+    {
+      "title": "Bug Problem",
+      "anchor": "Bug_Problem"
+    },
+    {
+      "title": "Dungeons",
+      "anchor": "Dungeons"
+    },
+    {
+      "title": "Payon Cave",
+      "anchor": "Payon_Cave"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Payon",
+    "Novice",
+    "Archer",
+    "Mage_Job_Change_Guide",
+    "Archer_Job_Change_Guide",
+    "Demon",
+    "Undead"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/6/6a/ArcherVillage.gif",
+      "alt": "",
+      "section": "Guide",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:ArcherVillage.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/pay_dun00.png",
+      "alt": "pay_dun00.png",
+      "section": "Billboards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/pay_dun00.png",
+      "alt": "pay_dun00.png",
+      "section": "Regulars",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/pay_dun00.png",
+      "alt": "pay_dun00.png",
+      "section": "Payon Cave",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Archer_Village",
+  "revision": 44045,
+  "fetched": "2026-12-27T11:15:19+00:00",
+  "fields": [],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1750": "Arrow",
+      "1751": "Silver Arrow",
+      "611": "Magnifier",
+      "501": "Red Potion",
+      "502": "Orange Potion",
+      "503": "Yellow Potion",
+      "504": "White Potion",
+      "506": "Green Potion",
+      "645": "Concentration Potion",
+      "656": "Awakening Potion",
+      "713": "Empty Bottle",
+      "601": "Fly Wing",
+      "602": "Butterfly Wing",
+      "1065": "Trap",
+      "5004": "Oxygen Mask",
+      "701": "Ora Ora"
+    },
+    "monster": {
+      "1051": "Thief Bugs"
+    }
+  }
+}

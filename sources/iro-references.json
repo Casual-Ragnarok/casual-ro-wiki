@@ -47,26 +47,39 @@
     "captionZh": "原图未取得，改用 prontera 底图。带好糖果，在普隆德拉各处走动触发孩子的对话。原图标点未能找回。",
     "caption": "Reference map: prontera (not the original screenshot)."
   },
-  "https://i.imgur.com/llllI7r.png": {
-    "local": "assets/maps/41891364ae9658d814effce0f98faa3f.png",
-    "local_source": "https://db.irowiki.org/image/map/normal/alberta.png",
-    "diagram": "原图未取得，改用 alberta 底图。在艾尔贝塔（138，169）的篝火旁找 Lana。",
-    "inline": true,
-    "captionZh": "原图未取得，改用 alberta 底图。在艾尔贝塔（138，169）的篝火旁找 Lana。",
-    "caption": "Reference map: alberta (not the original screenshot)."
+  "https://db.irowiki.org/image/map/normal/1@20cn1.png": {
+    "local": "assets/maps/a368aa2a68712907da56b07143528a26.bmp",
+    "diagram": "原站底图失效，采用本地客户端 1@20cn1 同名底图，未附任务标注。",
+    "archive": "casualro.grf"
   },
-  "https://imgc.gnjoy.com/ufile/common/2018/10/24/024006_7Jj2hxCu.png": {
-    "local": "assets/maps/d16af4ed6eedaf229abd7fedba885dc0.png",
-    "local_source": "https://db.irowiki.org/image/map/normal/odin_tem03.png",
-    "diagram": "原图未取得，改用 odin_tem03 底图。奥丁神殿三层（276，236）通往四层。",
-    "inline": true,
-    "captionZh": "原图未取得，改用 odin_tem03 底图。奥丁神殿三层（276，236）通往四层。",
-    "caption": "Reference map: odin_tem03 (not the original screenshot)."
+  "https://db.irowiki.org/image/map/normal/1@20cn2.png": {
+    "local": "assets/maps/832312142ac32716484823e93cf499c9.bmp",
+    "diagram": "原站底图失效，采用本地客户端 1@20cn2 同名底图，未附任务标注。",
+    "archive": "casualro.grf"
+  },
+  "https://db.irowiki.org/image/map/normal/1@twig.png": {
+    "local": "assets/maps/645bb8c6058b3a96dd4a603058ac8d0b.bmp",
+    "diagram": "原站底图失效，采用本地客户端 1@twig 同名底图，未附任务标注。",
+    "archive": "casualro.grf"
+  },
+  "https://db.irowiki.org/image/map/normal/1@twsd.png": {
+    "local": "assets/maps/2062290dc578f3ac72fa30cce78e17e8.bmp",
+    "diagram": "原站底图失效，采用本地客户端 1@twsd 同名底图，未附任务标注。",
+    "archive": "casualro.grf"
   },
   "https://db.irowiki.org/image/map/normal/Morroc_mem.png": {
     "local": "assets/maps/7cba4e6d0c3b90d81ddc500507b07f92.png",
     "local_source": "https://db.irowiki.org/image/map/normal/morocc.png",
     "diagram": "Morroc_mem 原图缺失，使用 morocc 地形参考。活动地图可能不同，请勿套用传送点或通行路线。"
+  },
+  "https://db.irowiki.org/image/map/normal/alde_in.png": {
+    "local": "assets/maps/6b16fea205749940a6ed8e9b99a75e28.png",
+    "local_source": "https://db.irowiki.org/image/map/normal/aldeba_in.png",
+    "diagram": "原链接地图名有误。改用 aldeba_in 底图，魔物认养（168，175），图中未标注。"
+  },
+  "https://db.irowiki.org/image/map/normal/auction_03.png": {
+    "local": "assets/diagrams/auction_03.png",
+    "diagram": "国际服卡普拉邮局附楼。黑市商人（165，44），符文商人（165，41）。据原文绘制相对位置，未复原地图地形。"
   },
   "https://db.irowiki.org/image/map/normal/ayothaya_e.png": {
     "local": "assets/maps/2483607189b26a879d142241c20c9b49.png",
@@ -98,15 +111,39 @@
     "local_source": "https://db.irowiki.org/image/map/normal/thana_boss.png",
     "diagram": "ethana_boss 原图缺失，使用 thana_boss 地形参考。活动地图可能不同，请勿套用传送点或通行路线。"
   },
+  "https://db.irowiki.org/image/map/normal/gl_ch_evt.png": {
+    "local": "assets/diagrams/gl_ch_evt.png",
+    "diagram": "古城日记位于（114，188），在小房间里两张桌子西北侧的长凳上。据原文绘制相对位置，未复原地图地形。"
+  },
   "https://db.irowiki.org/image/map/normal/gl_prison01.png": {
     "local": "assets/maps/74baeba5116de645a1be82088dbc301f.png",
     "local_source": "https://db.irowiki.org/image/map/normal/gl_prison1.png",
     "diagram": "gl_prison01 原图缺失，使用 gl_prison1 地形参考。原文明确指定古城监狱二层。"
   },
+  "https://db.irowiki.org/image/map/normal/harboror1.png": {
+    "local": "assets/maps/195a3171fa49f1aebe81d0a9f586744c.png",
+    "local_source": "https://db.irowiki.org/image/map/normal/harboro1.png",
+    "diagram": "原链接地图名有误。改用 harboro1 底图，乔伊（324，124），图中未标注。"
+  },
   "https://db.irowiki.org/image/map/normal/hugel_us.png": {
     "local": "assets/maps/c7f1d573d9a9a87fa576798784b1325e.png",
     "local_source": "https://db.irowiki.org/image/map/normal/hugel.png",
     "diagram": "hugel_us 原图缺失，使用 hugel 地形参考。活动地图可能不同，请勿套用传送点或通行路线。"
+  },
+  "https://db.irowiki.org/image/map/normal/icas_in2.png": {
+    "local": "assets/maps/245e0d0a9386ccceceb53606c2822305.bmp",
+    "diagram": "原站底图失效，采用本地客户端 icas_in2 同名底图，未附任务标注。",
+    "archive": "data.grf"
+  },
+  "https://db.irowiki.org/image/map/normal/jor_safy1.png": {
+    "local": "assets/iro/b262bd68d44f93637b9949caf7ff7ce0b6b6ed839c3a2468681952b215ec4d95.png",
+    "local_source": "https://db.irowiki.org/image/map/normal/jor_safty1.png",
+    "diagram": "原链接地图名有误。改用 jor_safty1 底图，奥莱利（328，150），图中未标注。"
+  },
+  "https://db.irowiki.org/image/map/normal/lhz_dun_en.png": {
+    "local": "assets/iro/e1c28ec7d0299f93498dc9df0635033dc76d12381067fe4f64e791481c903b8f.png",
+    "local_source": "https://db.irowiki.org/image/map/normal/lhz_dun_n.png",
+    "diagram": "原链接地图名有误。改用 lhz_dun_n 底图，沉默的邪念（145，265），图中未标注。"
   },
   "https://db.irowiki.org/image/map/normal/prt_evt.png": {
     "local": "assets/maps/72a5e4155679613aafb97814f9768cf6.png",
@@ -118,13 +155,21 @@
     "local_source": "https://db.irowiki.org/image/map/normal/yuno_in03.png",
     "diagram": "yuno_in 原图缺失，使用 yuno_in03 地形参考。依据朱诺学院入口（323，284）和室内传送点核对。"
   },
-  "https://db.irowiki.org/image/map/normal/auction_03.png": {
-    "local": "assets/diagrams/auction_03.png",
-    "diagram": "国际服卡普拉邮局附楼。黑市商人（165，44），符文商人（165，41）。据原文绘制相对位置，未复原地图地形。"
+  "https://i.imgur.com/llllI7r.png": {
+    "local": "assets/maps/41891364ae9658d814effce0f98faa3f.png",
+    "local_source": "https://db.irowiki.org/image/map/normal/alberta.png",
+    "diagram": "原图未取得，改用 alberta 底图。在艾尔贝塔（138，169）的篝火旁找 Lana。",
+    "inline": true,
+    "captionZh": "原图未取得，改用 alberta 底图。在艾尔贝塔（138，169）的篝火旁找 Lana。",
+    "caption": "Reference map: alberta (not the original screenshot)."
   },
-  "https://db.irowiki.org/image/map/normal/gl_ch_evt.png": {
-    "local": "assets/diagrams/gl_ch_evt.png",
-    "diagram": "古城日记位于（114，188），在小房间里两张桌子西北侧的长凳上。据原文绘制相对位置，未复原地图地形。"
+  "https://imgc.gnjoy.com/ufile/common/2018/10/24/024006_7Jj2hxCu.png": {
+    "local": "assets/maps/d16af4ed6eedaf229abd7fedba885dc0.png",
+    "local_source": "https://db.irowiki.org/image/map/normal/odin_tem03.png",
+    "diagram": "原图未取得，改用 odin_tem03 底图。奥丁神殿三层（276，236）通往四层。",
+    "inline": true,
+    "captionZh": "原图未取得，改用 odin_tem03 底图。奥丁神殿三层（276，236）通往四层。",
+    "caption": "Reference map: odin_tem03 (not the original screenshot)."
   },
   "https://irowiki.org/images/db/item/999999999.png": {
     "local": "assets/iro/7656b1e2b5dd51a07258e7a48e87496f7d8ec40a6df8cad9c723cc30f0bbd6ac.png",

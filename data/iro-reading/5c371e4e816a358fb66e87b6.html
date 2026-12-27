@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attacks · iRO Wiki</title>
+<style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
+<header><a href="../../guides.html?id=iro.link.Attacks">返回离线攻略 / Guide</a><h1>Attacks</h1>
+<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/Attacks">Source</a> · Revision 75115 · <a href="https://irowiki.org/wiki/Attacks?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
+<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
+<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<p><span class="zh" lang="zh-CN">本页把物理攻击分成普通攻击和暴击。每次攻击按近战或远程之一计算，以 ATK 为起点。下列倍率按原文的第三类倍率处理。</span><small>Attacks are dealt with in this game by two core definitions, a basic attack and a critical attack. Each attack is slightly different and are essentially skills unto their own right, however there are two rules that must always be followed. An attack can only be either short or long ranged and it will only ever be considered a physical attack, which means it will only use ATK as its starting point. All multipliers below are considered as Tier 3 Multipliers.</small></p>
+<h2><span class="zh" lang="zh-CN">普通攻击</span><small>Basic Attack</small></h2>
+<p><span class="zh" lang="zh-CN">未触发暴击的攻击。</span><small>This refers to an attack which does not contain any critical strike elements.</small></p>
+<h3><span class="zh" lang="zh-CN">计算公式</span><small>Formula</small></h3>
+<p><span class="zh" lang="zh-CN">近战</span><small>Short-Ranged</small></p>
+<p>floor[floor[floor[floor[floor[floor[ATK × MeleeMultiplier] × DamageMultiplier] × HardDEFReduction] - SoftDEF] × FinalDamageMultiplier] × FinalDamageReduction]</p>
+<p><span class="zh" lang="zh-CN">远程</span><small>Long-Ranged</small></p>
+<p>floor[floor[floor[floor[floor[floor[floor[ATK × RangedMultiplier] × RangedReduction] × DamageMultiplier] × HardDEFReduction] - SoftDEF] × FinalDamageMultiplier] × FinalDamageReduction]</p>
+<h2><span class="zh" lang="zh-CN">暴击</span><small>Critical Attack</small></h2>
+<p><span class="zh" lang="zh-CN">暴击有额外的伤害倍率，基础 ATK 按最大值计算。暴击伤害仍可能因超出安全精炼值的加成而浮动。</span><small>This refers to an attack which contains additional damage multipliers. It is also worth noting that a critical attack will always use the maximum of your base ATK. Any variance from a critical strike will come from the Over Upgrade Variance.</small></p>
+<h3><span class="zh" lang="zh-CN">计算公式</span><small>Formula</small></h3>
+<p><span class="zh" lang="zh-CN">近战</span><small>Short-Ranged</small></p>
+<p>floor[floor[floor[floor[floor[floor[floor[floor[ATK × CriticalMultiplier] × MeleeMultiplier] × DamageMultiplier] × HardDEFReduction] - SoftDEF] × BaseCriticalMultiplier] × FinalDamageMultiplier] × FinalDamageReduction]</p>
+<p><span class="zh" lang="zh-CN">远程</span><small>Long-Ranged</small></p>
+<p>floor[floor[floor[floor[floor[floor[floor[floor[floor[ATK × CriticalMultiplier] × RangedMultiplier] × RangedReduction] × DamageMultiplier] × HardDEFReduction] - SoftDEF] × BaseCriticalMultiplier] × FinalDamageMultiplier] × FinalDamageReduction]</p>
+<h2><span class="zh" lang="zh-CN">备注</span><small>Notes</small></h2>
+<p>• <span class="zh" lang="zh-CN">倍增机,见雷根贝勒铁卫卡片 #300263。</span><small>MeleeMultiplier, See Rekenber Guard Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">范围倍增机,见邪骸弓箭手卡片 #4094,愤懑邪骸弓箭手卡片 #27086.</span><small>RangedMultiplier, See Archer Skeleton Card, Resentful Soldier Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">幅度缩小,见锹形虫卡片 #4045。</span><small>RangedReduction, See Horn Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">破坏倍增机,见猎鹰眼,狂热,热巴雷尔,动力-冲力,斯皮尔迪纳摩.</span><small>DamageMultiplier, See Falcon Eyes, Frenzy, Heat Barrel, Power-Thrust, Spear Dynamo.</small></p>
+<p>• <span class="zh" lang="zh-CN">硬DEF 降级,见Hard DEF.</span><small>HardDEFReduction, See Hard DEF.</small></p>
+<p>• <span class="zh" lang="zh-CN">软DEF,见Soft DEF.</span><small>SoftDEF, See Soft DEF.</small></p>
+<p>• <span class="zh" lang="zh-CN">最终的重复式游戏机,见Dark Claw,高级 Katar Mastery</span><small>FinalDamageMultiplier, See Dark Claw, Advanced Katar Mastery</small></p>
+<p>• <span class="zh" lang="zh-CN">高级 Katar 高级 Mastery 堆栈 与其他 最终 降级 多重 器 相乘( 并单独下)</span><small>Advanced Katar Mastery stacks multiplicatively (and is also floored separately) with other FinalDamageMultipliers</small></p>
+<p>• <span class="zh" lang="zh-CN">最终降级,见能源大衣,精神力量,斯多普.</span><small>FinalDamageReduction, See Energy Coat, Mental Strength, Stoop.</small></p>
+<p>• <span class="zh" lang="zh-CN">临界倍数器,见玩具士兵卡片 #4297.</span><small>CriticalMultiplier, See Cruiser Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">基础多倍制,这个值被设定为1.4,是区别基本和关键攻击的破坏而没有任何临界多倍制.</span><small>BaseCriticalMultiplier, This value is set to 1.4 and is what differentiates the damage of a basic and critical attack without any CriticalMultiplier.</small></p>
+</html>

@@ -1,0 +1,385 @@
+{
+  "KN_CHARGEATK": {
+    "tip": "先到普隆德拉骑士团报到。本服未检查 Job 40。见习后回去汇报，再交礼物；外面的骑士团员（prontera 66,358）只提供提示。",
+    "places": {
+      "prt_in,85,99": {
+        "name": "Knight#kabuto",
+        "teacher": "骑士团员"
+      },
+      "prontera,69,351": {
+        "name": "#tour",
+        "teacher": "骑士团训练场"
+      },
+      "prontera,72,352": {
+        "name": "Grand Master",
+        "teacher": "骑士团长"
+      },
+      "prontera,78,354": {
+        "name": "Knight#zabii",
+        "teacher": "骑士团员"
+      },
+      "prontera,73,357": {
+        "name": "Knight#drake",
+        "teacher": "骑士团员"
+      },
+      "prontera,78,357": {
+        "name": "Knight#sasword",
+        "teacher": "骑士团员"
+      }
+    },
+    "actions": {
+      "1": "走入训练场触发见习对白，无须寻找可点击的 NPC。",
+      "6": "先汇报见习结果，再带齐礼物选择「交出拐杖糖和永恒玫瑰」，最后再交谈一次。"
+    }
+  },
+  "PR_REDEMPTIO": {
+    "tip": "先学复活术。职业等级加复活术等级之和不超过 30、为 31～40、超过 40 时，成功率分别为 20%、30%、40%。",
+    "places": {
+      "prt_church,111,112": {
+        "name": "Sister Linus",
+        "teacher": "莱依娜斯修女"
+      }
+    }
+  },
+  "WZ_SIGHTBLASTER": {
+    "tip": "先听完击退技巧的说明再交矿石。本服未检查 Job 30。",
+    "places": {
+      "gef_tower,115,36": {
+        "name": "Meow#q_wiz",
+        "teacher": "喵呜"
+      },
+      "prt_in,82,98": {
+        "name": "Simon Mayace#q_wiz",
+        "teacher": "赛蒙 玫亚斯"
+      }
+    }
+  },
+  "HT_PHANTASMIC": {
+    "tip": "到弓箭手村接任务，再交齐三种材料。",
+    "places": {
+      "pay_arche,109,169": {
+        "name": "Arpesto",
+        "teacher": "阿尔佩斯特"
+      }
+    }
+  },
+  "CR_SHRINK": {
+    "tip": "救援成功率为 40%。失败后回普隆德拉教堂找牧师重新领药，再去救士兵，无须重新交材料。",
+    "places": {
+      "geffen,110,117": {
+        "name": "Ford#11",
+        "teacher": "福特"
+      },
+      "gef_fild13,297,242": {
+        "name": "Soldier#277",
+        "teacher": "士兵"
+      },
+      "prt_church,87,127": {
+        "name": "Pastor#1011",
+        "teacher": "牧师"
+      }
+    }
+  },
+  "MO_KITRANSLATION": {
+    "tip": "先听修行要求。把有重量的物品和装备存进仓库，确认当前负重为 0。",
+    "places": {
+      "monk_test,316,69": {
+        "name": "Monk#qsk_mo",
+        "teacher": "修道僧"
+      },
+      "prt_monk,270,198": {
+        "name": "Apprentice Monk#qsk_mo",
+        "teacher": "修炼武僧"
+      }
+    }
+  },
+  "MO_BALKYOUNG": {
+    "tip": "学会移气功后，回修道僧处开始下一阶段。",
+    "places": {
+      "monk_test,316,69": {
+        "name": "Monk#qsk_mo",
+        "teacher": "修道僧"
+      }
+    }
+  },
+  "AS_VENOMKNIFE": {
+    "tip": "先学毒刃，再向另一位刺客学习音速强化。",
+    "places": {
+      "in_moc_16,14,27": {
+        "name": "Assassin#realman",
+        "teacher": "刺客"
+      }
+    }
+  },
+  "AS_SONICACCEL": {
+    "tip": "先学毒刃、音速投掷。只调查委托指定的一处，每次成功率为 1/3，失败可能触发陷阱。",
+    "places": {
+      "in_moc_16,23,27": {
+        "name": "Assassin#realgirl",
+        "teacher": "刺客"
+      },
+      "in_sphinx2,212,267": {
+        "name": "Old Coffin#qsk_as2",
+        "teacher": "古老的棺材"
+      },
+      "in_sphinx2,13,163": {
+        "name": "Stone Statue#qsk_as",
+        "teacher": "石像"
+      },
+      "moc_pryd04,85,96": {
+        "name": "¡¡#crypt",
+        "teacher": "闪光物"
+      }
+    },
+    "actions": {
+      "1": "按提示三选一。棺材选「把手伸进去」取蓝宝石，石像选「挖出发光物体」取红宝石，金字塔选「捡起来」取天蓝宝石。不要去另一口棺材（259,213）或另一座石像（13,146）。"
+    }
+  },
+  "BS_UNFAIRLYTRICK": {
+    "tip": "亚齐分三次收取材料。共需钢铁 ×2、煤矿 ×8、帝特立米药水 ×1、钢铁锤子 ×2 和 500 Zeny。",
+    "places": {
+      "geffen,178,72": {
+        "name": "Akkie#qsk_bs",
+        "teacher": "亚齐"
+      }
+    },
+    "actions": {
+      "0": "接受教学，支付学费并交第一批材料。"
+    }
+  },
+  "BS_GREED": {
+    "tip": "按游戏界面的负重计算，剩余容量必须小于 500。恰好剩 500 不能通过。",
+    "places": {
+      "geffen,172,52": {
+        "name": "Goodman#qsk_bs",
+        "teacher": "辜特伊"
+      }
+    },
+    "actions": {
+      "0": "接下任务，带上有重量的物品，使剩余负重低于 500，再找他交谈。"
+    }
+  },
+  "AM_BIOETHICS": {
+    "tip": "生命伦理与朱诺的药剂任务分别记录进度。回答时保留英文大小写和空格。",
+    "places": {
+      "lhz_in01,224,140": {
+        "name": "Kellasus#qsk_al",
+        "teacher": "凯拉萨斯"
+      },
+      "lhz_in01,225,122": {
+        "name": "Skrajjad#qsk_al",
+        "teacher": "苏格拉撒德"
+      },
+      "lhz_in01,204,138": {
+        "name": "Keshibien#qsk_al",
+        "teacher": "凯西贝安"
+      },
+      "lhz_in02,278,273": {
+        "name": "Broncher#qsk_al",
+        "teacher": "布陵澈"
+      },
+      "lhz_in03,106,34": {
+        "name": "Koring#qsk_al",
+        "teacher": "寇凌"
+      }
+    },
+    "actions": {
+      "0": "先戴上白胡须 #2241 和旋转眼镜 #2243，找雷根贝勒卫兵（lhz_in01 35,226）放行。再反复找凯拉萨斯交谈，直到他让你向其他人请教。",
+      "5": "拜访寇凌后再去找凯拉萨斯。"
+    },
+    "relatedFiles": [
+      "npc/cities/lighthalzen.txt"
+    ]
+  },
+  "RG_CLOSECONFINE": {
+    "tip": "训练时 10 次拦截至少成功 6 次。未通过可选「好！」留在场内再练，超时后重新排队。",
+    "places": {
+      "in_rogue,152,29": {
+        "name": "Louis Greg#rogueguild",
+        "teacher": "吕葛雷"
+      },
+      "in_rogue,355,179": {
+        "name": "Haijara Greg#rogueguild",
+        "teacher": "哈伊加拉葛雷"
+      },
+      "in_rogue,268,125": {
+        "name": "Thor Greg#rogueguild",
+        "teacher": "托卢葛雷"
+      },
+      "in_rogue,181,114": {
+        "name": "Jay Greg#rogueguild",
+        "teacher": "杰葛雷"
+      },
+      "in_rogue,88,119": {
+        "name": "Waiting Room#rogue10",
+        "teacher": "等候室"
+      },
+      "prt_are01,149,162": {
+        "name": "Kienna#1st",
+        "teacher": "基恩娜"
+      },
+      "in_rogue,357,174": {
+        "name": "Killer#Rogueguild",
+        "teacher": "刺客"
+      }
+    },
+    "actions": {
+      "2": "向吕葛雷打听。",
+      "3": "询问托卢葛雷。",
+      "4": "再找杰葛雷。",
+      "8": "基恩娜会在 prt_are01 随机出现。听到公告后等 2 秒，她只停留 3 秒，立即走到她身边一格内。白色挡左路，黄色挡右路，淡红色阻止后退，10 次至少成功 6 次。",
+      "1": "依次回答「我没有恶意！」「我是来帮你的。」「没有」「当然！」。",
+      "11": "根据刺客的气场拦截。白色挡左路，黄色挡右路，淡红色阻止后退。"
+    },
+    "aliases": [
+      "擒拿",
+      "流氓擒拿"
+    ],
+    "alternatives": {
+      "8": [
+        {
+          "map": "prt_are01",
+          "x": 136,
+          "y": 150,
+          "name": "基恩娜"
+        },
+        {
+          "map": "prt_are01",
+          "x": 150,
+          "y": 138,
+          "name": "基恩娜"
+        },
+        {
+          "map": "prt_are01",
+          "x": 163,
+          "y": 147,
+          "name": "基恩娜"
+        },
+        {
+          "map": "prt_are01",
+          "x": 134,
+          "y": 140,
+          "name": "基恩娜"
+        },
+        {
+          "map": "prt_are01",
+          "x": 161,
+          "y": 140,
+          "name": "基恩娜"
+        },
+        {
+          "map": "prt_are01",
+          "x": 161,
+          "y": 160,
+          "name": "基恩娜"
+        },
+        {
+          "map": "prt_are01",
+          "x": 138,
+          "y": 159,
+          "name": "基恩娜"
+        }
+      ]
+    }
+  },
+  "BA_PANGVOICE": {
+    "tip": "先完成吉芬吟游诗人任务（geffen 132,38），可查「本服惊声尖叫前置」。买饮料和捉鸡都要留出至少 200 负重及背包空位。",
+    "places": {
+      "prontera,174,328": {
+        "name": "Young Man#bard_q1",
+        "teacher": "青年"
+      },
+      "morocc_in,169,72": {
+        "name": "Spiteful-Looking Bard#bs",
+        "teacher": "阴沉的诗人"
+      },
+      "niflheim,239,70": {
+        "name": "Yhelle#bard_chick1",
+        "teacher": "依西雷"
+      },
+      "niflheim,185,205": {
+        "name": "Yhelle#bard_chick2",
+        "teacher": "依西雷"
+      },
+      "niflheim,85,203": {
+        "name": "Yhelle#bard_chick3",
+        "teacher": "依西雷"
+      },
+      "niflheim,149,81": {
+        "name": "Yhelle#bard_chick4",
+        "teacher": "依西雷"
+      },
+      "niflheim,209,144": {
+        "name": "Yhelle#bard_chick5",
+        "teacher": "依西雷"
+      }
+    },
+    "actions": {
+      "0": "选「嘿，冷静点，朋友。」和「请他喝一杯。」。去梦罗克酒馆（morocc_in 166,76）找酒保花 1,000 Zeny 买饮料，回来交给青年。",
+      "1": "向阴沉的诗人请求传授。如果没有接到找鸡委托，先到吉芬（geffen 132,38）完成吟游诗人的任务，再回来。",
+      "2": "在五处位置之间寻找依西雷。靠近有 1/3 的概率拿到蛋，要成功五次。",
+      "3": "集齐 5 颗蛋再交。若丢失了蛋，诗人会收走剩下的蛋，改要僵尸娃娃 #7277 ×1。"
+    },
+    "relatedFiles": [
+      "npc/quests/bard_quest.txt"
+    ]
+  },
+  "DC_WINKCHARM": {
+    "tip": "带水晶镜子到克魔岛接任务，在普隆德拉完成教学后再回去。",
+    "places": {
+      "comodo,204,172": {
+        "name": "Canell#qsk_dan01",
+        "teacher": "香奈儿"
+      },
+      "prontera,183,333": {
+        "name": "Aelle#qsk_dan02",
+        "teacher": "艾奈儿"
+      }
+    }
+  },
+  "SA_CREATECON": {
+    "tip": "先向米秀娜学习制作属性转换器，再选一种属性转换技能。",
+    "places": {
+      "yuno_in03,176,24": {
+        "name": "Mischna",
+        "teacher": "米秀娜"
+      }
+    }
+  },
+  "SA_ELEMENTFIRE": {
+    "tip": "四种属性只能选一种。先学制作属性转换器和火属性附加，再交对应矿石及两种试管。",
+    "places": {
+      "yuno_in03,176,24": {
+        "name": "Mischna",
+        "teacher": "米秀娜"
+      }
+    }
+  },
+  "SA_ELEMENTGROUND": {
+    "tip": "四种属性只能选一种。先学制作属性转换器和地属性附加，再交对应矿石及两种试管。",
+    "places": {
+      "yuno_in03,176,24": {
+        "name": "Mischna",
+        "teacher": "米秀娜"
+      }
+    }
+  },
+  "SA_ELEMENTWIND": {
+    "tip": "四种属性只能选一种。先学制作属性转换器和风属性附加，再交对应矿石及两种试管。",
+    "places": {
+      "yuno_in03,176,24": {
+        "name": "Mischna",
+        "teacher": "米秀娜"
+      }
+    }
+  },
+  "SA_ELEMENTWATER": {
+    "tip": "四种属性只能选一种。先学制作属性转换器和水属性附加，再交对应矿石及两种试管。",
+    "places": {
+      "yuno_in03,176,24": {
+        "name": "Mischna",
+        "teacher": "米秀娜"
+      }
+    }
+  }
+}

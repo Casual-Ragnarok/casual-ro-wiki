@@ -1,0 +1,429 @@
+{
+  "sections": [
+    {
+      "title": "Hard MDEF",
+      "anchor": "Hard_MDEF"
+    },
+    {
+      "title": "Additive Bonuses",
+      "anchor": "Additive_Bonuses"
+    },
+    {
+      "title": "Multiplicative Bonuses",
+      "anchor": "Multiplicative_Bonuses"
+    },
+    {
+      "title": "Soft MDEF",
+      "anchor": "Soft_MDEF"
+    },
+    {
+      "title": "Additive Modifiers",
+      "anchor": "Additive_Modifiers"
+    },
+    {
+      "title": "Multiplicative Modifiers",
+      "anchor": "Multiplicative_Modifiers"
+    },
+    {
+      "title": "Bypassing MDEF",
+      "anchor": "Bypassing_MDEF"
+    },
+    {
+      "title": "Calculation",
+      "anchor": "Calculation"
+    },
+    {
+      "title": "Skills",
+      "anchor": "Skills"
+    },
+    {
+      "title": "Weapons",
+      "anchor": "Weapons"
+    },
+    {
+      "title": "Armor",
+      "anchor": "Armor"
+    },
+    {
+      "title": "Cards",
+      "anchor": "Cards"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "MATK",
+    "Equipment",
+    "Skills",
+    "Items",
+    "Status_Effects",
+    "Mage",
+    "Acolyte",
+    "Nyang_Grass",
+    "Max_HP",
+    "Odin%27s_Power",
+    "Expiatio",
+    "Boss",
+    "Player",
+    "STR",
+    "Equipment_Sets",
+    "Frost_Nova",
+    "Card_Sets",
+    "DEF"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/c/c8/Mdef_vs_dmg.png.png/250px-Mdef_vs_dmg.png.png",
+      "alt": "",
+      "section": "Hard MDEF",
+      "caption": "Effects of Hard MDEF on incoming damage",
+      "link": "https://irowiki.org/wiki/File:Mdef_vs_dmg.png.png",
+      "variants": "/w/images/thumb/c/c8/Mdef_vs_dmg.png.png/500px-Mdef_vs_dmg.png.png 2x",
+      "original": "https://irowiki.org/w/images/c/c8/Mdef_vs_dmg.png.png"
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4240.png",
+      "alt": "4240.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4290.png",
+      "alt": "4290.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4386.png",
+      "alt": "4386.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4405.png",
+      "alt": "4405.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4278.png",
+      "alt": "4278.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4150.png",
+      "alt": "4150.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4287.png",
+      "alt": "4287.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1646.png",
+      "alt": "1646.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4200.png",
+      "alt": "4200.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1661.png",
+      "alt": "1661.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4150.png",
+      "alt": "4150.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4414.png",
+      "alt": "4414.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4220.png",
+      "alt": "4220.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4226.png",
+      "alt": "4226.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4211.png",
+      "alt": "4211.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4678.png",
+      "alt": "4678.png",
+      "section": "Additive Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/75/Nyang_Grass.png",
+      "alt": "",
+      "section": "Multiplicative Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4302.png",
+      "alt": "4302.png",
+      "section": "Multiplicative Bonuses",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/55/Expiatio.png",
+      "alt": "",
+      "section": "Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1665.png",
+      "alt": "1665.png",
+      "section": "Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1636.png",
+      "alt": "1636.png",
+      "section": "Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19426.png",
+      "alt": "19426.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28507.png",
+      "alt": "28507.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18794.png",
+      "alt": "18794.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15419.png",
+      "alt": "15419.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400047.png",
+      "alt": "400047.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5360.png",
+      "alt": "5360.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20963.png",
+      "alt": "20963.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20963.png",
+      "alt": "20963.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20963.png",
+      "alt": "20963.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20963.png",
+      "alt": "20963.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20963.png",
+      "alt": "20963.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20963.png",
+      "alt": "20963.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28565.png",
+      "alt": "28565.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://static.divine-pride.net/images/items/item/450132.png",
+      "alt": "450132.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4365.png",
+      "alt": "4365.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4440.png",
+      "alt": "4440.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4374.png",
+      "alt": "4374.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/MDEF",
+  "revision": 72522,
+  "fetched": "2026-12-27T11:42:31+00:00",
+  "fields": [],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "4240": "Arclouze Card",
+      "4290": "Cat O' Nine Tails Card",
+      "4386": "Detardeurus Card",
+      "4405": "Frus Card",
+      "4278": "Gibbet Card",
+      "4150": "Goat Card",
+      "4287": "Kapha Card",
+      "1646": "La'cryma Stick",
+      "4200": "Megalith Card",
+      "1661": "Mental Destroyer",
+      "4414": "Seeker Card",
+      "4220": "Solider Card",
+      "4226": "Sting Card",
+      "4211": "Vocal Card",
+      "4678": "Warlock Kathryne Card",
+      "4302": "Tao Gunka Card",
+      "15419": "Armor of White Thread [1",
+      "1665": "Piercing Staff [2]",
+      "1636": "Thorn Staff of Darkness",
+      "19426": "King of Spirit Circlet",
+      "28507": "Magician's Gloves [1]",
+      "18794": "Ordinary Black Magician Hat [1]",
+      "400047": "Runaway Accelerator [1]",
+      "5360": "Wickebine's Black Cat Ears",
+      "20963": "Temporal Str Manteau [1]",
+      "28565": "Perverse Demon Mask [1]",
+      "4692": "True Celia Alde Card",
+      "4365": "High Wizard Card",
+      "4440": "Necromancer Card",
+      "4374": "Vesper Card"
+    }
+  }
+}

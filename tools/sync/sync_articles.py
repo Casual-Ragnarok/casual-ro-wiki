@@ -25,11 +25,17 @@ def main():
     cli.add_argument('--limit',type=int,default=40)
     cli.add_argument('--categories',type=int,default=0)
     cli.add_argument('--scan',action='store_true')
+    cli.add_argument('--from-pages',nargs='+',default=[],metavar='SLUG',
+                     help='Collect article links from known Wiki pages, without crawling their children.')
     args=cli.parse_args()
     orig=read('sources/iro-links.json')
     extra=read(INDEX) if INDEX.exists() else {}
     todo=read(QUEUE) if QUEUE.exists() else dict(pages={},categories=[],scanned=[])
     pages=todo['pages']
+    parents=list(dict.fromkeys(args.from_pages))
+    for parent in parents:
+        if parent not in orig and parent not in extra:
+            cli.error('Unknown source page: '+parent)
     s=requests.Session()
     ua='CasualROWikiReference'
     s.headers['User-Agent']=ua+'/1.0 (private offline reference)'
@@ -69,7 +75,8 @@ def main():
             if parent not in info['refs']:info['refs'].append(parent)
     def scan(parent):
         try:
-            doc=BeautifulSoup(get(BASE+parent),'html.parser')
+            source=extra[parent]['url'] if parent in extra else BASE+parent
+            doc=BeautifulSoup(get(source),'html.parser')
             collect(doc,parent,'#mw-content-text a[href^="/wiki/"]',True)
             if parent not in todo['scanned']:todo['scanned'].append(parent)
             print('index',parent,len(pages),flush=True)
@@ -77,6 +84,8 @@ def main():
         except (requests.RequestException,ValueError) as err:print('skip index',parent,str(err)[:60],flush=True)
     if args.scan:
         for parent in ROOTS:scan(parent)
+    for parent in parents:
+        if not args.scan or parent not in ROOTS:scan(parent)
     for parent in [k for k in todo['categories'] if k not in todo['scanned']][:args.categories]:
         scan(parent)
     focus='Potion_Creation Prepare_Potion Create_Deadly_Poison Aqua_Benedicta Item_Appraisal Acid_Terror Acid_Bomb Alchemy Change_Material Resistance_Potions Pharmacy Vending Discount'.split()

@@ -1,0 +1,947 @@
+{
+  "sections": [
+    {
+      "title": "Equipment General Overview",
+      "anchor": "Equipment_General_Overview"
+    },
+    {
+      "title": "Skills Gained from Equipment",
+      "anchor": "Skills_Gained_from_Equipment"
+    },
+    {
+      "title": "Equipment Sets",
+      "anchor": "Equipment_Sets"
+    },
+    {
+      "title": "Weapons",
+      "anchor": "Weapons"
+    },
+    {
+      "title": "Garments",
+      "anchor": "Garments"
+    },
+    {
+      "title": "Luxury",
+      "anchor": "Luxury"
+    },
+    {
+      "title": "High End",
+      "anchor": "High_End"
+    },
+    {
+      "title": "Mid End",
+      "anchor": "Mid_End"
+    },
+    {
+      "title": "Economy",
+      "anchor": "Economy"
+    },
+    {
+      "title": "Armors",
+      "anchor": "Armors"
+    },
+    {
+      "title": "Luxury",
+      "anchor": "Luxury_2"
+    },
+    {
+      "title": "High End",
+      "anchor": "High_End_2"
+    },
+    {
+      "title": "Mid End",
+      "anchor": "Mid_End_2"
+    },
+    {
+      "title": "Economy",
+      "anchor": "Economy_2"
+    },
+    {
+      "title": "Footgear",
+      "anchor": "Footgear"
+    },
+    {
+      "title": "Luxury",
+      "anchor": "Luxury_3"
+    },
+    {
+      "title": "High End",
+      "anchor": "High_End_3"
+    },
+    {
+      "title": "Mid End",
+      "anchor": "Mid_End_3"
+    },
+    {
+      "title": "Economy",
+      "anchor": "Economy_3"
+    },
+    {
+      "title": "Shields",
+      "anchor": "Shields"
+    },
+    {
+      "title": "High End",
+      "anchor": "High_End_4"
+    },
+    {
+      "title": "Mid End",
+      "anchor": "Mid_End_4"
+    },
+    {
+      "title": "Economy",
+      "anchor": "Economy_4"
+    },
+    {
+      "title": "Headgears",
+      "anchor": "Headgears"
+    },
+    {
+      "title": "High End",
+      "anchor": "High_End_5"
+    },
+    {
+      "title": "Mid End",
+      "anchor": "Mid_End_5"
+    },
+    {
+      "title": "Accessories",
+      "anchor": "Accessories"
+    },
+    {
+      "title": "Luxury",
+      "anchor": "Luxury_4"
+    },
+    {
+      "title": "High End",
+      "anchor": "High_End_6"
+    },
+    {
+      "title": "Mid End",
+      "anchor": "Mid_End_6"
+    },
+    {
+      "title": "Economy",
+      "anchor": "Economy_5"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Transcendent",
+    "Eden_Group_Equipments_Quests",
+    "Demi_Human",
+    "Ranger",
+    "Weapon",
+    "Royal_Guard",
+    "Rune_Knight",
+    "Spears",
+    "Skill_Equipment",
+    "Equipment_Sets",
+    "NPC",
+    "Weapons",
+    "Neutral",
+    "Elemental",
+    "Fallen_Angel_Wing_Enchants",
+    "Enchant",
+    "Spell_(Enchant)",
+    "Cast_time",
+    "Expert_Archer",
+    "Stat",
+    "Perfect_Dodge",
+    "Acolyte",
+    "Mage",
+    "Archer",
+    "Card_Reference",
+    "Element",
+    "Ghost",
+    "HP",
+    "ATK",
+    "MATK",
+    "Fire",
+    "Freeze",
+    "Wind",
+    "Frozen",
+    "Swordsman",
+    "Merchant",
+    "SP",
+    "Water",
+    "Shadow",
+    "Undead",
+    "Boss",
+    "Boss_Protocol",
+    "Small",
+    "Medium",
+    "Large",
+    "Kafra_Shop",
+    "Headgears",
+    "Healing_Items",
+    "Arch_Bishop",
+    "Bleeding",
+    "INT",
+    "MDEF",
+    "Teleport",
+    "Heal",
+    "Accessories",
+    "STR",
+    "RWC_Accessory_Enchants",
+    "Fighting_Spirit",
+    "Earth",
+    "Holy",
+    "ASPD",
+    "DEX",
+    "KVM",
+    "AGI",
+    "VIT",
+    "LUK"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/4174.png",
+      "alt": "4174.png",
+      "section": "Luxury",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4580.png",
+      "alt": "4580.png",
+      "section": "Luxury",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2541.png",
+      "alt": "2541.png",
+      "section": "Luxury",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4133.png",
+      "alt": "4133.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2589.png",
+      "alt": "2589.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2576.png",
+      "alt": "2576.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2554.png",
+      "alt": "2554.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2524.png",
+      "alt": "2524.png",
+      "section": "Economy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2517.png",
+      "alt": "2517.png",
+      "section": "Economy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4325.png",
+      "alt": "4325.png",
+      "section": "Economy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4610.png",
+      "alt": "4610.png",
+      "section": "Luxury",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4302.png",
+      "alt": "4302.png",
+      "section": "Luxury",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2383.png",
+      "alt": "2383.png",
+      "section": "Luxury",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2345.png",
+      "alt": "2345.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2349.png",
+      "alt": "2349.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2365.png",
+      "alt": "2365.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2357.png",
+      "alt": "2357.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4105.png",
+      "alt": "4105.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4099.png",
+      "alt": "4099.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4409.png",
+      "alt": "4409.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4337.png",
+      "alt": "4337.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4031.png",
+      "alt": "4031.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2344.png",
+      "alt": "2344.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2353.png",
+      "alt": "2353.png",
+      "section": "Economy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2354.png",
+      "alt": "2354.png",
+      "section": "Economy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2410.png",
+      "alt": "2410.png",
+      "section": "Luxury",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2423.png",
+      "alt": "2423.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4160.png",
+      "alt": "4160.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2450.png",
+      "alt": "2450.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4381.png",
+      "alt": "4381.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4097.png",
+      "alt": "4097.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4107.png",
+      "alt": "4107.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4100.png",
+      "alt": "4100.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2418.png",
+      "alt": "2418.png",
+      "section": "Economy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2424.png",
+      "alt": "2424.png",
+      "section": "Economy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2528.png",
+      "alt": "2528.png",
+      "section": "Economy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4070.png",
+      "alt": "4070.png",
+      "section": "Economy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2115.png",
+      "alt": "2115.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2168.png",
+      "alt": "2168.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4253.png",
+      "alt": "4253.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4413.png",
+      "alt": "4413.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4254.png",
+      "alt": "4254.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2122.png",
+      "alt": "2122.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2147.png",
+      "alt": "2147.png",
+      "section": "Economy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18539.png",
+      "alt": "18539.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1636.png",
+      "alt": "1636.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1615.png",
+      "alt": "1615.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18652.png",
+      "alt": "18652.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5208.png",
+      "alt": "5208.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18656.png",
+      "alt": "18656.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5086.png",
+      "alt": "5086.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/535.png",
+      "alt": "535.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5564.png",
+      "alt": "5564.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4366.png",
+      "alt": "4366.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4241.png",
+      "alt": "4241.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4336.png",
+      "alt": "4336.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18611.png",
+      "alt": "18611.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18599.png",
+      "alt": "18599.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4468.png",
+      "alt": "4468.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5208.png",
+      "alt": "5208.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5363.png",
+      "alt": "5363.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2204.png",
+      "alt": "2204.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2629.png",
+      "alt": "2629.png",
+      "section": "Luxury",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2630.png",
+      "alt": "2630.png",
+      "section": "Luxury",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2969.png",
+      "alt": "2969.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2967.png",
+      "alt": "2967.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4991.png",
+      "alt": "4991.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2910.png",
+      "alt": "2910.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4077.png",
+      "alt": "4077.png",
+      "section": "High End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2729.png",
+      "alt": "2729.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2655.png",
+      "alt": "2655.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2408.png",
+      "alt": "2408.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2660.png",
+      "alt": "2660.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2788.png",
+      "alt": "2788.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2772.png",
+      "alt": "2772.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2744.png",
+      "alt": "2744.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4040.png",
+      "alt": "4040.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4053.png",
+      "alt": "4053.png",
+      "section": "Mid End",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4327.png",
+      "alt": "4327.png",
+      "section": "Economy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4051.png",
+      "alt": "4051.png",
+      "section": "Economy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2873.png",
+      "alt": "2873.png",
+      "section": "Economy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2607.png",
+      "alt": "2607.png",
+      "section": "Economy",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Armor",
+  "revision": 87087,
+  "fetched": "2026-12-27T12:04:41+00:00",
+  "fields": [],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "4174": "Deviling Card",
+      "4580": "Kades Card",
+      "2541": "Asprika",
+      "4133": "Raydric Card",
+      "2589": "Fallen Angel Wing [1]",
+      "2576": "Heroic Backpack [1]",
+      "2554": "Nidhoggur's Shadow Garb [1]",
+      "2524": "Valkyrian Manteau [1]",
+      "2517": "Vali's Manteau",
+      "4325": "Harpy Card",
+      "4610": "Sarah Card",
+      "4302": "Tao Gunka Card",
+      "2383": "Brynhild",
+      "2345": "Lucius's Fierce Armor of Volcano [1]",
+      "2349": "Aebecee's Raging Typhoon Armor [1]",
+      "2365": "Orleans's Gown [1]",
+      "2357": "Valkyrian Armor [1]",
+      "4105": "Marc Card",
+      "4099": "Pasana Card",
+      "4409": "Agav Card",
+      "4337": "Porcellio Card",
+      "4031": "Pecopeco Card",
+      "2344": "Lucius's Fierce Armor of Volcano",
+      "2353": "Odin's Blessing [1]",
+      "2354": "Goibne's Armor",
+      "2410": "Sleipnir",
+      "2423": "Variant Shoes",
+      "4160": "Firelock Soldier Card",
+      "2450": "Vital Tree Shoes",
+      "4381": "Green Ferus Card",
+      "4097": "Matyr Card",
+      "4107": "Verit Card",
+      "4100": "Sohee Card",
+      "2418": "Vidar's Boots",
+      "2424": "Tidal Shoes [1]",
+      "2528": "Wool Scarf [1]",
+      "4070": "Eggrya Card",
+      "2115": "Valkyrja's Shield [1]",
+      "2168": "Immune Shield [1]",
+      "4253": "Alice Card",
+      "4413": "Hodremlin Card",
+      "4254": "Ogretooth Card",
+      "2122": "Platinum Shield",
+      "2147": "Round Buckler [1]",
+      "18539": "Skull Cap [1]",
+      "1636": "Thorn Staff of Darkness",
+      "1615": "Evil Bone Wand",
+      "18652": "Vanargand Helm [1]",
+      "5208": "Rideword Hat [1]",
+      "18656": "Witch's Pumpkin Hat",
+      "5086": "Alarm Mask",
+      "535": "Pumpkins",
+      "5564": "Crown of Deceit [1]",
+      "4366": "Kathryne Keyron Card",
+      "4241": "Arc Angeling Card",
+      "4336": "Ungoliant Card",
+      "18611": "Black Frame Glasses [1]",
+      "18599": "Black Devil's Mask",
+      "4468": "Dark Pinguicula Card",
+      "5363": "Abysmal Knight Helm [1]",
+      "2204": "Glasses [1]",
+      "2629": "Megingjard",
+      "2630": "Brisingamen",
+      "2969": "Chambered RWC 2012 Pendant [1]",
+      "2967": "Chambered RWC 2012 Ring [1]",
+      "4991": "Kafra Blossom Card",
+      "2910": "Bakonawa Agimat Tattoo",
+      "4077": "Phen Card",
+      "2729": "Diabolus Ring [1]",
+      "2655": "Bloodied Shackle Ball",
+      "2408": "Shackles",
+      "2660": "Vesper Core 02",
+      "2788": "Bradium Earring [1]",
+      "2772": "Glorious Ring",
+      "2744": "Sprint Ring",
+      "4040": "Creamy Card",
+      "4053": "Vitata Card",
+      "4327": "Bloody Butterfly Card",
+      "4051": "Yoyo Card",
+      "2873": "Cat Hand Glove [1]",
+      "2607": "Clip [1]"
+    }
+  }
+}

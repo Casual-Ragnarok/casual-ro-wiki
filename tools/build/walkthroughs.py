@@ -26,10 +26,15 @@ def add_walkthroughs(c, rows):
     services_by_page=load('content/casualro/career-services.json')
     for slug,route in load('content/casualro/entrance-walkthroughs.json').items():
         services_by_page.setdefault(slug,[]).append(route)
+    for group in ('enchant','npc'):
+        for slug,route in load(f'content/casualro/{group}-walkthroughs.json').items():
+            services_by_page.setdefault(slug,[]).append(route)
+    for slug, services in load('content/casualro/episode-walkthroughs.json').items():
+        services_by_page.setdefault(slug,[]).extend(services)
     for slug, services in services_by_page.items():
         row=by_id['iro.link.'+slug]
         for service in services:
-            service['source']='本服流程 · CasualRO 0101'
+            service.setdefault('source','本服流程 · CasualRO 0101')
             row.setdefault('walkthroughs',[]).append(service)
             for name in [service['title'],*service['aliases']]:
                 if name not in row['aliases']:row['aliases'].append(name)
@@ -85,6 +90,8 @@ def add_walkthroughs(c, rows):
         if s.get('answers'):
             parts.append('依次回答 '+' → '.join(s['answers'])+'。')
         return ' '.join(parts)
+    teachers=load('content/casualro/skill-teachers.json')
+    teachers.update(load('content/casualro/second-skill-teachers.json'))
     for skill, body in c.execute('SELECT * FROM skill_routes ORDER BY rowid'):
         r = json.loads(body)
         row = by_id['iro.link.'+JOBS[skill.split('_')[0]]+'_Skill_Quest']
@@ -94,7 +101,50 @@ def add_walkthroughs(c, rows):
         if r.get('requires'):req.append('前置技能 '+'、'.join(map(str,r['requires'])))
         walk = dict(title=r['title'],skill=skill,source='rAthena 复兴版 · 任务技能',file=r['file'],
                     requires='，'.join(req)+'。'+r['tip'],steps=[render(s) for s in r['steps']])
+        local=teachers.pop(skill,None)
+        if local:
+            if 'places' in local:
+                aliases=list(local.get('aliases',[]))
+                places=dict(local['places'])
+                changes=dict(local.get('actions',{}))
+                extra=dict(local.get('alternatives',{}))
+                visited=set()
+                for i,step in enumerate(r['steps']):
+                    if str(i) in changes:
+                        step['action']=changes.pop(str(i))
+                    for at in [step['at'],*step.get('alternatives',[])]:
+                        key=f"{at['map']},{at['x']},{at['y']}"
+                        spot=places.get(key)
+                        if not spot or spot['name']!=at['name']:
+                            raise ValueError('Recheck local teacher for '+skill+' at '+key)
+                        visited.add(key)
+                        at['name']=spot['teacher']
+                        if at['name'] not in aliases:aliases.append(at['name'])
+                    if str(i) in extra:
+                        step.setdefault('alternatives',[]).extend(extra.pop(str(i)))
+                if changes or extra or visited!=set(places):
+                    raise ValueError('Recheck local steps for '+skill)
+            else:
+                if any(local[k]!=r['start'][k] for k in ('map','x','y')):
+                    raise ValueError('Recheck teacher location for '+skill)
+                aliases=[local['teacher']]
+                for step in r['steps']:
+                    at=step['at']
+                    if at==r['start']:
+                        at['name']=local['teacher']
+                    elif at['name'].split('#')[0]=='Bag Seller':
+                        at['name']=local['bagSeller']
+                        aliases.append(at['name'])
+                    else:
+                        raise ValueError('Recheck local step for '+skill)
+            walk.update(source='本服流程 · CasualRO 0101 任务技能',aliases=aliases+[skill],
+                        requires='，'.join(req)+'。'+local['tip'],steps=[render(s) for s in r['steps']])
+            files=[r['file'],*local.get('relatedFiles',[])]
+            walk['relatedFiles']=files[1:]+['_cro/dlc/0101-zh-cn/'+f for f in files]
+            for alias in aliases:
+                if alias not in row['aliases']:row['aliases'].append(alias)
         if not any(x.get('skill')==skill for x in row.setdefault('walkthroughs',[])):
             row['walkthroughs'].append(walk)
         for alias in [r['title'],skill]:
             if alias not in row['aliases']:row['aliases'].append(alias)
+    if teachers:raise ValueError('Missing skill routes: '+repr(sorted(teachers)))

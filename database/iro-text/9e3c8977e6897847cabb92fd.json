@@ -1,0 +1,4797 @@
+{
+  "url": "https://irowiki.org/wiki/Shadow_Equipment",
+  "revision": 83660,
+  "history": "https://irowiki.org/wiki/Shadow_Equipment?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "Overview"
+    ],
+    [
+      "p",
+      "Shadow Equipment or Shadow Gear are ethereal magic items that are worn over your existing gear that give bonuses to your abilities in combat!"
+    ],
+    [
+      "dd",
+      "Shadow Equipment can be obtained from:"
+    ],
+    [
+      "li",
+      "Shadow Item Quest"
+    ],
+    [
+      "li",
+      "Talk Like a Pirate Day Event"
+    ],
+    [
+      "li",
+      "Kachua's Secret Key"
+    ],
+    [
+      "li",
+      "Kachua Mileage Coupon Exchange"
+    ],
+    [
+      "h2",
+      "Shadow Refinement"
+    ],
+    [
+      "p",
+      "Shadow equipment can be refined by any upgrade NPC in each major towns."
+    ],
+    [
+      "li",
+      "Each refinement attempt costs 20,000 zeny and Oridecon or Elunium."
+    ],
+    [
+      "li",
+      "Refining is safe until +4 with Oridecon/Elunium."
+    ],
+    [
+      "li",
+      "Refining from +4 to +10 has a higher rate of success with Enriched Oridecon/Enriched Elunium but has a chance of breaking."
+    ],
+    [
+      "li",
+      "Refining from +7 to +10 has a higher rate of success with HD Oridecon/HD Elunium and will downgrade 1 refine level if refining fails."
+    ],
+    [
+      "li",
+      "Shadow Smelting Hammer is a cash shop consumables that can upgrade any shadow equipment to +9 instantly without fail."
+    ],
+    [
+      "li",
+      "Holgren Shadow Hammer is a cash shop consumables that can upgrade any shadow equipment to a random upgrade level between +1 to +10 instantly without fail."
+    ],
+    [
+      "h2",
+      "Shadow Enchantment (Non-Class)"
+    ],
+    [
+      "p",
+      "Shadow equipment can be enchanted using Shadow Enhancement Box."
+    ],
+    [
+      "li",
+      "The equipment must have an upgrade level of +7 or higher to be eligible to be enchanted."
+    ],
+    [
+      "li",
+      "Any shadow equipment can be enchanted, except class shadow equipments (which have their own enchantment method) or shadow equipment that have their own enchantment spellbook."
+    ],
+    [
+      "li",
+      "Enchantment success rate is 100%."
+    ],
+    [
+      "li",
+      "Each piece of shadow equipment can have a maximum of 1 enchant, and it can be overwritten simply by enchanting the same equipment again."
+    ],
+    [
+      "tr",
+      "Enchantment | Value"
+    ],
+    [
+      "tr",
+      "Attack | +1 ~ 15"
+    ],
+    [
+      "tr",
+      "Magic Attack | +1 ~ 15"
+    ],
+    [
+      "tr",
+      "Attack | +1% ~ 3%"
+    ],
+    [
+      "tr",
+      "Magic Attack | +1% ~ 3%"
+    ],
+    [
+      "tr",
+      "Attack Speed | +1"
+    ],
+    [
+      "tr",
+      "Attack Speed | +1% ~ 5%"
+    ],
+    [
+      "tr",
+      "Flee | +5 ~ 15"
+    ],
+    [
+      "tr",
+      "Crit | +1 ~ 5"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | -1% ~ 3%"
+    ],
+    [
+      "tr",
+      "Critical Damage | +1% ~ 5%"
+    ],
+    [
+      "tr",
+      "Ranged Damage | +1% ~ 5%"
+    ],
+    [
+      "tr",
+      "Max HP | +100 ~ 500"
+    ],
+    [
+      "tr",
+      "Max SP | +20 ~ 100"
+    ],
+    [
+      "tr",
+      "Max HP | +1% ~ 2%"
+    ],
+    [
+      "tr",
+      "Max SP | +1% ~ 2%"
+    ],
+    [
+      "tr",
+      "Increased Healing | +3% ~ 5%"
+    ],
+    [
+      "tr",
+      "Healing Received | +3% ~ 5%"
+    ],
+    [
+      "tr",
+      "Def | +10 ~ 25"
+    ],
+    [
+      "tr",
+      "MDef | +1 ~ 3"
+    ],
+    [
+      "tr",
+      "Hit | +5 ~ 15"
+    ],
+    [
+      "h2",
+      "Shadow Enchantment (Class)"
+    ],
+    [
+      "li",
+      "Class shadow equipment can be enchanted with stats ranging from +1 to +10."
+    ],
+    [
+      "li",
+      "The equipment must have an upgrade level of +7 or higher to be eligible to be used (shadow equipment used as material will be gone)."
+    ],
+    [
+      "li",
+      "The box will return a new random class shadow equipment based on which class shadow box is used, with a random upgrade level between +1 to +10, and random stats ranging from +1 to +10."
+    ],
+    [
+      "li",
+      "Class Shadow Box (Weapon) (STR or INT)"
+    ],
+    [
+      "li",
+      "Class Shadow Box (Armor) (INT or VIT)"
+    ],
+    [
+      "li",
+      "Class Shadow Box (Shield) (AGI or LUK)"
+    ],
+    [
+      "li",
+      "Class Shadow Box (Shoes) (VIT or AGI)"
+    ],
+    [
+      "li",
+      "Class Shadow Box (Earring) (DEX or STR)"
+    ],
+    [
+      "li",
+      "Class Shadow Box (Pendant) (LUK or DEX)"
+    ],
+    [
+      "h2",
+      "Primary Status Set"
+    ],
+    [
+      "h3",
+      "Shadow Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Stat +3"
+    ],
+    [
+      "li",
+      "Dropped by Mysterious Bug"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24013.png Shadow Armor | Increases LUK by 1. For each upgrade level , increases Max HP by 10."
+    ],
+    [
+      "tr",
+      "24012.png Shadow Weapon | Increases DEX by 1. For each upgrade level , increases ATK by 1. For each upgrade level , increases MATK by 1"
+    ],
+    [
+      "tr",
+      "24015.png Shadow Shield | Increases VIT by 1. For each upgrade level , increases Max HP by 10."
+    ],
+    [
+      "tr",
+      "24014.png Shadow Shoes | Increases AGI by 1. For each upgrade level , increases Max HP by 10."
+    ],
+    [
+      "tr",
+      "24016.png Shadow Earring | Increases INT by 1. For each upgrade level , increases Max HP by 10."
+    ],
+    [
+      "tr",
+      "24017.png Shadow Pendant | Increases STR by 1. For each upgrade level , increases Max HP by 10."
+    ],
+    [
+      "h3",
+      "Power Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, increases STR by 1."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24035.png Power Shadow Earring | Increases STR by 1. If upgraded to +7 or higher, increases STR further by 1. If upgraded to +9 or higher, increases STR further by 1."
+    ],
+    [
+      "tr",
+      "24041.png Power Shadow Pendant | Increases STR by 1. For each upgrade level , increases Max HP by 10. For each upgrade level , increases ATK by 1."
+    ],
+    [
+      "h3",
+      "Athletic Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, increases AGI by 1."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24039.png Athletic Shadow Shield | Increases AGI by 1. If upgraded to +7 or higher, increases AGI further by 1. If upgraded to +9 or higher, increases AGI further by 1."
+    ],
+    [
+      "tr",
+      "24045.png Athletic Shadow Shoes | Increases AGI by 1. For each upgrade level , increases Max HP by 10. For each upgrade level , increases FLEE by 1."
+    ],
+    [
+      "h3",
+      "Vital Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, increases VIT by 1."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24044.png Vital Shadow Shield | Increases VIT by 1. For each upgrade level , increases Max HP by 10 and Hard Defense by 1."
+    ],
+    [
+      "tr",
+      "24038.png Vital Shadow Shoes | Increases VIT by 1. For each upgrade level , increases Max HP by 10. If upgraded to +7 or higher, increases VIT further by 1. If upgraded to +9 or higher, increases VIT further by 1."
+    ],
+    [
+      "h3",
+      "Intelligent Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, increases INT by 1."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24042.png Intelligent Shadow Earring | Increases INT by 1. For each upgrade level , increases Max HP by 10. For each upgrade level , increases MATK by 1."
+    ],
+    [
+      "tr",
+      "24036.png Intelligent Shadow Pendant | Increases INT by 1. If upgraded to +7 or higher, increases INT further by 1. If upgraded to +9 or higher, increases INT further by 1."
+    ],
+    [
+      "h3",
+      "Dexterous Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, increases DEX by 1."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24037.png Dexterous Shadow Armor | Increases DEX by 1. For each upgrade level , increases Max HP by 10. If upgraded to +7 or higher, increases DEX further by 1. If upgraded to +9 or higher, increases DEX further by 1."
+    ],
+    [
+      "tr",
+      "24043.png Dexterous Shadow Weapon | Increases DEX by 1. For each upgrade level , increases HIT by 1 For each upgrade level , increases ATK by 1. For each upgrade level , increases MATK by 1"
+    ],
+    [
+      "h3",
+      "Lucky Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, increases LUK by 1."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24040.png Lucky Shadow Armor | Increases LUK by 1. For each upgrade level , increases Max HP by 10. For every 2 upgrade level , increases CRIT by 1."
+    ],
+    [
+      "tr",
+      "24034.png Lucky Shadow Weapon | Increases LUK by 1. For each upgrade level , increases ATK by 1. For each upgrade level , increases MATK by 1 If upgraded to +7 or higher, increases LUK further by 1. If upgraded to +9 or higher, increases LUK further by 1."
+    ],
+    [
+      "h3",
+      "Almighty Shadow"
+    ],
+    [
+      "p",
+      "23247.png Status Shadow Item Combiner can be used to combine any 5 of these shadow equipment listed below that are refined to +7 or higher, and will results in either Almighty Shadow Earring or Pendant."
+    ],
+    [
+      "li",
+      "Power Shadow Equipment"
+    ],
+    [
+      "li",
+      "Athletic Shadow Equipment"
+    ],
+    [
+      "li",
+      "Vital Shadow Equipment"
+    ],
+    [
+      "li",
+      "Intelligent Shadow Equipment"
+    ],
+    [
+      "li",
+      "Dexterous Shadow Equipment"
+    ],
+    [
+      "li",
+      "Lucky Shadow Equipment"
+    ],
+    [
+      "p",
+      "101564.png Almighty Shadow Spellbook can be used to gives 1-2 random options without changing the refinement level."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24339.png Almighty Shadow Earring | For each upgrade level , increases all Stats by 1."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24340.png Almighty Shadow Pendant | For each upgrade level , increases all Stats by 1."
+    ],
+    [
+      "h2",
+      "Sub Status Set"
+    ],
+    [
+      "h3",
+      "Enhance Force Shadow"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24223.png Enhance Force Shadow Weapon | Increases ATK by 10. Increases ATK by 1% for every 2 refine level."
+    ],
+    [
+      "h3",
+      "Force Shadow"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24224.png Shadow Force Weapon | Increases ATK by 1%. If upgrade level is +7 or higher, increases ATK by an additional 1%. If upgrade level is +9 or higher, increases ATK by an additional 1%."
+    ],
+    [
+      "h3",
+      "Physical Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases Attack Power by the sum of the upgrade levels for the items in the set."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +23 or higher, increases Attack Power further by 1%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24019.png Physical Shadow Weapon | Increases ATK by 10. For each upgrade level , increases ATK by 1. For each upgrade level , increases MATK by 1; If upgrade level is +7 or higher, increases Attack Power by 1%."
+    ],
+    [
+      "tr",
+      "24018.png Physical Shadow Earring | Increases ASPD by 1%. For each upgrade level , increases Max HP by 10. If upgrade level is +7 or higher, increases ASPD by 2%."
+    ],
+    [
+      "tr",
+      "24020.png Physical Shadow Pendant | Increases Max HP by 100. For each upgrade level , increases Max HP by 10. If upgrade level is +7 or higher, increases Max HP by 1%."
+    ],
+    [
+      "h3",
+      "Magical Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases MATK by the sum of the upgrade levels for the items in the set."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +23 or higher, increases MATK further by 1%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24022.png Magical Shadow Weapon | Increases MATK by 10. For each upgrade level , increases ATK by 1. For each upgrade level , increases MATK by 1; If upgraded to +7 or higher, increases MATK by 1%."
+    ],
+    [
+      "tr",
+      "24021.png Magical Shadow Earring | For each upgrade level , increases Max HP by 10. Reduces the Variable Cast Time of skills by 1%. If upgraded to +7 or higher, reduces the Variable Cast Time of skills by 2%."
+    ],
+    [
+      "tr",
+      "24023.png Magical Shadow Pendant | Increases Max SP by 50. For each upgrade level , increases Max HP by 10. If upgraded to +7 or higher, increases Max SP by 1%."
+    ],
+    [
+      "h3",
+      "Enhance Spirit"
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24227.png Enhance Spirit Shadow Weapon | Increases MATK by 10. Increases MATK by 1% for every 2 refine level ."
+    ],
+    [
+      "h3",
+      "Healing Shadow"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24033.png Healing Shadow Weapon | Matk + 10. If upgrade level is +7 or higher, increases the recovery rate of recovery skills by 5%."
+    ],
+    [
+      "h3",
+      "Spirit"
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24228.png Spirit Shadow Weapon | Increases MATK by 1%. If refine level is 7 or higher, increases MATK by and additional 1%. If refine level is 9 or higher, increases MATK by and additional 1%."
+    ],
+    [
+      "h3",
+      "Champion Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases both Max HP and Max SP by the sum of the upgrade levels for the items in the set each."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +15 or higher, increases Max HP by 1%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24028.png Hard Shadow Armor | Increases Max HP by 50. For each upgrade level , increases Max HP by 10. If upgraded to +7 or higher, increases Max HP by 1%."
+    ],
+    [
+      "tr",
+      "24025.png Champion Shadow Shoes | Increases Max HP by 20 and Max SP by 10. For each upgrade level , increases Max HP by 10. If upgraded to +7 or higher, increases Max HP and Max SP by 1% each."
+    ],
+    [
+      "h3",
+      "Spellflow Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Prevents skill casting from being interrupted."
+    ],
+    [
+      "li",
+      "Increases SP Cost of all skills by 40%."
+    ],
+    [
+      "li",
+      "For each upgrade level of each item in the set, reduces SP Cost of all skills by 1%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24112.png Spellflow Shadow Armor | For each upgrade level , increases Max HP by 10. Reduces SP Cost of all skills by 1%. If upgraded to +7 or higher, reduces SP Cost further by 1%. If upgraded to +9 or higher, reduces SP Cost further by 1%."
+    ],
+    [
+      "tr",
+      "24113.png Spellflow Shadow Shield | For each upgrade level , increases Max HP by 10. Reduces SP Cost of all skills by 1%. If upgraded to +7 or higher, increases Max SP by 1%."
+    ],
+    [
+      "tr",
+      "24111.png Spellflow Shadow Shoes | For each upgrade level , increases Max HP by 10. Reduces SP Cost of all skills by 1%. If upgraded to +7 or higher, increases SP Recovery by 5%."
+    ],
+    [
+      "h3",
+      "Critical Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases Attack power by the sum of the upgrade levels for the items in the set."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +15 or higher, increases CRIT damage further by 1%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24030.png Critical Shadow Armor | Increases Critical Hit rate by 5. For each upgrade level , increases Max HP by 10. If upgraded to +7 or higher, increases Critical Hit rate further by 5."
+    ],
+    [
+      "tr",
+      "24032.png Critical Shadow Weapon | For each upgrade level , increases Attack and Magic power by 1 each. If upgraded to +7 or higher, increases CRIT damage by 1%."
+    ],
+    [
+      "h3",
+      "Kingbird Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases ATK by the sum of the upgrade levels for the items in the set."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +15 or higher, increases Ranged Damage by 1%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24029.png Ancient Shadow Armor | Increases Hit by 10. For each upgrade level , increases Max HP by 10. If upgraded to +7 or higher, increases Hit by an additional 10."
+    ],
+    [
+      "tr",
+      "24031.png Kingbird's Shadow Weapon | Increases ATK by 10. Increases ATK by 1 for each the upgrade levels Increases MATK by 1 for each the upgrade levels If upgraded to +7 or higher, increases Ranged Damage by 1%."
+    ],
+    [
+      "h3",
+      "Neutral Shadow"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24104.png Neutral Shadow Weapon | Increases DEF by 1. For each upgrade level , increases resistance against Stun status by 1%."
+    ],
+    [
+      "h3",
+      "Unfreezing Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases DEF by 4."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +30 or higher, gains immunity to Frozen status."
+    ],
+    [
+      "li",
+      "Obtained via event quest."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24099.png Unfreezing Shadow Weapon | Increases DEF by 1. For each upgrade level , increases resistance against Frozen status by 1%."
+    ],
+    [
+      "tr",
+      "24090.png Stability Shadow Shield | Increases DEF by 3. For each upgrade level , increases resistance against Bleeding , Curse , Frozen , and Stun status by 1%."
+    ],
+    [
+      "tr",
+      "24100.png Unfreezing Shadow Earring | Increases DEF by 1. For each upgrade level , increases resistance against Frozen status by 1%."
+    ],
+    [
+      "tr",
+      "24101.png Unfreezing Shadow Pendant | Increases DEF by 1. For each upgrade level , increases resistance against Frozen status by 1%."
+    ],
+    [
+      "h3",
+      "Malicious Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Adds a 4% chance of restoring 4% of damage as HP when performing a physical attack."
+    ],
+    [
+      "li",
+      "Adds a 4% chance of restoring an additional 1% of damage as HP when performing a physical attack per 5 upgrade levels of Malicious Shadow Armor, Malicious Shadow Shield and Malicious Shadow Shoes."
+    ],
+    [
+      "li",
+      "Obtained via Cash Shop"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24081.png Malicious Shadow Armor | Max HP + 100 Additional Max HP + 10 per upgrade level of the item. If upgrade level is +7 or higher, Max HP + 1%"
+    ],
+    [
+      "tr",
+      "24083.png Malicious Shadow Shield | Max HP + 10 per upgrade level of the item. HP Recovery + 5% If upgrade level is +7 or higher, additional HP Recovery + 5%"
+    ],
+    [
+      "tr",
+      "24082.png Malicious Shadow Shoes | Max HP + 10 per upgrade level of the item. Max HP + 1% If upgrade level is +7 or higher, additional Max HP + 1%"
+    ],
+    [
+      "h3",
+      "Breeze Shadow"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24024.png Breeze Armor (Shadow) | Flee + 5. If upgrade level is +7 or higher, increases Flee by an additional 10."
+    ],
+    [
+      "h3",
+      "Caster Shadow"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24048.png Caster Pendant (Shadow) | Reduce the variable casting time of skills by 1%. If upgrade level is +7 or higher, reduces the variable casting time of skills by an additional 1%. If upgrade level is +9 or higher, reduces the variable casting time of skills by an additional 2%."
+    ],
+    [
+      "h3",
+      "Rapid Shadow"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24048.png Rapid Pendant (Shadow) | Aspd + 1%. If upgrade level is +7 or higher, increase Aspd by an additional 1%. If upgrade level is +9 or higher, increase Aspd by an additional 2%."
+    ],
+    [
+      "h3",
+      "Hard Shadow"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24049.png Hard Earring (Shadow) | Max HP + 100. If upgrade level is +7 or higher, increase Max HP by an additional 1%. If upgrade level is +9 or higher, increase Max HP by an additional 1%."
+    ],
+    [
+      "h3",
+      "Wise Shadow"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24050.png Wise Earring (Shadow) | Max SP + 50. If upgrade level is +7 or higher, increase Max SP by an additional 1%. If upgrade level is +9 or higher, increase Max SP by an additional 1%."
+    ],
+    [
+      "h3",
+      "Sentimental Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Adds a 2% chance of recovering 10 SP per 1 second for 5 seconds when performing a physical attack."
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 10 or higher, the chance is increased by an additional 1%."
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 25 or higher, increases recovered SP by an additional 20 per 1 second."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24380.png Sentimental Shadow Weapon | Max SP + 10 For every 2 upgrade levels, increases Max SP by 15."
+    ],
+    [
+      "tr",
+      "24381.png Sentimental Shadow Earring | ATK + 5 Max SP + 1% For every 2 upgrade levels, increases Max SP by 5."
+    ],
+    [
+      "tr",
+      "24382.png Sentimental Shadow Pendant | ATK + 5 Increases SP recovery by 2%. For every 3 upgrade levels, increases SP recovery by an additional 1%."
+    ],
+    [
+      "h3",
+      "Tension Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Adds a 2% chance of recovering 100 HP per 1 second for 5 seconds when performing a physical attack."
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 10 or higher, the chance is increased by an additional 1%."
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 25 or higher, increases recovered HP by an additional 400 per 1 second."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24360.png Tension Shadow Weapon | Max HP + 100 For every 2 upgrade levels, increases Max HP by 150."
+    ],
+    [
+      "tr",
+      "24361.png Tension Shadow Earring | ATK + 5 Max HP + 1% For every 2 upgrade levels, increases Max HP by an additional 50."
+    ],
+    [
+      "tr",
+      "24362.png Tension Shadow Pendant | ATK + 5 Increases the recovery rate of received recovery skills and recovery items by 2%. For every 3 upgrade levels, increases the recovery rate of received recovery skills and recovery items by 1%."
+    ],
+    [
+      "h3",
+      "Enchanting Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Adds a 1% chance of recovering 10 SP per 1 second for 5 seconds when performing a magical attack."
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 10 or higher, the chance is increased by an additional 1%."
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 25 or higher, increases recovered SP by an additional 20 per 1 second."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24383.png Enchanting Shadow Weapon | Max SP + 10 For every 2 upgrade levels, increases Max SP by 15."
+    ],
+    [
+      "tr",
+      "24384.png Enchanting Shadow Earring | MATK + 5 Max SP + 1% For every 2 upgrade levels, increases Max SP by an additional 5."
+    ],
+    [
+      "tr",
+      "24385.png Enchanting Shadow Pendant | MATK + 5 Increases SP recovery by 2%. For every 3 upgrade levels, increases SP recovery by an additional 1%."
+    ],
+    [
+      "h3",
+      "Elegant Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Adds a 1% chance of recovering 100 HP per 1 second for 5 seconds when performing a magical attack."
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 15 or higher, the chance is increased by an additional 1%."
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 25 or higher, increases recovered HP by an additional 150 per 1 second."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24363.png Elegant Shadow Weapon | Max HP + 100 For every 2 upgrade levels, increases Max HP by 150."
+    ],
+    [
+      "tr",
+      "24364.png Elegant Shadow Earring | MATK + 5 Max HP + 1% For every 2 upgrade levels, increases Max HP by an additional 50."
+    ],
+    [
+      "tr",
+      "24365.png Elegant Shadow Pendant | MATK + 5 Increases the recovery rate of received recovery skills and recovery items by 2%. For every 3 upgrade levels, increases the recovery rate of received recovery skills and recovery items by 1%."
+    ],
+    [
+      "h3",
+      "Bearer's Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Stat +1"
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +45 or higher,"
+    ],
+    [
+      "li",
+      "Grants Endure effect."
+    ],
+    [
+      "li",
+      "Reduces Max HP by 60%."
+    ],
+    [
+      "li",
+      "Increases Max HP % by the sum of upgrade levels for the items in the set."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24180.png Bearer's Shadow Armor | MDef + 1 For every 2 upgrade levels, increases MDef by 1."
+    ],
+    [
+      "tr",
+      "24181.png Bearer's Shadow Shoes | SP + 50 For every 2 upgrade levels, increases SP by 5."
+    ],
+    [
+      "tr",
+      "24182.png Bearer's Shadow Shield | Def + 5 For every 2 upgrade levels, increases Def by 1."
+    ],
+    [
+      "tr",
+      "24183.png Bearer's Shadow Weapon | HP + 100 For every 2 upgrade levels, increases HP by 10."
+    ],
+    [
+      "tr",
+      "24184.png Bearer's Shadow Earring | MAtk +5 For every 2 upgrade levels, increases MAtk by 1."
+    ],
+    [
+      "tr",
+      "24185.png Bearer's Shadow Pendant | Atk + 5 For every 2 upgrade levels, increases Atk by 1."
+    ],
+    [
+      "tr",
+      "24321.png Bearer's Shadow Pendant II | Increases ATK by 5. Increases Max HP by 1%. If upgraded to +7 or higher, increases Max HP by an additional 2%."
+    ],
+    [
+      "h3",
+      "Bearer's II Set"
+    ],
+    [
+      "p",
+      "23249.png Bearers Shadow Mix can be used to combine any of 3 Bearer's Shadow Equipment that are refined to +7 or higher, and will results in either 1 Bearer's Shadow Armor II or Bearer's Shadow Shoes II."
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Stat +1"
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +25 or higher,"
+    ],
+    [
+      "li",
+      "Grants Endure effect."
+    ],
+    [
+      "li",
+      "Reduces Max HP by 35%."
+    ],
+    [
+      "li",
+      "For each upgrade level of this set, increases Max HP by 1%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24337.png Bearer's Shadow Armor II | Increases MDEF by 1. Increases Max HP by 1%. If upgraded to +7 or higher, increases Max HP by an additional 2%."
+    ],
+    [
+      "tr",
+      "24338.png Bearer's Shadow Shoes II | Increases SP by 50. Increases Max HP by 1%. If upgraded to +7 or higher, increases Max HP by an additional 2%."
+    ],
+    [
+      "tr",
+      "24321.png Bearer's Shadow Pendant II | Increases ATK by 5. Increases Max HP by 1%. If upgraded to +7 or higher, increases Max HP by an additional 2%."
+    ],
+    [
+      "h3",
+      "Blitz Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Flee + 5."
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 15 or higher, ASPD + 1."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24232.png Blitz Shadow Shield | Crit + 5. For every 2 upgrade levels, increases Crit by 1. If upgrade level is 7 or higher, Aspd + 1. If upgrade level is 9 or higher, additional Aspd + 1."
+    ],
+    [
+      "tr",
+      "24231.png Blitz Shadow Shoes | Flee + 5. For every 2 upgrade levels, increases Flee by 1. If upgrade level is 7 or higher, Aspd + 1. If upgrade level is 9 or higher, additional Aspd + 1."
+    ],
+    [
+      "h3",
+      "Mega Blitz Shadow"
+    ],
+    [
+      "p",
+      "101261.png Mega Blitz Shadow Spellbook can be used to gives 1-2 random options without changing the refinement level."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24768.png Mega Blitz Shadow Weapon | ASPD + 5%. Reduces global cooldown by 1% for every 2 refine level. If upgrade level is 7 or higher, ASPD + 1 and ASPD + 5%. If upgrade level is 9 or higher, reduces global cooldown by 1%. If upgrade level is 9 or higher, P.ATK and S.MATK + 2."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24767.png Mega Blitz Shadow Shield | CRIT + 5. Increases CRIT and C.RATE by 1 for every 3 refine level. If upgrade level is 7 or higher, ASPD + 1 and CRIT + 3 If upgrade level is 9 or higher, ASPD + 8% and increases critical damage by 5%. If upgrade level is 9 or higher, C.RATE + 3 and increases critical damage by and additional 3%."
+    ],
+    [
+      "h3",
+      "Hasty Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "FLEE + 5."
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 15 or higher, increases Movement Speed."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24197.png Hasty Shadow Armor | DEF + 5. Increases DEF by 1 for every 2 refine level"
+    ],
+    [
+      "tr",
+      "24196.png Hasty Shadow Shoes | FLEE + 5. Increases FLEE by 1 for every 2 refine level."
+    ],
+    [
+      "h3",
+      "Reload Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces global delay of skills by 1%."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +25 or higher, reduces global delay of skills by an additional 5%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24245.png Reload Shadow Armor | Reduces global delay of skills by 1%. If upgrade level is +7 or higher, reduces global delay of skills by an additional 1%. If upgrade level is +9 or higher, reduces global delay of skills by an additional 1%."
+    ],
+    [
+      "tr",
+      "24244.png Reload Shadow Shield | Reduces global delay of skills by 1%. If upgrade level is +7 or higher, reduces global delay of skills by an additional 1%. If upgrade level is +9 or higher, reduces global delay of skills by an additional 1%."
+    ],
+    [
+      "tr",
+      "24243.png Reload Shadow Shoes | Reduces global delay of skills by 1%. If upgrade level is +7 or higher, reduces global delay of skills by an additional 1%. If upgrade level is +9 or higher, reduces global delay of skills by an additional 1%."
+    ],
+    [
+      "h3",
+      "Gemstone Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Stat +1"
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 45 or higher, using skill does not consume any gemstones."
+    ],
+    [
+      "li",
+      "Increases SP consumption of skills by 100%."
+    ],
+    [
+      "li",
+      "Reduces SP consumption by percentage equivalent to sum of upgrade level."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24084.png Gemstone Shadow Armor | Increases Crit by 5. For every 2 upgrade levels, increases Crit 1."
+    ],
+    [
+      "tr",
+      "24088.png Gemstone Shadow Earring | Increases MAtk by 5. For every 2 upgrade levels, increases MAtk 1."
+    ],
+    [
+      "tr",
+      "24089.png Gemstone Shadow Pendant | Increases ATK by 5. For every 2 upgrade levels, increases ATK 1."
+    ],
+    [
+      "tr",
+      "24086.png Gemstone Shadow Shield | Increases DEF by 5. For every 2 upgrade levels, increases DEF 1."
+    ],
+    [
+      "tr",
+      "24085.png Gemstone Shadow Shoes | Increases Flee by 5. For every 2 upgrade levels, increases Flee 1."
+    ],
+    [
+      "tr",
+      "24087.png Gemstone Shadow Weapon | Increases Hit by 5. For every 2 upgrade levels, increases Hit 1."
+    ],
+    [
+      "h3",
+      "Mammoth Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "ATK +1%."
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 45 or higher, immune to knockback."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24669.png Mammoth Shadow Armor | Increases CRIT by 10. For every 2 upgrade level, increases CRIT by 1. If upgraded to +7 or higher, increases critical damage by 5%."
+    ],
+    [
+      "tr",
+      "24673.png Mammoth Shadow Weapon | Increases HIT by 10. For every 2 upgrade level, increases HIT by 1. If upgraded to +7 or higher, increases Perfect Hit by 5."
+    ],
+    [
+      "tr",
+      "24674.png Mammoth Shadow Shield | Increases DEF by 5. For every 2 upgrade level, increases DEF by 2. If upgraded to +7 or higher, reduces global skill delay by 3%."
+    ],
+    [
+      "tr",
+      "24670.png Mammoth Shadow Shoes | Increases FLEE by 10. For every 2 upgrade level, increases FLEE by 1%. If upgraded to +7 or higher, increases ASPD by 1."
+    ],
+    [
+      "tr",
+      "24672.png Mammoth Shadow Earring | Increases CRIT by 1%. For every 2 upgrade level, increases CRIT by 1%. If upgraded to +7 or higher, increases melee and ranged damage by 3%."
+    ],
+    [
+      "tr",
+      "24671.png Mammoth Shadow Pendant | Increases ATK by 10. For every 2 upgrade level, increases ATK by 1. If upgraded to +7 or higher, increases ATK by an additional 3%."
+    ],
+    [
+      "h3",
+      "Maximum Mammoth Set"
+    ],
+    [
+      "p",
+      "101264.png Maximum Mammoth Shadow Spellbook can be used to gives 1-2 random options without changing the refinement level."
+    ],
+    [
+      "h4",
+      "Maximum Mammoth (Armor & Shoes) Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 18 or higher, immune to knockback."
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 20 or higher, increases physical damage against all property monster by 12%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24679.png Maximum Mammoth Shadow Armor | Increases ATK by 3%. For every 2 upgrade levels, increases melee and ranged damage by 1%. If upgrade level is 10, increases Max HP by 3%."
+    ],
+    [
+      "tr",
+      "24680.png Maximum Mammoth Shadow Shoes | Increases ATK by 3%. For every 2 upgrade levels, increases melee and ranged damage by 1%. If upgrade level is 10, increases Max HP by 3%."
+    ],
+    [
+      "h4",
+      "Maximum Mammoth (Earring & Pendant) Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 18 or higher, immune to knockback."
+    ],
+    [
+      "li",
+      "If the sum of the upgrade levels of the set is 20 or higher, increases physical damage against all property monster by 12%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24681.png Maximum Mammoth Shadow Earring | Increases ATK by 3%. For every 2 upgrade levels, increases melee and ranged damage by 1%. If upgrade level is 10, increases Max HP by 3%."
+    ],
+    [
+      "tr",
+      "24682.png Maximum Mammoth Shadow Pendant | Increases ATK by 3%. For every 2 upgrade levels, increases melee and ranged damage by 1%. If upgrade level is 10, increases Max HP by 3%."
+    ],
+    [
+      "h2",
+      "Talent Status Set"
+    ],
+    [
+      "p",
+      "101180.png Talent Status Shadow Spellbook can be used to gives 1-2 random options without changing the refinement level."
+    ],
+    [
+      "h3",
+      "Physical Power Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases P.ATK by 3."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24751.png Physical Power Shadow Weapon | Increases POW by 1 per 2 refine level. If upgraded to +7 or higher, increases P.ATK by 3. If upgraded to +9 or higher, increases P.ATK by an additional 3."
+    ],
+    [
+      "tr",
+      "24752.png Physical Power Shadow Shield | Increases POW by 1 per 2 refine level. If upgraded to +7 or higher, increases P.ATK by 3. If upgraded to +9 or higher, increases P.ATK by an additional 3."
+    ],
+    [
+      "h3",
+      "Magical Spell Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases S.MATK by 3."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24753.png Magical Spell Shadow Weapon | Increases SPL by 1 per 2 refine level. If upgraded to +7 or higher, increases S.MATK by 3. If upgraded to +9 or higher, increases S.MATK by an additional 3."
+    ],
+    [
+      "tr",
+      "24754.png Magical Spell Shadow Shield | Increases SPL by 1 per 2 refine level. If upgraded to +7 or higher, increases S.MATK by 3. If upgraded to +9 or higher, increases S.MATK by an additional 3."
+    ],
+    [
+      "h3",
+      "Concentration Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24755.png Concentration Shadow Weapon | Increases CON by 1 for every refine level. If upgraded to +7 or higher, increases P.ATK and S.MATK by 2. If upgraded to +9 or higher, increases P.ATK and S.MATK by an additional 2."
+    ],
+    [
+      "tr",
+      "24756.png Concentration Shadow Shield | Increases CON by 1 for every refine level. If upgraded to +7 or higher, increases P.ATK and S.MATK by 32. If upgraded to +9 or higher, increases P.ATK and S.MATK by an additional 2."
+    ],
+    [
+      "h3",
+      "Creative Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases C.RATE and H.PLUS by 2."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24761.png Creative Shadow Weapon | Increases CRT by 1 per 2 refine level. If upgraded to +7 or higher, increases C.RATE and H.PLUS by 2. If upgraded to +9 or higher, increases C.RATE and H.PLUS by an additional 2."
+    ],
+    [
+      "tr",
+      "24762.png Creative Shadow Shield | Increases CRT by 1 per 2 refine level. If upgraded to +7 or higher, increases C.RATE and H.PLUS by 2. If upgraded to +9 or higher, increases C.RATE and H.PLUS by an additional 2."
+    ],
+    [
+      "h3",
+      "Lord Bearer's Set"
+    ],
+    [
+      "p",
+      "101257.png Lord Bearer's Shadow Mix can be used to combine any of 3 Bearer's Shadow Equipment or Bearer's II Shadow Equipment that are refined to +7 or higher, and will results in any 1 of Lord Bearer's Shadow Armor/Shoes/Earring/Pendant. / 101260.png Lord Bearer's Shadow Spellbook can be used to gives 1-2 random options without changing the refinement level."
+    ],
+    [
+      "h4",
+      "Lord Bearer's Armor and Shoes Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Talent +2"
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +18 or higher, enables to use Endure and reduces Max HP by 20%."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +20 or higher, increases Max HP by 25%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24764.png Lord Bearer's Shadow Armor | Increases Max HP per refine level. If upgrade level is +7 or higher, increases physical and magic damage against all size monster by 5%. If upgrade level is +9 or higher, increases Max HP by an additional 5%."
+    ],
+    [
+      "tr",
+      "24763.png Lord Bearer's Shadow Shoes | For every 2 upgrade levels, increases Max HP by 1%. If upgrade level is +7 or higher, increases physical and magic damage against all size monster by 5%. If upgrade level is +9 or higher, increases Max HP by an additional 5%."
+    ],
+    [
+      "h4",
+      "Lord Bearer's Earring and Pendant Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Talent +2"
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +18 or higher, enables to use Endure and reduces Max HP by 20%."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +20 or higher, increases Max HP by 25%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24766.png Lord Bearer's Shadow Earring | For every 2 upgrade levels, increases Max HP by 1%. If upgrade level is +7 or higher, increases physical and magic damage against all size monster by 5%. If upgrade level is +9 or higher, increases Max HP by an additional 5%."
+    ],
+    [
+      "tr",
+      "24765.png Lord Bearer's Shadow Pendant | For every 2 upgrade levels, increases Max HP by 1%. If upgrade level is +7 or higher, increases physical and magic damage against all size monster by 5%. If upgrade level is +9 or higher, increases Max HP by an additional 5%."
+    ],
+    [
+      "h2",
+      "Elemental Set"
+    ],
+    [
+      "h3",
+      "Basis Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces damage received from Neutral element enemies further by 2%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24186.png Basis Shadow Armor | For each upgrade level , increases Max HP by 10. Increases physical damage against Neutral element targets by 1% For every 2 upgrade level increases physical damage against Neutral element targets further by 1%."
+    ],
+    [
+      "tr",
+      "24198.png Basis Shadow Shield | For each upgrade level , increases Max HP by 10. Reduces damage received from Neutral element enemies by 1%. If upgraded to +7 or higher, reduces damage received from Neutral element enemies further by 1%. If upgraded to +9 or higher, reduces damage received from Neutral element enemies further by 1%."
+    ],
+    [
+      "h3",
+      "Immune Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases DEF by the sum of the upgrade levels for the items in the set."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +15 or higher, reduces damage received from Neutral element further by 1%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24027.png Immune Shadow Armor | For each upgrade level , increases Max HP by 10. Reduces damage received from Neutral element by 1%."
+    ],
+    [
+      "tr",
+      "24200.png Athena Shadow Shield | For each upgrade level , increases Max HP by 10. If upgraded to +7 or higher, increases DEF by 10."
+    ],
+    [
+      "h3",
+      "Resist Spell Power and Athena Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces damage taken from Neutral property attacks by 1%."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +15 or higher, reduces damage taken from Neutral property attacks by an additional 1%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24046.png Resist Spell Power Shadow Pendant | MDef + 3. If upgrade level is +7 or higher, increases MDef by an additional 3."
+    ],
+    [
+      "tr",
+      "24051.png Athena Shadow Earring | Def + 10. If upgrade level is +7 or higher, increases Def by an additional 10."
+    ],
+    [
+      "h3",
+      "Divine Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces damage received from Undead element enemies further by 2%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24195.png Divine Shadow Armor | For each upgrade level , increases Max HP by 10. Increases physical damage against Undead element targets by 1% For every 2 upgrade level increases physical damage against Undead element targets further by 1%."
+    ],
+    [
+      "tr",
+      "24207.png Divine Shadow Shield | For each upgrade level , increases Max HP by 10. Reduces damage received from Undead element enemies by 1%. If upgraded to +7 or higher, reduces damage received from Undead element enemies further by 1%. If upgraded to +9 or higher, reduces damage received from Undead element enemies further by 1%."
+    ],
+    [
+      "h3",
+      "Damned Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces damage received from Holy element enemies further by 2%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24193.png Damned Shadow Armor | For each upgrade level , increases Max HP by 10. Increases physical damage against Holy element targets by 1% For every 2 upgrade level increases physical damage against Holy element targets further by 1%."
+    ],
+    [
+      "tr",
+      "24205.png Damned Shadow Shield | For each upgrade level , increases Max HP by 10. Reduces damage received from Holy element enemies by 1%. If upgraded to +7 or higher, reduces damage received from Holy element enemies further by 1%. If upgraded to +9 or higher, reduces damage received from Holy element enemies further by 1%."
+    ],
+    [
+      "h3",
+      "Envenom Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces damage received from Poison element enemies further by 2%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24192.png Envenom Shadow Armor | For each upgrade level , increases Max HP by 10. Increases physical damage against Poison element targets by 1% For every 2 upgrade level increases physical damage against Poison element targets further by 1%."
+    ],
+    [
+      "tr",
+      "24204.png Envenom Shadow Shield | For each upgrade level , increases Max HP by 10. Reduces damage received from Poison element enemies by 1%. If upgraded to +7 or higher, reduces damage received from Poison element enemies further by 1%. If upgraded to +9 or higher, reduces damage received from Poison element enemies further by 1%."
+    ],
+    [
+      "h3",
+      "Flame Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces damage received from Fire element enemies further by 2%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24190.png Flame Shadow Armor | For each upgrade level , increases Max HP by 10. Increases physical damage against Fire element targets by 1% For every 2 upgrade level increases physical damage against Fire element targets further by 1%."
+    ],
+    [
+      "tr",
+      "24202.png Flame Shadow Shield | For each upgrade level , increases Max HP by 10. Reduces damage received from Fire element enemies by 1%. If upgraded to +7 or higher, reduces damage received from Fire element enemies further by 1%. If upgraded to +9 or higher, reduces damage received from Fire element enemies further by 1%."
+    ],
+    [
+      "h3",
+      "Geist Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces damage received from Ghost element enemies further by 2%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24194.png Geist Shadow Armor | For each upgrade level , increases Max HP by 10. Increases physical damage against Ghost element targets by 1% For every 2 upgrade level increases physical damage against Ghost element targets further by 1%."
+    ],
+    [
+      "tr",
+      "24206.png Geist Shadow Shield | For each upgrade level , increases Max HP by 10. Reduces damage received from Ghost element enemies by 1%. If upgraded to +7 or higher, reduces damage received from Ghost element enemies further by 1%. If upgraded to +9 or higher, reduces damage received from Ghost element enemies further by 1%."
+    ],
+    [
+      "h3",
+      "Hallowed Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces damage received from Shadow element enemies further by 2%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24187.png Hallowed Shadow Armor | For each upgrade level , increases Max HP by 10. Increases physical damage against Shadow element targets by 1% For every 2 upgrade level increases physical damage against Shadow element targets further by 1%."
+    ],
+    [
+      "tr",
+      "24199.png Hallowed Shadow Shield | For each upgrade level , increases Max HP by 10. Reduces damage received from Shadow element enemies by 1%. If upgraded to +7 or higher, reduces damage received from Shadow element enemies further by 1%. If upgraded to +9 or higher, reduces damage received from Shadow element enemies further by 1%."
+    ],
+    [
+      "h3",
+      "Saharic Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces damage received from Water element enemies further by 2%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24188.png Saharic Shadow Armor | For each upgrade level , increases Max HP by 10. Increases physical damage against Water element targets by 1% For every 2 upgrade level increases physical damage against Water element targets further by 1%."
+    ],
+    [
+      "tr",
+      "24200.png Saharic Shadow Shield | For each upgrade level , increases Max HP by 10. Reduces damage received from Water element enemies by 1%. If upgraded to +7 or higher, reduces damage received from Water element enemies further by 1%. If upgraded to +9 or higher, reduces damage received from Water element enemies further by 1%."
+    ],
+    [
+      "h3",
+      "Underneath Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces damage received from Earth element enemies further by 2%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24189.png Underneath Shadow Armor | For each upgrade level , increases Max HP by 10. Increases physical damage against Earth element targets by 1% For every 2 upgrade level increases physical damage against Earth element targets further by 1%."
+    ],
+    [
+      "tr",
+      "24201.png Underneath Shadow Shield | For each upgrade level , increases Max HP by 10. Reduces damage received from Earth element enemies by 1%. If upgraded to +7 or higher, reduces damage received from Earth element enemies further by 1%. If upgraded to +9 or higher, reduces damage received from Earth element enemies further by 1%."
+    ],
+    [
+      "h3",
+      "Windy Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces damage received from Wind element enemies further by 2%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24191.png Windy Shadow Armor | For each upgrade level , increases Max HP by 10. Increases physical damage against Wind element targets by 1% For every 2 upgrade level increases physical damage against Wind element targets further by 1%."
+    ],
+    [
+      "tr",
+      "24203.png Windy Shadow Shield | For each upgrade level , increases Max HP by 10. Reduces damage received from Wind element enemies by 1%. If upgraded to +7 or higher, reduces damage received from Wind element enemies further by 1%. If upgraded to +9 or higher, reduces damage received from Wind element enemies further by 1%."
+    ],
+    [
+      "h2",
+      "Racial Set"
+    ],
+    [
+      "h3",
+      "Beholder Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increase experience gained from Formless race enemies by 3%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24059.png Flameguard Shadow Shield | Reduce damage taken from Formless race enemies by 1%. If upgrade level is +7 or higher, reduces damage taken from Formless race enemies further by 1%. If upgrade level is +9 or higher, reduces damage taken from Formless race enemies further by 1%."
+    ],
+    [
+      "tr",
+      "24069.png Beholder Shadow Shoes | Increases physical and magical damage on Formless race targets by 2%. If upgrade level is +7 or higher, increases physical and magical damage on Formless race targets further by 1%. If upgrade level is +9 or higher, increases physical and magical damage on Formless race targets further by 2%."
+    ],
+    [
+      "h3",
+      "Bloody Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increase experience gained from Demi Human race enemies by 3%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24052.png Cranial Shadow Shield | Reduce damage taken from Demi Human race enemies by 1%. If upgrade level is +7 or higher, reduces damage taken from Demi Human race enemies further by 1%. If upgrade level is +9 or higher, reduces damage taken from Demi Human race enemies further by 1%."
+    ],
+    [
+      "tr",
+      "24062.png Bloody Shadow Shoes | Increases physical and magical damage on Demi Human race targets by 2%. If upgrade level is +7 or higher, increases physical and magical damage on Demi Human race targets further by 1%. If upgrade level is +9 or higher, increases physical and magical damage on Demi Human race targets further by 2%."
+    ],
+    [
+      "h3",
+      "Chemical Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increase experience gained from Plant race enemies by 3%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24061.png Cadi Shadow Shield | Reduce damage taken from Plant race enemies by 1%. If upgrade level is +7 or higher, reduces damage taken from Plant race enemies further by 1%. If upgrade level is +9 or higher, reduces damage taken from Plant race enemies further by 1%."
+    ],
+    [
+      "tr",
+      "24064.png Chemical Shadow Shoes | Increases physical and magical damage on Plant race targets by 2%. If upgrade level is +7 or higher, increases physical and magical damage on Plant race targets further by 1%. If upgrade level is +9 or higher, increases physical and magical damage on Plant race targets further by 2%."
+    ],
+    [
+      "h3",
+      "Clamorous Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increase experience gained from Brute race enemies by 3%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24054.png Brutal Shadow Shield | Reduce damage taken from Brute race enemies by 1%. If upgrade level is +7 or higher, reduces damage taken from Brute race enemies further by 1%. If upgrade level is +9 or higher, reduces damage taken from Brute race enemies further by 1%."
+    ],
+    [
+      "tr",
+      "24065.png Clamorous Shadow Shoes | Increases physical and magical damage on Brute race targets by 2%. If upgrade level is +7 or higher, increases physical and magical damage on Brute race targets further by 1%. If upgrade level is +9 or higher, increases physical and magical damage on Brute race targets further by 2%."
+    ],
+    [
+      "h3",
+      "Divine Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increase experience gained from Undead race enemies by 3%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24060.png Requiem Shadow Shield | Reduce damage taken from Undead race enemies by 1%. If upgrade level is +7 or higher, reduces damage taken from Undead race enemies further by 1%. If upgrade level is +9 or higher, reduces damage taken from Undead race enemies further by 1%."
+    ],
+    [
+      "tr",
+      "24070.png Divine Shadow Shoes | Increases physical and magical damage on Undead race targets by 2%. If upgrade level is +7 or higher, increases physical and magical damage on Undead race targets further by 1%. If upgrade level is +9 or higher, increases physical and magical damage on Undead race targets further by 2%."
+    ],
+    [
+      "h3",
+      "Dragoon Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increase experience gained from Dragon race enemies by 3%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24057.png Dragoon Shadow Shield | Reduce damage taken from Dragon race enemies by 1%. If upgrade level is +7 or higher, reduces damage taken from Dragon race enemies further by 1%. If upgrade level is +9 or higher, reduces damage taken from Dragon race enemies further by 1%."
+    ],
+    [
+      "tr",
+      "24071.png Dragoon Shadow Shoes | Increases physical and magical damage on Dragon race targets by 2%. If upgrade level is +7 or higher, increases physical and magical damage on Dragon race targets further by 1%. If upgrade level is +9 or higher, increases physical and magical damage on Dragon race targets further by 2%."
+    ],
+    [
+      "h3",
+      "Fisher Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increase experience gained from Fish race enemies by 3%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24056.png Homers Shadow Shield | Reduce damage taken from Fish race enemies by 1%. If upgrade level is +7 or higher, reduces damage taken from Fish race enemies further by 1%. If upgrade level is +9 or higher, reduces damage taken from Fish race enemies further by 1%."
+    ],
+    [
+      "tr",
+      "24067.png Fisher Shadow Shoes | Increases physical and magical damage on Fish race targets by 2%. If upgrade level is +7 or higher, increases physical and magical damage on Fish race targets further by 1%. If upgrade level is +9 or higher, increases physical and magical damage on Fish race targets further by 2%."
+    ],
+    [
+      "h3",
+      "Insecticide Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increase experience gained from Insect race enemies by 3%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24055.png Gargantua Shadow Shield | Reduce damage taken from Insect race enemies by 1%. If upgrade level is +7 or higher, reduces damage taken from Insect race enemies further by 1%. If upgrade level is +9 or higher, reduces damage taken from Insect race enemies further by 1%."
+    ],
+    [
+      "tr",
+      "24066.png Insecticide Shadow Shoes | Increases physical and magical damage on Insect race targets by 2%. If upgrade level is +7 or higher, increases physical and magical damage on Insect race targets further by 1%. If upgrade level is +9 or higher, increases physical and magical damage on Insect race targets further by 2%."
+    ],
+    [
+      "h3",
+      "Seraphim Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increase experience gained from Angel race enemies by 3%."
+    ],
+    [
+      "tr",
+      "Item | Effect"
+    ],
+    [
+      "tr",
+      "24058.png Satanic Shadow Shield | Reduce damage taken from Angel race enemies by 1%. If upgrade level is +7 or higher, reduces damage taken from Angel race enemies further by 1%. If upgrade level is +9 or higher, reduces damage taken from Angel race enemies further by 1%."
+    ],
+    [
+      "tr",
+      "24068.png Seraphim Shadow Shoes | Increases physical and magical damage on Angel race targets by 2%. If upgrade level is +7 or higher, increases physical and magical damage on Angel race targets further by 1%. If upgrade level is +9 or higher, increases physical and magical damage on Angel race targets further by 2%."
+    ],
+    [
+      "h3",
+      "All Race Set"
+    ],
+    [
+      "li",
+      "24342.png All Race Shadow Shield"
+    ],
+    [
+      "li",
+      "24341.png All Race Shadow Shoes"
+    ],
+    [
+      "h2",
+      "Size Set"
+    ],
+    [
+      "h3",
+      "Small Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases Max HP and Max SP by 1%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24074.png Small Shadow Armor | Reduces physical and magic damage taken from Small monster by 2%. If upgrade level is +7 or higher, reduces physical and magic damage taken from Small monster by 1%. If upgrade level is +9 or higher, reduces physical and magic damage taken from Small monster by an additional 2%."
+    ],
+    [
+      "tr",
+      "24077.png Small Shadow Weapon | Increases physical and magic damage to Small monster by 2%. If upgrade level is +7 or higher, increases physical and magic damage to Small monster by 1%. If upgrade level is +9 or higher, increases physical and magic damage to Small monster by an additional 2%."
+    ],
+    [
+      "h3",
+      "Medium Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases Max HP and Max SP by 1%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24073.png Medium Shadow Armor | Reduces physical and magic damage taken from Medium monster by 2%. If upgrade level is +7 or higher, reduces physical and magic damage taken from Medium monster by 1%. If upgrade level is +9 or higher, reduces physical and magic damage taken from Medium monster by an additional 2%."
+    ],
+    [
+      "tr",
+      "24076.png Medium Shadow Weapon | Increases physical and magic damage to Medium monster by 2%. If upgrade level is +7 or higher, increases physical and magic damage to Medium monster by 1%. If upgrade level is +9 or higher, increases physical and magic damage to Medium monster by an additional 2%."
+    ],
+    [
+      "h3",
+      "Large Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases Max HP and Max SP by 1%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24072.png Large Shadow Armor | Reduces physical and magic damage taken from Large monster by 2%. If upgrade level is +7 or higher, reduces physical and magic damage taken from Large monster by 1%. If upgrade level is +9 or higher, reduces physical and magic damage taken from Larde monster by an additional 2%."
+    ],
+    [
+      "tr",
+      "24075.png Large Shadow Weapon | Increases physical and magic damage to Large monster by 2%. If upgrade level is +7 or higher, increases physical and magic damage to Large monster by 1%. If upgrade level is +9 or higher, increases physical and magic damage to Large monster by an additional 2%."
+    ],
+    [
+      "h3",
+      "Infinity Shadow"
+    ],
+    [
+      "li",
+      "101862.png Infinity Shadow Selection Box allows the player to choose which equip they wanted to get."
+    ],
+    [
+      "li",
+      "101311.png Infinity Shadow Spellbook can be used to gives 1-2 random options without changing the refinement level."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24386.png Infinity Shadow Weapon | For every 3 upgrade level , increases physical and magic damage against all size monster by 1%. For every 3 upgrade level , reduces physical and magic damage taken from all size monster by 1%. If upgraded to +10 or higher, nullifies weapon size penalty."
+    ],
+    [
+      "tr",
+      "24733.png Infinity Shadow Shield | For every 3 upgrade level , increases physical and magic damage against all size monster by 1%. For every 3 upgrade level , reduces physical and magic damage taken from all size monster by 1%. If upgraded to +10 or higher, nullifies weapon size penalty."
+    ],
+    [
+      "h3",
+      "Perfect Size Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases Max HP and Max SP by 2%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24425.png Perfect Size Shadow Weapon | For each upgrade level , increases ATK by 3. Increases physical and magic damage against all size monster by 2%. If upgraded to +7 or higher, increases physical and magic damage against all size monster by 2%. If upgraded to +9 or higher, increases physical and magic damage against all size monster by 3%."
+    ],
+    [
+      "tr",
+      "24426.png Perfect Size Shadow Armor | For each upgrade level , increases DEF by 1. Reduces physical and magic damage taken from all size monster by 2%. If upgraded to +7 or higher, reduces physical and magic damage taken from all size monster by 2%. If upgraded to +9 or higher, reduces physical and magic damage taken from all size monster by an additional 3%."
+    ],
+    [
+      "h2",
+      "Bypass Racial, DEF & MDEF Set"
+    ],
+    [
+      "h3",
+      "Penetration Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +54 or higher, increases ignore defense of normal monster by 20%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24432.png Penetration Shadow Weapon | Increases ignore defense to normal monster by 5%. Increases ignore defense by an additional 1% for every 2 refine level."
+    ],
+    [
+      "tr",
+      "24433.png Penetration Shadow Armor | Increases ignore defense to normal monster by 5%. Increases ignore defense by an additional 1% for every 2 refine level."
+    ],
+    [
+      "tr",
+      "24374.png Penetration Shadow Shield | Increases ignore defense to normal monster by 5%. Increases ignore defense by an additional 1% for every 2 refine level."
+    ],
+    [
+      "tr",
+      "24373.png Penetration Shadow Shoes | Increases ignore defense to normal monster by 5%. Increases ignore defense by an additional 1% for every 2 refine level."
+    ],
+    [
+      "tr",
+      "24166.png Penetration Shadow Earring | Increases ignore defense to normal monster by 5%. Increases ignore defense by an additional 1% for every 2 refine level."
+    ],
+    [
+      "tr",
+      "24167.png Penetration Shadow Pendant | Increases ignore defense to normal monster by 5%. Increases ignore defense by an additional 1% for every 2 refine level."
+    ],
+    [
+      "h3",
+      "Full Penetration Set"
+    ],
+    [
+      "p",
+      "100572.png Full Penetration Shadow Mix Box can be used to combine any 10 of these shadow equipment listed below that are refined to +7 or higher, and will results in any 1 of Full Penetration Shadow Armor/Shoes/Earring/Pendant."
+    ],
+    [
+      "li",
+      "Penetration Shadow Equipment"
+    ],
+    [
+      "li",
+      "Racial Defense Bypass Shadow Equipment"
+    ],
+    [
+      "li",
+      "Dual Racial Defense Bypass Shadow Equipment"
+    ],
+    [
+      "p",
+      "101177.png Full Tempenet Shadow Spellbook can be used to gives 1-2 random options without changing the refinement level."
+    ],
+    [
+      "h4",
+      "Full Penetration Armor and Shoes Set"
+    ],
+    [
+      "li",
+      "24663.png Full Penetration Shadow Armor"
+    ],
+    [
+      "li",
+      "24664.png Full Penetration Shadow Shoes"
+    ],
+    [
+      "h4",
+      "Full Penetration Earring and Pendant Set"
+    ],
+    [
+      "li",
+      "24661.png Full Penetration Shadow Earring"
+    ],
+    [
+      "li",
+      "24662.png Full Penetration Shadow Pendant"
+    ],
+    [
+      "h3",
+      "Racial Defense Bypass Shadow"
+    ],
+    [
+      "h3",
+      "Dual Racial Defense Bypass Shadow"
+    ],
+    [
+      "li",
+      "24434.png Executioner Holy Water Shadow Weapon"
+    ],
+    [
+      "li",
+      "24438.png Exorcist Corrupt Shadow Weapon"
+    ],
+    [
+      "li",
+      "24435.png Fishing Insect Shadow Weapon"
+    ],
+    [
+      "li",
+      "24436.png Scissors Hunting Shadow Weapon"
+    ],
+    [
+      "li",
+      "24437.png Vibration Dragon Killer Shadow Weapon"
+    ],
+    [
+      "h3",
+      "Tempest Set"
+    ],
+    [
+      "li",
+      "24423.png Tempest Shadow Weapon"
+    ],
+    [
+      "li",
+      "24424.png Tempest Shadow Armor"
+    ],
+    [
+      "li",
+      "24345.png Tempest Shadow Shield"
+    ],
+    [
+      "li",
+      "24346.png Tempest Shadow Shoes"
+    ],
+    [
+      "li",
+      "24168.png Tempest Shadow Earring"
+    ],
+    [
+      "li",
+      "24169.png Tempest Shadow Pendant"
+    ],
+    [
+      "h3",
+      "Full Tempest Set"
+    ],
+    [
+      "p",
+      "100596.png Full Tempest Shadow Mix Box can be used to combine any 10 of these shadow equipment listed below that are refined to +7 or higher, and will results in any 1 of Full Tempest Shadow Armor/Shoes/Earring/Pendant."
+    ],
+    [
+      "li",
+      "Tempest Shadow Equipment"
+    ],
+    [
+      "li",
+      "Racial Magic Defense Bypass Shadow Equipment"
+    ],
+    [
+      "li",
+      "Dual Racial Magic Defense Bypass Shadow Equipment"
+    ],
+    [
+      "p",
+      "101177.png Full Tempenet Shadow Spellbook can be used to give 1-2 random options without changing the refinement level."
+    ],
+    [
+      "h4",
+      "Full Tempest Armor and Shoes Set"
+    ],
+    [
+      "li",
+      "24667.png Full Tempest Shadow Armor"
+    ],
+    [
+      "li",
+      "24666.png Full Tempest Shadow Shoes"
+    ],
+    [
+      "h4",
+      "Full Tempest Earring and Pendant Set"
+    ],
+    [
+      "li",
+      "24665.png Full Tempest Shadow Earring"
+    ],
+    [
+      "li",
+      "24668.png Full Tempest Shadow Pendant"
+    ],
+    [
+      "h3",
+      "Racial Magic Defense Bypass Shadow"
+    ],
+    [
+      "li",
+      "24176.png Magic Corrupt Shadow Weapon"
+    ],
+    [
+      "li",
+      "24175.png Magic Dragon Killer Shadow Weapon"
+    ],
+    [
+      "li",
+      "24170.png Magic Executioner Shadow Weapon"
+    ],
+    [
+      "li",
+      "24171.png Magic Exorcist Shadow Weapon"
+    ],
+    [
+      "li",
+      "24174.png Magic Fishing Shadow Weapon"
+    ],
+    [
+      "li",
+      "24178.png Magic Holy Water Shadow Weapon"
+    ],
+    [
+      "li",
+      "24172.png Magic Hunting Shadow Weapon"
+    ],
+    [
+      "li",
+      "24173.png Magic Insect Net Shadow Weapon"
+    ],
+    [
+      "li",
+      "24179.png Magic Scissor Shadow Weapon"
+    ],
+    [
+      "li",
+      "24177.png Magic Vibration Shadow Weapon"
+    ],
+    [
+      "h3",
+      "Dual Racial Magic Defense Bypass Shadow"
+    ],
+    [
+      "li",
+      "24431.png Magic Executioner Holy Water Shadow Weapon"
+    ],
+    [
+      "li",
+      "24427.png Magic Exorcist Corrupt Shadow Weapon"
+    ],
+    [
+      "li",
+      "24430.png Magic Fishing Insect Shadow Weapon"
+    ],
+    [
+      "li",
+      "24429.png Magic Scissors Hunting Shadow Weapon"
+    ],
+    [
+      "li",
+      "24428.png Magic Vibration Dragon Killer Shadow Weapon"
+    ],
+    [
+      "h2",
+      "Liberation Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases physical damage on Boss monsters by 5%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24053.png Safeguard Shadow Shield | Max HP + 10 per upgrade level of the item. Reduces damage taken from Boss enemies by 1%. If upgrade level is +7 or higher, reduces damage taken from Boss enemies by an additional 1%. If upgrade level is +9 or higher, reduces damage taken from Boss enemies by an additional 1%."
+    ],
+    [
+      "tr",
+      "24063.png Liberation Shadow Shoes | Max HP + 10 per upgrade level of the item. Increases physical damage on Boss monsters by 2%. If upgrade level is +7 or higher, increases physical damage on Boss monsters by an additional 1%. If upgrade level is +9 or higher, increases physical damage on Boss monsters by an additional 2%."
+    ],
+    [
+      "h2",
+      "Experience Set"
+    ],
+    [
+      "h3",
+      "Beginner's Shadow Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases the experience given from monsters by 10%."
+    ],
+    [
+      "li",
+      "Increases the experience given from monsters by an additional 10% if the sum of the upgrade levels of the set is 15 or higher."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24211.png Beginner's Shadow Shield | Increases experience gained from enemies by 1% per uprade level."
+    ],
+    [
+      "tr",
+      "24210.png Beginner's Shadow Shoes | Increases experience gained from enemies by 1% per uprade level."
+    ],
+    [
+      "li",
+      "Note: Has Max Level of 49, before it unequips automatically."
+    ],
+    [
+      "h3",
+      "Rookie's Shadow Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases the experience given from monsters by 5%."
+    ],
+    [
+      "li",
+      "Increases the experience given from monsters by an additional 5% if the sum of the upgrade levels of the set is 15 or higher."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24213.png Rookie's Shadow Shield | Increases experience gained from enemies by 1% per 2 uprade levels."
+    ],
+    [
+      "tr",
+      "24212.png Rookie's Shadow Shoes | Increases experience gained from enemies by 1% per 2 upgrade levels."
+    ],
+    [
+      "li",
+      "Note: Level range is 50-99, the cap is unspecified in item description."
+    ],
+    [
+      "h3",
+      "Advanced Shadow Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases the experience given from monsters by 2%."
+    ],
+    [
+      "li",
+      "Increases the experience given from monsters by an additional 2% if the sum of the upgrade levels of the set is 15 or higher."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24215.png Advanced Shadow Shield | Increases experience gained from enemies by 1% per 3 uprade levels."
+    ],
+    [
+      "tr",
+      "24214.png Advanced Shadow Shoes | Increases experience gained from enemies by 1% per 3 uprade levels."
+    ],
+    [
+      "h3",
+      "Experience Shadow"
+    ],
+    [
+      "p",
+      "101309.png Experience Shadow Spellbook can be used to give 1-2 random options without changing the refinement level."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24770.png Experience Shadow Weapon | "
+    ],
+    [
+      "tr",
+      "24683.png Experience Shadow Shield | "
+    ],
+    [
+      "h2",
+      "Skill Boosting Set"
+    ],
+    [
+      "h3",
+      "Swordman Class"
+    ],
+    [
+      "h4",
+      "Swordman Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Attack Power +1%."
+    ],
+    [
+      "li",
+      "Max HP +1%."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +10 or higher,"
+    ],
+    [
+      "li",
+      "Attack Power +2%."
+    ],
+    [
+      "li",
+      "Max HP +2%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24246.png Swordman Shadow Earring | Reduces SP cost of Bash by 20%. For each upgrade level of Swordman Shadow Earring, reduces SP cost of Bash by an additional 3%."
+    ],
+    [
+      "tr",
+      "24250.png Swordman Shadow Pendant | Increases the damage of Magnum Break by 20%. For each upgrade level of Swordman Shadow Pendant, increases Magnum Break damage by an additional 5%."
+    ],
+    [
+      "h4",
+      "Knight Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces the SP cost of Pierce by 20%"
+    ],
+    [
+      "li",
+      "Increases the damage of Bowling Bash by 20%"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24269.png Knight Shadow Armor | Reduces SP cost of Bowling Bash by 20%. For each upgrade level of Knight Shadow Armor, reduces SP cost of Bowling Bash by an additional 3%."
+    ],
+    [
+      "tr",
+      "24256.png Knight Shadow Shoes | Increases the damage of Pierce by 20%. For each upgrade level of Knight Shadow Shoes, increases Pierce damage by an additional 5%."
+    ],
+    [
+      "h4",
+      "Firebreath Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases Max HP % by half the sum of upgrade levels for the items in the set."
+    ],
+    [
+      "li",
+      "Increases Max SP % by half the sum of upgrade levels for the items in the set."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24449.png Firebreath Weapon Shadow | Increases long-ranged damage on targets by 3%. If upgrade level is +7 or higher, increases long-ranged damage on targets by an additional 3%. If upgrade level is +9 or higher, increases long-ranged damage on targets by an additional 4%."
+    ],
+    [
+      "tr",
+      "24450.png Firebreath Pendant Shadow | Increases damage of Dragon Breath by 5%. Increases damage of Dragon Breath by an additional 2% per 2 upgrade levels."
+    ],
+    [
+      "tr",
+      "24451.png Firebreath Earring Shadow | Reduces SP cost of Dragon Breath by 2%. Reduces SP cost of Dragon Breath by an additional 1% per 2 upgrade levels."
+    ],
+    [
+      "h4",
+      "Firebreath Weapon and Rune Knight Shield Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increase Dragon Breath damage % by the sum of upgrade levels for the items in the set."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24449.png Firebreath Weapon Shadow | Increases long-ranged damage on targets by 3%. If upgrade level is +7 or higher, increases long-ranged damage on targets by an additional 3%. If upgrade level is +9 or higher, increases long-ranged damage on targets by an additional 4%."
+    ],
+    [
+      "tr",
+      "24301.png Rune Knight Shield Shadow | When casting Enchant Blade , increase ASPD by 1% per upgrade level for 50 seconds. If upgrade level is +7 or higher, when casting Enchant Blade , increases ASPD by an additional + 1 for 50 seconds. If upgrade level is +9 or higher, when casting Enchant Blade , increases ASPD by an additional + 1 for 50 seconds."
+    ],
+    [
+      "h4",
+      "Rune Knight Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduce SP cost of Sonic Wave by 20%."
+    ],
+    [
+      "li",
+      "Adds a ?% chance of casting Level 3 Ignition Break on the target when performing a physical attack."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24288.png Rune Knight Weapon Shadow | Increases the damage of Sonic Wave by 20% For each upgrade level of Rune Knight Weapon Shadow, increases Sonic Wave damage by 5%"
+    ],
+    [
+      "tr",
+      "24301.png Rune Knight Shield Shadow | When casting Enchant Blade , increase attack speed for 50 seconds. Additionally reduces after attack delay by (upgrade level)% If upgrade level 7 or higher, ASPD + 1 If upgrade level 9 or higher, Additional ASPD + 1"
+    ],
+    [
+      "h4",
+      "Crusader Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces the SP cost of Grand Cross by 20%"
+    ],
+    [
+      "li",
+      "Increases the damage of Holy Cross by 20%"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24270.png Crusader Shadow Armor | Increases the damage of Grand Cross by 20%. For each upgrade level of Knight Shadow Armor, increases Grand Cross damage by an additional 5%."
+    ],
+    [
+      "tr",
+      "24257.png Crusader Shadow Shoes | Reduces SP cost of Holy Cross by 20%. For each upgrade level of Crusader Shadow Shoes, reduces SP cost of Holy Cross by an additional 3%."
+    ],
+    [
+      "h4",
+      "Royal Guard Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduce SP cost of Cannon Spear by 20%."
+    ],
+    [
+      "li",
+      "Enables Level 3 Synthesized Shield."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24289.png Royal Guard Weapon Shadow | Increases the damage of Cannon Spear by 20% For each upgrade level of Royal Guard Weapon Shadow, increases Cannon Spear damage by 5%"
+    ],
+    [
+      "tr",
+      "24302.png Royal Guard Shield Shadow | Increases the damage of Earth Drive by 20% For each upgrade level of Royal Guard Weapon Shadow, increases Earth Drive damage by 5%"
+    ],
+    [
+      "h3",
+      "Mage Class"
+    ],
+    [
+      "h4",
+      "Mage Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Magic Attack Power +1%."
+    ],
+    [
+      "li",
+      "Max SP +1%."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +10 or higher,"
+    ],
+    [
+      "li",
+      "Magic Attack Power +2%."
+    ],
+    [
+      "li",
+      "Max SP +2%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24249.png Magician Shadow Earring | Reduces Variable Casting Time of Fire Bolt , Cold Bolt and Lightning Bolt by 20%. For each upgrade level of Magician Shadow Earring, reduces Variable Casting Time of Fire Bolt , Cold Bolt and Lightning Bolt by an additional 3%."
+    ],
+    [
+      "tr",
+      "24254.png Magician Shadow Pendant | Increases the damage of Fire Wall by 50%. For each upgrade level of Magician Shadow Pendant, increases Fire Wall damage by an additional 5%."
+    ],
+    [
+      "h4",
+      "Wizard Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases the damage of Meteor Storm, Storm Gust, and Lord of Vermilion by 20%."
+    ],
+    [
+      "li",
+      "Reduces Variable Casting Time of Jupitel Thunder by 40%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24277.png Wizard Shadow Armor | Increases the damage of Jupitel Thunder by 20%. For each upgrade level of Wizard Shadow Armor, increases Jupitel Thunder damage by an additional 5%."
+    ],
+    [
+      "tr",
+      "24264.png Wizard Shadow Shoes | Reduces Variable Casting Time of Meteor Storm , Storm Gust , and Lord of Vermilion by 20%. For each upgrade level of Wizard Shadow Shoes, Reduces Variable Casting Time of Meteor Storm , Storm Gust , and Lord of Vermilion by an additional 3%."
+    ],
+    [
+      "h4",
+      "Sage Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces Variable Casting Time of Heaven's Drive by 40%."
+    ],
+    [
+      "li",
+      "When equipped by a Sage , Magic Attack Power +3%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24265.png Sage Shadow Shoes | Increases the damage of Heaven's Drive by 20% For each upgrade level of Sage Shadow Shoes, increases Heaven's Drive damage by 5%"
+    ],
+    [
+      "tr",
+      "24278.png Sage Shadow Armor | When casting Hindsight , increase attack speed for 50 seconds. Additionally reduces after attack delay by (upgrade level)% If upgrade level 7 or higher, ASPD + 1 If upgrade level 9 or higher, Additional ASPD + 1"
+    ],
+    [
+      "h4",
+      "Warlock Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces cool down of Drain Life by 1 second."
+    ],
+    [
+      "li",
+      "Reduces cool down of Earth Strain by 4 seconds."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24296.png Warlock Weapon Shadow | Increases the damage of Drain Life by 20%. For each upgrade level of Warlock Weapon Shadow}, increases Drain Life damage by an additional 5%."
+    ],
+    [
+      "tr",
+      "24309.png Warlock Shield Shadow | Increases the damage of Earth Strain by 20%. For each upgrade level of Warlock Shield Shadow, increases Earth Strain damage by an additional 5%."
+    ],
+    [
+      "h4",
+      "Sorcerer Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases the damage of Diamond Dust and Earth Grave by 20%"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24297.png Sorcerer Weapon Shadow | Reduces cool down of Diamond Dust by 1 second. For each upgrade level of Sorcerer Weapon Shadow, reduces cool down of Diamond Dust by 0.3 Seconds."
+    ],
+    [
+      "tr",
+      "24310.png Sorcerer Shield Shadow | Reduces cool down of Earth Grave by 1 second. For each upgrade level of Sorcerer Shield Shadow, reduces cool down of Earth Grave by 0.3 Seconds."
+    ],
+    [
+      "h3",
+      "Archer Class"
+    ],
+    [
+      "h4",
+      "Archer Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Attack Power +1%."
+    ],
+    [
+      "li",
+      "Max HP +1%."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +10 or higher,"
+    ],
+    [
+      "li",
+      "Attack Power +2%."
+    ],
+    [
+      "li",
+      "Max HP +2%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "28392.png Archer Earring Shadow | When casting Double Strafe has a 20% chance of increasing Attack Power and Hit + 30 for 5 seconds For each upgrade level of Archer Earring Shadow, Attack Power and Hit + 10"
+    ],
+    [
+      "tr",
+      "24255.png Archer Shadow Pendant | Increases the damage of Arrow Shower by 20%. For each upgrade level of Archer Shadow Pendant, increases Arrow Shower damage by an additional 5%."
+    ],
+    [
+      "h4",
+      "Hunter Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces the SP Cost of Claymore Trap by 20%"
+    ],
+    [
+      "li",
+      "When equipped by class Hunter, Increases Physical and Magical Damage to all monster Sizes by 3%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24279.png Hunter Shadow Armor | Increases the damage of Claymore Trap and Land Mine by 20%. For each upgrade level of Hunter Shadow Armor, increases Claymore Trap and Land Mine damage by an additional 5%."
+    ],
+    [
+      "tr",
+      "24266.png Hunter Shadow Shoes | Increases the damage of Blitz Beat by 20%. For each upgrade level of Hunter Shadow Shoes, increases Blitz Beat damage by an additional 5%."
+    ],
+    [
+      "h4",
+      "Bard Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "When casting Amp"
+    ],
+    [
+      "li",
+      "Increases Attack Speed"
+    ],
+    [
+      "li",
+      "Increases Movement Speed"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24280.png Bard Armor Shadow | When casting Unchained Serenade , Magic Strings , Impressive Riff , Song of Lutie or Perfect Tablature Recover 5sp every 5 seconds for 30 seconds."
+    ],
+    [
+      "tr",
+      "24267.png Bard Shadow Shoes | Increases Attack based on the skill level of Music Lessons . If upgrade level 6 or higher: For each upgrade level of Bard Shadow Shoes, Increases Attack based on the skill level of Music Lessons ."
+    ],
+    [
+      "h4",
+      "Dancer Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "When casting Amp"
+    ],
+    [
+      "li",
+      "Increases Attack Speed"
+    ],
+    [
+      "li",
+      "Increases Movement Speed"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24281.png Dancer Armor Shadow | When casting Slow Grace , Gypsy's Kiss , Lady Luck , Focus Ballet or Hip Shaker Recover 5sp every 5 seconds for 30 seconds."
+    ],
+    [
+      "tr",
+      "24268.png Dancer Shadow Shoes | Increases Attack based on the skill level of Dance Lessons . If upgrade level 6 or higher: For each upgrade level of Dancer Shadow Shoes, Increases Attack based on the skill level of Dance Lessons ."
+    ],
+    [
+      "h4",
+      "Ranger Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases the damage of Aimed Bolt and Bomb Cluster by 20%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24311.png Ranger Shield Shadow | Reduces the SP Cost of Aimed Bolt by 20% For each upgrade level of Ranger Shield Shadow, Reduces the SP Cost of Aimed Bolt by an additional 5%."
+    ],
+    [
+      "tr",
+      "24298.png Ranger Weapon Shadow | Increases the damage of Bomb Cluster by 20%. For each upgrade level of Ranger Weapon Shadow, increases Bomb Cluster damage by an additional 5%."
+    ],
+    [
+      "h4",
+      "Maestro Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Maximum HP increased by 2%."
+    ],
+    [
+      "li",
+      "Maximum SP increased by 2%."
+    ],
+    [
+      "li",
+      "Ranged Physical Attack increased by 1% for every 2 points into Music Lessons."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24299.png Maestro Weapon Shadow | Maximum HP increased by 3%. For each upgrade level of Maestro Weapon Shadow, Increase DEF by multiplying the shadow weapon upgrade by the amount of skill points in Maestro only performance skills Echo Song , Harmonize , and Windmill Rush ."
+    ],
+    [
+      "tr",
+      "24312.png Maestro Shield Shadow | Maximum SP increased by 3%. For each upgrade level of Maestro Weapon Shadow, Increase mDEF by multiplying the shadow weapon upgrade by the amount of skill points in Maestro only performance skills Echo Song , Harmonize , and Windmill Rush ."
+    ],
+    [
+      "h4",
+      "Wanderer Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Maximum HP increased by 2%."
+    ],
+    [
+      "li",
+      "Maximum SP increased by 2%."
+    ],
+    [
+      "li",
+      "Ranged Physical Attack increased by 1% for every 2 points into Dance Lessons."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24300.png Wanderer Weapon Shadow | Maximum HP increased by 3%. For each upgrade level of Wanderer Weapon Shadow, Increase DEF by multiplying the shadow weapon upgrade by the amount of skill points in Wanderer only performance skills Moonlight Serenade , Swing Dance , and Lover Symphony ."
+    ],
+    [
+      "tr",
+      "24313.png Wanderer Shield Shadow | Maximum SP increased by 3%. For each upgrade level of Wanderer Weapon Shadow, Increase mDEF by multiplying the shadow weapon upgrade by the amount of skill points in Wanderer only performance skills Moonlight Serenade , Swing Dance , and Lover Symphony ."
+    ],
+    [
+      "h3",
+      "Merchant Class"
+    ],
+    [
+      "h4",
+      "Merchant Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Attack Power +1%."
+    ],
+    [
+      "li",
+      "Max HP +1%."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +10 or higher,"
+    ],
+    [
+      "li",
+      "Attack Power +2%."
+    ],
+    [
+      "li",
+      "Max HP +2%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24247.png Merchant Shadow Earring | Increases the damage of Mammonite by 20%. For each upgrade level of Merchant Shadow Earring, increases Mammonite damage by an additional 5%."
+    ],
+    [
+      "tr",
+      "24251.png Merchant Shadow Pendant | Increases the damage of Cart Revolution by 20%. For each upgrade level of Merchant Shadow Pendant, increases Cart Revolution damage by an additional 5%."
+    ],
+    [
+      "h4",
+      "Blacksmith Set"
+    ],
+    [
+      "h4",
+      "Alchemist Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24272.png Alchemist Shadow Armor | "
+    ],
+    [
+      "tr",
+      "24259.png Alchemist Shadow Shoes | "
+    ],
+    [
+      "h4",
+      "Mechanic Set"
+    ],
+    [
+      "h4",
+      "Geneticist Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces cooldown of Cart Tornado by 1 second."
+    ],
+    [
+      "li",
+      "Max HP + 2%."
+    ],
+    [
+      "li",
+      "Reduces variable casting time of Geneticist Cart Boost by 100%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24291.png Geneticist Shadow Weapon | Increases the damage of Cart Tornado by 20%. For each upgrade level of Geneticist Shadow Weapon, increases Cart Tornado damage by an additional 5%."
+    ],
+    [
+      "tr",
+      "24304.png Geneticist Shadow Shield | Increases Def by Upgrade Level x (Total Skill Level of Cart Cannon + Cart Tornado + Geneticist Cart Boost )."
+    ],
+    [
+      "h3",
+      "Thief Class"
+    ],
+    [
+      "h4",
+      "Thief Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Attack Power +1%."
+    ],
+    [
+      "li",
+      "Max HP +1%."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +10 or higher,"
+    ],
+    [
+      "li",
+      "Attack Power +2%."
+    ],
+    [
+      "li",
+      "Max HP +2%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "28392.png Thief Earring Shadow | When casting Stone Fling has a 20% chance of increasing Attack Power and Flee + 30 for 5 seconds For each upgrade level of Thief Earring Shadow, Attack Power and Flee + 10"
+    ],
+    [
+      "tr",
+      "24255.png Thief Shadow Pendant | Increases the damage of Envenom by 20%. For each upgrade level of Thief Shadow Pendant, increases Envenom damage by an additional 5%."
+    ],
+    [
+      "h4",
+      "Assassin Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces the SP cost of Grimtooth by 20%."
+    ],
+    [
+      "li",
+      "Increases the damage of Sonic Blow by 20%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24275.png Assassin Shadow Armor | Reduces SP cost of Sonic Blow by 20%. For each upgrade level of Assassin Shadow Armor, reduces SP cost of Sonic Blow by an additional 3%."
+    ],
+    [
+      "tr",
+      "24262.png Assassin Shadow Shoes | Increases the damage of Grimtooth by 20%. For each upgrade level of Assassin Shadow Shoes, increases Grimtooth damage by an additional 5%."
+    ],
+    [
+      "h4",
+      "Ripperslasher Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces the SP cost of Grimtooth by 20%."
+    ],
+    [
+      "li",
+      "Increases the damage of Sonic Blow by 20%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24545.png Ripperslasher Shadow Weapon | Increases ranged physical damage by 3%. If upgrade level is +7 or higher, increases ranged physical damage by 3%. If upgrade level is +9 or higher, increases ranged physical damage by an additional 4%"
+    ],
+    [
+      "tr",
+      "24547.png Ripperslasher Shadow Earring | Increases physical damage to against all size monster by 3%. For every 2 upgrade level , increases physical damage to against all size monster by 1%."
+    ],
+    [
+      "tr",
+      "24546.png Ripperslasher Shadow Pendant | Increases Cross Ripper Slasher damage by 5%. For every 2 upgrade level , increases Cross Ripper Slasher by 2%."
+    ],
+    [
+      "h4",
+      "Rolling Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces the SP cost of Grimtooth by 20%."
+    ],
+    [
+      "li",
+      "Increases the damage of Sonic Blow by 20%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24536.png Rolling Shadow Armor | Increases Rolling Cutter damage by 5%. For every 2 upgrade level , increases Rolling Cutter by 2%. For each upgrade level , increases Max HP by 10."
+    ],
+    [
+      "tr",
+      "24537.png Rolling Shadow Shield | Increases physical damage to against all size monster by 3%. For each upgrade level , increases Max HP by 10. If upgrade level is +7 or higher, increases physical damage to against all size monster by 3%. If upgrade level is +9 or higher, increases physical damage to against all size monster by an additional 4%"
+    ],
+    [
+      "tr",
+      "24538.png Rolling Shadow Shoes | Reduces Rolling Cutter SP consumption by 2%. For each upgrade level , reduces Rolling Cutter SP consumption by an additional 1%. For each upgrade level , increases Max HP by 10."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h4",
+      "Guillotine Cross Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases the damage of Dark Illusion by 20%."
+    ],
+    [
+      "li",
+      "Adds a 1% chance of casting Level 1 Dark Claw on the target when performing a physical attack."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24294.png Guillotine Cross Shadow Weapon | Reduces SP cost of Dark Illusion by 20%. For each upgrade level of Guillotine Cross Shadow Weapon, reduces SP cost of Dark Illusion by an additional 3%."
+    ],
+    [
+      "tr",
+      "24307.png Guillotine Cross Shadow Shield | Reduces cooldown of Dark Claw by 10 seconds. For each upgrade level , reduces cooldown of Dark Claw by an additional 2 seconds."
+    ],
+    [
+      "h4",
+      "Rogue Set"
+    ],
+    [
+      "h4",
+      "Shadow Chaser Set"
+    ],
+    [
+      "h3",
+      "Acolyte Class"
+    ],
+    [
+      "h4",
+      "Acolyte Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Magic Attack Power +1%."
+    ],
+    [
+      "li",
+      "Max SP +1%."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +10 or higher,"
+    ],
+    [
+      "li",
+      "Magic Attack Power +2%."
+    ],
+    [
+      "li",
+      "Max SP +2%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24248.png Acolyte Shadow Earring | Reduces SP cost of Heal by 20%. Reduces SP cost of Heal by an additional 3% per upgrade level of the item."
+    ],
+    [
+      "tr",
+      "24252.png Acolyte Shadow Pendant | Increases the damage of Holy Light by 50%. Increases the damage of Holy Light by 10% per upgrade level of the item."
+    ],
+    [
+      "h4",
+      "Priest Set"
+    ],
+    [
+      "li",
+      "Magic Attack Power +3%."
+    ],
+    [
+      "li",
+      "Reduces the variable cast time of Magnus Exorcismus by 40%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24260.png Priest Shadow Shoes | Reduces the SP cost of Lex Aeterna and Kyrie Eleison by 20% Reduces the SP cost of Lex Aeterna and Kyrie Eleison by an additional 3% per upgrade level of the item."
+    ],
+    [
+      "tr",
+      "24273.png Priest Shadow Armor | Increases the damage of Magnus Exorcismus by 20% Increases damage of Magnus Exorcismus by 5% per upgrade level of the item."
+    ],
+    [
+      "h4",
+      "Arch Bishop Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases the damage of Duple Light by 20%."
+    ],
+    [
+      "li",
+      "Reduces cooldown of Adoramus by 1 second."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24292.png Arch Bishop Shadow Weapon | Increases the damage of Duple Light by 20%. Increases damage of Duple Light by 5% per upgrade level of the item."
+    ],
+    [
+      "tr",
+      "24305.png Arch Bishop Shadow Shield | Increases the damage of Adoramus by 20%. Increases damage of Adoramus by 5% per upgrade level of the item."
+    ],
+    [
+      "h4",
+      "Monk Set"
+    ],
+    [
+      "h4",
+      "Sura Set"
+    ],
+    [
+      "h3",
+      "Gunslinger Class"
+    ],
+    [
+      "h4",
+      "Gunslinger Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Stats + 3"
+    ],
+    [
+      "li",
+      "Max HP + 2%"
+    ],
+    [
+      "li",
+      "Max SP + 2%"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 10%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24283.png Gunslinger Shadow Weapon | Increases ASPD by 1. For every level of Snake Eyes , increases ignore defense by 3%. For each upgrade level , increases ignore defense by 3%. If upgrade level is +7 or higher, increases ranged physical damage by 3%. If upgrade level is +9 or higher, increases ranged physical damage by an additional 5%"
+    ],
+    [
+      "tr",
+      "24319.png Gunslinger Shadow Shield | Increases Critical Damage by 5%. For every level of Single Action , increases CRIT by 2. For each upgrade level , increases CRIT by an additional 1. If upgrade level is +7 or higher, increases critical damage by 2%. If upgrade level is +9 or higher, increases critical damage by an additional 3%"
+    ],
+    [
+      "h4",
+      "Rebellion Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces cooldown of Hit Barrel by 4 seconds."
+    ],
+    [
+      "li",
+      "Reduces cooldown of God's Hammer by 2 seconds."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24402.png Rebellion Shadow Armor | Reduces cooldown of Hit Barrel by 1 second. For every 2 upgrade levels, reduces cooldown of Hit Barrel by an additional 1 second."
+    ],
+    [
+      "tr",
+      "24405.png Rebellion Shadow Shoes | Increases the damage of God's Hammer by 20%. For each upgrade level of Rebellion Shadow Shoes, increases God's Hammer damage by an additional 5%."
+    ],
+    [
+      "h4",
+      "Gunslinger & Rebellion Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Stats + 7"
+    ],
+    [
+      "li",
+      "Max HP + 2%"
+    ],
+    [
+      "li",
+      "Max SP + 2%"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24283.png Gunslinger Shadow Weapon | Increases ASPD by 1. For every level of Snake Eyes , increases ignore defense by 3%. For each upgrade level , increases ignore defense by 3%. If upgrade level is +7 or higher, increases ranged physical damage by 3%. If upgrade level is +9 or higher, increases ranged physical damage by an additional 5%"
+    ],
+    [
+      "tr",
+      "24319.png Gunslinger Shadow Shield | Increases Critical Damage by 5%. For every level of Single Action , increases CRIT by 2. For each upgrade level , increases CRIT by an additional 1. If upgrade level is +7 or higher, increases critical damage by 2%. If upgrade level is +9 or higher, increases critical damage by an additional 3%"
+    ],
+    [
+      "tr",
+      "24402.png Rebellion Shadow Armor | Reduces cooldown of Hit Barrel by 1 second. For every 2 upgrade levels, reduces cooldown of Hit Barrel by an additional 1 second."
+    ],
+    [
+      "tr",
+      "24405.png Rebellion Shadow Shoes | Increases the damage of God's Hammer by 20%. For each upgrade level of Rebellion Shadow Shoes, increases God's Hammer damage by an additional 5%."
+    ],
+    [
+      "h3",
+      "Ninja Class"
+    ],
+    [
+      "h4",
+      "Ninja Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Stats + 3"
+    ],
+    [
+      "li",
+      "Max HP + 2%"
+    ],
+    [
+      "li",
+      "Max SP + 2%"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 10%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24285.png Ninja Shadow Weapon | Increases ATK and MATK by 3%. Reduces Kunai Explosion cooldown by 2 seconds. For every level of Ninja Mastery , increases MATK by 3%. If upgrade level is +7 or higher, increases ATK and MATK by 3%. If upgrade level is +9 or higher, increases ATK and MATK by an additional 4%"
+    ],
+    [
+      "tr",
+      "24314.png Ninja Shadow Shield | Increases ASPD by 1. For every level of Dagger Throwing Practice , increases ATK by 3. If Ninja Aura buff is active, increases ASPD by 1 for 50 seconds. For each upgrade level , increases ignore physical and magical defense by 4%. If upgrade level is +7 or higher, increases ignore physical and magical defense by 10%. If upgrade level is +9 or higher, increases ignore physical and magical defense by an additional 10%"
+    ],
+    [
+      "h4",
+      "Kagerou Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases ranged-physical damage by 5%."
+    ],
+    [
+      "li",
+      "Reduces the cooldown of Cross Slash by 1 second."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24403.png Kagerou Shadow Armor | Increases the damage of Swirling Petal by 20%. For each upgrade level , increases the damage of Swirling Petal by an additional 5%."
+    ],
+    [
+      "tr",
+      "24406.png Kagerou Shadow Shoes | Increases the damage of Kunai Splash by 20%. For each upgrade level , increases the damage of Kunai Splash by an additional 5%."
+    ],
+    [
+      "h4",
+      "Ninja & Kagerou Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Stats + 7"
+    ],
+    [
+      "li",
+      "Max HP + 3%"
+    ],
+    [
+      "li",
+      "Max SP + 3%"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24285.png Ninja Shadow Weapon | Increases ATK and MATK by 3%. Reduces Kunai Explosion cooldown by 2 seconds. For every level of Ninja Mastery , increases MATK by 3%. If upgrade level is +7 or higher, increases ATK and MATK by 3%. If upgrade level is +9 or higher, increases ATK and MATK by an additional 4%"
+    ],
+    [
+      "tr",
+      "24314.png Ninja Shadow Shield | Increases ASPD by 1. For every level of Dagger Throwing Practice , increases ATK by 3. If Ninja Aura buff is active, increases ASPD by 1 for 50 seconds. For each upgrade level , increases ignore physical and magical defense by 4%. If upgrade level is +7 or higher, increases ignore physical and magical defense by 10%. If upgrade level is +9 or higher, increases ignore physical and magical defense by an additional 10%"
+    ],
+    [
+      "tr",
+      "24403.png Kagerou Shadow Armor | Increases the damage of Swirling Petal by 20%. For each upgrade level , increases the damage of Swirling Petal by an additional 5%."
+    ],
+    [
+      "tr",
+      "24406.png Kagerou Shadow Shoes | Increases the damage of Kunai Splash by 20%. For each upgrade level , increases the damage of Kunai Splash by an additional 5%."
+    ],
+    [
+      "h4",
+      "Oboro Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases ranged-physical damage by 5%."
+    ],
+    [
+      "li",
+      "Reduces the cooldown of Cross Slash by 1 second."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24404.png Oboro Shadow Armor | Increases Flaming Petals , Freezing Spear , and Wind Blade damage by 20%. For each upgrade level , increases Flaming Petals , Freezing Spear , and Wind Blade damage by an additional 5%."
+    ],
+    [
+      "tr",
+      "24407.png Oboro Shadow Shoes | Reduces Illusion-Shadow cooldown by 2 second. For every 2 upgrade level , reduces Illusion-Shadow cooldown by an additional 1 second."
+    ],
+    [
+      "h4",
+      "Ninja & Oboro Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Stats + 7"
+    ],
+    [
+      "li",
+      "Max HP + 3%"
+    ],
+    [
+      "li",
+      "Max SP + 3%"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24285.png Ninja Shadow Weapon | Increases ATK and MATK by 3%. Reduces Kunai Explosion cooldown by 2 seconds. For every level of Ninja Mastery , increases MATK by 3%. If upgrade level is +7 or higher, increases ATK and MATK by 3%. If upgrade level is +9 or higher, increases ATK and MATK by an additional 4%"
+    ],
+    [
+      "tr",
+      "24314.png Ninja Shadow Shield | Increases ASPD by 1. For every level of Dagger Throwing Practice , increases ATK by 3. If Ninja Aura buff is active, increases ASPD by 1 for 50 seconds. For each upgrade level , increases ignore physical and magical defense by 4%. If upgrade level is +7 or higher, increases ignore physical and magical defense by 10%. If upgrade level is +9 or higher, increases ignore physical and magical defense by an additional 10%"
+    ],
+    [
+      "tr",
+      "24404.png Oboro Shadow Armor | Increases Flaming Petals , Freezing Spear , and Wind Blade damage by 20%. For each upgrade level , increases Flaming Petals , Freezing Spear , and Wind Blade damage by an additional 5%."
+    ],
+    [
+      "tr",
+      "24407.png Oboro Shadow Shoes | Reduces Illusion-Shadow cooldown by 2 second. For every 2 upgrade level , reduces Illusion-Shadow cooldown by an additional 1 second."
+    ],
+    [
+      "h3",
+      "Super Novice Set"
+    ],
+    [
+      "h4",
+      "Super Novice Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Stats + 3"
+    ],
+    [
+      "li",
+      "Max HP + 2%"
+    ],
+    [
+      "li",
+      "Max SP + 2%"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 10%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24282.png Super Novice Shadow Weapon | Increases Max HP by 1000. Increases Max SP by 200. For every level of Sword Mastery , increases ignore physical defense by 3%. For every level of Increase SP Recovery , increases ignore magical defense by 3%. For each upgrade level , increases physical and magical ignore defense by an additional 3%. If upgrade level is +7 or higher, increases Max HP and SP by 5% If upgrade level is +9 or higher, increases SP Recovery by 100% and Max HP and SP by an additional 5%."
+    ],
+    [
+      "tr",
+      "24318.png Super Novice Shadow Shield | For every level of Double Attack , increases ASPD by 2%. For every level of Owl's Eye , reduces variable cast time by 2%. For each upgrade level , increases ASPD by 1%. For each upgrade level , increases reduces variable cast time by 1%. If upgrade level is +7 or higher, increases ATK and MATK by 2%. If upgrade level is +9 or higher, increases ATK and MATK by an additional 3%."
+    ],
+    [
+      "h4",
+      "Super Novice Shadow Weapon & Super Magic Shadow Shield Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases ignore magical defense of normal monster by 40%."
+    ],
+    [
+      "li",
+      "Ignores additional magic defense by the sum of the upgrade levels for the items in the set."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24282.png Super Novice Shadow Weapon | Increases Max HP by 1000. Increases Max SP by 200. For every level of Sword Mastery , increases ignore physical defense by 3%. For every level of Increase SP Recovery , increases ignore magical defense by 3%. For each upgrade level , increases physical and magical ignore defense by an additional 3%. If upgrade level is +7 or higher, increases Max HP and SP by 5% If upgrade level is +9 or higher, increases SP Recovery by 100% and Max HP and SP by an additional 5%."
+    ],
+    [
+      "tr",
+      "24616.png Super Magic Shadow Shield | Increases magical damage to Neutral , Water , Wind , Earth and Fire property by 5%. If upgrade level is +7 or higher, increases magical damage to Neutral , Water , Wind , Earth and Fire property by an additional 5%. If upgrade level is +9 or higher, enables to use Gravitational Field has the same skill level as Water Ball user learned."
+    ],
+    [
+      "h4",
+      "Super Magic Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases ignore magical defense of normal monster by 40%."
+    ],
+    [
+      "li",
+      "Ignores additional magic defense by the sum of the upgrade levels for the items in the set."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24617.png Super Magic Shadow Armor | Increases Fire Bolt , Cold Bolt and Lightning Bolt damage by 5% For every 2 upgrade level , increases Fire Bolt , Cold Bolt and Lightning Bolt damage by an additional 4%."
+    ],
+    [
+      "tr",
+      "24616.png Super Magic Shadow Shield | Increases magical damage to Neutral , Water , Wind , Earth and Fire damage by 5%. If upgrade level is +7 or higher, increases magical damage to Neutral , Water , Wind , Earth and Fire property by an additional 5% If upgrade level is +9 or higher, enables to use Gravitational Field has the same skill level as Water Ball user learned."
+    ],
+    [
+      "tr",
+      "24618.png Super Magic Shadow Shoes | Increases Storm Gust , Lord of Vermillion , Heaven's Drive , and Meteor Storm damage by 10%. For every 2 upgrade level , increases Storm Gust , Lord of Vermillion , Heaven's Drive , and Meteor Storm damage by an additional 5%."
+    ],
+    [
+      "h4",
+      "Super Power Shadow Weapon and Super Novice Shadow Shield Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases ignore defense of normal monster by 40%."
+    ],
+    [
+      "li",
+      "Ignores additional defense by the sum of the upgrade levels for the items in the set."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24282.png Super Power Shadow Weapon | Increases melee and ranged physical damage by 5. If upgrade level is +7 or higher, increases melee and ranged physical damage by an additional 5% If upgrade level is +9 or higher, enables to use Shattering Strike which has the same skill level as Weaponry Research user learned."
+    ],
+    [
+      "tr",
+      "24318.png Super Novice Shadow Shield | For every level of Double Attack , increases ASPD by 2%. For every level of Owl's Eye , reduces variable cast time by 2%. For each upgrade level , increases ASPD by 1%. For each upgrade level , increases reduces variable cast time by 1%. If upgrade level is +7 or higher, increases ATK and MATK by 2%. If upgrade level is +9 or higher, increases ATK and MATK by an additional 3%."
+    ],
+    [
+      "h4",
+      "Super Power Shadow Weapon and Super Novice Shadow Shield Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Increases Backstab Sightless Mind, Shield Boomerang and Rapid Smiting damage as percentage equal to 2x of the sum of refine rate of set."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24282.png Super Power Shadow Weapon | Increases melee and ranged physical damage by 5. If upgrade level is +7 or higher, increases melee and ranged physical damage by an additional 5% If upgrade level is +9 or higher, enables to use Shattering Strike which has the same skill level as Weaponry Research user learned."
+    ],
+    [
+      "tr",
+      "24621.png Super Power Shadow Earring | Increases Shield Boomerang and Rapid Smiting damage by 10%. For every 2 upgrade level , Shield Boomerang and Rapid Smiting damage by an additional 4%."
+    ],
+    [
+      "tr",
+      "24620.png Super Power Shadow Pendant | Increases Back Stab and Sightless Mind damage by 10%. For every 2 upgrade level , Back Stab and Sightless Mind damage by an additional 4%."
+    ],
+    [
+      "h3",
+      "Taekwon Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Stats + 3"
+    ],
+    [
+      "li",
+      "Max HP + 2%"
+    ],
+    [
+      "li",
+      "Max SP + 2%"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 10%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24284.png Taekwon Shadow Weapon | Increases ASPD by 1. For each upgrade level , increases ATK and MATK by 1%. If upgraded to +7 or higher, increases ASPD by 1, Max HP by 1000, Max SP by 200. If upgraded to +9 or higher, increases ASPD by 1, Max HP and SP by 10%."
+    ],
+    [
+      "tr",
+      "24315.png Taekwon Shadow Shield | Increases ATK and MATK by 3%. For each upgrade level , increases ignore physical and magical defense to normal monster by 3%. For every level of Peaceful Break , increases ignore physical defense to normal monster by 3%. For every level of Happy Break , increases ignore magical defense to normal monster by 3%. If upgraded to +7 or higher, increases ATK and MATK by 2%. If upgraded to +9 or higher, increases ATK and MATK by and additional 3%."
+    ],
+    [
+      "h3",
+      "Doram Class"
+    ],
+    [
+      "h4",
+      "Doram Physical Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Stats + 7"
+    ],
+    [
+      "li",
+      "Max HP + 3%"
+    ],
+    [
+      "li",
+      "Max SP + 3%"
+    ],
+    [
+      "li",
+      "Bypass 50% of hard defense and magic defense of normal monsters when performing a physical attack or magical attack."
+    ],
+    [
+      "li",
+      "Bypass 50% of hard of normal monsters when performing a magical attack."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24408.png Doram Physical Shadow Armor | Increases Picky Peck damage by 20%. For every 2 upgrade levels, increases Lunatic Carrot Beat damage by 3%."
+    ],
+    [
+      "tr",
+      "24287.png Doram Physical Shadow Weapon | For evert upgrade level, increases range physical attack by 1%. If Spirit of Land learnt, increases ASPD by 1. If upgraded to +7 or higher, increases Perfect Dodge by 2%. If upgraded to +9 or higher, increases Perfect Dodge by an additional 3%."
+    ],
+    [
+      "tr",
+      "24316.png Doram Physical Shadow Shield | Increases ATK by 3%. If Arclouse Dash buff is active, increases ASPD by 1 for 50 seconds. For each upgrade level , reduces Lunatic Carrot Beat cooldown by 0.2 seconds. If upgraded to +7 or higher, increases Lunatic Carrot Beat damage by 5%. If upgraded to +9 or higher, increases Lunatic Carrot Beat damage by an additional 5%."
+    ],
+    [
+      "tr",
+      "24409.png Doram Physical Shadow Shoes | Reduces Hiss cooldown by 3 seconds. For every 2 upgrade levels, reduces Hiss cooldown by an additional 3 seconds."
+    ],
+    [
+      "h5",
+      "Doram Physical Weapon + Doram Physical Shield"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Stats + 3"
+    ],
+    [
+      "li",
+      "Max HP + 2%"
+    ],
+    [
+      "li",
+      "Max SP + 2%"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 10%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24287.png Doram Physical Shadow Weapon | For evert upgrade level, increases range physical attack by 1%. If Spirit of Land learnt, increases ASPD by 1. If upgraded to +7 or higher, increases Perfect Dodge by 2%. If upgraded to +9 or higher, increases Perfect Dodge by an additional 3%."
+    ],
+    [
+      "tr",
+      "24316.png Doram Physical Shadow Shield | Increases ATK by 3%. If Arclouse Dash buff is active, increases ASPD by 1 for 50 seconds. For each upgrade level , reduces Lunatic Carrot Beat cooldown by 0.2 seconds. If upgraded to +7 or higher, increases Lunatic Carrot Beat damage by 5%. If upgraded to +9 or higher, increases Lunatic Carrot Beat damage by an additional 5%."
+    ],
+    [
+      "h5",
+      "Doram Physical Armor + Doram Physical Shoes"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces cooldown of Lunatic Carrot Beat by 3 seconds."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24408.png Doram Physical Shadow Armor | Increases Picky Peck damage by 20%. For every 2 upgrade levels, increases Lunatic Carrot Beat damage by 3%."
+    ],
+    [
+      "tr",
+      "24409.png Doram Physical Shadow Shoes | Reduces Hiss cooldown by 3 seconds. For every 2 upgrade levels, reduces Hiss cooldown by an additional 3 seconds."
+    ],
+    [
+      "h4",
+      "Doram Magical Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Stats + 7"
+    ],
+    [
+      "li",
+      "Max HP + 3%"
+    ],
+    [
+      "li",
+      "Max SP + 3%"
+    ],
+    [
+      "li",
+      "Bypass 50% of hard defense of normal monsters when performing a physical attack."
+    ],
+    [
+      "li",
+      "Bypass 50% of hard magic defense of normal monsters when performing a magical attack."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24410.png Doram Magical Shadow Armor | Increases Catnip Meteor damage by 20%. For every 2 upgrade levels, increases Silvervine Stem Spear damage by 3%."
+    ],
+    [
+      "tr",
+      "24286.png Doram Magical Shadow Weapon | Reduces variable cast time by 5%. For evert upgrade level, reduces viable cast time by an additional 1%. If Spirit of Land learnt, reduces fixed cast time by 0.1 seconds. If Spirit of Sea learnt, reduces SP cost by 3%. If upgraded to +7 or higher, increases MATK by 5%. If upgraded to +9 or higher, increases MATK by an additional 5%."
+    ],
+    [
+      "tr",
+      "24317.png Doram Magical Shadow Shield | Increases MATK by 3%. Increases SP regen by 5 for every 5 secs for 30 seconds when using Bunch of Shrimp . For each upgrade level , reduces Catnip Meteor cooldown. If upgraded to +7 or higher, increases Catnip Meteor damage by 5%. If upgraded to +9 or higher, increases Catnip Meteor damage by an additional 5%."
+    ],
+    [
+      "tr",
+      "24411.png Doram Magical Shadow Shoes | Reduces Chattering cooldown by 3 seconds. For every 2 upgrade levels, reduces Chattering cooldown by an additional 3 seconds."
+    ],
+    [
+      "h5",
+      "Doram Magical (Armor & Shoes) Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "Reduces cooldown of Silvervine Stem Spear by 1 second."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24410.png Doram Magical Shadow Armor | Increases Catnip Meteor damage by 20%. For every 2 upgrade levels, increases Silvervine Stem Spear damage by 3%."
+    ],
+    [
+      "tr",
+      "24411.png Doram Magical Shadow Shoes | Reduces Chattering cooldown by 3 seconds. For every 2 upgrade levels, reduces Chattering cooldown by an additional 3 seconds."
+    ],
+    [
+      "h5",
+      "Doram Magical (Weapon & Shield) Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "All Stats + 3"
+    ],
+    [
+      "li",
+      "Max HP + 2%"
+    ],
+    [
+      "li",
+      "Max SP + 2%"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 10%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24286.png Doram Magical Shadow Weapon | Reduces variable cast time by 5%. For evert upgrade level, reduces viable cast time by an additional 1%. If Spirit of Land learnt, reduces fixed cast time by 0.1 seconds. If Spirit of Sea learnt, reduces SP cost by 3%. If upgraded to +7 or higher, increases MATK by 5%. If upgraded to +9 or higher, increases MATK by an additional 5%."
+    ],
+    [
+      "tr",
+      "24317.png Doram Magical Shadow Shield | Increases MATK by 3%. Increases SP regen by 5 for every 5 secs for 30 seconds when using Bunch of Shrimp . For each upgrade level , reduces Catnip Meteor cooldown. If upgraded to +7 or higher, increases Catnip Meteor damage by 5%. If upgraded to +9 or higher, increases Catnip Meteor damage by an additional 5%."
+    ],
+    [
+      "h2",
+      "Skill Enabling Shadow"
+    ],
+    [
+      "h3",
+      "Greed Shadow"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24117.png Shadow Greed Weapon | Enables to use Greed Level 1. Increases Greed SP cost by 100. For each upgrade level , Decreases Greed SP cost by 10"
+    ],
+    [
+      "tr",
+      "24114.png Shadow Greed Armor | Enables to use Greed Level 1. Increases Greed SP cost by 100. For each upgrade level , decreases Greed SP cost by 10."
+    ],
+    [
+      "h3",
+      "Heal Shadow"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24123.png Shadow Heal Weapon | Enables to use Heal Level 1. Increases Heal SP cost by 50. For each upgrade level , decreases Heal SP cost by 5."
+    ],
+    [
+      "tr",
+      "24120.png Shadow Heal Armor | Enables to use Heal Level 1. Increases Heal SP cost by 50. For each upgrade level , decreases Heal SP cost by 5."
+    ],
+    [
+      "h3",
+      "Steal Shadow"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24147.png Steal Shadow Weapon | Enables to use Steal Level 1. Increases Steal SP cost by 50. For each upgrade level , decreases Steal SP cost by 5."
+    ],
+    [
+      "tr",
+      "24144.png Steal Shadow Armor | Enables to use Steal Level 1. Increases Steal SP cost by 50. For each upgrade level , decreases Steal SP cost by 5."
+    ],
+    [
+      "h3",
+      "Teleport Shadow"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24141.png Teleport Shadow Weapon | Enables to use Teleport Level 1. Increases Teleport SP cost by 50. For each upgrade level , decreases Teleport SP cost by 5."
+    ],
+    [
+      "tr",
+      "24138.png Teleport Shadow Armor | Enables to use Teleport Level 1. Increases Teleport SP cost by 50. For each upgrade level , decreases Teleport SP cost by 5."
+    ],
+    [
+      "h2",
+      "Master Shadow"
+    ],
+    [
+      "h3",
+      "M. Dragon Knight Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "M. Dragon Knight Armor & Master Shadow Shield Set"
+    ],
+    [
+      "li",
+      "All Talent +2"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24800.png M. Dragon Knight Shadow Armor | -"
+    ],
+    [
+      "li",
+      "M. Dragon Knight Shoes & Master Shadow Shield Set"
+    ],
+    [
+      "li",
+      "All Talent +2"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24801.png M. Dragon Knight Shadow Shoes | -"
+    ],
+    [
+      "li",
+      "M. Dragon Knight Armor, Shoes & Master Shadow Shield Set"
+    ],
+    [
+      "li",
+      "P.ATK & S.MATK +1"
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +27 or higher, ignore physical and magical defense of all race monster by 50%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24800.png M. Dragon Knight Shadow Armor | -"
+    ],
+    [
+      "tr",
+      "24801.png M. Dragon Knight Shadow Shoes | -"
+    ],
+    [
+      "li",
+      "M. Dragon Knight Shadow Pendant & Master Shadow Weapon Set"
+    ],
+    [
+      "li",
+      "All Talent +2"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24803.png M. Dragon Knight Shadow Pendant | -"
+    ],
+    [
+      "li",
+      "M. Dragon Knight Shadow Earring & Master Shadow Weapon Set"
+    ],
+    [
+      "li",
+      "All Talent +2"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24802.png M. Dragon Knight Shadow Earring | -"
+    ],
+    [
+      "li",
+      "M. Dragon Knight Shadow Earring, Pendant & Master Shadow Weapon Set"
+    ],
+    [
+      "li",
+      "P.ATK & S.MATK by 1."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +27 or higher, ignore physical and magical defense of all race monster by 50%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24802.png M. Dragon Knight Shadow Earring | -"
+    ],
+    [
+      "tr",
+      "24803.png M. Dragon Knight Shadow Pendant | -"
+    ],
+    [
+      "li",
+      "M. Dragon Knight Shadow Armor, Shoes, Earring, Pendant, Master Shadow Weapon & Master Shadow Shield"
+    ],
+    [
+      "li",
+      "Ignore physical and magical resistance of all race monster by 20%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24793.png Master Shadow Shield | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24800.png M. Dragon Knight Shadow Armor | -"
+    ],
+    [
+      "tr",
+      "24801.png M. Dragon Knight Shadow Shoes | -"
+    ],
+    [
+      "tr",
+      "24802.png M. Dragon Knight Shadow Earring | -"
+    ],
+    [
+      "tr",
+      "24803.png M. Dragon Knight Shadow Pendant | -"
+    ],
+    [
+      "h3",
+      "M. Imperial Guard Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "M. Imperial Guard Armor & Master Shadow Shield Set"
+    ],
+    [
+      "li",
+      "All Talent +2"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24804.png M. Imperial Guard Shadow Armor | -"
+    ],
+    [
+      "li",
+      "M. Imperial Guard Shoes & Master Shadow Shield Set"
+    ],
+    [
+      "li",
+      "All Talent +2"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24805.png M. Imperial Guard Shadow Shoes | -"
+    ],
+    [
+      "li",
+      "M. Imperial Guard Armor, Shoes & Master Shadow Shield Set"
+    ],
+    [
+      "li",
+      "P.ATK & S.MATK +1"
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +27 or higher, ignore physical and magical defense of all race monster by 50%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24804.png M. Imperial Guard Shadow Armor | -"
+    ],
+    [
+      "tr",
+      "24805.png M. Imperial Guard Shadow Shoes | -"
+    ],
+    [
+      "li",
+      "M. Imperial Guard Shadow Pendant & Master Shadow Weapon Set"
+    ],
+    [
+      "li",
+      "All Talent +2"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24807.png M. Imperial Guard Shadow Pendant | -"
+    ],
+    [
+      "li",
+      "M. Imperial Guard Shadow Earring & Master Shadow Weapon Set"
+    ],
+    [
+      "li",
+      "All Talent +2"
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24806.png M. Imperial Guard Shadow Earring | -"
+    ],
+    [
+      "li",
+      "M. Imperial Guard Shadow Earring, Pendant & Master Shadow Weapon Set"
+    ],
+    [
+      "li",
+      "P.ATK & S.MATK by 1."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +27 or higher, ignore physical and magical defense of all race monster by 50%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24806.png M. Imperial Guard Shadow Earring | -"
+    ],
+    [
+      "tr",
+      "24807.png M. Imperial Guard Shadow Pendant | -"
+    ],
+    [
+      "li",
+      "M. Imperial Guard Shadow Armor, Shoes, Earring, Pendant, Master Shadow Weapon & Master Shadow Shield"
+    ],
+    [
+      "li",
+      "Ignore physical and magical resistance of all race monster by 20%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24793.png Master Shadow Shield | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24804.png M. Imperial Guard Shadow Armor | -"
+    ],
+    [
+      "tr",
+      "24805.png M. Imperial Guard Shadow Shoes | -"
+    ],
+    [
+      "tr",
+      "24806.png M. Imperial Guard Shadow Earring | -"
+    ],
+    [
+      "tr",
+      "24807.png M. Imperial Guard Shadow Pendant | -"
+    ],
+    [
+      "h3",
+      "M. Windhawk Set"
+    ],
+    [
+      "p",
+      "When this set is assembled, the following effects are bestowed:"
+    ],
+    [
+      "li",
+      "M. Windhawk Armor & Master Shadow Shield Set"
+    ],
+    [
+      "li",
+      "All Talent +2"
+    ],
+    [
+      "li",
+      "M. Windhawk Shoes & Master Shadow Shield Set"
+    ],
+    [
+      "li",
+      "All Talent +2"
+    ],
+    [
+      "li",
+      "M. Windhawk Armor, Shoes & Master Shadow Shield Set"
+    ],
+    [
+      "li",
+      "P.ATK & S.MATK +1"
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +27 or higher, ignore physical and magical defense of all race monster by 50%."
+    ],
+    [
+      "li",
+      "M. Windhawk Shadow Pendant & Master Shadow Weapon Set"
+    ],
+    [
+      "li",
+      "All Talent +2"
+    ],
+    [
+      "li",
+      "M. Windhawk Shadow Earring & Master Shadow Weapon Set"
+    ],
+    [
+      "li",
+      "All Talent +2"
+    ],
+    [
+      "li",
+      "M. Windhawk Shadow Earring, Pendant & Master Shadow Weapon Set"
+    ],
+    [
+      "li",
+      "P.ATK & S.MATK by 1."
+    ],
+    [
+      "li",
+      "When the sum of upgrade levels for the items in the set is +27 or higher, ignore physical and magical defense of all race monster by 50%."
+    ],
+    [
+      "li",
+      "M. Windhawk Shadow Armor, Shoes, Earring, Pendant, Master Shadow Weapon & Master Shadow Shield"
+    ],
+    [
+      "li",
+      "Ignore physical and magical resistance of all race monster by 20%."
+    ],
+    [
+      "tr",
+      "Item | Effects"
+    ],
+    [
+      "tr",
+      "24792.png Master Shadow Weapon | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24793.png Master Shadow Shield | Increases ATK and MATK by 2%. For every 2 upgrade levels, increases physical, long ranged and magic damage against all size monster by 1%. If upgrade level is +7 or higher, increases Max HP and Max SP by 3%. If upgrade level is +9 or higher, increases P.ATK and S.MATK by 2."
+    ],
+    [
+      "tr",
+      "24832.png M. Windhawk Shadow Armor | -"
+    ],
+    [
+      "tr",
+      "24833.png M. Windhawk Shadow Shoes | -"
+    ],
+    [
+      "tr",
+      "24834.png M. Windhawk Shadow Earring | -"
+    ],
+    [
+      "tr",
+      "24835.png M. Windhawk Shadow Pendant | -"
+    ]
+  ]
+}

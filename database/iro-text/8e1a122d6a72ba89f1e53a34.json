@@ -1,0 +1,349 @@
+{
+  "url": "https://irowiki.org/wiki/Elemental",
+  "revision": 87349,
+  "history": "https://irowiki.org/wiki/Elemental?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "For a pre-Renewal version of this article, click here."
+    ],
+    [
+      "p",
+      "Elements are properties that can strengthen, weaken, or nullify attacks when they interact. Every player and monster in the game has an element and, with the exception of the Neutral element, every element has both strengths and weaknesses to other elements."
+    ],
+    [
+      "p",
+      "The term \"element\" is often used interchangeably with \"property\" and \"attribute\"."
+    ],
+    [
+      "p",
+      "There are ten different elements:"
+    ],
+    [
+      "li",
+      "Neutral"
+    ],
+    [
+      "li",
+      "Water"
+    ],
+    [
+      "li",
+      "Earth"
+    ],
+    [
+      "li",
+      "Fire"
+    ],
+    [
+      "li",
+      "Wind"
+    ],
+    [
+      "li",
+      "Poison"
+    ],
+    [
+      "li",
+      "Holy"
+    ],
+    [
+      "li",
+      "Shadow (a.k.a. Dark)"
+    ],
+    [
+      "li",
+      "Ghost"
+    ],
+    [
+      "li",
+      "Undead"
+    ],
+    [
+      "p",
+      "Some attacks, such as the melee attacks of monsters, have no element and are completely unaffected by elemental modifiers. Such attacks are referred to as being non-elemental."
+    ],
+    [
+      "p",
+      "Elements can be grouped into two types: attacking and defending. Defending elements are separated into four levels; the resistances and weaknesses of a defending element are amplified relative to its level. Attacking elements are not separated into levels."
+    ],
+    [
+      "p",
+      "Players have both an attacking and defending element, which are both naturally Neutral, but can be changed by equipping certain weapons and armor, using certain skills or items, or compounding certain cards. A player's defending element is always Level 1."
+    ],
+    [
+      "p",
+      "Monsters have only a defending element, but can inflict elemental attacks using skills."
+    ],
+    [
+      "h2",
+      "Tables"
+    ],
+    [
+      "p",
+      "Select a column based on the attacking element, and a row based on the defending."
+    ],
+    [
+      "p",
+      "e.g. Level 1 Ghost(Column) attacking and Neutral defending. You will gain 10% damage reduction (90% damage received)."
+    ],
+    [
+      "table",
+      "Level 1"
+    ],
+    [
+      "tr",
+      " | Neutral | Water | Earth | Fire | Wind | Poison | Holy | Shadow | Ghost | Undead"
+    ],
+    [
+      "tr",
+      "Neutral | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 90% | 100%"
+    ],
+    [
+      "tr",
+      "Water | 100% | 25% | 100% | 90% | 150% | 150% | 100% | 100% | 100% | 100%"
+    ],
+    [
+      "tr",
+      "Earth | 100% | 100% | 25% | 150% | 90% | 150% | 100% | 100% | 100% | 100%"
+    ],
+    [
+      "tr",
+      "Fire | 100% | 150% | 90% | 25% | 100% | 150% | 100% | 100% | 100% | 90%"
+    ],
+    [
+      "tr",
+      "Wind | 100% | 90% | 150% | 100% | 25% | 150% | 100% | 100% | 100% | 100%"
+    ],
+    [
+      "tr",
+      "Poison | 100% | 150% | 150% | 150% | 150% | 0% | 75% | 75% | 75% | 75%"
+    ],
+    [
+      "tr",
+      "Holy | 100% | 100% | 100% | 100% | 100% | 75% | 0% | 125% | 90% | 125%"
+    ],
+    [
+      "tr",
+      "Shadow | 100% | 100% | 100% | 100% | 100% | 75% | 125% | 0% | 90% | 0%"
+    ],
+    [
+      "tr",
+      "Ghost | 90% | 100% | 100% | 100% | 100% | 75% | 100% | 100% | 125% | 100%"
+    ],
+    [
+      "tr",
+      "Undead | 100% | 100% | 100% | 125% | 100% | 75% | 125% | 0% | 100% | 0%"
+    ],
+    [
+      "table",
+      "Level 2"
+    ],
+    [
+      "tr",
+      " | Neutral | Water | Earth | Fire | Wind | Poison | Holy | Shadow | Ghost | Undead"
+    ],
+    [
+      "tr",
+      "Neutral | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 70% | 100%"
+    ],
+    [
+      "tr",
+      "Water | 100% | 0% | 100% | 80% | 175% | 150% | 100% | 100% | 100% | 100%"
+    ],
+    [
+      "tr",
+      "Earth | 100% | 100% | 0% | 175% | 80% | 150% | 100% | 100% | 100% | 100%"
+    ],
+    [
+      "tr",
+      "Fire | 100% | 175% | 80% | 0% | 100% | 150% | 100% | 100% | 100% | 80%"
+    ],
+    [
+      "tr",
+      "Wind | 100% | 80% | 175% | 100% | 0% | 150% | 100% | 100% | 100% | 100%"
+    ],
+    [
+      "tr",
+      "Poison | 100% | 150% | 150% | 150% | 150% | 0% | 75% | 75% | 75% | 50%"
+    ],
+    [
+      "tr",
+      "Holy | 100% | 100% | 100% | 100% | 100% | 75% | 0% | 150% | 80% | 150%"
+    ],
+    [
+      "tr",
+      "Shadow | 100% | 100% | 100% | 100% | 100% | 75% | 150% | 0% | 80% | 0%"
+    ],
+    [
+      "tr",
+      "Ghost | 70% | 100% | 100% | 100% | 100% | 75% | 100% | 100% | 150% | 125%"
+    ],
+    [
+      "tr",
+      "Undead | 100% | 100% | 100% | 150% | 100% | 50% | 150% | 0% | 125% | 0%"
+    ],
+    [
+      "table",
+      "Level 3"
+    ],
+    [
+      "tr",
+      " | Neutral | Water | Earth | Fire | Wind | Poison | Holy | Shadow | Ghost | Undead"
+    ],
+    [
+      "tr",
+      "Neutral | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 50% | 100%"
+    ],
+    [
+      "tr",
+      "Water | 100% | 0% | 100% | 70% | 200% | 125% | 100% | 100% | 100% | 100%"
+    ],
+    [
+      "tr",
+      "Earth | 100% | 100% | 0% | 200% | 70% | 125% | 100% | 100% | 100% | 100%"
+    ],
+    [
+      "tr",
+      "Fire | 100% | 200% | 70% | 0% | 100% | 125% | 100% | 100% | 100% | 70%"
+    ],
+    [
+      "tr",
+      "Wind | 100% | 70% | 200% | 100% | 0% | 125% | 100% | 100% | 100% | 100%"
+    ],
+    [
+      "tr",
+      "Poison | 100% | 125% | 125% | 125% | 125% | 0% | 50% | 50% | 50% | 25%"
+    ],
+    [
+      "tr",
+      "Holy | 100% | 100% | 100% | 100% | 100% | 50% | 0% | 175% | 70% | 175%"
+    ],
+    [
+      "tr",
+      "Shadow | 100% | 100% | 100% | 100% | 100% | 50% | 175% | 0% | 70% | 0%"
+    ],
+    [
+      "tr",
+      "Ghost | 50% | 100% | 100% | 100% | 100% | 50% | 100% | 100% | 175% | 150%"
+    ],
+    [
+      "tr",
+      "Undead | 100% | 100% | 100% | 175% | 100% | 25% | 175% | 0% | 150% | 0%"
+    ],
+    [
+      "table",
+      "Level 4"
+    ],
+    [
+      "tr",
+      " | Neutral | Water | Earth | Fire | Wind | Poison | Holy | Shadow | Ghost | Undead"
+    ],
+    [
+      "tr",
+      "Neutral | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 0% | 100%"
+    ],
+    [
+      "tr",
+      "Water | 100% | 0% | 100% | 60% | 200% | 125% | 100% | 100% | 100% | 100%"
+    ],
+    [
+      "tr",
+      "Earth | 100% | 100% | 0% | 200% | 60% | 125% | 100% | 100% | 100% | 100%"
+    ],
+    [
+      "tr",
+      "Fire | 100% | 200% | 60% | 0% | 100% | 125% | 100% | 100% | 100% | 60%"
+    ],
+    [
+      "tr",
+      "Wind | 100% | 60% | 200% | 100% | 0% | 125% | 100% | 100% | 100% | 100%"
+    ],
+    [
+      "tr",
+      "Poison | 100% | 125% | 125% | 125% | 125% | 0% | 50% | 50% | 50% | 0%"
+    ],
+    [
+      "tr",
+      "Holy | 100% | 100% | 100% | 100% | 100% | 50% | 0% | 200% | 60% | 200%"
+    ],
+    [
+      "tr",
+      "Shadow | 100% | 100% | 100% | 100% | 100% | 50% | 200% | 0% | 60% | 0%"
+    ],
+    [
+      "tr",
+      "Ghost | 0% | 100% | 100% | 100% | 100% | 50% | 100% | 100% | 200% | 175%"
+    ],
+    [
+      "tr",
+      "Undead | 100% | 100% | 100% | 200% | 100% | 0% | 200% | 0% | 175% | 0%"
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "August 19th, 2024"
+    ],
+    [
+      "li",
+      "New Element Table"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version prior to these updates."
+    ],
+    [
+      "h2",
+      "See also"
+    ],
+    [
+      "li",
+      "Endow Blaze"
+    ],
+    [
+      "li",
+      "Endow Tsunami"
+    ],
+    [
+      "li",
+      "Endow Tornado"
+    ],
+    [
+      "li",
+      "Endow Quake"
+    ],
+    [
+      "li",
+      "Mild Wind"
+    ],
+    [
+      "li",
+      "Aspersio"
+    ],
+    [
+      "li",
+      "Enchant Poison"
+    ],
+    [
+      "li",
+      "B.S Sacramenti"
+    ],
+    [
+      "li",
+      "Card Reference"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

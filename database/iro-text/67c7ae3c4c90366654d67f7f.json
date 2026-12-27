@@ -1,0 +1,269 @@
+{
+  "url": "https://irowiki.org/wiki/Flee",
+  "revision": 78478,
+  "history": "https://irowiki.org/wiki/Flee?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "dd",
+      "This article is about the Substat. For the Monk skill, see Flee (Skill)."
+    ],
+    [
+      "p",
+      "Flee (or Flee rate) is a character's ability to avoid being hit by regular attacks and most melee skills. The more Flee a character has, the less likely they will be hit by an attack. Generally considered to be the counterpart to DEF/VIT. Flee does not affect being hit with some magic attacks and some skills. Flee is determined by Base Level, AGI, LUK, some skills and some items or cards."
+    ],
+    [
+      "p",
+      "Being attacked by more than two monsters decreases Flee by 10% per every additional monster. This reduction is counted before adding Flee from Skills that directly add Flee (ie. Thief's Improve Dodge). This means that if a character is attacked by 4 monsters and his/her Flee is 250, his/her Actual Flee would be 200 assuming that there is no Flee from any skills directly. This also means that if the character is attacked by more than 11 monsters at the same time, they will always land every hit regardless of the character's Flee."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Flee Calculation"
+    ],
+    [
+      "p",
+      "Full formula for calculating Actual Flee is:"
+    ],
+    [
+      "p",
+      "Actual Flee"
+    ],
+    [
+      "pre",
+      "100 + SkillBonus + [BaseLv + AGI + LUK ÷ 5 + ItemBonus] × {1 - [(Mobs − 2) × 0.1]}"
+    ],
+    [
+      "li",
+      "SkillBonus is bonus directly granted from Skills."
+    ],
+    [
+      "li",
+      "ItemBonus is bonus granted from items or cards."
+    ],
+    [
+      "li",
+      "Mobs is the amount of enemies that are attacking the character."
+    ],
+    [
+      "p",
+      "Classes which usually benefit the most from (higher) Flee are:"
+    ],
+    [
+      "li",
+      "Super Novice"
+    ],
+    [
+      "li",
+      "Crusader, Paladin and Royal Guard"
+    ],
+    [
+      "li",
+      "Rogue, Stalker and Shadow Chaser"
+    ],
+    [
+      "li",
+      "Assassin, Assassin Cross and Guillotine Cross"
+    ],
+    [
+      "li",
+      "Blacksmith, Mastersmith and Mechanic"
+    ],
+    [
+      "li",
+      "Hunter, Sniper and Ranger"
+    ],
+    [
+      "li",
+      "Bard, Minstrel and Maestro"
+    ],
+    [
+      "li",
+      "Dancer, Gypsy and Wanderer"
+    ],
+    [
+      "li",
+      "TaeKwon Kid and TaeKwon Master"
+    ],
+    [
+      "h3",
+      "Monster Flee Calculation"
+    ],
+    [
+      "pre",
+      "100 + BaseLv + AGI"
+    ],
+    [
+      "li",
+      "NPC_AGI_UP Doubles the amount"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Dodge Calculation"
+    ],
+    [
+      "p",
+      "Dodge Rate(%)"
+    ],
+    [
+      "pre",
+      "[100 − (AttackerHit − DefenderFlee)]%"
+    ],
+    [
+      "li",
+      "AttackerHit also applies for monsters as (170 + Level + DEX). However, LUK has no effect on their Hit rate."
+    ],
+    [
+      "li",
+      "Dodge Rate cannot be either lower than 0% or not higher than 95% (except in War of Emperium)"
+    ],
+    [
+      "h2",
+      "List of Flee Modifiers"
+    ],
+    [
+      "h3",
+      "Cards"
+    ],
+    [
+      "tr",
+      "Card | Modifier | Additional notes"
+    ],
+    [
+      "tr",
+      "4401.png Alicel Card | +10 | Armor."
+    ],
+    [
+      "tr",
+      "4285.png Choco Card | +10 | Garment."
+    ],
+    [
+      "tr",
+      "4009.png Chonchon Card | +2 | Footgear."
+    ],
+    [
+      "tr",
+      "4015.png Condor Card | +10 | Garment."
+    ],
+    [
+      "tr",
+      "4179.png Dragon Fly Card | +18 | Garment. Combo with Chonchon Card ."
+    ],
+    [
+      "tr",
+      "4178.png Dragon Tail Card | +10 | Garment."
+    ],
+    [
+      "tr",
+      "4056.png Dustiness Card | +5 | Garment."
+    ],
+    [
+      "tr",
+      "4266.png Eclipse Card | +18 | Garment. Combo with Lunatic Card ."
+    ],
+    [
+      "tr",
+      "4026.png Female Thiefbug Card | +1 | Weapon."
+    ],
+    [
+      "tr",
+      "4312.png Fur Seal Card | +3 | Weapon"
+    ],
+    [
+      "tr",
+      "4303.png Giant Whisper Card | +10 | Garment."
+    ],
+    [
+      "tr",
+      "4163.png Gryphon Card | +2 | Weapon."
+    ],
+    [
+      "tr",
+      "4081.png Hode Card | +5 | Garment."
+    ],
+    [
+      "tr",
+      "4116.png Isis Card | +5 | Garment."
+    ],
+    [
+      "tr",
+      "4109.png Jakk Card | +5 | Garment."
+    ],
+    [
+      "tr",
+      "4351.png Kavach Icarus Card | +10 | Garment. Gives +20 instead if refine rate is +0~4."
+    ],
+    [
+      "tr",
+      "4113.png Marionette Card | +5 | Garment."
+    ],
+    [
+      "tr",
+      "4095.png Marse Card | +5 | Garment."
+    ],
+    [
+      "tr",
+      "4197.png Mastering Card | +18 | Garment. Combo with Poring Card ."
+    ],
+    [
+      "tr",
+      "4108.png Myst Card | +5 | Garment."
+    ],
+    [
+      "tr",
+      "4159.png Nine Tail Card | +20 | Garment. Only if refine rate is +9 or higher."
+    ],
+    [
+      "tr",
+      "4375.png Orc Baby Card | +10 | Garment. Gives +15 instead if refine rate is +9 or higher."
+    ],
+    [
+      "tr",
+      "4071.png Orc Zombie Card | +5 | Garment."
+    ],
+    [
+      "tr",
+      "4422.png Roween Card | +5 | Garment."
+    ],
+    [
+      "tr",
+      "4306.png Toad Card | +18 | Garment. Combo with Roda Frog Card ."
+    ],
+    [
+      "tr",
+      "4183.png Vagabond Wolf Card | +18 | Garment. Combo with Wolf Card ."
+    ],
+    [
+      "tr",
+      "4211.png Vocal Card | +18 | Garment. Combo with Rocker Card ."
+    ],
+    [
+      "tr",
+      "4210.png Wanderer Card | +20 | Garment. Thief class only."
+    ],
+    [
+      "tr",
+      "4102.png Whisper Card | +20 | Garment."
+    ],
+    [
+      "tr",
+      "4328.png Yao Jun Card | +15 | Garment."
+    ],
+    [
+      "p",
+      "Cards which affect AGI also affect Flee, but due to there being such a large amount, they aren't included here."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

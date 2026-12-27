@@ -1,0 +1,1429 @@
+{
+  "url": "https://irowiki.org/wiki/Int",
+  "revision": 87170,
+  "history": "https://irowiki.org/wiki/Int?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "Primary Stats"
+    ],
+    [
+      "p",
+      "Stats are the six fundamental character statistics that make (or break) a character. Stats start out with a base value of 1 and can be raised as far as 99 (up to 80 on baby classes). Third job characters can increase stats up to 130 (up to 117 on baby classes). Base stats are increased by spending stat points, higher stats costing more to raise (particularly for base stats beyond 100). Stat points are gained with base level increases, the amount increasing with higher levels. Since all stats start as a value of one, the starting stat of one essentially counts as a zero. / / Example: / The ATK stat is increased by 1 for each 3 LUK. If the player has an ATK of 0, the following would apply. The + (value) next to the farthest left stat number is the stat points added by the players job level bonuses, bonuses due to equipment, and bonuses due to passive and active player skills. Stat bonuses change depending on the job level of the player and the job class of the player. / LUK 1 + 2 = 1 ATK / LUK 2 + 2 = 1 ATK / LUK 1 + 3 = 1 ATK /"
+    ],
+    [
+      "h3",
+      "STR"
+    ],
+    [
+      "p",
+      "Strength: This stat affects the \"melee\" physical power of the character, allowing it to deal damage even if no weapons are equipped if a sufficient amount of STR is invested. The STR value is also multiplied to the Weapon ATK value for even more damage increase."
+    ],
+    [
+      "p",
+      "When using \"melee-type\" weapons such as Axes, Books, Daggers, Katars, Knuckles, Maces, Spears or when Bare Handed, every point of STR provides:"
+    ],
+    [
+      "li",
+      "Status ATK +1"
+    ],
+    [
+      "li",
+      "Weapon ATK +0.5% (only on Base Weapon ATK, and this bonus is pseudo-elemental)"
+    ],
+    [
+      "p",
+      "When using \"ranged-type\" weapons such as Bows, Guns, Instruments and Whips, every 5 points of STR provide:"
+    ],
+    [
+      "li",
+      "Status ATK +1"
+    ],
+    [
+      "p",
+      "Every point of STR provides:"
+    ],
+    [
+      "li",
+      "Weight Limit +30"
+    ],
+    [
+      "li",
+      "Decreases Extreme Vacuum duration by 0.04s."
+    ],
+    [
+      "p",
+      "STR specific:"
+    ],
+    [
+      "li",
+      "ATK"
+    ],
+    [
+      "li",
+      "Weight Limit (base stat only)"
+    ],
+    [
+      "h3",
+      "AGI"
+    ],
+    [
+      "p",
+      "Agility: This stat affects the speed of the character in many aspects, allowing it to attack faster and dodge attacks more often."
+    ],
+    [
+      "p",
+      "Every point of AGI provides:"
+    ],
+    [
+      "li",
+      "Flee rate +1"
+    ],
+    [
+      "li",
+      "Increases Attack Speed"
+    ],
+    [
+      "li",
+      "Resistance vs. the following Status Effects:"
+    ],
+    [
+      "li",
+      "Bleeding: -1% chance from being inflicted"
+    ],
+    [
+      "li",
+      "Sleep: -1% chance from being inflicted"
+    ],
+    [
+      "p",
+      "Every 5 points of AGI provide:"
+    ],
+    [
+      "li",
+      "Soft DEF +1"
+    ],
+    [
+      "p",
+      "The actual ASPD calculation depends on AGI, DEX, ASPD Potions and skills, the type of equipped weapon, and current job class. It can take between 1 and 20 AGI to increase ASPD by 1. More details can be found in the entry for ASPD discussion."
+    ],
+    [
+      "p",
+      "AGI specific:"
+    ],
+    [
+      "li",
+      "ASPD"
+    ],
+    [
+      "li",
+      "Flee rate"
+    ],
+    [
+      "li",
+      "Does not affect Cast Time or Cast Delay but does shorten \"animation delay\" between casts"
+    ],
+    [
+      "li",
+      "Does not affect Movement Speed"
+    ],
+    [
+      "h3",
+      "VIT"
+    ],
+    [
+      "p",
+      "Vitality: This stat affects the endurance, HP, and restorative power of the character, allowing it to last longer against monsters and to regain more life with healing items."
+    ],
+    [
+      "p",
+      "Every point of VIT provides:"
+    ],
+    [
+      "li",
+      "Max HP +1%"
+    ],
+    [
+      "li",
+      "Healing Items effectiveness +2% (HP)"
+    ],
+    [
+      "li",
+      "Resistance vs. the following Status Effects:"
+    ],
+    [
+      "li",
+      "Stun: -1% chance from being inflicted, decreases duration (exact value unknown)"
+    ],
+    [
+      "li",
+      "Poison: -1% chance from being inflicted, decreases duration (exact value unknown)"
+    ],
+    [
+      "li",
+      "Deadly Poison: -1% chance from being inflicted, decreases duration (exact value unknown)"
+    ],
+    [
+      "li",
+      "Burning: reduces chance from being inflicted, decreases duration by 0.1s."
+    ],
+    [
+      "li",
+      "Freezing: reduces chance from being inflicted, decreases duration by 0.1s."
+    ],
+    [
+      "li",
+      "Mode Cold: reduces chance from being inflicted, decreases duration by 0.1s."
+    ],
+    [
+      "p",
+      "Every 2 points of VIT provide:"
+    ],
+    [
+      "li",
+      "Soft DEF +1"
+    ],
+    [
+      "p",
+      "Every 5 points of VIT provide:"
+    ],
+    [
+      "li",
+      "Soft MDEF +1"
+    ],
+    [
+      "li",
+      "HP Recovery rate +1"
+    ],
+    [
+      "p",
+      "Every 200 of Max HP provides 1 more HP regenerated during natural HP Recovery."
+    ],
+    [
+      "p",
+      "VIT specific:"
+    ],
+    [
+      "li",
+      "Max HP"
+    ],
+    [
+      "li",
+      "HP Recovery"
+    ],
+    [
+      "li",
+      "DEF"
+    ],
+    [
+      "li",
+      "MDEF"
+    ],
+    [
+      "li",
+      "Healing Items"
+    ],
+    [
+      "li",
+      "Status Effects"
+    ],
+    [
+      "h3",
+      "INT"
+    ],
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "figcaption",
+      "Effects of INT and DEX on the Cast Time for a normal spell"
+    ],
+    [
+      "p",
+      "Intelligence: This stat affects the mental power of the character, allowing to deal magic damage even if no weapons are equipped if a sufficient amount of INT is invested."
+    ],
+    [
+      "p",
+      "Every point of INT provides:"
+    ],
+    [
+      "li",
+      "Status MATK +1.5"
+    ],
+    [
+      "li",
+      "Soft MDEF +1"
+    ],
+    [
+      "li",
+      "Max SP +1%"
+    ],
+    [
+      "li",
+      "Healing Items effectiveness +1% (SP)"
+    ],
+    [
+      "li",
+      "Decreases variable Cast Time (at half the effectiveness of DEX)"
+    ],
+    [
+      "li",
+      "Alchemists: Brewing success rate +0.05% (half the benefits of DEX and LUK)"
+    ],
+    [
+      "li",
+      "Resistance vs. the following Status Effects: (verify for renewal)"
+    ],
+    [
+      "li",
+      "Blind: -1% chance from being inflicted, -1/15 second duration"
+    ],
+    [
+      "li",
+      "Silence: -1% chance from being inflicted"
+    ],
+    [
+      "li",
+      "Chaos: -2/3% chance from being inflicted"
+    ],
+    [
+      "p",
+      "Every 2 points of INT provide:"
+    ],
+    [
+      "li",
+      "SP Recovery rate +1 (only if INT past 120)"
+    ],
+    [
+      "p",
+      "Every 6 points of INT provide:"
+    ],
+    [
+      "li",
+      "SP Recovery rate +1"
+    ],
+    [
+      "p",
+      "When INT reaches 120 or higher:"
+    ],
+    [
+      "li",
+      "SP Recovery rate +4 (going from 119 to 120 INT gives +5 regeneration)"
+    ],
+    [
+      "p",
+      "Every 100 of Max SP provides 1 more SP regenerated during natural SP Recovery."
+    ],
+    [
+      "p",
+      "INT specific:"
+    ],
+    [
+      "li",
+      "MATK"
+    ],
+    [
+      "li",
+      "Max SP"
+    ],
+    [
+      "li",
+      "MDEF"
+    ],
+    [
+      "li",
+      "SP Recovery"
+    ],
+    [
+      "li",
+      "Variable Cast Time"
+    ],
+    [
+      "li",
+      "SP Recovery Items"
+    ],
+    [
+      "li",
+      "Status Effects"
+    ],
+    [
+      "h3",
+      "DEX"
+    ],
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "p",
+      "Dexterity: This stat affects the accuracy (HIT) of the character in many aspects, allowing it to land hits easier, among other things. It is also the primary stat for \"ranged\" physical power, and the primary stat for decreasing variable cast time."
+    ],
+    [
+      "p",
+      "When using \"ranged-type\" weapons such as Bows, Guns, Instruments and Whips, every point of DEX provides:"
+    ],
+    [
+      "li",
+      "Status ATK +1"
+    ],
+    [
+      "li",
+      "Weapon ATK +0.5% (only on Base Weapon ATK, and this bonus is pseudo-elemental)"
+    ],
+    [
+      "p",
+      "When using \"melee-type\" weapons such as Axes, Books, Daggers, Katars, Knuckles, Maces, Spears or when Bare Handed, every 5 points of DEX provide:"
+    ],
+    [
+      "li",
+      "Status ATK +1"
+    ],
+    [
+      "p",
+      "Every point of DEX provides:"
+    ],
+    [
+      "li",
+      "Hit rate +1"
+    ],
+    [
+      "li",
+      "Decreases variable Cast Time"
+    ],
+    [
+      "li",
+      "Increases Attack Speed"
+    ],
+    [
+      "li",
+      "Thieves: Steal success rate +0.1%"
+    ],
+    [
+      "li",
+      "Rogues: Divest success rate +0.2%"
+    ],
+    [
+      "li",
+      "Blacksmiths: Forging success rate +0.1%"
+    ],
+    [
+      "li",
+      "Alchemists: Brewing success rate +0.1%"
+    ],
+    [
+      "li",
+      "Cooking success rate +0.2%"
+    ],
+    [
+      "p",
+      "Every 5 points of DEX provide:"
+    ],
+    [
+      "li",
+      "MATK +1"
+    ],
+    [
+      "li",
+      "Soft MDEF +1"
+    ],
+    [
+      "p",
+      "DEX specific:"
+    ],
+    [
+      "li",
+      "Hit rate"
+    ],
+    [
+      "li",
+      "ASPD"
+    ],
+    [
+      "li",
+      "ATK"
+    ],
+    [
+      "li",
+      "MATK"
+    ],
+    [
+      "li",
+      "Variable Cast Time"
+    ],
+    [
+      "li",
+      "Forging"
+    ],
+    [
+      "li",
+      "Potion Creation"
+    ],
+    [
+      "li",
+      "Cooking"
+    ],
+    [
+      "h3",
+      "LUK"
+    ],
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "p",
+      "Luck: This stat affects the fortune of the character in some aspects, allowing it to deal Critical hits more often, luckily dodging enemy attacks more often, among several other small bonuses."
+    ],
+    [
+      "p",
+      "Every point of LUK provides:"
+    ],
+    [
+      "li",
+      "Critical Hit Rate +0.3%"
+    ],
+    [
+      "li",
+      "Blacksmiths: Forging success rate +0.1%"
+    ],
+    [
+      "li",
+      "Alchemists: Brewing success rate +0.1%"
+    ],
+    [
+      "li",
+      "Cooking success rate +0.1%"
+    ],
+    [
+      "li",
+      "Resistance vs. the following Status Effects:"
+    ],
+    [
+      "li",
+      "Blind: slightly decreases chance from being inflicted"
+    ],
+    [
+      "li",
+      "Curse: -1% chance from being inflicted"
+    ],
+    [
+      "li",
+      "Frozen: slightly decreases from being inflicted"
+    ],
+    [
+      "li",
+      "Poison: slightly decreases chance from being inflicted (exact value unknown)"
+    ],
+    [
+      "li",
+      "Silence: slightly decreases from being inflicted"
+    ],
+    [
+      "li",
+      "Sleep: slightly decreases from being inflicted"
+    ],
+    [
+      "li",
+      "Stone Curse: slightly decreases chance from being inflicted"
+    ],
+    [
+      "li",
+      "Stun: slightly decreases chance from being inflicted, -0.01 seconds duration"
+    ],
+    [
+      "p",
+      "Every 3 points of LUK provide:"
+    ],
+    [
+      "li",
+      "ATK +1"
+    ],
+    [
+      "li",
+      "MATK +1"
+    ],
+    [
+      "li",
+      "Hit rate +1"
+    ],
+    [
+      "li",
+      "Hunters: Auto-Blitz Beat rate +1% (requires a Falcon and the skill Blitz Beat)"
+    ],
+    [
+      "li",
+      "Rangers: Auto-Warg Strike rate +1% (requires a Warg and the skill Warg Strike)"
+    ],
+    [
+      "p",
+      "Every 5 points of LUK provide:"
+    ],
+    [
+      "li",
+      "Flee rate +1"
+    ],
+    [
+      "li",
+      "Critical Hit Shield +1"
+    ],
+    [
+      "p",
+      "Every 10 points of LUK provide:"
+    ],
+    [
+      "li",
+      "Perfect Dodge +1"
+    ],
+    [
+      "p",
+      "LUK specific:"
+    ],
+    [
+      "li",
+      "CRIT"
+    ],
+    [
+      "li",
+      "ATK"
+    ],
+    [
+      "li",
+      "MATK"
+    ],
+    [
+      "li",
+      "Hit rate"
+    ],
+    [
+      "li",
+      "Flee rate"
+    ],
+    [
+      "li",
+      "Perfect Dodge"
+    ],
+    [
+      "li",
+      "Status Effects"
+    ],
+    [
+      "li",
+      "Forging"
+    ],
+    [
+      "li",
+      "Potion Creation"
+    ],
+    [
+      "li",
+      "Cooking"
+    ],
+    [
+      "li",
+      "Does not affect Drop Rates"
+    ],
+    [
+      "h2",
+      "Talent Stats"
+    ],
+    [
+      "p",
+      "Talent Stats (alt.Trait Stats) are new stats introduced with 4th job implementation. Unlike primary stats they will only cost 1 T.Status Point to invest regardless of how high your current stat is. Each of those Talent Stats have a cap of 100 points."
+    ],
+    [
+      "p",
+      "Every 4th job character will start with 7 T.Status Point, and you will gain additional points every level past 200. Talent Stats can also affect the damage of some 4th class skills."
+    ],
+    [
+      "li",
+      "Every level provides 3 T.Status Point"
+    ],
+    [
+      "li",
+      "Every 5 levels provides additional 4 T.Status Points"
+    ],
+    [
+      "p",
+      "At Level 250 you will have 197 T.Status Point to spend."
+    ],
+    [
+      "h3",
+      "POW"
+    ],
+    [
+      "p",
+      "Power"
+    ],
+    [
+      "p",
+      "Every point of POW provides"
+    ],
+    [
+      "li",
+      "Status ATK + 5"
+    ],
+    [
+      "li",
+      "Reduce duration of Lethargy"
+    ],
+    [
+      "p",
+      "Every 3 points of POW provides"
+    ],
+    [
+      "li",
+      "P.ATK + 1"
+    ],
+    [
+      "h3",
+      "STA"
+    ],
+    [
+      "p",
+      "Stamina"
+    ],
+    [
+      "p",
+      "Every point of STA provides"
+    ],
+    [
+      "li",
+      "RES + 1"
+    ],
+    [
+      "li",
+      "Reduce duration of Deep Blind, Severe Poison"
+    ],
+    [
+      "p",
+      "Every 3 points of STA provides"
+    ],
+    [
+      "li",
+      "RES + 5"
+    ],
+    [
+      "h3",
+      "WIS"
+    ],
+    [
+      "p",
+      "Wisdom"
+    ],
+    [
+      "p",
+      "Every point of WIS provides"
+    ],
+    [
+      "li",
+      "MRES + 1"
+    ],
+    [
+      "li",
+      "Reduce duration of Torrent, Gloomy"
+    ],
+    [
+      "p",
+      "Every 3 points of WIS provides"
+    ],
+    [
+      "li",
+      "MRES + 5"
+    ],
+    [
+      "h3",
+      "SPL"
+    ],
+    [
+      "p",
+      "Spell"
+    ],
+    [
+      "p",
+      "Every point of SPL provides"
+    ],
+    [
+      "li",
+      "Status MATK + 5"
+    ],
+    [
+      "li",
+      "Reduce duration of Blaze, Quiet"
+    ],
+    [
+      "p",
+      "Every 3 points of SPL provides"
+    ],
+    [
+      "li",
+      "S.MATK + 1"
+    ],
+    [
+      "h3",
+      "CON"
+    ],
+    [
+      "p",
+      "Concentration"
+    ],
+    [
+      "p",
+      "Every point of CON provides"
+    ],
+    [
+      "li",
+      "HIT + 2"
+    ],
+    [
+      "li",
+      "FLEE + 2"
+    ],
+    [
+      "p",
+      "Every 5 points of CON provides"
+    ],
+    [
+      "li",
+      "P.ATK + 1"
+    ],
+    [
+      "li",
+      "S.MATK + 1"
+    ],
+    [
+      "h3",
+      "CRT"
+    ],
+    [
+      "p",
+      "Creative"
+    ],
+    [
+      "p",
+      "Every point of CRT provides"
+    ],
+    [
+      "li",
+      "H.PLUS + 1"
+    ],
+    [
+      "li",
+      "Reduce duration of Quench, Concretion, Unlucky"
+    ],
+    [
+      "p",
+      "Every 3 points of CRT provides"
+    ],
+    [
+      "li",
+      "C.RATE + 1"
+    ],
+    [
+      "p",
+      "Additionally, CRT also increase success rate of 4th job crafting skills."
+    ],
+    [
+      "h2",
+      "Substats"
+    ],
+    [
+      "p",
+      "There are also secondary stats which are determined by the primary stats, along with gears and skills."
+    ],
+    [
+      "h3",
+      "ATK"
+    ],
+    [
+      "dd",
+      "Main article: ATK"
+    ],
+    [
+      "p",
+      "Attack: The physical attack rating for both ranged and melee weapons. It is listed as A + B in the Status Window, where A represents the Status ATK and B represents the sum of Weapon ATK (base weapon damage and its base bonus damage from refinement) and Equip ATK (bonus damage from equipment and buffs). Only B is affected by Element, except when using Mild Wind. The Status Window does not show the total ATK used for the Attack damage calculation."
+    ],
+    [
+      "h3",
+      "MATK"
+    ],
+    [
+      "dd",
+      "Main Article: MATK"
+    ],
+    [
+      "p",
+      "Magic Attack: The magic attack rating. It is listed as A + B in the Status Window, where A represents the Status MATK and B represents the Weapon MATK (equipped weapon and its refinement rate) and Equip MATK (equipment and buffs). The MATK as whole is affected by Element. The Status Window does not show the total MATK used for the damage calculation."
+    ],
+    [
+      "h3",
+      "DEF"
+    ],
+    [
+      "dd",
+      "Main article: DEF"
+    ],
+    [
+      "p",
+      "Defense: The defense rating against physical damage. It is shown as A + B in the Status Window, where A represents the Soft DEF and B represents the Hard DEF. Hard DEF cuts damage relatively, whereas Soft DEF is an absolute reduction with that number."
+    ],
+    [
+      "h3",
+      "MDEF"
+    ],
+    [
+      "dd",
+      "Main article: MDEF"
+    ],
+    [
+      "p",
+      "Magic Defense: The defense rating against magic damage. It is shown as A + B in the Status Window, where A represents the Soft MDEF and B represents the Hard MDEF. Hard MDEF cuts damage relatively, whereas Soft MDEF is an absolute reduction with that number."
+    ],
+    [
+      "li",
+      "Note: Each point of Hard MDEF also provides 1% resistance to Frozen and Stone Curse statuses."
+    ],
+    [
+      "h3",
+      "HIT"
+    ],
+    [
+      "p",
+      "Hit rate: The accuracy rating, which is calculated as 175 + BaseLv + DEX + Floor(LUK ÷ 3) + 2 × CON + Bonus."
+    ],
+    [
+      "li",
+      "The chance to land a hit is calculated as [AttackerHit - DefenderFlee]%."
+    ],
+    [
+      "li",
+      "When dealing with the monsters, the chance is calculated as [100 + PlayerHit - HitRequiredFor100%]%."
+    ],
+    [
+      "li",
+      "HitRequiredFor100% is the value from the monster's table which shows the player's Hit rate required for making 100% chance of landing hits against monster. This value is calculated as 200 + Level + AGI."
+    ],
+    [
+      "li",
+      "Note: The chance cannot be below 5% (Except in WoE)."
+    ],
+    [
+      "h3",
+      "CRIT"
+    ],
+    [
+      "p",
+      "Critical Hit Rate (CRIT/CRI): The Critical Hit rating, which increases damage by (40 + C.RATE)%. Offensive skills do not take CRIT into account except for a few exceptions like Focused Arrow Strike. Critical Hit also ignores Flee rate but not Perfect Dodge nor DEF. Critical Hit Rate is doubled when wielding a Katar type weapon (not shown on Status Window). Critical Hit rate is reduced based on the enemy's Critical Hit Shield."
+    ],
+    [
+      "li",
+      "Note: The Crit rate being displayed in the Status Window isn't the true value which is applied against monsters. The \"status crit\" is calculated by dividing current LUK by 3 and adding the Crit rate bonuses from equips/cards. The real Crit rate is a little different, as LUK × 0.3 + Bonus."
+    ],
+    [
+      "li",
+      "Critical hit can proc physical autocasts (such as CD in Mouth), so 100+ crit for autocast builds like SC/Sorc is a viable way to make up for a low DEX build."
+    ],
+    [
+      "li",
+      "Critical damage always goes with the highest weapon level variance. Weapons under the safe refine level will always have the same exact damage. Refinement bonus variance, on the other hand, will vary."
+    ],
+    [
+      "li",
+      "Critical damage modifiers like Aunoe Card/Temporal Luk Boots goes right after the original critical damage, it goes like Final Critical Damage = Highest Weapon Level Variance Damage × [(140 + C.RATE) ÷ 100]% × Critical Damage Modifier % Ex: your critical damage goes for 500 with a clean Faceworm Queen Leg [2], if you put 2 Aunoe Cards inside it, your critical damage will be 700."
+    ],
+    [
+      "h3",
+      "FLEE"
+    ],
+    [
+      "dd",
+      "Main article: FLEE"
+    ],
+    [
+      "dd",
+      "For the Monk skill, see Flee (Skill)"
+    ],
+    [
+      "p",
+      "Flee rate: The dodge rating. It is shown as A + B in the Status Window, where A is calculated as 100 + BaseLv + AGI + Floor(LUK ÷ 5) + Bonus and B represents the Perfect Dodge, which is a direct percentage of dodging any regular hit, including Critical Hits."
+    ],
+    [
+      "li",
+      "The chance to dodge a hit is calculated as [100 − (AttackerHit − DefenderFlee)]%."
+    ],
+    [
+      "li",
+      "When dealing with monsters, the chance is calculated as [95 + PlayerFlee - FleeRequiredFor100%]%."
+    ],
+    [
+      "li",
+      "FleeRequiredFor100% is the value from the monster's table which shows the player's Flee rate required for making 95% chance of dodging the monster's attacks. This value is calculated as 170 + Level + DEX."
+    ],
+    [
+      "li",
+      "Note: The chance cannot be above 95% (Except in WoE). Also, there is a huge penalty to Flee rate when attacked by over enemies at same time."
+    ],
+    [
+      "h3",
+      "ASPD"
+    ],
+    [
+      "dd",
+      "Main article: ASPD"
+    ],
+    [
+      "p",
+      "Attack Speed: The hit/second rating. It depends on the player's class, equipped Weapon Type, Speed Modifiers, AGI and DEX. ASPD increases hits/second exponentially. It has a limit of 190 for non-3rd classes and 193 for 3rd classes."
+    ],
+    [
+      "h3",
+      "HP"
+    ],
+    [
+      "dd",
+      "Main article: Max HP"
+    ],
+    [
+      "p",
+      "Hit Points or Health Points. It is how much life points the character has or the amount of damage the character can sustain before dying. Max HP is mainly derived from the class of the character, VIT and any equipment that may affect HP."
+    ],
+    [
+      "h3",
+      "SP"
+    ],
+    [
+      "dd",
+      "Main article: Max SP"
+    ],
+    [
+      "p",
+      "Spell Points, Spell Power or even Mana. It is how much mental points the character has for performing skills. Max SP is mainly derived from the class of the character, INT and any equipment that may affect SP."
+    ],
+    [
+      "h3",
+      "AP"
+    ],
+    [
+      "dd",
+      "Main article: AP"
+    ],
+    [
+      "p",
+      "Activity Points."
+    ],
+    [
+      "h3",
+      "P.ATK"
+    ],
+    [
+      "dd",
+      "Main article: ATK"
+    ],
+    [
+      "p",
+      "Power ATK acts as a % amplification to final physical damage output."
+    ],
+    [
+      "h3",
+      "S.MATK"
+    ],
+    [
+      "dd",
+      "Main article: MATK"
+    ],
+    [
+      "p",
+      "Spell MATK acts as a % amplification to final magic damage output."
+    ],
+    [
+      "h3",
+      "RES"
+    ],
+    [
+      "dd",
+      "Main article: RES"
+    ],
+    [
+      "p",
+      "Resist is another layer of defense that works similarly to DEF as damage reduction to physical damage, but is only commonly seen in Lv.200+ content."
+    ],
+    [
+      "h3",
+      "M.RES"
+    ],
+    [
+      "dd",
+      "Main article: MRES"
+    ],
+    [
+      "p",
+      "Magic Resist is another layer of defense that works similarly to MDEF as damage reduction to magic damage, but is only commonly seen in Lv.200+ content."
+    ],
+    [
+      "h3",
+      "H.PLUS"
+    ],
+    [
+      "p",
+      "Heal PLUS acts as an additional % amplification to Heal based skill."
+    ],
+    [
+      "h3",
+      "C.RATE"
+    ],
+    [
+      "p",
+      "Critical Damage Rate increases the base crit damage (140%) with additional 1% for every 1 point of C.RATE. For example with 20 C.RATE, base critical damage will be 140% + 20% = 160%."
+    ],
+    [
+      "h2",
+      "Quasi-Stats"
+    ],
+    [
+      "p",
+      "The following are values which, while not directly visible in the Status Window, are directly measurable and can have just as big an impact on gameplay."
+    ],
+    [
+      "h3",
+      "Attack Range"
+    ],
+    [
+      "p",
+      "Attack Range is the maximum distance an attack or skill can be made from the player. For most weapons, the attack range is 3 cells. However, If the player attempts to attack while outside of Melee range, the client will move to 1 cell away. Bows get a base range of 5 cells and some special weapons have longer range (Such as the Long Mace). Additionally, all skills have an Attack Range too."
+    ],
+    [
+      "p",
+      "A monster's attack is considered Melee if the attacker is below 4 cells away from the target when attacking. A monster's attack is considered Ranged if the attacker is above 4 cells away from the target. While, a player's attack depends on the weapon or the skill used."
+    ],
+    [
+      "h3",
+      "Cast Time"
+    ],
+    [
+      "dd",
+      "Main article: Cast Time"
+    ],
+    [
+      "p",
+      "Many skills, and not just magic skills have a Cast Time. This is indicated by the green \"progress bar\" above the character's head. Cast Time is split into two parts, \"Variable Cast Time\" and \"Fixed Cast Time\". The variable portion is directly affected by DEX and INT (at half the amount of DEX)."
+    ],
+    [
+      "h3",
+      "Cast Delay"
+    ],
+    [
+      "dd",
+      "Main article: Cast Delay"
+    ],
+    [
+      "p",
+      "During Cast Delay (or Global Cooldown or Global Skill Delay or After-cast Delay or Global Cast Delay), the character can move and attack freely, but cannot use skills. There is no visible indication of Cast Delay except the grayed out skill icons of all skills in the Hotkey bar."
+    ],
+    [
+      "h3",
+      "Cooldown"
+    ],
+    [
+      "dd",
+      "Main article: Cooldown"
+    ],
+    [
+      "p",
+      "During Cooldown (or Skill Re-use Delay), the character can move and attack freely, but cannot use the same skill again. They can however use other skills. There is no visible indication of Cooldown except the grayed out skill icon of the just used skill in the Hotkey bar. / Almost all 1st and 2nd Class skills have no Cooldown"
+    ],
+    [
+      "h3",
+      "Critical Hit Shield"
+    ],
+    [
+      "p",
+      "This stat reduces the attacker's chance of landing a Critical Hit on the enemy. It is calculated as: floor(EnemyBaseLevel ÷ 15) + floor(EnemyLUK ÷ 5) . / For example, Kiel-D-01 is level 125 and has 180 LUK, therefore his Critical Hit Shield is 8 + 36 or 44. If the player has Critical Hit Rate of 96, then the player's Critical Hit Rate against Kiel-D-01 is (96 - 44) = 52."
+    ],
+    [
+      "h3",
+      "Perfect Dodge"
+    ],
+    [
+      "dd",
+      "Main article: Perfect Dodge"
+    ],
+    [
+      "p",
+      "Perfect Dodge allows the player to dodge a physical attack by a chance in percentage corresponding to the second value from the Flee rate. The LUK stat affects the Perfect Dodge value of a character directly."
+    ],
+    [
+      "h3",
+      "Perfect Hit"
+    ],
+    [
+      "dd",
+      "Main article: Perfect Hit"
+    ],
+    [
+      "p",
+      "Perfect Hit allows the player's physical attack to always hit by a chance in % corresponding to the Perfect Hit value, basically ignoring accuracy check. This value is not shown on Status Window."
+    ],
+    [
+      "h3",
+      "Weight Limit"
+    ],
+    [
+      "dd",
+      "Main article: Weight Limit"
+    ],
+    [
+      "p",
+      "The weight limit is how much a character can carry. The STR stat affects the Weight Limit value of a character directly."
+    ],
+    [
+      "h3",
+      "Movement Speed"
+    ],
+    [
+      "dd",
+      "Main article: Movement Speed"
+    ],
+    [
+      "p",
+      "Movement Speed is the speed the player walks at. It is NOT affected by AGI, only by certain skills and items."
+    ],
+    [
+      "h3",
+      "Status Effects Resistance"
+    ],
+    [
+      "dd",
+      "Main article: Status Effects"
+    ],
+    [
+      "p",
+      "Many stats affect the resistance of certain Status Effects, and even immunity to the effect can be achieved."
+    ],
+    [
+      "h2",
+      "Leveling Up"
+    ],
+    [
+      "li",
+      "Before Level 100, going from Level X to X + 1 gives Floor(X ÷ 5) + 3 stat points. (ex. from Level 94 to 95, Floor(94 ÷ 5) + 3 = 21 stat points are gained)"
+    ],
+    [
+      "li",
+      "From Level 100 to 150, going from Level X to X + 1 gives Floor(X ÷ 10) + 13 stat points. (ex. from Level 141 to 142, Floor(141 ÷ 10) + 13 = 27 stat points are gained)"
+    ],
+    [
+      "li",
+      "From Level 151 to 200, going from Level X to X + 1 gives Floor((X - 150) ÷ 7) + 28 stat points. (ex. from Level 171 to 172, Floor((171 - 150) ÷ 7) + 28 = 31 stat points are gained)"
+    ],
+    [
+      "li",
+      "Going from Level 1 to 99 gives a total of 1225 stat points."
+    ],
+    [
+      "li",
+      "A character has 48 stat points to invest at Level 1, for a total of 1273 stat points."
+    ],
+    [
+      "li",
+      "A transcended character has 100 stat points to invest at Level 1, for a total of 1325 stat points."
+    ],
+    [
+      "li",
+      "Going from Level 1 to 150 gives a total of 2497 stat points."
+    ],
+    [
+      "li",
+      "A transcended Level 150 will get a grand total of 2597 stat points, while a non-transcended Level 150 will get a total of 2545 stat points."
+    ],
+    [
+      "li",
+      "A transcended Level 175 will get a grand total of 3330 stat points."
+    ],
+    [
+      "li",
+      "A transcended Level 185 will get a grand total of 3647 stat points."
+    ],
+    [
+      "li",
+      "A transcended Level 200 will get a grand total of 4151 stat points."
+    ],
+    [
+      "tr",
+      "Level Range Points Gained 1~4 3 5~9 4 10~14 5 15~19 6 20~24 7 25~29 8 30~34 9 35~39 10 40~44 11 45~49 12 50~54 13 55~59 14 60~64 15 65~69 16 70~74 17 75~79 18 80~84 19 | Level Range Points Gained 85~89 20 90~94 21 95~99 22 100~109 23 110~119 24 120~129 25 130~139 26 140~150 27 151~157 28 158~164 29 165~171 30 172~178 31 179~185 32 186~192 33 193~199 34 200 35"
+    ],
+    [
+      "h2",
+      "Raising Stats"
+    ],
+    [
+      "figcaption",
+      "Stat points required to reach base stat"
+    ],
+    [
+      "dd",
+      "Reference: Total stat point requirement"
+    ],
+    [
+      "li",
+      "Raising a stat from X to X + 1 costs Floor[(X − 1) ÷ 10] + 2 points. (for X = 1, 2, 3, ..., 98, 99)"
+    ],
+    [
+      "li",
+      "Raising a stat from 1 to 99 costs a total of 628 stat points."
+    ],
+    [
+      "li",
+      "Raising a stat from 100 to 130 is possible for 3rd class only and cost more stat points."
+    ],
+    [
+      "li",
+      "Raising a stat from X to X + 1 costs 4 × Floor[(X − 100) ÷ 5] + 16 points. (for X = 100, 101, ..., 129)"
+    ],
+    [
+      "li",
+      "Raising a stat from 99 to 130 costs a total of 787 stat points."
+    ],
+    [
+      "li",
+      "Raising a stat from 1 to 120 costs a total of 1079 stat points."
+    ],
+    [
+      "li",
+      "Raising a stat from 1 to 130 costs a total of 1419 stat points."
+    ],
+    [
+      "tr",
+      "Stat Range Raise Cost 1~10 2 11~20 3 21~30 4 31~40 5 41~50 6 51~60 7 61~70 8 71~80 9 | Stat Range Raise Cost 81~90 10 91~99 11 100~104 16 105~109 20 110~114 24 115~120 28 121~125 32 126~130 36"
+    ],
+    [
+      "h2",
+      "Stat Points Reset"
+    ],
+    [
+      "p",
+      "A character's Stats and Talents can be reset in a few ways. Before resetting, make sure your character is at 0 Weight, does not have an active Mount or Animal Companion (i.e. Peco Peco, Falcon, etc.), and has removed their Pushcart before resetting."
+    ],
+    [
+      "h3",
+      "Repeatable"
+    ],
+    [
+      "li",
+      "If Base Level 99 or under (only works for non-Transcendent 1st Job) or Base Level 49 for Expanded Classes / Dorams, you can use the Beginner Stat & Skill Reset Hypnotist located at (izlude 127/175) izlude.png on the Map Channels A, B, C or D to reset Stats or Skills repeatedly as needed."
+    ],
+    [
+      "li",
+      "The Sam Status NPC in Payon (payon 180/115) payon.png can reset a character's Stat Points by paying him a number of 6320.png Magical Stones depending on your current Base Level. See the chart below:"
+    ],
+    [
+      "li",
+      "6320.png Magical Stone can be purchased in the Cash Shop or from other players, but it is recommended to trade in 20718.png Giant Faceworm Snake Skin [1] from the Faceworm Nest Instance, or 617.png Old Purple Box from monster loot or other players' Vend Shops, for Eden Merit Badges to then trade for them from Merry Badger in Eden Group (moc_para01 13/22) moc_para01.png ."
+    ],
+    [
+      "tr",
+      "Level Range | Req. Amount of / Magical Stone"
+    ],
+    [
+      "tr",
+      "1 ~ 40 | 1"
+    ],
+    [
+      "tr",
+      "41 ~ 70 | 2"
+    ],
+    [
+      "tr",
+      "71 ~ 90 | 3"
+    ],
+    [
+      "tr",
+      "91 ~ 110 | 4"
+    ],
+    [
+      "tr",
+      "111 ~ 125 | 5"
+    ],
+    [
+      "tr",
+      "126 ~ 140 | 6"
+    ],
+    [
+      "tr",
+      "141 ~ 150 | 7"
+    ],
+    [
+      "tr",
+      "151 ~ 160 | 8"
+    ],
+    [
+      "tr",
+      "161 ~ 170 | 9"
+    ],
+    [
+      "tr",
+      "171 ~ 180 | 10"
+    ],
+    [
+      "tr",
+      "181 ~ 190 | 11"
+    ],
+    [
+      "tr",
+      "191 ~ 260 | 12"
+    ],
+    [
+      "li",
+      "Stat Soul Potions can be used to reduce a Stat by 1 point per consumable potion and return amount it required to get that point to the unallocated Stat Point pool:"
+    ],
+    [
+      "li",
+      "22702.png STR Soul Potion , 22703.png AGI Soul Potion , 22704.png VIT Soul Potion , 22705.png INT Soul Potion , 22706.png DEX Soul Potion , 22707.png LUK Soul Potion"
+    ],
+    [
+      "li",
+      "These must be used while in Prontera to work."
+    ],
+    [
+      "h3",
+      "One-Time Use"
+    ],
+    [
+      "li",
+      "Rebirth into a Transcendent Class will reset all Stat Points (can only be done once, and does not apply to Expanded Classes that cannot transcend). This will happen naturally after transcending a Base Level 99 2nd Class."
+    ],
+    [
+      "li",
+      "Mesmerist in Eden Group (moc_para01 18/30) moc_para01.png will reset both Stats and Skills together but only ONCE per character."
+    ],
+    [
+      "li",
+      "Sometimes during certain updates, it appears this NPC will reset and they will allow for another full reset. It is unclear when this happens so do not rely on it if planning to reset your Stats multiple times."
+    ],
+    [
+      "li",
+      "The Santa Klaus Xmas Event NPC has appeared as part of many past Christmas seasonal events, providing a one-time-only reset of both Stats and Skills. Santa Klaus will appear directly below the Prontera Fountain, in the center of town, at (prontera 156/194) prontera.png when he is offering these services."
+    ],
+    [
+      "li",
+      "His appearance is entirely dependent on Warpportal and may sometimes appear outside the Christmas season for other events, usually announced on their social media or forum websites."
+    ],
+    [
+      "li",
+      "Resetting during one Event will not prevent you from resetting with Santa Klaus in a future event."
+    ],
+    [
+      "h2",
+      "Notes"
+    ],
+    [
+      "h3",
+      "Base Stats vs. Total Stats"
+    ],
+    [
+      "p",
+      "Base stats mean the stats alone without the bonus part (which is indicated by +X part in the Status Window). Total stats include both base and any bonus stats the character may have."
+    ]
+  ]
+}

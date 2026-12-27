@@ -37,7 +37,7 @@ const locale = (() => {
     '未收录刷怪地图':'No spawn map recorded','暂无可核实的掉落行':'No verified drops','已打开指定攻略':'Selected guide',
     '任务相关':'Quests','任务技能':'Quest skills','技能资料':'Skill reference','活动相关':'Events','职业相关':'Jobs','副本相关':'Instances','准入相关':'Access','日常相关':'Daily',
     '转职':'Job change','配药':'Pharmacy','四转':'Fourth jobs','三转':'Third jobs','二转':'Second jobs','一转':'First jobs','扩展职业':'Expanded jobs',
-    '资料导航':'Resources','技能制作':'Crafting','制作配方':'Recipe','任务记录':'Quest','韩服官方':'Official kRO','地区待核':'Region unverified',
+    '资料导航':'Resources','技能制作':'Crafting','装备附魔':'Equipment enchantment','制作配方':'Recipe','任务记录':'Quest','韩服官方':'Official kRO','地区待核':'Region unverified',
     '传送点':'Warp','复制节点':'Duplicate','脚本节点':'Script','本地图片':'Local image','联网查看原图':'Online image',
     '文件页':'File page','魔物':'Monster','技能':'Skill','名称待核':'Unverified name','参考表':'Table',
     '待核掉落 · 概率不明、显示为零或缺少地点':'Unverified drops · Unknown rate, zero chance or missing location',

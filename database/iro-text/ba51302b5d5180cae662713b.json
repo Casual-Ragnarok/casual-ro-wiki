@@ -1,0 +1,1053 @@
+{
+  "url": "https://irowiki.org/wiki/16.2",
+  "revision": 87027,
+  "history": "https://irowiki.org/wiki/16.2?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h1",
+      "Main Quest"
+    ],
+    [
+      "tr",
+      "Terra Gloria"
+    ],
+    [
+      "tr",
+      "Requirements"
+    ],
+    [
+      "tr",
+      "Base Level: | 100"
+    ],
+    [
+      "tr",
+      "Quest Prerequisite(s): | The Royal Banquet (Main Quest)"
+    ],
+    [
+      "tr",
+      "Rewards"
+    ],
+    [
+      "tr",
+      "Item(s): | 50 Schwartz's Honor Token / 10 Honor Token"
+    ],
+    [
+      "tr",
+      "Quest Reward(s): | Illusion"
+    ],
+    [
+      "p",
+      "Note: Episode can be skipped, Refer Episode Skip Tickets"
+    ],
+    [
+      "p",
+      "Do note, quest log does not properly show any of these quests' details."
+    ],
+    [
+      "li",
+      "Quest unlocks after completing Step 9 of The Royal Banquet - After the Ritual"
+    ],
+    [
+      "li",
+      "In your personal room in the castle (prt_cas 153/163) prt_cas.png , you'll find both Nihil M. Heine and the body double for Spica waiting for you. Speak to Nihil (prt_cas_q 21/39) prt_cas_q.png ."
+    ],
+    [
+      "li",
+      "The real Spica is off investigating something and will appear after a short moment."
+    ],
+    [
+      "li",
+      "Once Spica Nerius appears, talk to her (prt_cas_q 23/36) prt_cas_q.png ."
+    ],
+    [
+      "li",
+      "You find out that Crux found the maid who gave a Royal family member drugs in their muka juice. The maid revealed it was one of the chamberlains that planned it. Crux's investigation also found that the chamberlain was from the Republic of Schwartzvald. Crux continued to chase after the traitor chamberlain and followed him to Lighthalzen."
+    ],
+    [
+      "li",
+      "Talk to Nihil M. Heine"
+    ],
+    [
+      "li",
+      "Although Crux is capable, he is still just one person. Nihil M. Heine is worried and requests that you go help Crux investigate because of your \"freedom\" of not being royalty. Skia will also go to Lighthalzen to help with the investigation. The pair will meet you in Lighthalzen airport."
+    ],
+    [
+      "li",
+      "Find Crux (lhz_airport 189/39) lhz_airport.png in the right side of the Lighthalzen airport."
+    ],
+    [
+      "li",
+      "Skia guesses the fugitive chamberlain will make an appearance in Lighthalzen versus Einbroch due to Einbroch's industrial pollution problem. They know his name is Bruno. You may remember having met Bruno at the top of the east stairs at the Banquet. Your investigation group splits up as Crux will check southern Lighthalzen, Skia will check the commerce areas, and you are to check the north and northeast. The rendezvous point is near the central department store."
+    ],
+    [
+      "li",
+      "Walk to the northern rear corner of the northern-most house (lighthalzen 184/292) lighthalzen.png in town."
+    ],
+    [
+      "li",
+      "You'll see a Man and a Scientist. The Man tries to intimidate the Scientist for more money because he's no longer able to live in Rune Midgard or the Republic of Schwartzvald. The two agree to meet in the slums next to avoid prying eyes. After the Man leaves, the Scientist mutters to someone else that the Man is to be killed as demanding too much money is just as bad as demanding too little."
+    ],
+    [
+      "li",
+      "OPTIONAL: Go to the rendezvous point outside the department store (lighthalzen 202/167) lighthalzen.png . You'll find Skia there and tell her what you overheard. She tells you to go on ahead into the slums while she tells Crux and they will catch up to you."
+    ],
+    [
+      "li",
+      "If you haven't done the Friendship Quest, then to get to the \"slums\" you need to talk to the Guard at (lighthalzen 267/200) lighthalzen.png repeatedly, you'll eventually get through."
+    ],
+    [
+      "li",
+      "Find and talk to the Man in the slums (lighthalzen 309/263) lighthalzen.png ."
+    ],
+    [
+      "li",
+      "You call out \"Bruno\" and he is surprised. Suddenly, a Heart Hunter appears near the Man and surprises him. At this point, the Man realizes the Scientist has swindled him as he's not getting the money. Crux and Skia show up and recognize the Heart Hunter is the same type of mercenary that was caught and interrogated before. Crux is eager to capture this new guy and have a heart to heart interrogation. The Heart Hunter realizes there isn't much he can do now that Crux, Skia, and you are there, so he performs a suicide bombing. Skia tells Bruno that it's best to cooperate because those Heart Hunters will be chasing him for the rest of his life and that at least Rune Midgard won't kill him if he cooperates. Crux takes Bruno back to the palace."
+    ],
+    [
+      "li",
+      "Return to Prontera castle to your private room (prt_cas 153/163) prt_cas.png and you will see both Nihil M. Heine and Spica Nerius waiting for you. Speak to Nihil M. Heine (prt_cas_q 21/38) prt_cas_q.png ."
+    ],
+    [
+      "li",
+      "Crux has been interrogating Bruno and got an easy confession. There is apparently an \"enterprise\" behind the source of the problems. Bruno was given to the Schwartz government as part of the deal to get permission to investigate a facility in the Republic of Schwartzvald. You get to choose between two options. Both will result in the same dialogue."
+    ],
+    [
+      "li",
+      "Skia was sent on a task by Spica which is why she isn't in the room despite telling you in Lighthalzen that she was also returning to the palace. Besides this, it seems an important object of the Nerius family has been taken to a suspicious facility in Schwartzvald and they need the Schwartzvald government's permission to investigate. It seems that the Schwartzvald government was already aware of some of the problems already. Due to Crux being so busy with the investigations, more hands are needed. Your job is to escort Spica which frees up Crux to move around."
+    ],
+    [
+      "li",
+      "Travel to the Juno Airport this time. Meet and talk to Crux (y_airport 168/41) y_airport.png ."
+    ],
+    [
+      "li",
+      "He and Skia wanted to have a meeting in Juno but Spica felt her royalty would draw a crowd and instead now wants to meet in the Lighthalzen hotel."
+    ],
+    [
+      "li",
+      "He will warp you to the Lighthalzen airport by saying I will count on you."
+    ],
+    [
+      "li",
+      "Enter the hotel (lighthalzen 159/133) lighthalzen.png , upstairs, then south to the farthest room (lhz_in02 238/149) lhz_in02.png ."
+    ],
+    [
+      "li",
+      "You will find Spica Nerius. She introduces you to the Schwartz government representative."
+    ],
+    [
+      "li",
+      "Speak to Philopontess (lhz_in02 239/148) lhz_in02.png who goes by \"Tess\"."
+    ],
+    [
+      "li",
+      "Let us hear it.: Tess says the Secret Wing was not destroyed completely, but the Nerius family will help support them. The goal is to disable the Enterprise. The Rebellion will come to your aid by using their forces to inspect the facility. But the help has to be through you, and not the royal family."
+    ],
+    [
+      "li",
+      "Travel to Einbroch and talk to the Unusual person (einbroch 239/269) einbroch.png at the Einbroch train platform."
+    ],
+    [
+      "li",
+      "He speaks in secret code you were never told about. He then admits he is Lazy, the person you were looking for. He then says the meeting was supposed to be Einbech."
+    ],
+    [
+      "li",
+      "After a LONG talk, Lazy will auto-generate a /navi for you to a little east of the train platform to get a \"free ride.\" Talk to Lazy (einbroch 270/268) einbroch.png ."
+    ],
+    [
+      "li",
+      "To avoid being tracked, Lazy wants to take you through a tunnel instead of the train."
+    ],
+    [
+      "li",
+      "Click on the Very small hole to be transported to Einbech."
+    ],
+    [
+      "li",
+      "Talk to Lazy (einbech 46/208) einbech.png on the Einbech train platform. After he's done blabbering about retirement, he will mark on your map where you need to go along with a /navi."
+    ],
+    [
+      "li",
+      "Lazy (einbech 76/131) einbech.png is standing next to a pile of sand that is covering a Collapsed person."
+    ],
+    [
+      "li",
+      "So Lazy has the power from the gods that apparently even an Arch Bishop couldn't save an exhausted Rebel by healing."
+    ],
+    [
+      "li",
+      "After finding Lazy (einbech 217/82) einbech.png , you drop the Rebel man you carried on the ground."
+    ],
+    [
+      "li",
+      "Lazy says someone already sensed his arrival, and he tells you to just leave the Gonie at the entrance."
+    ],
+    [
+      "h2",
+      "Clana Nemieri Rebellion Base"
+    ],
+    [
+      "dd",
+      "Below is a map of inside the Rebellion Base"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "li",
+      "Once inside, speak to Lazy (rebel_in 21/45) rebel_in.png ."
+    ],
+    [
+      "li",
+      "He aggravates the Shopkeepers enough to want to kick us out. Lazy then tells them about Gonie who is on the ground outside. The shopkeeper brings Gonie inside and then calls for Lucky. Lazy starts yelling for the shopkeeper who had gone inside, on threat to be kicked out. Eventually they let you come inside."
+    ],
+    [
+      "li",
+      "Access to Imperial Equipment."
+    ],
+    [
+      "li",
+      "Inside is a place for novices and senior citizens; you will find and talk to Lazy (rebel_in 86/61) rebel_in.png next to the couch."
+    ],
+    [
+      "li",
+      "He reveals to the others that he is a Secret Wings agent. Lucky reveals that his actual name is \"Rookie\" and that \"Lucky\" is a nickname. A lot of bickering over and about tea happens. Lazy tells the elder Rebels what the President wants. They don't want to help as they feel they will be betrayed again. The elder leaves and Lazy tries to convince Lucky/Rookie that he has a voice of power to try and convince the elders."
+    ],
+    [
+      "li",
+      "Go up the stairs to the left and talk to Elena Bolkova (rebel_in 70/78) rebel_in.png . She doesn't want to let you pass and wants to fight you."
+    ],
+    [
+      "li",
+      "Fight Elena:"
+    ],
+    [
+      "li",
+      "If you are an Arch Bishop, she will let you skip the fighting. However, Cardinal still need to fight and win."
+    ],
+    [
+      "li",
+      "Once defeated, receive 10 Schwartz's Honor Token and 200,000 Base and Job EXP."
+    ],
+    [
+      "li",
+      "Access to Fighting Elena repeatable quest."
+    ],
+    [
+      "li",
+      "Walk up the walkway and speak to Rebellion leader (rebel_in 122/71) rebel_in.png ."
+    ],
+    [
+      "li",
+      "He will try to have the Young Rebellions escort you downstairs until you mention Gonie."
+    ],
+    [
+      "li",
+      "Talk about cooperation and he laughs at the suggestion."
+    ],
+    [
+      "li",
+      "Go south from the Rebellion leader and talk to Rebellion guard at the entrance to the door portal (rebel_in 125/41) rebel_in.png ."
+    ],
+    [
+      "li",
+      "They won't let you in despite Rookie having sent you. Keep asking Rebellion Guard leader until Larcis hears your voice and keep shouting. You then get let inside."
+    ],
+    [
+      "li",
+      "Walk forward inside and Dien (rebel_in 164/88) rebel_in.png will start talking to you."
+    ],
+    [
+      "li",
+      "The conversation turns to Gonie. Then you ask about cooperation and Ridsh becomes livid while Dien calmly hears you out. Ridsh wouldn't care if Schwartz collapses."
+    ],
+    [
+      "li",
+      "Talk to Dien again, she will choose to help convince the others to cooperate."
+    ],
+    [
+      "li",
+      "Go out the room, go north, and enter the north room's portal. Hand Special Force commander (rebel_in 210/89) rebel_in.png a letter Dien wrote. Though surprised and not a fan of what she wrote, they will agree as it might be Dien's last wish."
+    ],
+    [
+      "li",
+      "Go back to Rebellion leader Rupert (rebel_in 122/71) rebel_in.png in the corner of the hallway and deliver Dien's letter to him."
+    ],
+    [
+      "li",
+      "Talk to Rebellion Guard leader who appeared next to him."
+    ],
+    [
+      "li",
+      "Turn around and speak to Rebellion leader Rupert again."
+    ],
+    [
+      "li",
+      "He starts making a ruckus and wants to go see Dien, but she appears next to him."
+    ],
+    [
+      "li",
+      "Talk and listen to Dien as she says she will agree to help the Secret Wings."
+    ],
+    [
+      "li",
+      "Two against one (Ernst and Dien), and Rupert still will not stand for letting go of all they've endured in order to help."
+    ],
+    [
+      "li",
+      "Talk to Rebellion leader Rupert."
+    ],
+    [
+      "li",
+      "He will try and get Dien escorted back to her room until she grabs him by the beard. Speaking truth about how they will get nowhere if they hold onto vengeance, Rupert finally agrees to help. BUT ONLY A LITTLE!"
+    ],
+    [
+      "li",
+      "Receive 10 Schwartz's Honor Token and 200,000 Base and Job EXP."
+    ],
+    [
+      "li",
+      "Access to Preparing for the Party repeatable quest."
+    ],
+    [
+      "li",
+      "Return downstairs to talk to Lazy (rebel_in 86/61) rebel_in.png ."
+    ],
+    [
+      "li",
+      "You will inform them that the Rebellion will help. Then listen to Rookie's story about his childhood; he was small and his family thought he was useless so he left and met Gonie and became a Rebel. The seniors appear and do what seniors do best, complain. Rookie points out that none of the younger members know what happened in their day because they refuse to talk about it (or change). Then you bust out the truth tea and tell them that Rupert and the other ladies upstairs already agreed to help."
+    ],
+    [
+      "li",
+      "Lazy decides to stay and then you receive EXP and 10 Schwartz's Honor Token and 1,000,000 Base EXP and 500,000 Job EXP."
+    ],
+    [
+      "li",
+      "Access to Giving Charity to Charity repeatable quest."
+    ],
+    [
+      "li",
+      "Access to Tea Time Snacks repeatable quest."
+    ],
+    [
+      "li",
+      "Access to Tracking Down Missing Guns for Master repeatable quest."
+    ],
+    [
+      "li",
+      "Access to Twinkle Twinkle Shooting Star repeatable quest."
+    ],
+    [
+      "li",
+      "Access to Ericsson Adler and the Flower Girl repeatable quest."
+    ],
+    [
+      "li",
+      "Access to Pamphlet Promotion repeatable quest."
+    ],
+    [
+      "li",
+      "Access to Side Quests."
+    ],
+    [
+      "li",
+      "Rebellion Squadder (rebel_in 65/46) rebel_in.png tells you that Tess is here. You can say Yes to be transported to the Einbech train platform, or you can walk there."
+    ],
+    [
+      "li",
+      "Once in Einbroch (Take the train from the Einbech train platform back to Einbroch), go to the hotel (einbroch 256/199) einbroch.png . Go to second floor in the room just north of the stairs (ein_in01 274/243) ein_in01.png . Tess will invite you in."
+    ],
+    [
+      "li",
+      "After they finish talking, talk to Nihil in the Einbroch hotel room."
+    ],
+    [
+      "li",
+      "Apparently wanting to actually do something, he came himself. Skia also managed to leave the banquet. Now begins the plan of attack on the facility. There's no escape route but they suspect a teleport gate."
+    ],
+    [
+      "h2",
+      "Heart Hunter War Base 1 Instance"
+    ],
+    [
+      "div",
+      "This quest or instance can be repeated. This quest or instance has a 16 hours cooldown period."
+    ],
+    [
+      "p",
+      "Note: This instance is not recommended for characters who are not damage dealers (such as Arch Bishops without Adoramus or Judex) and they should ask for help before creating the instance."
+    ],
+    [
+      "li",
+      "Travel one map north of Einbroch city to the operation spot in the northeast corner and speak to Julian (ein_fild04 281/337) ein_fild04.png ."
+    ],
+    [
+      "dd",
+      "Monster taming will interfere with the next portion of the quest. So don't do it. (Though I'm not sure which items you would use to tame...)"
+    ],
+    [
+      "li",
+      "Talk to Julian to reserve the instance, and then talk to Striker Unit Commander to enter."
+    ],
+    [
+      "dd",
+      "Below is a map of the instance (not to scale)."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h4",
+      "To the 1st Orange Wall"
+    ],
+    [
+      "li",
+      "Walk east near Julian at the head of the commandment to begin the instance."
+    ],
+    [
+      "li",
+      "Soon, many Heart Hunter Guards will spawn so make sure to run the the east asap. Make your way east until you reach Julian"
+    ],
+    [
+      "li",
+      "If you have a Antique Gunpowder already on hand, hide the extra pieces (or Julian will take them all) and talk to Julian at a distance to skip this part."
+    ],
+    [
+      "li",
+      "One method to keep Julian from taking your extra Antique Gunpowder is to drop a small stack on the ground before talking to him, then quickly pick it up again after talking to him; you need two in total for the mission."
+    ],
+    [
+      "li",
+      "If you walk to any robot wall(s) before they are blown up, you will lose a lot of HP."
+    ],
+    [
+      "li",
+      "After more dialogue, more Heart Hunter Guards will spawn. Head back along the north wall until you find barrels of pile of gunpowder (1@swat 58, 59). Click it and pick up the Antique Gunpowder. More guards will spawn."
+    ],
+    [
+      "li",
+      "Go back to the east wall. Talk to Julian and give him the gunpowder and it will destroy all the monsters as well as create an opening."
+    ],
+    [
+      "h4",
+      "To the 2nd Orange Wall"
+    ],
+    [
+      "li",
+      "Continue walking east and walk near Julian. He will need some time to set up the next explosion."
+    ],
+    [
+      "li",
+      "Walk up north until you will find a Suspicious instrument (1@swat 147, 119). Push the button because you don't follow the rules, the rules follow you!"
+    ],
+    [
+      "li",
+      "More Heart Hunter Guards will spawn, Upgraded Heart Hunter Guards as well. Defeat all of them to proceed. The regular Heart Hunter guards count for half a kill, and the Upgraded Heart Hunter's count for a full kill. You need 15 kill points to continue."
+    ],
+    [
+      "li",
+      "Walk back south to Julian after you have cleared the hunters who hate button pushers, and then continue East."
+    ],
+    [
+      "h4",
+      "To the 3rd Orange Wall and More"
+    ],
+    [
+      "li",
+      "Walk near Julian who says he ran out of gunpowder and needs you to find more. Walk back to the previous defense wall you blew up and you will find a Pile of gunpowder (1@swat 165, 56) being guarded by Heart Hunter guards."
+    ],
+    [
+      "li",
+      "Talk to Julian at a distance if you already have Antique Gunpowder."
+    ],
+    [
+      "li",
+      "Give Julian the gun powder and proceed east. Walk near Julian and an announcement says they have taken over the Heart Hunter communication room."
+    ],
+    [
+      "li",
+      "Wait until Heart Hunter Ebel spawns, defeat her (or hide). Then wait for them to talk."
+    ],
+    [
+      "li",
+      "Julian injects a shot to paralyze her. Then eventually she gets arrested and taken away by two Rebel guards, awaiting to be inspected and researched on."
+    ],
+    [
+      "li",
+      "Talk to Julian to receive 10 Schwartz's Honor Token and be warped outside to Einbroch Field 04."
+    ],
+    [
+      "h2",
+      "Main Quest continued"
+    ],
+    [
+      "li",
+      "After exiting from the instance, speak to Rookie (ein_fild04 284/332) ein_fild04.png ."
+    ],
+    [
+      "li",
+      "Say you're counting on him. Since you haven't found Terra Gloria yet, Rookie warps you to Heart Hunter War base."
+    ],
+    [
+      "li",
+      "Inside, enter the portal next to Rookie to enter Werner Laboratory"
+    ],
+    [
+      "li",
+      "Rebellion squadder will take you back out, if you desire."
+    ],
+    [
+      "li",
+      "Yuslan offers a daily quest to do."
+    ],
+    [
+      "h2",
+      "Werner Laboratory Central Room Instance"
+    ],
+    [
+      "p",
+      "Note: This version is a solo instance."
+    ],
+    [
+      "li",
+      "Speak to Rookie (slabw01 236/91) slabw01.png twice to start the instance."
+    ],
+    [
+      "li",
+      "Click on teleporter to the right to enter the instance."
+    ],
+    [
+      "li",
+      "Listen to Eisen Werner, then walk all the way up and talk to him again."
+    ],
+    [
+      "li",
+      "On either side, along the long hallway leading to Eisen, are some of his past experiments displayed in glass cylinders. Clicking on a cylinder shows the experiment's name and name tag color. Eisen will mention the names are relevant to some devices up ahead."
+    ],
+    [
+      "li",
+      "To both sides, there's a Security Device at the north end of the rooms. There will be a word in brackets. Choose the appropriate colored version in the dialog choice. (_____ is first choice, ______ is second choice (you know for color blind people))"
+    ],
+    [
+      "li",
+      "Check below for the table of word choices."
+    ],
+    [
+      "li",
+      "Return to the center and enter the portal."
+    ],
+    [
+      "li",
+      "Eisen Werner is standing on the opposite end, to the north. This evil villain is revealing their plan because they expect you to die in this laboratory."
+    ],
+    [
+      "li",
+      "Unlock the Security Devices on both ends of the room. Then enter the portal that Eisen was standing in front of."
+    ],
+    [
+      "li",
+      "Speak to Eisen Werner and they explain that the Heart of Ymir was unutilized so that's why they took it. A portal opens at the door he's standing next to."
+    ],
+    [
+      "li",
+      "Go through that door portal and speak to Eisen Werner again."
+    ],
+    [
+      "dd",
+      "The Heart of Ymir's energy goes into the magic circle on the ground and goes into experiment subjects, some of which have died. / Seyren Windsor appears and mentions the In Vivo experiment. Eisen tells Seyren to escort me out (confirm, I think I got confused while writing). Seyren then grabs Eisen by the throat. Eisen explains that putting an imitation Ymir Heart caused the subject to divide (confirm?) like amoebas. They formed together to form Seyren. (Confirm whole story. Too much text...)"
+    ],
+    [
+      "li",
+      "Seyren and the multiple personalities inside him (?) are talking to you and give you Blessing Star and Small Leather Bag to return to the original Seyren's family."
+    ],
+    [
+      "li",
+      "Sidequest, Returning the Relics, related to Small Leather Bag is now available."
+    ],
+    [
+      "li",
+      "You are now given the option to continue the story with YSF, however YSF01 Seyren is extremely strong and the fight is recommended for geared players level 175+. Choose Quit instead. Next, exit the instance."
+    ],
+    [
+      "dd",
+      "To exit:"
+    ],
+    [
+      "li",
+      "One option is to enter the room again and choose Battle, defeat MVP Cutie to be teleported out."
+    ],
+    [
+      "li",
+      "Another option is to warp out using Butterfly Wing and walk all the way back to the Heart Hunter Base."
+    ],
+    [
+      "tr",
+      "Sample Name | Correct Answer"
+    ],
+    [
+      "tr",
+      "Contradiction | Red"
+    ],
+    [
+      "tr",
+      "Dusk | Red"
+    ],
+    [
+      "tr",
+      "Sunset | Red"
+    ],
+    [
+      "tr",
+      "Girl | Red"
+    ],
+    [
+      "tr",
+      "Glow | Red"
+    ],
+    [
+      "tr",
+      "Happiness | Red"
+    ],
+    [
+      "tr",
+      "Solitude | Red"
+    ],
+    [
+      "tr",
+      "Rose | Red"
+    ],
+    [
+      "tr",
+      "Sea | Red"
+    ],
+    [
+      "tr",
+      "Twilight | Red"
+    ],
+    [
+      "tr",
+      "HomeComing | Red"
+    ],
+    [
+      "tr",
+      "Sample Name | Correct Answer"
+    ],
+    [
+      "tr",
+      "Dawn | Blue"
+    ],
+    [
+      "tr",
+      "Dream | Blue"
+    ],
+    [
+      "tr",
+      "Eternity | Blue"
+    ],
+    [
+      "tr",
+      "Pure | Blue"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Main Quest continued again"
+    ],
+    [
+      "li",
+      "Head back to the Heart Hunter Base. Talk to Rookie (que_swat 150/58) que_swat.png and he will want to go back to the hotel. He will warp you back to Einbroch Field 04."
+    ],
+    [
+      "li",
+      "Return to the Einbroch Hotel (einbroch 256/199) einbroch.png and talk to Philopontess (ein_in01 274/243) ein_in01.png . You will return the Blessing Star to Nihil and then they want to promptly return to Prontera Castle (prt_cas 153/163) prt_cas.png ."
+    ],
+    [
+      "li",
+      "Skia Nerius (prt_cas_q 21/39) prt_cas_q.png is inside your room in the castle."
+    ],
+    [
+      "li",
+      "If you select the dialogue choice \"Do you feel it all the time?\" she will reply when she asked to use the Scroll of Movement in the above step at the hotel."
+    ],
+    [
+      "li",
+      "Dialogue choice about Love: Spica appears"
+    ],
+    [
+      "li",
+      "Dialogue choice it's a Heart Disease: dialogue ends"
+    ],
+    [
+      "li",
+      "The other dialogue choice is \"When is it most serious?\""
+    ],
+    [
+      "li",
+      "Missing the resulting dialogue."
+    ],
+    [
+      "li",
+      "Kronecker enters and they talk about family matters."
+    ],
+    [
+      "dd",
+      "You receive 10 Honor Token (not Schwartz) and 500,000 Base and Job EXP."
+    ],
+    [
+      "li",
+      "Spica says Philopontess is waiting at Werner Laboratory for you."
+    ],
+    [
+      "li",
+      "Go to Werner Laboratory at the Heart Hunter Military Base (ein_fild04 284/332) ein_fild04.png and talk to Philopontess (que_swat 145/57) que_swat.png ."
+    ],
+    [
+      "li",
+      "He will reward you with 10 Schwartz's Honor Token and 500,000 Base and Job EXP."
+    ],
+    [
+      "li",
+      "Access to People in the Lab repeatable quest."
+    ],
+    [
+      "li",
+      "Access to Heart Hunter War Base 2 repeatable quest."
+    ],
+    [
+      "li",
+      "Access to Cutie Chimera C(K)illing repeatable quest."
+    ],
+    [
+      "li",
+      "Access to YSF01 Seyren Killing repeatable quest."
+    ],
+    [
+      "dd",
+      "This is the end of Episode 16.2: Terra Gloria Main Quest. The next quest chain is Episode 17.1: Illusion Questline. / To start it, go back to your personal room in the castle and speak to Nihil (prt_cas_q 21/39) prt_cas_q.png ."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h1",
+      "Side Quests"
+    ],
+    [
+      "h2",
+      "Returning the Relics"
+    ],
+    [
+      "p",
+      "Once using the Small Leather Bag, you receive 6 character-bound items. Each turn in rewards 100,000 Base EXP and 100,000 Job EXP. Below are the locations to turn those items in:"
+    ],
+    [
+      "li",
+      "Old Rings - Knight Windsor in the Prontera pub (prt_in 177/26) prt_in.png (Prontera center, then go south-east). He knew something was wrong when he found Seyren's Pecopeco."
+    ],
+    [
+      "li",
+      "Locket Pendant - Knight Windsor (from above) is upset that his children ended up dead. With no wife or children anymore, he will probably drown his sorrows at the pub he's in."
+    ],
+    [
+      "li",
+      "Wood Rosary - Sister Margaret at St. Capitolina Abbey (prt_monk 93/254) prt_monk.png , the home of the monks. Margaret recalls how Margaretha Sorin was such a tomboy when she was younger."
+    ],
+    [
+      "li",
+      "Speaking to her again will give you a chance to be warped directly to Prontera."
+    ],
+    [
+      "li",
+      "Portable Sewing Box - Hunter Sherine is inside the house to the right of the North Kafra in Payon (payon 187/233) payon.png at the end of the hallway. Cecil asked her sister how to sew so she could put a button on her clothing and appear more feminine."
+    ],
+    [
+      "li",
+      "Decorated Archer's Thimble - Blacksmith Cleaver is downstairs of the Juno weapon shop (yuno_in01 163/31) yuno_in01.png and wonders what happened to Howard. It was a gift that he had trouble making. Howard has an older brother that Cleaver will give the thimble to."
+    ],
+    [
+      "li",
+      "Assassin's Mark Dagger - Guile Marovitz is in the Morroc pub (que_job01 89/91) que_job01.png . Eremes always hated failed missions and was usually pretty lucky; except this time."
+    ],
+    [
+      "h2",
+      "Rachel Repair Work"
+    ],
+    [
+      "li",
+      "Rachel Smith (rebel_in 88/51) rebel_in.png has had it with people lying they \"lost\" their weapons when they only merely broke. The weapons have a high defect rate. She requests you to bring 25151.png Rachel's Revolver to the Blacksmith Guild for them to inspect it."
+    ],
+    [
+      "li",
+      "Travel to Einbroch's Blacksmith Guild (einbroch 255/109) einbroch.png and speak to Blacksmith Jack (ein_in01 38/20) ein_in01.png who scrutinizes her work. He concludes that it's the impurity of materials that she is using that is causing the issue."
+    ],
+    [
+      "li",
+      "Return to Rachel Smith inside the Rebellion base where she says she suspected it might be the materials causing the issue. Grant her favor and say you will come back daily with better materials."
+    ],
+    [
+      "dd",
+      "Receive 7 Schwartz's Honor Token."
+    ],
+    [
+      "li",
+      "You can now do the daily quest from Rachel Smith."
+    ],
+    [
+      "h2",
+      "Enable Teleportation in Schwartz!"
+    ],
+    [
+      "tr",
+      "Terra Gloria"
+    ],
+    [
+      "tr",
+      "Requirements"
+    ],
+    [
+      "tr",
+      "Base Level: | 100"
+    ],
+    [
+      "tr",
+      "Item(s) (Consumed): | 1000.png 1 Star Crumb , / 994.png 4 Flame Heart , / 995.png 4 Mystic Frozen , / 996.png 3 Rough Wind , / 997.png 4 Great Nature"
+    ],
+    [
+      "tr",
+      "Quest Prerequisite(s): | Terra Gloria"
+    ],
+    [
+      "tr",
+      "Rewards"
+    ],
+    [
+      "tr",
+      "Base Experience: | ?? Base Exp"
+    ],
+    [
+      "tr",
+      "Job Experience: | ?? Job Exp"
+    ],
+    [
+      "tr",
+      "Item(s): | 10 Schwartz's Honor Token"
+    ],
+    [
+      "li",
+      "Note: On iRO, this quest is bugged because step 1's NPC is missing. It's likely she's been kicked out due to mental instability. -March 17, 2024"
+    ],
+    [
+      "li",
+      "Note: Although the quest name says enable teleportation, finishing this quest does not grant any teleportation features. However, the story is interesting!"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "li",
+      "Speak to Arinoa Yurhik next to the fireplace (rebel_in 82/68) rebel_in.png . Some man appears nearby asking if you were the one making a fuss in Clana Nemieri."
+    ],
+    [
+      "li",
+      "Arivero Yuhrik (rebel_in 78/66) rebel_in.png is self-proclaimed \"hot\" guy and is seemingly just an obnoxious \"bro\". There's unspoken communication between the two siblings and then Vero says he wants you to go to four places and destroy things."
+    ],
+    [
+      "li",
+      "You get four options After choosing one, he will disappear."
+    ],
+    [
+      "li",
+      "After waiting (some amount of time, 24 hours at most), return to Arinoa Yurhik."
+    ],
+    [
+      "li",
+      "Arivero Yuhrik appears saying the preparation is complete. Schwaltzvalt bans teleportation in the cities due to potential magic overuse. Arivero believes the Schwaltzvalt government installed equipment to protect secret Rekenber research, citing the timeline of events and the disappearance of people in the Slums."
+    ],
+    [
+      "dd",
+      "He explains how \"H\" in a guard suit was patrolling and found an abnormal device and that there was very strong wind that day and H saw something but it quickly vanished."
+    ],
+    [
+      "li",
+      "Guard Clothes: H makes his daughter clean and iron his clothes; because apparently, he can't do it for himself..."
+    ],
+    [
+      "li",
+      "Club: Standard unexpected situation preparedness"
+    ],
+    [
+      "li",
+      "The way H patrolled: H follows the manual and follows the same course every day"
+    ],
+    [
+      "li",
+      "Freight train: A coal train stopped at night, it doesn't operate often because of monsters in the mine"
+    ],
+    [
+      "li",
+      "A strong Wind: Mountainous areas can sometimes cause strong winds"
+    ],
+    [
+      "li",
+      "The turned-off torch: It was strange that it was the first time a torch turned off"
+    ],
+    [
+      "li",
+      "Repeating a few times (I think about the torch). Vero's theory is that fire is the strongest right before being turned off. He wants you to bring some fire items to the train to test his theory."
+    ],
+    [
+      "li",
+      "Walk near the end of the freight train (einbech 212/212) einbech.png and Arivero Yurhik will appear."
+    ],
+    [
+      "li",
+      "Talk to him and he'll ask for strong fire property item. Bring 994.png 1 Flame Heart."
+    ],
+    [
+      "li",
+      "The Teleport Prohibition equipment is unscathed so Vero suggests bringing Water based items. Bring 995.png 3 Mystic Frozen."
+    ],
+    [
+      "li",
+      "After using the water items, the equipment is destroyed. Return to the Rebellion Base and speak to Arinoa Yurhik (rebel_in 82/68) rebel_in.png to make her younger brother Vero appear."
+    ],
+    [
+      "li",
+      "Arivero Yurhik tells us an agent found another teleport prohibition equipment (Water) in a Lighthalzen mansion. Tell him that Rough Wind is the element stone that is strong against water."
+    ],
+    [
+      "li",
+      "In Lighthalzen (lighthalzen 135/233) lighthalzen.png , Arivero Yurhik requires 995.png 1 Mystic Frozen and 996.png 3 Rough Wind to reveal and destroy the equipment."
+    ],
+    [
+      "li",
+      "Return to the base and talk to Arinoa Yurhik to get Arivero Yurhik to appear. You start to wonder if his elder sister is actually pleased, and he says she's just shy. Then the device that prevents the prohibition equipment from disappearing broke. He needs 1000.png 1 Star Crumb to fix it."
+    ],
+    [
+      "li",
+      "Just laugh it off"
+    ],
+    [
+      "li",
+      "Ask him: He gets defensive and you just laugh it off anyway."
+    ],
+    [
+      "li",
+      "Travel to Juno (yuno 204/226) yuno.png with 997.png 3 Great Nature and give them to Arivero Yurhik. Rekenber and the government seemed to have caught on. He tells you of the last location in Einbroch and runs away as if being chased."
+    ],
+    [
+      "li",
+      "Bring 997.png 1 Great Nature and 994.png 3 Flame Heart to the south-east of Einbroch (einbroch 262/42) einbroch.png is a panicked Arivero Yurhik. He asks you to destroy this one, and as soon as you do, Vero teleports away suspiciously."
+    ],
+    [
+      "li",
+      "Inside the base, talk to Arinoa Yurhik and Rebellion leader appears and is confused because there is no large mission that he knows about. You explain the mission but the Rebellion leader doesn't know of any Arivero Yurhik... He tells you that Arinoa's younger brother died in an accident a while ago."
+    ],
+    [
+      "dd",
+      "Receive 10 Schwartz's Honor Token, Base EXP and Job EXP and a lot of unanswered questions."
+    ],
+    [
+      "p",
+      "If you talk to Arinoa again, you have the chance to say hello and a text-input box appears. If this is a continuation of a quest, we are not sure."
+    ],
+    [
+      "h2",
+      "Helping Elena"
+    ],
+    [
+      "li",
+      "Talk to Elena Bolkova (rebel_in 70/77) rebel_in.png and choose the second option I am not busy today, I stopped by. She tells you that USU means \"Under Seal Unit\", kinda like the Suicide Squad; they did bad things, but are given a leash to explore on(?). Elena tells you about these two underage orphans who might be kicked out and requests you to solve their problem."
+    ],
+    [
+      "li",
+      "Go downstairs and talk to Jana Levedeva (rebel_in 109/54) rebel_in.png ."
+    ],
+    [
+      "li",
+      "Return to Elena Bolkova upstairs and Tell her about Lebedev twins."
+    ],
+    [
+      "li",
+      "She tells you to ask Milo and Mason about them:"
+    ],
+    [
+      "li",
+      "Speaking to Milo Rivers (rebel_in 108/27) rebel_in.png at the opposite staircase and he tells you they excelled in shooting. Allegedly Jana threw a grenade into a civilian zone. After being moved to the USU unit, they began to disobey the seniors."
+    ],
+    [
+      "li",
+      "Mason Bender (rebel_in 19/48) rebel_in.png at the base entrance thinks nothing positive of the two. Ilya apparently shot Mason with a stray bullet."
+    ],
+    [
+      "li",
+      "Return to the twins and talk to them."
+    ],
+    [
+      "li",
+      "Ask them directly: The twins will be distraught, sending you away."
+    ],
+    [
+      "li",
+      "Beat around the bush:"
+    ],
+    [
+      "li",
+      "After no luck, return to Elena Bolkova upstairs. She sends you to go ask their previous leader."
+    ],
+    [
+      "li",
+      "Downstairs by the fireplace, Ericsson Adler (rebel_in 91/66) rebel_in.png and he gives you 25161.png Delicious Handmade Cookie to eat and chat with them over."
+    ],
+    [
+      "li",
+      "Walk over to Jana Levedava and Give them the cookie. Tell them that Commander Adler, yourself, and Elena are worried about the two of them. Jana starts breaking down because she wasn't in shape, and Ilya tells you she didn't throw the grenade on purpose. They became scared after they were transferred and begun to act out and get even more scared. They give you permission to tell Elena their feelings."
+    ],
+    [
+      "li",
+      "Tell Elena Bolkova that the twins felt they were a burden. Elena mistakenly had treated them as adults, which didn't help."
+    ],
+    [
+      "li",
+      "Return to Jana Levedava and bring them to Elena, saying that you will defend the twins."
+    ],
+    [
+      "li",
+      "Talk to Elena Bolkova and say I have brought Lebedev sisters. Elena yells at them for having run away. Then she apologies to the two. She then tells them that she will not put them in real combat missions so they can make friends or train."
+    ],
+    [
+      "dd",
+      "After all of this, receive 10 Schwartz's Honor Token, 200,000 Base EXP and 200,000 Job EXP."
+    ],
+    [
+      "li",
+      "You now have access to Helping the Twins daily quest."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h1",
+      "Daily Quests"
+    ],
+    [
+      "p",
+      "Visit Terra Gloria Daily Quests."
+    ]
+  ]
+}

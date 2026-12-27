@@ -1,0 +1,809 @@
+{
+  "url": "https://irowiki.org/wiki/Def",
+  "revision": 86024,
+  "history": "https://irowiki.org/wiki/Def?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "Defense is the total physical defense that is factored upon physical damage, which is generally based on ATK as whole or partially. However, there are exceptions."
+    ],
+    [
+      "p",
+      "The descriptions used here refer to Hard and Soft DEF. These names are used for clarity. The vast majority of players do not use these terms in general conversation, and instead refer Armor Def (hard) and VIT Def (soft). Hard DEF works as a relative reduction, whereas Soft DEF is a subtractive reduction."
+    ],
+    [
+      "p",
+      "To obtain the final damage,apply Hard DEF first and then apply soft DEF."
+    ],
+    [
+      "p",
+      "It is shown as A + B in the Status Window, where A represents the Soft DEF and B represents the Hard DEF."
+    ],
+    [
+      "h2",
+      "Hard DEF"
+    ],
+    [
+      "figcaption",
+      "Effects of Hard DEF on incoming damage"
+    ],
+    [
+      "p",
+      "Hard defense, also known as \"armor\" or \"equipment\" defense reduces, incoming physical damage multiplicatively."
+    ],
+    [
+      "li",
+      "Damage after Hard DEF = Damage × [(4000 + HardDEF) ÷ (4000 + HardDEF × 10)]"
+    ],
+    [
+      "p",
+      "For example, a player with a Hard DEF of 275 will have incoming damage reduced by about ⅓, and a player with a Hard DEF of 500 will have incoming damage reduced by half."
+    ],
+    [
+      "p",
+      "Being attacked by more than two monsters decreases Hard Defense and Soft Defense by 5% per every additional monster. When attacked by more than 21 monsters at once, both defense value is reduced by 100%."
+    ],
+    [
+      "p",
+      "Hard defense has a base value of 0, and is increased by equipment, some skills, and items."
+    ],
+    [
+      "h3",
+      "Additive Bonuses"
+    ],
+    [
+      "li",
+      "Equipment bonus to DEF: +1 per point"
+    ],
+    [
+      "li",
+      "Armor upgrades = Floor[(3 + UpgradeLv) ÷ 4]"
+    ],
+    [
+      "tr",
+      "Item/Skill | Max Modifier | Additional notes"
+    ],
+    [
+      "tr",
+      "4409.png Agav Card | -10 | Armor."
+    ],
+    [
+      "tr",
+      "4401.png Alicel Card | -5 | Armor."
+    ],
+    [
+      "tr",
+      "4032.png Ambernite Card | +2 | Armor."
+    ],
+    [
+      "tr",
+      "4240.png Arclouze Card | +2 | Shield. Extra +2 if refined to +5 or lower."
+    ],
+    [
+      "tr",
+      "4114.png Argiope Card | +1 | Armor. Enchant armor with Poison property."
+    ],
+    [
+      "tr",
+      "4075.png Argos Card | +1 | Shield."
+    ],
+    [
+      "tr",
+      "Assumptio | +250 | (SkillLv x 50)"
+    ],
+    [
+      "tr",
+      "1160.png Broad Sword | +5 | "
+    ],
+    [
+      "tr",
+      "1484.png Cardo | Var | + Floor(UpgradeLv ÷ 2)"
+    ],
+    [
+      "tr",
+      "4041.png Coco Card | +1 | Headgear."
+    ],
+    [
+      "tr",
+      "4061.png Cornutus Card | +1 | Armor. Makes armor unbreakable."
+    ],
+    [
+      "tr",
+      "13003.png Cowardice Blade | +5 | "
+    ],
+    [
+      "tr",
+      "1135.png Cutlus | +1 | "
+    ],
+    [
+      "tr",
+      "4098.png Dokebi Card | +1 | Armor. Endows armor with Wind property."
+    ],
+    [
+      "tr",
+      "4141.png Evil Druid Card | +1 | Armor. Endows armor with Undead property."
+    ],
+    [
+      "tr",
+      "4250.png Executioner Card | +1 | Shield."
+    ],
+    [
+      "tr",
+      "13167.png Gate Keeper-DD | Var | + UpgradeLv"
+    ],
+    [
+      "tr",
+      "4110.png Ghoul Card | +1 | Headgear."
+    ],
+    [
+      "tr",
+      "4150.png Goat Card | +2 | Armor. Extra +2 if refined to +5 or lower."
+    ],
+    [
+      "tr",
+      "4462.png Hardrock Mammoth Card | +5 | Armor."
+    ],
+    [
+      "tr",
+      "4322.png High Orc Card | +1 | Shield."
+    ],
+    [
+      "tr",
+      "1261.png Infiltrator | +3 | "
+    ],
+    [
+      "tr",
+      "1170.png Katzbalger | +10 | "
+    ],
+    [
+      "tr",
+      "1723.png Luna Bow | +2 | "
+    ],
+    [
+      "tr",
+      "4046.png Martin Card | +1 | Headgear."
+    ],
+    [
+      "tr",
+      "15205.png Medical Scrubs [1] | +300 | Armor."
+    ],
+    [
+      "tr",
+      "4067.png Megalodon Card | +1 | Shield."
+    ],
+    [
+      "tr",
+      "4399.png Memory of Thanatos Card | -30 | Weapon. Increases damage based on target's DEF."
+    ],
+    [
+      "tr",
+      "4339.png Mineral Card | +3 | Armor."
+    ],
+    [
+      "tr",
+      "4090.png Munak Card | +1 | Shield."
+    ],
+    [
+      "tr",
+      "4150.png Mysteltainn Card | +1 | Shield."
+    ],
+    [
+      "tr",
+      "4254.png Ogretooth Card | +1 | Shield."
+    ],
+    [
+      "tr",
+      "4309.png Parasite Card | +1 | Shield."
+    ],
+    [
+      "tr",
+      "4099.png Pasana Card | +1 | Armor. Endows armor with Fire property."
+    ],
+    [
+      "tr",
+      "4337.png Porcellio Card | -5 | Armor."
+    ],
+    [
+      "tr",
+      "4635.png Powerful Amdarais Card | Var | + UpgradeLv x 10"
+    ],
+    [
+      "tr",
+      "Remodel Mainframe | +100 | [20 + (SkillLv × 20)]"
+    ],
+    [
+      "tr",
+      "4680.png Royal Guard Randel Card | +350 | Garment. If used by Royal Guard."
+    ],
+    [
+      "tr",
+      "28900.png Royal Guard Shield [1] | Var | + UpgradeLv x 10"
+    ],
+    [
+      "tr",
+      "4101.png Sandman Card | +1 | Armor. Endows armor with Earth property."
+    ],
+    [
+      "tr",
+      "1167.png Schweizersabel | +1 | Wind property."
+    ],
+    [
+      "tr",
+      "4220.png Solider Card | +2 | Armor."
+    ],
+    [
+      "tr",
+      "400077.png Splash Cat Hat | Var | + UpgradeLv x 50"
+    ],
+    [
+      "tr",
+      "4039.png Stainer Card | +1 | Headgear."
+    ],
+    [
+      "tr",
+      "4150.png Stalactic Golem Card | +1 | Headgear."
+    ],
+    [
+      "tr",
+      "4042.png Steel Chonchon Card | +2 | Armor."
+    ],
+    [
+      "tr",
+      "4226.png Sting Card | +2 | Shield. Extra +2 if refined to +9 or higher."
+    ],
+    [
+      "tr",
+      "4089.png Swordfish Card | +1 | Armor. Endows armor with Water property."
+    ],
+    [
+      "tr",
+      "4304.png Tamruan Card | +2 | Shield."
+    ],
+    [
+      "tr",
+      "22145.png Tengu Shoes | +150 | [Gentle Touch-Revitalize SkillLv × 30)]"
+    ],
+    [
+      "tr",
+      "4261.png Wootan Fighter Card | +1 | Headgear."
+    ],
+    [
+      "tr",
+      "4260.png Wootan Shooter Card | +1 | Headgear."
+    ],
+    [
+      "h3",
+      "Multiplicative Bonuses"
+    ],
+    [
+      "tr",
+      "Item/Skill | Max Modifier | Additional notes"
+    ],
+    [
+      "tr",
+      "Frenzy | -100% | "
+    ],
+    [
+      "tr",
+      "1237.png Grimtooth | -50% | "
+    ],
+    [
+      "tr",
+      "1165.png Masamune | -66.7% | "
+    ],
+    [
+      "tr",
+      "Nyang Grass | -50% / -100% | Monsters: -50%. Players: -100%."
+    ],
+    [
+      "tr",
+      "Spear Dynamo | -15% | - [5 + (SkillLv x 2)] %"
+    ],
+    [
+      "tr",
+      "1523.png Spike | -66.7% | "
+    ],
+    [
+      "tr",
+      "4302.png Tao Gunka Card | -50% | Armor. Doubles Max HP ."
+    ],
+    [
+      "h2",
+      "Soft DEF"
+    ],
+    [
+      "tr",
+      "This section is incomplete . / This section is still under construction. There may be more entries that have not been noted. See the Talk Page for more information. /"
+    ],
+    [
+      "p",
+      "Soft defense, also known as \"VIT\" defense, reduces incoming physical damage directly."
+    ],
+    [
+      "pre",
+      "SoftDEF = floor((VIT ÷ 2) + (AGI ÷ 5) + (BaseLv ÷ 2)) TotalSoftDEF = [(SoftDEF + BonusA) × (1 + BonusB ÷ 100)]"
+    ],
+    [
+      "li",
+      "BonusA is the sum of additive bonuses."
+    ],
+    [
+      "li",
+      "BonusB is the sum of multiplicative bonuses."
+    ],
+    [
+      "p",
+      "Monsters use a different SoftDEF formula."
+    ],
+    [
+      "pre",
+      "SoftDEF = floor((VIT + BaseLvl) ÷ 2)"
+    ],
+    [
+      "h3",
+      "Additive Modifiers"
+    ],
+    [
+      "tr",
+      "Item | Max Modifier | Additional notes"
+    ],
+    [
+      "tr",
+      "Divine Protection | +30 | + (SkillLv × 3) . Only against Undead and Demon monsters."
+    ],
+    [
+      "h3",
+      "Multiplicative Modifiers"
+    ],
+    [
+      "tr",
+      "Item | Max Modifier | Additional notes"
+    ],
+    [
+      "tr",
+      "Angelus | +50% | + (SkillLv × 5) %"
+    ],
+    [
+      "h2",
+      "Bypassing DEF"
+    ],
+    [
+      "h3",
+      "Calculation"
+    ],
+    [
+      "pre",
+      "Final DEF = (Total_Def - Sum_DefReduceValues) × (1 − Sum_DefBypassPercent ÷ 100)"
+    ],
+    [
+      "li",
+      "Total_Def = Total Hard DEF shown in the Status Window."
+    ],
+    [
+      "li",
+      "Sum_DefReduceValues = sum of flat values that reduce DEF, like Odin's Power."
+    ],
+    [
+      "li",
+      "Sum_DefBypassPercent = sum of modifiers that bypass DEF by a percent, like Expiatio and Perverse Demon Mask [1]."
+    ],
+    [
+      "li",
+      "For example, if a player has 25% DEF Bypass from Expiatio buff, 30% DEF Bypass from Perverse Demon Mask[1], and Odin's Power Level 2 (-40 DEF) is casted on an enemy with 500 Hard DEF, the enemy's final DEF is calculated as:"
+    ],
+    [
+      "li",
+      "Final DEF = (500 - 40) x (1 - (25+30) ÷ 100) / /"
+    ],
+    [
+      "p",
+      "The skills and equipment below are known to either bypass DEF, or have a reversed effect, thus increasing damage from the amount it."
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "tr",
+      "This article or section is in need of attention from an expert on the subject . / Please help recruit one or improve this article yourself. See the talk page for details. /"
+    ],
+    [
+      "tr",
+      "Skill | Notes"
+    ],
+    [
+      "tr",
+      "Arm Cannon | Treats Hard Defense as Soft Defense ."
+    ],
+    [
+      "tr",
+      "Battle Chant | Applied for one of the Negative Effect chance options against enemies."
+    ],
+    [
+      "tr",
+      "Bomb Cluster | Only the Stat portion of the damage formula bypasses DEF."
+    ],
+    [
+      "tr",
+      "Cart Cannon | Treats Hard Defense as Soft Defense ."
+    ],
+    [
+      "tr",
+      "Counter Slash | Treats Hard Defense as Soft Defense ."
+    ],
+    [
+      "tr",
+      "Dragon Breath | Treats Hard Defense as Soft Defense ."
+    ],
+    [
+      "tr",
+      "Dragon Water Breath | Treats Hard Defense as Soft Defense ."
+    ],
+    [
+      "tr",
+      "Dragonic Breath | Treats Hard Defense as Soft Defense ."
+    ],
+    [
+      "tr",
+      "Gates of Hell | Applied for the Bonus Damage part only."
+    ],
+    [
+      "tr",
+      "Grand Cross | Treats Hard Defense as Soft Defense ."
+    ],
+    [
+      "tr",
+      "Guillotine Fist | Disregards the DEF calculation."
+    ],
+    [
+      "tr",
+      "Martyr's Reckoning | Treats Hard Defense as Soft Defense for the next 5 auto-attacks only."
+    ],
+    [
+      "tr",
+      "Occult Impaction | Increases damage based on target's DEF."
+    ],
+    [
+      "tr",
+      "Shadow Stab | Treats Hard Defense as Soft Defense ."
+    ],
+    [
+      "tr",
+      "Spark Blaster | Treats Hard Defense as Soft Defense ."
+    ],
+    [
+      "tr",
+      "Suicidal Destruction | Treats Hard Defense as Soft Defense ."
+    ],
+    [
+      "tr",
+      "Tarot Card of Fate | Applied for The Chariot , The Devil , or The Tower Cards."
+    ],
+    [
+      "tr",
+      "Varetyr Spear | Treats Hard Defense as Soft Defense ."
+    ],
+    [
+      "h3",
+      "Weapons"
+    ],
+    [
+      "tr",
+      "Weapon | Notes"
+    ],
+    [
+      "tr",
+      "1478.png Ahlspiess | "
+    ],
+    [
+      "tr",
+      "1415.png Brocca | "
+    ],
+    [
+      "tr",
+      "1265.png Bloody Roar | Only against Demi Human targets."
+    ],
+    [
+      "tr",
+      "1134.png Caesar's Sword | Only against Plant targets."
+    ],
+    [
+      "tr",
+      "1228.png Combat Knife | Only against Demi Human targets."
+    ],
+    [
+      "tr",
+      "13001.png Dragon Killer | Only against Dragon targets."
+    ],
+    [
+      "tr",
+      "1166.png Dragon Slayer | Only against Dragon targets."
+    ],
+    [
+      "tr",
+      "1724.png Dragon Wing | Only against Dragon targets."
+    ],
+    [
+      "tr",
+      "1169.png Executioner | Only against Demi Human targets. Shadow property."
+    ],
+    [
+      "tr",
+      "1233.png Exorciser | Only against Demon targets."
+    ],
+    [
+      "tr",
+      "1474.png Gae Bolg | Only against Dragon targets."
+    ],
+    [
+      "tr",
+      "1422.png Hunting Spear | Only against Brute targets."
+    ],
+    [
+      "tr",
+      "1230.png Ice Pick 13017.png Ice Pick [1] | Increases damage based on target's DEF. +1 ATK per 2 Hard DEF * ."
+    ],
+    [
+      "tr",
+      "1837.png Iron Nail [1] | "
+    ],
+    [
+      "tr",
+      "1559.png Legacy of Dragon | Only against Dragon targets."
+    ],
+    [
+      "tr",
+      "1367.png Slaughter | Only against Brute targets."
+    ],
+    [
+      "tr",
+      "1227.png Weeder Knife | Only against Plant targets."
+    ],
+    [
+      "tr",
+      "13413.png Twin Edge of Naght Sieger (Red) [3] | 5% chance when dealing physical damage."
+    ],
+    [
+      "tr",
+      "13412.png Twin Edge of Naght Sieger (Blue) [3] | 5% chance when dealing physical damage."
+    ],
+    [
+      "tr",
+      "1185.png Violet Fear [2] | 5% chance when dealing physical damage."
+    ],
+    [
+      "h3",
+      "Armor"
+    ],
+    [
+      "tr",
+      "Armor | Notes"
+    ],
+    [
+      "tr",
+      "19409.png Black Feather | If upgrade level is +10 or higher, bypass 100% of hard defense of all race targets when performing a physical attack."
+    ],
+    [
+      "tr",
+      "19343.png Circlet of Phoenix | If upgrade level is +10 or higher, bypass 100% of hard defense of all race targets when performing a physical attack."
+    ],
+    [
+      "tr",
+      "19329.png Devil's Hand | If upgrade level is +10 or higher, bypass 100% of hard defense of all race targets when performing a physical attack."
+    ],
+    [
+      "tr",
+      "19407.png Work Cap | If upgrade level is +10 or higher, bypass 100% of hard defense of all race targets when performing a physical attack."
+    ],
+    [
+      "tr",
+      "19453.png Jejecap Type J | If upgrade level is +13 or higher, bypass 100% of hard defense of all race targets when performing a physical attack."
+    ],
+    [
+      "tr",
+      "400047.png Runaway Accelerator [1] | If upgrade level is +7 or higher, bypass 25% of hard defense of all class monsters. / If upgrade level is +9 or higher, bypass an additional 25% of hard defense of all class monsters."
+    ],
+    [
+      "tr",
+      "28913.png Ultralight Magic Shield [1] | Bypass 10% of hard defense of normal monsters when performing a physical attack."
+    ],
+    [
+      "tr",
+      "15147.png Abusive Robe [1] | Bypass 4% of DEF per upgrade level on Demi-Human , Demon , and Undead targets when performing a physical attack"
+    ],
+    [
+      "tr",
+      "15000.png Bone Plate [1] | Bypass 10% of hard defense of Demi-Human and Brute monsters when performing a physical attack"
+    ],
+    [
+      "tr",
+      "15283.png Mighty Black Threaded Armor [1] | Bypass 10% of hard defense of normal monsters, Boss monsters and players when performing a physical attack. / If upgrade level is +7 or higher, bypass an additional 20% of hard defense of normal monsters, Boss monsters and players when performing a physical attack. / If upgrade level is +8 or higher, bypass an additional 20% of hard defense of normal monsters, Boss monsters and players when performing a physical attack. / If upgrade level is +9 or higher, bypass an additional 20% of hard defense of normal monsters, Boss monsters and players when performing a physical attack."
+    ],
+    [
+      "tr",
+      "20963.png Temporal Str Manteau [1] / 20963.png Temporal Agi Manteau [1] / 20963.png Temporal Vit Manteau [1] / 20963.png Temporal Int Manteau [1] / 20963.png Temporal Dex Manteau [1] / 20963.png Temporal Luk Manteau [1] | "
+    ],
+    [
+      "tr",
+      "22134.png Enforcer Shoes | Bypass 20% of hard defense of normal monsters, Boss monsters and players when performing a physical attack per level of Counter Slash known."
+    ],
+    [
+      "tr",
+      "470027.png Juggernaut | If Anti-Material Blast is level 5, bypass 100% of hard defense of all race targets when performing a physical attack."
+    ],
+    [
+      "tr",
+      "470036.png Illusion Military Boots | Bypass 20% of hard defense of All Races when performing a physical attack per level of Lava Flow known."
+    ],
+    [
+      "tr",
+      "22207.png Imperial Boots | Bypass 20% of hard defense of normal monsters, Boss monsters and players when performing a physical attack per level of Pinpoint Attack known."
+    ],
+    [
+      "tr",
+      "28531.png Blacksmith's Glove [1] | Bypass 50% of hard defense of All Races when performing a physical attack."
+    ],
+    [
+      "tr",
+      "28565.png Perverse Demon Mask [1] | Bypass 15% of hard defense of normal monsters, Boss monsters and players when performing a physical attack for every 18 base LUK ."
+    ],
+    [
+      "tr",
+      "Abusive Robe & Morrigane's Manteau Set | Bypass 15% of hard defense of Demi-Human, Demon and Undead race targets when performing a physical attack."
+    ],
+    [
+      "tr",
+      "Abusive Robe & Valkyrie Manteau Set | Bypass 15% of hard defense of Demi-Human, Demon and Undead race targets when performing a physical attack."
+    ],
+    [
+      "h3",
+      "Card"
+    ],
+    [
+      "tr",
+      "Card | Notes"
+    ],
+    [
+      "tr",
+      "4583.png Engkanto Card | Bypass 30% of hard defense of Plant monsters when performing a physical attack"
+    ],
+    [
+      "tr",
+      "4399.png Memory of Thanatos Card | Enchants compounded weapon with the Occult Impaction skill effect. Each attack drains 1 SP. DEF -30, Flee -30."
+    ],
+    [
+      "tr",
+      "4263.png Samurai Specter Card | Ignore normal monster's defense when attacking. Disable its user's natural HP recovery and drain 666 HP every 10 seconds. Drain 999 HP as the weapon is unequipped."
+    ],
+    [
+      "tr",
+      "Neo Punk Card & Big Bell Card Set | Bypass 50% of hard defense of Formless and Demon race targets when performing a physical attack."
+    ],
+    [
+      "tr",
+      "Nightmare Arclouse Card & Nightmare Minorous Card Set | Bypass 50% of hard defense of Brute and Undead race targets when performing a physical attack."
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "p",
+      "Skills that work with the above weapons include:"
+    ],
+    [
+      "li",
+      "Back Stab"
+    ],
+    [
+      "li",
+      "Bash"
+    ],
+    [
+      "li",
+      "Bowling Bash"
+    ],
+    [
+      "li",
+      "Brandish Spear"
+    ],
+    [
+      "li",
+      "Counter Attack"
+    ],
+    [
+      "li",
+      "Flying Kick"
+    ],
+    [
+      "li",
+      "Grimtooth"
+    ],
+    [
+      "li",
+      "Holy Cross"
+    ],
+    [
+      "li",
+      "Mammonite"
+    ],
+    [
+      "li",
+      "Martyr's Reckoning"
+    ],
+    [
+      "li",
+      "Pierce"
+    ],
+    [
+      "li",
+      "Raging Trifecta Blow"
+    ],
+    [
+      "li",
+      "Snatch"
+    ],
+    [
+      "li",
+      "Sonic Blow"
+    ],
+    [
+      "li",
+      "Soul Destroyer"
+    ],
+    [
+      "li",
+      "Spear Boomerang"
+    ],
+    [
+      "li",
+      "Spear Stab"
+    ],
+    [
+      "li",
+      "Throw Spirit Sphere"
+    ],
+    [
+      "h2",
+      "DEF Reversal"
+    ],
+    [
+      "p",
+      "In special conditions, such as for the Occult Impaction skill or item that grants its effect like Ice Pick or Memory of Thanatos Card, the DEF formula is altered. These skills and items ignore hard defense and soft defense, and also add additional attack depending on the target's hard defense (Target_Hard_DEF ÷ 2). Defense bypass gears in any other form outside of an Occult Impaction effect only bypass hard defense."
+    ],
+    [
+      "li",
+      "610029.png +14 Awakened Old King's Twin Blades [1]"
+    ],
+    [
+      "li",
+      "470097.png +14 Demon Hunter Shoes [1]"
+    ],
+    [
+      "li",
+      "1230.png Ice Pick"
+    ],
+    [
+      "li",
+      "13017.png Ice Pick [1]"
+    ],
+    [
+      "li",
+      "4399.png Memory of Thanatos Card"
+    ],
+    [
+      "h2",
+      "See Also"
+    ],
+    [
+      "li",
+      "MDEF"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

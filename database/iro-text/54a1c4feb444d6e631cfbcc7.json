@@ -1,0 +1,973 @@
+{
+  "url": "https://irowiki.org/wiki/Storm_Blast",
+  "revision": 80509,
+  "history": "https://irowiki.org/wiki/Storm_Blast?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Rune Mastery"
+    ],
+    [
+      "tr",
+      "Type: | Passive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Rough Runestone, 1 Elder Branch , Varies (See table below)"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "None"
+    ],
+    [
+      "p",
+      "Rune Mastery (Alt: Rune Mastery) is a 3rd class passive skill available as Rune Knight."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Enables Rune Knights to craft special consumable runes used to cast special skills similar to Magic Scrolls. Higher skill levels increase success rate, craftable runes, the maximum number of runes able to be gained from a single stone and the activation chance (see below). The higher the grade of Runestone used, the higher the chance of success."
+    ],
+    [
+      "tr",
+      "Level | Base Success Rate"
+    ],
+    [
+      "tr",
+      "1 | 32%"
+    ],
+    [
+      "tr",
+      "2 | 34%"
+    ],
+    [
+      "tr",
+      "3 | 36%"
+    ],
+    [
+      "tr",
+      "4 | 38%"
+    ],
+    [
+      "tr",
+      "5 | 40%"
+    ],
+    [
+      "tr",
+      "6 | 42%"
+    ],
+    [
+      "tr",
+      "7 | 44%"
+    ],
+    [
+      "tr",
+      "8 | 46%"
+    ],
+    [
+      "tr",
+      "9 | 48%"
+    ],
+    [
+      "tr",
+      "10 | 50%"
+    ],
+    [
+      "pre",
+      "Success Rate: [Base_Success_Rate + (DEX ÷ 30 + LUK ÷ 10 + JobLv ÷ 10) + Runestone_Bonus - Rune_Rank]%"
+    ],
+    [
+      "h2",
+      "Rune Crafting"
+    ],
+    [
+      "li",
+      "To craft a rune, double click on the Rough Runestone, select the rune you wish to craft from the list, then click okay. You do not need to drag the materials to the creation prompt."
+    ],
+    [
+      "h3",
+      "Rough Runestone Bonuses"
+    ],
+    [
+      "tr",
+      "Runestone Grade | Success Rate"
+    ],
+    [
+      "tr",
+      "12737.png General | +4%"
+    ],
+    [
+      "tr",
+      "12734.png Quality | +8%"
+    ],
+    [
+      "tr",
+      "12738.png Rare | +15%"
+    ],
+    [
+      "tr",
+      "12735.png Ancient | +30%"
+    ],
+    [
+      "tr",
+      "12736.png Mystic | +60%"
+    ],
+    [
+      "h3",
+      "Rune Ranks"
+    ],
+    [
+      "tr",
+      "Rank | Success Rate"
+    ],
+    [
+      "tr",
+      "C | -5%"
+    ],
+    [
+      "tr",
+      "B | -10%"
+    ],
+    [
+      "tr",
+      "A | -15%"
+    ],
+    [
+      "tr",
+      "S | -20%"
+    ],
+    [
+      "h3",
+      "Rune Materials"
+    ],
+    [
+      "li",
+      "Level 1~4 allows to produce 2 Runestone."
+    ],
+    [
+      "li",
+      "Level 5~9 allows to produce 2~4 Runestones."
+    ],
+    [
+      "li",
+      "Level 10 allows to produce 2~6 Runestones."
+    ],
+    [
+      "tr",
+      "Level | Runestone | Skill | Rank | Ingredients"
+    ],
+    [
+      "tr",
+      "1 | 12731.png Turisus Runestone | Giant Growth | C | 7939.png 1 Elder Branch | 1034.png 1 Blue Hair | 7030.png 1 Claw of Desert Wolf"
+    ],
+    [
+      "tr",
+      "2 | 12728.png Isia Runestone | Vitality | B | 7097.png 1 Burning Heart"
+    ],
+    [
+      "tr",
+      "3 | 12732.png Pertz Runestone | Storm Blast | B | 7938.png 1 Light Granule | 7221.png 1 Tangled Chains | 1035.png 1 Dragon Canine"
+    ],
+    [
+      "tr",
+      "4 | 12733.png Hagalas Runestone | Skin of Stone | C | 1096.png 1 Round Shell | 7123.png 1 Dragon Skin"
+    ],
+    [
+      "tr",
+      "5 | 12729.png Asir Runestone | Determination | C | 7938.png 1 Light Granule | 7002.png 1 Ogre Tooth"
+    ],
+    [
+      "tr",
+      "6 | 12730.png Urj Runestone | Abundance | A | 1048.png 1 Horrendous Hair | 518.png 1 Honey"
+    ],
+    [
+      "tr",
+      "7 | 12726.png Rhydo Runestone | Crushing Strike | C | 7938.png 1 Light Granule | 716.png 1 Red Gemstone"
+    ],
+    [
+      "tr",
+      "8 | 12725.png Nosiege Runestone | Refresh | A | 7938.png 1 Light Granule | 7069.png 1 Destroyed Armor | 7099.png 1 Worn-out Magic Scroll"
+    ],
+    [
+      "tr",
+      "9 | 12727.png Verkana Runestone | Millenium Shield | S | 7210.png 1 Armor Piece of Dullahan"
+    ],
+    [
+      "tr",
+      "10 | 22540.png Lux Anima Runestone | Lux Anima | S | 7938.png 3 Light Granule | 969.png 3 Gold"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "12737.png General Rough Runestone and 12734.png Quality Rough Runestone can be bought from Rune Seller at Prontera (prontera 168/228) prontera.png or Kafra Mail Annex Station (auction_03 165/41) auction_03.png (iRO only)."
+    ],
+    [
+      "li",
+      "Some materials can be gotten from Merry Badger Weekly Special (iRO only)."
+    ],
+    [
+      "li",
+      "969.png Gold can be purchased in Battlegrounds (iRO only)."
+    ],
+    [
+      "li",
+      "Runes do not work if the Rune Mastery is not even Level 1(iRO only)."
+    ],
+    [
+      "li",
+      "Only 1 Rune will work if the Rune Mastery is below Level 10 (Needs Further Testing, iRO only)."
+    ],
+    [
+      "h2",
+      "Rune Skills"
+    ],
+    [
+      "p",
+      "Skills in dark green are Active while dark red are Offensive. Note that the in-game descriptions for some of the runes are incorrect."
+    ],
+    [
+      "h3",
+      "Giant Growth"
+    ],
+    [
+      "li",
+      "Alt: Giant Growth"
+    ],
+    [
+      "li",
+      "Rune: Turisus."
+    ],
+    [
+      "li",
+      "Effect:"
+    ],
+    [
+      "li",
+      "Increase STR by 30."
+    ],
+    [
+      "li",
+      "Normal melee physical attacks will have a 30% chance to deal 2.5x damage."
+    ],
+    [
+      "li",
+      "Adds flat auto attack damage by 250% in normal map and 125% in PVP environment map (Rhydo runestone won't benefit from this flat attack bonus)."
+    ],
+    [
+      "li",
+      "Property of Dragon Breath is changed to Holy."
+    ],
+    [
+      "li",
+      "Storm Slash have a 60% chance to inflict double damage."
+    ],
+    [
+      "li",
+      "Target: Self."
+    ],
+    [
+      "li",
+      "Fixed Cast Time: 1 second."
+    ],
+    [
+      "li",
+      "Duration: 15 minutes."
+    ],
+    [
+      "li",
+      "Fafnir\\Rune Helm extra buffs: STR+30, INT-30 for 4 minutes."
+    ],
+    [
+      "h3",
+      "Vitality"
+    ],
+    [
+      "li",
+      "Alt: Vitality Activation"
+    ],
+    [
+      "li",
+      "Rune: Isia."
+    ],
+    [
+      "li",
+      "Effect: Temporarily increases effectiveness of all incoming healing effects by 50% and decreases damage received from Reflection by 50%."
+    ],
+    [
+      "li",
+      "Target: Self."
+    ],
+    [
+      "li",
+      "Duration: 15 minutes."
+    ],
+    [
+      "li",
+      "Fafnir\\Rune Helm extra buffs: Recovers 500 HP every 10 seconds for 5 minutes."
+    ],
+    [
+      "h3",
+      "Storm Blast"
+    ],
+    [
+      "li",
+      "Alt: Storm Blast"
+    ],
+    [
+      "li",
+      "Rune: Pertz."
+    ],
+    [
+      "li",
+      "Effect: Strikes a single target with an exploding blow to inflict physical damage to all enemies around it. The skill can trigger critical damage based on user's crit status, but only half of the critical damage bonus is applied."
+    ],
+    [
+      "li",
+      "Target: Enemy."
+    ],
+    [
+      "li",
+      "Damage (ATK): [((RuneMastery_Lv + STR ÷ 5.7) × 100) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "Variable Cast Time: 2 seconds."
+    ],
+    [
+      "li",
+      "Cast Delay: 1 second."
+    ],
+    [
+      "li",
+      "Area of Effect: 7x7."
+    ],
+    [
+      "li",
+      "Fafnir\\Rune Helm extra buffs: Increases the damage of Storm Blast by 30%. If upgrade level is +6 or higher, increases the damage by an additional 20%. If upgrade level is +8 or higher, increases the damage by an additional 20%."
+    ],
+    [
+      "li",
+      "Enhanced by Hero Plate [1] - Increases damage by 10%"
+    ],
+    [
+      "li",
+      "Bestowed by Peuz's Set - Autocast on enemy when physically attacking"
+    ],
+    [
+      "h3",
+      "Skin of Stone"
+    ],
+    [
+      "li",
+      "Alt: Stonehard Skin"
+    ],
+    [
+      "li",
+      "Rune: Hagalas."
+    ],
+    [
+      "li",
+      "Effect: Hardens the user's skin to increase DEF and MDEF temporarily. Due to user's hardened skin, there is a 30% chance to break the weapon of the attacker, or to reduce its ATK by 25% for 10 seconds if the attacker is a monster."
+    ],
+    [
+      "li",
+      "Target: Self."
+    ],
+    [
+      "li",
+      "DEF and MDEF Boost: (JobLv × RuneMastery_Lv) ÷ 4"
+    ],
+    [
+      "li",
+      "HP Cost: 20%"
+    ],
+    [
+      "li",
+      "Fixed Cast Time: 2 seconds."
+    ],
+    [
+      "li",
+      "Duration: 15 minutes; Until Stoneskin's HP reaches zero."
+    ],
+    [
+      "li",
+      "Fafnir\\Rune Helm extra buffs: HP - 1000, Reflects 10% of incoming melee physical damage for 5 minutes."
+    ],
+    [
+      "h3",
+      "Determination"
+    ],
+    [
+      "li",
+      "Alt: Fighting Spirit"
+    ],
+    [
+      "li",
+      "Rune: Asir."
+    ],
+    [
+      "li",
+      "Effect: Temporarily increases ATK by 70 and increases ASPD. Property of Dragon Water Breath is changed to Ghost."
+    ],
+    [
+      "li",
+      "Target: Self."
+    ],
+    [
+      "li",
+      "ASPD Boost: 4 × (100 − Equip_ASPD)%"
+    ],
+    [
+      "li",
+      "Duration: 15 minutes."
+    ],
+    [
+      "li",
+      "Fafnir\\Rune Helm extra buffs: ATK+10, ASPD+10% for 5 minutes."
+    ],
+    [
+      "h3",
+      "Abundance"
+    ],
+    [
+      "li",
+      "Alt: Abundance"
+    ],
+    [
+      "li",
+      "Rune: Urj."
+    ],
+    [
+      "li",
+      "Effect: Regenerates 60 SP every 10 seconds."
+    ],
+    [
+      "li",
+      "Target: Self."
+    ],
+    [
+      "li",
+      "Duration: 15 minutes."
+    ],
+    [
+      "li",
+      "Fafnir\\Rune Helm extra buffs: Recovers 40 SP every 10 seconds for 5 minutes."
+    ],
+    [
+      "h3",
+      "Crushing Strike"
+    ],
+    [
+      "li",
+      "Alt: Crush Strike"
+    ],
+    [
+      "li",
+      "Rune: Rhydo."
+    ],
+    [
+      "li",
+      "Effect: Builds immense strength and strikes a single target with a crushing blow to inflict physical damage. There is a 20% chance of breaking the user's weapon."
+    ],
+    [
+      "li",
+      "Target: Enemy."
+    ],
+    [
+      "li",
+      "Damage (ATK): [{Weapon_Lv × (Weapon_Upgrade + 6) × 100} + (Weapon_ATK) + (Weapon_Weight)]%"
+    ],
+    [
+      "li",
+      "Fixed Cast Time: 1 second."
+    ],
+    [
+      "li",
+      "Cooldown: 30 seconds."
+    ],
+    [
+      "li",
+      "Fafnir\\Rune Helm extra buffs: Cannot be knocked back for 30 seconds."
+    ],
+    [
+      "h3",
+      "Refresh"
+    ],
+    [
+      "li",
+      "Alt: Refresh"
+    ],
+    [
+      "li",
+      "Rune: Nosiege."
+    ],
+    [
+      "li",
+      "Effect: Cures and prevents the following Status Effects temporarily: Stun, Sleep, Curse, Petrification, Poison, Blind, Silence, Bleeding, Chaos, Frozen, Deep Sleep, Burning, Freezing, Crystallization, Marsh of Abyss and Howling of Mandragora. May be used even while Stunned, Frozen, or in Deep Sleep."
+    ],
+    [
+      "li",
+      "Target: Self."
+    ],
+    [
+      "li",
+      "Fixed Cast Time: 1 second."
+    ],
+    [
+      "li",
+      "Cooldown: 2 minutes."
+    ],
+    [
+      "li",
+      "Duration: 1 minute."
+    ],
+    [
+      "li",
+      "Fafnir\\Rune Helm extra buffs: Reduces the FCT of Refresh by 100%. Recovers HP and SP by 100% and cleanse Masquerade type affects: Enervation, Groomy, Ignorance, Laziness, Weakness, Unlucky."
+    ],
+    [
+      "h3",
+      "Millenium Shield"
+    ],
+    [
+      "li",
+      "Alt: Millennium Shield"
+    ],
+    [
+      "li",
+      "Rune: Verkana."
+    ],
+    [
+      "li",
+      "Effect: Produces 2 to 4 magic shields which have 1,000 HP and the user's DEF and MDEF. Any excess damage from a single instance will be blocked completely, giving the user 2 to 4 chances against mortal hits."
+    ],
+    [
+      "li",
+      "Target: Self."
+    ],
+    [
+      "li",
+      "Shields summoned:"
+    ],
+    [
+      "li",
+      "2 shields (50% chance)"
+    ],
+    [
+      "li",
+      "3 shields (30% chance)"
+    ],
+    [
+      "li",
+      "4 shields (20% chance)"
+    ],
+    [
+      "li",
+      "Cast Delay: 1 second."
+    ],
+    [
+      "li",
+      "Cooldown: 1 minute."
+    ],
+    [
+      "li",
+      "Duration: 15 minutes."
+    ],
+    [
+      "li",
+      "Notes: Has higher damage priority than Guard and Parry but lower than Kyrie Eleison."
+    ],
+    [
+      "li",
+      "Fafnir\\Rune Helm extra buffs: Casts Millenium Shield for 1 minute, this effect won't work in WoE maps. Reduces physical damage to all class monsters by 50% and ranged physical damage by 50%, MATK -50%. When receiving melee physical attacks, helm refined to +6\\+8 or higher adds a chance to autocast Millenium Shield lv1."
+    ],
+    [
+      "h3",
+      "Lux Anima"
+    ],
+    [
+      "li",
+      "Rune: Lux Anima."
+    ],
+    [
+      "li",
+      "Effect:"
+    ],
+    [
+      "li",
+      "Auto attacks have 15% chance to autocast Storm Blast."
+    ],
+    [
+      "li",
+      "Increase physical damage to all size by 30%."
+    ],
+    [
+      "li",
+      "Increase critical damage by 30%."
+    ],
+    [
+      "li",
+      "Increase melee damage by 30%."
+    ],
+    [
+      "li",
+      "Increase ranged damage by 30%."
+    ],
+    [
+      "li",
+      "Increase max HP/SP by 30%."
+    ],
+    [
+      "li",
+      "Property of Dragon Breath is changed to Shadow."
+    ],
+    [
+      "li",
+      "Property of Dragon Water Breath is changed to Neutral."
+    ],
+    [
+      "li",
+      "Target: Self."
+    ],
+    [
+      "li",
+      "Duration: 15 minute."
+    ],
+    [
+      "h2",
+      "Activation Chance"
+    ],
+    [
+      "p",
+      "Rune skills have an activation chance that is based on the skill level of Rune Mastery, DEX and LUK. An activation failure is rarely observed in practice, as typical success rates are around 98~100%, and most failures result in no visible effect."
+    ],
+    [
+      "pre",
+      "Success Rate: [85 + Skill_Lv + (DEX + LUK) ÷ 20]%"
+    ],
+    [
+      "p",
+      "When a rune skill fails, the following will happen:"
+    ],
+    [
+      "tr",
+      "Effect | Chance | Details"
+    ],
+    [
+      "tr",
+      "Nothing | 80% | N/A"
+    ],
+    [
+      "tr",
+      "Status Effect | 10% | Inflicts oneself with one of the following Status Effects : Blind, Silence, Sleep, Poison, Stun, or Frozen."
+    ],
+    [
+      "tr",
+      "Explosion | 3% | Rune explodes, inflicting (Rune_Weight × 1,000) magic damage to self."
+    ],
+    [
+      "tr",
+      "Recovery | 3% | Restores (Rune_Weight × 1,000) HP."
+    ],
+    [
+      "tr",
+      "Teleport | 2% | Teleports to another location on the map."
+    ],
+    [
+      "tr",
+      "Full Recovery | 1% | Fully restores HP and SP."
+    ],
+    [
+      "tr",
+      "Mass Resurrection | 1% | Resurrects all dead party members."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "September 26th, 2019"
+    ],
+    [
+      "li",
+      "Turisus, Asir, and Pertz runestones inventory limit removed. For other runestones, the inventory limit increased from 20 to 60."
+    ],
+    [
+      "li",
+      "Giant Growth (Turisus)"
+    ],
+    [
+      "li",
+      "Amplified damage on normal attacks reduced from 300% to 200%."
+    ],
+    [
+      "li",
+      "Skill also adds flat attack damage by 250% (125% in PVP environment map)."
+    ],
+    [
+      "li",
+      "Duration increased from 3 minutes to 4 minutes."
+    ],
+    [
+      "li",
+      "Determination (Asir)"
+    ],
+    [
+      "li",
+      "Damage bonus increased."
+    ],
+    [
+      "li",
+      "Old: Temporarily increases ATK by 7 per party member. Party members receive 25% of the ATK bonus."
+    ],
+    [
+      "li",
+      "New: Temporarily increases ATK by 70, and an additional 7 per party member. Party members receive 50% of the ATK bonus."
+    ],
+    [
+      "li",
+      "Storm Blast (Pertz)"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [RuneMastery_Lv + (INT ÷ 8) × 100]%"
+    ],
+    [
+      "li",
+      "New: [RuneMastery_Lv + (STR ÷ 8) × 100]%"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Inventory limit on all runestones is removed."
+    ],
+    [
+      "li",
+      "Weight of all runestones reduced from 10 to 1."
+    ],
+    [
+      "li",
+      "Runestones crafting base success rate from rough runestones is reduced."
+    ],
+    [
+      "li",
+      "Old: 53% ~ 71%"
+    ],
+    [
+      "li",
+      "New: [30 + (Skill Level x 2)]%"
+    ],
+    [
+      "li",
+      "Amount of runestones received from crafting is increased."
+    ],
+    [
+      "li",
+      "Old: 1 ~ 3"
+    ],
+    [
+      "li",
+      "New: 2 ~ 6"
+    ],
+    [
+      "li",
+      "Giant Growth (Turisus)"
+    ],
+    [
+      "li",
+      "Chance to trigger amplified damage on normal attacks increased from 15% to 30%."
+    ],
+    [
+      "li",
+      "Amplified damage on normal attacks increased from 200% to 250%."
+    ],
+    [
+      "li",
+      "Weapon destruction chance is removed."
+    ],
+    [
+      "li",
+      "Property of Dragon Breath is changed to Holy during the effect of the runes."
+    ],
+    [
+      "li",
+      "Duration increased from 4 minutes to 15 minutes."
+    ],
+    [
+      "li",
+      "Vitality (Isia)"
+    ],
+    [
+      "li",
+      "Skill no longer disable natural SP recovery."
+    ],
+    [
+      "li",
+      "Skill no longer reduce effectiveness of SP recovery items."
+    ],
+    [
+      "li",
+      "Skill now also reduces damage taken from melee reflect damage by 50%."
+    ],
+    [
+      "li",
+      "Duration increased from 3 minutes to 15 minutes."
+    ],
+    [
+      "li",
+      "Storm Blast (Pertz)"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [RuneMastery_Lv + (STR ÷ 8) × 100]%"
+    ],
+    [
+      "li",
+      "New: [(RuneMastery_Lv + (STR ÷ 5.7) × 100) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "Skill can now deal critical damage, with critical chance status and half of the critical damage bonus."
+    ],
+    [
+      "li",
+      "Skill no longer knocks back enemies."
+    ],
+    [
+      "li",
+      "Skin of Stone (Hagalas)"
+    ],
+    [
+      "li",
+      "Duration increased from 3 minutes to 15 minutes."
+    ],
+    [
+      "li",
+      "Determination (Asir)"
+    ],
+    [
+      "li",
+      "Damage bonus reduced."
+    ],
+    [
+      "li",
+      "Old: Temporarily increases ATK by 70, and an additional 7 per party member. Party members receive 50% of the ATK bonus."
+    ],
+    [
+      "li",
+      "New: Temporarily increases ATK by 70."
+    ],
+    [
+      "li",
+      "Property of Dragon Water Breath is changed to Ghost during the effect of the runes."
+    ],
+    [
+      "li",
+      "Duration increased from 3 minutes to 15 minutes."
+    ],
+    [
+      "li",
+      "Abundance (Urj)"
+    ],
+    [
+      "li",
+      "Duration increased from 3 minutes to 15 minutes."
+    ],
+    [
+      "li",
+      "Millenium Shield (Verkana)"
+    ],
+    [
+      "li",
+      "Duration increased from 3 minutes to 15 minutes."
+    ],
+    [
+      "li",
+      "Lux Anima (Lux Anima)"
+    ],
+    [
+      "li",
+      "Effect changed."
+    ],
+    [
+      "li",
+      "Old: Transfers the current active runic buff to all party members around the user."
+    ],
+    [
+      "li",
+      "New:"
+    ],
+    [
+      "li",
+      "Auto attacks have 15% chance to autocast Storm Blast."
+    ],
+    [
+      "li",
+      "Increase physical damage to all size by 30%."
+    ],
+    [
+      "li",
+      "Increase critical damage by 30%."
+    ],
+    [
+      "li",
+      "Increase melee damage by 30%."
+    ],
+    [
+      "li",
+      "Increase ranged damage by 30%."
+    ],
+    [
+      "li",
+      "Increase max HP/SP by 30%."
+    ],
+    [
+      "li",
+      "Property of Dragon Breath is changed to Shadow during the effect of the runes."
+    ],
+    [
+      "li",
+      "Property of Dragon Water Breath is changed to Neutral during the effect of the runes."
+    ],
+    [
+      "li",
+      "Duration increased from 1 minute to 15 minutes."
+    ],
+    [
+      "h2",
+      "External Links"
+    ],
+    [
+      "li",
+      "https://ro.gnjoy.com/news/update/View.asp?seq=204&curpage=1"
+    ]
+  ]
+}

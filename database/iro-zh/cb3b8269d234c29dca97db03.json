@@ -1,0 +1,22 @@
+{
+  "revision": 66024,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "常规",
+    "HP恢复在坐着时每3秒发生一次,在站着时每6秒发生一次. 带有HP Recovery While Movement的字符在行走时也会每12秒重生成HP.",
+    "另见:增加HP 恢复,精神的空穴,Lutie之歌",
+    "计算",
+    "var HPR = Math.max( 1, Math.floor(MAX_HP / 200) ); HPR += Math.floor( VIT / 5 ); HPR = Math.floor( HPR * (1 + HPR_MOD * 0.01) );",
+    "HPR_MOD: 修改剂的和",
+    "Base value of 1 per 200 HP, minimum 1. Then +1 for every 5 VIT. Finally increase by modifiers.",
+    "修改器",
+    "摩卡卡片 #4036: +10%",
+    "腐尸卡片 #4038: +20%",
+    "机木人卡片 #4259: +30%",
+    "圣天使波利卡片 #4241: +100%",
+    "幽灵波利卡片 #4047: -25%",
+    "恶魔女仆卡片 #4218: -20% 无组合/+10%与",
+    "使道帽 #5173):如果装备有跆拳少年/少女级字符,则+3%",
+    "电子EA2S卡:+50%"
+  ]
+}

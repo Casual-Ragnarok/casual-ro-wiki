@@ -1,0 +1,4839 @@
+{
+  "sections": [
+    {
+      "title": "Weapon List",
+      "anchor": "Weapon_List"
+    },
+    {
+      "title": "Enchantable Slots Explained",
+      "anchor": "Enchantable_Slots_Explained"
+    },
+    {
+      "title": "Materials",
+      "anchor": "Materials"
+    },
+    {
+      "title": "Weapon Material Exchange",
+      "anchor": "Weapon_Material_Exchange"
+    },
+    {
+      "title": "Slot Enchant Details",
+      "anchor": "Slot_Enchant_Details"
+    },
+    {
+      "title": "Glacier Weapons",
+      "anchor": "Glacier_Weapons"
+    },
+    {
+      "title": "Dim Glacier Weapons",
+      "anchor": "Dim_Glacier_Weapons"
+    },
+    {
+      "title": "Glacier Weapons",
+      "anchor": "Glacier_Weapons"
+    },
+    {
+      "title": "Dim Glacier[1] Weapons",
+      "anchor": "Dim_Glacier[1]_Weapons"
+    },
+    {
+      "title": "Glacier Weapons",
+      "anchor": "Glacier_Weapons"
+    },
+    {
+      "title": "Dim Glacier[1] Weapons",
+      "anchor": "Dim_Glacier[1]_Weapons"
+    },
+    {
+      "title": "Glacier Weapons:",
+      "anchor": "Glacier_Weapons:"
+    },
+    {
+      "title": "Dim Glacial Weapons[1]",
+      "anchor": "Dim_Glacial_Weapons[1]"
+    },
+    {
+      "title": "4th Job",
+      "anchor": "4th_Job"
+    },
+    {
+      "title": "3rd (and 2nd) Job",
+      "anchor": "3rd_(and_2nd)_Job"
+    },
+    {
+      "title": "Dim Glacier Slot {2} Progression Details",
+      "anchor": "Dim_Glacier_Slot_{2}_Progression_Details"
+    },
+    {
+      "title": "Enchant: Job Skills",
+      "anchor": "Enchant:_Job_Skills"
+    },
+    {
+      "title": "Total Costs",
+      "anchor": "Total_Costs"
+    },
+    {
+      "title": "Damage and Utility",
+      "anchor": "Damage_and_Utility"
+    },
+    {
+      "title": "4th Job Skills",
+      "anchor": "4th_Job_Skills"
+    },
+    {
+      "title": "3rd Job",
+      "anchor": "3rd_Job"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Issgard_Land_of_Snow_Flowers",
+    "Issgard_Armor_Enchants",
+    "Servant_Weapon",
+    "Overslash",
+    "Hack_and_Slash",
+    "Shield_Shooting",
+    "Madness_Crusher",
+    "Cross_Rain",
+    "Storm_Slash",
+    "Dragonic_Breath",
+    "Axe_Stomp",
+    "Acidified_Zone_Water",
+    "Acidified_Zone_Wind",
+    "Acidified_Zone_Earth",
+    "Acidified_Zone_Fire",
+    "Mighty_Smash",
+    "Mayhemic_Thorns",
+    "Spark_Blaster",
+    "Explosive_Powder",
+    "Triple_Laser",
+    "Savage_Impact",
+    "Abyss_Dagger",
+    "Eternal_Slash",
+    "Chain_Reaction_Shot",
+    "Impact_Crater",
+    "Frenzy_Shot",
+    "Abyss_Square",
+    "Deft_Stab",
+    "Floral_Flare_Road",
+    "Crimson_Arrow",
+    "Diamond_Storm",
+    "Rain_of_Crystal",
+    "Frozen_Slash",
+    "Conflagration",
+    "Tornado_Storm",
+    "Storm_Cannon",
+    "Lightning_Land",
+    "Stratum_Tremor",
+    "Rock_Down",
+    "Terra_Drive",
+    "Mystery_Illusion",
+    "Soul_Vulcan_Strike",
+    "Venom_Swamp",
+    "Framen",
+    "Second_Faith",
+    "Third_Punish",
+    "Arbitrium",
+    "Second_Judgement",
+    "Third_Consecration",
+    "Petitio",
+    "Second_Flame",
+    "Third_Flame_Bomb",
+    "Explosion_Blaster",
+    "Hawk_Rush",
+    "Hawk_Boomerang",
+    "Metallic_Fury",
+    "Gale_Storm",
+    "Rhythm_Shooting",
+    "Crescive_Bolt",
+    "Rose_Blossom",
+    "Noon_Blast",
+    "Sunset_Blast",
+    "Talisman_of_Blue_Dragon",
+    "Midnight_Kick",
+    "Dawn_Break",
+    "Talisman_of_White_Tiger",
+    "Twinkling_Galaxy",
+    "Star_Cannon",
+    "Talisman_of_Red_Phoenix",
+    "Talisman_of_Black_Tortoise",
+    "Exorcism_of_Malicious_Soul",
+    "The_Vigilante_at_Night",
+    "Shadow_Dance",
+    "Shadow_Flash",
+    "Only_One_Bullet",
+    "Huuma_Shuriken_-_Grasp",
+    "Huuma_Shuriken_-_Construct",
+    "Spiral_Shooting",
+    "Kunai_-_Distortion",
+    "Kunai_-_Refraction",
+    "Magazine_for_One",
+    "Red_Flame_Cannon",
+    "Cold_Blooded_Cannon",
+    "Thundering_Cannon",
+    "Golden_Dragon_Cannon",
+    "Darkening_Cannon",
+    "Wild_Fire",
+    "Basic_Grenade",
+    "Hasty_Fire_in_the_Hole",
+    "Grenades_Dropping",
+    "Chulho_Sonic_Claw",
+    "Double_Bowling_Bash",
+    "Hogogong_Strike",
+    "Mega_Sonic_Blow",
+    "Hyunrok_Breeze",
+    "Shield_Chain_Rush",
+    "Hyunrok_Cannon",
+    "Spiral_Pierce_Max",
+    "Meteor_Storm_Buster",
+    "Jupitel_Thunderstorm",
+    "Hell%27s_Drive",
+    "Jack_Frost_Nova",
+    "Napalm_Vulcan_Strike",
+    "Ground_Gravitation",
+    "Dragon_Breath",
+    "Dragon_Water_Breath",
+    "Overbrand",
+    "Wind_Cutter",
+    "Hesperus_Lit",
+    "Ignition_Break",
+    "Vanishing_Point",
+    "Hundred_Spears",
+    "Cannon_Spear",
+    "Sonic_Wave",
+    "Genesis_Ray",
+    "Shield_Press",
+    "Earth_Drive",
+    "Holy_Cross",
+    "Shield_Boomerang",
+    "Knuckle_Boost",
+    "Cart_Tornado",
+    "Arm_Cannon",
+    "Cart_Cannon",
+    "Axe_Tornado",
+    "Spore_Explosion",
+    "Power_Swing",
+    "Crazy_Vines",
+    "Vulcan_Arm",
+    "Axe_Boomerang",
+    "Cross_Ripper_Slasher",
+    "Fatal_Menace",
+    "Rolling_Cutter",
+    "Triangle_Shot",
+    "Counter_Slash",
+    "Feint_Bomb",
+    "Cross_Impact",
+    "Shadow_Spell",
+    "Meteor_Storm",
+    "Psychic_Wave",
+    "Back_Stab",
+    "Crimson_Rock",
+    "Jack_Frost",
+    "Chain_Lightning",
+    "Earth_Strain",
+    "Soul_Expansion",
+    "Intensification",
+    "Diamond_Dust",
+    "Comet",
+    "Varetyr_Spear",
+    "Lord_of_Vermilion",
+    "Earth_Grave",
+    "Jupitel_Thunder",
+    "Poison_Burst",
+    "Storm_Gust",
+    "Adoramus",
+    "Tiger_Cannon",
+    "Judex",
+    "Rampage_Blast",
+    "Duple_Light",
+    "Sky_Blow",
+    "Lightning_Ride",
+    "Knuckle_Arrow",
+    "Aimed_Bolt",
+    "Severe_Rainstorm",
+    "Arrow_Storm",
+    "Metallic_Sound",
+    "Warg_Strike",
+    "Reverberation",
+    "Blaze_Kick",
+    "Solar_Explosion",
+    "Espa",
+    "New_Moon_Kick",
+    "Full_Moon_Kick",
+    "Eshwoo",
+    "Flash_Kick",
+    "Falling_Stars",
+    "Curse_Explosion",
+    "Fire_Dance",
+    "Cross_Slash",
+    "God%27s_Hammer",
+    "Exploding_Dragon",
+    "Snow_Flake_Draft",
+    "First_Wind",
+    "Dragon_Tail",
+    "Flaming_Petals",
+    "Freezing_Spear",
+    "Wind_Blade",
+    "Shatter_Storm",
+    "Vanishing_Buster",
+    "Kunai_Splash",
+    "Kunai_Explosion",
+    "Round_Trip",
+    "Swirling_Petal",
+    "Silvervine_Stem_Spear",
+    "Catnip_Meteor",
+    "Lunatic_Carrot_Beat",
+    "Picky_Peck",
+    "Spirit_of_Savage"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/600027.png",
+      "alt": "600027.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/600030.png",
+      "alt": "600030.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/610037.png",
+      "alt": "610037.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/610041.png",
+      "alt": "610041.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/620017.png",
+      "alt": "620017.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/620019.png",
+      "alt": "620019.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/630018.png",
+      "alt": "630018.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/630019.png",
+      "alt": "630019.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/640033.png",
+      "alt": "640033.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/640034.png",
+      "alt": "640034.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/650025.png",
+      "alt": "650025.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/650028.png",
+      "alt": "650028.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/700052.png",
+      "alt": "700052.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/700059.png",
+      "alt": "700059.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/800014.png",
+      "alt": "800014.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/800015.png",
+      "alt": "800015.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/810010.png",
+      "alt": "810010.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/810015.png",
+      "alt": "810015.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/820008.png",
+      "alt": "820008.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/820011.png",
+      "alt": "820011.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/830013.png",
+      "alt": "830013.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/830015.png",
+      "alt": "830015.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/840009.png",
+      "alt": "840009.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/840010.png",
+      "alt": "840010.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/500049.png",
+      "alt": "500049.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/500054.png",
+      "alt": "500054.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/500050.png",
+      "alt": "500050.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/500055.png",
+      "alt": "500055.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/510061.png",
+      "alt": "510061.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/510075.png",
+      "alt": "510075.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/510062.png",
+      "alt": "510062.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/510076.png",
+      "alt": "510076.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/520017.png",
+      "alt": "520017.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/520021.png",
+      "alt": "520021.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/530025.png",
+      "alt": "530025.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/530034.png",
+      "alt": "530034.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/540049.png",
+      "alt": "540049.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/540056.png",
+      "alt": "540056.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/550069.png",
+      "alt": "550069.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/550089.png",
+      "alt": "550089.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/550070.png",
+      "alt": "550070.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/550090.png",
+      "alt": "550090.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/560032.png",
+      "alt": "560032.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/560037.png",
+      "alt": "560037.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/570029.png",
+      "alt": "570029.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/570032.png",
+      "alt": "570032.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/580030.png",
+      "alt": "580030.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/580033.png",
+      "alt": "580033.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/590038.png",
+      "alt": "590038.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/590047.png",
+      "alt": "590047.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/590039.png",
+      "alt": "590039.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/590048.png",
+      "alt": "590048.png",
+      "section": "Weapon List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "",
+      "section": "Enchantable Slots Explained",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Card.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/icas_in.png",
+      "alt": "icas_in.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bf/Ep19_Iwin_NPC.gif",
+      "alt": "",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Ep19_Iwin_NPC.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001029.png",
+      "alt": "1001029.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000608.png",
+      "alt": "1000608.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000405.png",
+      "alt": "1000405.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001030.png",
+      "alt": "1001030.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001029.png",
+      "alt": "1001029.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000608.png",
+      "alt": "1000608.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000405.png",
+      "alt": "1000405.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001031.png",
+      "alt": "1001031.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001030.png",
+      "alt": "1001030.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000608.png",
+      "alt": "1000608.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000405.png",
+      "alt": "1000405.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001032.png",
+      "alt": "1001032.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001033.png",
+      "alt": "1001033.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001031.png",
+      "alt": "1001031.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001032.png",
+      "alt": "1001032.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000812.png",
+      "alt": "1000812.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000608.png",
+      "alt": "1000608.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000405.png",
+      "alt": "1000405.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001034.png",
+      "alt": "1001034.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000608.png",
+      "alt": "1000608.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000405.png",
+      "alt": "1000405.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001035.png",
+      "alt": "1001035.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000814.png",
+      "alt": "1000814.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000608.png",
+      "alt": "1000608.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000405.png",
+      "alt": "1000405.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001036.png",
+      "alt": "1001036.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000608.png",
+      "alt": "1000608.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000405.png",
+      "alt": "1000405.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001037.png",
+      "alt": "1001037.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/icas_in.png",
+      "alt": "icas_in.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/a/ac/Ep19_DimGlacier_Incinerator.jpg/250px-Ep19_DimGlacier_Incinerator.jpg",
+      "alt": "",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Ep19_DimGlacier_Incinerator.jpg",
+      "variants": "/w/images/a/ac/Ep19_DimGlacier_Incinerator.jpg 2x",
+      "original": "https://irowiki.org/w/images/a/ac/Ep19_DimGlacier_Incinerator.jpg"
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000811.png",
+      "alt": "1000811.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001029.png",
+      "alt": "1001029.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001030.png",
+      "alt": "1001030.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000812.png",
+      "alt": "1000812.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000814.png",
+      "alt": "1000814.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001034.png",
+      "alt": "1001034.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001035.png",
+      "alt": "1001035.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001036.png",
+      "alt": "1001036.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001037.png",
+      "alt": "1001037.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001031.png",
+      "alt": "1001031.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001032.png",
+      "alt": "1001032.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001033.png",
+      "alt": "1001033.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000814.png",
+      "alt": "1000814.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Card.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000812.png",
+      "alt": "1000812.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000814.png",
+      "alt": "1000814.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000814.png",
+      "alt": "1000814.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001036.png",
+      "alt": "1001036.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001035.png",
+      "alt": "1001035.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001034.png",
+      "alt": "1001034.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001037.png",
+      "alt": "1001037.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000812.png",
+      "alt": "1000812.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000814.png",
+      "alt": "1000814.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000814.png",
+      "alt": "1000814.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001036.png",
+      "alt": "1001036.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001035.png",
+      "alt": "1001035.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001034.png",
+      "alt": "1001034.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000812.png",
+      "alt": "1000812.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000812.png",
+      "alt": "1000812.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001036.png",
+      "alt": "1001036.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001035.png",
+      "alt": "1001035.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001034.png",
+      "alt": "1001034.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001031.png",
+      "alt": "1001031.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001032.png",
+      "alt": "1001032.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001033.png",
+      "alt": "1001033.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001035.png",
+      "alt": "1001035.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001036.png",
+      "alt": "1001036.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001037.png",
+      "alt": "1001037.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001031.png",
+      "alt": "1001031.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001032.png",
+      "alt": "1001032.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001033.png",
+      "alt": "1001033.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001033.png",
+      "alt": "1001033.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001035.png",
+      "alt": "1001035.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001036.png",
+      "alt": "1001036.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001037.png",
+      "alt": "1001037.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001031.png",
+      "alt": "1001031.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001032.png",
+      "alt": "1001032.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001033.png",
+      "alt": "1001033.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001033.png",
+      "alt": "1001033.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001035.png",
+      "alt": "1001035.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001036.png",
+      "alt": "1001036.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001037.png",
+      "alt": "1001037.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001031.png",
+      "alt": "1001031.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001032.png",
+      "alt": "1001032.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001033.png",
+      "alt": "1001033.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001033.png",
+      "alt": "1001033.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001035.png",
+      "alt": "1001035.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001036.png",
+      "alt": "1001036.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1001037.png",
+      "alt": "1001037.png",
+      "section": "Weapon Material Exchange",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "Glacier Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000814.png",
+      "alt": "1000814.png",
+      "section": "Glacier Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000812.png",
+      "alt": "1000812.png",
+      "section": "Glacier Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "Glacier Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000814.png",
+      "alt": "1000814.png",
+      "section": "Glacier Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "",
+      "section": "Dim Glacier Weapons",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Card.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "Glacier Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000814.png",
+      "alt": "1000814.png",
+      "section": "Glacier Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000812.png",
+      "alt": "1000812.png",
+      "section": "Glacier Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "Glacier Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000814.png",
+      "alt": "1000814.png",
+      "section": "Glacier Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311449.png",
+      "alt": "311449.png",
+      "section": "Dim Glacier[1] Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311450.png",
+      "alt": "311450.png",
+      "section": "Dim Glacier[1] Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311451.png",
+      "alt": "311451.png",
+      "section": "Dim Glacier[1] Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311452.png",
+      "alt": "311452.png",
+      "section": "Dim Glacier[1] Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311453.png",
+      "alt": "311453.png",
+      "section": "Dim Glacier[1] Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311454.png",
+      "alt": "311454.png",
+      "section": "Dim Glacier[1] Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311455.png",
+      "alt": "311455.png",
+      "section": "Dim Glacier[1] Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311456.png",
+      "alt": "311456.png",
+      "section": "Dim Glacier[1] Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311457.png",
+      "alt": "311457.png",
+      "section": "Dim Glacier[1] Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311458.png",
+      "alt": "311458.png",
+      "section": "Dim Glacier[1] Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "Glacier Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000814.png",
+      "alt": "1000814.png",
+      "section": "Glacier Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000812.png",
+      "alt": "1000812.png",
+      "section": "Glacier Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "Glacier Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "Dim Glacier[1] Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000814.png",
+      "alt": "1000814.png",
+      "section": "Dim Glacier[1] Weapons",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000812.png",
+      "alt": "1000812.png",
+      "section": "Glacier Weapons:",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311342.png",
+      "alt": "311342.png",
+      "section": "Glacier Weapons:",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311343.png",
+      "alt": "311343.png",
+      "section": "Glacier Weapons:",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311344.png",
+      "alt": "311344.png",
+      "section": "Glacier Weapons:",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "4th Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000814.png",
+      "alt": "1000814.png",
+      "section": "4th Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000813.png",
+      "alt": "1000813.png",
+      "section": "3rd (and 2nd) Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000814.png",
+      "alt": "1000814.png",
+      "section": "3rd (and 2nd) Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311449.png",
+      "alt": "311449.png",
+      "section": "Dim Glacier Slot {2} Progression Details",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311450.png",
+      "alt": "311450.png",
+      "section": "Dim Glacier Slot {2} Progression Details",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311451.png",
+      "alt": "311451.png",
+      "section": "Dim Glacier Slot {2} Progression Details",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311452.png",
+      "alt": "311452.png",
+      "section": "Dim Glacier Slot {2} Progression Details",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311453.png",
+      "alt": "311453.png",
+      "section": "Dim Glacier Slot {2} Progression Details",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311454.png",
+      "alt": "311454.png",
+      "section": "Dim Glacier Slot {2} Progression Details",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311455.png",
+      "alt": "311455.png",
+      "section": "Dim Glacier Slot {2} Progression Details",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311456.png",
+      "alt": "311456.png",
+      "section": "Dim Glacier Slot {2} Progression Details",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311457.png",
+      "alt": "311457.png",
+      "section": "Dim Glacier Slot {2} Progression Details",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311458.png",
+      "alt": "311458.png",
+      "section": "Dim Glacier Slot {2} Progression Details",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311348.png",
+      "alt": "311348.png",
+      "section": "Damage and Utility",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311349.png",
+      "alt": "311349.png",
+      "section": "Damage and Utility",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311350.png",
+      "alt": "311350.png",
+      "section": "Damage and Utility",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311351.png",
+      "alt": "311351.png",
+      "section": "Damage and Utility",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311352.png",
+      "alt": "311352.png",
+      "section": "Damage and Utility",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311353.png",
+      "alt": "311353.png",
+      "section": "Damage and Utility",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311345.png",
+      "alt": "311345.png",
+      "section": "Damage and Utility",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311346.png",
+      "alt": "311346.png",
+      "section": "Damage and Utility",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311347.png",
+      "alt": "311347.png",
+      "section": "Damage and Utility",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311272.png",
+      "alt": "311272.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4f/Servant_Weapon.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311276.png",
+      "alt": "311276.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/41/Overslash.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311273.png",
+      "alt": "311273.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/82/Hack_and_Slash.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311277.png",
+      "alt": "311277.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/af/Shield_Shooting.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311274.png",
+      "alt": "311274.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/ce/Madness_Crusher.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311278.png",
+      "alt": "311278.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f5/Cross_Rain.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311275.png",
+      "alt": "311275.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3f/Storm_Slash.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311443.png",
+      "alt": "311443.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/09/Dragonic_Breath.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311279.png",
+      "alt": "311279.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/65/Axe_Stomp.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311280.png",
+      "alt": "311280.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/09/Acidified_Zone_Water.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b1/Acidified_Zone_Wind.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/de/Acidified_Zone_Earth.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2a/Acidified_Zone_Fire.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311446.png",
+      "alt": "311446.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/34/Mighty_Smash.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311448.png",
+      "alt": "311448.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/1e/Mayhemic_Thorns.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311444.png",
+      "alt": "311444.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a5/Spark_Blaster.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311447.png",
+      "alt": "311447.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f3/Explosive_Powder.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311445.png",
+      "alt": "311445.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/63/Triple_Laser.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311281.png",
+      "alt": "311281.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/86/Savage_Impact.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311285.png",
+      "alt": "311285.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4c/Abyss_Dagger.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311282.png",
+      "alt": "311282.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d7/Eternal_Slash.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311286.png",
+      "alt": "311286.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f7/Chain_Reaction_Shot.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311283.png",
+      "alt": "311283.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e2/Impact_Crater.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311287.png",
+      "alt": "311287.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/76/Frenzy_Shot.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311288.png",
+      "alt": "311288.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/0e/Abyss_Square.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311289.png",
+      "alt": "311289.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a9/Deft_Stab.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311290.png",
+      "alt": "311290.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2d/Floral_Flare_Road.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3f/Crimson_Arrow.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311295.png",
+      "alt": "311295.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a7/Diamond_Storm.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311291.png",
+      "alt": "311291.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ed/Crystal_Rain.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f3/Frozen_Slash.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311296.png",
+      "alt": "311296.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b5/Conflagration.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311292.png",
+      "alt": "311292.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cb/Tornado_Storm.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e9/Storm_Cannon.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311297.png",
+      "alt": "311297.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/36/Lightning_Land.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311293.png",
+      "alt": "311293.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f4/Stratum_Tremor.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/ce/Rock_Down.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311298.png",
+      "alt": "311298.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6a/Terra_Drive.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311294.png",
+      "alt": "311294.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ee/Mystery_Illusion.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/72/Soul_Vulcan_Strike.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311299.png",
+      "alt": "311299.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/5a/Venom_Swamp.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311300.png",
+      "alt": "311300.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e6/Flamen.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311303.png",
+      "alt": "311303.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/25/Second_Faith.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d1/Third_Punishment.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311301.png",
+      "alt": "311301.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/42/Arbitrium.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311304.png",
+      "alt": "311304.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a3/Second_Judgement.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/00/Third_Consecration.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311302.png",
+      "alt": "311302.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2a/Petitio.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311305.png",
+      "alt": "311305.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/40/Second_Flame.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/71/Third_Flame_Bomb.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311306.png",
+      "alt": "311306.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c7/Explosion_Blaster.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311307.png",
+      "alt": "311307.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7f/Hawk_Rush.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a8/Hawk_Boomerang.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311310.png",
+      "alt": "311310.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/49/Metallic_Fury.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311308.png",
+      "alt": "311308.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/99/Gale_Storm.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311311.png",
+      "alt": "311311.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/ae/Rhythm_Shooting.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311309.png",
+      "alt": "311309.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/98/Crescive_Bolt.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311312.png",
+      "alt": "311312.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/Rose_Blossom.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311313.png",
+      "alt": "311313.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4e/Noon_Blast.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/99/Sunset_Blast.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311316.png",
+      "alt": "311316.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/5e/Talisman_of_Blue_Dragon.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311314.png",
+      "alt": "311314.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/00/Midnight_Kick.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ea/Dawn_Break.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311317.png",
+      "alt": "311317.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/Talisman_of_White_Tiger.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311315.png",
+      "alt": "311315.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/42/Twinkling_Galaxy.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/70/Star_Cannon.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311318.png",
+      "alt": "311318.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2d/Talisman_of_Red_Phoenix.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311319.png",
+      "alt": "311319.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/0a/Talisman_of_Black_Tortoise.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311320.png",
+      "alt": "311320.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ef/Exorcism_of_Malicious_Soul.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311325.png",
+      "alt": "311325.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/db/The_Vigilante_at_Night.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311321.png",
+      "alt": "311321.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/08/Shadow_Dance.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/70/Shadow_Flash.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311326.png",
+      "alt": "311326.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3c/Only_One_Bullet.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311322.png",
+      "alt": "311322.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3a/Huuma_Shuriken_-_Grasp.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9f/Huuma_Shuriken_-_Construct.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311327.png",
+      "alt": "311327.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/00/Spiral_Shooting.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311323.png",
+      "alt": "311323.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d5/Kunai_-_Distortion.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/95/Kunai_-_Refraction.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311328.png",
+      "alt": "311328.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2f/Magazine_for_One.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311324.png",
+      "alt": "311324.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f4/Red_Flame_Cannon.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/44/Cold_Blooded_Cannon.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d9/Thundering_Cannon.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7a/Golden_Dragon_Cannon.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/75/Darkening_Cannon.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311329.png",
+      "alt": "311329.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/fc/Wild_Fire.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311330.png",
+      "alt": "311330.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9b/Basic_Grenade.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c6/Hasty_Fire_in_the_Hole.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a9/Grenades_Dropping.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311331.png",
+      "alt": "311331.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/22/Chulho_Sonic_Claw.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311335.png",
+      "alt": "311335.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f5/Double_Bowling_Bash.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311332.png",
+      "alt": "311332.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a5/Hogogong_Strike.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311336.png",
+      "alt": "311336.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6f/Mega_Sonic_Blow.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311333.png",
+      "alt": "311333.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cd/Hyunrok_Breeze.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311337.png",
+      "alt": "311337.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e6/Shield_Chain_Rush.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311334.png",
+      "alt": "311334.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/66/Hyunrok_Cannon.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311338.png",
+      "alt": "311338.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4b/Spiral_Pierce_Max.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311339.png",
+      "alt": "311339.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/0d/Meteor_Storm_Buster.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6b/Jupitel_Thunderstorm.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311340.png",
+      "alt": "311340.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/32/Hell%27s_Drive.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a6/Jack_Frost_Nova.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311341.png",
+      "alt": "311341.png",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e5/Napalm_Vulcan_Strike.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a4/Ground_Gravitation.png",
+      "alt": "",
+      "section": "4th Job Skills",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311192.png",
+      "alt": "311192.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/32/Dragon_Breath.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f0/Dragon_Water_Breath.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311197.png",
+      "alt": "311197.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/45/Overbrand.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311193.png",
+      "alt": "311193.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a4/Wind_Cutter.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311198.png",
+      "alt": "311198.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3f/Hesperus_Lit.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311194.png",
+      "alt": "311194.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f2/Ignition_Break.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311199.png",
+      "alt": "311199.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/46/Vanishing_Point.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311195.png",
+      "alt": "311195.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c8/Hundred_Spears.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311200.png",
+      "alt": "311200.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/aa/Cannon_Spear.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311196.png",
+      "alt": "311196.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/74/Sonic_Wave.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311201.png",
+      "alt": "311201.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bf/Genesis_Ray.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311202.png",
+      "alt": "311202.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ea/Shield_Press.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311203.png",
+      "alt": "311203.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b8/Earth_Drive.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311265.png",
+      "alt": "311265.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bb/Holy_Cross.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311267.png",
+      "alt": "311267.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/dd/Shield_Boomerang.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311204.png",
+      "alt": "311204.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cd/Knuckle_Boost.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311210.png",
+      "alt": "311210.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/93/Cart_Tornado.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311205.png",
+      "alt": "311205.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/5f/Arm_Cannon.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311211.png",
+      "alt": "311211.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/28/Cart_Cannon.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311206.png",
+      "alt": "311206.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/98/Axe_Tornado.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311212.png",
+      "alt": "311212.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/1b/Spore_Explosion.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311207.png",
+      "alt": "311207.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/11/Power_Swing.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311213.png",
+      "alt": "311213.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7c/Crazy_Vines.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311208.png",
+      "alt": "311208.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f3/Vulcan_Arm.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311209.png",
+      "alt": "311209.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4b/Axe_Boomerang.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311214.png",
+      "alt": "311214.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/ad/Cross_Ripper_Slasher.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311218.png",
+      "alt": "311218.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/ae/Fatal_Menace.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311215.png",
+      "alt": "311215.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3a/Rolling_Cutter.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311219.png",
+      "alt": "311219.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/05/Triangle_Shot.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311216.png",
+      "alt": "311216.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/23/Counter_Slash.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311220.png",
+      "alt": "311220.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/0d/Feint_Bomb.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311217.png",
+      "alt": "311217.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/5f/Cross_Impact.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311221.png",
+      "alt": "311221.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/17/Shadow_Spell.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/33/Meteor_Storm.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c2/Psychic_Wave.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/33/Meteor_Storm.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/33/Meteor_Storm.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c2/Psychic_Wave.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c2/Psychic_Wave.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311266.png",
+      "alt": "311266.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/af/Back_Stab.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311222.png",
+      "alt": "311222.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/74/Crimson_Rock.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/10/Jack_Frost.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/29/Chain_Lightning.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c8/Earth_Strain.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311225.png",
+      "alt": "311225.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c2/Psychic_Wave.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311223.png",
+      "alt": "311223.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bb/Soul_Expansion.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e7/Intensification.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311226.png",
+      "alt": "311226.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/60/Diamond_Dust.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311224.png",
+      "alt": "311224.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/99/Comet.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311227.png",
+      "alt": "311227.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3a/Varetyr_Spear.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311268.png",
+      "alt": "311268.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/42/Lord_of_Vermilion.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311228.png",
+      "alt": "311228.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9e/Earth_Grave.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311269.png",
+      "alt": "311269.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7d/Jupitel_Thunder.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311229.png",
+      "alt": "311229.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/68/Poison_Burst.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311270.png",
+      "alt": "311270.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/33/Meteor_Storm.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311271.png",
+      "alt": "311271.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/09/Storm_Gust.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311230.png",
+      "alt": "311230.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4f/Adoramus.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311233.png",
+      "alt": "311233.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/80/Tiger_Cannon.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311231.png",
+      "alt": "311231.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/60/Judex.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311234.png",
+      "alt": "311234.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/69/Rampage_Blast.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311232.png",
+      "alt": "311232.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c5/Duple_Light.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311235.png",
+      "alt": "311235.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c8/Sky_Blow.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311236.png",
+      "alt": "311236.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d0/Lightning_Ride.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311237.png",
+      "alt": "311237.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cf/Knuckle_Arrow.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311238.png",
+      "alt": "311238.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c0/Aimed_Bolt.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311241.png",
+      "alt": "311241.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/ab/Severe_Rainstorm.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311239.png",
+      "alt": "311239.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7f/Arrow_Storm.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311242.png",
+      "alt": "311242.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/96/Metallic_Sound.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311240.png",
+      "alt": "311240.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/ba/Warg_Strike.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311243.png",
+      "alt": "311243.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a4/Reverberation.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311244.png",
+      "alt": "311244.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/01/Blaze_Kick.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7b/Solar_Explosion.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311247.png",
+      "alt": "311247.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/8e/Espa.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311245.png",
+      "alt": "311245.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d7/New_Moon_Kick.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/92/Full_Moon_Kick.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311248.png",
+      "alt": "311248.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e1/Eshwoo.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311246.png",
+      "alt": "311246.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7f/Flash_Kick.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/41/Falling_Stars.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311249.png",
+      "alt": "311249.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/91/Curse_Explosion.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311250.png",
+      "alt": "311250.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a4/Fire_Dance.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311255.png",
+      "alt": "311255.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/65/Cross_Slash.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311251.png",
+      "alt": "311251.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/37/God%27s_Hammer.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311256.png",
+      "alt": "311256.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3f/Exploding_Dragon.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3f/Snow_Flake_Draft.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/1c/First_Wind.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311252.png",
+      "alt": "311252.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/88/Dragon_Tail.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311257.png",
+      "alt": "311257.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3e/Flaming_Petals.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d0/Freezing_Spear.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c4/Wind_Blade.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311253.png",
+      "alt": "311253.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b3/Shatter_Storm.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bf/Vanishing_Buster.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bf/Vanishing_Buster.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b3/Shatter_Storm.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311258.png",
+      "alt": "311258.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/1e/Kunai_Splash.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6d/Kunai_Explosion.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311254.png",
+      "alt": "311254.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e8/Round_Trip.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311259.png",
+      "alt": "311259.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f1/Swirling_Petal.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311260.png",
+      "alt": "311260.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a1/Silvervine_Stem_Spear.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311261.png",
+      "alt": "311261.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c5/Catnip_Meteor.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311262.png",
+      "alt": "311262.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cc/Lunatic_Carrot_Beat.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311263.png",
+      "alt": "311263.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4e/Picky_Peck.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311264.png",
+      "alt": "311264.png",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/43/Spirit_of_Savage.png",
+      "alt": "",
+      "section": "3rd Job",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Issgard_Weapon_Enchants",
+  "revision": 86711,
+  "fetched": "2026-12-27T12:30:20+00:00",
+  "fields": [],
+  "coordinates": [
+    [
+      "icas_in",
+      188,
+      60
+    ],
+    [
+      "icas_in",
+      192,
+      57
+    ]
+  ],
+  "entities": {}
+}

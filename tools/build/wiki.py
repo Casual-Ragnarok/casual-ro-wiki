@@ -155,6 +155,18 @@ def records():
             if '_Event' in slug or '_Festival' in slug or 'Talk_Like_a_Pirate_Day' in slug or slug=='2022_Royal_Hunt':
                 cat='活动相关'
             elif cat=='资料导航' and ('Quest' in slug or any('Quests' in ref for ref in refs)):cat='任务相关'
+        if slug in ('Daily_Login','Poring_War','USRC','WoE_Point_System','Overseas_Care_Package','Kachua'):
+            cat='活动相关'
+        if slug=='Catalyst_Items':cat='技能制作'
+        if slug in ('Dye_Ingredients','Tame_Ingredients','Cute_Pet_Equipment','Juice_Ingredients',
+                    'Juice_Quest','Counteragent_and_Mixture_Quest'):cat='NPC 制作'
+        if slug in ('Rock_Ridge_Culvert','Jawaii','Dewata','Bifrost','Ash_Vacuum'):cat='准入相关'
+        if slug=='Undying':cat='任务相关'
+        if slug.endswith('_Enchants') or slug in (
+            'Hidden_Enchant','Norman_Enchanter',"Jekyll_the_Genie_of_Keys'_Enchantments",
+            'Nightmare_Biolabs_Headgear_Quests',
+        ):
+            cat='装备附魔'
         if slug in labels:
             facts['zhTitle']=labels[slug]
             tags.insert(0,labels[slug])

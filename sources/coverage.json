@@ -1,14 +1,14 @@
 {
   "counts": {
     "摘要": 75,
-    "结构数据": 2201,
-    "目录索引": 57
+    "结构数据": 2315,
+    "目录索引": 66
   },
-  "tables": 2328,
-  "coordinates": 5248,
+  "tables": 2338,
+  "coordinates": 5461,
   "entity_counts": {
-    "item": 5892,
-    "monster": 867
+    "item": 6399,
+    "monster": 871
   },
   "unavailable": [],
   "no_supported_fields": [],
@@ -37,6 +37,7 @@
     "https://db.irowiki.org/image/map/normal/Prontera.png",
     "https://db.irowiki.org/image/map/normal/Rachel.png",
     "https://db.irowiki.org/image/map/normal/Yuno.png",
+    "https://db.irowiki.org/image/map/normal/alde_in.png",
     "https://db.irowiki.org/image/map/normal/ayothaya_e.png",
     "https://db.irowiki.org/image/map/normal/chyard.png",
     "https://db.irowiki.org/image/map/normal/dic_dun0.png",
@@ -45,6 +46,7 @@
     "https://db.irowiki.org/image/map/normal/ejob_star.png",
     "https://db.irowiki.org/image/map/normal/ethana_boss.png",
     "https://db.irowiki.org/image/map/normal/gl_prison01.png",
+    "https://db.irowiki.org/image/map/normal/harboror1.png",
     "https://db.irowiki.org/image/map/normal/hugel_us.png",
     "https://db.irowiki.org/image/map/normal/juno.png",
     "https://db.irowiki.org/image/map/normal/morroc.png",
@@ -54,34 +56,34 @@
     "https://i.imgur.com/llllI7r.png",
     "https://imgc.gnjoy.com/ufile/common/2018/10/24/024006_7Jj2hxCu.png"
   ],
-  "image_pages": 2192,
+  "image_pages": 2294,
   "kro_pages_missing_images": [],
   "kro_external": [],
   "map_external": [],
   "kro_screenshots": 502,
   "kro_unresolved": {},
   "images": {
-    "references": 46621,
-    "unique_urls": 13856,
-    "offline_unique": 8172,
-    "offline_icon_ids": 5380,
+    "references": 51747,
+    "unique_urls": 15777,
+    "offline_unique": 8800,
+    "offline_icon_ids": 6576,
     "unresolved_urls": 0,
     "unresolved_pages": 0,
     "external_by_host": {}
   },
   "lookup": {
-    "items": 6140,
+    "items": 6591,
     "monsters": 802,
     "shops": 65,
-    "guides": 1227,
+    "guides": 1298,
     "items_with_drops": 2026,
     "items_with_drop_hints": 314,
     "items_with_special": 49,
     "items_with_shops": 135,
     "items_with_recipe": 22,
-    "items_with_rewards": 385,
-    "items_with_required": 555,
-    "mentions_only": 3463,
+    "items_with_rewards": 387,
+    "items_with_required": 565,
+    "mentions_only": 3911,
     "drop_links": 4890,
     "spawn_records": 2367,
     "map_ids": 364,
@@ -93,9 +95,11 @@
     "missing_seed_items": [],
     "missing_shops": [],
     "missing_monsters": [
+      "11157",
       "1288",
       "1399",
       "1502",
+      "1626",
       "1815",
       "1873",
       "1879",
@@ -176,8 +180,10 @@
       "2844",
       "2887",
       "2959",
+      "2985",
       "3041",
       "3061",
+      "3074",
       "3150",
       "3151",
       "3188",
@@ -214,24 +220,29 @@
     ]
   },
   "iro_text": {
-    "links": 2312,
-    "redirects_merged": 52,
+    "links": 2615,
+    "redirects_merged": 232,
     "image_only": [
       "iro.link.Episode_Ragnarok"
     ],
-    "pages": 2259,
-    "blocks": 127951,
-    "normalized_blocks": 23750,
-    "reviewed_blocks": 788,
-    "unique_revisions": 2204,
-    "bilingual": 2259,
+    "pages": 2382,
+    "blocks": 142208,
+    "normalized_blocks": 31140,
+    "reviewed_blocks": 2748,
+    "unique_revisions": 2327,
+    "bilingual": 2382,
     "short_references": [
       "iro.link.2022_Happy_Egg_Festival",
       "iro.link.EDDA_Arunafeltz_Half_Moon_in_the_Daylight",
       "iro.link.EDDA_Fall_of_Glast_Heim",
+      "iro.link.Evil_Slayer_Weapon_Enchants",
       "iro.link.Geffen_Night_Arena",
+      "iro.link.Giant_Faceworm_Snake_Skin_Enchants",
       "iro.link.Sanctuary_Purification",
+      "iro.link.AP",
       "iro.link.Area_of_Effect",
+      "iro.link.Bare_Handed",
+      "iro.link.Game_Mechanics",
       "iro.link.NPC",
       "iro.link.NPC_ALLHEAL",
       "iro.link.Para_Market",
@@ -239,29 +250,30 @@
       "iro.link.Town",
       "iro.link.Support"
     ],
-    "zh_routes": 121
+    "zh_routes": 197
   },
   "job_documents": {
     "files": 96,
     "pages": 713
   },
   "walkthroughs": {
-    "pages": 211,
-    "routes": 249,
-    "steps": 1210,
+    "pages": 270,
+    "routes": 352,
+    "steps": 1583,
     "by_source": {
-      "本服流程 · CasualRO 0101": 70,
-      "iRO Wiki · 国际服社区资料": 121,
+      "本服流程 · CasualRO 0101": 93,
+      "iRO Wiki · 国际服社区资料": 197,
       "ro-docs · 社区流程": 4,
       "本服流程 · CasualRO 0204": 19,
-      "rAthena 复兴版 · 任务技能": 35
+      "本服流程 · CasualRO 0101 任务技能": 35,
+      "本服流程 · CasualRO 0201 EP20": 4
     },
     "missing_job_guides": [],
     "pending_by_category": {
-      "任务相关": 370,
-      "副本相关": 54,
-      "日常相关": 55,
-      "准入相关": 45,
+      "任务相关": 376,
+      "副本相关": 50,
+      "日常相关": 52,
+      "准入相关": 48,
       "任务技能": 117,
       "转职": 7
     }

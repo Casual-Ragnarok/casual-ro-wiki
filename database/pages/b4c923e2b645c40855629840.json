@@ -1,0 +1,604 @@
+{
+  "sections": [
+    {
+      "title": "Overview",
+      "anchor": "Overview"
+    },
+    {
+      "title": "Instance Info",
+      "anchor": "Instance_Info"
+    },
+    {
+      "title": "Monsters",
+      "anchor": "Monsters"
+    },
+    {
+      "title": "Walkthrough",
+      "anchor": "Walkthrough"
+    },
+    {
+      "title": "Card Trade",
+      "anchor": "Card_Trade"
+    },
+    {
+      "title": "Cards",
+      "anchor": "Cards"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Beginner_Old_Glast_Heim",
+    "Old_Glast_Heim",
+    "Instance",
+    "Undead_(race)",
+    "Insect",
+    "Undead",
+    "Shadow",
+    "Earth",
+    "Reflect_Shield",
+    "Dark_Claw",
+    "Reflect_Damage",
+    "HIT",
+    "Flee",
+    "Ghost",
+    "Demon",
+    "Glast_Heim",
+    "Party",
+    "NPC",
+    "Cloaking",
+    "Camouflage",
+    "Stone",
+    "Silence",
+    "Magnum_Break",
+    "ATK"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6607.png",
+      "alt": "6607.png",
+      "section": "Overview",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6608.png",
+      "alt": "6608.png",
+      "section": "Overview",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6755.png",
+      "alt": "6755.png",
+      "section": "Overview",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6607.png",
+      "alt": "6607.png",
+      "section": "Overview",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6755.png",
+      "alt": "6755.png",
+      "section": "Overview",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6755.png",
+      "alt": "6755.png",
+      "section": "Overview",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4608.png",
+      "alt": "4608.png",
+      "section": "Overview",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2464.png",
+      "alt": "2464.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/1036.png",
+      "alt": "1036.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2465.png",
+      "alt": "2465.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2467.png",
+      "alt": "2467.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2468.png",
+      "alt": "2468.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2469.png",
+      "alt": "2469.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2471.png",
+      "alt": "2471.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/08/Boss_Protocol-Boss_Icon.png",
+      "alt": "",
+      "section": "Monsters",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Boss_Protocol-Boss_Icon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2470.png",
+      "alt": "2470.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/08/Boss_Protocol-Boss_Icon.png",
+      "alt": "",
+      "section": "Monsters",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Boss_Protocol-Boss_Icon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2472.png",
+      "alt": "2472.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/08/Boss_Protocol-Boss_Icon.png",
+      "alt": "",
+      "section": "Monsters",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Boss_Protocol-Boss_Icon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2473.png",
+      "alt": "2473.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/08/Boss_Protocol-Boss_Icon.png",
+      "alt": "",
+      "section": "Monsters",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Boss_Protocol-Boss_Icon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/2474.png",
+      "alt": "2474.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/08/Boss_Protocol-Boss_Icon.png",
+      "alt": "",
+      "section": "Monsters",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Boss_Protocol-Boss_Icon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f2/Circle_Shadow.png",
+      "alt": "",
+      "section": "Monsters",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Circle_Shadow.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/3151.png",
+      "alt": "3151.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/88/Boss_Protocol-MVP_Icon.png",
+      "alt": "",
+      "section": "Monsters",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Boss_Protocol-MVP_Icon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/3150.png",
+      "alt": "3150.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/88/Boss_Protocol-MVP_Icon.png",
+      "alt": "",
+      "section": "Monsters",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Boss_Protocol-MVP_Icon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/glast_01.png",
+      "alt": "glast_01.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/glast_01.png",
+      "alt": "glast_01.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_k.png",
+      "alt": "gl_k.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_k.png",
+      "alt": "gl_k.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_k.png",
+      "alt": "gl_k.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/glast_01.png",
+      "alt": "glast_01.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/glast_01.png",
+      "alt": "glast_01.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6607.png",
+      "alt": "6607.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6608.png",
+      "alt": "6608.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6755.png",
+      "alt": "6755.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6608.png",
+      "alt": "6608.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/01/LK_spawn_points.jpg",
+      "alt": "",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:LK_spawn_points.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6607.png",
+      "alt": "6607.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6755.png",
+      "alt": "6755.png",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/84/OGHTreasureRoom.jpg",
+      "alt": "",
+      "section": "Walkthrough",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:OGHTreasureRoom.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/glast_01.png",
+      "alt": "glast_01.png",
+      "section": "Card Trade",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/5/5c/OGH-NPC-Portrait_Collector.png/200px-OGH-NPC-Portrait_Collector.png",
+      "alt": "",
+      "section": "Card Trade",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:OGH-NPC-Portrait_Collector.png",
+      "variants": "/w/images/5/5c/OGH-NPC-Portrait_Collector.png 2x",
+      "original": "https://irowiki.org/w/images/5/5c/OGH-NPC-Portrait_Collector.png"
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4608.png",
+      "alt": "4608.png",
+      "section": "Card Trade",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6755.png",
+      "alt": "6755.png",
+      "section": "Card Trade",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6608.png",
+      "alt": "6608.png",
+      "section": "Card Trade",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4609.png",
+      "alt": "4609.png",
+      "section": "Card Trade",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6755.png",
+      "alt": "6755.png",
+      "section": "Card Trade",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6608.png",
+      "alt": "6608.png",
+      "section": "Card Trade",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/item/4001.png",
+      "alt": "4001.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4602.png",
+      "alt": "4602.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6607": "Temporal Crystal",
+        "6608": "Coagulated Spell"
+      },
+      "condition": "1st Time : 6 Temporal Crystal 1 Coagulated Spell 5 Contaminated Magic Repeat : 2 Temporal Crystal 2 Contaminated Magic"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Nightmare_Old_Glast_Heim",
+  "revision": 87081,
+  "fetched": "2026-12-27T12:54:42+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "160"
+      ],
+      [
+        "Requirements",
+        "Party",
+        "1+ Members"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "Corruption Root H Amdarais H"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Old Glast Heim"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1st Time : 6 Temporal Crystal 1 Coagulated Spell 5 Contaminated Magic Repeat : 2 Temporal Crystal 2 Contaminated Magic"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "glast_01",
+      179,
+      283
+    ],
+    [
+      "gl_k",
+      149,
+      41
+    ],
+    [
+      "gl_k",
+      149,
+      100
+    ],
+    [
+      "gl_k",
+      96,
+      80
+    ],
+    [
+      "glast_01",
+      17,
+      51
+    ],
+    [
+      "glast_01",
+      292,
+      145
+    ],
+    [
+      "glast_01",
+      216,
+      292
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6607": "Temporal Crystal",
+      "6608": "Coagulated Spell",
+      "4608": "White Knight Card",
+      "20797": "Etran's Undershirt [1]",
+      "19285": "Siegfried's Helmet [1]",
+      "2125": "Strong Shield [1]",
+      "2383": "Brynhild",
+      "15204": "Abyss Dress",
+      "4342": "RSX-0806 Card",
+      "4124": "Medusa Card",
+      "4141": "Evil Druid Card",
+      "4112": "Marduk Card",
+      "12118": "Fireproof Potion",
+      "6755": "Contaminated Magic",
+      "4609": "Khalitzburg Knight Card",
+      "4602": "Amdarais H Card"
+    },
+    "monster": {
+      "2467": "Maggot",
+      "2469": "Wandering Archer",
+      "2470": "Corrupted Abysmal Knight",
+      "2471": "Suffering Khalitzburg",
+      "2466": "Grand Chamberlain in Pain",
+      "2464": "Corrupted Steward",
+      "2465": "Corrupted Monk",
+      "2468": "Corrupted Palace Guard",
+      "2472": "Bloody Knight",
+      "3150": "Amdarais H"
+    }
+  }
+}

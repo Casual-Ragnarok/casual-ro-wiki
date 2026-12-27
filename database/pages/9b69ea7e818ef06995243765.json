@@ -1,0 +1,527 @@
+{
+  "sections": [
+    {
+      "title": "Primary Stats",
+      "anchor": "Primary_Stats"
+    },
+    {
+      "title": "STR",
+      "anchor": "STR"
+    },
+    {
+      "title": "AGI",
+      "anchor": "AGI"
+    },
+    {
+      "title": "VIT",
+      "anchor": "VIT"
+    },
+    {
+      "title": "INT",
+      "anchor": "INT"
+    },
+    {
+      "title": "DEX",
+      "anchor": "DEX"
+    },
+    {
+      "title": "LUK",
+      "anchor": "LUK"
+    },
+    {
+      "title": "Talent Stats",
+      "anchor": "Talent_Stats"
+    },
+    {
+      "title": "POW",
+      "anchor": "POW"
+    },
+    {
+      "title": "STA",
+      "anchor": "STA"
+    },
+    {
+      "title": "WIS",
+      "anchor": "WIS"
+    },
+    {
+      "title": "SPL",
+      "anchor": "SPL"
+    },
+    {
+      "title": "CON",
+      "anchor": "CON"
+    },
+    {
+      "title": "CRT",
+      "anchor": "CRT"
+    },
+    {
+      "title": "Substats",
+      "anchor": "Substats"
+    },
+    {
+      "title": "ATK",
+      "anchor": "ATK"
+    },
+    {
+      "title": "MATK",
+      "anchor": "MATK"
+    },
+    {
+      "title": "DEF",
+      "anchor": "DEF"
+    },
+    {
+      "title": "MDEF",
+      "anchor": "MDEF"
+    },
+    {
+      "title": "HIT",
+      "anchor": "HIT"
+    },
+    {
+      "title": "CRIT",
+      "anchor": "CRIT"
+    },
+    {
+      "title": "FLEE",
+      "anchor": "FLEE"
+    },
+    {
+      "title": "ASPD",
+      "anchor": "ASPD"
+    },
+    {
+      "title": "HP",
+      "anchor": "HP"
+    },
+    {
+      "title": "SP",
+      "anchor": "SP"
+    },
+    {
+      "title": "AP",
+      "anchor": "AP"
+    },
+    {
+      "title": "P.ATK",
+      "anchor": "P.ATK"
+    },
+    {
+      "title": "S.MATK",
+      "anchor": "S.MATK"
+    },
+    {
+      "title": "RES",
+      "anchor": "RES"
+    },
+    {
+      "title": "M.RES",
+      "anchor": "M.RES"
+    },
+    {
+      "title": "H.PLUS",
+      "anchor": "H.PLUS"
+    },
+    {
+      "title": "C.RATE",
+      "anchor": "C.RATE"
+    },
+    {
+      "title": "Quasi-Stats",
+      "anchor": "Quasi-Stats"
+    },
+    {
+      "title": "Attack Range",
+      "anchor": "Attack_Range"
+    },
+    {
+      "title": "Cast Time",
+      "anchor": "Cast_Time"
+    },
+    {
+      "title": "Cast Delay",
+      "anchor": "Cast_Delay"
+    },
+    {
+      "title": "Cooldown",
+      "anchor": "Cooldown"
+    },
+    {
+      "title": "Critical Hit Shield",
+      "anchor": "Critical_Hit_Shield"
+    },
+    {
+      "title": "Perfect Dodge",
+      "anchor": "Perfect_Dodge"
+    },
+    {
+      "title": "Perfect Hit",
+      "anchor": "Perfect_Hit"
+    },
+    {
+      "title": "Weight Limit",
+      "anchor": "Weight_Limit"
+    },
+    {
+      "title": "Movement Speed",
+      "anchor": "Movement_Speed"
+    },
+    {
+      "title": "Status Effects Resistance",
+      "anchor": "Status_Effects_Resistance"
+    },
+    {
+      "title": "Leveling Up",
+      "anchor": "Leveling_Up"
+    },
+    {
+      "title": "Raising Stats",
+      "anchor": "Raising_Stats"
+    },
+    {
+      "title": "Stat Points Reset",
+      "anchor": "Stat_Points_Reset"
+    },
+    {
+      "title": "Repeatable",
+      "anchor": "Repeatable"
+    },
+    {
+      "title": "One-Time Use",
+      "anchor": "One-Time_Use"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Base Stats vs. Total Stats",
+      "anchor": "Base_Stats_vs._Total_Stats"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Baby",
+    "Levels",
+    "Weapons",
+    "ATK",
+    "Axe",
+    "Book",
+    "Dagger",
+    "Katar",
+    "Knuckle",
+    "Mace",
+    "Spear",
+    "Bare_Handed",
+    "Bow",
+    "Gun",
+    "Instrument",
+    "Whip",
+    "Weight_Limit",
+    "Extreme_Vacuum",
+    "FLEE",
+    "ASPD",
+    "Status_Effects",
+    "DEF",
+    "ASPD_Potion",
+    "Skills",
+    "Classes",
+    "Movement_Speed",
+    "HP",
+    "Max_HP",
+    "Healing_Items",
+    "Enchant_Deadly_Poison",
+    "Mode_Cold",
+    "MDEF",
+    "HP_Recovery",
+    "MATK",
+    "Max_SP",
+    "Alchemist",
+    "Potion_Creation",
+    "SP_Recovery",
+    "HIT",
+    "Thief",
+    "Steal",
+    "Rogue",
+    "Status_Effect",
+    "Blacksmith",
+    "Forging",
+    "Cooking",
+    "Hunter",
+    "Blitz_Beat",
+    "Ranger",
+    "Warg_Strike",
+    "Critical_Hit_Shield",
+    "Perfect_Dodge",
+    "P.ATK",
+    "RES",
+    "MRES",
+    "Quiet",
+    "S.MATK",
+    "H.PLUS",
+    "C.RATE",
+    "Equipment",
+    "Melee",
+    "Refinement_System",
+    "Element",
+    "Mild_Wind",
+    "Attack",
+    "War_of_Emperium",
+    "Focused_Arrow_Strike",
+    "Card_System",
+    "Monk",
+    "Flee_(Skill)",
+    "Class",
+    "VIT",
+    "INT",
+    "AP",
+    "Heal",
+    "Bows",
+    "Critical",
+    "Perfect_Hit",
+    "Transcendent",
+    "Total_stat_point_requirement",
+    "Talents",
+    "Peco_Peco_Ride",
+    "Falconry_Mastery",
+    "Pushcart",
+    "Doram",
+    "Beginner_Stat_%26_Skill_Reset_Hypnotist",
+    "NPC",
+    "Payon",
+    "Cash_Shop",
+    "Faceworm_Nest",
+    "Eden_Merit_Badge",
+    "Eden_Group",
+    "Prontera",
+    "Rebirth",
+    "Santa_Klaus"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/b/b4/Clockimportant.png/30px-Clockimportant.png",
+      "alt": "",
+      "section": "INT",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Clockimportant.png",
+      "variants": "/w/images/thumb/b/b4/Clockimportant.png/60px-Clockimportant.png 2x",
+      "original": "https://irowiki.org/w/images/b/b4/Clockimportant.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/3/34/Casttime.png/250px-Casttime.png",
+      "alt": "",
+      "section": "INT",
+      "caption": "Effects of INT and DEX on the Cast Time for a normal spell",
+      "link": "https://irowiki.org/wiki/File:Casttime.png",
+      "variants": "/w/images/thumb/3/34/Casttime.png/500px-Casttime.png 2x",
+      "original": "https://irowiki.org/w/images/3/34/Casttime.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/b/b4/Clockimportant.png/30px-Clockimportant.png",
+      "alt": "",
+      "section": "DEX",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Clockimportant.png",
+      "variants": "/w/images/thumb/b/b4/Clockimportant.png/60px-Clockimportant.png 2x",
+      "original": "https://irowiki.org/w/images/b/b4/Clockimportant.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/b/b4/Clockimportant.png/30px-Clockimportant.png",
+      "alt": "",
+      "section": "LUK",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Clockimportant.png",
+      "variants": "/w/images/thumb/b/b4/Clockimportant.png/60px-Clockimportant.png 2x",
+      "original": "https://irowiki.org/w/images/b/b4/Clockimportant.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/3/3a/Statpoint2.png/250px-Statpoint2.png",
+      "alt": "",
+      "section": "Raising Stats",
+      "caption": "Stat points required to reach base stat",
+      "link": "https://irowiki.org/wiki/File:Statpoint2.png",
+      "variants": "/w/images/thumb/3/3a/Statpoint2.png/500px-Statpoint2.png 2x",
+      "original": "https://irowiki.org/w/images/3/3a/Statpoint2.png"
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/izlude.png",
+      "alt": "izlude.png",
+      "section": "Repeatable",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "Repeatable",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6320.png",
+      "alt": "6320.png",
+      "section": "Repeatable",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6320.png",
+      "alt": "6320.png",
+      "section": "Repeatable",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20718.png",
+      "alt": "20718.png",
+      "section": "Repeatable",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/617.png",
+      "alt": "617.png",
+      "section": "Repeatable",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_para01.png",
+      "alt": "moc_para01.png",
+      "section": "Repeatable",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22702.png",
+      "alt": "22702.png",
+      "section": "Repeatable",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22703.png",
+      "alt": "22703.png",
+      "section": "Repeatable",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22704.png",
+      "alt": "22704.png",
+      "section": "Repeatable",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22705.png",
+      "alt": "22705.png",
+      "section": "Repeatable",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22706.png",
+      "alt": "22706.png",
+      "section": "Repeatable",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22707.png",
+      "alt": "22707.png",
+      "section": "Repeatable",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_para01.png",
+      "alt": "moc_para01.png",
+      "section": "One-Time Use",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "One-Time Use",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e5/Christmas_Event-Free_Reset-Santa_Klaus_NPC.png",
+      "alt": "",
+      "section": "One-Time Use",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Christmas_Event-Free_Reset-Santa_Klaus_NPC.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/C.RATE",
+  "revision": 87170,
+  "fetched": "2026-12-27T12:32:23+00:00",
+  "fields": [],
+  "coordinates": [
+    [
+      "izlude",
+      127,
+      175
+    ],
+    [
+      "payon",
+      180,
+      115
+    ],
+    [
+      "moc_para01",
+      13,
+      22
+    ],
+    [
+      "moc_para01",
+      18,
+      30
+    ],
+    [
+      "prontera",
+      156,
+      194
+    ]
+  ],
+  "entities": {
+    "item": {
+      "1525": "Long Mace",
+      "6320": "Magical Stone",
+      "20718": "Giant Faceworm Snake Skin [1]",
+      "617": "Old Purple Box",
+      "22702": "STR Soul Potion",
+      "22703": "AGI Soul Potion",
+      "22704": "VIT Soul Potion",
+      "22705": "INT Soul Potion",
+      "22706": "DEX Soul Potion",
+      "22707": "LUK Soul Potion"
+    },
+    "monster": {
+      "1734": "Kiel-D-01"
+    }
+  }
+}

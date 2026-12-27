@@ -9,7 +9,7 @@ from localize import NAMES, guide, export, prepare
 
 GROUPS = {
     'jobs': ['职业相关', '转职', '一转', '二转', '三转', '四转', '扩展职业'],
-    'skills': ['任务技能','技能资料'], 'instances': ['副本相关'], 'recipes': ['配药', '技能制作'],
+    'skills': ['任务技能','技能资料'], 'instances': ['副本相关'], 'recipes': ['配药', '技能制作', '装备附魔', 'NPC 制作'],
 }
 
 
@@ -25,7 +25,7 @@ def build():
     for r in guides:
         group = next((k for k, cats in GROUPS.items() if r['category'] in cats), 'quests')
         title = r['title']
-        if r['category']=='活动相关' or 'event' in title.lower():
+        if r['category']=='活动相关' or ('event' in title.lower() and r['id']!='iro.link.Cool_Event'):
             group = 'events'
         elif 'episode' in title.lower():
             group = 'episodes'

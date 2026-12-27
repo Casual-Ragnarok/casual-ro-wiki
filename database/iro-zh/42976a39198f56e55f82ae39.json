@@ -1,0 +1,32 @@
+{
+  "revision": 50610,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "本条涵盖了治愈物品数量的治愈量的计算.",
+    "经常消费",
+    "SP疗程项目,将每VIT疗程的2%改为每INT疗程的1%,将HP疗程增加后SP疗程增加后恢复.",
+    "恢复的数量 = 地板{ 地板{ [Healing_Value×(1+ User_VIT×0.02+ HP_Recovery_Lv×0.1)]}(1+ Pot_Research_Lv×0.05)}",
+    "Healing_Value是来自常用的道具的疗效值的随机值.",
+    "User_VIT是用户的总VIT.",
+    "HP_Recovery_Lv是用户在\"增加HP恢复\"中的技能等级.",
+    "Pot_Research_Lv是用户在Potion Research中的技能等级.",
+    "/ 英语:",
+    "从 道具 的愈合值中选择随机值.",
+    "VIT每点增加2%, INT每点增加1%, 增加HP恢复的等级每点增加10%。 回合制 。",
+    "每等级的药剂研究增加5%,回合制",
+    "援助药剂",
+    "这是一种炼金术师技能,允许铸造者向其他角色投掷药剂以进行愈合. 其仅与红色药水 #501,橙色药水 #502,黄色药水 #503,白色药水 #504和蓝色药水 #505药剂配合. 蓝色药水 #505药剂,将每VIT的2%改为每INT的1%,将增加HP恢复与增加SP恢复.",
+    "Restored 数量 = Floor{ Floor[ Floor( Healing_Value × ( 1 + Pot_Research_Lv × 0.05 + Aid_Potion_Lv × 0.1 ) ) × ( 1 + Target_VIT × 0.02 ) ] × [ 1 + HP_Recovery_Lv × 0.1 ] }",
+    "Healing_Value是来自常用的道具的疗效值的随机值.",
+    "Pot_Research_Lv是铸币师在Potion Research中的技能等级.",
+    "Aid_Potion_Lv是铸币师在AidPotion中学习的最高技能等级.",
+    "Target_VIT是目标总VIT.",
+    "HP_Recovery_Lv is the target's 等级 in Increase HP Recovery.",
+    "/ 英语:",
+    "从 道具 的愈合值中选择随机值.",
+    "药剂研究每等级增加5%,援助药每等级增加10%。",
+    "VIT点每增加2%,或INT点每增加1%,回合减少.",
+    "等级增加10%,HP恢复,回合倒数",
+    "/"
+  ]
+}

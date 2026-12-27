@@ -1,0 +1,176 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MDEF · iRO Wiki</title>
+<style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
+<header><a href="../../guides.html?id=iro.link.MDEF">返回离线攻略 / Guide</a><h1>MDEF</h1>
+<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/MDEF">Source</a> · Revision 72522 · <a href="https://irowiki.org/wiki/MDEF?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
+<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
+<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<p><span class="zh" lang="zh-CN">魔法防御(Magic Defense)是将魔法破坏因素作为因素的总魔法防御,一般以MATK整体或部分为基础. 然而,也有例外。</span><small>Magic Defense is the total magical defense that is factored upon magic damage, which is generally based on MATK as whole or partially. However, there are exceptions.</small></p>
+<p><span class="zh" lang="zh-CN">这里使用的描述参考了硬软MDEF. 这些名字用于澄清. 绝大多数玩家在一般对话中不使用这些术语,转而参考Armor Mdef(硬)和INT Mdef(软). 硬MDEF作为相对还原作用,而软MDEF则是减值还原作用.</span><small>The descriptions used here refer to Hard and Soft MDEF. These names are used for clarity. The vast majority of players do not use these terms in general conversation, and instead refer Armor Mdef (hard) and INT Mdef (soft). Hard MDEF works as a relative reduction, whereas Soft MDEF is a subtractive reduction.</small></p>
+<p><span class="zh" lang="zh-CN">要获得最终的损伤,先应用硬MDEF,然后应用软MDEF.</span><small>To obtain the final damage,apply Hard MDEF first and then apply soft MDEF.</small></p>
+<p><span class="zh" lang="zh-CN">它在状态窗口中显示为A+B,其中A代表软MDEF,B代表硬MDEF.</span><small>It is shown as A + B in the Status Window, where A represents the Soft MDEF and B represents the Hard MDEF.</small></p>
+<h2><span class="zh" lang="zh-CN">硬 MDEF 键</span><small>Hard MDEF</small></h2>
+<p><span class="zh" lang="zh-CN">硬MDEF对所造成的损害的影响</span><small>Effects of Hard MDEF on incoming damage</small></p>
+<p><span class="zh" lang="zh-CN">硬米防,又称&quot;装甲&quot;或&quot;装备&quot;m防减,传入魔法损伤多变.</span><small>Hard m. defense, also known as &quot;armor&quot; or &quot;equipment&quot; m. defense reduces, incoming magic damage multiplicatively.</small></p>
+<p>• <span class="zh" lang="zh-CN">硬MDEF = 损坏x[(1 000 + 硬MDEF) + +(1 000 + 硬MDEF × 10]</span><small>Damage after Hard MDEF = Damage × [(1,000 + HardMDEF) ÷ (1,000 + HardMDEF × 10)]</small></p>
+<p>For example, a player with a Hard MDEF of 60 will have incoming m. damage reduced by about ⅓, and a player with a Hard MDEF of 125 will have incoming damage reduced by half.</p>
+<p><span class="zh" lang="zh-CN">硬米防御基值为0,通过设备,一些技能和物品增加.</span><small>Hard m. defense has a base value of 0, and is increased by equipment, some skills, and items.</small></p>
+<p>Every 1 Hard M.DEF provides resistance vs. the following Status Effects:</p>
+<p>• <span class="zh" lang="zh-CN">减少 AGI: 减少被施加的可能性</span><small>Decrease AGI: Decreases chance from being inflicted</small></p>
+<p>• <span class="zh" lang="zh-CN">冻结: -1% 被施加的可能性</span><small>Frozen: -1% chance from being inflicted</small></p>
+<p>• <span class="zh" lang="zh-CN">石头: -1% 被施加的机会</span><small>Stone: -1% chance from being inflicted</small></p>
+<h3><span class="zh" lang="zh-CN">附加奖金</span><small>Additive Bonuses</small></h3>
+<section><table>
+<tr><td><span class="zh" lang="zh-CN">道具/技能</span><small>Item/Skill</small></td><td><span class="zh" lang="zh-CN">最大修饰器</span><small>Max Modifier</small></td><td><span class="zh" lang="zh-CN">额外 备注</span><small>Additional notes</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">卷甲虫卡片 #4240</span><small>4240.png Arclouze Card</small></td><td>+3</td><td><span class="zh" lang="zh-CN">Shield. 只有在精炼到+5或更低时才有.</span><small>Shield. Only if refined to +5 or lower.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">狂暴月夜猫卡片 #4290</span><small>4290.png Cat O&#x27; Nine Tails Card</small></td><td>+3</td><td><span class="zh" lang="zh-CN">脚足. 愿复见魔力至铸师.</span><small>Footgear. May reflect magic back to the caster.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">迪塔勒泰晤勒斯卡片 #4386</span><small>4386.png Detardeurus Card</small></td><td>+1</td><td><span class="zh" lang="zh-CN">装甲 给予冻伤豁免权</span><small>Armor. Gives immunity to Frozen .</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">彩色皮影魔卡片 #4405</span><small>4405.png Frus Card</small></td><td>+3</td><td><span class="zh" lang="zh-CN">装甲 唯妙门课. 愿复见魔力至铸师.</span><small>Armor. Mage class only. May reflect magic back to the caster.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">鬼娃树卡片 #4278</span><small>4278.png Gibbet Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">Headgear. 只有在精炼到+5或更低时才有.</span><small>Headgear. Only if refined to +5 or lower.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">魔羌卡片 #4150</span><small>4150.png Goat Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">装甲 只有在精炼到+5或更低时才有.</span><small>Armor. Only if refined to +5 or lower.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">钓鱼河童卡片 #4287</span><small>4287.png Kapha Card</small></td><td>+8</td><td><span class="zh" lang="zh-CN">衣钵. 只有在精炼到+5或更低时才有.</span><small>Garment. Only if refined to +5 or lower.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">暴风雪法杖 #1646</span><small>1646.png La&#x27;cryma Stick</small></td><td><span class="zh" lang="zh-CN">瓦尔</span><small>Var</small></td><td><span class="zh" lang="zh-CN">+ 升级Lv</span><small>+ UpgradeLv</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">邪恶摩艾卡片 #4200</span><small>4200.png Megalith Card</small></td><td>+7</td><td><span class="zh" lang="zh-CN">脚足. 只有在精炼到+5或更低时才有.</span><small>Footgear. Only if refined to +5 or lower.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">合金毁灭魔杖 #1661</span><small>1661.png Mental Destroyer</small></td><td>+20</td><td></td></tr>
+<tr><td><span class="zh" lang="zh-CN">骑字牌</span><small>4150.png Rideword Card</small></td><td>+1</td><td><span class="zh" lang="zh-CN">Headgear. 服侍级的</span><small>Headgear. Acolyte class only.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">红恶魔之眼卡片 #4414</span><small>4414.png Seeker Card</small></td><td>+10</td><td>Shield.</td></tr>
+<tr><td><span class="zh" lang="zh-CN">岩石龟卡片 #4220</span><small>4220.png Solider Card</small></td><td>+2</td><td><span class="zh" lang="zh-CN">装甲</span><small>Armor.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">史汀卡片 #4226</span><small>4226.png Sting Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">Shield. 只有在精炼到+9或更高时才会有.</span><small>Shield. Only if refined to +9 or higher.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">蝗虫之王卡片 #4211</span><small>4211.png Vocal Card</small></td><td>+3</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">暗●咒术士 凯特莉娜卡片 #4678</span><small>4678.png Warlock Kathryne Card</small></td><td>+80</td><td><span class="zh" lang="zh-CN">衣钵. 若用咒术士时.</span><small>Garment. If used by Warlock.</small></td></tr>
+</table></section>
+<h3><span class="zh" lang="zh-CN">倍增收益</span><small>Multiplicative Bonuses</small></h3>
+<section><table>
+<tr><td><span class="zh" lang="zh-CN">道具/技能</span><small>Item/Skill</small></td><td><span class="zh" lang="zh-CN">最大修饰器</span><small>Max Modifier</small></td><td><span class="zh" lang="zh-CN">额外 备注</span><small>Additional notes</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">喵喵草</span><small>Nyang Grass</small></td><td>-50% / -100%</td><td><span class="zh" lang="zh-CN">魔物: -50%. 玩家: -100% (英语).</span><small>Monsters: -50%. Players: -100%.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">塔奥群卡卡片 #4302</span><small>4302.png Tao Gunka Card</small></td><td>-50%</td><td><span class="zh" lang="zh-CN">装甲 双人HP。</span><small>Armor. Doubles Max HP .</small></td></tr>
+</table></section>
+<h2><span class="zh" lang="zh-CN">软 MDEF</span><small>Soft MDEF</small></h2>
+<section><table>
+<tr><td><span class="zh" lang="zh-CN">这一部分不完全. . / 本部分仍在建设中. 可能还有更多条目没有被注意. 更多信息见“谈话页”。</span><small>This section is incomplete . / This section is still under construction. There may be more entries that have not been noted. See the Talk Page for more information. /</small></td></tr>
+</table></section>
+<p><span class="zh" lang="zh-CN">软魔法防御,又称&quot;INT&quot;魔法防御,直接减少传入的魔法损伤.</span><small>Soft magic defense, also known as &quot;INT&quot; magic defense, reduces incoming magic damage directly.</small></p>
+<p>SoftMDEF = floor((INT + (VIT ÷ 5) + (DEX ÷ 5) + (BaseLv ÷ 4)) TotalSoftMDEF = [(SoftMDEF + BonusA) × (1 + BonusB ÷ 100)]</p>
+<p>• <span class="zh" lang="zh-CN">奖金(BonusA)是添加剂奖金的总和.</span><small>BonusA is the sum of additive bonuses.</small></p>
+<p>• <span class="zh" lang="zh-CN">奖金B是多倍奖金的总和.</span><small>BonusB is the sum of multiplicative bonuses.</small></p>
+<p><span class="zh" lang="zh-CN">魔物使用不同的SoftMDEF公式.</span><small>Monsters use a different SoftMDEF formula.</small></p>
+<p>SoftMDEF = floor(BaseLvl ÷ 4) + floor (VIT ÷ 10) + floor(INT ÷ 5)</p>
+<h3><span class="zh" lang="zh-CN">添加式修改器</span><small>Additive Modifiers</small></h3>
+<h3><span class="zh" lang="zh-CN">乘法修改器</span><small>Multiplicative Modifiers</small></h3>
+<h2><span class="zh" lang="zh-CN">绕行 MDEF</span><small>Bypassing MDEF</small></h2>
+<h3><span class="zh" lang="zh-CN">计算</span><small>Calculation</small></h3>
+<p><span class="zh" lang="zh-CN">最终MDEF=(Total_Mdef - Sum_MdefReduceValues)×(1 - Sum_MdefBypassPercent ××100)</span><small>Final MDEF = (Total_Mdef - Sum_MdefReduceValues) × (1 − Sum_MdefBypassPercent ÷ 100)</small></p>
+<p>• <span class="zh" lang="zh-CN">Total_Mdef = 状态窗口中显示的总硬MDEF.</span><small>Total_Mdef = Total Hard MDEF shown in the Status Window.</small></p>
+<p>• <span class="zh" lang="zh-CN">Sum_MdefReduceValues = 平方值和减少MDEF,如奥丁的功率.</span><small>Sum_MdefReduceValues = sum of flat values that reduce MDEF, like Odin&#x27;s Power.</small></p>
+<p>• <span class="zh" lang="zh-CN">Sum_MdefBypassPercent = 绕过 MDEF 的修饰器总和,比方说 Expiatio 和 白丝威胴丸 #15419 .</span><small>Sum_MdefBypassPercent = sum of modifiers that bypass MDEF by a percent, like Expiatio and Armor of White Thread [1].</small></p>
+<p>• <span class="zh" lang="zh-CN">例如,如果玩家有25%的MDEF Bypass来自Expiatio buff,70%的MDEF Bypass来自白丝威胴丸 #15419,而奥丁的动力等级 2 (-40 MDEF)被投放到了100 Hard MDEF的敌人身上,则敌人的最终MDEF被计算为:</span><small>For example, if a player has 25% MDEF Bypass from Expiatio buff, 70% MDEF Bypass from Armor of White Thread [1], and Odin&#x27;s Power Level 2 (-40 MDEF) is casted on an enemy with 100 Hard MDEF, the enemy&#x27;s final MDEF is calculated as:</small></p>
+<p>• <span class="zh" lang="zh-CN">最终MDEF=(100 - 40) x(1 - (25+70) + + 100) // .</span><small>Final MDEF = (100 - 40) x (1 - (25+70) ÷ 100) / /</small></p>
+<p><span class="zh" lang="zh-CN">已知以下的技能及设备会绕过MDEF. 所有效果堆栈添加剂.</span><small>The skills and equipment below are known to bypass MDEF. All effects stack additively.</small></p>
+<h3><span class="zh" lang="zh-CN">技能</span><small>Skills</small></h3>
+<section><table>
+<tr><td><span class="zh" lang="zh-CN">技能</span><small>Skill</small></td><td><span class="zh" lang="zh-CN">备注</span><small>Notes</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">赎罪</span><small>Expiatio</small></td><td><span class="zh" lang="zh-CN">每名技能等级的副手为5% MDEF(等级 5时最多25%)</span><small>Bypass 5% MDEF per skill level (Up to 25% at level 5)</small></td></tr>
+</table></section>
+<h3><span class="zh" lang="zh-CN">武器</span><small>Weapons</small></h3>
+<section><table>
+<tr><td><span class="zh" lang="zh-CN">武器</span><small>Weapon</small></td><td><span class="zh" lang="zh-CN">备注</span><small>Notes</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">洞察之杖 #1665</span><small>1665.png Piercing Staff [2]</small></td><td><span class="zh" lang="zh-CN">副手10%的硬魔法防御 正常魔物和老板魔物在进行魔法攻击时。 副手在每升级道具的等级进行魔法攻击时,再通过1%的普通魔物和老板魔物硬魔法防御.</span><small>Bypass 10% of hard magic defense of normal monsters and boss monsters when performing a magical attack. Bypass an additional 1% of hard magic defense of normal monsters and boss monsters when performing a magical attack per upgrade level of the item.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">黑暗的荆棘骷髅杖 #1636</span><small>1636.png Thorn Staff of Darkness</small></td><td><span class="zh" lang="zh-CN">正常的Mdef的1%的副路,Boss,玩家在每升级道具的等级进行魔法攻击时,会瞄准目标.</span><small>Bypass 1% of Mdef of Normal, Boss, Player targets when performing a magical attack per upgrade level of the item.</small></td></tr>
+</table></section>
+<h3><span class="zh" lang="zh-CN">铠甲</span><small>Armor</small></h3>
+<section><table>
+<tr><td><span class="zh" lang="zh-CN">名称</span><small>Name</small></td><td><span class="zh" lang="zh-CN">备注</span><small>Notes</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">灵魂头冠之国王 #19426</span><small>19426.png King of Spirit Circlet</small></td><td><span class="zh" lang="zh-CN">如果升级等级是+10或更高,则在进行魔法攻击时绕过所有种族目标的100%硬魔法防御.</span><small>If upgrade level is +10 or higher, bypass 100% of hard magic defense of All race targets when performing a magical attack.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">魔术师的手套 #28507</span><small>28507.png Magician&#x27;s Gloves [1]</small></td><td><span class="zh" lang="zh-CN">执行魔力攻击时,通过50%的硬魔法防御来完成全种族的防守.</span><small>Bypass 50% of hard magic defense of All Races when performing a magical attack.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">普通黑色魔法师帽子 [1]</span><small>18794.png Ordinary Black Magician Hat [1]</small></td><td><span class="zh" lang="zh-CN">Bypass 10% of hard magic defense of normal class 魔物 when performing a magical attack. / Bypass an additional 4% of hard magic defense of normal class 魔物 when performing a magical attack per upgrade 等级 of the 道具, where the effect caps out at 30%.</span><small>Bypass 10% of hard magic defense of normal class monsters when performing a magical attack. / Bypass an additional 4% of hard magic defense of normal class monsters when performing a magical attack per upgrade level of the item, where the effect caps out at 30%.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">白丝威胴丸 #15419]</span><small>15419.png Armor of White Thread [1]</small></td><td><span class="zh" lang="zh-CN">Bypass 10% of hard magic defense of all race targets when performing a magical attack. / If upgrade 等级 is +7 or higher, bypass an additional 20% of hard magic defense of all race targets when performing a magical attack. / If upgrade 等级 is +8 or higher, bypass an additional 20% of hard magic defense of all race targets when performing a magical attack. / If upgrade 等级 is +9 or higher, bypass an additional 20% of hard magic defense of all race targets when performing a magical attack.</span><small>Bypass 10% of hard magic defense of all race targets when performing a magical attack. / If upgrade level is +7 or higher, bypass an additional 20% of hard magic defense of all race targets when performing a magical attack. / If upgrade level is +8 or higher, bypass an additional 20% of hard magic defense of all race targets when performing a magical attack. / If upgrade level is +9 or higher, bypass an additional 20% of hard magic defense of all race targets when performing a magical attack.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">幻象急速战盔 #400047</span><small>400047.png Runaway Accelerator [1]</small></td><td><span class="zh" lang="zh-CN">如果升级等级是+7或更高,则绕过所有级别魔物的25%硬防御. / 如果升级等级是+9或更高,则绕过所有级别魔物的额外25%硬防御.</span><small>If upgrade level is +7 or higher, bypass 25% of hard defense of all class monsters. / If upgrade level is +9 or higher, bypass an additional 25% of hard defense of all class monsters.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">修咖巴殷的黑猫耳朵 #5360</span><small>5360.png Wickebine&#x27;s Black Cat Ears</small></td><td><span class="zh" lang="zh-CN">在正常的魔物上加上5%的机会绕过25%的硬魔法防御,玩家在进行魔法攻击时绕过5秒.</span><small>Adds a 5% chance to bypass 25% of hard magic defense on normal monsters and players for 5 seconds when performing a magical attack.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">时光力量斗篷 #20963/Temperal Agi 曼托[1]/Temperal Vit 曼托[1]/Temperal Int 曼托[1]/Temperal Dex 曼托[1]/Temperal Luk 曼托[1]</span><small>20963.png Temporal Str Manteau [1] / 20963.png Temporal Agi Manteau [1] / 20963.png Temporal Vit Manteau [1] / 20963.png Temporal Int Manteau [1] / 20963.png Temporal Dex Manteau [1] / 20963.png Temporal Luk Manteau [1]</small></td><td></td></tr>
+<tr><td><span class="zh" lang="zh-CN">天邪鬼的鬼面 #28565</span><small>28565.png Perverse Demon Mask [1]</small></td><td><span class="zh" lang="zh-CN">副手15%的硬魔法防御 普通魔物,Boss 魔物和玩家在为每18个基地STR进行神奇攻击时.</span><small>Bypass 15% of hard magic defense of normal monsters, Boss monsters and players when performing a magical attack for every 18 base STR .</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">暴风雪法杖 #1646 和 Poroca 鞋类集</span><small>La&#x27;cryma Stick &amp; Pororoca Shoes Set</small></td><td><span class="zh" lang="zh-CN">正常魔物和老板魔物的硬魔法防御的5%的副手,在每出已知的Frost Nova的等级进行神奇攻击时.</span><small>Bypass 5% of hard magic defense of normal monsters and boss monsters when performing a magical attack per level of Frost Nova known.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">幸存者的鞋子和幸存者的罗德赛特</span><small>Survivor&#x27;s Shoes &amp; Survivor&#x27;s Rod Set</small></td><td><span class="zh" lang="zh-CN">执行魔法攻击时,通过50%的硬魔法防御正常魔物和老板魔物.</span><small>Bypass 50% of hard magic defense of normal monsters and boss monsters when performing a magical attack.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">魔法克洛斯 [1] &amp; 真●妖术师卡片 #4692 套装</span><small>450132.png Magical Cloth [1] &amp; True Celia Alde Card Set</small></td><td><span class="zh" lang="zh-CN">忽略所有种族的神奇防御 50% 。 / 警告: 牌要求可能错误, 需要测试</span><small>Ignores magical defense of all races by 50%. / Warning : Card requirement may be wrong, needs testing</small></td></tr>
+</table></section>
+<h3><span class="zh" lang="zh-CN">卡片</span><small>Cards</small></h3>
+<section><table>
+<tr><td><span class="zh" lang="zh-CN">卡片</span><small>Card</small></td><td><span class="zh" lang="zh-CN">备注</span><small>Notes</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">暗●超魔导师 凯特莉娜卡片 #4365</span><small>4365.png High Wizard Card</small></td><td><span class="zh" lang="zh-CN">执行魔法攻击时,100%地通过普通魔物的硬魔法防御.</span><small>Bypass 100% of hard magic defense of normal monsters when performing a magical attack.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">行妖术者卡片 #4440</span><small>4440.png Necromancer Card</small></td><td><span class="zh" lang="zh-CN">当复合为一个 Rod时, Int + 1 并忽略敌人的 MDEF 的2%.</span><small>When compounded to a Rod, Int +1 and ignores 2% of the MDEF of enemies.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">贝思波卡片 #4374</span><small>4374.png Vesper Card</small></td><td><span class="zh" lang="zh-CN">执行魔力攻击时,通过30%的硬魔法防御魔物老大.</span><small>Bypass 30% of hard magic defense of Boss monsters when performing a magical attack.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">新朋卡和大本卡套装</span><small>Neo Punk Card &amp; Big Ben Card Set</small></td><td><span class="zh" lang="zh-CN">50%的硬魔法防御 用于无形魔和恶魔种族目标 进行神奇攻击</span><small>Bypass 50% of hard magic defense of Formless and Demon race targets when performing a magical attack.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">噩梦Arclouse卡和噩梦模仿卡套</span><small>Nightmare Arclouse Card &amp; Nightmare Mimic Card Set</small></td><td><span class="zh" lang="zh-CN">半途而废 布鲁特和不死种族目标 进行神奇攻击时 50%的硬魔法防御</span><small>Bypass 50% of hard magic defense of Brute and Undead race targets when performing a magical attack.</small></td></tr>
+</table></section>
+<h2><span class="zh" lang="zh-CN">另见</span><small>See Also</small></h2>
+<p>• DEF</p>
+<h2>Illustrations</h2>
+<img loading="lazy" src="../../assets/iro/a238277bb6da7327a96df74038761ed1fb95038697c31cd408f60071ba461ad0.png" alt="" title="Hard MDEF">
+<p>本地客户端同编号道具图标 #4240，原图未存档。</p>
+<span role="img" aria-label="#4240" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #4290，原图未存档。</p>
+<span role="img" aria-label="#4290" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #4386，原图未存档。</p>
+<span role="img" aria-label="#4386" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #4405，原图未存档。</p>
+<span role="img" aria-label="#4405" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #4278，原图未存档。</p>
+<span role="img" aria-label="#4278" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #4150，原图未存档。</p>
+<span role="img" aria-label="#4150" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #4287，原图未存档。</p>
+<span role="img" aria-label="#4287" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #1646，原图未存档。</p>
+<span role="img" aria-label="#1646" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item23.webp) 100.0% 100.0% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #4200，原图未存档。</p>
+<span role="img" aria-label="#4200" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #1661，原图未存档。</p>
+<span role="img" aria-label="#1661" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item24.webp) 66.66666666666667% 0.0% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #4150，原图未存档。</p>
+<span role="img" aria-label="#4150" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #4414，原图未存档。</p>
+<span role="img" aria-label="#4414" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #4220，原图未存档。</p>
+<span role="img" aria-label="#4220" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #4226，原图未存档。</p>
+<span role="img" aria-label="#4226" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #4211，原图未存档。</p>
+<span role="img" aria-label="#4211" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #4678，原图未存档。</p>
+<span role="img" aria-label="#4678" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<img loading="lazy" src="../../assets/iro/af2e617880658e5941cd0f95eeae459543d862c0ca51a4146224fb3be30f48f7.png" alt="" title="Multiplicative Bonuses">
+<p>本地客户端同编号道具图标 #4302，原图未存档。</p>
+<span role="img" aria-label="#4302" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<img loading="lazy" src="../../assets/iro/aa50ee328845b4923b84ce1d01f14ade77c08ef4ddc41457633176c823059c50.png" alt="" title="Skills">
+<p>本地客户端同编号道具图标 #1665，原图未存档。</p>
+<span role="img" aria-label="#1665" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item23.webp) 22.22222222222222% 100.0% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #1636，原图未存档。</p>
+<span role="img" aria-label="#1636" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item23.webp) 55.55555555555556% 88.88888888888889% / 1000% 1000%"></span>
+<img loading="lazy" src="../../assets/iro/2e7d576e6261928d14264d20165d36408eb9ec576ba9d21efe3e65114bc5463d.png" alt="19426.png" title="Armor">
+<img loading="lazy" src="../../assets/iro/642998fd553f8f959a2988deb6859158b385f450e4d243fef42dc465d4311987.png" alt="28507.png" title="Armor">
+<img loading="lazy" src="../../assets/iro/6a10973900c363cf7c77b9476bc4d2e83119f20621b957824a9a96bf75c1dd15.png" alt="18794.png" title="Armor">
+<img loading="lazy" src="../../assets/iro/4ddfaf5d2cb192ea4fa81c57e15513e91b888ee3f4402ef1f8d48520d124ff51.png" alt="15419.png" title="Armor">
+<p>本地客户端同编号道具图标 #400047，原图未存档。</p>
+<span role="img" aria-label="#400047" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item54.webp) 100.0% 100.0% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #5360，原图未存档。</p>
+<span role="img" aria-label="#5360" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item28.webp) 77.77777777777777% 33.333333333333336% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #20963，原图未存档。</p>
+<span role="img" aria-label="#20963" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item36.webp) 11.11111111111111% 44.44444444444444% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #20963，原图未存档。</p>
+<span role="img" aria-label="#20963" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item36.webp) 11.11111111111111% 44.44444444444444% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #20963，原图未存档。</p>
+<span role="img" aria-label="#20963" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item36.webp) 11.11111111111111% 44.44444444444444% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #20963，原图未存档。</p>
+<span role="img" aria-label="#20963" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item36.webp) 11.11111111111111% 44.44444444444444% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #20963，原图未存档。</p>
+<span role="img" aria-label="#20963" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item36.webp) 11.11111111111111% 44.44444444444444% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #20963，原图未存档。</p>
+<span role="img" aria-label="#20963" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item36.webp) 11.11111111111111% 44.44444444444444% / 1000% 1000%"></span>
+<img loading="lazy" src="../../assets/iro/ca9f7f5d52fe5c876d7c3c085134fbb7fe6591a7a07d21718968952c6b35751c.png" alt="28565.png" title="Armor">
+<img loading="lazy" src="../../assets/iro/36460db6e30dd40134479a2cae18c06c41ccea3a707199ad25273ea8ddb0919f.png" alt="450132.png" title="Armor">
+<p>本地客户端同编号道具图标 #4365，原图未存档。</p>
+<span role="img" aria-label="#4365" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #4440，原图未存档。</p>
+<span role="img" aria-label="#4440" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+<p>本地客户端同编号道具图标 #4374，原图未存档。</p>
+<span role="img" aria-label="#4374" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
+</html>

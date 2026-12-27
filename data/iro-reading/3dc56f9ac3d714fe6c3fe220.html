@@ -6,14 +6,14 @@
 <p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
 <nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
 <section><table>
-<tr><td></td><td><span class="zh" lang="zh-CN">这一技能被从游戏中移除.</span><small>This skill was removed from the game.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">炸弹制造</span><small>Bomb Creation</small></td></tr>
+<tr><td></td><td><span class="zh" lang="zh-CN">国际服已移除此技能。下文保留旧版机制。</span><small>This skill was removed from the game.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">炸弹制造（历史资料）</span><small>Bomb Creation</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">类型</span><small>Type:</small></td><td><span class="zh" lang="zh-CN">主动技能</span><small>Active Skill</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">技能等级</span><small>Levels:</small></td><td><span class="zh" lang="zh-CN">2（等级可选）</span><small>2, selectable</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">SP 消耗</span><small>SP Cost:</small></td><td>5/40</td></tr>
 <tr><td><span class="zh" lang="zh-CN">目标</span><small>Target:</small></td><td><span class="zh" lang="zh-CN">自身</span><small>Self</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">消耗品</span><small>Catalyst:</small></td><td><span class="zh" lang="zh-CN">见表</span><small>See table</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">道具:</span><small>Item:</small></td><td><span class="zh" lang="zh-CN">苹果炸弹制作书 #6279 to 椰子炸弹制作书 #6281 哈密瓜炸弹制作书 #6282 香蕉炸弹制作书 #6283</span><small>How to Make Bombs series</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">道具</span><small>Item:</small></td><td><span class="zh" lang="zh-CN">苹果炸弹制作书 #6279 to 椰子炸弹制作书 #6281 哈密瓜炸弹制作书 #6282 香蕉炸弹制作书 #6283</span><small>How to Make Bombs series</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">前置条件</span><small>Prerequisites</small></td></tr>
 <tr><td>( Geneticist ) Special Pharmacy Lv. 1</td></tr>
 </table></section>
@@ -21,11 +21,11 @@
 <h2><span class="zh" lang="zh-CN">效果</span><small>Effect</small></h2>
 <p><span class="zh" lang="zh-CN">以各种水果制造炸药。 要求用户根据用户想要创建的果弹,从苹果炸弹制作书 #6279到椰子炸弹制作书 #6281 哈密瓜炸弹制作书 #6282 香蕉炸弹制作书 #6283至少拥有一卷. 它们可以从炼金术师 转职大楼一楼的工艺书销售员(alde_alche 31/186)购买.</span><small>Creates explosives out of various kinds of fruit. Requires the user to have at least one volume from the How To Make Bombs series, depending on the fruit bomb the user wants to create. They can be purchased from the Craft Book Salesman (alde_alche 31/186) alde_alche.png on the first floor of the Alchemist job change building.</small></p>
 <h3><span class="zh" lang="zh-CN">备注</span><small>Notes</small></h3>
-<p>• <span class="zh" lang="zh-CN">等级 1 需要一套配料,而 等级 2 则需要10套配料.</span><small>Level 1 requires one set of ingredients, while Level 2 requires 10 sets of ingredients.</small></p>
-<p>• <span class="zh" lang="zh-CN">创建项目的成败率另行适用。 例如:10套炸弹本可以创造4个哈密瓜炸弹制作书 #6282和6个黑色弹体,而不是10个黑色弹体,尽管在过程中失败了.</span><small>Success Rate for created items are applied separately. For example: 10 sets for a Bomb would have created 4 Bombs and 6 Black Lumps, instead of 10 Black Lumps despite having failed in the process.</small></p>
+<p>• <span class="zh" lang="zh-CN">1 级需要一套材料，2 级需要十套。</span><small>Level 1 requires one set of ingredients, while Level 2 requires 10 sets of ingredients.</small></p>
+<p>• <span class="zh" lang="zh-CN">每套材料分别判定。例如十套材料可以得到四枚炸弹和六个黑色块状物。</span><small>Success Rate for created items are applied separately. For example: 10 sets for a Bomb would have created 4 Bombs and 6 Black Lumps, instead of 10 Black Lumps despite having failed in the process.</small></p>
 <h2><span class="zh" lang="zh-CN">成功率</span><small>Success Rate</small></h2>
-<p><span class="zh" lang="zh-CN">成功率比较两个值:创建和难度. 如果创建结果高于难度, 哈密瓜炸弹制作书 #6282 将成功创建, 否则创建失败 。</span><small>Success Rate compares two values: Creation and Difficulty. If Creation results higher than Difficulty, bombs are successfully created, otherwise the creation fails.</small></p>
-<p>Creation = (Job_Lv ÷ 4) + (DEX ÷ 3) + (LUK ÷ 2) Difficulty = Random(30, 150) + Item_Rate</p>
+<p><span class="zh" lang="zh-CN">制作值必须高于难度值才会成功，相等时也会失败。</span><small>Success Rate compares two values: Creation and Difficulty. If Creation results higher than Difficulty, bombs are successfully created, otherwise the creation fails.</small></p>
+<p><span class="zh" lang="zh-CN">制作值 = 职业等级 ÷ 4 + DEX ÷ 3 + LUK ÷ 2。难度值 = 30～150 的随机数 + 道具难度值。</span><small>Creation = (Job_Lv ÷ 4) + (DEX ÷ 3) + (LUK ÷ 2) Difficulty = Random(30, 150) + Item_Rate</small></p>
 <p><span class="zh" lang="zh-CN">等级 2: 电源</span><small>For Level 2:</small></p>
 <p>• <span class="zh" lang="zh-CN">如果创建 &gt; 难度至少为 30, 则创建 10~12 哈密瓜炸弹制作书 #6282 。</span><small>If Creation &gt; Difficulty by at least 30, 10~12 bombs are created.</small></p>
 <p>• <span class="zh" lang="zh-CN">如果创建 &gt; 难度至少为 10, 则创建 10 哈密瓜炸弹制作书 #6282 。</span><small>If Creation &gt; Difficulty by at least 10, 10 bombs are created.</small></p>
