@@ -1,0 +1,731 @@
+{
+  "sections": [
+    {
+      "title": "Overview",
+      "anchor": "Overview"
+    },
+    {
+      "title": "Upgrade NPC Locations",
+      "anchor": "Upgrade_NPC_Locations"
+    },
+    {
+      "title": "Upgrade Requirements",
+      "anchor": "Upgrade_Requirements"
+    },
+    {
+      "title": "Reagents and Cost",
+      "anchor": "Reagents_and_Cost"
+    },
+    {
+      "title": "Refining Rough Oridecons and Eluniums",
+      "anchor": "Refining_Rough_Oridecons_and_Eluniums"
+    },
+    {
+      "title": "Effects Gained",
+      "anchor": "Effects_Gained"
+    },
+    {
+      "title": "Weapons",
+      "anchor": "Weapons"
+    },
+    {
+      "title": "Armors",
+      "anchor": "Armors"
+    },
+    {
+      "title": "Safety Level",
+      "anchor": "Safety_Level"
+    },
+    {
+      "title": "Break Protection",
+      "anchor": "Break_Protection"
+    },
+    {
+      "title": "HD Oridecon & HD Elunium",
+      "anchor": "HD_Oridecon_&_HD_Elunium"
+    },
+    {
+      "title": "Blacksmith Blessing",
+      "anchor": "Blacksmith_Blessing"
+    },
+    {
+      "title": "Enriched Oridecon & Enriched Elunium + Enriched Refine Event",
+      "anchor": "Enriched_Oridecon_&_Enriched_Elunium_+_Enriched_Refine_Event"
+    },
+    {
+      "title": "Refining Certificate",
+      "anchor": "Refining_Certificate"
+    },
+    {
+      "title": "Refines beyond +10",
+      "anchor": "Refines_beyond_+10"
+    },
+    {
+      "title": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "anchor": "Refine_System_for_Level_5_Weapon_and_Level_2_Armor"
+    },
+    {
+      "title": "Success Chances",
+      "anchor": "Success_Chances"
+    },
+    {
+      "title": "Success chance with normal metals",
+      "anchor": "Success_chance_with_normal_metals"
+    },
+    {
+      "title": "Success chance with Enriched/HD Ores",
+      "anchor": "Success_chance_with_Enriched/HD_Ores"
+    },
+    {
+      "title": "iRO Refine Events",
+      "anchor": "iRO_Refine_Events"
+    },
+    {
+      "title": "Enriched Refine Event",
+      "anchor": "Enriched_Refine_Event"
+    },
+    {
+      "title": "Refine Rate Increase Event",
+      "anchor": "Refine_Rate_Increase_Event"
+    },
+    {
+      "title": "Refine Event Success Rates with Enriched (and HD*) Ores",
+      "anchor": "Refine_Event_Success_Rates_with_Enriched_(and_HD*)_Ores"
+    },
+    {
+      "title": "Refine Event Success Rates with HD Carnium and HD Bradium (HD Ethernium and HD Etherdeocon for Level 5 Weapon and Level ",
+      "anchor": "Refine_Event_Success_Rates_with_HD_Carnium_and_HD_Bradium_(HD_Ethernium_and_HD_Etherdeocon_for_Level_5_Weapon_and_Level_2_Armor)"
+    },
+    {
+      "title": "Refine Event Success Rates for Grading",
+      "anchor": "Refine_Event_Success_Rates_for_Grading"
+    },
+    {
+      "title": "Blacksmith Blessing Discount Event",
+      "anchor": "Blacksmith_Blessing_Discount_Event"
+    },
+    {
+      "title": "Blacksmith Blessing +15 Event",
+      "anchor": "Blacksmith_Blessing_+15_Event"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "NPC",
+    "Town",
+    "Item_Reform",
+    "Kafra_Shop",
+    "Prontera",
+    "Morroc",
+    "Payon",
+    "Alberta",
+    "Juno",
+    "Einbroch",
+    "Lighthalzen",
+    "Malangdo",
+    "Headgears",
+    "Accessories",
+    "Weapons",
+    "Zeny",
+    "ATK",
+    "MATK",
+    "Grade",
+    "Stats",
+    "Maximize_Power",
+    "Recognized_Spell",
+    "DEF",
+    "RES",
+    "MRES",
+    "Weaponry_Research",
+    "Mastersmith",
+    "Upgrade_Weapon",
+    "Enchantment"
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_in.png",
+      "alt": "prt_in.png",
+      "section": "Upgrade NPC Locations",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc_in.png",
+      "alt": "morocc_in.png",
+      "section": "Upgrade NPC Locations",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/payon.png",
+      "alt": "payon.png",
+      "section": "Upgrade NPC Locations",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta_in.png",
+      "alt": "alberta_in.png",
+      "section": "Upgrade NPC Locations",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/juno.png",
+      "alt": "juno.png",
+      "section": "Upgrade NPC Locations",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbroch.png",
+      "alt": "einbroch.png",
+      "section": "Upgrade NPC Locations",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lighthalzen.png",
+      "alt": "lighthalzen.png",
+      "section": "Upgrade NPC Locations",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/malangdo.png",
+      "alt": "malangdo.png",
+      "section": "Upgrade NPC Locations",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/75/Refine_UI.jpg",
+      "alt": "",
+      "section": "Upgrade Requirements",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Refine_UI.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e2/Refining.gif",
+      "alt": "",
+      "section": "Upgrade Requirements",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Refining.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1010.png",
+      "alt": "1010.png",
+      "section": "Reagents and Cost",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1011.png",
+      "alt": "1011.png",
+      "section": "Reagents and Cost",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/984.png",
+      "alt": "984.png",
+      "section": "Reagents and Cost",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/984.png",
+      "alt": "984.png",
+      "section": "Reagents and Cost",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000332.png",
+      "alt": "1000332.png",
+      "section": "Reagents and Cost",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/985.png",
+      "alt": "985.png",
+      "section": "Reagents and Cost",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000331.png",
+      "alt": "1000331.png",
+      "section": "Reagents and Cost",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/izlude.png",
+      "alt": "izlude.png",
+      "section": "Refining Rough Oridecons and Eluniums",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/4/49/IRO_Wiki_Locas.png/250px-IRO_Wiki_Locas.png",
+      "alt": "Locas can mass-convert rough ores",
+      "section": "Refining Rough Oridecons and Eluniums",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:IRO_Wiki_Locas.png",
+      "variants": "/w/images/4/49/IRO_Wiki_Locas.png 2x",
+      "original": "https://irowiki.org/w/images/4/49/IRO_Wiki_Locas.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/b/b4/Clockimportant.png/30px-Clockimportant.png",
+      "alt": "",
+      "section": "Weapons",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Clockimportant.png",
+      "variants": "/w/images/thumb/b/b4/Clockimportant.png/60px-Clockimportant.png 2x",
+      "original": "https://irowiki.org/w/images/b/b4/Clockimportant.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/52/Refining_Researcher.png",
+      "alt": "",
+      "section": "Refining Certificate",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Refining_Researcher.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Refining Certificate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_in.png",
+      "alt": "prt_in.png",
+      "section": "Refines beyond +10",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6224.png",
+      "alt": "6224.png",
+      "section": "Refines beyond +10",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/984.png",
+      "alt": "984.png",
+      "section": "Refines beyond +10",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6223.png",
+      "alt": "6223.png",
+      "section": "Refines beyond +10",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/985.png",
+      "alt": "985.png",
+      "section": "Refines beyond +10",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6223.png",
+      "alt": "6223.png",
+      "section": "Refines beyond +10",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6090.png",
+      "alt": "6090.png",
+      "section": "Refines beyond +10",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prt_in.png",
+      "alt": "prt_in.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6635.png",
+      "alt": "6635.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000332.png",
+      "alt": "1000332.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000322.png",
+      "alt": "1000322.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/984.png",
+      "alt": "984.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000331.png",
+      "alt": "1000331.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000322.png",
+      "alt": "1000322.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/985.png",
+      "alt": "985.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000368.png",
+      "alt": "1000368.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000322.png",
+      "alt": "1000322.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6224.png",
+      "alt": "6224.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000370.png",
+      "alt": "1000370.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000322.png",
+      "alt": "1000322.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6223.png",
+      "alt": "6223.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000334.png",
+      "alt": "1000334.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000322.png",
+      "alt": "1000322.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6292.png",
+      "alt": "6292.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000333.png",
+      "alt": "1000333.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000322.png",
+      "alt": "1000322.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6291.png",
+      "alt": "6291.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000336.png",
+      "alt": "1000336.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000322.png",
+      "alt": "1000322.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6240.png",
+      "alt": "6240.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000335.png",
+      "alt": "1000335.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000322.png",
+      "alt": "1000322.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6241.png",
+      "alt": "6241.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000369.png",
+      "alt": "1000369.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000322.png",
+      "alt": "1000322.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6226.png",
+      "alt": "6226.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000371.png",
+      "alt": "1000371.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1000322.png",
+      "alt": "1000322.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6225.png",
+      "alt": "6225.png",
+      "section": "Refine System for Level 5 Weapon and Level 2 Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Upgrade",
+  "revision": 87242,
+  "fetched": "2026-12-27T10:38:09+00:00",
+  "fields": [],
+  "coordinates": [
+    [
+      "prt_in",
+      63,
+      60
+    ],
+    [
+      "morocc_in",
+      73,
+      38
+    ],
+    [
+      "payon",
+      144,
+      173
+    ],
+    [
+      "alberta_in",
+      29,
+      59
+    ],
+    [
+      "juno",
+      119,
+      137
+    ],
+    [
+      "einbroch",
+      255,
+      108
+    ],
+    [
+      "lighthalzen",
+      194,
+      35
+    ],
+    [
+      "malangdo",
+      224,
+      172
+    ],
+    [
+      "izlude",
+      155,
+      132
+    ],
+    [
+      "prontera",
+      182,
+      174
+    ],
+    [
+      "prt_in",
+      63,
+      69
+    ]
+  ],
+  "entities": {
+    "item": {
+      "756": "Rough Oridecon",
+      "757": "Rough Elunium",
+      "984": "Oridecon",
+      "985": "Elunium",
+      "6224": "Bradium",
+      "6223": "Carnium",
+      "1010": "Phracon",
+      "1011": "Emveretarcon",
+      "1000332": "Etherdeocon",
+      "1000331": "Ethernium",
+      "2147": "Round Buckler",
+      "6225": "HD Carnium",
+      "6226": "HD Bradium",
+      "6090": "Refined Bradium",
+      "6635": "Blacksmith Blessing",
+      "1000322": "Ether Dust",
+      "1000368": "Ether Bradium",
+      "1000370": "Ether Carnium",
+      "1000334": "Enriched Etherdeocon",
+      "6292": "Enriched Oridecon",
+      "1000333": "Enriched Ethernium",
+      "6291": "Enriched Elunium",
+      "1000336": "HD Etherdeocon",
+      "6240": "HD Oridecon",
+      "1000335": "HD Ethernium",
+      "6241": "HD Elunium",
+      "1000369": "HD Ether Bradium",
+      "1000371": "HD Ether Carnium"
+    }
+  }
+}

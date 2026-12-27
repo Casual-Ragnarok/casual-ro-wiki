@@ -1,0 +1,829 @@
+{
+  "sections": [
+    {
+      "title": "General Overview",
+      "anchor": "General_Overview"
+    },
+    {
+      "title": "Accessories List",
+      "anchor": "Accessories_List"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "NPC",
+    "DEF",
+    "Equipment",
+    "Novice",
+    "Undead",
+    "HP",
+    "SP",
+    "Magnus_Exorcismus",
+    "Heal",
+    "MDEF",
+    "LUK",
+    "AGI",
+    "INT",
+    "DEX",
+    "VIT",
+    "STR",
+    "CRIT",
+    "Curse",
+    "HIT",
+    "ATK",
+    "NPC_CRITICALWOUND",
+    "Find_Stone",
+    "Sense",
+    "Item_Appraisal",
+    "Greed",
+    "First_Aid",
+    "Back_Slide",
+    "Leap",
+    "Sprint",
+    "MATK",
+    "Demon",
+    "ASPD",
+    "Perfect_Dodge",
+    "Swordman",
+    "Acolyte",
+    "Mage",
+    "Archer",
+    "Thief",
+    "Merchant",
+    "Fire",
+    "Earth",
+    "Wind",
+    "Water",
+    "Sanctuary",
+    "Aid_Potion",
+    "TaeKwon_Master",
+    "Stun",
+    "Ninja",
+    "Flee",
+    "Poison",
+    "Blind",
+    "Silence",
+    "Soul_Linker",
+    "Stone",
+    "Bash",
+    "Mammonite",
+    "Wizard",
+    "Sage",
+    "Hit",
+    "Fire_Ball",
+    "Gloria_Domini",
+    "Zen",
+    "Bowling_Bash",
+    "Fury",
+    "Meteor_Assault",
+    "Sonic_Blow",
+    "Lex_Aeterna",
+    "Occult_Impaction",
+    "Guillotine_Fist",
+    "Quagmire",
+    "Assumptio",
+    "Tarot_Card_of_Fate",
+    "Venom_Splasher",
+    "God_Items_Quest",
+    "Marriage_System",
+    "Biolabs_Entrance_Quest",
+    "Finding_The_Moving_Island_Quest",
+    "Christmas_Event_(2008/12/16)_~_(2009/01/06)",
+    "Christmas_Carol"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/2627.png",
+      "alt": "2627.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2628.png",
+      "alt": "2628.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2609.png",
+      "alt": "2609.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2715.png",
+      "alt": "2715.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2658.png",
+      "alt": "2658.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2607.png",
+      "alt": "2607.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2608.png",
+      "alt": "2608.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2626.png",
+      "alt": "2626.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2618.png",
+      "alt": "2618.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2605.png",
+      "alt": "2605.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2625.png",
+      "alt": "2625.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2617.png",
+      "alt": "2617.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2602.png",
+      "alt": "2602.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2622.png",
+      "alt": "2622.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2604.png",
+      "alt": "2604.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2624.png",
+      "alt": "2624.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2603.png",
+      "alt": "2603.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2623.png",
+      "alt": "2623.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2601.png",
+      "alt": "2601.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2621.png",
+      "alt": "2621.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2616.png",
+      "alt": "2616.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2652.png",
+      "alt": "2652.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2667.png",
+      "alt": "2667.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2655.png",
+      "alt": "2655.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2615.png",
+      "alt": "2615.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2728.png",
+      "alt": "2728.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2680.png",
+      "alt": "2680.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2677.png",
+      "alt": "2677.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2730.png",
+      "alt": "2730.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2731.png",
+      "alt": "2731.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2732.png",
+      "alt": "2732.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2648.png",
+      "alt": "2648.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2649.png",
+      "alt": "2649.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2650.png",
+      "alt": "2650.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2651.png",
+      "alt": "2651.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2765.png",
+      "alt": "2765.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2766.png",
+      "alt": "2766.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2767.png",
+      "alt": "2767.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2768.png",
+      "alt": "2768.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2769.png",
+      "alt": "2769.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2770.png",
+      "alt": "2770.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2771.png",
+      "alt": "2771.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2644.png",
+      "alt": "2644.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2774.png",
+      "alt": "2774.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2773.png",
+      "alt": "2773.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2772.png",
+      "alt": "2772.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2720.png",
+      "alt": "2720.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2725.png",
+      "alt": "2725.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2721.png",
+      "alt": "2721.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2724.png",
+      "alt": "2724.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2722.png",
+      "alt": "2722.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2723.png",
+      "alt": "2723.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2656.png",
+      "alt": "2656.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2719.png",
+      "alt": "2719.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2654.png",
+      "alt": "2654.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2716.png",
+      "alt": "2716.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2717.png",
+      "alt": "2717.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2619.png",
+      "alt": "2619.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2671.png",
+      "alt": "2671.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2718.png",
+      "alt": "2718.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2702.png",
+      "alt": "2702.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2703.png",
+      "alt": "2703.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2701.png",
+      "alt": "2701.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2729.png",
+      "alt": "2729.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2659.png",
+      "alt": "2659.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2660.png",
+      "alt": "2660.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2661.png",
+      "alt": "2661.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2662.png",
+      "alt": "2662.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2678.png",
+      "alt": "2678.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2679.png",
+      "alt": "2679.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2726.png",
+      "alt": "2726.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2727.png",
+      "alt": "2727.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2630.png",
+      "alt": "2630.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2629.png",
+      "alt": "2629.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2613.png",
+      "alt": "2613.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2657.png",
+      "alt": "2657.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2707.png",
+      "alt": "2707.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2784.png",
+      "alt": "2784.png",
+      "section": "Accessories List",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Accessories",
+  "revision": 40830,
+  "fetched": "2026-12-27T10:39:45+00:00",
+  "fields": [],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "2627": "Belt [1]",
+      "2628": "Novice Armlet [1]",
+      "2609": "Skull Ring [0]",
+      "2715": "Skull Ring [1]",
+      "2658": "Nile Rose [1]",
+      "2607": "Clip [1]",
+      "2677": "Spiritual Ring",
+      "2608": "Rosary [0]",
+      "2626": "Rosary [1]",
+      "2618": "Matyr's Leash",
+      "2605": "Brooch [0]",
+      "2625": "Brooch [1]",
+      "2617": "Celebrant's Mitten",
+      "2602": "Earring [0]",
+      "2622": "Earring [1]",
+      "2604": "Glove [0]",
+      "2624": "Glove [1]",
+      "2603": "Necklace [0]",
+      "2623": "Necklace [1]",
+      "2601": "Ring [0]",
+      "2621": "Ring [1]",
+      "2616": "Critical Ring",
+      "2652": "Goddess of Fortune's Cursed Brooch",
+      "2667": "Renown Archer's Gloves",
+      "2655": "Bloodied Shackle Ball",
+      "2408": "Shackles",
+      "2615": "Safety Ring",
+      "2728": "Cursed Hand [1]",
+      "2680": "Lesser Elemental Ring",
+      "1473": "Wizardry Staff",
+      "1472": "Soul Staff",
+      "2001": "Divine Cross",
+      "2730": "Seal of Continental Guard [1]",
+      "2731": "Rune Spellstone [1]",
+      "2732": "Death Loop [1]",
+      "2648": "Morpheus's Ring",
+      "5126": "Morpheus's Hood",
+      "2518": "Morpheus's Shawl",
+      "2649": "Morpheus's Bracelet",
+      "2650": "Morrigane's Belt",
+      "5127": "Morrigane's Helm",
+      "2519": "Morrigane's Manteau",
+      "2651": "Morrigane's Pendant",
+      "2765": "Novice Figure",
+      "2766": "Swordman Figure",
+      "2767": "Acolyte Figure",
+      "2768": "Mage Figure",
+      "2769": "Archer Figure",
+      "2770": "Thief Figure",
+      "2771": "Merchant Figure",
+      "2644": "The Sign",
+      "2774": "Glorious Mass-Production Ring",
+      "2773": "Glorious Pupularized Ring",
+      "2772": "Glorious Ring",
+      "2720": "Medal of Honor",
+      "2725": "Medal of Honor",
+      "2721": "Medal of Honor",
+      "2724": "Medal of Honor",
+      "2722": "Medal of Honor",
+      "2723": "Medal of Honor",
+      "2656": "Armor Charm",
+      "2313": "Padded Armor",
+      "2719": "Iron Wrist",
+      "2654": "Shinobi Sash",
+      "2359": "Ninja Suit",
+      "2716": "Librarian Glove [1]",
+      "1572": "Principles of Magic",
+      "1573": "Ancient Magic",
+      "2717": "Pocket Watch",
+      "2121": "Memory Book",
+      "2239": "Monocle",
+      "2619": "Bow Thimble [0]",
+      "2671": "Bow Thimble [1]",
+      "2718": "Lunatic Brooch [1]",
+      "1723": "Luna Bow",
+      "2702": "Bison Horn [1]",
+      "2124": "Thorny Buckler",
+      "2703": "Expert Ring [1]",
+      "2701": "Orleans's Glove [1]",
+      "2123": "Orleans's Server",
+      "2729": "Diabolus Ring [1]",
+      "2659": "Vesper Core 01",
+      "2660": "Vesper Core 02",
+      "2661": "Vesper Core 03",
+      "2662": "Vesper Core 04",
+      "2678": "Ring Of Flame Lord",
+      "2679": "Ring Of Resonance",
+      "2726": "Icarus Wings",
+      "2727": "Bowman Scarf",
+      "2630": "Brisingamen",
+      "2629": "Megingjard",
+      "2613": "Diamond Ring",
+      "2657": "Laboratory Permit",
+      "2707": "Gusli",
+      "2784": "Christmas Musicbox"
+    },
+    "monster": {
+      "1916": "Satan Morroc"
+    }
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "sections": [
+    {
+      "title": "Flee Calculation",
+      "anchor": "Flee_Calculation"
+    },
+    {
+      "title": "Monster Flee Calculation",
+      "anchor": "Monster_Flee_Calculation"
+    },
+    {
+      "title": "Dodge Calculation",
+      "anchor": "Dodge_Calculation"
+    },
+    {
+      "title": "List of Flee Modifiers",
+      "anchor": "List_of_Flee_Modifiers"
+    },
+    {
+      "title": "Cards",
+      "anchor": "Cards"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Stats",
+    "Monk",
+    "Flee_(Skill)",
+    "DEF",
+    "VIT",
+    "Levels",
+    "Items",
+    "Card_System",
+    "Skills",
+    "Thief",
+    "Improve_Dodge",
+    "Super_Novice",
+    "Crusader",
+    "Paladin",
+    "Royal_Guard",
+    "Rogue",
+    "Stalker",
+    "Shadow_Chaser",
+    "Assassin",
+    "Assassin_Cross",
+    "Guillotine_Cross",
+    "Blacksmith",
+    "Mastersmith",
+    "Mechanic",
+    "Hunter",
+    "Sniper",
+    "Ranger",
+    "Bard",
+    "Minstrel",
+    "Maestro",
+    "Dancer",
+    "Gypsy",
+    "Wanderer",
+    "TaeKwon_Kid",
+    "TaeKwon_Master",
+    "Monster",
+    "War_of_Emperium"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/4401.png",
+      "alt": "4401.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4285.png",
+      "alt": "4285.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4009.png",
+      "alt": "4009.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4015.png",
+      "alt": "4015.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4179.png",
+      "alt": "4179.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4178.png",
+      "alt": "4178.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4056.png",
+      "alt": "4056.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4266.png",
+      "alt": "4266.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4026.png",
+      "alt": "4026.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4312.png",
+      "alt": "4312.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4303.png",
+      "alt": "4303.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4163.png",
+      "alt": "4163.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4081.png",
+      "alt": "4081.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4116.png",
+      "alt": "4116.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4109.png",
+      "alt": "4109.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4351.png",
+      "alt": "4351.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4113.png",
+      "alt": "4113.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4095.png",
+      "alt": "4095.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4197.png",
+      "alt": "4197.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4108.png",
+      "alt": "4108.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4159.png",
+      "alt": "4159.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4375.png",
+      "alt": "4375.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4071.png",
+      "alt": "4071.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4422.png",
+      "alt": "4422.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4306.png",
+      "alt": "4306.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4183.png",
+      "alt": "4183.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4211.png",
+      "alt": "4211.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4210.png",
+      "alt": "4210.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4102.png",
+      "alt": "4102.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4328.png",
+      "alt": "4328.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/FLEE",
+  "revision": 78478,
+  "fetched": "2026-12-27T10:38:10+00:00",
+  "fields": [],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "4401": "Alicel Card",
+      "4285": "Choco Card",
+      "4009": "Chonchon Card",
+      "4015": "Condor Card",
+      "4179": "Dragon Fly Card",
+      "4178": "Dragon Tail Card",
+      "4056": "Dustiness Card",
+      "4266": "Eclipse Card",
+      "4006": "Lunatic Card",
+      "4026": "Female Thiefbug Card",
+      "4312": "Fur Seal Card",
+      "4303": "Giant Whisper Card",
+      "4163": "Gryphon Card",
+      "4081": "Hode Card",
+      "4116": "Isis Card",
+      "4109": "Jakk Card",
+      "4351": "Kavach Icarus Card",
+      "4113": "Marionette Card",
+      "4095": "Marse Card",
+      "4197": "Mastering Card",
+      "4001": "Poring Card",
+      "4108": "Myst Card",
+      "4159": "Nine Tail Card",
+      "4375": "Orc Baby Card",
+      "4071": "Orc Zombie Card",
+      "4422": "Roween Card",
+      "4306": "Toad Card",
+      "4014": "Roda Frog Card",
+      "4183": "Vagabond Wolf Card",
+      "4029": "Wolf Card",
+      "4211": "Vocal Card",
+      "4021": "Rocker Card",
+      "4210": "Wanderer Card",
+      "4102": "Whisper Card",
+      "4328": "Yao Jun Card"
+    }
+  }
+}

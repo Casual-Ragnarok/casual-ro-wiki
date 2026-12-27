@@ -1,5 +1,575 @@
 {
-  "pages": {},
+  "pages": {
+    "Mora_Village": {
+      "url": "https://irowiki.org/wiki/Mora_Village",
+      "refs": [
+        "Making_Zeny"
+      ]
+    },
+    "Mora_Enchants": {
+      "url": "https://irowiki.org/wiki/Mora_Enchants",
+      "refs": [
+        "Making_Zeny",
+        "Refinement_System"
+      ]
+    },
+    "MvP": {
+      "url": "https://irowiki.org/wiki/MvP",
+      "refs": [
+        "Making_Zeny"
+      ]
+    },
+    "Leveling_Spots/Old": {
+      "url": "https://irowiki.org/wiki/Leveling_Spots/Old",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "Malangdo": {
+      "url": "https://irowiki.org/wiki/Malangdo",
+      "refs": [
+        "Leveling_Spots",
+        "Refinement_System"
+      ]
+    },
+    "Payon": {
+      "url": "https://irowiki.org/wiki/Payon",
+      "refs": [
+        "Leveling_Spots",
+        "Eden_Group",
+        "Kafra",
+        "Guide:Beginner_Tips",
+        "Refinement_System"
+      ]
+    },
+    "Geffen": {
+      "url": "https://irowiki.org/wiki/Geffen",
+      "refs": [
+        "Leveling_Spots",
+        "Eden_Group",
+        "Kafra",
+        "Guide:Beginner_Tips"
+      ]
+    },
+    "Morroc": {
+      "url": "https://irowiki.org/wiki/Morroc",
+      "refs": [
+        "Leveling_Spots",
+        "Eden_Group",
+        "Kafra",
+        "Guide:Beginner_Tips",
+        "Refinement_System",
+        "Buying_Store"
+      ]
+    },
+    "Alberta": {
+      "url": "https://irowiki.org/wiki/Alberta",
+      "refs": [
+        "Leveling_Spots",
+        "Eden_Group",
+        "Kafra",
+        "Merchant",
+        "Guide:Beginner_Tips",
+        "Refinement_System",
+        "Buying_Store"
+      ]
+    },
+    "Aldebaran": {
+      "url": "https://irowiki.org/wiki/Aldebaran",
+      "refs": [
+        "Leveling_Spots",
+        "Eden_Group",
+        "Kafra"
+      ]
+    },
+    "Brasilis": {
+      "url": "https://irowiki.org/wiki/Brasilis",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "Juno": {
+      "url": "https://irowiki.org/wiki/Juno",
+      "refs": [
+        "Leveling_Spots",
+        "Eden_Group",
+        "Kafra",
+        "Sage_Job_Change_Guide",
+        "Refinement_System"
+      ]
+    },
+    "Glast_Heim": {
+      "url": "https://irowiki.org/wiki/Glast_Heim",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "Rachel": {
+      "url": "https://irowiki.org/wiki/Rachel",
+      "refs": [
+        "Leveling_Spots",
+        "Eden_Group",
+        "Kafra"
+      ]
+    },
+    "Comodo": {
+      "url": "https://irowiki.org/wiki/Comodo",
+      "refs": [
+        "Leveling_Spots",
+        "Eden_Group",
+        "Kafra"
+      ]
+    },
+    "Lighthalzen": {
+      "url": "https://irowiki.org/wiki/Lighthalzen",
+      "refs": [
+        "Leveling_Spots",
+        "Eden_Group",
+        "Kafra",
+        "Refinement_System"
+      ]
+    },
+    "Veins": {
+      "url": "https://irowiki.org/wiki/Veins",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "Hugel": {
+      "url": "https://irowiki.org/wiki/Hugel",
+      "refs": [
+        "Leveling_Spots",
+        "Eden_Group",
+        "Kafra"
+      ]
+    },
+    "Rune_Midgard_Allied_Forces_Post": {
+      "url": "https://irowiki.org/wiki/Rune_Midgard_Allied_Forces_Post",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "Waterball": {
+      "url": "https://irowiki.org/wiki/Waterball",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "Reflect_Shield": {
+      "url": "https://irowiki.org/wiki/Reflect_Shield",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "Dimensional_Gap": {
+      "url": "https://irowiki.org/wiki/Dimensional_Gap",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "Clock_Tower": {
+      "url": "https://irowiki.org/wiki/Clock_Tower",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "16.1": {
+      "url": "https://irowiki.org/wiki/16.1",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "16.2": {
+      "url": "https://irowiki.org/wiki/16.2",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "17.1": {
+      "url": "https://irowiki.org/wiki/17.1",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "17.2": {
+      "url": "https://irowiki.org/wiki/17.2",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "Einbech": {
+      "url": "https://irowiki.org/wiki/Einbech",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "18": {
+      "url": "https://irowiki.org/wiki/18",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "Illusion_of_Under_Water": {
+      "url": "https://irowiki.org/wiki/Illusion_of_Under_Water",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "Ein3": {
+      "url": "https://irowiki.org/wiki/Ein3",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "Odin4": {
+      "url": "https://irowiki.org/wiki/Odin4",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "Abyss4": {
+      "url": "https://irowiki.org/wiki/Abyss4",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "Niflheim": {
+      "url": "https://irowiki.org/wiki/Niflheim",
+      "refs": [
+        "Leveling_Spots",
+        "Eden_Group"
+      ]
+    },
+    "Einbroch": {
+      "url": "https://irowiki.org/wiki/Einbroch",
+      "refs": [
+        "Leveling_Spots",
+        "Eden_Group",
+        "Kafra",
+        "Guide:Beginner_Tips",
+        "Refinement_System"
+      ]
+    },
+    "Varmundt's_Biosphere": {
+      "url": "https://irowiki.org/wiki/Varmundt%27s_Biosphere",
+      "refs": [
+        "Leveling_Spots"
+      ]
+    },
+    "Guide:AI_Customization": {
+      "url": "https://irowiki.org/wiki/Guide:AI_Customization",
+      "refs": [
+        "Leveling_Spots",
+        "Guide:Beginner_Tips"
+      ]
+    },
+    "Guide:Repatch": {
+      "url": "https://irowiki.org/wiki/Guide:Repatch",
+      "refs": [
+        "Leveling_Spots",
+        "Guide:Beginner_Tips"
+      ]
+    },
+    "Guide:Screenshot_Sharing": {
+      "url": "https://irowiki.org/wiki/Guide:Screenshot_Sharing",
+      "refs": [
+        "Leveling_Spots",
+        "Guide:Beginner_Tips"
+      ]
+    },
+    "Servers": {
+      "url": "https://irowiki.org/wiki/Servers",
+      "refs": [
+        "Eden_Group"
+      ]
+    },
+    "Al_De_Baran": {
+      "url": "https://irowiki.org/wiki/Al_De_Baran",
+      "refs": [
+        "Eden_Group",
+        "Kafra",
+        "Guide:Beginner_Tips"
+      ]
+    },
+    "Umbala": {
+      "url": "https://irowiki.org/wiki/Umbala",
+      "refs": [
+        "Eden_Group"
+      ]
+    },
+    "Kafra_Shop_Box_Archives": {
+      "url": "https://irowiki.org/wiki/Kafra_Shop_Box_Archives",
+      "refs": [
+        "Eden_Group"
+      ]
+    },
+    "Kunlun": {
+      "url": "https://irowiki.org/wiki/Kunlun",
+      "refs": [
+        "Kafra"
+      ]
+    },
+    "Louyang": {
+      "url": "https://irowiki.org/wiki/Louyang",
+      "refs": [
+        "Kafra"
+      ]
+    },
+    "Archer_Village": {
+      "url": "https://irowiki.org/wiki/Archer_Village",
+      "refs": [
+        "Kafra",
+        "Guide:Beginner_Tips"
+      ]
+    },
+    "Rune-Midgarts_Kingdom": {
+      "url": "https://irowiki.org/wiki/Rune-Midgarts_Kingdom",
+      "refs": [
+        "Kafra",
+        "Merchant"
+      ]
+    },
+    "Cool_Event": {
+      "url": "https://irowiki.org/wiki/Cool_Event",
+      "refs": [
+        "Kafra"
+      ]
+    },
+    "Sunken_Ship": {
+      "url": "https://irowiki.org/wiki/Sunken_Ship",
+      "refs": [
+        "Merchant"
+      ]
+    },
+    "Flee": {
+      "url": "https://irowiki.org/wiki/Flee",
+      "refs": [
+        "Merchant"
+      ]
+    },
+    "Bleeding": {
+      "url": "https://irowiki.org/wiki/Bleeding",
+      "refs": [
+        "Merchant"
+      ]
+    },
+    "Sleep": {
+      "url": "https://irowiki.org/wiki/Sleep",
+      "refs": [
+        "Merchant"
+      ]
+    },
+    "Stun": {
+      "url": "https://irowiki.org/wiki/Stun",
+      "refs": [
+        "Merchant"
+      ]
+    },
+    "Deadly_Poison": {
+      "url": "https://irowiki.org/wiki/Deadly_Poison",
+      "refs": [
+        "Merchant"
+      ]
+    },
+    "Burning": {
+      "url": "https://irowiki.org/wiki/Burning",
+      "refs": [
+        "Merchant"
+      ]
+    },
+    "Freezing": {
+      "url": "https://irowiki.org/wiki/Freezing",
+      "refs": [
+        "Merchant"
+      ]
+    },
+    "Blind": {
+      "url": "https://irowiki.org/wiki/Blind",
+      "refs": [
+        "Merchant"
+      ]
+    },
+    "Silence": {
+      "url": "https://irowiki.org/wiki/Silence",
+      "refs": [
+        "Merchant"
+      ]
+    },
+    "Chaos": {
+      "url": "https://irowiki.org/wiki/Chaos",
+      "refs": [
+        "Merchant"
+      ]
+    },
+    "Curse": {
+      "url": "https://irowiki.org/wiki/Curse",
+      "refs": [
+        "Merchant"
+      ]
+    },
+    "Frozen": {
+      "url": "https://irowiki.org/wiki/Frozen",
+      "refs": [
+        "Merchant"
+      ]
+    },
+    "Str": {
+      "url": "https://irowiki.org/wiki/Str",
+      "refs": [
+        "Merchant"
+      ]
+    },
+    "Bare_Handed": {
+      "url": "https://irowiki.org/wiki/Bare_Handed",
+      "refs": [
+        "Merchant"
+      ]
+    },
+    "Novices": {
+      "url": "https://irowiki.org/wiki/Novices",
+      "refs": [
+        "Guide:Beginner_Tips"
+      ]
+    },
+    "Pyramid": {
+      "url": "https://irowiki.org/wiki/Pyramid",
+      "refs": [
+        "Guide:Beginner_Tips"
+      ]
+    },
+    "Spear_&_Sword_Mastery": {
+      "url": "https://irowiki.org/wiki/Spear_%26_Sword_Mastery",
+      "refs": [
+        "Crusader_Job_Change_Guide"
+      ]
+    },
+    "Maximize_Power": {
+      "url": "https://irowiki.org/wiki/Maximize_Power",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Archangel_Wing_Enchants": {
+      "url": "https://irowiki.org/wiki/Archangel_Wing_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Biolab_Enchants": {
+      "url": "https://irowiki.org/wiki/Biolab_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Ettlang_Keepsake_Enchants": {
+      "url": "https://irowiki.org/wiki/Ettlang_Keepsake_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Fallen_Angel_Wing_Enchants": {
+      "url": "https://irowiki.org/wiki/Fallen_Angel_Wing_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Hidden_Enchant": {
+      "url": "https://irowiki.org/wiki/Hidden_Enchant",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Illusion_Dungeon_Enchants": {
+      "url": "https://irowiki.org/wiki/Illusion_Dungeon_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Illusion_Equipment_and_Enchants": {
+      "url": "https://irowiki.org/wiki/Illusion_Equipment_and_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Light_of_El_Dicastes_Enchants": {
+      "url": "https://irowiki.org/wiki/Light_of_El_Dicastes_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Malangdo_Costume_Enchants": {
+      "url": "https://irowiki.org/wiki/Malangdo_Costume_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Malangdo_Enchants": {
+      "url": "https://irowiki.org/wiki/Malangdo_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Overwhelm_Armor_Enchants": {
+      "url": "https://irowiki.org/wiki/Overwhelm_Armor_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Rock_Ridge_Enchants": {
+      "url": "https://irowiki.org/wiki/Rock_Ridge_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Royal_Banquet_Enchants": {
+      "url": "https://irowiki.org/wiki/Royal_Banquet_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "RWC_Accessory_Enchants": {
+      "url": "https://irowiki.org/wiki/RWC_Accessory_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Sarah_Earring_Enchants": {
+      "url": "https://irowiki.org/wiki/Sarah_Earring_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Temporal_Manteau_Enchants": {
+      "url": "https://irowiki.org/wiki/Temporal_Manteau_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Verus_Enchants": {
+      "url": "https://irowiki.org/wiki/Verus_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Vicious_Mind_Weapon_Enchants": {
+      "url": "https://irowiki.org/wiki/Vicious_Mind_Weapon_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Victory_Wing_Ear_Enchants": {
+      "url": "https://irowiki.org/wiki/Victory_Wing_Ear_Enchants",
+      "refs": [
+        "Refinement_System"
+      ]
+    },
+    "Signum_Crusis": {
+      "url": "https://irowiki.org/wiki/Signum_Crusis",
+      "refs": [
+        "Vending"
+      ]
+    }
+  },
   "categories": [
     "Category:Quest_Window_Quests",
     "Category:Base_Experience_Reward",
@@ -388,6 +958,18 @@
     "Category:Wizard",
     "Category:Homunculus",
     "Category:Madogear_Skills",
-    "Category:Elemental_Spirit"
+    "Category:Elemental_Spirit",
+    "Making_Zeny",
+    "Leveling_Spots",
+    "Eden_Group",
+    "Kafra",
+    "Merchant",
+    "Guide:Beginner_Tips",
+    "Sage_Job_Change_Guide",
+    "Crusader_Job_Change_Guide",
+    "Rebirth_Walkthrough",
+    "Refinement_System",
+    "Vending",
+    "Buying_Store"
   ]
 }

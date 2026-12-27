@@ -1,0 +1,234 @@
+{
+  "sections": [
+    {
+      "title": "Overview",
+      "anchor": "Overview"
+    },
+    {
+      "title": "StatusATK",
+      "anchor": "StatusATK"
+    },
+    {
+      "title": "Formula",
+      "anchor": "Formula"
+    },
+    {
+      "title": "WeaponATK",
+      "anchor": "WeaponATK"
+    },
+    {
+      "title": "Formula",
+      "anchor": "Formula_2"
+    },
+    {
+      "title": "ExtraATK",
+      "anchor": "ExtraATK"
+    },
+    {
+      "title": "Formula",
+      "anchor": "Formula_3"
+    },
+    {
+      "title": "P.ATK",
+      "anchor": "P.ATK"
+    },
+    {
+      "title": "MasteryATK",
+      "anchor": "MasteryATK"
+    },
+    {
+      "title": "BuffATK",
+      "anchor": "BuffATK"
+    },
+    {
+      "title": "Multipliers",
+      "anchor": "Multipliers"
+    },
+    {
+      "title": "Group A",
+      "anchor": "Group_A"
+    },
+    {
+      "title": "Group B",
+      "anchor": "Group_B"
+    },
+    {
+      "title": "Finalizing",
+      "anchor": "Finalizing"
+    },
+    {
+      "title": "Formula",
+      "anchor": "Formula_4"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Calculating nonClass ATK%",
+      "anchor": "Calculating_nonClass_ATK%"
+    },
+    {
+      "title": "Example Calculations",
+      "anchor": "Example_Calculations"
+    },
+    {
+      "title": "Flooring Example",
+      "anchor": "Flooring_Example"
+    },
+    {
+      "title": "Multipliers Example",
+      "anchor": "Multipliers_Example"
+    },
+    {
+      "title": "Multipliers Example 2",
+      "anchor": "Multipliers_Example_2"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Attacks",
+    "Skill",
+    "Levels",
+    "Stats",
+    "Mild_Wind",
+    "Bow",
+    "Gun",
+    "Instrument",
+    "Whip",
+    "Weapons",
+    "Power_Maximize",
+    "Refinement_System",
+    "Size",
+    "Cannon_Ball",
+    "Ammunition",
+    "Beast_Bane",
+    "Katar_Mastery",
+    "Madogear_License",
+    "Gatling_Fever",
+    "Weaponry_Research",
+    "Forging",
+    "Camouflage",
+    "Impositio_Manus",
+    "Odin%27s_Power",
+    "Shield_Spell",
+    "Venom_Impression",
+    "Comet",
+    "Striking",
+    "Occult_Impaction",
+    "Element",
+    "Holy",
+    "Undead",
+    "Earth_Drive"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/d/d2/ATK_Calculation.png/250px-ATK_Calculation.png",
+      "alt": "",
+      "section": "Overview",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:ATK_Calculation.png",
+      "variants": "/w/images/thumb/d/d2/ATK_Calculation.png/500px-ATK_Calculation.png 2x",
+      "original": "https://irowiki.org/w/images/d/d2/ATK_Calculation.png"
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15376.png",
+      "alt": "15376.png",
+      "section": "Multipliers Example",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://static.divine-pride.net/images/items/item/20963.png",
+      "alt": "20963.png",
+      "section": "Multipliers Example",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2963.png",
+      "alt": "2963.png",
+      "section": "Multipliers Example",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1449.png",
+      "alt": "1449.png",
+      "section": "Multipliers Example 2",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://static.divine-pride.net/images/items/item/28922.png",
+      "alt": "28922.png",
+      "section": "Multipliers Example 2",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/item/24060.png",
+      "alt": "24060.png",
+      "section": "Multipliers Example 2",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4690.png",
+      "alt": "4690.png",
+      "section": "Multipliers Example 2",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/item/4001.png",
+      "alt": "4001.png",
+      "section": "Multipliers Example 2",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/ATK",
+  "revision": 78910,
+  "fetched": "2026-12-27T10:38:19+00:00",
+  "fields": [],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1000": "Star Crumbs",
+      "4043": "Andre Card",
+      "9017": "Orc Warrior Egg",
+      "12646": "Poring Pretzel",
+      "13017": "Ice Pick",
+      "4399": "Memory of Thanatos Card",
+      "4035": "Hydra Card",
+      "4092": "Skeleton Worker Card",
+      "4049": "Vadon Card",
+      "4291": "Kobold Leader Card",
+      "2644": "The Sign",
+      "4140": "Abysmal Knight Card",
+      "4058": "Thara Frog Card",
+      "4254": "Ogretooth Card",
+      "4133": "Raydric Card",
+      "4442": "Tatacho Card",
+      "15376": "Illusion Armor Type A [1]",
+      "2963": "Physical Enhancer Ring [1]",
+      "1449": "+10 Gelerdria [3]",
+      "4690": "True Randel Lawrence Card"
+    }
+  }
+}

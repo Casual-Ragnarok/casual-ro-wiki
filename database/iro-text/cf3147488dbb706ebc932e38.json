@@ -1,0 +1,905 @@
+{
+  "url": "https://irowiki.org/wiki/Perfect_Dodge",
+  "revision": 80659,
+  "history": "https://irowiki.org/wiki/Perfect_Dodge?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "Also known as Lucky Dodge."
+    ],
+    [
+      "h2",
+      "Description"
+    ],
+    [
+      "p",
+      "Every character starts with a value of 1."
+    ],
+    [
+      "p",
+      "10 luk increases your Perfect Dodge by 1."
+    ],
+    [
+      "li",
+      "Perfect Dodge allows the player to dodge a physical attack by a chance in % corresponding to the Perfect Dodge value."
+    ],
+    [
+      "li",
+      "It is calculated before FLEE hence why it is not reduced by the mob effect, that is to say when a player has several monsters attacking him."
+    ],
+    [
+      "li",
+      "Flee therefore triggers after the fact that a player lucky dodged something or not, thus giving him even more chance to flee a monster. This part of the flee is reduced by the mob effect."
+    ],
+    [
+      "li",
+      "It does not work against skill attacks, traps, or magic."
+    ],
+    [
+      "li",
+      "This overrides (potential) critical hits."
+    ],
+    [
+      "li",
+      "Does not have a cap. Thus, 100% Lucky Dodge is possible."
+    ],
+    [
+      "h3",
+      "Note"
+    ],
+    [
+      "li",
+      "Homunculus' flee is similar to this, as it is not reduced by the mob effect."
+    ],
+    [
+      "h2",
+      "Calculation"
+    ],
+    [
+      "pre",
+      "var LUCKY = 1; LUCKY += LUK * 0.1; LUCKY += LUCKY_MOD; LUCKY_MOD : Sum of modifiers"
+    ],
+    [
+      "p",
+      "LUCKY is assumed to be accurate to one decimal. (verify?)"
+    ],
+    [
+      "h2",
+      "Modifiers"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "UFO Poring Hat: +5"
+    ],
+    [
+      "li",
+      "Autumn Leaves: +5"
+    ],
+    [
+      "li",
+      "Catfoot Hairpin: +3"
+    ],
+    [
+      "li",
+      "Clergy Nurse Cap: +0~20 (Set bonus with Rosary's Necklace): +1 Perfect Dodge per upgrade level)"
+    ],
+    [
+      "li",
+      "Siegfried's Helmet: +0~10 (+5 when upgrade level is +6 or higher, +10 when upgrade level is +8 or higher)"
+    ],
+    [
+      "li",
+      "Ascendant Crown +10 (Super Novice class only)"
+    ],
+    [
+      "li",
+      "New Year Hairpin: +3"
+    ],
+    [
+      "li",
+      "Splash Cat Hat: +100 for 3 seconds, when using Tuna Party and upgrade level is +10 or higher"
+    ],
+    [
+      "li",
+      "Mischievous Fairy: +3"
+    ],
+    [
+      "li",
+      "Ancient Elven Ear: +3"
+    ],
+    [
+      "li",
+      "Hahoe Mask +2 (Taekwon class only)"
+    ],
+    [
+      "li",
+      "Improved Kitsune Mask: +4 when upgrade level is +7 or higher"
+    ],
+    [
+      "li",
+      "Rosary's Necklace: +2"
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "Improved Tights: +3 (+8 with Linen Glove)"
+    ],
+    [
+      "li",
+      "Flattery Robe: +5~20 (with Rune of Agility enchant)"
+    ],
+    [
+      "li",
+      "Abusive Robe: +5~20 (with Rune of Agility enchant)"
+    ],
+    [
+      "li",
+      "WoE Suits: +5 when refine rate is +6 or higher (only during WoE and PVP)"
+    ],
+    [
+      "li",
+      "Antonio's Coat: +1~3 (+1 per refinement level from +7 to +9)"
+    ],
+    [
+      "li",
+      "450427.png Cursed Diabolical Armor [1]: +20 if refine level is +10 or higher."
+    ],
+    [
+      "li",
+      "Santa Suit [1]: +20 if refine level is +10 or higher."
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "Poring Card: +1"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "Infinity Blade: +20"
+    ],
+    [
+      "li",
+      "Fortune Sword: +20 (and 5 LUK)"
+    ],
+    [
+      "li",
+      "Chemeti Whip: +2"
+    ],
+    [
+      "li",
+      "Grimtooth: +5"
+    ],
+    [
+      "li",
+      "Infiltrator: +2"
+    ],
+    [
+      "li",
+      "Bloody Roar: -160"
+    ],
+    [
+      "li",
+      "Death Guidance: +20"
+    ],
+    [
+      "li",
+      "Tae Goo Lyeon: +10"
+    ],
+    [
+      "li",
+      "Illusion Tae Goo Lyeon: +10"
+    ],
+    [
+      "li",
+      "Croce Staff: +0~40 (Set bonus with Rosary's Necklace): +2 Perfect Dodge per upgrade level)"
+    ],
+    [
+      "li",
+      "Valkyrie Hammer: +0~20 (+1 Perfect Dodge per upgrade level, for Novice and Monk jobs only)"
+    ],
+    [
+      "li",
+      "Candy Cane Rod: +10 (If upgrade level is +10 or higher)"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "Lunatic Card: +1"
+    ],
+    [
+      "h4",
+      "Shield"
+    ],
+    [
+      "li",
+      "Scutum: +1~7 (+2 Perfect Dodge per 3 refine level, up to a maximum refine level of +10)"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "Hodremlin Card: +30 (For 10 seconds; Chance when attacked)"
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "Falcon Muffler: +5"
+    ],
+    [
+      "li",
+      "Morrigane's Manteau: +8 (and 2 LUK)"
+    ],
+    [
+      "li",
+      "Morrigane's Set: +13"
+    ],
+    [
+      "li",
+      "Old Morroc Shawl [1]: +25 (if upgrade level is +10 or higher)"
+    ],
+    [
+      "li",
+      "Valkyrian Manteau: +5, +(refine rate*2) (Mage, Archer and Acolyte classes only)"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "Toad Card: +1"
+    ],
+    [
+      "li",
+      "Choco Card: +5"
+    ],
+    [
+      "li",
+      "Roween Card: +3"
+    ],
+    [
+      "li",
+      "Kavach Icarus Card: +1 (If refined to +4 or lower)"
+    ],
+    [
+      "li",
+      "Guillotine Cross Eremes Card: +10 (If used by Guillotine Cross)"
+    ],
+    [
+      "h4",
+      "Footgear"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "Wild Rose Card: +5 (Thief class only)"
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "Arch Bishop Ring [1]: +5 (and 2 LUK)"
+    ],
+    [
+      "li",
+      "Cursed Lucky Clover [1]: +3 (and 2 LUK)"
+    ],
+    [
+      "p",
+      "Card Options:"
+    ],
+    [
+      "li",
+      "Yoyo Card: +5"
+    ],
+    [
+      "li",
+      "Heater Card: +3 (Swordman class only)"
+    ],
+    [
+      "h4",
+      "Costume"
+    ],
+    [
+      "li",
+      "Costume Tarnished Lamp: 10 LUK (therefore 1 perfect dodge)"
+    ],
+    [
+      "h4",
+      "Consumable"
+    ],
+    [
+      "li",
+      "Glass of Illusion +20 for 1 minute"
+    ],
+    [
+      "li",
+      "Takoyaki 10 LUK (therefore 1 perfect dodge)"
+    ],
+    [
+      "li",
+      "Petite Tail Noodles 20 LUK (therefore 2 perfect dodge)"
+    ],
+    [
+      "h4",
+      "Pet"
+    ],
+    [
+      "li",
+      "Hunter Fly Pet: +2"
+    ],
+    [
+      "li",
+      "Smokie Pet: +1"
+    ],
+    [
+      "h4",
+      "Skill"
+    ],
+    [
+      "li",
+      "Perfect Tablature"
+    ],
+    [
+      "li",
+      "Masquerade-Unlucky"
+    ],
+    [
+      "h4",
+      "Enchant"
+    ],
+    [
+      "li",
+      "Lucky Day: chance to get 200 LUK (therefore 20 perfect dodge)"
+    ],
+    [
+      "li",
+      "Speed of Light: chance to get +100"
+    ],
+    [
+      "li",
+      "Rune of Agility: add 5~20 perfect dodge based on refine rate and enchant level"
+    ],
+    [
+      "h2",
+      "Setup Examples"
+    ],
+    [
+      "p",
+      "Guillotine Cross"
+    ],
+    [
+      "tr",
+      "Equipment/ Status/ Consumable | Modifiers"
+    ],
+    [
+      "tr",
+      "Default Perfect Dodge | 1"
+    ],
+    [
+      "tr",
+      "5968.png Clergy Nurse Cap [1] | 0~20"
+    ],
+    [
+      "tr",
+      "4343.png Holden Card | 0.2"
+    ],
+    [
+      "tr",
+      "5402.png Mischievous Fairy / 5973.png Ancient Elven Ear | 3"
+    ],
+    [
+      "tr",
+      "15166.png Rosary's Necklace | 2"
+    ],
+    [
+      "tr",
+      "1223.png Fortune Sword x2 | 41"
+    ],
+    [
+      "tr",
+      "15147.png Abusive Robe [1] / 15146.png Flattery Robe [1] with Rune of Agility enchant | 5~20"
+    ],
+    [
+      "tr",
+      "4001.png Poring Card | 1.1"
+    ],
+    [
+      "tr",
+      "2519.png Morrigane Manteau | 8.2"
+    ],
+    [
+      "tr",
+      "2477.png Sapha Shoes [1] | 0.3"
+    ],
+    [
+      "tr",
+      "4257.png Wild Rose Card | 5"
+    ],
+    [
+      "tr",
+      "28430.png Arch Bishop Ring [1] x2 | 10.4"
+    ],
+    [
+      "tr",
+      "4051.png Yoyo Card x2 | 10"
+    ],
+    [
+      "tr",
+      "Any costume with Archbishop Lv1 enchant | 5.2"
+    ],
+    [
+      "tr",
+      "24034.png Lucky Shadow Weapon + 24040.png Lucky Shadow Armor | 0.5"
+    ],
+    [
+      "tr",
+      "12434.png Petite Tail Noodles | 2"
+    ],
+    [
+      "tr",
+      "Hunter Fly Pet | 2"
+    ],
+    [
+      "tr",
+      "130 LUK | 13"
+    ],
+    [
+      "tr",
+      "Total | 109.9~144.9"
+    ],
+    [
+      "p",
+      "/ Guillotine Cross using Morrigane's Set"
+    ],
+    [
+      "tr",
+      "Equipment/ Status/ Consumable | Modifiers"
+    ],
+    [
+      "tr",
+      "Default Perfect Dodge | 1"
+    ],
+    [
+      "tr",
+      "5127.png Morrigane's Helm | 0.2"
+    ],
+    [
+      "tr",
+      "5402.png Mischievous Fairy / 5973.png Ancient Elven Ear | 3"
+    ],
+    [
+      "tr",
+      "15166.png Rosary's Necklace | 2"
+    ],
+    [
+      "tr",
+      "1223.png Fortune Sword x2 | 41"
+    ],
+    [
+      "tr",
+      "15147.png Abusive Robe [1] / 15146.png Flattery Robe [1] with Rune of Agility enchant | 5~20"
+    ],
+    [
+      "tr",
+      "4001.png Poring Card | 1.1"
+    ],
+    [
+      "tr",
+      "2519.png Morrigane Manteau | 8.2"
+    ],
+    [
+      "tr",
+      "2477.png Sapha Shoes [1] | 0.3"
+    ],
+    [
+      "tr",
+      "4257.png Wild Rose Card | 5"
+    ],
+    [
+      "tr",
+      "2650.png Morrigane's Belt | 0"
+    ],
+    [
+      "tr",
+      "2651.png Morrigane's Pendant | 0"
+    ],
+    [
+      "tr",
+      "Morrigane's Set Bonus | 13.9"
+    ],
+    [
+      "tr",
+      "24034.png Lucky Shadow Weapon + 24040.png Lucky Shadow Armor | 0.5"
+    ],
+    [
+      "tr",
+      "12434.png Petite Tail Noodles | 2"
+    ],
+    [
+      "tr",
+      "Hunter Fly Pet | 2"
+    ],
+    [
+      "tr",
+      "130 LUK | 13"
+    ],
+    [
+      "tr",
+      "Total | 98.2~113.2"
+    ],
+    [
+      "p",
+      "/ Warlock/ Sorcerer/ Ranger/ Maestro/ Wanderer"
+    ],
+    [
+      "tr",
+      "Equipment/ Status/ Consumable | Modifiers"
+    ],
+    [
+      "tr",
+      "Default Perfect Dodge | 1"
+    ],
+    [
+      "tr",
+      "5968.png Clergy Nurse Cap [1] | 0~20"
+    ],
+    [
+      "tr",
+      "4343.png Holden Card | 0.2"
+    ],
+    [
+      "tr",
+      "5402.png Mischievous Fairy / 5973.png Ancient Elven Ear | 3"
+    ],
+    [
+      "tr",
+      "15166.png Rosary's Necklace | 2"
+    ],
+    [
+      "tr",
+      "1223.png Fortune Sword | 20.5"
+    ],
+    [
+      "tr",
+      "28903.png Scutum [1] | 1~7"
+    ],
+    [
+      "tr",
+      "15147.png Abusive Robe [1] / 15146.png Flattery Robe [1] with Rune of Agility enchant | 5~20"
+    ],
+    [
+      "tr",
+      "4001.png Poring Card | 1.1"
+    ],
+    [
+      "tr",
+      "2524.png Valkyrian Manteau [1] | 5~25"
+    ],
+    [
+      "tr",
+      "4285.png Choco Card | 5"
+    ],
+    [
+      "tr",
+      "2407.png Crystal Pumps | 0.5"
+    ],
+    [
+      "tr",
+      "28430.png Arch Bishop Ring [1] x2 | 10.4"
+    ],
+    [
+      "tr",
+      "4051.png Yoyo Card x2 | 10"
+    ],
+    [
+      "tr",
+      "Any costume with Archbishop Lv1 enchant | 5.2"
+    ],
+    [
+      "tr",
+      "24034.png Lucky Shadow Weapon + 24040.png Lucky Shadow Armor | 0.5"
+    ],
+    [
+      "tr",
+      "12434.png Petite Tail Noodles | 2"
+    ],
+    [
+      "tr",
+      "Hunter Fly Pet | 2"
+    ],
+    [
+      "tr",
+      "130 LUK | 13"
+    ],
+    [
+      "tr",
+      "Total | 87.4~148.4"
+    ],
+    [
+      "p",
+      "/ Arch Bishop/ Sura"
+    ],
+    [
+      "tr",
+      "Equipment/ Status/ Consumable | Modifiers"
+    ],
+    [
+      "tr",
+      "Default Perfect Dodge | 1"
+    ],
+    [
+      "tr",
+      "5968.png Clergy Nurse Cap [1] | 0~20"
+    ],
+    [
+      "tr",
+      "4343.png Holden Card | 0.2"
+    ],
+    [
+      "tr",
+      "5402.png Mischievous Fairy / 5973.png Ancient Elven Ear | 3"
+    ],
+    [
+      "tr",
+      "15166.png Rosary's Necklace | 2"
+    ],
+    [
+      "tr",
+      "1647.png Croce Staff [1] | 0~40"
+    ],
+    [
+      "tr",
+      "28903.png Scutum [1] | 1~7"
+    ],
+    [
+      "tr",
+      "15147.png Abusive Robe [1] / 15146.png Flattery Robe [1] with Rune of Agility enchant | 5~20"
+    ],
+    [
+      "tr",
+      "4001.png Poring Card | 1.1"
+    ],
+    [
+      "tr",
+      "2524.png Valkyrian Manteau [1] | 5~25"
+    ],
+    [
+      "tr",
+      "4285.png Choco Card | 5"
+    ],
+    [
+      "tr",
+      "2407.png Crystal Pumps | 0.5"
+    ],
+    [
+      "tr",
+      "28430.png Arch Bishop Ring [1] x2 | 10.4"
+    ],
+    [
+      "tr",
+      "4051.png Yoyo Card x2 | 10"
+    ],
+    [
+      "tr",
+      "Any costume with Archbishop Lv1 enchant | 5.2"
+    ],
+    [
+      "tr",
+      "24034.png Lucky Shadow Weapon + 24040.png Lucky Shadow Armor | 0.5"
+    ],
+    [
+      "tr",
+      "12434.png Petite Tail Noodles | 2"
+    ],
+    [
+      "tr",
+      "Hunter Fly Pet | 2"
+    ],
+    [
+      "tr",
+      "130 LUK | 13"
+    ],
+    [
+      "tr",
+      "Total | 66.9~167.9"
+    ],
+    [
+      "p",
+      "/ Rune Knight/ Royal Guard/ Mechanic/ Geneticist"
+    ],
+    [
+      "tr",
+      "Equipment/ Status/ Consumable | Modifiers"
+    ],
+    [
+      "tr",
+      "Default Perfect Dodge | 1"
+    ],
+    [
+      "tr",
+      "5968.png Clergy Nurse Cap [1] | 0~20"
+    ],
+    [
+      "tr",
+      "4343.png Holden Card | 0.2"
+    ],
+    [
+      "tr",
+      "5402.png Mischievous Fairy / 5973.png Ancient Elven Ear | 3"
+    ],
+    [
+      "tr",
+      "15166.png Rosary's Necklace | 2"
+    ],
+    [
+      "tr",
+      "1223.png Fortune Sword | 20.5"
+    ],
+    [
+      "tr",
+      "28903.png Scutum [1] | 1~7"
+    ],
+    [
+      "tr",
+      "15147.png Abusive Robe [1] / 15146.png Flattery Robe [1] with Rune of Agility enchant | 5~20"
+    ],
+    [
+      "tr",
+      "4001.png Poring Card | 1.1"
+    ],
+    [
+      "tr",
+      "2519.png Morrigane Manteau | 8.2"
+    ],
+    [
+      "tr",
+      "2407.png Crystal Pumps | 0.5"
+    ],
+    [
+      "tr",
+      "28430.png Arch Bishop Ring [1] x2 | 10.4"
+    ],
+    [
+      "tr",
+      "4051.png Yoyo Card x2 | 10"
+    ],
+    [
+      "tr",
+      "Any costume with Archbishop Lv1 enchant | 5.2"
+    ],
+    [
+      "tr",
+      "24034.png Lucky Shadow Weapon + 24040.png Lucky Shadow Armor | 0.5"
+    ],
+    [
+      "tr",
+      "12434.png Petite Tail Noodles | 2"
+    ],
+    [
+      "tr",
+      "Hunter Fly Pet | 2"
+    ],
+    [
+      "tr",
+      "130 LUK | 13"
+    ],
+    [
+      "tr",
+      "Total | 85.6~126.6"
+    ],
+    [
+      "p",
+      "/ Kagerou/ Oboro"
+    ],
+    [
+      "tr",
+      "Equipment/ Status/ Consumable | Modifiers"
+    ],
+    [
+      "tr",
+      "Default Perfect Dodge | 1"
+    ],
+    [
+      "tr",
+      "5968.png Clergy Nurse Cap [1] | 0~20"
+    ],
+    [
+      "tr",
+      "4343.png Holden Card | 0.2"
+    ],
+    [
+      "tr",
+      "5402.png Mischievous Fairy / 5973.png Ancient Elven Ear | 3"
+    ],
+    [
+      "tr",
+      "15166.png Rosary's Necklace | 2"
+    ],
+    [
+      "tr",
+      "1223.png Fortune Sword x2 | 41"
+    ],
+    [
+      "tr",
+      "15147.png Abusive Robe [1] / 15146.png Flattery Robe [1] with Rune of Agility enchant | 5~20"
+    ],
+    [
+      "tr",
+      "4001.png Poring Card | 1.1"
+    ],
+    [
+      "tr",
+      "2519.png Morrigane Manteau | 8.2"
+    ],
+    [
+      "tr",
+      "2407.png Crystal Pumps | 0.5"
+    ],
+    [
+      "tr",
+      "28430.png Arch Bishop Ring [1] x2 | 10.4"
+    ],
+    [
+      "tr",
+      "4051.png Yoyo Card x2 | 10"
+    ],
+    [
+      "tr",
+      "Any costume with Archbishop Lv1 enchant | 5.2"
+    ],
+    [
+      "tr",
+      "24034.png Lucky Shadow Weapon + 24040.png Lucky Shadow Armor | 0.5"
+    ],
+    [
+      "tr",
+      "12434.png Petite Tail Noodles | 2"
+    ],
+    [
+      "tr",
+      "Hunter Fly Pet | 2"
+    ],
+    [
+      "tr",
+      "130 LUK | 13"
+    ],
+    [
+      "tr",
+      "Total | 105.1~140.1"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

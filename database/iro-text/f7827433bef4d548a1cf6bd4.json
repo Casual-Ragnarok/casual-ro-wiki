@@ -1,0 +1,1069 @@
+{
+  "url": "https://irowiki.org/wiki/ASPD",
+  "revision": 78655,
+  "history": "https://irowiki.org/wiki/ASPD?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "This article or section is in need of attention from an expert on the subject . / Please help recruit one or improve this article yourself. See the talk page for details. /"
+    ],
+    [
+      "h2",
+      "Overview"
+    ],
+    [
+      "p",
+      "Attack Speed is abbreviated as ASPD. It depends on the player's class, equipped Weapon Type, Speed Modifiers, AGI and DEX."
+    ],
+    [
+      "h3",
+      "Factors affecting Attack Speed"
+    ],
+    [
+      "li",
+      "The player's class."
+    ],
+    [
+      "li",
+      "The player's weapon type."
+    ],
+    [
+      "li",
+      "Increasing AGI to gain higher Attack Speed. (DEX provides negligible Attack Speed increases)"
+    ],
+    [
+      "li",
+      "Wearing a shield decreases Attack Speed. The difference varies by class and is more dramatic at higher base Attack Speeds."
+    ],
+    [
+      "li",
+      "Some items, skills and equipments can either increase or decrease Attack Speed."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "ASPD Formula"
+    ],
+    [
+      "p",
+      "Each class has a Base ASPD (146 ~ 158) which is affected by the weapon (-50 ~ +2). Equipping a shield reduces ASPD by 5 ~ 10."
+    ],
+    [
+      "p",
+      "/ ASPD Penalty = [ 1 − { Job Base ASPD − 144 } ÷ 50 ]"
+    ],
+    [
+      "dd",
+      "Note: Limit down to a maximum of 0.96. Keep 2 decimals."
+    ],
+    [
+      "p",
+      "/ ASPD Correction = [ { √( 205 ) − √( AGI ) } ÷ 7.15 ]"
+    ],
+    [
+      "dd",
+      "Note: Round up to 3 decimals."
+    ],
+    [
+      "p",
+      "/ Equip ASPD % = [ { 195 − Base ASPD } × Total of Equip ASPD Mod ]"
+    ],
+    [
+      "dd",
+      "Note: Round down to 1 decimal."
+    ],
+    [
+      "p",
+      "/ Base ASPD = [ 200 − { 200 − ( Job Base ASPD + Shield Penalty − ASPD Correction + √[ AGI × 9.999 + DEX × 0.19212 ] × Aspd Penalty ) } × { 1 − Potion ASPD Mod − Skill ASPD Mod } ]"
+    ],
+    [
+      "dd",
+      "Note: Round down to 2 decimal."
+    ],
+    [
+      "p",
+      "/ Final ASPD = [ Base ASPD + { Equip ASPD % } + Equip ASPD Fixed ]"
+    ],
+    [
+      "h3",
+      "Links"
+    ],
+    [
+      "li",
+      "ASPD Tables (xls)"
+    ],
+    [
+      "li",
+      "[1]"
+    ],
+    [
+      "h2",
+      "Speed Modifiers"
+    ],
+    [
+      "p",
+      "Note: Non-percentage numbers are absolute modifiers. These ones are directly added to the ASPD at the end of the calculations."
+    ],
+    [
+      "p",
+      "The following items will affect ASPD:"
+    ],
+    [
+      "h3",
+      "Potion ASPD Modifiers"
+    ],
+    [
+      "dd",
+      "Main article: ASPD Potion."
+    ],
+    [
+      "p",
+      "Only the potion with greater effect will be put into consideration, they never stack to each other."
+    ],
+    [
+      "tr",
+      "Consumable Potions | Modifier | Additional notes"
+    ],
+    [
+      "tr",
+      "645.png Concentration Potion | 10% | "
+    ],
+    [
+      "tr",
+      "656.png Awakening Potion | 15% | "
+    ],
+    [
+      "tr",
+      "657.png Berserk Potion | 20% | "
+    ],
+    [
+      "tr",
+      "678.png Poison Bottle | 20% | Only for Assassin Cross , other classes will instantly die."
+    ],
+    [
+      "tr",
+      "12414.png Guarana Candy | 10% | Gives Concentration Potion effect and Increase AGI level 5."
+    ],
+    [
+      "tr",
+      "12437.png Enrich Celermine Juice | 10% | Because it is counted as Equipment ASPD , it stacks with the other potions."
+    ],
+    [
+      "h3",
+      "Skill ASPD Modifiers"
+    ],
+    [
+      "p",
+      "Only the skill with greater effect will be put into consideration, they never stack to each other."
+    ],
+    [
+      "tr",
+      "Skill | Max Modifier | Additional notes"
+    ],
+    [
+      "tr",
+      "Adrenaline Rush | 30% + 10% | 30% to self and 25% to party members. Must wield Axe or Mace . The 10% part is counted as Equipment ASPD ."
+    ],
+    [
+      "tr",
+      "Cavalier Mastery | 0% | -40% ~ 0%"
+    ],
+    [
+      "tr",
+      "Defending Aura | 0% | -20% ~ 0%"
+    ],
+    [
+      "tr",
+      "Determination | +4 | +0 ~ +4"
+    ],
+    [
+      "tr",
+      "Dragon Training | 0% | -20% ~ 0%"
+    ],
+    [
+      "tr",
+      "Frenzy | 30% | This skill doesn't stack with Twohand Quicken / One-Hand Quicken / Spear Quicken / Adrenaline Rush / Advanced Adrenaline Rush / Swing Dance ."
+    ],
+    [
+      "tr",
+      "Gatling Fever | 20% | 2% ~ 20%. Possibly bugged."
+    ],
+    [
+      "tr",
+      "Impressive Riff | 20% | 1% ~ 20%. It is counted as Equipment ASPD ."
+    ],
+    [
+      "tr",
+      "Increase AGI | 10% | 1% ~ 10%. It is counted as Equipment ASPD ."
+    ],
+    [
+      "tr",
+      "Last Stand | 20% | "
+    ],
+    [
+      "tr",
+      "Peco Peco Ride | -50% | Overriden by Cavalier Mastery ."
+    ],
+    [
+      "tr",
+      "Slow Grace | -30% | 3% ~ 30%"
+    ],
+    [
+      "tr",
+      "Solar, Lunar and Stellar Shadow | 30% | 3% ~ 30%. Possibly broken."
+    ],
+    [
+      "tr",
+      "Spear Quicken | 30% + 10% | Must wield Spear . The 10% part is counted as Equipment ASPD ."
+    ],
+    [
+      "tr",
+      "Stellar Protection | Var | [ ( B. Level + DEX + LUK ) ÷ 10 ]%"
+    ],
+    [
+      "tr",
+      "Study | 5% | 0.5% ~ 5%"
+    ],
+    [
+      "tr",
+      "Swing Dance | Var | [ ( 5 ~ 25 ) + Voice Lessons Skill Level ]%"
+    ],
+    [
+      "tr",
+      "Twohand Quicken | 30% + 10% | Must wield Two Handed Sword . The 10% part is counted as Equipment ASPD ."
+    ],
+    [
+      "h3",
+      "Equipment ASPD Modifiers"
+    ],
+    [
+      "h4",
+      "Standalone items"
+    ],
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "tr",
+      "Equipment | Base Modifier | Additional notes"
+    ],
+    [
+      "tr",
+      "32203.png Accelerator Chip [1] | +5% | "
+    ],
+    [
+      "tr",
+      "18180.png AC-B44-OS [2] | 7% | Grants mod when upgrade level is +7 or higher."
+    ],
+    [
+      "tr",
+      "22046.png Airship's Boots | +10% | "
+    ],
+    [
+      "tr",
+      "1191.png Alca Bringer | +0 | Grants +1 for every two upgrade levels."
+    ],
+    [
+      "tr",
+      "28921.png Anemos Shield [1] | 5% | Grants mod when upgrade level is +8 or higher and the users base Agi is 90 or higher."
+    ],
+    [
+      "tr",
+      "5897.png Ascendant Crown [1] | +5 | Grants mod to Super Novice class only."
+    ],
+    [
+      "tr",
+      "1232.png Assassin Dagger | 2% | "
+    ],
+    [
+      "tr",
+      "28320.png Assassin's Despair | +1 | "
+    ],
+    [
+      "tr",
+      "1425.png Assaulter Spear | 20% | Grants mod to Crusader class only."
+    ],
+    [
+      "tr",
+      "4425.png Atroce Card | 100% | 1% chance to grant mod for 5 seconds when attacked. Weapon card. (MvP)"
+    ],
+    [
+      "tr",
+      "2910.png Bakonawa Agimat Tattoo | 10% | "
+    ],
+    [
+      "tr",
+      "20860.png Battle Surcoat [1] | 3% | Grants additional 3% when upgrade level is +7 or higher. Also grants additional 3% when upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "21047.png Beam Claymore-OS [2] | 7% | Grants mod when upgrade level is +7 or higher."
+    ],
+    [
+      "tr",
+      "4466.png Beholder Master Card | +0 | If compounded to bow, if upgrade level is +10 or higher, Aspd + 1. If upgrade level is +14 or higher, additional Aspd + 1."
+    ],
+    [
+      "tr",
+      "1814.png Berserk Claw 1816.png Berserk Claw [1] | 12% | "
+    ],
+    [
+      "tr",
+      "1920.png Berserk Guitar | 100% | "
+    ],
+    [
+      "tr",
+      "28618.png Book of the Sun God [4] | 0% | Grants +1% for each upgrade level."
+    ],
+    [
+      "tr",
+      "32019.png Boost Lance-OS [2] | 3% | Grants additional 7% when upgrade level is +7 or higher."
+    ],
+    [
+      "tr",
+      "2790.png Bradium Brooch [1] | 2% | "
+    ],
+    [
+      "tr",
+      "1862.png Burning Knuckle-OS [2] | 7% | Grants mod when upgrade level is +7 or higher."
+    ],
+    [
+      "tr",
+      "13493.png Cannon Rapier-OS [2] | 7% | Grants mod when upgrade level is +7 or higher."
+    ],
+    [
+      "tr",
+      "1484.png Cardo [1] | -10% | "
+    ],
+    [
+      "tr",
+      "4368.png Cecil Damon Card | 5% | Weapon card."
+    ],
+    [
+      "tr",
+      "28513.png Celine's Brooch [1] | +1 | "
+    ],
+    [
+      "tr",
+      "4595.png Cenere Card | +0 | Aspd + 2% for every 10 base Agi."
+    ],
+    [
+      "tr",
+      "28629.png Circuit Board-OS [2] | 7% | Grants mod when upgrade level is +7 or higher."
+    ],
+    [
+      "tr",
+      "13405.png Curved Sword [2] | 10% | "
+    ],
+    [
+      "tr",
+      "470025.png Cute Little Boar Shoes | +0 | Grants + 5% per level of Hiss known."
+    ],
+    [
+      "tr",
+      "2465.png Dance Shoes | 2% | "
+    ],
+    [
+      "tr",
+      "2780.png Dark Knight Glove (Type 1) | 2% | Chance to grant mod for 10 seconds when attacking."
+    ],
+    [
+      "tr",
+      "18540.png Demon Mask | 1% | Also grants +9% in a combo (see below)."
+    ],
+    [
+      "tr",
+      "19329.png Devil's Hand | 10% | Grants additional 5% when upgrade level is +7 or higher. Also grants additional 5% when upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "4142.png Doppelganger Card | 10% | Weapon card. (MvP)"
+    ],
+    [
+      "tr",
+      "1370.png Doom Slayer 1371.png Doom Slayer [1] | -40% | "
+    ],
+    [
+      "tr",
+      "18630.png Drooping Alicel | 100% | Chance to grant mod for 7 seconds when upgrade level is +7 or higher."
+    ],
+    [
+      "tr",
+      "4465.png Fanat Card | +0 | If compounded to Two Handed Sword, if upgrade level is +10 or higher, Aspd + 1. If upgrade level is +14 or higher, additional Aspd + 1."
+    ],
+    [
+      "tr",
+      "19024.png Feathers of Protection | 5% | Also grants +5% when base VIT is 108 or higher."
+    ],
+    [
+      "tr",
+      "22047.png Felrock's Boots | 5% | Grants additional 5% when upgrade level is +7 or higher. Grants additional 5% when upgrade level is +9 or higher. Also grants additional +1 when upgrade level is +12 or higher."
+    ],
+    [
+      "tr",
+      "5664.png Filir's Pinions | 2% | "
+    ],
+    [
+      "tr",
+      "5210.png Flapping Angel Wings | 3% | "
+    ],
+    [
+      "tr",
+      "28916.png Gaia Shield [1] | 5% | Grants mod when upgrade level is +8 or higher and the users base Agi is 90 or higher."
+    ],
+    [
+      "tr",
+      "19263.png General Helm [1 ] | 10% | Grants mod when upgrade level is +7 or higher. Also grants additional +1 when upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "1387.png Giant Axe [1] | 3% | Grants mod when base STR is 96 or higher."
+    ],
+    [
+      "tr",
+      "18110.png Giant Crossbow [2] | +1 | Grants mod when base AGI is 120."
+    ],
+    [
+      "tr",
+      "2772.png Glorious Ring | 5% | "
+    ],
+    [
+      "tr",
+      "1281.png Glorious Bloody Roar | 100% | 7% chance to grant mod for 3 seconds when attacking, and when upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "1310.png Glorious Cleaver | 5% | Grants mod when upgrade level is +6 or higher."
+    ],
+    [
+      "tr",
+      "13416.png Glorious Flamberge | 5% | Grants mod when upgrade level is +7 or higher."
+    ],
+    [
+      "tr",
+      "13179.png Glorious Grenade Launcher | 20% | 20% chance to grant mod for 20 seconds when attacking, and when upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "1282.png Glorious Jamadhar | 100% | 7% chance to grant mod for 3 seconds when attacking, and when upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "1546.png Glorious Morning Star | 5% | Grants mod when upgrade level is +6 or higher."
+    ],
+    [
+      "tr",
+      "1426.png Glorious Spear | 10% | Grants mod when upgrade level is +6 or higher."
+    ],
+    [
+      "tr",
+      "1376.png Heart Breaker [1] | 5% | "
+    ],
+    [
+      "tr",
+      "5481.png Hermode Cap | 10% | "
+    ],
+    [
+      "tr",
+      "2576.png Heroic Backpack [1] | 8% | Grants mod when upgrade level is +7 or higher. Also grants absolute +1 when upgrade level is +9 or higher. Must have base AGI 90 or higher in all cases."
+    ],
+    [
+      "tr",
+      "15098.png Hero Target Suit [1] | +1 | "
+    ],
+    [
+      "tr",
+      "4362.png Howard Alt-Eisen Card | -5% | Weapon card."
+    ],
+    [
+      "tr",
+      "1377.png Hurricane Fury [1] | 1% | Grants +1% for each upgrade level."
+    ],
+    [
+      "tr",
+      "15376.png Illusion Armor Type A [1] | 10% | Grants mod when upgrade level is +7 or higher."
+    ],
+    [
+      "tr",
+      "20933.png Illusion Engine Wing Type A [1] | 5% | Grants mod when upgrade level is +7 or higher."
+    ],
+    [
+      "tr",
+      "18823.png Imperial Feather | 1% | Additional Aspd + 1%, if the users base Agi is 108 or higher. Aspd + 1, if the users base Agi is 108 or higher."
+    ],
+    [
+      "tr",
+      "1837.png Iron Nail [1] | -5% | Grants +1% per 2 upgrade levels."
+    ],
+    [
+      "tr",
+      "18908.png Isabella Red Ear [1] | +1 | Grants mod when upgrade level is +9 or higher. Also grants additional + 1 per 2 upgrade levels of the item past the upgrade level of +9."
+    ],
+    [
+      "tr",
+      "13039.png Ivory Knife [2] | 3% | "
+    ],
+    [
+      "tr",
+      "1483.png Ivory Lance [1] | 3% | "
+    ],
+    [
+      "tr",
+      "1737.png Ixion Wings [1] | 7% | Grants mod for 7 seconds when attacked. Chance is upgrade level based."
+    ],
+    [
+      "tr",
+      "470027.png Juggernaut | +0 | Grants + 20% per level of Fallen Angel known."
+    ],
+    [
+      "tr",
+      "28010.png Juliette D Rachel [2] | +0 | Grants +1% for each upgrade level."
+    ],
+    [
+      "tr",
+      "13165.png Jungle Carbine 13166.png Jungle Carbine [1] | 10% | "
+    ],
+    [
+      "tr",
+      "13009.png Kamaitachi | 3% | "
+    ],
+    [
+      "tr",
+      "2388.png Kandura [1] | 2% | "
+    ],
+    [
+      "tr",
+      "28503.png Keraunos [1] | 5% | "
+    ],
+    [
+      "tr",
+      "28501.png Kirin Horn [1] | 2% | Also grants +5% when base AGI is 100 or higher."
+    ],
+    [
+      "tr",
+      "1565.png Ledger of Death [2] | 1% | Grants +1% for each upgrade level."
+    ],
+    [
+      "tr",
+      "5589.png Leo Diadem | 3% | Grants mod when upgrade level is +7 or higher."
+    ],
+    [
+      "tr",
+      "13170.png Lever Action Rifle [2] | -5% | "
+    ],
+    [
+      "tr",
+      "20922.png Leviathan Muffler [1] | +0 | For every upgrade level of Leviathan Muffler [1], Aspd + 1%"
+    ],
+    [
+      "tr",
+      "21018.png Lindy Hop [2] | +0 | Grants +1% for each upgrade level."
+    ],
+    [
+      "tr",
+      "5948.png Loki Assassin Mask | 10% | Also decreases ATK/MATK by 10%."
+    ],
+    [
+      "tr",
+      "13163.png Long Barrel 13164.png Long Barrel [1] | -3% | "
+    ],
+    [
+      "tr",
+      "1544.png Lunakaligo [3] | 4% | Grants mod when base STR is 77 or higher."
+    ],
+    [
+      "tr",
+      "28901.png Mad Bunny Shield | +3 | "
+    ],
+    [
+      "tr",
+      "18793.png Magician's Night Cap | +5 | "
+    ],
+    [
+      "tr",
+      "1165.png Masamune | +2 | "
+    ],
+    [
+      "tr",
+      "2725.png Medal of Honor (Merchant) | 10% | "
+    ],
+    [
+      "tr",
+      "18597.png Mercury Riser [1] | 3% | Also grants +2% when upgrade level is +7 and +8, and +4% when it's +9 or higher."
+    ],
+    [
+      "tr",
+      "28038.png Meuchler-OS [2] | 7% | Grants mod when upgrade level is +7 or higher."
+    ],
+    [
+      "tr",
+      "5752.png Midas Whisper [1] | +1 | Grants mod when base STR is 120."
+    ],
+    [
+      "tr",
+      "18987.png Midgard Serpent Hat [1] | +1 | Grants mod when upgrade level is +7 or higher."
+    ],
+    [
+      "tr",
+      "20952.png Mysterious Muffler [1] | +0 | If upgrade level is +7 or higher, additional Aspd + 1. If upgrade level is +9 or higher, additional Aspd + 1."
+    ],
+    [
+      "tr",
+      "1530.png Mjolnir | 10% | Godly Item."
+    ],
+    [
+      "tr",
+      "1164.png Muramasa | 8% | "
+    ],
+    [
+      "tr",
+      "28951.png Nero Shield [1] | 5% | Grants mod when upgrade level is +8 or higher and the users base Agi is 90 or higher."
+    ],
+    [
+      "tr",
+      "18982.png Old Bone Circlet [1] | +0 | Grants +1% for each upgrade level."
+    ],
+    [
+      "tr",
+      "18983.png Old Casket of Protection [1] | +0 | Grants +1 for each 5 upgrade level."
+    ],
+    [
+      "tr",
+      "18973.png Old Driver Band [1] | +0 | Grants +1 for each 5 upgrade level."
+    ],
+    [
+      "tr",
+      "18974.png Old Driver Band (Yellow) [1] | +0 | Grants +1 for each 5 upgrade level."
+    ],
+    [
+      "tr",
+      "18971.png Old Rune Circlet [1] | +0 | Grants +1 for each 5 upgrade level."
+    ],
+    [
+      "tr",
+      "4631.png Owl Viscount Card | 3% | "
+    ],
+    [
+      "tr",
+      "5286.png Pecopeco Hairband | -10% | "
+    ],
+    [
+      "tr",
+      "18657.png Pegasus Ear Wing | 1% | + 2% Aspd for Base Lv 100 characters. + 3% Aspd for Base Lv 150 characters."
+    ],
+    [
+      "tr",
+      "22189.png Pilgrim Shoes | +0 | Grants + 4% per level of Cantocandidus known."
+    ],
+    [
+      "tr",
+      "32206.png Prontera Militia Glove [1] | 5% | "
+    ],
+    [
+      "tr",
+      "24047.png Rapid Shadow Pendant | 1% | If upgrade level is +7 or higher, additional Aspd + 1%. If upgrade level is +9 or higher, additional Aspd + 2%."
+    ],
+    [
+      "tr",
+      "28484.png Rebellion's Scarf [1] | +0 | Grants + 2% per level of Mass Spiral known."
+    ],
+    [
+      "tr",
+      "28561.png Ring of Hero [1] | 10% | "
+    ],
+    [
+      "tr",
+      "4679.png Rune Knight Seyren Card | +2 | If used by Rune Knight."
+    ],
+    [
+      "tr",
+      "1560.png Sage's Diary [2] | 5% | Grants mod if base STR is 50 or higher."
+    ],
+    [
+      "tr",
+      "5739.png Sagittarius Crown | 2% | Grants mod when upgrade level is +7 or higher."
+    ],
+    [
+      "tr",
+      "5676.png Scorpio Crown | 3% | Also grants +2% when upgrade level is +8 and +9, and +4% when it's +10 or higher."
+    ],
+    [
+      "tr",
+      "2730.png Seal of Continental Guard [1] | 3% | "
+    ],
+    [
+      "tr",
+      "28485.png Shinobi Sash H [1] | 5% | "
+    ],
+    [
+      "tr",
+      "5748.png Sniper Goggle [1] | +1 | Grants mod when base AGI is 120."
+    ],
+    [
+      "tr",
+      "4575.png Soheon Card | +0 | Aspd + 1, if compounded to upgrade level +10 or higher Dagger. If Dagger upgrade level is +14 or higher, additional Aspd + 1."
+    ],
+    [
+      "tr",
+      "16039.png Spoon [1] | +10 | "
+    ],
+    [
+      "tr",
+      "28506.png Storm Stone [1] | 5% | "
+    ],
+    [
+      "tr",
+      "22043.png Supplement Part Agi [1] | 6% | Also grants +1% when upgrade level is +4 or higher."
+    ],
+    [
+      "tr",
+      "22145.png Tengu Shoes | +0 | Grants + 2% per level of Gentle Touch-Convert known."
+    ],
+    [
+      "tr",
+      "2770.png Thief Figure | 3% | Grants mod to Thief class only."
+    ],
+    [
+      "tr",
+      "13168.png Thunder P [1] 13169.png Thunder P [2] | 20% | "
+    ],
+    [
+      "tr",
+      "18892.png UFO Poring Hat [1] | 5% | Grants mod when upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "16089.png Ultio-OS [2] | 7% | Grants mod when upgrade level is +7 or higher."
+    ],
+    [
+      "tr",
+      "1280.png Valorous Carnage Katar | 5% | "
+    ],
+    [
+      "tr",
+      "18113.png Vellum Arbalest | -5 | Only during PvP & WoE ."
+    ],
+    [
+      "tr",
+      "13072.png Vellum Damascus | ? | Grants bonus for each upgrade level. Only during PvP & WoE ."
+    ],
+    [
+      "tr",
+      "1293.png Vellum Jamadhar | ? | Grants bonus for each upgrade level. Only during PvP & WoE ."
+    ],
+    [
+      "tr",
+      "16020.png Vellum Stunner | ? | Grants bonus for each upgrade level. Only during PvP & WoE ."
+    ],
+    [
+      "tr",
+      "28575.png Verus Core [1] | 10% | "
+    ],
+    [
+      "tr",
+      "5598.png Virgo Crown | 1% | "
+    ],
+    [
+      "tr",
+      "5599.png Virgo Diadem [1] | 3% | "
+    ],
+    [
+      "tr",
+      "13107.png Wasteland's Outlaw [2] | 1% | Grants +1% for each 14 base AGI"
+    ],
+    [
+      "tr",
+      "1307.png Windhawk | 5% | "
+    ],
+    [
+      "tr",
+      "28560.png Yin Yang Talisman [1] | 5% | "
+    ],
+    [
+      "h4",
+      "Combination items"
+    ],
+    [
+      "tr",
+      "Set | Modifier | Additional notes"
+    ],
+    [
+      "tr",
+      "2702.png Bison Horn [1] 2124.png Thorny Buckler [1] | 10% | Think carefully before using this set, because the shield will penalize ASPD."
+    ],
+    [
+      "tr",
+      "18540.png Demon Mask - EITHER - 5072.png Incubus Horns - OR - 5066.png Succubus Horns | 9% | Combo mod adds to Demon Mask base mod. (1%)"
+    ],
+    [
+      "tr",
+      "2716.png Librarian Glove [1] 2717.png Pocket Watch - EITHER - 1572.png Principles of Magic [2] - OR - 1573.png Ancient Magic [2] | 5% | "
+    ],
+    [
+      "tr",
+      "2479.png White Wing Boots [1] 2890.png White Wing Brooch 2580.png White Wing Manteau 15042.png White Wing Suit [1] | +2 | "
+    ],
+    [
+      "tr",
+      "Thief Card Set | 5% | "
+    ],
+    [
+      "tr",
+      "Celine's Brooch & Evil Spirit Glove Set | +2 | "
+    ],
+    [
+      "tr",
+      "Celine's Brooch Type K & Evil Spirit Glove Set | +1 | "
+    ],
+    [
+      "tr",
+      "Giant Snake Breath & Giant Faceworm Snake Skin Set | +0 | + 3% for every 20 base Agi."
+    ],
+    [
+      "tr",
+      "Flying Galapago & Gryphon Card Set | +3% and +1 | If compounded to an upgrade level of +10 or higher bow type weapon, additional Aspd + 1."
+    ],
+    [
+      "tr",
+      "Gambler's Seal & Heart Card in Mouth Set | +1 | Grants additional + 1, if the users base Luk is 108 or higher. Also grants additional + 2, if the users base Luk is 120 or higher."
+    ],
+    [
+      "tr",
+      "Illusion Armor Type B & Illusion Engine Wing Type A Set | 10% | "
+    ],
+    [
+      "tr",
+      "Illusion Armor Type B & Illusion Leg Type A Set | 5% | "
+    ],
+    [
+      "tr",
+      "Illusion Shoes & Illusion Spectral Spear Set | 8% | "
+    ],
+    [
+      "tr",
+      "Imperial Feather & Royal Guard Necklace Set | 3% | Additional Aspd + 5%, if the users base Agi is 108 or higher. Additional Aspd + 7%, if the users base Agi is 120 or higher."
+    ],
+    [
+      "tr",
+      "Mob Scarf Set | +0 | + 5% for every combined sum of 80 base Agi and Vit."
+    ],
+    [
+      "tr",
+      "New Year Hairpin & Shinobi Card Set | +0 | Grants +1% per upgrade level of New Year Hairpin."
+    ],
+    [
+      "tr",
+      "Witch's Pumpkin Hat & Hahoe Mask Set | +10% | "
+    ],
+    [
+      "tr",
+      "Yin Yang Talisman, Sealed Magic Sword, & Ultralight Magic Shield Set / Yin Yang Talisman, Sealed Evil Sword, & Ultralight Magic Shield Set / Yin Yang Talisman, Sealed Maximum Sword, & Ultralight Magic Shield Set | +0 | Additional Aspd + 4% per upgrade level of the weapon."
+    ],
+    [
+      "h4",
+      "Enchantment"
+    ],
+    [
+      "tr",
+      "Enchant Name | Modifier | Additional notes"
+    ],
+    [
+      "tr",
+      "ASPD | 4-10%, +1 | "
+    ],
+    [
+      "tr",
+      "Master Archer | 1-10% | "
+    ],
+    [
+      "tr",
+      "Special Stats | +1 | If upgrade level is +12 or higher"
+    ],
+    [
+      "h2",
+      "Hits per Second"
+    ],
+    [
+      "figcaption",
+      "Hyperbolic ASPD"
+    ],
+    [
+      "figcaption",
+      "More detailed graph to 193 aspd"
+    ],
+    [
+      "tr",
+      "Number of Hits | ASPD Required"
+    ],
+    [
+      "tr",
+      "7 | 193"
+    ],
+    [
+      "tr",
+      "6 | 192"
+    ],
+    [
+      "tr",
+      "5 | 190"
+    ],
+    [
+      "tr",
+      "4 | 188"
+    ],
+    [
+      "tr",
+      "3 | 184"
+    ],
+    [
+      "tr",
+      "2 | 175"
+    ],
+    [
+      "tr",
+      "1 | 150"
+    ],
+    [
+      "p",
+      "Hits/sec. ="
+    ],
+    [
+      "li",
+      "[ 50 ÷ ( 200 − Final ASPD ) ]"
+    ],
+    [
+      "li",
+      "[ 50 ÷ Delay ]"
+    ],
+    [
+      "li",
+      "[ 1 ÷ Time Between Attacks ]"
+    ],
+    [
+      "div",
+      "This quest/feature is only available or customized on iRO.Players on other servers should note that some of the following information may not be applicable to their server."
+    ],
+    [
+      "tr",
+      "Hits / Second | ASPD Required"
+    ],
+    [
+      "tr",
+      "7.14 | 193"
+    ],
+    [
+      "tr",
+      "6.66 | 192"
+    ],
+    [
+      "tr",
+      "6.25 | 191"
+    ],
+    [
+      "tr",
+      "5.88 | 190"
+    ],
+    [
+      "tr",
+      "5.55 | 189"
+    ],
+    [
+      "tr",
+      "5.26 | 188"
+    ],
+    [
+      "tr",
+      "5 | 187"
+    ],
+    [
+      "tr",
+      "4.76 | 186"
+    ],
+    [
+      "tr",
+      "4.54 | 185"
+    ],
+    [
+      "tr",
+      "4.34 | 184"
+    ],
+    [
+      "tr",
+      "4.16 | 183"
+    ],
+    [
+      "tr",
+      "4 | 182"
+    ],
+    [
+      "tr",
+      "3.84 | 181"
+    ],
+    [
+      "tr",
+      "3.70 | 180"
+    ],
+    [
+      "tr",
+      "3.57 | 179"
+    ],
+    [
+      "tr",
+      "3.44 | 178"
+    ],
+    [
+      "tr",
+      "3.33 | 177"
+    ],
+    [
+      "tr",
+      "3.22 | 176"
+    ],
+    [
+      "tr",
+      "3.12 | 175"
+    ],
+    [
+      "tr",
+      "2.70 | 170"
+    ],
+    [
+      "tr",
+      "2.12 | 160"
+    ],
+    [
+      "tr",
+      "1.75 | 150"
+    ],
+    [
+      "tr",
+      "1.21 | 125"
+    ],
+    [
+      "tr",
+      "0.93 | 100"
+    ],
+    [
+      "p",
+      "Hits/sec. ="
+    ],
+    [
+      "li",
+      "1000 / ((200 - ASPD) * 10 + 70)"
+    ],
+    [
+      "p",
+      "ASPD represents Attack Speed as a hyperbolic function (different from exponential function) that approaches infinite hits per second as ASPD gets close to 200."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

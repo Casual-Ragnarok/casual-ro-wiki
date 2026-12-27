@@ -1,0 +1,61 @@
+{
+  "url": "https://irowiki.org/wiki/RES",
+  "revision": 87171,
+  "history": "https://irowiki.org/wiki/RES?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "RES is another layer of defense that reduces physical damage taken. RES behaves very similarly to Hard DEF but the value is slightly less effective. It is only commonly seen in Lv.200+ content."
+    ],
+    [
+      "p",
+      "RES is primarily gained from Level 2 Armor and STA stat."
+    ],
+    [
+      "h2",
+      "Formula"
+    ],
+    [
+      "p",
+      "Similar to Hard defense, RES reduce physical damage multiplicatively. This reduction is applied before skill multiplier."
+    ],
+    [
+      "li",
+      "Damage after RES = Damage × [(2000 + RES) ÷ (2000 + RES × 5)]"
+    ],
+    [
+      "h2",
+      "Bypassing RES"
+    ],
+    [
+      "p",
+      "Skills that naturally treat Hard DEF as Soft DEF such as Dragon Breath / Dragon Water Breath, Cart Cannon, Arm Cannon, Dragonic Breath, and Spark Blaster will also not receive reduction from targets' RES."
+    ],
+    [
+      "p",
+      "The amount bypassed cannot exceed 50%."
+    ],
+    [
+      "li",
+      "Cardinal's skill Argutus Telum provides 25% bypass."
+    ],
+    [
+      "li",
+      "Shadow Cross's skill Potent Venom provides 30% bypass."
+    ],
+    [
+      "h2",
+      "See Also"
+    ],
+    [
+      "li",
+      "MRES"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

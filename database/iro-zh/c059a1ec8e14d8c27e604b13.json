@@ -1,0 +1,17 @@
+{
+  "revision": 87172,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "MRES是另一层防御,可以减少所摄入的神奇破坏. MRES的行为与Hard MDEF非常相似,但值稍低. 其仅常见于Lv.200+内容中.",
+    "MRES主要从等级 2装甲和WIS stat获得.",
+    "公式",
+    "与\"硬魔法\"防御类似,MRES以多种方式减少魔法破坏.",
+    "Damage after MRES = Damage × [(2000 + MRES) ÷ (2000 + MRES × 5)]",
+    "绕过 MRES",
+    "数量绕过时,不能超过50%.",
+    "枢机主教的技巧Argutus Vita提供25%的绕行.",
+    "另见",
+    "RES 资源",
+    "/"
+  ]
+}

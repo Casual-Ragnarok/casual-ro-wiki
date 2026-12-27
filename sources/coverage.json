@@ -1,14 +1,14 @@
 {
   "counts": {
     "摘要": 75,
-    "结构数据": 2155,
-    "目录索引": 49
+    "结构数据": 2201,
+    "目录索引": 57
   },
-  "tables": 2326,
-  "coordinates": 5204,
+  "tables": 2328,
+  "coordinates": 5248,
   "entity_counts": {
-    "item": 5598,
-    "monster": 859
+    "item": 5892,
+    "monster": 867
   },
   "unavailable": [],
   "no_supported_fields": [],
@@ -54,26 +54,26 @@
     "https://i.imgur.com/llllI7r.png",
     "https://imgc.gnjoy.com/ufile/common/2018/10/24/024006_7Jj2hxCu.png"
   ],
-  "image_pages": 2161,
+  "image_pages": 2192,
   "kro_pages_missing_images": [],
   "kro_external": [],
   "map_external": [],
   "kro_screenshots": 502,
   "kro_unresolved": {},
   "images": {
-    "references": 44211,
-    "unique_urls": 13552,
-    "offline_unique": 8085,
-    "offline_icon_ids": 5163,
+    "references": 46621,
+    "unique_urls": 13856,
+    "offline_unique": 8172,
+    "offline_icon_ids": 5380,
     "unresolved_urls": 0,
     "unresolved_pages": 0,
     "external_by_host": {}
   },
   "lookup": {
-    "items": 5906,
+    "items": 6140,
     "monsters": 802,
     "shops": 65,
-    "guides": 1185,
+    "guides": 1227,
     "items_with_drops": 2026,
     "items_with_drop_hints": 314,
     "items_with_special": 49,
@@ -81,7 +81,7 @@
     "items_with_recipe": 22,
     "items_with_rewards": 385,
     "items_with_required": 555,
-    "mentions_only": 3229,
+    "mentions_only": 3463,
     "drop_links": 4890,
     "spawn_records": 2367,
     "map_ids": 364,
@@ -94,6 +94,8 @@
     "missing_shops": [],
     "missing_monsters": [
       "1288",
+      "1399",
+      "1502",
       "1815",
       "1873",
       "1879",
@@ -116,6 +118,7 @@
       "20365",
       "20386",
       "20387",
+      "2040",
       "20521",
       "20522",
       "20523",
@@ -191,12 +194,16 @@
       "3662",
       "368",
       "3731",
+      "3757",
+      "3758",
       "3790",
+      "3796",
       "3799",
       "3800",
       "3801",
       "3802",
       "3803",
+      "3804",
       "3810",
       "3881",
       "3901",
@@ -207,17 +214,17 @@
     ]
   },
   "iro_text": {
-    "links": 2226,
-    "redirects_merged": 20,
+    "links": 2312,
+    "redirects_merged": 52,
     "image_only": [
       "iro.link.Episode_Ragnarok"
     ],
-    "pages": 2205,
-    "blocks": 122269,
-    "normalized_blocks": 23546,
-    "reviewed_blocks": 786,
-    "unique_revisions": 2150,
-    "bilingual": 2205,
+    "pages": 2259,
+    "blocks": 127951,
+    "normalized_blocks": 23750,
+    "reviewed_blocks": 788,
+    "unique_revisions": 2204,
+    "bilingual": 2259,
     "short_references": [
       "iro.link.2022_Happy_Egg_Festival",
       "iro.link.EDDA_Arunafeltz_Half_Moon_in_the_Daylight",
@@ -227,29 +234,31 @@
       "iro.link.Area_of_Effect",
       "iro.link.NPC",
       "iro.link.NPC_ALLHEAL",
+      "iro.link.Para_Market",
       "iro.link.Quest_Skills",
+      "iro.link.Town",
       "iro.link.Support"
     ],
-    "zh_routes": 119
+    "zh_routes": 121
   },
   "job_documents": {
     "files": 96,
     "pages": 713
   },
   "walkthroughs": {
-    "pages": 209,
-    "routes": 247,
-    "steps": 1203,
+    "pages": 211,
+    "routes": 249,
+    "steps": 1210,
     "by_source": {
       "本服流程 · CasualRO 0101": 70,
-      "iRO Wiki · 国际服社区资料": 119,
+      "iRO Wiki · 国际服社区资料": 121,
       "ro-docs · 社区流程": 4,
       "本服流程 · CasualRO 0204": 19,
       "rAthena 复兴版 · 任务技能": 35
     },
     "missing_job_guides": [],
     "pending_by_category": {
-      "任务相关": 369,
+      "任务相关": 370,
       "副本相关": 54,
       "日常相关": 55,
       "准入相关": 45,

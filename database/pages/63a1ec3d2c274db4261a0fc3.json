@@ -1,0 +1,203 @@
+{
+  "sections": [
+    {
+      "title": "Card",
+      "anchor": "Card"
+    },
+    {
+      "title": "Headgear",
+      "anchor": "Headgear"
+    },
+    {
+      "title": "Armor",
+      "anchor": "Armor"
+    },
+    {
+      "title": "Weapon",
+      "anchor": "Weapon"
+    },
+    {
+      "title": "Shield",
+      "anchor": "Shield"
+    },
+    {
+      "title": "Garment",
+      "anchor": "Garment"
+    },
+    {
+      "title": "Shoes",
+      "anchor": "Shoes"
+    },
+    {
+      "title": "Accessory",
+      "anchor": "Accessory"
+    },
+    {
+      "title": "Card Sets",
+      "anchor": "Card_Sets"
+    },
+    {
+      "title": "Equipment",
+      "anchor": "Equipment"
+    },
+    {
+      "title": "Headgear",
+      "anchor": "Headgear_2"
+    },
+    {
+      "title": "Armor",
+      "anchor": "Armor_2"
+    },
+    {
+      "title": "Weapon",
+      "anchor": "Weapon_2"
+    },
+    {
+      "title": "Shield",
+      "anchor": "Shield_2"
+    },
+    {
+      "title": "Garment",
+      "anchor": "Garment_2"
+    },
+    {
+      "title": "Shoes",
+      "anchor": "Shoes_2"
+    },
+    {
+      "title": "Accessory",
+      "anchor": "Accessory_2"
+    },
+    {
+      "title": "Equipment Sets",
+      "anchor": "Equipment_Sets"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Monster",
+    "Player",
+    "Critical",
+    "Brute",
+    "Plant",
+    "Insect",
+    "SP",
+    "Experience",
+    "HP",
+    "Card_Sets",
+    "Defense",
+    "Demon",
+    "Coma",
+    "Sacrament",
+    "Gentle_Touch-Revitalize",
+    "Equipment_Sets"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/27328.png",
+      "alt": "27328.png",
+      "section": "Card Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4066.png",
+      "alt": "4066.png",
+      "section": "Card Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400006.png",
+      "alt": "400006.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4066.png",
+      "alt": "4066.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Demi_Human",
+  "revision": 78067,
+  "fetched": "2026-12-27T10:40:20+00:00",
+  "fields": [],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "4246": "Assaulter Card",
+      "4125": "Deviace Card",
+      "4035": "Hydra Card",
+      "4329": "Phendark Card",
+      "4474": "Zakudam Card",
+      "4058": "Thara Frog Card",
+      "4245": "Am Mut Card",
+      "4441": "Fallen Bishop Card",
+      "4435": "Zombie Slaughter Card",
+      "4154": "Dumpling Kid Card",
+      "529": "Candy",
+      "530": "Candy Cane",
+      "4256": "Orc Archer Card",
+      "12034": "Box of Panting",
+      "4436": "Ragged Zombie Card",
+      "4587": "Tiyanak Card",
+      "27328": "Living Death Card",
+      "4066": "Orc Warrior Card",
+      "5363": "Abysmal Knight Helm [1",
+      "5137": "Alice Doll [1",
+      "5341": "Bennit Doll Hat [1",
+      "5172": "Beret",
+      "5949": "Bra Hat",
+      "5410": "Brown Paperbag Hat",
+      "18600": "Cat Ear Beret [1",
+      "5340": "Defolty Doll Hat [1",
+      "18630": "Drooping Alicel",
+      "5170": "Feather Beret",
+      "5374": "Gigantic Magestic Goat",
+      "18670": "Handkerchief in Mouth",
+      "18909": "Isabella Brown Ear [1",
+      "18910": "Isabella Blue Ear [1",
+      "18987": "Midgard Serpent Hat [1",
+      "2289": "Poo Poo Hat",
+      "18601": "Red Pom Band [1",
+      "5342": "Sorin Doll Hat [1",
+      "5343": "Telling Doll Hat [1",
+      "5345": "W Doll Hat [1",
+      "5314": "Hockey Mask",
+      "18787": "Goal Tender Mask",
+      "18729": "RWC2012 MVP Hat",
+      "15249": "Antonio's Coat [1]",
+      "15169": "Kardui Robe [1]",
+      "15420": "Icefall Dress",
+      "1228": "Combat Knife",
+      "1233": "Exorciser",
+      "1827": "Glorious Fist",
+      "1369": "Guillotine",
+      "1565": "Ledger of Death [2]",
+      "1527": "Quadrille",
+      "1672": "Safety Rod",
+      "20846": "Temporal Manteau [1]",
+      "20707": "Kirin Wing",
+      "20922": "Leviathan Muffler [1]",
+      "20942": "Manteau of Guardsman [1]",
+      "20931": "Prism Rangers Scarf",
+      "20701": "Skin of Ladon [1]",
+      "22016": "Assassin's Shoes",
+      "22106": "Giant Boots [1]",
+      "22189": "Pilgrim Shoes",
+      "22145": "Tengu Shoes",
+      "28501": "Kirin Horn [1]",
+      "32206": "Prontera Militia Glove [1]"
+    }
+  }
+}

@@ -1,0 +1,994 @@
+{
+  "sections": [
+    {
+      "title": "Description",
+      "anchor": "Description"
+    },
+    {
+      "title": "Note",
+      "anchor": "Note"
+    },
+    {
+      "title": "Calculation",
+      "anchor": "Calculation"
+    },
+    {
+      "title": "Modifiers",
+      "anchor": "Modifiers"
+    },
+    {
+      "title": "Headgear",
+      "anchor": "Headgear"
+    },
+    {
+      "title": "Armor",
+      "anchor": "Armor"
+    },
+    {
+      "title": "Weapon",
+      "anchor": "Weapon"
+    },
+    {
+      "title": "Shield",
+      "anchor": "Shield"
+    },
+    {
+      "title": "Garment",
+      "anchor": "Garment"
+    },
+    {
+      "title": "Footgear",
+      "anchor": "Footgear"
+    },
+    {
+      "title": "Accessory",
+      "anchor": "Accessory"
+    },
+    {
+      "title": "Costume",
+      "anchor": "Costume"
+    },
+    {
+      "title": "Consumable",
+      "anchor": "Consumable"
+    },
+    {
+      "title": "Pet",
+      "anchor": "Pet"
+    },
+    {
+      "title": "Skill",
+      "anchor": "Skill"
+    },
+    {
+      "title": "Enchant",
+      "anchor": "Enchant"
+    },
+    {
+      "title": "Setup Examples",
+      "anchor": "Setup_Examples"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "FLEE",
+    "Monsters",
+    "Super_Novice",
+    "Tuna_Party",
+    "Taekwon",
+    "LUK",
+    "Novice",
+    "Monk",
+    "Mage",
+    "Archer",
+    "Acolyte",
+    "Thief",
+    "Swordman",
+    "Pet",
+    "Perfect_Tablature",
+    "Masquerade-Unlucky"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/450427.png",
+      "alt": "450427.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5968.png",
+      "alt": "5968.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4343.png",
+      "alt": "4343.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5402.png",
+      "alt": "5402.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5973.png",
+      "alt": "5973.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15166.png",
+      "alt": "15166.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1223.png",
+      "alt": "1223.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15147.png",
+      "alt": "15147.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15146.png",
+      "alt": "15146.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4001.png",
+      "alt": "4001.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2519.png",
+      "alt": "2519.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2477.png",
+      "alt": "2477.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4257.png",
+      "alt": "4257.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28430.png",
+      "alt": "28430.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4051.png",
+      "alt": "4051.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24034.png",
+      "alt": "24034.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24040.png",
+      "alt": "24040.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12434.png",
+      "alt": "12434.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5127.png",
+      "alt": "5127.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5402.png",
+      "alt": "5402.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5973.png",
+      "alt": "5973.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15166.png",
+      "alt": "15166.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1223.png",
+      "alt": "1223.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15147.png",
+      "alt": "15147.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15146.png",
+      "alt": "15146.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4001.png",
+      "alt": "4001.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2519.png",
+      "alt": "2519.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2477.png",
+      "alt": "2477.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4257.png",
+      "alt": "4257.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2650.png",
+      "alt": "2650.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2651.png",
+      "alt": "2651.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24034.png",
+      "alt": "24034.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24040.png",
+      "alt": "24040.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12434.png",
+      "alt": "12434.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5968.png",
+      "alt": "5968.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4343.png",
+      "alt": "4343.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5402.png",
+      "alt": "5402.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5973.png",
+      "alt": "5973.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15166.png",
+      "alt": "15166.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1223.png",
+      "alt": "1223.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28903.png",
+      "alt": "28903.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15147.png",
+      "alt": "15147.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15146.png",
+      "alt": "15146.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4001.png",
+      "alt": "4001.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2524.png",
+      "alt": "2524.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4285.png",
+      "alt": "4285.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2407.png",
+      "alt": "2407.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28430.png",
+      "alt": "28430.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4051.png",
+      "alt": "4051.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24034.png",
+      "alt": "24034.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24040.png",
+      "alt": "24040.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12434.png",
+      "alt": "12434.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5968.png",
+      "alt": "5968.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4343.png",
+      "alt": "4343.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5402.png",
+      "alt": "5402.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5973.png",
+      "alt": "5973.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15166.png",
+      "alt": "15166.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1647.png",
+      "alt": "1647.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28903.png",
+      "alt": "28903.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15147.png",
+      "alt": "15147.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15146.png",
+      "alt": "15146.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4001.png",
+      "alt": "4001.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2524.png",
+      "alt": "2524.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4285.png",
+      "alt": "4285.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2407.png",
+      "alt": "2407.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28430.png",
+      "alt": "28430.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4051.png",
+      "alt": "4051.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24034.png",
+      "alt": "24034.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24040.png",
+      "alt": "24040.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12434.png",
+      "alt": "12434.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5968.png",
+      "alt": "5968.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4343.png",
+      "alt": "4343.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5402.png",
+      "alt": "5402.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5973.png",
+      "alt": "5973.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15166.png",
+      "alt": "15166.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1223.png",
+      "alt": "1223.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28903.png",
+      "alt": "28903.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15147.png",
+      "alt": "15147.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15146.png",
+      "alt": "15146.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4001.png",
+      "alt": "4001.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2519.png",
+      "alt": "2519.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2407.png",
+      "alt": "2407.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28430.png",
+      "alt": "28430.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4051.png",
+      "alt": "4051.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24034.png",
+      "alt": "24034.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24040.png",
+      "alt": "24040.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12434.png",
+      "alt": "12434.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5968.png",
+      "alt": "5968.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4343.png",
+      "alt": "4343.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5402.png",
+      "alt": "5402.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5973.png",
+      "alt": "5973.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15166.png",
+      "alt": "15166.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1223.png",
+      "alt": "1223.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15147.png",
+      "alt": "15147.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15146.png",
+      "alt": "15146.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4001.png",
+      "alt": "4001.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2519.png",
+      "alt": "2519.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2407.png",
+      "alt": "2407.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28430.png",
+      "alt": "28430.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4051.png",
+      "alt": "4051.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24034.png",
+      "alt": "24034.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24040.png",
+      "alt": "24040.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12434.png",
+      "alt": "12434.png",
+      "section": "Setup Examples",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Perfect_Dodge",
+  "revision": 80659,
+  "fetched": "2026-12-27T10:39:59+00:00",
+  "fields": [],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "18892": "UFO Poring Hat",
+      "5270": "Autumn Leaves",
+      "5446": "Catfoot Hairpin",
+      "5968": "Clergy Nurse Cap",
+      "15166": "Rosary's Necklace",
+      "19285": "Siegfried's Helmet",
+      "5897": "Ascendant Crown",
+      "18992": "New Year Hairpin",
+      "400077": "Splash Cat Hat",
+      "5402": "Mischievous Fairy",
+      "5973": "Ancient Elven Ear",
+      "5176": "Hahoe Mask",
+      "18762": "Improved Kitsune Mask",
+      "2390": "Improved Tights",
+      "2749": "Linen Glove",
+      "15146": "Flattery Robe",
+      "15147": "Abusive Robe",
+      "15047": "WoE Suits",
+      "15249": "Antonio's Coat",
+      "450426": "Santa Suit [1]",
+      "4001": "Poring Card",
+      "500005": "Infinity Blade",
+      "1223": "Fortune Sword",
+      "1964": "Chemeti Whip",
+      "1237": "Grimtooth",
+      "1261": "Infiltrator",
+      "1265": "Bloody Roar",
+      "1186": "Death Guidance",
+      "1181": "Tae Goo Lyeon",
+      "21050": "Illusion Tae Goo Lyeon",
+      "1647": "Croce Staff",
+      "16051": "Valkyrie Hammer",
+      "26110": "Candy Cane Rod",
+      "4006": "Lunatic Card",
+      "28903": "Scutum",
+      "4413": "Hodremlin Card",
+      "2516": "Falcon Muffler",
+      "2519": "Morrigane's Manteau",
+      "20932": "Old Morroc Shawl [1",
+      "2524": "Valkyrian Manteau",
+      "4306": "Toad Card",
+      "4285": "Choco Card",
+      "4422": "Roween Card",
+      "4351": "Kavach Icarus Card",
+      "4674": "Guillotine Cross Eremes Card",
+      "4257": "Wild Rose Card",
+      "28430": "Arch Bishop Ring [1",
+      "28358": "Cursed Lucky Clover [1",
+      "4051": "Yoyo Card",
+      "4331": "Heater Card",
+      "18921": "Costume Tarnished Lamp",
+      "14538": "Glass of Illusion",
+      "12646": "Takoyaki",
+      "12434": "Petite Tail Noodles",
+      "4343": "Holden Card",
+      "2477": "Sapha Shoes [1]",
+      "24034": "Lucky Shadow Weapon",
+      "24040": "Lucky Shadow Armor",
+      "5127": "Morrigane's Helm",
+      "2650": "Morrigane's Belt",
+      "2651": "Morrigane's Pendant",
+      "2407": "Crystal Pumps"
+    },
+    "monster": {
+      "1035": "Hunter Fly",
+      "1056": "Smokie"
+    }
+  }
+}

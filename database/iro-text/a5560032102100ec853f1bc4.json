@@ -1,0 +1,77 @@
+{
+  "url": "https://irowiki.org/wiki/SP_Recovery",
+  "revision": 58988,
+  "history": "https://irowiki.org/wiki/SP_Recovery?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "This page has been marked as being in need of links (Item/Monster/Map) to a Database."
+    ],
+    [
+      "h2",
+      "General"
+    ],
+    [
+      "p",
+      "SP regen happens every 4 seconds while sitting and every 8 seconds while standing or walking. The skill Magnificat halves these times. Being in a fort owned by the player's guild doubles SP regen."
+    ],
+    [
+      "p",
+      "See also: Increase SP Recovery, Spiritual Cadence"
+    ],
+    [
+      "h2",
+      "Calculations"
+    ],
+    [
+      "pre",
+      "var SPR = 1; SPR += Math.floor( MAX_SP / 100 ); SPR += Math.floor( INT / 6 ); SPR = Math.floor( SPR * (1 + SPR_MOD * 0.01) ); if (INT >= 120) { SPR += 4; SPR += Math.floor(INT / 2 - 60); }"
+    ],
+    [
+      "li",
+      "SPR_MOD : Sum of modifiers"
+    ],
+    [
+      "p",
+      "Base value of 1. Then +1 for every 100 SP and +1 for every 6 INT. Increase by modifiers. Finally, if INT is at least 120, +4 and another +1 for every 2 INT above 120."
+    ],
+    [
+      "p",
+      "Note: Prior to renewal, modifiers were applied as the final step in the calculations. Thus, high-INT characters currently recover less SP over time than their pre-renewal counterparts."
+    ],
+    [
+      "h2",
+      "Modifiers"
+    ],
+    [
+      "li",
+      "Sohee Card: +3%"
+    ],
+    [
+      "li",
+      "Eggyra Card: +15%"
+    ],
+    [
+      "li",
+      "Sleipnir: +15%"
+    ],
+    [
+      "li",
+      "Incubus Card: -20% without combo/+10% with"
+    ],
+    [
+      "li",
+      "Ayam [1]: +3% if equipped by Taekwon class character"
+    ],
+    [
+      "li",
+      "Arc Angeling Card: +100% if base LUK >= 77"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

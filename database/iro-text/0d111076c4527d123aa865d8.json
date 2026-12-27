@@ -1,0 +1,249 @@
+{
+  "url": "https://irowiki.org/wiki/SP",
+  "revision": 48545,
+  "history": "https://irowiki.org/wiki/SP?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "General"
+    ],
+    [
+      "p",
+      "SP is an acronym and is known to stand for Spell Power or Spell Points, sometimes referred to as Mana as well. It is the essence of power that lets the player's character perform skills. Max SP is mainly derived from the class of the character, INT, and any equipment that may affect SP."
+    ],
+    [
+      "p",
+      "Max SP affects SP Recovery, Increase SP Recovery, and Spiritual Cadence."
+    ],
+    [
+      "h3",
+      "3rd class trans SP table"
+    ],
+    [
+      "h2",
+      "Calculation"
+    ],
+    [
+      "pre",
+      "var BASE_SP = 10; BASE_SP += BASE_LEVEL * SP_JOB; var MAX_SP = BASE_SP; MAX_SP = Math.floor( MAX_SP * (1 + INT * 0.01) ); MAX_SP = Math.floor( MAX_SP * TRANS_MOD ); MAX_SP += SP_MOD_A; MAX_SP = Math.floor( MAX_SP * (1 + SP_MOD_B * 0.01) );"
+    ],
+    [
+      "p",
+      "Where:"
+    ],
+    [
+      "dd",
+      "SP_JOB: See the job modifier table"
+    ],
+    [
+      "dd",
+      "SP_MOD_A: Sum of additive modifiers"
+    ],
+    [
+      "dd",
+      "SP_MOD_B: Sum of multiplicative modifiers"
+    ],
+    [
+      "dd",
+      "TRANS_MOD: 1.25 for transcendent classes, 1 otherwise"
+    ],
+    [
+      "p",
+      "Notes:"
+    ],
+    [
+      "dd",
+      "Base SP is the same for all characters with the same job and same level."
+    ],
+    [
+      "dd",
+      "Increase base SP by 1% per 1 INT. Then add +x SP modifiers. Finally add +x% SP modifiers."
+    ],
+    [
+      "h3",
+      "Additive modifiers"
+    ],
+    [
+      "li",
+      "Equipment bonus to INT: +1% per point"
+    ],
+    [
+      "li",
+      "Andre Larva Card: +10"
+    ],
+    [
+      "li",
+      "Carat Card: +150 (if headgear is +9 or higher)"
+    ],
+    [
+      "li",
+      "Evil Nymph Card: +50"
+    ],
+    [
+      "li",
+      "Incubus Card: +150"
+    ],
+    [
+      "li",
+      "Roda Frog Card: +50"
+    ],
+    [
+      "li",
+      "Willow Card: +80"
+    ],
+    [
+      "li",
+      "Clip: +10"
+    ],
+    [
+      "li",
+      "Coif: +100"
+    ],
+    [
+      "li",
+      "Crown of Mistress: +100"
+    ],
+    [
+      "li",
+      "Cute Ribbon: +10"
+    ],
+    [
+      "li",
+      "Mage Hat: +150"
+    ],
+    [
+      "li",
+      "Magician Hat: +50"
+    ],
+    [
+      "li",
+      "Wizard Hat: +100"
+    ],
+    [
+      "li",
+      "Valkyrian Shoes: +(Job Level*2) (Swordman, Merchant and Thief types only)"
+    ],
+    [
+      "h3",
+      "Multiplicative modifiers"
+    ],
+    [
+      "li",
+      "Dark Lord Card & Dark Illusion Card: +10% (-10% + 20%)"
+    ],
+    [
+      "li",
+      "Firelock Soldier Card: +10% (if shoes are +9 or higher)"
+    ],
+    [
+      "li",
+      "Miyabi Doll Card: +10%"
+    ],
+    [
+      "li",
+      "Sohee Card: +15%"
+    ],
+    [
+      "li",
+      "Verit Card: +8%"
+    ],
+    [
+      "li",
+      "Assassin Dagger: +15%"
+    ],
+    [
+      "li",
+      "Moonlight Dagger: +10%"
+    ],
+    [
+      "li",
+      "Sleipnir: +20%"
+    ],
+    [
+      "li",
+      "Variant Shoes: +20% (-1% Maximum HP and Maximum SP per upgrade)"
+    ],
+    [
+      "li",
+      "Gypsy's Kiss: see skill description"
+    ],
+    [
+      "h2",
+      "Job Modifiers"
+    ],
+    [
+      "h3",
+      "Novices"
+    ],
+    [
+      "tr",
+      "Novice | Super Novice"
+    ],
+    [
+      "tr",
+      "1 | 1"
+    ],
+    [
+      "h3",
+      "First Job Classes"
+    ],
+    [
+      "tr",
+      "Swordman | Archer | Thief | Acolyte | Merchant | Mage | TaeKwon Kid | Ninja | Gunslinger"
+    ],
+    [
+      "tr",
+      "2 | 2 | 2 | 5 | 3 | 6 | 2 | 3 | 4"
+    ],
+    [
+      "h3",
+      "2-1 Job Classes"
+    ],
+    [
+      "tr",
+      "Knight | Hunter | Assassin | Priest | Blacksmith | Wizard | TaeKwon Master | Rebel | Kagerou / Oboro"
+    ],
+    [
+      "tr",
+      "3 | 4 | 4 | 8 | 4 | 9 | 4 | ? | ?"
+    ],
+    [
+      "h3",
+      "2-2 Job Classes"
+    ],
+    [
+      "tr",
+      "Crusader | Dancer / Bard | Rogue | Monk | Alchemist | Sage | Soul Linker"
+    ],
+    [
+      "tr",
+      "4.7 | 6 | 5 | 4.7 | 4 | 7 | 9"
+    ],
+    [
+      "h3",
+      "3-1 Job Classes"
+    ],
+    [
+      "tr",
+      "Rune Knight | Ranger | Guillotine Cross | Arch Bishop | Mechanic | Warlock"
+    ],
+    [
+      "tr",
+      "3 | 4 | 4 | 8 | 4 | 9"
+    ],
+    [
+      "h3",
+      "3-2 Job Classes"
+    ],
+    [
+      "tr",
+      "Royal Guard | Wanderer / Maestro | Shadow Chaser | Sura | Geneticist | Sorcerer"
+    ],
+    [
+      "tr",
+      "4 | 4 | 4 | 4 | 9 | 9"
+    ]
+  ]
+}

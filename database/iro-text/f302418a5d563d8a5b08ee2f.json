@@ -1,0 +1,173 @@
+{
+  "url": "https://irowiki.org/wiki/Grade",
+  "revision": 86339,
+  "history": "https://irowiki.org/wiki/Grade?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "Overview"
+    ],
+    [
+      "figcaption",
+      "Grading location in Prontera"
+    ],
+    [
+      "p",
+      "Lv 5 Weapon and Lv 2 Armor can be enhanced by increasing its grade, which will give various bonuses. Higher grade equipment retains all the bonuses from the lower grade, and will also give bigger bonus from refinement. Talk to S'ratos (grademk 34/184) grademk.png to do grading and crafting grade materials."
+    ],
+    [
+      "li",
+      "Grading equipment successfully will reset its refine rate to +0."
+    ],
+    [
+      "li",
+      "All enchantment and cards will be preserved during grading process."
+    ],
+    [
+      "figcaption",
+      "Grade A equipment"
+    ],
+    [
+      "figcaption",
+      "Ingame announcement for successful grading to A"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Process"
+    ],
+    [
+      "tr",
+      "Grade | Required Refine Rate | Materials | Failure | Success Chance | OPTIONAL: Additional Materials for +1% Success Chance (Max of +10%)"
+    ],
+    [
+      "tr",
+      "No Grade → D | +11 | 1000325.png 1 Ether Aquamarine + 100,000z | Equipment Break | 70% | 1000337.png 1 Blessed Ether Dust (max of 10 pcs)"
+    ],
+    [
+      "tr",
+      "1000325.png 5 Ether Aquamarine + 500,000z | Equipment Preserved"
+    ],
+    [
+      "tr",
+      "D → C | +11 | 1000326.png 1 Ether Topaz + 125,000z | Equipment Break | 60% | 1000337.png 3 Blessed Ether Dust (max of 30 pcs)"
+    ],
+    [
+      "tr",
+      "1000326.png 5 Ether Topaz + 625,000z | Equipment Preserved"
+    ],
+    [
+      "tr",
+      "C → B | +11 | 1000327.png 1 Ether Amethyst + 200,000z | Equipment Break | 50% | 1000337.png 5 Blessed Ether Dust (max of 50 pcs)"
+    ],
+    [
+      "tr",
+      "1000327.png 5 Ether Amethyst + 1,000,000z | Equipment Preserved"
+    ],
+    [
+      "tr",
+      "B → A | +11 | 1000328.png 2 Ether Amber + 500,000z | Equipment Break | 40% | 1000337.png 7 Blessed Ether Dust (max of 70 pcs)"
+    ],
+    [
+      "tr",
+      "1000328.png 10 Ether Amber + 2,500,000z | Equipment Preserved"
+    ],
+    [
+      "h2",
+      "Materials"
+    ],
+    [
+      "p",
+      "Ether Dust is dropped from any monster in level 200+ dungeon. Amber is sold by Jewel Merchant (moc_ruins 110/105) moc_ruins.png"
+    ],
+    [
+      "tr",
+      "Item | Zeny Cost | Materials"
+    ],
+    [
+      "tr",
+      "1000323.png Ether Stone | 100,000z | 1000322.png 5 Ether Dust"
+    ],
+    [
+      "tr",
+      "1000337.png Blessed Ether Dust | 100,000z | 1000322.png 5 Ether Dust | 6635.png 1 Blacksmith Blessing"
+    ],
+    [
+      "tr",
+      "1000325.png Ether Aquamarine | 100,000z | 1000323.png 3 Ether Stone | 720.png 1 Aquamarine"
+    ],
+    [
+      "tr",
+      "1000326.png Ether Topaz | 200,000z | 1000323.png 6 Ether Stone | 728.png 1 Topaz"
+    ],
+    [
+      "tr",
+      "1000327.png Ether Amethyst | 300,000z | 1000323.png 10 Ether Stone | 719.png 1 Amethyst"
+    ],
+    [
+      "tr",
+      "1000328.png Ether Amber | 500,000z | 1000323.png 15 Ether Stone | 1000321.png 1 Amber"
+    ],
+    [
+      "h2",
+      "Ether Dust Costs"
+    ],
+    [
+      "li",
+      "Total Ether Dust needed just for grading from No Grade to Grade D is 75. Each attempt for No Grade to Grade D costs 75 Ether Dust (15 Ether Stones)."
+    ],
+    [
+      "li",
+      "Total Ether Dust needed just for grading from No Grade to Grade C is 225. Each attempt for Grade D to Grade C costs 150 Ether Dust (30 Ether Stones)."
+    ],
+    [
+      "li",
+      "Total Ether Dust needed just for grading from No Grade to Grade B is 475. Each attempt for Grade C to Grade B costs 250 Ether Dust (50 Ether Stones)."
+    ],
+    [
+      "li",
+      "Total Ether Dust needed just for grading from No Grade to Grade A is 1225. Each attempt for Grade B to Grade A costs 750 Ether Dust (150 Ether Stones)."
+    ],
+    [
+      "h2",
+      "Future Changelog"
+    ],
+    [
+      "li",
+      "Year 20XX"
+    ],
+    [
+      "li",
+      "Grading with lower refine rate requirement (same materials, lower success rate) added."
+    ],
+    [
+      "li",
+      "No Grade → D"
+    ],
+    [
+      "li",
+      "+9: 10%"
+    ],
+    [
+      "li",
+      "+10: 20%"
+    ],
+    [
+      "li",
+      "D → C"
+    ],
+    [
+      "li",
+      "+10: 20%"
+    ],
+    [
+      "li",
+      "Grading rates for +16 and above equipment is also increased by an additional 10%."
+    ]
+  ]
+}

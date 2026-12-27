@@ -1,0 +1,1521 @@
+{
+  "url": "https://irowiki.org/wiki/Bounty_Board_Quest",
+  "revision": 85618,
+  "history": "https://irowiki.org/wiki/Bounty_Board_Quest?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "This quest/feature is only available or customized on iRO.Players on other servers should note that some of the following information may not be applicable to their server."
+    ],
+    [
+      "div",
+      "This quest or instance can be repeated."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Overview"
+    ],
+    [
+      "p",
+      "Bounty Board Quests are repeatable quests that reward the player with experience and (Monster Level x 100) Zeny."
+    ],
+    [
+      "li",
+      "Experience reward formula is (Monster Experience x 150)."
+    ],
+    [
+      "li",
+      "Quests can be obtained from Bounty Board NPCs located in select towns, usually located near the tool shop."
+    ],
+    [
+      "li",
+      "Quests will require the player to hunt 150 of a specific monster found in the town's surrounding fields or dungeons."
+    ],
+    [
+      "li",
+      "Players can pick up multiple quests at a time. When finished, return to the town's board NPC to receive the reward."
+    ],
+    [
+      "li",
+      "Every 4th turn-in of quest (can be a combination of any monsters), the player will be rewarded with 1 Eden Merit Badge."
+    ],
+    [
+      "p",
+      "Notes:"
+    ],
+    [
+      "li",
+      "Kills from a party member increases a player's count if they can see that party member on their screen."
+    ],
+    [
+      "li",
+      "Mercenary and Homunculus kills will increase kill counts. The player just has to see the Mercenary or Homunculus doing so."
+    ],
+    [
+      "li",
+      "VIP accounts can combine the EXP reward to go only towards Base EXP or Job EXP."
+    ],
+    [
+      "li",
+      "Bounties will only reward a 1 level + 90-98%. VIP players can gain 2 levels + 90-98% if they choose to combine Base + Job Exp."
+    ],
+    [
+      "li",
+      "After the patch of July 25th, some of Bounty Rewards are no longer giving combined XP. Further details you can find here.."
+    ],
+    [
+      "h2",
+      "Izlude"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "(izlude 107/176) izlude.png | 40 | 60 | Marina | ? | ?"
+    ],
+    [
+      "tr",
+      "Merman | ? | ?"
+    ],
+    [
+      "tr",
+      "Plankton | ? | ?"
+    ],
+    [
+      "tr",
+      "Strouf | ? | ?"
+    ],
+    [
+      "tr",
+      "Vadon | ? | ?"
+    ],
+    [
+      "h2",
+      "Payon"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(payon 148/95) payon.png | 1 | 20 | Willow | 6,975 | 5,175 | 57,600"
+    ],
+    [
+      "tr",
+      "Spore | 13,050 | 9,675"
+    ],
+    [
+      "tr",
+      "Boa | 13,050 | 9,675"
+    ],
+    [
+      "tr",
+      "(payon 148/93) payon.png | 20 | 40 | Bigfoot | 20,250 | 22,725 | 133,200"
+    ],
+    [
+      "tr",
+      "Skeleton | 18,225 | 20,475"
+    ],
+    [
+      "tr",
+      "Soldier Skeleton | 24,300 | 27,225"
+    ],
+    [
+      "tr",
+      "(payon 148/91) payon.png | 40 | 60 | Greatest General | 54,675 | 61,650 | 539,550"
+    ],
+    [
+      "tr",
+      "Wolf | 38,475 | 43,425"
+    ],
+    [
+      "tr",
+      "Archer Skeleton | 45,450 | 51,075"
+    ],
+    [
+      "tr",
+      "Munak | 55,575 | 62,550"
+    ],
+    [
+      "tr",
+      "Bongun | 59,625 | 67,050"
+    ],
+    [
+      "tr",
+      "(payon 148/89) payon.png | 60 | 80 | Sohee | 66,825 | 75,150 | 515,025"
+    ],
+    [
+      "tr",
+      "Dokebi | 75,825 | 85,275"
+    ],
+    [
+      "tr",
+      "Nine Tail | 99,675 | 112,275"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Prontera"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(prontera 136/225) prontera.png | 1 | 20 | Ambernite | 13,050 | 9,675 | ??"
+    ],
+    [
+      "tr",
+      "Fabre | ? | ?"
+    ],
+    [
+      "tr",
+      "Hornet | 9,000 | 6,750"
+    ],
+    [
+      "tr",
+      "Lunatic | 5,400 | 3,900"
+    ],
+    [
+      "tr",
+      "Rocker | 11,025 | 8,325"
+    ],
+    [
+      "tr",
+      "(prontera 138/227) prontera.png | 20 | 40 | Coco | 30,375 | 34,200 | 240,750"
+    ],
+    [
+      "tr",
+      "Elder Willow | 26,100 | 29,475"
+    ],
+    [
+      "tr",
+      "Muka | 16,200 | 18,225"
+    ],
+    [
+      "tr",
+      "Peco Peco | 18,225 | 20,475"
+    ],
+    [
+      "tr",
+      "Poporing | 22,275 | 25,200"
+    ],
+    [
+      "tr",
+      "(prontera 140/229) prontera.png | 40 | 60 | Argos | 40,500 | 45,450 | 435,375"
+    ],
+    [
+      "tr",
+      "Beetle King | 50,625 | 56,925"
+    ],
+    [
+      "tr",
+      "Magnolia | 49,500 | 55,575"
+    ],
+    [
+      "tr",
+      "Savage | 64,350 | 72,450"
+    ],
+    [
+      "tr",
+      "(prontera 142/231) prontera.png | 60 | 80 | Argiope | 91,125 | 102,600 | 822,038"
+    ],
+    [
+      "tr",
+      "Driller | 66,825 | 75,150"
+    ],
+    [
+      "tr",
+      "Mantis | 66,825 | 75,263"
+    ],
+    [
+      "tr",
+      "Side Winder | 162,000 | 182,250"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Geffen"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(geffen 57/96) geffen.png | 1 | 20 | Chonchon | 4,950 | 4,050 | 77,850"
+    ],
+    [
+      "tr",
+      "Roda Frog | 10,125 | 7,650"
+    ],
+    [
+      "tr",
+      "Mandragora | 16,200 | 12,150"
+    ],
+    [
+      "tr",
+      "Ambernite | 13,050 | 9,675"
+    ],
+    [
+      "tr",
+      "(geffen 57/98) geffen.png | 20 | 40 | Creamy | 16,200 | 18,225 | 400,725"
+    ],
+    [
+      "tr",
+      "Caramel | 18,225 | 20,475"
+    ],
+    [
+      "tr",
+      "Coco | 30,375 | 34,200"
+    ],
+    [
+      "tr",
+      "Horn | 24,300 | 27,225"
+    ],
+    [
+      "tr",
+      "Poison Spore | 18,225 | 20,475"
+    ],
+    [
+      "tr",
+      "Smokie | 20,250 | 22,725"
+    ],
+    [
+      "tr",
+      "Martin | 34,875 | 39,375"
+    ],
+    [
+      "tr",
+      "(geffen 57/100) geffen.png | 40 | 60 | Goblin (Axe) | ? | ? | ??"
+    ],
+    [
+      "tr",
+      "Goblin (Dagger) | 41,400 | 46,575"
+    ],
+    [
+      "tr",
+      "Goblin (Flail) | ? | ?"
+    ],
+    [
+      "tr",
+      "Goblin (Hammer) | ? | ?"
+    ],
+    [
+      "tr",
+      "Goblin (Mace) | ? | ?"
+    ],
+    [
+      "tr",
+      "Goblin Archer | 50,625 | 56,925"
+    ],
+    [
+      "tr",
+      "Orc Lady | 42,750 | 48,825"
+    ],
+    [
+      "tr",
+      "Orc Warrior | 39,375 | 60,750"
+    ],
+    [
+      "tr",
+      "Skeleton Worker | 37,350 | 42,075"
+    ],
+    [
+      "tr",
+      "(geffen 57/102) geffen.png | 60 | 80 | Ghoul | 65,475 | 73,800 | 462,600"
+    ],
+    [
+      "tr",
+      "Jakk | 71,100 | 79,875"
+    ],
+    [
+      "tr",
+      "Nightmare | 56,250 | 116,100"
+    ],
+    [
+      "tr",
+      "(geffen 57/104) geffen.png | 80 | 100 | Dark Priest | 273,375 | 187,425 | 2,145,150"
+    ],
+    [
+      "tr",
+      "Evil Druid | 150,525 | 144,000"
+    ],
+    [
+      "tr",
+      "Gargoyle | 213,750 | 160,200"
+    ],
+    [
+      "tr",
+      "Flying Petite | 101,250 | 113,850"
+    ],
+    [
+      "tr",
+      "Ground Petite | 131,625 | 148,050"
+    ],
+    [
+      "tr",
+      "Wind Ghost | 103,275 | 150,075"
+    ],
+    [
+      "tr",
+      "Wraith | 178,500 | 178,500"
+    ],
+    [
+      "tr",
+      "(geffen 57/106) geffen.png | 100 | 120 | Anolian | 329,625 | 249,975 | 5,860,575"
+    ],
+    [
+      "tr",
+      "Arclouze | 207,450 | 293,175"
+    ],
+    [
+      "tr",
+      "Carat | 218,700 | 164,025"
+    ],
+    [
+      "tr",
+      "False Angel | 236,250 | 176,625"
+    ],
+    [
+      "tr",
+      "Khalitzburg | 321,975 | 241,425"
+    ],
+    [
+      "tr",
+      "Majoruros | 347,625 | 347,625"
+    ],
+    [
+      "tr",
+      "Mini Demon | 303,750 | 227,700"
+    ],
+    [
+      "tr",
+      "Raydric | 311,625 | 233,550"
+    ],
+    [
+      "tr",
+      "Sting | 244,350 | 183,150"
+    ],
+    [
+      "tr",
+      "Violy | 321,975 | 241,425"
+    ],
+    [
+      "tr",
+      "Wanderer | 381,150 | 277,425"
+    ],
+    [
+      "tr",
+      "(geffen 57/108) geffen.png | 130 | 150 | Evil Druid (Nightmare) | 505,500 | 485,550 | ??"
+    ],
+    [
+      "tr",
+      "Mimic (Nightmare) | 207,600 | 266,887"
+    ],
+    [
+      "tr",
+      "Wanderer (Nightmare) | 1,486,050 | 1,421,250"
+    ],
+    [
+      "tr",
+      "Wraith Dead (Nightmare) | 191,550 | 227,700"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Alberta"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "(alberta 99/144) alberta.png | 1 | 20 | Wormtail | ? | ?"
+    ],
+    [
+      "tr",
+      "(alberta 99/142) alberta.png | 20 | 40 | Hydra | ? | ?"
+    ],
+    [
+      "tr",
+      "(alberta 99/140) alberta.png | 40 | 60 | Pirate Skeleton | ? | ?"
+    ],
+    [
+      "tr",
+      "(alberta 99/138) alberta.png | 80 | 100 | Permeter | ? | ?"
+    ],
+    [
+      "tr",
+      "Solider | ? | ?"
+    ],
+    [
+      "tr",
+      "Freezer | 231,100 | 262,200"
+    ],
+    [
+      "h2",
+      "Morroc"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "(morocc 51/114) morocc.png | 1 | 20 | Baby Desert Wolf | ? | ?"
+    ],
+    [
+      "tr",
+      "Drops | ? | ?"
+    ],
+    [
+      "tr",
+      "Picky | ? | ?"
+    ],
+    [
+      "tr",
+      "Picky (Shell) | ? | ?"
+    ],
+    [
+      "tr",
+      "Scorpion | ? | ?"
+    ],
+    [
+      "tr",
+      "(morocc 51/116) morocc.png | 20 | 40 | Ant Egg | ? | ?"
+    ],
+    [
+      "tr",
+      "Andre | ? | ?"
+    ],
+    [
+      "tr",
+      "Deniro | ? | ?"
+    ],
+    [
+      "tr",
+      "Familiar | ? | ?"
+    ],
+    [
+      "tr",
+      "Piere | ? | ?"
+    ],
+    [
+      "tr",
+      "(morocc 51/118) morocc.png | 40 | 60 | Isis | ? | ?"
+    ],
+    [
+      "tr",
+      "Metaller | ? | ?"
+    ],
+    [
+      "tr",
+      "Minorous | ? | ?"
+    ],
+    [
+      "tr",
+      "Mummy | ? | ?"
+    ],
+    [
+      "tr",
+      "Verit | ? | ?"
+    ],
+    [
+      "tr",
+      "(morocc 51/120) morocc.png | 60 | 80 | Golem | ? | ?"
+    ],
+    [
+      "tr",
+      "Hode | ? | ?"
+    ],
+    [
+      "tr",
+      "Marduk | ? | ?"
+    ],
+    [
+      "tr",
+      "Pasana | ? | ?"
+    ],
+    [
+      "tr",
+      "Requiem | ? | ?"
+    ],
+    [
+      "tr",
+      "(morocc 51/122) morocc.png | 120 | 140 | Minorous (Nightmare) | 330,150 | 378,150"
+    ],
+    [
+      "tr",
+      "Mimic (Nightmare) | 480,150 | 535,200"
+    ],
+    [
+      "tr",
+      "Verit (Nightmare) | 311,100 | 310,950"
+    ],
+    [
+      "h2",
+      "Al de Baran / Aldebaran"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(aldebaran 190/61) aldebaran.png | 40 | 80 | Drainliar | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "Dustiness | ? | ?"
+    ],
+    [
+      "tr",
+      "Geographer | ? | ?"
+    ],
+    [
+      "tr",
+      "Rideword | ? | ?"
+    ],
+    [
+      "tr",
+      "(aldebaran 190/61) aldebaran.png | 80 | 100 | Alarm | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "Bathory | ? | ?"
+    ],
+    [
+      "tr",
+      "Clock | ? | ?"
+    ],
+    [
+      "tr",
+      "High Orc | ? | ?"
+    ],
+    [
+      "tr",
+      "Penomena | ? | ?"
+    ],
+    [
+      "tr",
+      "Punk | ? | ?"
+    ],
+    [
+      "tr",
+      "(aldebaran 190/61) aldebaran.png | 100 | 120 | Arclouze | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "(aldebaran 190/61) aldebaran.png | 150 | 175 | Big Bell | 2,253,900 | 2,537,250 | ?"
+    ],
+    [
+      "tr",
+      "Neo Punk | 1,321,650 | 1,489,163"
+    ],
+    [
+      "h2",
+      "Lutie"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "(xmas 118/126) xmas.png | 20 | 40 | Cookie (Green) | ? | ?"
+    ],
+    [
+      "tr",
+      "Cookie (Red) | ? | ?"
+    ],
+    [
+      "tr",
+      "Cruiser | ? | ?"
+    ],
+    [
+      "tr",
+      "Marin | ? | ?"
+    ],
+    [
+      "tr",
+      "Myst Case | ? | ?"
+    ],
+    [
+      "h2",
+      "Comodo"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "(comodo 104/136) comodo.png | 40 | 60 | Alligator | 82,012 | 92,475"
+    ],
+    [
+      "tr",
+      "Flora | 59,738 | 67,163"
+    ],
+    [
+      "tr",
+      "Seal | 60,750 | 68,287"
+    ],
+    [
+      "tr",
+      "Grove | 164,025 | 184,950"
+    ],
+    [
+      "tr",
+      "Raggler | 62,212 | 69,862"
+    ],
+    [
+      "tr",
+      "Sea Otter | 72,225 | 81,000"
+    ],
+    [
+      "tr",
+      "Thara Frog | 52,312 | 59,062"
+    ],
+    [
+      "tr",
+      "(comodo 106/136) comodo.png | 60 | 80 | Stalactic Golem | 75,938 | 85,386"
+    ],
+    [
+      "tr",
+      "(comodo 106/136) comodo.png | 80 | 105 | Medusa | 260,550 | 195,300"
+    ],
+    [
+      "h2",
+      "Umbala"
+    ],
+    [
+      "div",
+      "Note: On iRO, this is currently bugged and is not giving any quests"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "(umbala 132/132) umbala.png | 60 | 80 | Dryad | 94,050 | 105,525"
+    ],
+    [
+      "tr",
+      "Parasite | 103,725 | 150,300"
+    ],
+    [
+      "tr",
+      "Stone Shooter | ? | ?"
+    ],
+    [
+      "tr",
+      "Wild Rose | 81,000 | 124,875"
+    ],
+    [
+      "tr",
+      "Wootan Fighter | 79,650 | 89,775"
+    ],
+    [
+      "tr",
+      "Wootan Shooter | 79,650 | 89,775"
+    ],
+    [
+      "h2",
+      "Niflheim"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "(niflheim 213/202) niflheim.png | 100 | 120 | Disguise | ? | ?"
+    ],
+    [
+      "tr",
+      "Loli Ruri | ? | ?"
+    ],
+    [
+      "h2",
+      "Malangdo"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "(malangdo 233/176) malangdo.png | 75 | 95 | Red Eruma | ? | ?"
+    ],
+    [
+      "tr",
+      "Siorava | ? | ?"
+    ],
+    [
+      "h2",
+      "Lasagna"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP"
+    ],
+    [
+      "tr",
+      "(lasagna 163/137) lasagna.png | 1 | 20 | Eggring | ? | ?"
+    ],
+    [
+      "tr",
+      "Grass Fabre | ? | ?"
+    ],
+    [
+      "tr",
+      "Hunter Desert Wolf | ? | ?"
+    ],
+    [
+      "tr",
+      "Leaf Lunatic | ? | ?"
+    ],
+    [
+      "tr",
+      "Sweet Roda Frog | ? | ?"
+    ],
+    [
+      "tr",
+      "Wild Hornet | ? | ?"
+    ],
+    [
+      "tr",
+      "(lasagna 163/139) lasagna.png | 140 | 160 | Charge Basilisk | 1,922,250 | 2,432,550"
+    ],
+    [
+      "tr",
+      "Combat Basilisk | 1,601,850 | 2,027,100"
+    ],
+    [
+      "tr",
+      "Jungle Mandragora | 1,665,000 | 2,130,000"
+    ],
+    [
+      "h2",
+      "Juno"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(yuno 180/145) yuno.png | 70 | 90 | Goat | 119,812 | 134,662 | ?"
+    ],
+    [
+      "tr",
+      "Grand Peco | 99,787 | 112,275"
+    ],
+    [
+      "tr",
+      "Harpy | 135,112 | 151,762"
+    ],
+    [
+      "tr",
+      "Sleeper | 116,325 | 130,500"
+    ],
+    [
+      "tr",
+      "(yuno 182/145) yuno.png | 90 | 110 | Deleter (Ground) | 236,025 | 177,075 | ?"
+    ],
+    [
+      "tr",
+      "Deleter (Sky) | 236,025 | 177,075"
+    ],
+    [
+      "tr",
+      "Nightmare Terror | 274,725 | 206,100"
+    ],
+    [
+      "tr",
+      "(yuno 184/145) yuno.png | 110 | 130 | Apocalypse | 342,225 | 256,725 | 2,640,600"
+    ],
+    [
+      "tr",
+      "Venatu (Blue) | 297,225 | 222,975"
+    ],
+    [
+      "tr",
+      "Venatu (Green) | 296,550 | 222,750"
+    ],
+    [
+      "tr",
+      "Venatu (Orange) | 297,225 | 222,975"
+    ],
+    [
+      "tr",
+      "Venatu (Purple) | 275,400 | 206,550"
+    ],
+    [
+      "h2",
+      "Lighthalzen"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(lighthalzen 194/161) lighthalzen.png | 80 | 100 | Metaling | 107,325 | 120,825 | ?"
+    ],
+    [
+      "tr",
+      "Rafflesia | 131,625 | 148,050"
+    ],
+    [
+      "tr",
+      "Stem Worm | 121,500 | 136,575"
+    ],
+    [
+      "tr",
+      "Breeze | 179,775 | 202,050"
+    ],
+    [
+      "tr",
+      "(lighthalzen 192/161) lighthalzen.png | 100 | 120 | Kobold (Axe) | 255,825 | 191,925 | 1,727,775"
+    ],
+    [
+      "tr",
+      "Kobold (Hammer) | 218,700 | 164,025"
+    ],
+    [
+      "tr",
+      "Kobold (Mace) | 205,425 | 154,125"
+    ],
+    [
+      "tr",
+      "Kobold Archer | 243,000 | 294,750"
+    ],
+    [
+      "tr",
+      "(lighthalzen 190/161) lighthalzen.png | 120 | 140 | Remover | 424,350 | 318,150 | 7,161,975"
+    ],
+    [
+      "tr",
+      "Laurell Weinder | 506,250 | 503,550"
+    ],
+    [
+      "tr",
+      "Errende Ebecee | 546,750 | 511,200"
+    ],
+    [
+      "tr",
+      "Armeyer Dinze | 550,575 | 552,150"
+    ],
+    [
+      "tr",
+      "Wickebine Tres | 573,075 | 531,000"
+    ],
+    [
+      "tr",
+      "Kavach Icarus | 573,975 | 481,050"
+    ],
+    [
+      "tr",
+      "Egnigem Cenia | 588,150 | 501,750"
+    ],
+    [
+      "tr",
+      "(lighthalzen 186/157) lighthalzen.png | 140 | 160 | Kathryne Keyron | 1,035,788 | 776,813 | 46,498,391"
+    ],
+    [
+      "tr",
+      "Margaretha Sorin | 1,113,188 | 834,863"
+    ],
+    [
+      "tr",
+      "Cecil Damon | 1,136,588 | 852,413"
+    ],
+    [
+      "tr",
+      "Eremes Guile | 1,161,900 | 770,175"
+    ],
+    [
+      "tr",
+      "Seyren Windsor | 1,168,425 | 876,375"
+    ],
+    [
+      "tr",
+      "Howard Alt-Eisen | 1,221,075 | 814,613"
+    ],
+    [
+      "tr",
+      "Trentini | 1,799,325 | 1,490,400"
+    ],
+    [
+      "tr",
+      "Celia Alde | 2,486,925 | 2,139,300"
+    ],
+    [
+      "tr",
+      "Alphoccio | 2,496,600 | 2,286,225"
+    ],
+    [
+      "tr",
+      "Gertie | 2,729,925 | 2,276,100"
+    ],
+    [
+      "tr",
+      "Chen Lio | 2,889,450 | 2,228,625"
+    ],
+    [
+      "tr",
+      "Flamel Emure | 2,969,550 | 2,596,500"
+    ],
+    [
+      "tr",
+      "Randel Lawrence | 3,641,175 | 2,706,075"
+    ],
+    [
+      "tr",
+      "(lighthalzen 188/159) lighthalzen.png | 160 | 175 | Kathryne Keyron | 9,000,000 | 4,500,000 | ?"
+    ],
+    [
+      "tr",
+      "Margaretha Sorin | 12,000,000 | 6,000,000"
+    ],
+    [
+      "tr",
+      "Cecil Damon | 10,500,000 | 5,250,000"
+    ],
+    [
+      "tr",
+      "Eremes Guile | 10,500,000 | 5,250,000"
+    ],
+    [
+      "tr",
+      "Seyren Windsor | 15,000,000 | 7,500,000"
+    ],
+    [
+      "tr",
+      "Howard Alt-Eisen | 15,000,000 | 7,500,000"
+    ],
+    [
+      "tr",
+      "Trentini | 9,000,000 | 4,500,000"
+    ],
+    [
+      "tr",
+      "Celia Alde | 13,500,000 | 6,750,000"
+    ],
+    [
+      "tr",
+      "Alphoccio | 9,000,000 | 4,500,000"
+    ],
+    [
+      "tr",
+      "Gertie | ? | ?"
+    ],
+    [
+      "tr",
+      "Chen Lio | 10,500,000 | 5,250,000"
+    ],
+    [
+      "tr",
+      "Flamel Emure | 12,000,000 | 6,000,000"
+    ],
+    [
+      "tr",
+      "Randel Lawrence | 15,000,000 | 7,500,000"
+    ],
+    [
+      "h2",
+      "Einbroch"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(einbroch 224/215) einbroch.png | 80 | 100 | Holden | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "Metaling | 95,400 | ?"
+    ],
+    [
+      "tr",
+      "Noxious | ? | ?"
+    ],
+    [
+      "tr",
+      "Porcellio | 194,100 | ?"
+    ],
+    [
+      "tr",
+      "Teddy Bear | ? | ?"
+    ],
+    [
+      "tr",
+      "Venomous | ? | ?"
+    ],
+    [
+      "h2",
+      "Hugel"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(hugel 67/153) hugel.png | 80 | 100 | Novus (Red) | 146,700 | 169,200 | ?"
+    ],
+    [
+      "tr",
+      "Novus (Yellow) | 121,500 | 136,575"
+    ],
+    [
+      "tr",
+      "Owl Duke | ? | ?"
+    ],
+    [
+      "tr",
+      "(hugel 66/152) hugel.png | 100 | 120 | Ancient Mimic | 275,400 | 232,650 | ?"
+    ],
+    [
+      "tr",
+      "Death Word | 288,450 | 216,225"
+    ],
+    [
+      "tr",
+      "Owl Baron | ? | ?"
+    ],
+    [
+      "tr",
+      "(hugel 65/151) hugel.png | 120 | 140 | Ferus (Red) | 448,200 | 336,150 | 5,154,639"
+    ],
+    [
+      "tr",
+      "Ferus (Green) | 470,700 | 336,150"
+    ],
+    [
+      "tr",
+      "Skogul | 481,500 | 386,775"
+    ],
+    [
+      "tr",
+      "Frus | 513,225 | 402,413"
+    ],
+    [
+      "tr",
+      "Acidus (Blue) | 508,500 | 381,263"
+    ],
+    [
+      "tr",
+      "Acidus (Gold) | 508,500 | 381,263"
+    ],
+    [
+      "h2",
+      "Rachel"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(rachel 87/73) rachel.png | 80 | 100 | Anacondaq | 240,300 | 180,300 | ?"
+    ],
+    [
+      "tr",
+      "Roween | 253,500 | 285,300"
+    ],
+    [
+      "tr",
+      "Siroma | ? | ?"
+    ],
+    [
+      "tr",
+      "(rachel 89/73) rachel.png | 100 | 120 | Desert Wolf | 270,000 | 202,500 | 2,641,200"
+    ],
+    [
+      "tr",
+      "Drosera | 202,500 | 151,950"
+    ],
+    [
+      "tr",
+      "Hill Wind | 285,000 | 213,750"
+    ],
+    [
+      "tr",
+      "Ice Titan | 408,600 | 396,600"
+    ],
+    [
+      "tr",
+      "Snowier | 291,600 | 218,700"
+    ],
+    [
+      "tr",
+      "(rachel 91/73) rachel.png | 120 | 140 | Agav | 589,950 | 442,350 | 5,797,200"
+    ],
+    [
+      "tr",
+      "Echio | 553,500 | 415,200"
+    ],
+    [
+      "tr",
+      "Hodremlin | 563,700 | 422,700"
+    ],
+    [
+      "tr",
+      "Isilla | 518,400 | 388,800"
+    ],
+    [
+      "tr",
+      "Seeker | 601,200 | 450,900"
+    ],
+    [
+      "tr",
+      "Vanberk | 486,000 | 364,500"
+    ],
+    [
+      "h2",
+      "Veins"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(veins 226/154) veins.png | 80 | 100 | Stapo | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "(veins 224/154) veins.png | 100 | 120 | Drosera | 270,000 | 202,500 | 2,113,050"
+    ],
+    [
+      "tr",
+      "Galion | 265,350 | 199,050"
+    ],
+    [
+      "tr",
+      "Magmaring | 380,400 | 285,450"
+    ],
+    [
+      "tr",
+      "Muscipular | 291,600 | 218,700"
+    ],
+    [
+      "tr",
+      "(veins 222/154) veins.png | 120 | 140 | Kasa | 839,700 | 1,156,200 | 8,523,600"
+    ],
+    [
+      "tr",
+      "Knocker | 553,500 | 565,200"
+    ],
+    [
+      "tr",
+      "Necromancer | 837,000 | 627,600"
+    ],
+    [
+      "tr",
+      "Ragged Zombie | 527,100 | 462,900"
+    ],
+    [
+      "tr",
+      "Salamander | 887,700 | 1,070,700"
+    ],
+    [
+      "tr",
+      "Zombie Slaughter | 590,700 | 405,300"
+    ],
+    [
+      "h2",
+      "Verus / Verus City"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(verus04 146/244) verus04.png | 150 | 170 | Cenere (Green) | 1,145,250 | 1,154,700 | 20,770,800"
+    ],
+    [
+      "tr",
+      "Explorer Robot Turbo | 2,973,900 | 6,153,450"
+    ],
+    [
+      "tr",
+      "Repair Robot Turbo | 1,981,200 | 2,173,350"
+    ],
+    [
+      "tr",
+      "Smelly Ghoul | 1,534,950 | 1,589,700"
+    ],
+    [
+      "tr",
+      "Smelly Zombie) | 1,028,850 | 1,035,450"
+    ],
+    [
+      "h2",
+      "Manuk"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(manuk 301/137) manuk.png | 120 | 140 | Bradium Golem | 982,800 | 539,100 | 3,795,750"
+    ],
+    [
+      "tr",
+      "Centipede Larva | 329,625 | 225,225"
+    ],
+    [
+      "tr",
+      "Hillslion | 436,200 | 254,700"
+    ],
+    [
+      "tr",
+      "Tatacho | 564,300 | 463,800"
+    ],
+    [
+      "tr",
+      "(manuk 299/137) manuk.png | 140 | 160 | Uni-Horn Scaraba | ? | ? | ?"
+    ],
+    [
+      "tr",
+      "Horn Scaraba | ? | ?"
+    ],
+    [
+      "tr",
+      "Antler Scaraba | 949,500 | 788,100"
+    ],
+    [
+      "tr",
+      "Rake-Horn Scaraba | 1,048,500 | 899,250"
+    ],
+    [
+      "h2",
+      "El Dicastes"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(dicastes01 142/107) dicastes01.png | 120 | 140 | Centipede | 360,000 | 304,875 | 2,464,050"
+    ],
+    [
+      "tr",
+      "Dolomedes | 423,225 | 347,850"
+    ],
+    [
+      "tr",
+      "Tatacho | 564,300 | 463,800"
+    ],
+    [
+      "h2",
+      "Splendide"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(splendide 204/240) splendide.png | 100 | 120 | Pinguicula | 249,750 | 186,975 | 3,557,025"
+    ],
+    [
+      "tr",
+      "Dark Pinguicula | 236,250 | 272,025"
+    ],
+    [
+      "tr",
+      "Nepenthes | 292,275 | 201,600"
+    ],
+    [
+      "tr",
+      "Cornus | 702,000 | 450,450"
+    ],
+    [
+      "tr",
+      "Naga | 331,200 | 248,850"
+    ],
+    [
+      "tr",
+      "Luciola Vespa | 182,475 | 203,175"
+    ],
+    [
+      "h2",
+      "Mora"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(mora 98/110) mora.png | 140 | 160 | Miming | 798,750 | 708,750 | 6,679,012"
+    ],
+    [
+      "tr",
+      "Little Fatum | 843,750 | 731,250"
+    ],
+    [
+      "tr",
+      "Menblatt | 466,875 | 507,937"
+    ],
+    [
+      "tr",
+      "Petal | 456,525 | 499,050"
+    ],
+    [
+      "tr",
+      "Angra Mantis | 876,375 | 789,750"
+    ],
+    [
+      "h2",
+      "Eclage"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(ecl_in01 67/86) ecl_in01.png | 145 | 165 | Antique Book | 812,812 | 871,650 | ?"
+    ],
+    [
+      "tr",
+      "Cenere | 800,662 | 848,137"
+    ],
+    [
+      "tr",
+      "Lichtern (Yellow) | 795,487 | 862,822"
+    ],
+    [
+      "tr",
+      "Lichtern (Blue) | 808,537 | 846,562"
+    ],
+    [
+      "tr",
+      "Lichtern (Red) | 810,112 | 892,800"
+    ],
+    [
+      "tr",
+      "Lichtern (Green) | 811,575 | 847,912"
+    ],
+    [
+      "h2",
+      "Illusion of Moonlight"
+    ],
+    [
+      "div",
+      "*Note: EXP values include Spotlight (x2 multiplicative) bonus"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(pay_d03_i 164/44) pay_d03_i.png | 100 | 175 | Angry Nine Tail | 694,500 | 650,700 | 7,750,500"
+    ],
+    [
+      "tr",
+      "Resentful Munak | 552,900 | 562,800"
+    ],
+    [
+      "tr",
+      "Resentful Bongun | 641,100 | 560,700"
+    ],
+    [
+      "tr",
+      "Resentful Sohee | 601,200 | 711,900"
+    ],
+    [
+      "tr",
+      "Resentful Soldier | 603,000 | 771,000"
+    ],
+    [
+      "tr",
+      "Deranged Adventurer | 714,300 | 686,400"
+    ],
+    [
+      "h2",
+      "Illusion of Vampire"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(gef_d01_i 119/221) gef_d01_i.png | 130 | 175 | Sweet Nightmare | 1,206,900 | 1,206,600 | 11,710,500"
+    ],
+    [
+      "tr",
+      "Matte Drainliar | 1,178,400 | 1,130,700"
+    ],
+    [
+      "tr",
+      "Restless Dead (Agi-Up) | 1,086,300 | 953,100"
+    ],
+    [
+      "tr",
+      "Restless Dead | 1,256,700 | 1,184,100"
+    ],
+    [
+      "tr",
+      "Restless Dead (Ghoul) | 1,326,600 | 1,181,100"
+    ],
+    [
+      "h2",
+      "Illusion of Frozen"
+    ],
+    [
+      "tr",
+      "NPC Coordinates | Min Level | Max Level | Monster | Base EXP | Job EXP | Combined"
+    ],
+    [
+      "tr",
+      "(ice_d03_i 145/39) ice_d03_i.png | 75 | 175 | Angry Gazeti | 2,026,500 | 1,936,200 | 12,503,100"
+    ],
+    [
+      "tr",
+      "Angry Snowier | 2,131,800 | 2,013,300"
+    ],
+    [
+      "tr",
+      "Angry Ice Titan | 2,255,700 | 2,139,600"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

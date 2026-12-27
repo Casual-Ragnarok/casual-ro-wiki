@@ -1,0 +1,53 @@
+{
+  "url": "https://irowiki.org/wiki/MRES",
+  "revision": 87172,
+  "history": "https://irowiki.org/wiki/MRES?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "MRES is another layer of defense that reduces magical damage taken. MRES behaves very similarly to Hard MDEF but the value is slightly less effective. It is only commonly seen in Lv.200+ content."
+    ],
+    [
+      "p",
+      "MRES is primarily gained from Level 2 Armor and WIS stat."
+    ],
+    [
+      "h2",
+      "Formula"
+    ],
+    [
+      "p",
+      "Similar to Hard magic defense, MRES reduce magical damage multiplicatively."
+    ],
+    [
+      "li",
+      "Damage after MRES = Damage × [(2000 + MRES) ÷ (2000 + MRES × 5)]"
+    ],
+    [
+      "h2",
+      "Bypassing MRES"
+    ],
+    [
+      "li",
+      "The amount bypassed cannot exceed 50%."
+    ],
+    [
+      "p",
+      "Cardinal's skill Argutus Vita provides 25% bypass."
+    ],
+    [
+      "h2",
+      "See Also"
+    ],
+    [
+      "li",
+      "RES"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

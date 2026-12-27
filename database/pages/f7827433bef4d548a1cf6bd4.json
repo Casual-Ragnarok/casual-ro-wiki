@@ -1,0 +1,1694 @@
+{
+  "sections": [
+    {
+      "title": "Overview",
+      "anchor": "Overview"
+    },
+    {
+      "title": "Factors affecting Attack Speed",
+      "anchor": "Factors_affecting_Attack_Speed"
+    },
+    {
+      "title": "ASPD Formula",
+      "anchor": "ASPD_Formula"
+    },
+    {
+      "title": "Links",
+      "anchor": "Links"
+    },
+    {
+      "title": "Speed Modifiers",
+      "anchor": "Speed_Modifiers"
+    },
+    {
+      "title": "Potion ASPD Modifiers",
+      "anchor": "Potion_ASPD_Modifiers"
+    },
+    {
+      "title": "Skill ASPD Modifiers",
+      "anchor": "Skill_ASPD_Modifiers"
+    },
+    {
+      "title": "Equipment ASPD Modifiers",
+      "anchor": "Equipment_ASPD_Modifiers"
+    },
+    {
+      "title": "Standalone items",
+      "anchor": "Standalone_items"
+    },
+    {
+      "title": "Combination items",
+      "anchor": "Combination_items"
+    },
+    {
+      "title": "Enchantment",
+      "anchor": "Enchantment"
+    },
+    {
+      "title": "Hits per Second",
+      "anchor": "Hits_per_Second"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Classes",
+    "Weapons",
+    "AGI",
+    "DEX",
+    "Stats",
+    "Shield",
+    "ASPD_Potion",
+    "Assassin_Cross",
+    "Increase_AGI",
+    "Adrenaline_Rush",
+    "Axe",
+    "Mace",
+    "Cavalier_Mastery",
+    "Defending_Aura",
+    "Rune_Mastery",
+    "Dragon_Training",
+    "Frenzy",
+    "Twohand_Quicken",
+    "One-Hand_Quicken",
+    "Spear_Quicken",
+    "Advanced_Adrenaline_Rush",
+    "Swing_Dance",
+    "Gatling_Fever",
+    "Impressive_Riff",
+    "Last_Stand",
+    "Peco_Peco_Ride",
+    "Slow_Grace",
+    "Solar,_Lunar_and_Stellar_Shadow",
+    "Spear",
+    "Stellar_Protection",
+    "Levels",
+    "Study",
+    "Voice_Lessons",
+    "Two_Handed_Sword",
+    "Refinement_System",
+    "Super_Novice",
+    "Crusader",
+    "Hiss",
+    "VIT",
+    "Fallen_Angel",
+    "Cantocandidus",
+    "Mass_Spiral",
+    "Gentle_Touch-Convert",
+    "Thief",
+    "PvP",
+    "War_of_Emperium",
+    "Card_Sets",
+    "Equipment_Sets",
+    "Enchantment",
+    "Nightmare_Biolabs_Headgear_Quests",
+    "Fallen_Angel_Wing_Enchants"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/645.png",
+      "alt": "645.png",
+      "section": "Potion ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/656.png",
+      "alt": "656.png",
+      "section": "Potion ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/657.png",
+      "alt": "657.png",
+      "section": "Potion ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/678.png",
+      "alt": "678.png",
+      "section": "Potion ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12414.png",
+      "alt": "12414.png",
+      "section": "Potion ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12437.png",
+      "alt": "12437.png",
+      "section": "Potion ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a3/Adrenaline_Rush.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9f/Cavalier_Mastery.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/1b/Defending_Aura.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/19/Dragon_Training.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f1/Frenzy.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7b/Gatling_Fever.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4c/Impressive_Riff.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/50/Increase_AGI.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/41/Last_Stand.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bb/Peco_Peco_Ride.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/09/Slow_Grace.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/82/Solar%2C_Lunar_and_Stellar_Shadow.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bf/Spear_Quicken.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c8/Stellar_Protection.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/26/Study.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/99/Swing_Dance.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/03/Twohand_Quicken.png",
+      "alt": "",
+      "section": "Skill ASPD Modifiers",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/b/b4/Clockimportant.png/30px-Clockimportant.png",
+      "alt": "",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Clockimportant.png",
+      "variants": "/w/images/thumb/b/b4/Clockimportant.png/60px-Clockimportant.png 2x",
+      "original": "https://irowiki.org/w/images/b/b4/Clockimportant.png"
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32203.png",
+      "alt": "32203.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18180.png",
+      "alt": "18180.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22046.png",
+      "alt": "22046.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1191.png",
+      "alt": "1191.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28921.png",
+      "alt": "28921.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5897.png",
+      "alt": "5897.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1232.png",
+      "alt": "1232.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28320.png",
+      "alt": "28320.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1425.png",
+      "alt": "1425.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4425.png",
+      "alt": "4425.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2910.png",
+      "alt": "2910.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20860.png",
+      "alt": "20860.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/21047.png",
+      "alt": "21047.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4466.png",
+      "alt": "4466.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1814.png",
+      "alt": "1814.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1816.png",
+      "alt": "1816.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1920.png",
+      "alt": "1920.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28618.png",
+      "alt": "28618.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32019.png",
+      "alt": "32019.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2790.png",
+      "alt": "2790.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1862.png",
+      "alt": "1862.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13493.png",
+      "alt": "13493.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1484.png",
+      "alt": "1484.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4368.png",
+      "alt": "4368.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28513.png",
+      "alt": "28513.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4595.png",
+      "alt": "4595.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28629.png",
+      "alt": "28629.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13405.png",
+      "alt": "13405.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470025.png",
+      "alt": "470025.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2465.png",
+      "alt": "2465.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2780.png",
+      "alt": "2780.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18540.png",
+      "alt": "18540.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19329.png",
+      "alt": "19329.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4142.png",
+      "alt": "4142.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1370.png",
+      "alt": "1370.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1371.png",
+      "alt": "1371.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18630.png",
+      "alt": "18630.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4465.png",
+      "alt": "4465.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19024.png",
+      "alt": "19024.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22047.png",
+      "alt": "22047.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5664.png",
+      "alt": "5664.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5210.png",
+      "alt": "5210.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28916.png",
+      "alt": "28916.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19263.png",
+      "alt": "19263.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1387.png",
+      "alt": "1387.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18110.png",
+      "alt": "18110.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2772.png",
+      "alt": "2772.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1281.png",
+      "alt": "1281.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1310.png",
+      "alt": "1310.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13416.png",
+      "alt": "13416.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13179.png",
+      "alt": "13179.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1282.png",
+      "alt": "1282.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1546.png",
+      "alt": "1546.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1426.png",
+      "alt": "1426.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1376.png",
+      "alt": "1376.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5481.png",
+      "alt": "5481.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2576.png",
+      "alt": "2576.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15098.png",
+      "alt": "15098.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4362.png",
+      "alt": "4362.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1377.png",
+      "alt": "1377.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15376.png",
+      "alt": "15376.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20933.png",
+      "alt": "20933.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18823.png",
+      "alt": "18823.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1837.png",
+      "alt": "1837.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18908.png",
+      "alt": "18908.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13039.png",
+      "alt": "13039.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1483.png",
+      "alt": "1483.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1737.png",
+      "alt": "1737.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470027.png",
+      "alt": "470027.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28010.png",
+      "alt": "28010.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13165.png",
+      "alt": "13165.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13166.png",
+      "alt": "13166.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13009.png",
+      "alt": "13009.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2388.png",
+      "alt": "2388.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28503.png",
+      "alt": "28503.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28501.png",
+      "alt": "28501.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1565.png",
+      "alt": "1565.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5589.png",
+      "alt": "5589.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13170.png",
+      "alt": "13170.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20922.png",
+      "alt": "20922.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/21018.png",
+      "alt": "21018.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5948.png",
+      "alt": "5948.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13163.png",
+      "alt": "13163.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13164.png",
+      "alt": "13164.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1544.png",
+      "alt": "1544.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28901.png",
+      "alt": "28901.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18793.png",
+      "alt": "18793.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1165.png",
+      "alt": "1165.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2725.png",
+      "alt": "2725.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18597.png",
+      "alt": "18597.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28038.png",
+      "alt": "28038.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5752.png",
+      "alt": "5752.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18987.png",
+      "alt": "18987.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20952.png",
+      "alt": "20952.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1530.png",
+      "alt": "1530.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1164.png",
+      "alt": "1164.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28951.png",
+      "alt": "28951.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18982.png",
+      "alt": "18982.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18983.png",
+      "alt": "18983.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18973.png",
+      "alt": "18973.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18974.png",
+      "alt": "18974.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18971.png",
+      "alt": "18971.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4631.png",
+      "alt": "4631.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5286.png",
+      "alt": "5286.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18657.png",
+      "alt": "18657.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22189.png",
+      "alt": "22189.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32206.png",
+      "alt": "32206.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24047.png",
+      "alt": "24047.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28484.png",
+      "alt": "28484.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28561.png",
+      "alt": "28561.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4679.png",
+      "alt": "4679.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1560.png",
+      "alt": "1560.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5739.png",
+      "alt": "5739.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5676.png",
+      "alt": "5676.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2730.png",
+      "alt": "2730.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28485.png",
+      "alt": "28485.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5748.png",
+      "alt": "5748.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4575.png",
+      "alt": "4575.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16039.png",
+      "alt": "16039.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28506.png",
+      "alt": "28506.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22043.png",
+      "alt": "22043.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22145.png",
+      "alt": "22145.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2770.png",
+      "alt": "2770.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13168.png",
+      "alt": "13168.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13169.png",
+      "alt": "13169.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18892.png",
+      "alt": "18892.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16089.png",
+      "alt": "16089.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1280.png",
+      "alt": "1280.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18113.png",
+      "alt": "18113.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13072.png",
+      "alt": "13072.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1293.png",
+      "alt": "1293.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/16020.png",
+      "alt": "16020.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28575.png",
+      "alt": "28575.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5598.png",
+      "alt": "5598.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5599.png",
+      "alt": "5599.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13107.png",
+      "alt": "13107.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1307.png",
+      "alt": "1307.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28560.png",
+      "alt": "28560.png",
+      "section": "Standalone items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2702.png",
+      "alt": "2702.png",
+      "section": "Combination items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2124.png",
+      "alt": "2124.png",
+      "section": "Combination items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18540.png",
+      "alt": "18540.png",
+      "section": "Combination items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5072.png",
+      "alt": "5072.png",
+      "section": "Combination items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5066.png",
+      "alt": "5066.png",
+      "section": "Combination items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2716.png",
+      "alt": "2716.png",
+      "section": "Combination items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2717.png",
+      "alt": "2717.png",
+      "section": "Combination items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1572.png",
+      "alt": "1572.png",
+      "section": "Combination items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1573.png",
+      "alt": "1573.png",
+      "section": "Combination items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2479.png",
+      "alt": "2479.png",
+      "section": "Combination items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2890.png",
+      "alt": "2890.png",
+      "section": "Combination items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2580.png",
+      "alt": "2580.png",
+      "section": "Combination items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15042.png",
+      "alt": "15042.png",
+      "section": "Combination items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/b/bc/ASPD.png/250px-ASPD.png",
+      "alt": "",
+      "section": "Hits per Second",
+      "caption": "Hyperbolic ASPD",
+      "link": "https://irowiki.org/wiki/File:ASPD.png",
+      "variants": "/w/images/thumb/b/bc/ASPD.png/500px-ASPD.png 2x",
+      "original": "https://irowiki.org/w/images/b/bc/ASPD.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/c/c3/ASPD_zoom_in.png/250px-ASPD_zoom_in.png",
+      "alt": "",
+      "section": "Hits per Second",
+      "caption": "More detailed graph to 193 aspd",
+      "link": "https://irowiki.org/wiki/File:ASPD_zoom_in.png",
+      "variants": "/w/images/thumb/c/c3/ASPD_zoom_in.png/500px-ASPD_zoom_in.png 2x",
+      "original": "https://irowiki.org/w/images/c/c3/ASPD_zoom_in.png"
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/ASPD",
+  "revision": 78655,
+  "fetched": "2026-12-27T10:39:24+00:00",
+  "fields": [],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "645": "Concentration Potion",
+      "656": "Awakening Potion",
+      "657": "Berserk Potion",
+      "678": "Poison Bottle",
+      "12414": "Guarana Candy",
+      "12437": "Enrich Celermine Juice",
+      "32203": "Accelerator Chip [1]",
+      "18180": "AC-B44-OS [2]",
+      "22046": "Airship's Boots",
+      "1191": "Alca Bringer",
+      "28921": "Anemos Shield [1]",
+      "5897": "Ascendant Crown [1]",
+      "1232": "Assassin Dagger",
+      "28320": "Assassin's Despair",
+      "1425": "Assaulter Spear",
+      "4425": "Atroce Card",
+      "2910": "Bakonawa Agimat Tattoo",
+      "20860": "Battle Surcoat [1]",
+      "21047": "Beam Claymore-OS [2]",
+      "4466": "Beholder Master Card",
+      "1814": "Berserk Claw",
+      "1816": "Berserk Claw [1]",
+      "1920": "Berserk Guitar",
+      "28618": "Book of the Sun God [4]",
+      "32019": "Boost Lance-OS [2]",
+      "2790": "Bradium Brooch [1]",
+      "1862": "Burning Knuckle-OS [2]",
+      "13493": "Cannon Rapier-OS [2]",
+      "1484": "Cardo [1]",
+      "4368": "Cecil Damon Card",
+      "28513": "Celine's Brooch [1]",
+      "4595": "Cenere Card",
+      "28629": "Circuit Board-OS [2]",
+      "13405": "Curved Sword [2]",
+      "470025": "Cute Little Boar Shoes",
+      "2465": "Dance Shoes",
+      "2780": "Dark Knight Glove (Type 1)",
+      "18540": "Demon Mask",
+      "19329": "Devil's Hand",
+      "4142": "Doppelganger Card",
+      "1370": "Doom Slayer",
+      "1371": "Doom Slayer [1]",
+      "18630": "Drooping Alicel",
+      "4465": "Fanat Card",
+      "19024": "Feathers of Protection",
+      "22047": "Felrock's Boots",
+      "5664": "Filir's Pinions",
+      "5210": "Flapping Angel Wings",
+      "28916": "Gaia Shield [1]",
+      "19263": "General Helm [1",
+      "1387": "Giant Axe [1]",
+      "18110": "Giant Crossbow [2]",
+      "2772": "Glorious Ring",
+      "1281": "Glorious Bloody Roar",
+      "1310": "Glorious Cleaver",
+      "13416": "Glorious Flamberge",
+      "13179": "Glorious Grenade Launcher",
+      "1282": "Glorious Jamadhar",
+      "1546": "Glorious Morning Star",
+      "1426": "Glorious Spear",
+      "1376": "Heart Breaker [1]",
+      "5481": "Hermode Cap",
+      "2576": "Heroic Backpack [1]",
+      "15098": "Hero Target Suit [1]",
+      "4362": "Howard Alt-Eisen Card",
+      "1377": "Hurricane Fury [1]",
+      "15376": "Illusion Armor Type A [1]",
+      "20933": "Illusion Engine Wing Type A [1]",
+      "18823": "Imperial Feather",
+      "1837": "Iron Nail [1]",
+      "18908": "Isabella Red Ear [1]",
+      "13039": "Ivory Knife [2]",
+      "1483": "Ivory Lance [1]",
+      "1737": "Ixion Wings [1]",
+      "470027": "Juggernaut",
+      "28010": "Juliette D Rachel [2]",
+      "13165": "Jungle Carbine",
+      "13166": "Jungle Carbine [1]",
+      "13009": "Kamaitachi",
+      "2388": "Kandura [1]",
+      "28503": "Keraunos [1]",
+      "28501": "Kirin Horn [1]",
+      "1565": "Ledger of Death [2]",
+      "5589": "Leo Diadem",
+      "13170": "Lever Action Rifle [2]",
+      "20922": "Leviathan Muffler [1]",
+      "21018": "Lindy Hop [2]",
+      "5948": "Loki Assassin Mask",
+      "13163": "Long Barrel",
+      "13164": "Long Barrel [1]",
+      "1544": "Lunakaligo [3]",
+      "28901": "Mad Bunny Shield",
+      "18793": "Magician's Night Cap",
+      "1165": "Masamune",
+      "2725": "Medal of Honor (Merchant)",
+      "18597": "Mercury Riser [1]",
+      "28038": "Meuchler-OS [2]",
+      "5752": "Midas Whisper [1]",
+      "18987": "Midgard Serpent Hat [1]",
+      "20952": "Mysterious Muffler [1]",
+      "1530": "Mjolnir",
+      "1164": "Muramasa",
+      "28951": "Nero Shield [1]",
+      "18982": "Old Bone Circlet [1]",
+      "18983": "Old Casket of Protection [1]",
+      "18973": "Old Driver Band [1]",
+      "18974": "Old Driver Band (Yellow) [1]",
+      "18971": "Old Rune Circlet [1]",
+      "4631": "Owl Viscount Card",
+      "5286": "Pecopeco Hairband",
+      "18657": "Pegasus Ear Wing",
+      "22189": "Pilgrim Shoes",
+      "32206": "Prontera Militia Glove [1]",
+      "24047": "Rapid Shadow Pendant",
+      "28484": "Rebellion's Scarf [1]",
+      "28561": "Ring of Hero [1]",
+      "4679": "Rune Knight Seyren Card",
+      "1560": "Sage's Diary [2]",
+      "5739": "Sagittarius Crown",
+      "5676": "Scorpio Crown",
+      "2730": "Seal of Continental Guard [1]",
+      "28485": "Shinobi Sash H [1]",
+      "5748": "Sniper Goggle [1]",
+      "4575": "Soheon Card",
+      "16039": "Spoon [1]",
+      "28506": "Storm Stone [1]",
+      "22043": "Supplement Part Agi [1]",
+      "22145": "Tengu Shoes",
+      "2770": "Thief Figure",
+      "13168": "Thunder P [1]",
+      "13169": "Thunder P [2]",
+      "18892": "UFO Poring Hat [1]",
+      "16089": "Ultio-OS [2]",
+      "1280": "Valorous Carnage Katar",
+      "18113": "Vellum Arbalest",
+      "13072": "Vellum Damascus",
+      "1293": "Vellum Jamadhar",
+      "16020": "Vellum Stunner",
+      "28575": "Verus Core [1]",
+      "5598": "Virgo Crown",
+      "5599": "Virgo Diadem [1]",
+      "13107": "Wasteland's Outlaw [2]",
+      "1307": "Windhawk",
+      "28560": "Yin Yang Talisman [1]",
+      "2702": "Bison Horn [1]",
+      "2124": "Thorny Buckler [1]",
+      "5072": "Incubus Horns",
+      "5066": "Succubus Horns",
+      "2716": "Librarian Glove [1]",
+      "2717": "Pocket Watch",
+      "1572": "Principles of Magic [2]",
+      "1573": "Ancient Magic [2]",
+      "2479": "White Wing Boots [1]",
+      "2890": "White Wing Brooch",
+      "2580": "White Wing Manteau",
+      "15042": "White Wing Suit [1]"
+    }
+  }
+}

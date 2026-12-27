@@ -229935,6 +229935,503 @@
     }
    ],
    "status": "sweep"
+  },
+  {
+   "dlc": "0217",
+   "title": "赚钱攻略 · 普隆德拉零本金起步",
+   "aliases": [
+    "赚钱",
+    "赚取金币",
+    "赚Zeny",
+    "打钱",
+    "缺钱",
+    "没钱",
+    "路费",
+    "旅费",
+    "金币",
+    "转职筹款",
+    "赏金猎人",
+    "赏金任务",
+    "每日人品",
+    "猜数字",
+    "普隆德拉",
+    "思念向导",
+    "0208",
+    "0209",
+    "Zeny",
+    "income",
+    "怎么赚钱",
+    "赚路费",
+    "如何赚钱",
+    "如何赚钱转生"
+   ],
+   "requirements": "普隆德拉城内免费参加。向导会在横坐标 154～160、纵坐标 118～124 之间走动。缺钱时可先去附近（155，118）看看还有没有未领的等级补助。",
+   "reward": "完成一轮赏金可领 100 万 Zeny 和 2 P 点，结算后可再接。每日人品和猜数字属于额外机会，可能没有现金收入。",
+   "steps": [
+    {
+     "source": "_cro/dlc/0217-player-svc/npc/re/guides/walking_guide.txt",
+     "map": "prontera",
+     "x": 157,
+     "y": 121,
+     "name": "SinianGuide",
+     "goal": "选择「赏金任务」→「接受任务」，记下本次抽到的魔物。无需押金，接任务后开始计时。",
+     "entry": true,
+     "moving": true,
+     "requires": [
+      "_cro/dlc/0217-player-svc/npc/other/service_hub.txt",
+      "_cro/dlc/0208-quests/npc/quests/points_hunt.txt"
+     ],
+     "status": "formal",
+     "line": 50,
+     "display": "思念向导",
+     "sha256": "21b7c9aada047857a92940675a07f2318236367574e603982ef817973e8a5458"
+    },
+    {
+     "source": "_cro/dlc/0217-player-svc/npc/re/guides/walking_guide.txt",
+     "map": "prontera",
+     "x": 157,
+     "y": 121,
+     "name": "SinianGuide",
+     "goal": "查魔物分布，挑自己能安全到达的高密度地图。1 小时内亲自击杀 50 只指定魔物，先杀 1 只确认计数。组队时看自己的任务提示。",
+     "moving": true,
+     "requires": [
+      "_cro/dlc/0217-player-svc/npc/other/service_hub.txt",
+      "_cro/dlc/0208-quests/npc/quests/points_hunt.txt"
+     ],
+     "status": "formal",
+     "line": 50,
+     "display": "思念向导",
+     "sha256": "21b7c9aada047857a92940675a07f2318236367574e603982ef817973e8a5458"
+    },
+    {
+     "source": "_cro/dlc/0217-player-svc/npc/re/guides/walking_guide.txt",
+     "map": "prontera",
+     "x": 157,
+     "y": 121,
+     "name": "SinianGuide",
+     "goal": "出现完成提示后回到向导处，选「赏金任务」→「领取」。到账后可再接一轮。未完成时主动放弃要付 50 万 Zeny，抽到打不过的目标可等超时免费重接。",
+     "moving": true,
+     "requires": [
+      "_cro/dlc/0217-player-svc/npc/other/service_hub.txt",
+      "_cro/dlc/0208-quests/npc/quests/points_hunt.txt"
+     ],
+     "status": "formal",
+     "line": 50,
+     "display": "思念向导",
+     "sha256": "21b7c9aada047857a92940675a07f2318236367574e603982ef817973e8a5458"
+    },
+    {
+     "source": "_cro/dlc/0217-player-svc/npc/re/guides/walking_guide.txt",
+     "map": "prontera",
+     "x": 157,
+     "y": 121,
+     "name": "SinianGuide",
+     "goal": "Base 99 级起可先试「每日人品」→「测试」。每个角色每天一次，10% 得 1 万、20% 得 10 万、10% 得 100 万 Zeny 并附带道具，其余 60% 只给道具。",
+     "moving": true,
+     "requires": [
+      "_cro/dlc/0217-player-svc/npc/other/service_hub.txt",
+      "_cro/dlc/0209-events/npc/events/activity_services.txt"
+     ],
+     "status": "formal",
+     "line": 50,
+     "display": "思念向导",
+     "sha256": "21b7c9aada047857a92940675a07f2318236367574e603982ef817973e8a5458"
+    },
+    {
+     "source": "_cro/dlc/0217-player-svc/npc/re/guides/walking_guide.txt",
+     "map": "prontera",
+     "x": 157,
+     "y": 121,
+     "name": "SinianGuide",
+     "goal": "「猜数字」每局有 5 次机会。用 1～9 中不重复的三个数字，根据位置提示调整。全服每小时首位猜中者得 15,000 Zeny，已有赢家就等下一小时。",
+     "moving": true,
+     "requires": [
+      "_cro/dlc/0217-player-svc/npc/other/service_hub.txt",
+      "_cro/dlc/0209-events/npc/events/activity_services.txt"
+     ],
+     "status": "formal",
+     "line": 50,
+     "display": "思念向导",
+     "sha256": "21b7c9aada047857a92940675a07f2318236367574e603982ef817973e8a5458"
+    }
+   ],
+   "training": [
+    "转职缺钱时先扣除来回路费和药费，再比较要不要出城。不要卖掉转职材料。",
+    "赏金任务由 DLC 0208 提供，小游戏由 DLC 0209 提供，入口均在 DLC 0217。此处的赏金与 Fate 世界首领悬赏分开结算。"
+   ],
+   "status": "formal"
+  },
+  {
+   "dlc": "0212",
+   "title": "赚钱攻略 · 等级福利补领",
+   "aliases": [
+    "赚钱",
+    "新手礼包",
+    "等级福利",
+    "福利发放员",
+    "路费",
+    "冰淇淋",
+    "Zeny",
+    "等级补领",
+    "补领福利",
+    "等级奖励"
+   ],
+   "requirements": "Base 10 级起，每名角色每档一次，转生后不重置。",
+   "reward": "通常每档发放档位等级 × 1,000 Zeny，满级档翻倍。10～90 级九档全领共 45 万 Zeny，另有冰淇淋、天地树系列道具等奖励。",
+   "steps": [
+    {
+     "source": "_cro/dlc/0212-rewards/npc/other/benefit_distributor.txt",
+     "map": "prontera",
+     "x": 155,
+     "y": 118,
+     "name": "福利发放员",
+     "goal": "到普隆德拉找福利发放员。查看未领档位，10 级档可领 1 万 Zeny。满级不是整十级时另设满级档。",
+     "entry": true,
+     "status": "formal",
+     "line": 31,
+     "display": "福利发放员",
+     "sha256": "f283514dcaee56151e8140d3a025b308702b88dc88c07fc067b96a916921d7e7"
+    },
+    {
+     "source": "_cro/dlc/0212-rewards/npc/other/benefit_distributor.txt",
+     "map": "prontera",
+     "x": 155,
+     "y": 118,
+     "name": "福利发放员",
+     "goal": "选择一个档位，或在有多档时选择「一次领取全部」。核对金额和道具，选择「确认领取」。",
+     "status": "formal",
+     "line": 31,
+     "display": "福利发放员",
+     "sha256": "f283514dcaee56151e8140d3a025b308702b88dc88c07fc067b96a916921d7e7"
+    },
+    {
+     "source": "_cro/dlc/0212-rewards/npc/other/benefit_distributor.txt",
+     "map": "prontera",
+     "x": 155,
+     "y": 118,
+     "name": "福利发放员",
+     "goal": "超重或空间不足时先整理背包，再分档领取。若已全部领过，改到附近的思念向导（157，121）接赏金。",
+     "status": "formal",
+     "line": 31,
+     "display": "福利发放员",
+     "sha256": "f283514dcaee56151e8140d3a025b308702b88dc88c07fc067b96a916921d7e7"
+    }
+   ],
+   "training": [
+    "只按本次未领的档位计算收入。角色当前等级不会提高低级档位的奖金。"
+   ],
+   "status": "formal"
+  },
+  {
+   "dlc": "0209",
+   "title": "赚钱攻略 · 生存挑战的风险",
+   "aliases": [
+    "赚钱",
+    "生存挑战",
+    "生存之旅",
+    "老旧收集册",
+    "Zeny"
+   ],
+   "requirements": "Base 99 级起，每角色每天一次，各入口共用次数。请先存放贵重物品。",
+   "reward": "通过后可领 200 万 Zeny 和 15 个老旧收集册。仅按脚本的随机淘汰计算，通关概率约为 4.67%。",
+   "steps": [
+    {
+     "source": "_cro/dlc/0209-events/npc/events/survival.txt",
+     "map": "prontera",
+     "x": 164,
+     "y": 71,
+     "name": "生存挑战",
+     "goal": "在普隆德拉与生存挑战对话。确认愿意承担死亡风险后再选「开始挑战」，开始时就会扣除当天次数。",
+     "entry": true,
+     "status": "formal",
+     "line": 36,
+     "display": "生存挑战",
+     "sha256": "2aef02e29278ed3123791c89bd1d51d1d72c3c6698df59c9500f4f41fd0df8f4"
+    },
+    {
+     "source": "_cro/dlc/0209-events/npc/events/survival.txt",
+     "map": "prontera",
+     "x": 164,
+     "y": 71,
+     "name": "生存挑战",
+     "goal": "留在同一张地图并保持在线、存活 15 分钟。开始时和之后每分钟都有随机淘汰，部分轮次会先传送再死亡。离图、死亡或下线当天均不能重试。",
+     "status": "formal",
+     "line": 36,
+     "display": "生存挑战",
+     "sha256": "2aef02e29278ed3123791c89bd1d51d1d72c3c6698df59c9500f4f41fd0df8f4"
+    },
+    {
+     "source": "_cro/dlc/0209-events/npc/events/survival.txt",
+     "map": "prontera",
+     "x": 164,
+     "y": 71,
+     "name": "生存挑战",
+     "goal": "收到成功提示后再对话选「领取」。预留 200 万 Zeny 的余额空间和 15 个老旧收集册的负重。领不下时先整理背包。",
+     "status": "formal",
+     "line": 36,
+     "display": "生存挑战",
+     "sha256": "2aef02e29278ed3123791c89bd1d51d1d72c3c6698df59c9500f4f41fd0df8f4"
+    }
+   ],
+   "training": [
+    "不适合急需路费、不能承受死亡损失或正在进行限时任务的角色。"
+   ],
+   "status": "formal"
+  },
+  {
+   "dlc": "0217",
+   "title": "赚钱攻略 · 股票小游戏的盈亏门槛",
+   "aliases": [
+    "赚钱",
+    "股票市场",
+    "股票小游戏",
+    "股票交易",
+    "手续费",
+    "思念向导",
+    "Zeny"
+   ],
+   "requirements": "需要 GM 开市，玩家自备本金。股价会涨跌，转职费和路费请另外留足。",
+   "reward": "一次买入再一次卖出共收 3,000 Zeny。净收益为（卖出单价 − 买入单价）× 股数 − 3,000。例如买 1,000 股，每股涨 3 Zeny 刚好回本。",
+   "steps": [
+    {
+     "source": "_cro/dlc/0217-player-svc/npc/re/guides/walking_guide.txt",
+     "map": "prontera",
+     "x": 157,
+     "y": 121,
+     "name": "SinianGuide",
+     "goal": "在普隆德拉找到移动的思念向导，选择「股票小游戏」。出现「市场尚未开放交易」时不能买卖。",
+     "entry": true,
+     "moving": true,
+     "requires": [
+      "_cro/dlc/0217-player-svc/npc/other/service_hub.txt",
+      "_cro/dlc/0205-merchants/npc/merchants/stock_trading.txt"
+     ],
+     "status": "formal",
+     "line": 50,
+     "display": "思念向导",
+     "sha256": "21b7c9aada047857a92940675a07f2318236367574e603982ef817973e8a5458"
+    },
+    {
+     "source": "_cro/dlc/0217-player-svc/npc/re/guides/walking_guide.txt",
+     "map": "prontera",
+     "x": 157,
+     "y": 121,
+     "name": "SinianGuide",
+     "goal": "查看十支股票的价格与持仓，选股票后选择「买入」。一笔可交易 1 股至 100 万股，买入需本金另加 1,500 Zeny。",
+     "entry": true,
+     "moving": true,
+     "requires": [
+      "_cro/dlc/0217-player-svc/npc/other/service_hub.txt",
+      "_cro/dlc/0205-merchants/npc/merchants/stock_trading.txt"
+     ],
+     "status": "formal",
+     "line": 50,
+     "display": "思念向导",
+     "sha256": "21b7c9aada047857a92940675a07f2318236367574e603982ef817973e8a5458"
+    },
+    {
+     "source": "_cro/dlc/0217-player-svc/npc/re/guides/walking_guide.txt",
+     "map": "prontera",
+     "x": 157,
+     "y": 121,
+     "name": "SinianGuide",
+     "goal": "再次查看最新价格。卖出前要有 1,500 Zeny 现金和足够的持仓，结算时从售款中扣除手续费。分多笔交易会多次扣费。",
+     "entry": true,
+     "moving": true,
+     "requires": [
+      "_cro/dlc/0217-player-svc/npc/other/service_hub.txt",
+      "_cro/dlc/0205-merchants/npc/merchants/stock_trading.txt"
+     ],
+     "status": "formal",
+     "line": 50,
+     "display": "思念向导",
+     "sha256": "21b7c9aada047857a92940675a07f2318236367574e603982ef817973e8a5458"
+    }
+   ],
+   "training": [
+    "DLC 0217 提供菜单，交易由 DLC 0205 处理。缺路费时请选择免费任务。"
+   ],
+   "status": "formal"
+  },
+  {
+   "dlc": "0205",
+   "title": "赚钱攻略 · 材料回收（开发服走访）",
+   "aliases": [
+    "赚钱",
+    "走访测试",
+    "回收站",
+    "杰勒比结晶",
+    "鸟嘴",
+    "动物外皮",
+    "资源回收",
+    "材料换钱",
+    "Zeny"
+   ],
+   "requirements": "仅在走访入口开放时可用。两个回收点相互独立，任选其一。交付前扣除要留给任务、合成和交易的数量。",
+   "reward": "艾音布罗克的三档回收分别给 50 万、500 万、5,000 万 Zeny。普隆德拉按清单回收，单次 50 万～350 万 Zeny。",
+   "steps": [
+    {
+     "source": "_cro/dlc/0205-merchants/npc/merchants/recycling_station.txt",
+     "map": "einbroch",
+     "x": 96,
+     "y": 196,
+     "name": "仁慈的无名",
+     "goal": "在艾音布罗克找仁慈的无名。「普通」交杰勒比结晶 #909 ×10、动物外皮 #919 ×10、鸟嘴 #925 ×5，得 50 万 Zeny。",
+     "entry": true,
+     "status": "sweep",
+     "line": 37,
+     "display": "仁慈的无名",
+     "sha256": "893c014e3a121249327b5d745fa90e0b972940187dca4c285b00734b1e5bb35f"
+    },
+    {
+     "source": "_cro/dlc/0205-merchants/npc/merchants/recycling_station.txt",
+     "map": "einbroch",
+     "x": 96,
+     "y": 196,
+     "name": "仁慈的无名",
+     "goal": "「进阶」交兽人战士之证 #931 ×10、昆虫后脚 #1042 ×10、锐利锥子 #1063 ×5，得 500 万 Zeny。",
+     "status": "sweep",
+     "line": 37,
+     "display": "仁慈的无名",
+     "sha256": "893c014e3a121249327b5d745fa90e0b972940187dca4c285b00734b1e5bb35f"
+    },
+    {
+     "source": "_cro/dlc/0205-merchants/npc/merchants/recycling_station.txt",
+     "map": "einbroch",
+     "x": 96,
+     "y": 196,
+     "name": "仁慈的无名",
+     "goal": "「究级」交泥团 #7004 ×10、破碎的法老王象征 #7113 ×5、巴风特娃娃 #750 ×5，得 5,000 万 Zeny。核对材料后再确认交付。",
+     "status": "sweep",
+     "line": 37,
+     "display": "仁慈的无名",
+     "sha256": "893c014e3a121249327b5d745fa90e0b972940187dca4c285b00734b1e5bb35f"
+    },
+    {
+     "source": "_cro/dlc/0205-merchants/npc/merchants/resource_recycler.txt",
+     "map": "prt_in",
+     "x": 289,
+     "y": 135,
+     "name": "资源回收人员",
+     "goal": "另可在普隆德拉室内找资源回收人员。输入菜单序号，不要输入道具编号。序号 1～4 分别收哀唱草 ×10、恶魔角 ×100、蛇鳞 ×180、牛鼻环 ×220，对应 50、150、300、350 万 Zeny。",
+     "entry": true,
+     "status": "sweep",
+     "line": 45,
+     "display": "资源回收人员",
+     "sha256": "c8af13ee9fa3023075075a1a687d81973142cdffe42b17f80f5cfca119c8d51d"
+    },
+    {
+     "source": "_cro/dlc/0205-merchants/npc/merchants/resource_recycler.txt",
+     "map": "prt_in",
+     "x": 289,
+     "y": 135,
+     "name": "资源回收人员",
+     "goal": "序号 5～8 分别收猴子尾巴 ×180、变身叶子 ×120、兽人英雄之证 ×250、枯木汁 ×160，对应 250、130、350、140 万 Zeny。输入 0 退出。",
+     "status": "sweep",
+     "line": 45,
+     "display": "资源回收人员",
+     "sha256": "c8af13ee9fa3023075075a1a687d81973142cdffe42b17f80f5cfca119c8d51d"
+    }
+   ],
+   "training": [
+    "先比较材料市价、往返成本和实际奖励。留足 Zeny 余额空间，输入有效序号后可能直接扣料。"
+   ],
+   "status": "sweep"
+  },
+  {
+   "dlc": "0212",
+   "title": "赚钱攻略 · 曼修的信件（开发服走访）",
+   "aliases": [
+    "赚钱",
+    "金币派送",
+    "走访测试",
+    "茄子哥",
+    "茄子弟",
+    "曼修的信件",
+    "空瓶",
+    "三叶幸运草",
+    "Zeny"
+   ],
+   "requirements": "仅在走访入口开放时可用。先备好杰勒比结晶 #909、三叶幸运草 #705、空瓶 #713 各 30 个，能安全往返海底洞穴二层。",
+   "reward": "交出 1 封曼修的信件可得 500 万 Zeny。材料和往返费用自理。",
+   "steps": [
+    {
+     "source": "_cro/dlc/0212-rewards/npc/other/zeny_giveaway.txt",
+     "map": "iz_dun01",
+     "x": 29,
+     "y": 44,
+     "name": "茄子弟",
+     "goal": "海底洞穴二层找到茄子弟。选择「曼修的信件」，三种材料各扣 30 个，收到信件 #1072 后再回城。",
+     "entry": true,
+     "status": "sweep",
+     "line": 86,
+     "display": "茄子弟",
+     "sha256": "0b501bfb7d5e63c047905b32cdeb0d5ddc89bd803eea3baa059e5f972a3e8971"
+    },
+    {
+     "source": "_cro/dlc/0212-rewards/npc/other/zeny_giveaway.txt",
+     "map": "prontera",
+     "x": 165,
+     "y": 161,
+     "name": "茄子哥",
+     "goal": "回普隆德拉找茄子哥，选择已拿到信的选项。预留 500 万 Zeny 的余额空间，核对信件已扣除、金币已到账。",
+     "entry": true,
+     "status": "sweep",
+     "line": 36,
+     "display": "茄子哥",
+     "sha256": "0b501bfb7d5e63c047905b32cdeb0d5ddc89bd803eea3baa059e5f972a3e8971"
+    }
+   ],
+   "training": [
+    "不必先在城里登记。缺材料时先查道具来源，保留转职和制作需要的空瓶。"
+   ],
+   "status": "sweep"
+  },
+  {
+   "dlc": "0212",
+   "title": "赚钱攻略 · P 点抽奖（开发服走访）",
+   "aliases": [
+    "赚钱",
+    "P 点抽奖",
+    "P点抽奖",
+    "斐扬抽奖",
+    "卡普拉点数",
+    "Zeny"
+   ],
+   "requirements": "走访测试开放时可用。每次消耗账号 100 P 点，先确认愿意花掉这些点数。",
+   "reward": "每次有 30% 概率获得 10 万 Zeny，其余 70% 抽中道具。只算现金，平均每抽 3 万 Zeny。急用钱时无法保证到账。",
+   "steps": [
+    {
+     "source": "_cro/dlc/0212-rewards/npc/events/online_points_lottery.txt",
+     "map": "payon",
+     "x": 160,
+     "y": 155,
+     "name": "P 点抽奖",
+     "goal": "在斐扬找「P 点抽奖」，确认账号余额。预留背包空间、负重和至少 10 万 Zeny 的余额空间。",
+     "entry": true,
+     "status": "sweep",
+     "line": 29,
+     "display": "P 点抽奖",
+     "sha256": "e770862eb3352387129e1095766dfddf5754b3201f04c3ef8ea03e08dbfb4996"
+    },
+    {
+     "source": "_cro/dlc/0212-rewards/npc/events/online_points_lottery.txt",
+     "map": "payon",
+     "x": 160,
+     "y": 155,
+     "name": "P 点抽奖",
+     "goal": "选择「我要抽奖」。背包放不下所抽物品或无法存入抽中的金币时不扣点。成功后核对奖品和 P 点余额。",
+     "entry": true,
+     "status": "sweep",
+     "line": 29,
+     "display": "P 点抽奖",
+     "sha256": "e770862eb3352387129e1095766dfddf5754b3201f04c3ef8ea03e08dbfb4996"
+    }
+   ],
+   "training": [
+    "这是随机抽奖，不能按固定汇率兑换。"
+   ],
+   "status": "sweep"
   }
  ],
  "modules": [

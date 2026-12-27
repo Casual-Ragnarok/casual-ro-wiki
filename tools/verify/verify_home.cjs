@@ -92,6 +92,13 @@ async function test(lang){
     dom.q.value=dlc;await run('render()')
     assert(run("matches.some(r=>r[0]==='local'&&r[3]===q.value&&r[5].步骤.length>=3)"))
   }
+  await dom.quick.children.find(b=>b.textContent===(lang==='en'?'Earn Zeny':'赚钱攻略')).onclick()
+  assert.equal(run('category'),'local')
+  assert.equal(dom.src.value,'CasualRO')
+  assert(run("matches[0][5].奖励.includes('100 万 Zeny') && matches[0][5].步骤[0].includes('prontera (157, 121)')"))
+  assert(run("matches.some(r=>r[3]==='0212'&&r[5].奖励.includes('45 万'))"))
+  assert(run("matches.some(r=>r[3]==='0205'&&subtitle(r).includes('走访测试'))"))
+  assert(run("matches.every(r=>r[0]==='local'&&r[1]==='CasualRO'&&r[5].步骤.length>=2)"))
   await run('reset("512")')
   assert.equal(run("matches.filter(r=>r[0]==='items'&&r[3]==='512').length"),1)
   assert(run("matches.some(r=>r[0]==='skills'&&r[3]==='512')"))

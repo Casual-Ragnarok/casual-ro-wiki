@@ -1,0 +1,189 @@
+{
+  "url": "https://irowiki.org/wiki/MATK",
+  "revision": 75376,
+  "history": "https://irowiki.org/wiki/MATK?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "MATK is the total magical damage output before factoring in Skills. It is broken into four parts, StatusMATK, WeaponMATK, ExtraMATK and BuffMATK."
+    ],
+    [
+      "h2",
+      "StatusMATK"
+    ],
+    [
+      "p",
+      "This is derived from the player's Base Level, INT, DEX and LUK."
+    ],
+    [
+      "h3",
+      "Formula"
+    ],
+    [
+      "pre",
+      "StatusMATK = floor[floor[BaseLevel ÷ 4] + Int + floor[Int ÷ 2] + floor[Dex ÷ 5] + floor[Luk ÷ 3]]"
+    ],
+    [
+      "h2",
+      "WeaponMATK"
+    ],
+    [
+      "p",
+      "This is derived from a player's equipped Weapon."
+    ],
+    [
+      "h3",
+      "Formula"
+    ],
+    [
+      "pre",
+      "WeaponMATK = BaseWeaponDamage + Variance + RefinementBonus + OverUpgradeBonus"
+    ],
+    [
+      "p",
+      "Variance"
+    ],
+    [
+      "pre",
+      "Variance = (± 0.1 × WeaponLevel) × (BaseWeaponDamage + RefinementBonus)"
+    ],
+    [
+      "p",
+      "RefinementBonus"
+    ],
+    [
+      "li",
+      "See Refinement Effects."
+    ],
+    [
+      "h2",
+      "ExtraMATK"
+    ],
+    [
+      "p",
+      "This refers to sum of EquipMATK, ConsumableMATK and PseudoBuffMATK."
+    ],
+    [
+      "h3",
+      "Formula"
+    ],
+    [
+      "pre",
+      "ExtraMATK = EquipMATK + ConsumableMATK + PseudoBuffMATK"
+    ],
+    [
+      "h2",
+      "BuffMATK"
+    ],
+    [
+      "p",
+      "This is another special kind of MATK that has no elemental properties. This MATK mostly comes from Skills such as Chattering and Odin's Power."
+    ],
+    [
+      "h2",
+      "S.MATK"
+    ],
+    [
+      "p",
+      "This is a final multiplier applied to the total MATK."
+    ],
+    [
+      "h2",
+      "Finalizing"
+    ],
+    [
+      "p",
+      "This refers to putting the final touches to the MATK calculation to produce a value ready for Skills."
+    ],
+    [
+      "h3",
+      "Formula"
+    ],
+    [
+      "pre",
+      "MATK = (StatusMATK + WeaponMATK + ExtraMATK + BuffMATK)"
+    ],
+    [
+      "pre",
+      "Final MATK = MATK × (1 + MATK%) × (1 + SizeMultiplier%) × (1 + TargetPropertyMultiplier%) × (1 + SkillPropertyMultiplier%) × (1 + RaceMultiplier%) × (1 + ClassMultiplier%) × (1 + MonsterMultiplier%) × (1 + SMATK ÷ 100)"
+    ],
+    [
+      "li",
+      "Each step of multiplication undergoes a sequence of rounding and pure multiplication on the value may net you with some error."
+    ],
+    [
+      "li",
+      "SizeReduction, PropertyReduction, RaceReduction and ClassReduction are applied to this in that particular order."
+    ],
+    [
+      "li",
+      "CometAmpMultiplier and SkillMultiplier is applied after everything."
+    ],
+    [
+      "h2",
+      "Notes"
+    ],
+    [
+      "li",
+      "EquipMATK, See Fenrir Card."
+    ],
+    [
+      "li",
+      "ConsumableMATK, See Poring Pretzel."
+    ],
+    [
+      "li",
+      "PseudoBuffMATK, This hasn't been tested as a skill that fits the requirement hasn't been listed yet."
+    ],
+    [
+      "li",
+      "RaceMultiplier, See Nepenthes Card."
+    ],
+    [
+      "li",
+      "SizeMultiplier, See Valkyrie Drop."
+    ],
+    [
+      "li",
+      "TargetPropertyMultiplier, See Fruit Pom Spider Card."
+    ],
+    [
+      "li",
+      "MonsterMultiplier, See Kobold Leader Card."
+    ],
+    [
+      "li",
+      "MATKMultiplier, See The Sign."
+    ],
+    [
+      "li",
+      "SkillPropertyMultiplier, See Elvira Card."
+    ],
+    [
+      "li",
+      "BossMATKMultiplier, See Celine's Brooch."
+    ],
+    [
+      "li",
+      "RaceReduction, See Thara Frog Card."
+    ],
+    [
+      "li",
+      "SizeReduction, See Ogretooth Card."
+    ],
+    [
+      "li",
+      "PropertyReduction, See Raydric Card."
+    ],
+    [
+      "li",
+      "TargetPropertyReduction, See Tatacho Card."
+    ],
+    [
+      "li",
+      "CometAmpMultiplier, See Comet."
+    ]
+  ]
+}

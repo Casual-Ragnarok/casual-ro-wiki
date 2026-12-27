@@ -1,0 +1,841 @@
+{
+  "url": "https://irowiki.org/wiki/Skill_Reset",
+  "revision": 87356,
+  "history": "https://irowiki.org/wiki/Skill_Reset?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "Skills in Ragnarok Online are special actions a player can perform depending on his/her Job Class. There are two types of skills: Active and Passive. Active skills can be manually activated by the player, where some of them remain active for a set period of time, others can be manually deactivated, and some are one-time-use skills that require manual activation each time the player desires to use them. Passive skills are always in effect, they do not need input from the player to provide its benefit as long as the player has learned those skills."
+    ],
+    [
+      "p",
+      "Active skills can be broken down into 3 sub-categories: \"Offensive\", \"Supportive\" and \"Active\". Offensive skills are those that inflict damage to their selected targets or in a wide area. Supportive skills are those that provide helpful effects to other players, like boosting their offensive and defensive capabilities. Plainly Active skills are those that do not fit in the two forementioned categories and only affect the player or a certain area, usually for a set period of time."
+    ],
+    [
+      "h2",
+      "Skill Phases"
+    ],
+    [
+      "p",
+      "The skill usage is performed through the following phases:"
+    ],
+    [
+      "dt",
+      "Initiation"
+    ],
+    [
+      "dd",
+      "Skill name appears above the character's head."
+    ],
+    [
+      "dt",
+      "Cast Time"
+    ],
+    [
+      "dd",
+      "A gauge appears above the character's head. If there is no Cast Time it is then executed instantaneously."
+    ],
+    [
+      "dt",
+      "Execution"
+    ],
+    [
+      "dd",
+      "Skill name appears above the character's head again and its effect is triggered."
+    ],
+    [
+      "dt",
+      "Cast Delay"
+    ],
+    [
+      "dd",
+      "All skills are temporarily grayed out after execution, blocking their use. Most skills have this value."
+    ],
+    [
+      "dt",
+      "Cooldown"
+    ],
+    [
+      "dd",
+      "Only the skill used is temporarily grayed out after its execution, blocking their use. Not all skills have this value."
+    ],
+    [
+      "p",
+      "Cast Delay and Cooldown start at the same time. No skill can be used if there is still Cast Delay, and any other skill can be used if only Cooldown remains."
+    ],
+    [
+      "h3",
+      "Initiation"
+    ],
+    [
+      "p",
+      "This phase occurs when the character uses the skill. SP Cost and other requirements are checked, but do not take effect. If the character cannot fulfill the SP Cost or the other requirements, the skill will not activate."
+    ],
+    [
+      "h3",
+      "Cast Time"
+    ],
+    [
+      "p",
+      "During Cast Time, the character cannot move, attack, or use other skills. If the character takes damage during Cast Time, the skill is canceled (exceptions: wearing a Phen Card or Bloody Butterfly Card, being Sacrificed by a Crusader/Paladin/Royal Guard, or while casting certain skills). If a skill has no base Cast Time or modifiers reduce the effective Cast Time to 0 or less, no cast gauge appears and this phase is skipped entirely."
+    ],
+    [
+      "p",
+      "Cast Time is indicated by a \"progress gauge\" above the character's head, sometimes called \"Cast Bar\". The gauge starts out black and is filled with green as Cast Time proceeds. When the cast bar is completely green, Cast Time ends. Some skills do not have a cast bar, even though they have a casting time, such as Bowling Bash and Brandish Spear."
+    ],
+    [
+      "p",
+      "Cast Time is composed of \"Variable Cast Time\" (VCT) and \"Fixed Cast Time\" (FCT). As the names may imply, VCT depends on the stats and gear of the caster, while FCT is constant for a given skill. A small number of effects can reduce FCT. Effects which reduce FCT by a percentage do not stack; effects which reduce FCT by a set amount do stack, and are applied before percentage modifiers. For most skills, FCT is 20% of the total Cast Time, with the remainder being VCT."
+    ],
+    [
+      "p",
+      "VCT is reduced by DEX, and also INT at half the amount."
+    ],
+    [
+      "h4",
+      "Calculation"
+    ],
+    [
+      "pre",
+      "Cast Time (seconds) = VCT + FCT"
+    ],
+    [
+      "pre",
+      "VCT (seconds) = (BaseVCT - Sum_VCT) × (1 − SQRT[{DEX × 2 + INT} ÷ 530]) × (1 − Sum_GearVCTReduc ÷ 100) × (1 − Sum_SkillVCTReduc ÷ 100) FCT (seconds) = (BaseFCT - Sum_FCT) × (1 − Max_FCTReduc ÷ 100)"
+    ],
+    [
+      "li",
+      "BaseVCT = Base Variable Cast Time of a skill."
+    ],
+    [
+      "li",
+      "BaseFCT = Base Fixed Cast Time of a skill."
+    ],
+    [
+      "li",
+      "Sum_GearVCTReduc = Sum of reductions for Variable Cast Time from gear and cards, like Ghost Fire, Kathryne Keyron Card, and Isilla Card."
+    ],
+    [
+      "li",
+      "Sum_SkillVCTReduc = Sum of reductions for Variable Cast Time from skills, like Magic Strings, Suffragium, and 16th Night, and some items that give variable cast reduction to specific skills, like Imp Card, Siroma Card, Cylinder Hairband, or Autumn Headband."
+    ],
+    [
+      "li",
+      "Sum_VCT = Sum of all effects that directly subtract from Variable Cast Time (like Shield Ring)."
+    ],
+    [
+      "li",
+      "Sum_FCT = Sum of all effects that directly subtract from Fixed Cast Time (or add to it, like Mandragora Howling)."
+    ],
+    [
+      "li",
+      "Max_FCTReduc = Highest reduction modifier of Fixed Cast Time (for example: if both Sacrament (50%) and Radius (20%) are active, only Sacrament will work)"
+    ],
+    [
+      "h4",
+      "Modifiers for Fixed Cast Time"
+    ],
+    [
+      "p",
+      "Skills, enchants, equipment, and equipment sets that modify Fixed Cast Time are listed on Fixed Cast Time Modifiers."
+    ],
+    [
+      "h4",
+      "Modifiers for Variable Cast Time"
+    ],
+    [
+      "p",
+      "To reduce all VCT with stats, a character need a combination of DEX and INT so DEX ×2 and INT equal at least 530 ((DEX × 2 + INT) = 530)."
+    ],
+    [
+      "p",
+      "Some examples how all VCT could be reduced:"
+    ],
+    [
+      "li",
+      "INT 530"
+    ],
+    [
+      "li",
+      "DEX 265"
+    ],
+    [
+      "li",
+      "INT 170 and DEX 180"
+    ],
+    [
+      "li",
+      "INT 190 and DEX 170"
+    ],
+    [
+      "p",
+      "Cast Time is only calculated once. It ignores changes to the modifiers during casting. This means it is possible to start casting and equip a Phen carded accessory afterwards to get the anti-interruption effect for most of the casting without the VCT increase."
+    ],
+    [
+      "tr",
+      "Item/Skill | Max Modifier | Additional Notes"
+    ],
+    [
+      "tr",
+      "16th Night | -50% | "
+    ],
+    [
+      "tr",
+      "Magic Strings | Var | See skill description."
+    ],
+    [
+      "tr",
+      "Suffragium | Var | See skill description"
+    ],
+    [
+      "tr",
+      "Foresight | -50% | "
+    ],
+    [
+      "tr",
+      "Bloody Butterfly Card | +30% | Accessory. Prevents interruption."
+    ],
+    [
+      "tr",
+      "Phen Card | +25% | Accessory. Prevents interruption."
+    ],
+    [
+      "tr",
+      "Beelzebub Card | -30% | Accessory."
+    ],
+    [
+      "tr",
+      "Siroma Card | -25% | Accessory. Only for Cold Bolt"
+    ],
+    [
+      "tr",
+      "Imp Card | -25% | Accessory. Only for Fire Bolt"
+    ],
+    [
+      "tr",
+      "Tower Keeper Card | -5% | Headgear."
+    ],
+    [
+      "tr",
+      "Dark Illusion Card | -10% | Headgear."
+    ],
+    [
+      "tr",
+      "Kathryne Keyron Card | Var | Headgear. - UpgradeLv %"
+    ],
+    [
+      "tr",
+      "High Wizard Card | +100% | Headgear."
+    ],
+    [
+      "tr",
+      "Dark Illusion and Dark Lord Card Set | -10% | Headgear and Footgear"
+    ],
+    [
+      "tr",
+      "Bellum Arc Wand | -20% | If upgrade level is +9 or higher (WoE and PvP only)"
+    ],
+    [
+      "tr",
+      "Devil's Hand | -50% | Only for Lion's Howl and Summon Spirit Sphere . Upgrade level of +10 or higher."
+    ],
+    [
+      "tr",
+      "Ascendant Crown [1] | -20% | Super Novice class only."
+    ],
+    [
+      "tr",
+      "Cylinder Hairband [1] | -100% | Only for Cart Cannon"
+    ],
+    [
+      "tr",
+      "Harvester Hat [1] | -100% | Only for Cart Cannon"
+    ],
+    [
+      "tr",
+      "Dead Man Bandana [1] | -4% per level of Esma known | "
+    ],
+    [
+      "tr",
+      "Shrine Maiden Hat [1] | -100% | Only for Magnus Exorcismus"
+    ],
+    [
+      "tr",
+      "Gray Bunny Band [1] | -10% | If upgrade level is +12 or higher"
+    ],
+    [
+      "tr",
+      "Ignis Cap Type K [1] | -15% | If upgrade level is +7 or higher"
+    ],
+    [
+      "tr",
+      "King of Spirit Circlet | -6% per level of Spirit Sympathy known | "
+    ],
+    [
+      "tr",
+      "Pecopeco Hairband | +25% | "
+    ],
+    [
+      "tr",
+      "UFO Poring Hat [1] | -5% | If upgrade level is +7 or higher"
+    ],
+    [
+      "tr",
+      "Spell Circuit [1] | -10% | If upgrade level is +7 or higher"
+    ],
+    [
+      "tr",
+      "The Agony of Thanatos [1] | -10% | If upgrade level is +9 or higher"
+    ],
+    [
+      "tr",
+      "Chatty Parrot | -1% for every 30 base INT | "
+    ],
+    [
+      "tr",
+      "Long Tongue | -3% | "
+    ],
+    [
+      "tr",
+      "Tree Sprout | -5% | "
+    ],
+    [
+      "tr",
+      "Orleans's Gown [1] | +15% | Prevents interruption."
+    ],
+    [
+      "tr",
+      "Antonio's Coat [1] | -10% | "
+    ],
+    [
+      "tr",
+      "Illusion Armor Type B [1] | -10% | If upgrade level is +7 or higher"
+    ],
+    [
+      "tr",
+      "Celine's Dress [1] | -10% | If upgrade level is +7 or higher"
+    ],
+    [
+      "tr",
+      "Illusion Engine Wing Type B [1] | -5% | If upgrade level is +7 or higher"
+    ],
+    [
+      "tr",
+      "Love Piece | +0% | Prevents interruption."
+    ],
+    [
+      "tr",
+      "Electric Fox-OS [2] | -10% | If upgrade level is +9 or higher"
+    ],
+    [
+      "tr",
+      "Rutilus Stick-OS [2] | -7% | If upgrade level is +7 or higher"
+    ],
+    [
+      "tr",
+      "Saphir Hall-OS [2] | -7% | If upgrade level is +7 or higher"
+    ],
+    [
+      "tr",
+      "Light Blade [2] | -10% | If upgrade level is +9 or higher"
+    ],
+    [
+      "tr",
+      "Gaia Shield [1] | -5% | If upgrade level is +8 or higher, and the users base Dex is 90 or higher."
+    ],
+    [
+      "tr",
+      "Anemos Shield [1] | -5% | If upgrade level is +8 or higher, and the users base Dex is 90 or higher."
+    ],
+    [
+      "tr",
+      "Nero Shield [1] | -5% | If upgrade level is +8 or higher, and the users base Dex is 90 or higher."
+    ],
+    [
+      "tr",
+      "Fotia Shield [1] | -5% | If upgrade level is +8 or higher, and the users base Dex is 90 or higher."
+    ],
+    [
+      "tr",
+      "Skin of Lindwyrm [1] | -2% for every 20 base AGI and VIT | If upgrade level is +8 or higher"
+    ],
+    [
+      "tr",
+      "Airship's Cloak [1] | -20% | "
+    ],
+    [
+      "tr",
+      "Enforcer Shoes | -7% per level of Counter Slash , Weapon Blocking , and Weapon Crush known | Only for Meteor Assault"
+    ],
+    [
+      "tr",
+      "Perverse Demon Mask [1] | -1% for every 18 base VIT. | "
+    ],
+    [
+      "tr",
+      "Imperial Glove [1] | -10% | Prevents interruption."
+    ],
+    [
+      "tr",
+      "Valkyrie Drop [1] | -10% | "
+    ],
+    [
+      "tr",
+      "Sound Amplifier [1] | -50% | "
+    ],
+    [
+      "tr",
+      "Rebellion's Scarf [1] | -10% | "
+    ],
+    [
+      "tr",
+      "Sixth Sense Ring [1] | -15% | if Killing Cloud is level 5"
+    ],
+    [
+      "tr",
+      "Ring of Pazuzu [1] | -15% | if Drain Life is level 5"
+    ],
+    [
+      "tr",
+      "Celine's Brooch [1] | -10% | "
+    ],
+    [
+      "tr",
+      "Celine's Brooch Type K [1] | -10% | "
+    ],
+    [
+      "tr",
+      "Keraunos [1] | -5% for every 15 base levels. | Only for Lightning Ride"
+    ],
+    [
+      "tr",
+      "Mercenary Ring Type B | -30% | Novice , Taekwon , Ninja , Gunslinger Bonus"
+    ],
+    [
+      "tr",
+      "Ferlock's Cloak [1] | -10%~35% | Additional -10% at upgrade level +7 or higher, additional -10% at upgrade level +9 or higher, additional -5% at upgrade level +12 or higher"
+    ],
+    [
+      "tr",
+      "Wing Staff | -5% | "
+    ],
+    [
+      "tr",
+      "Caster Shadow Pendant | -1%~4% | If upgrade level is +7 or higher, reduces the variable casting time of skills by an additional 1%. If upgrade level is +9 or higher, reduces the variable casting time of skills by an additional 2%."
+    ],
+    [
+      "tr",
+      "Miyabi Doll Egg | -3% | "
+    ],
+    [
+      "tr",
+      "Evil Bone Wand & Skull Cap Set | -10% | If Evil Bone Wand upgrade level is +10 or higher"
+    ],
+    [
+      "tr",
+      "Giant Snake Breath & Giant Faceworm Snake Skin Set | -4% for every 20 base Int. | "
+    ],
+    [
+      "tr",
+      "Illusion Engine Wing Type A & Illusion Leg Type B Set | -10% | "
+    ],
+    [
+      "tr",
+      "Mob Scarf Set | -3% for every combined sum of 80 base INT and DEX | "
+    ],
+    [
+      "tr",
+      "Memory of Lovers & Vesper Gear 04 Set | -5% | "
+    ],
+    [
+      "tr",
+      "New Year Hairpin & Bloody Butterfly Card Set | -2% | "
+    ],
+    [
+      "tr",
+      "Spell Circuit, Mikatsuki & Raksasa Dagger Set | -1% per combined sum of upgrade levels of the weapon. | "
+    ],
+    [
+      "tr",
+      "Temporal Ring & Muscle Fool Enchant Set | -20% | "
+    ],
+    [
+      "tr",
+      "Violet Halo & Magical Booster Set | -30% | "
+    ],
+    [
+      "tr",
+      "Clockwork (Variable Casting) | -10%~-18% | Enchant from Clock Tower: Unknown Basement instance. Starts at -10% and adds an extra -2% for every grade upgrade."
+    ],
+    [
+      "tr",
+      "Spell Enchant | Var | See enchant description"
+    ],
+    [
+      "h4",
+      "Notes"
+    ],
+    [
+      "li",
+      "Free Cast skill allows movement and attacking while casting."
+    ],
+    [
+      "li",
+      "Sacrifice skill allows the target to take damage without being interrupted."
+    ],
+    [
+      "li",
+      "Certain skills cannot be interrupted. Generally those skills are intended to be used by classes on the front lines."
+    ],
+    [
+      "li",
+      "Although Bloody Butterfly Card adds 30% to VCT, the Mage Card Set substracts it by 15%, meaning that it would only be an end result of +15% vs. the Phen's +25%."
+    ],
+    [
+      "li",
+      "Magic Strings and Foresight are treated as separate factors in the calculation; they are not added to the other modifiers."
+    ],
+    [
+      "li",
+      "Certain items and gears allows the players to have uninterruptible casting (outside of War of Emperium):"
+    ],
+    [
+      "li",
+      "Infinity Drink"
+    ],
+    [
+      "li",
+      "Clergy Nurse Cap [1]"
+    ],
+    [
+      "li",
+      "Devil's Hand"
+    ],
+    [
+      "li",
+      "Jejecap Type J"
+    ],
+    [
+      "li",
+      "Love Piece - SP cost +15%"
+    ],
+    [
+      "li",
+      "+12 Mad Bunny Special [1]"
+    ],
+    [
+      "li",
+      "Geffen Magic Robe [1] - VCT +15%"
+    ],
+    [
+      "li",
+      "Orleans's Gown [1] - VCT +15%"
+    ],
+    [
+      "li",
+      "Imperial Glove [1] - not to be confused with Imperial Glove [1] with the same name and image"
+    ],
+    [
+      "li",
+      "Bloody Butterfly Card - VCT +30%"
+    ],
+    [
+      "li",
+      "Coyote Card - MHP -6%, MSP -3%"
+    ],
+    [
+      "li",
+      "Phen Card - VCT +25%"
+    ],
+    [
+      "li",
+      "Sweet Nightmare Card"
+    ],
+    [
+      "li",
+      "Wizard of Veritas Card - 0.5% chance"
+    ],
+    [
+      "li",
+      "Spellflow Shadow Armor, Spellflow Shadow Shoes, Spellflow Shadow Shield - SP cost +5-37%"
+    ],
+    [
+      "li",
+      "+7 Aegis System"
+    ],
+    [
+      "li",
+      "Scuba Mask [1], Oxygen Tank [1]"
+    ],
+    [
+      "h3",
+      "Execution"
+    ],
+    [
+      "p",
+      "SP Cost and other requirements are checked again. If the character can fulfill all requirements, they are applied and the skill is triggered. Otherwise nothing happens. If the character is inside a Chat Room, the costs are applied as usual, but the skill is not triggered."
+    ],
+    [
+      "h3",
+      "Cast Delay"
+    ],
+    [
+      "p",
+      "During Cast Delay (or Global Skill Delay or After-cast Delay or Global Cast Delay or Global Delay or Post-skill Delay or Global Cooldown), the character can move and attack freely, but cannot use skills. There is no visible indication of Cast Delay except the grayed out skill icons of all skills in the Hotkey bar."
+    ],
+    [
+      "h4",
+      "Calculation"
+    ],
+    [
+      "pre",
+      "Cast Delay (seconds) = BaseDelay × (1 − Sum_DelReduc ÷ 100)"
+    ],
+    [
+      "li",
+      "BaseDelay = Base Cast Delay of a skill."
+    ],
+    [
+      "li",
+      "Sum_DelReduc = Sum of reductions for Cast Delay."
+    ],
+    [
+      "h4",
+      "Modifiers"
+    ],
+    [
+      "p",
+      "Skills, enchants, equipment, and equipment sets that modify Cast Delay are listed on Cast Delay Modifiers."
+    ],
+    [
+      "h3",
+      "Cooldown"
+    ],
+    [
+      "p",
+      "During Cooldown (or Skill Re-use Delay), the character can move and attack freely, but cannot use the same skill again. There is no visible indication of Cooldown except the grayed out skill icon of the just used skill in the Hotkey bar."
+    ],
+    [
+      "p",
+      "Almost all 1st and 2nd Class skills have no Cooldown."
+    ],
+    [
+      "h4",
+      "Modifiers"
+    ],
+    [
+      "tr",
+      "Item/Skill | Max Modifier | Additional Notes"
+    ],
+    [
+      "tr",
+      "Arch Bishop Ring [1] | Epiclesis : -10 seconds / High Heal : -1 second | Arch Bishop Ring & Cure Lv1 Set / Arch Bishop Ring & Heal Lv3 Set"
+    ],
+    [
+      "tr",
+      "Bellum Bible [1] | Clearance : -10 seconds / Lauda Agnus : -3 seconds / Lauda Ramus : -3 seconds | Upgrade level of +6 or higher"
+    ],
+    [
+      "tr",
+      "Black Ribbon [1] | Wind Cutter : -1.8 seconds"
+    ],
+    [
+      "tr",
+      "Bow of Storm [1] | Severe Rainstorm : -2 seconds"
+    ],
+    [
+      "tr",
+      "Circlet of Phoenix | Inspiration : -10 seconds | If King's Grace is at level 5 or higher"
+    ],
+    [
+      "tr",
+      "Contabass [2] | Improvised Song : -2 seconds"
+    ],
+    [
+      "tr",
+      "Cure Lv1 | High Heal : -3 seconds | Enchant"
+    ],
+    [
+      "tr",
+      "Cute Grass Necklace [1] | Tuna Party : -7 seconds"
+    ],
+    [
+      "tr",
+      "Devil's Hand | Lion's Howl : -9.5 seconds | Upgrade level of +10 or higher"
+    ],
+    [
+      "tr",
+      "Empowered Wand of Affection [1] | Clearance : -3 seconds / Lauda Agnus : -3 seconds / Lauda Ramus : -3 seconds | Affection (Empowered) Set Bonus"
+    ],
+    [
+      "tr",
+      "Focus Beret [1] | Cursed Circle : +10 seconds / Tiger Cannon : +10 seconds / Gates of Hell : +1 second / Lightning Walk : +1 second / Gentle Touch-Cure : +3 seconds / Power Absorb : +3 seconds"
+    ],
+    [
+      "tr",
+      "Fresh Grass Necklace [1] | Scar of Tarou : -5 seconds"
+    ],
+    [
+      "tr",
+      "Fresh Tuna Charm [1] | Tuna Party : -5 seconds"
+    ],
+    [
+      "tr",
+      "Giant Lance | Clashing Spiral : +20 seconds"
+    ],
+    [
+      "tr",
+      "Golden Ninja Suit | Swirling Petal : -1 second | Golden Ninja Suit, Golden Scarf & Huuma Shuriken of Dancing Petals Set Bonus"
+    ],
+    [
+      "tr",
+      "HR-S55-OS [2] | God's Hammer : -5 seconds | Upgrade level of +11 or higher"
+    ],
+    [
+      "tr",
+      "Ignis Cap Type K & Virtual Bow-OS Set | Arrow Storm : -2.5 seconds"
+    ],
+    [
+      "tr",
+      "Iron Nail [2] | Rampage Blast : -1 second | Upgrade level of +11 or higher"
+    ],
+    [
+      "tr",
+      "Iron Staff [2] | Earth Strain : -1 second | Upgrade level of +11 or higher"
+    ],
+    [
+      "tr",
+      "Juggernaut | Rich's Coin : -3 seconds"
+    ],
+    [
+      "tr",
+      "Keraunos [1] | Power Absorb : -3 seconds"
+    ],
+    [
+      "tr",
+      "King of Spirit Circlet | Earth Grave : -1 second / Diamond Dust : -1 second / Varetyr Spear : -1 second | If Warmer is level 5"
+    ],
+    [
+      "tr",
+      "MH-P89-OS [2] | Severe Rainstorm : -2 seconds | Upgrade level of +9 or higher"
+    ],
+    [
+      "tr",
+      "Pilgrim Shoes | Praefatio : -1 second"
+    ],
+    [
+      "tr",
+      "Prism Rangers Scarf | No Limits : -180 second / Arrow Storm : -0.2 seconds | No Limits reductions only apply if Warg Ride is at maximum levels."
+    ],
+    [
+      "tr",
+      "Rebellion's Scarf [1] | Hit Barrel : -4 seconds / Shattering Storm : -0.1 seconds | Per level of Shattering Storm known."
+    ],
+    [
+      "tr",
+      "Sea Captain Hat [1] | Axe Boomerang : -1 second"
+    ],
+    [
+      "tr",
+      "Shadow Staff [2] | Psychic Wave : -1 second | Upgrade level of +11 or higher"
+    ],
+    [
+      "tr",
+      "Shield Ring [1] | Earth Drive : -1.5 seconds | If Inspiration is level 5"
+    ],
+    [
+      "tr",
+      "Soul Expansion Ring [1] | Intensification : -75 seconds | If Recognized Spell is level 5"
+    ],
+    [
+      "tr",
+      "Spirit King's Ring [1] | Diamond Dust : -2 seconds / Earth Grave : -2 seconds / Varetyr Spear : -0.5 seconds / Warmer : -15 seconds"
+    ],
+    [
+      "tr",
+      "Supplement Part Dex | Axe Boomerang : -2 seconds"
+    ],
+    [
+      "tr",
+      "Tornado Axe [1] | Axe Tornado : -1 second"
+    ],
+    [
+      "tr",
+      "Wing Headphone [1] | Metallic Sound : -2 seconds | If upgrade level is +10 or higher"
+    ],
+    [
+      "h2",
+      "Skill Reset"
+    ],
+    [
+      "p",
+      "A character's Skills can be reset in a few ways:"
+    ],
+    [
+      "li",
+      "Hypnotist just north of Izlude's Center Market (izlude 127/175) izlude.png or just northeast of Prontera's Central Fountain (prontera 146/232) prontera.png will infinitely reset a character's skills for free, provided they are Base Level 99 or below, have 0 Weight, and do not have their Cart/Mount/Animal Companion/Madogear active; if using the Izlude Hypnotist for reseting skills, please see Beginner Stat & Skill Reset Hypnotist for restrictions and the \"secret\" location."
+    ],
+    [
+      "li",
+      "Rebirthing to prepare for Transcendent Classes (can only be done once, and does not apply to classes that cannot Transcend)."
+    ],
+    [
+      "li",
+      "A 12213.png Neuralizer (Kafra Shop / Cash Shop item) will reset a character's Skills (it can only be used in a major town, when you have 0 Weight, and when you do not have a Cart/Mount/Animal Companion/Madogear active.)."
+    ],
+    [
+      "li",
+      "Mesmerist in Eden Group (moc_para01 18/30) moc_para01.png will reset both Stats and Skills at the same time, but only once!"
+    ],
+    [
+      "li",
+      "Sometimes during certain updates, they will reset this NPC to allow it to offer this service again on the same character."
+    ],
+    [
+      "li",
+      "Santa Klaus, the Event NPC, usually comes every Christmas and resets both Stats and Skills at the same time only once per event. However, there are random times he will be implemented by WarpPortal outside of the Christmas season."
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Even after doing a Skill Reset, a character cannot put 1st class skill points into 2nd class skills, or 2nd class skill points into 3rd class skills. The game will force the character to put all of their 1st class skill points into 1st class skills before the character is able to acquire 2nd class skill points and so on."
+    ],
+    [
+      "li",
+      "If, when your character was a 1st class character, they promoted to 2nd class below the maximum Job Level, they will never be able to recover the lost points. Thus, it is always recommended to reach the max Job Level before promoting (although some players may choose to promote early before transcending as all stats and skills are reset anyway). For example:"
+    ],
+    [
+      "li",
+      "If an Acolyte promoted to Priest at Job Level 45 instead of Job Level 50, they will still only get 44 skill points (instead of 49) out of the Acolyte skill points after doing a skill reset."
+    ],
+    [
+      "li",
+      "If a High Priest promotes to Arch Bishop at Job Level 67 instead of Job Level 70, they will still only get 66 skill points (instead of 69) out of the High Priest skill points after doing a skill reset."
+    ],
+    [
+      "h2",
+      "See Also"
+    ],
+    [
+      "li",
+      "Guild Skills"
+    ],
+    [
+      "li",
+      "Monster Exclusive Skills"
+    ],
+    [
+      "li",
+      "Template:Skill Info"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

@@ -75,6 +75,9 @@ for(const [key,[name,path]] of Object.entries(groups)){
     category=key;q.value='';src.value=key==='local'?'CasualRO':'';return render()
   }
 }
+add($('quick'),'button',en?'Earn Zeny':'赚钱攻略','chip').onclick=()=>{
+  category='local';src.value='CasualRO';q.value='赚钱';return render()
+}
 for(const name of ['帝国圣卫军','圣水','毒药瓶','毕莱特','飞空艇坠落地']){
   add($('quick'),'button',name,'chip').onclick=()=>reset(t(name))
 }
@@ -113,6 +116,7 @@ function itemList(rows,sort){
   return result
 }
 function subtitle(row){
+  if(row[0]==='local'&&row[5].来源)return row[5].来源.replace(/^DLC [0-9]+ · /,'')
   if(row[5].layer)return wikiLayers.subtitle(row)
   if(row[0]==='maps'){
     const data=row[5],mobs=data.魔物编号.length,npcs=data['NPC 与传送点'],shops=data.商店编号?.length

@@ -1,0 +1,541 @@
+{
+  "url": "https://irowiki.org/wiki/Illusion_Dungeon",
+  "revision": 87296,
+  "history": "https://irowiki.org/wiki/Illusion_Dungeon?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "Refers to the small mini-content dungeons. For episodic 17.1-related content, see Illusion. /"
+    ],
+    [
+      "h2",
+      "Overview"
+    ],
+    [
+      "p",
+      "Illusion Dungeons introduce new single-map dungeons to the game. Each patch usually brings the following features:"
+    ],
+    [
+      "li",
+      "New questlines and repeatable daily quests."
+    ],
+    [
+      "li",
+      "New enchantable Illusion gear which can be crafted from old gear."
+    ],
+    [
+      "li",
+      "New cards"
+    ],
+    [
+      "li",
+      "Adds new monsters, possibly a new mini-boss, and a new MVP. The EXP received from illusion monsters are not affected by base level difference."
+    ],
+    [
+      "h2",
+      "Illusion Dungeons"
+    ],
+    [
+      "h3",
+      "Illusion of Moonlight"
+    ],
+    [
+      "dd",
+      "A Moonlight Flower's Dream deep inside Payon Cave."
+    ],
+    [
+      "dd",
+      "Base Level Requirement: 100"
+    ],
+    [
+      "dd",
+      "Start Point: Payon Elder Saniul (payon 164/229) payon.png"
+    ],
+    [
+      "dd",
+      "See Illusion of Moonlight for detailed information."
+    ],
+    [
+      "h3",
+      "Illusion of Frozen"
+    ],
+    [
+      "dd",
+      "A contained time loop deep within the Ice Cave."
+    ],
+    [
+      "dd",
+      "Base Level Requirement: 130"
+    ],
+    [
+      "dd",
+      "Start Point: Ice Dungeon Floor 2 (ice_dun02 150/14) ice_dun02.png"
+    ],
+    [
+      "dd",
+      "See Illusion of Frozen for detailed information."
+    ],
+    [
+      "h3",
+      "Illusion of Vampire"
+    ],
+    [
+      "dd",
+      "Enter the ancient journal of a Geffen Mage named Bomi."
+    ],
+    [
+      "dd",
+      "Base Level Requirement: 130"
+    ],
+    [
+      "dd",
+      "Start Point: Grimm (gef_dun01 132/223) gef_dun01.png"
+    ],
+    [
+      "dd",
+      "See Illusion of Vampire for detailed information."
+    ],
+    [
+      "h3",
+      "Illusion of Underwater"
+    ],
+    [
+      "dd",
+      "Beneath the tranquil waves, a plea for aid drifts on the breeze."
+    ],
+    [
+      "dd",
+      "Base Level Requirement: Floor 1 - 140"
+    ],
+    [
+      "dd",
+      "Base Level Requirement: Floor 2 - 180"
+    ],
+    [
+      "dd",
+      "Start Point: Gein (izlude 132/49) izlude.png"
+    ],
+    [
+      "dd",
+      "See Illusion of Underwater for detailed information."
+    ],
+    [
+      "h3",
+      "Illusion of Abyss Turtle Island"
+    ],
+    [
+      "dd",
+      "Venture into the mysterious Illusion of Abyss Turtle Island, where strange happenings are afoot! Gather your courage and your equipment and get ready for a new adventure!"
+    ],
+    [
+      "dd",
+      "Base Level Requirement: 150"
+    ],
+    [
+      "dd",
+      "Start Point: Knight Aylvar (alberta 211/28) alberta.png"
+    ],
+    [
+      "dd",
+      "See Illusion of Abyss Turtle Island for detailed information."
+    ],
+    [
+      "h3",
+      "Illusion of Teddy Bear"
+    ],
+    [
+      "dd",
+      "Dungeon of the Nasarian Empire"
+    ],
+    [
+      "dd",
+      "Base Level Requirement: 150"
+    ],
+    [
+      "dd",
+      "Start Point: Coughing Man (einbroch 149/242) einbroch.png"
+    ],
+    [
+      "dd",
+      "See Illusion of Teddy Bear for detailed information."
+    ],
+    [
+      "h3",
+      "Illusion of Luanda"
+    ],
+    [
+      "dd",
+      "Base Level Requirement: 160"
+    ],
+    [
+      "dd",
+      "Start Point: Statue at the top portal (beach_dun2 244/251) beach_dun2.png"
+    ],
+    [
+      "dd",
+      "See Illusion of Luanda for detailed information."
+    ],
+    [
+      "h3",
+      "Illusion of Twins"
+    ],
+    [
+      "dd",
+      "Base Level Requirement: 160"
+    ],
+    [
+      "dd",
+      "Start Point: Yolanda and Mirko (anthell02 176/189) anthell02.png"
+    ],
+    [
+      "dd",
+      "See Illusion of Twins for detailed information."
+    ],
+    [
+      "h3",
+      "Illusion of Labyrinth"
+    ],
+    [
+      "dd",
+      "Base Level Requirement: 170"
+    ],
+    [
+      "dd",
+      "Start Point: Irene (prt_maze01 98/26) prt_maze01.png"
+    ],
+    [
+      "dd",
+      "See Illusion of Labyrinth for detailed information."
+    ],
+    [
+      "h2",
+      "Illusion Investigation"
+    ],
+    [
+      "div",
+      "This quest or instance can be repeated. This quest or instance has a reset at 04:00 am cooldown period."
+    ],
+    [
+      "p",
+      "Daily Hunting Quests that provide great exp can be taken near the entrance of every Illusion Dungeon."
+    ],
+    [
+      "li",
+      "Talk to Leader Joel inside (prontera 47/228) prontera.png to register and be able to participate in Illusion Hunting."
+    ],
+    [
+      "li",
+      "Note that some Illusion NPCs require you to initiate their main quest before you can talk to them."
+    ],
+    [
+      "table",
+      "Illusion Hunting"
+    ],
+    [
+      "tr",
+      "Illusion | Req. Level | Basic Exp | Event Exp"
+    ],
+    [
+      "tr",
+      "Illusion Moonlight / Ziroker (pay_d03_i 149/34) pay_d03_i.png | 100 | EXP : 2,500,000 | EXP : 3,250,000"
+    ],
+    [
+      "tr",
+      "JOB : 2,500,000 | JOB : 3,250,000"
+    ],
+    [
+      "tr",
+      "Illusion Frozen / Elysia (ice_dun02 142/18) ice_dun02.png | 120 | EXP : 6,000,000 | EXP : 7,800,000"
+    ],
+    [
+      "tr",
+      "JOB : 6,000,000 | JOB : 7,800,000"
+    ],
+    [
+      "tr",
+      "Illusion of Vampire / Ridimir (gef_d01_i 122/237) gef_d01_i.png | 130 | EXP : 10,000,000 | EXP : 13,000,000"
+    ],
+    [
+      "tr",
+      "JOB : 10,000,000 | JOB : 13,000,000"
+    ],
+    [
+      "tr",
+      "Illusion of Teddy Bear / Machoco (ein_d02_i 161/180) ein_d02_i.png | 150 | EXP : 17,500,000 | EXP : 22,750,000"
+    ],
+    [
+      "tr",
+      "JOB : 12,500,000 | JOB : 16,250,000"
+    ],
+    [
+      "tr",
+      "Illusion of Abyss Turtle / Orian (tur_d03_i 125/186) tur_d03_i.png | 150 | EXP : 22,500,000 | EXP : 29,250,000"
+    ],
+    [
+      "tr",
+      "JOB : 16,000,000 | JOB : 20,800,000"
+    ],
+    [
+      "tr",
+      "Illusion of Twins / / Seshin (ant_d02_i 167/184) ant_d02_i.png | 160 | EXP : 27,000,000 | EXP : 35,100,000"
+    ],
+    [
+      "tr",
+      "JOB : 18,000,000 | JOB : 23,400,000"
+    ],
+    [
+      "tr",
+      "Illusion of Luanda / Kesis (com_d02_i 253/232) com_d02_i.png | 160 | EXP : 29,000,000 | EXP : 37,700,000"
+    ],
+    [
+      "tr",
+      "JOB : 19,600,000 | JOB : 25,480,000"
+    ],
+    [
+      "tr",
+      "Illusion Labyrinth / Therian (prt_fild01 131/364) prt_fild01.png | 170 | EXP : 35,000,000 | EXP : 45,500,000"
+    ],
+    [
+      "tr",
+      "JOB : 22,750,000 | JOB : 29,575,000"
+    ],
+    [
+      "tr",
+      "Illusion Underwater / Lista (iz_d04_i 127/224) iz_d04_i.png | 180 | EXP : 65,000,000 | EXP : 84,500,000"
+    ],
+    [
+      "tr",
+      "JOB : 45,000,000 | JOB : 58,500,000"
+    ],
+    [
+      "h2",
+      "Gear"
+    ],
+    [
+      "p",
+      "Lists of the gear that was added in the Illusion Dungeon updates. The requirements to acquire these items will be listed in the individual dungeon pages."
+    ],
+    [
+      "h3",
+      "Weapons"
+    ],
+    [
+      "tr",
+      "Illusion Dungeon | Name | Type | Required Level"
+    ],
+    [
+      "tr",
+      "Moonlight | 16063.png Illusion Long Mace [2] | Mace | 100"
+    ],
+    [
+      "tr",
+      "Moonlight | 26007.png Illusion Spectral Spear [1] | Spear | 100"
+    ],
+    [
+      "tr",
+      "Moonlight | 26109.png Illusion Staff of Bordeaux [2] | Staff | 100"
+    ],
+    [
+      "tr",
+      "Moonlight | 28725.png Illusion Moonlight Dagger [1] | Dagger | 100"
+    ],
+    [
+      "tr",
+      "Frozen | 1846.png Illusion Combo Battle Glove [2] | Knuckle | 120"
+    ],
+    [
+      "tr",
+      "Frozen | 13337.png Illusion Huuma Fluttering Snow [2] | Huuma | 120"
+    ],
+    [
+      "tr",
+      "Vampire | 28022.png Illusion Infiltrator [2] | Katar | 100"
+    ],
+    [
+      "tr",
+      "Vampire | 28023.png Illusion Sharpened Legbone of Ghoul [2] | Katar | 100"
+    ],
+    [
+      "tr",
+      "Vampire | 2039.png Illusion Wizardry Staff [2] | Staff | 100"
+    ],
+    [
+      "tr",
+      "Vampire | 18149.png Illusion Ballista [2] | Bow | 100"
+    ],
+    [
+      "tr",
+      "Vampire | 28612.png Illusion Book of the Apocalypse [2] | Book | 100"
+    ],
+    [
+      "tr",
+      "Abyss | 1141.png Illusion Immaterial Sword [2] | Sword | 120"
+    ],
+    [
+      "tr",
+      "Abyss | 1306.png Illusion War Axe [2] | Axe | 120"
+    ],
+    [
+      "tr",
+      "Abyss | 1417.png Illusion Pole Axe [2] | Spear | 120"
+    ],
+    [
+      "tr",
+      "Abyss | 13338.png Illusion Wing Shuriken [2] | Huuma | 120"
+    ],
+    [
+      "tr",
+      "Abyss | 16065.png Illusion Iron Driver [2] | Mace | 120"
+    ],
+    [
+      "tr",
+      "Luanda | 28626.png Illusion Tablet [2] | Book | 100"
+    ],
+    [
+      "tr",
+      "Luanda | 18174.png Illusion Hunter Bow [2] | Bow | 120"
+    ],
+    [
+      "tr",
+      "Twins | 510034.png Illusion Ancient Dagger [2] | Dagger | 120"
+    ],
+    [
+      "tr",
+      "Twins | 550031.png Illusion Dea Staff [2] | Staff | 120"
+    ],
+    [
+      "tr",
+      "Twins | 620010.png Illusion Doom Slayer [2] | Axe | 120"
+    ],
+    [
+      "tr",
+      "Twins | 500030.png Illusion Excalibur [2] | Sword | 120"
+    ],
+    [
+      "tr",
+      "Twins | 530015.png Illusion Gelerdria [2] | Spear | 120"
+    ],
+    [
+      "tr",
+      "Twins | 550030.png Illusion Thorn Staff of Darkness [2] | Staff | 120"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Armor"
+    ],
+    [
+      "tr",
+      "Illusion Dungeon | Name | Type | Required Level"
+    ],
+    [
+      "tr",
+      "Moonlight | 15195.png Illusion Puente Robe [1] | Armor | 99"
+    ],
+    [
+      "tr",
+      "Moonlight | 19209.png Illusion Nurse Cap [1] | Upper Headgear | 99"
+    ],
+    [
+      "tr",
+      "Moonlight | 19210.png Illusion Apple of Archer [1] | Upper Headgear | 99"
+    ],
+    [
+      "tr",
+      "Moonlight | 20838.png Illusion Muffler [1] | Garment | 99"
+    ],
+    [
+      "tr",
+      "Moonlight | 22133.png Illusion Shoes [1] | Shoes | 99"
+    ],
+    [
+      "tr",
+      "Frozen | 19223.png Illusion Cap [1] | Upper Headgear | 120"
+    ],
+    [
+      "tr",
+      "Frozen | 20847.png Illusion Survivor's Manteau [1] | Garment | 130"
+    ],
+    [
+      "tr",
+      "Frozen | 28922.png Illusion Sacred Mission [1] | Shield | 120"
+    ],
+    [
+      "tr",
+      "Vampire | 20840.png Illusion Ancient Cape [1] | Garment | 100"
+    ],
+    [
+      "tr",
+      "Vampire | 28508.png Illusion Skull Ring [1] | Accessory | 100"
+    ],
+    [
+      "tr",
+      "Vampire | 28509.png Illusion Ring [1] | Accessory | 100"
+    ],
+    [
+      "tr",
+      "Abyss | 2207.png Illusion Fancy Flower | Upper Headgear | 120"
+    ],
+    [
+      "tr",
+      "Luanda | 19366.png Illusion Goibne's Helm [1] | Upper Headgear | 130"
+    ],
+    [
+      "tr",
+      "Luanda | 15348.png Illusion Goibne's Armor [1] | Armor | 130"
+    ],
+    [
+      "tr",
+      "Luanda | 20923.png Illusion Goibne's Spaulders [1] | Garment | 130"
+    ],
+    [
+      "tr",
+      "Luanda | 22192.png Illusion Goibne's Greaves [1] | Shoes | 130"
+    ],
+    [
+      "tr",
+      "Twins | 460017.png Illusion Guard [1] | Shield | 120"
+    ],
+    [
+      "tr",
+      "Twins | 460018.png Illusion Silver Guard [1] | Shield | 120"
+    ],
+    [
+      "tr",
+      "Twins | 490121.png Illusion Sprint Glove [1] | Accessory | 130"
+    ],
+    [
+      "tr",
+      "Twins | 450182.png Illusion Sprint Mail [1] | Armor | 130"
+    ],
+    [
+      "tr",
+      "Twins | 490120.png Illusion Sprint Ring [1] | Accessory | 130"
+    ],
+    [
+      "tr",
+      "Twins | 470066.png Illusion Sprint Shoes [1] | Shoes | 130"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Enchantment"
+    ],
+    [
+      "dd",
+      "Main article: Illusion Dungeon Enchants"
+    ],
+    [
+      "p",
+      "Take your illusion gears along with at least 25271.png 5 Illusion Stones to the Illusion Enchanter (prontera 90/115) prontera.png in Prontera to have them enchanted. /"
+    ]
+  ]
+}

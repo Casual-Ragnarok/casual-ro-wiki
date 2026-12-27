@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SP Recovery · iRO Wiki</title>
+<style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
+<header><a href="../../guides.html?id=iro.link.SP_Recovery">返回离线攻略 / Guide</a><h1>SP Recovery</h1>
+<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/SP_Recovery">Source</a> · Revision 58988 · <a href="https://irowiki.org/wiki/SP_Recovery?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
+<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
+<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<p><span class="zh" lang="zh-CN">已标出此页面需要链接到数据库(道具/魔物/地图)。</span><small>This page has been marked as being in need of links (Item/Monster/Map) to a Database.</small></p>
+<h2><span class="zh" lang="zh-CN">常规</span><small>General</small></h2>
+<p><span class="zh" lang="zh-CN">SP regen每4秒在坐时发生一次,每8秒在站立或步行时发生一次. 技艺能把这种时代的魔力减半 身处玩家盾牌双人SP雷源拥有的堡垒中.</span><small>SP regen happens every 4 seconds while sitting and every 8 seconds while standing or walking. The skill Magnificat halves these times. Being in a fort owned by the player&#x27;s guild doubles SP regen.</small></p>
+<p><span class="zh" lang="zh-CN">另见: 增加 SP 恢复、精神伤痛</span><small>See also: Increase SP Recovery, Spiritual Cadence</small></p>
+<h2><span class="zh" lang="zh-CN">计算</span><small>Calculations</small></h2>
+<p><span class="zh" lang="zh-CN">var SPR = 1; SPR = 数学底座(MAX_SP/100); SPR = 数学底座(INT/6); SPR = 数学底座(SPR *(1+ SPR_MOD*0.01)); 如果 (INT = 120) { SPR = 4; SPR = 数学底座(INT / 2-60); }</span><small>var SPR = 1; SPR += Math.floor( MAX_SP / 100 ); SPR += Math.floor( INT / 6 ); SPR = Math.floor( SPR * (1 + SPR_MOD * 0.01) ); if (INT &gt;= 120) { SPR += 4; SPR += Math.floor(INT / 2 - 60); }</small></p>
+<p>• <span class="zh" lang="zh-CN">SPR_MOD: 修改剂的和</span><small>SPR_MOD : Sum of modifiers</small></p>
+<p><span class="zh" lang="zh-CN">基值为1. 然后每100SP和每6INT加1加1. 由修饰者增益. 最后,如果INT至少120,则120以上每2个INT的+4和另一个+1.</span><small>Base value of 1. Then +1 for every 100 SP and +1 for every 6 INT. Increase by modifiers. Finally, if INT is at least 120, +4 and another +1 for every 2 INT above 120.</small></p>
+<p><span class="zh" lang="zh-CN">注:在续约前,采用修改符号作为计算的最后步骤。 因此,高INT字符目前随着时间推移恢复的SP比续约前的对应字符少.</span><small>Note: Prior to renewal, modifiers were applied as the final step in the calculations. Thus, high-INT characters currently recover less SP over time than their pre-renewal counterparts.</small></p>
+<h2><span class="zh" lang="zh-CN">修改器</span><small>Modifiers</small></h2>
+<p>• <span class="zh" lang="zh-CN">鬼女卡片 #4100: +3%</span><small>Sohee Card: +3%</small></p>
+<p>• <span class="zh" lang="zh-CN">转转蛋卡片 #4070: +15%</span><small>Eggyra Card: +15%</small></p>
+<p>• <span class="zh" lang="zh-CN">史雷普尼尔之靴 #2410: +15%</span><small>Sleipnir: +15%</small></p>
+<p>• <span class="zh" lang="zh-CN">恶魔侍者卡片 #4269: -20% 无组合/+10%与</span><small>Incubus Card: -20% without combo/+10% with</small></p>
+<p>• <span class="zh" lang="zh-CN">披额帽 #5174):如果装备有跆拳少年/少女级字符,则+3%</span><small>Ayam [1]: +3% if equipped by Taekwon class character</small></p>
+<p>• <span class="zh" lang="zh-CN">圣天使波利卡片 #4241:如果基数LUK+100% ××77</span><small>Arc Angeling Card: +100% if base LUK &gt;= 77</small></p>
+</html>

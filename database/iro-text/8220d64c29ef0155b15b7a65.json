@@ -1,0 +1,69 @@
+{
+  "url": "https://irowiki.org/wiki/Navigation",
+  "revision": 73325,
+  "history": "https://irowiki.org/wiki/Navigation?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "Overview"
+    ],
+    [
+      "p",
+      "Navigation is a tool that helps guide the player to a specific spot. It is an underrated tool that even majority veterans do not fully utilize. /"
+    ],
+    [
+      "h2",
+      "Issues"
+    ],
+    [
+      "li",
+      "Does not always give the best path, it's more optimized when closer to the target map."
+    ],
+    [
+      "li",
+      "Coordinates inside houses and such tend to mess up. Like prt_in ."
+    ],
+    [
+      "li",
+      "If target is in spot that cannot be directly walked to, navi will fail."
+    ],
+    [
+      "h2",
+      "Examples"
+    ],
+    [
+      "li",
+      "Example 1 with going through Odin 3 to Odin 4."
+    ],
+    [
+      "li",
+      "Due to wiki restrictions, full gif cannot be uploaded. Here is example video instead: https://youtu.be/zJK_5vA94ps"
+    ],
+    [
+      "li",
+      "Example 2 with Horror Toy Factory instance:"
+    ],
+    [
+      "li",
+      "Click the blue navi link on wiki."
+    ],
+    [
+      "li",
+      "Paste in game chat and press enter."
+    ],
+    [
+      "li",
+      "Open navigation window (can set shortcut for it in options)."
+    ],
+    [
+      "li",
+      "Teleport around until the blue line gets shorter."
+    ],
+    [
+      "li",
+      "Follow blue line/arrows until target spot reached."
+    ]
+  ]
+}

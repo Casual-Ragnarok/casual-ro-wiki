@@ -1,0 +1,549 @@
+{
+  "url": "https://irowiki.org/wiki/Max_HP",
+  "revision": 66679,
+  "history": "https://irowiki.org/wiki/Max_HP?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "General"
+    ],
+    [
+      "p",
+      "HP is an acronym and is known to stand for Health Points or Hit Points. It is how much life points the character has and the amount of damage the character can sustain before dying. Max HP is mainly derived from the class of the character, VIT, and any equipment that may affect HP."
+    ],
+    [
+      "p",
+      "\"HP\" is sometimes also referring to the abbreviation of \"High Priest\". For information on the class, see High Priest."
+    ],
+    [
+      "p",
+      "Max HP (also called MHP) affects HP Recovery, Increase HP Recovery, and Spiritual Cadence."
+    ],
+    [
+      "h3",
+      "3rd class trans HP table"
+    ],
+    [
+      "p",
+      "Current HP values (post-balance patch) assuming level 150 with 0 VIT, no equipment on, and no skill modifiers (Faith, Rising Dragon, etc.):"
+    ],
+    [
+      "tr",
+      "Class | Base HP"
+    ],
+    [
+      "tr",
+      "Non-Trans (x1.0) | Trans (x1.25)"
+    ],
+    [
+      "tr",
+      "Rune Knight | 14,883 | 18,603"
+    ],
+    [
+      "tr",
+      "Royal Guard , Guillotine Cross , Shadow Chaser | 13,188 | 16,485"
+    ],
+    [
+      "tr",
+      "Mechanic | 12,531 | 15,663"
+    ],
+    [
+      "tr",
+      "Sura | 10,897 | 13,621"
+    ],
+    [
+      "tr",
+      "Ranger , Maestro , Wanderer | 10,451 | 13,063"
+    ],
+    [
+      "tr",
+      "Geneticist | 9,111 | 11,388"
+    ],
+    [
+      "tr",
+      "Sorcerer | 8,883 | 11,103"
+    ],
+    [
+      "tr",
+      "Arch Bishop | 8,283 | 10,353"
+    ],
+    [
+      "tr",
+      "Warlock | 7,669 | 9,586"
+    ],
+    [
+      "p",
+      "The following table is outdated and are the HP values before the balance patch:"
+    ],
+    [
+      "h2",
+      "Calculation"
+    ],
+    [
+      "p",
+      "Ragnarok Online does not calculate the base maximum HP of players in real time. Instead, this lookup table is used. The following is an algorithm how the values of the lookup tables are calculated:"
+    ],
+    [
+      "pre",
+      "var BASE_HP = 35; BASE_HP += BASE_LEVEL * HP_JOB_B; for (var i = 2; i <= BASE_LEVEL; i++) { BASE_HP += Math.round(HP_JOB_A * i); } var MAX_HP = BASE_HP; MAX_HP = Math.floor( MAX_HP * (1 + VIT * 0.01) * TRANS_MOD ); MAX_HP += HP_MOD_A; MAX_HP = Math.floor( MAX_HP * (1 + HP_MOD_B * 0.01) );"
+    ],
+    [
+      "p",
+      "Where:"
+    ],
+    [
+      "dd",
+      "HP_JOB_A: See the job modifier table"
+    ],
+    [
+      "dd",
+      "HP_JOB_B: The number in parenthesis, if any. Otherwise 5."
+    ],
+    [
+      "dd",
+      "HP_MOD_A: Sum of additive modifiers"
+    ],
+    [
+      "dd",
+      "HP_MOD_B: Sum of multiplicative modifiers"
+    ],
+    [
+      "dd",
+      "TRANS_MOD: 1.25 for transcendent classes, 1 otherwise"
+    ],
+    [
+      "p",
+      "Notes:"
+    ],
+    [
+      "dd",
+      "Base HP is the same for all characters with the same job and same level."
+    ],
+    [
+      "dd",
+      "Increase base HP by 1% per VIT. Then add additive modifiers. Finally add multiplicative modifiers."
+    ],
+    [
+      "h2",
+      "Additive Modifiers"
+    ],
+    [
+      "tr",
+      "Description | Kind | Bonus | Notes"
+    ],
+    [
+      "tr",
+      "Equipment bonus to Vit | Special | 1 × Vit | ―"
+    ],
+    [
+      "tr",
+      "Angelus | Skill | 50 × Skill level | ―"
+    ],
+    [
+      "tr",
+      "Faith | Skill | 200 × Skill level | ―"
+    ],
+    [
+      "tr",
+      "Apocalipse Card | Card (armor) | 800 | The equipment must be refined to +9 or higher."
+    ],
+    [
+      "tr",
+      "Arc Angeling Card | Card (headgear) | 300 | ―"
+    ],
+    [
+      "tr",
+      "Freezer Card | Card (shoes) | 300 | ―"
+    ],
+    [
+      "tr",
+      "Bloody Butterfly Card / Evil Nymph Card / Harpy Card / Loli Ruri Card / Miyabi Doll Card / Parasite Card | Card set (various) | 500 | ―"
+    ],
+    [
+      "tr",
+      "Lude Card / Quve Card | Card set (accessory) | 300 | ―"
+    ],
+    [
+      "tr",
+      "Incubus Card / Succubus Card | Card set (armor) | 1000 | ―"
+    ],
+    [
+      "tr",
+      "Yellow Novus Card | Card (armor) | 500 | ―"
+    ],
+    [
+      "tr",
+      "Thiefbug Egg Card | Card (shield) | 400 | ―"
+    ],
+    [
+      "tr",
+      "Roda Frog Card | Card (armor) | 400 | ―"
+    ],
+    [
+      "tr",
+      "Pupa Card | Card (armor) | 700 | ―"
+    ],
+    [
+      "tr",
+      "Fabre Card | Card (weapon) | 100 | ―"
+    ],
+    [
+      "tr",
+      "Picky Egg Card | Card (armor) | 100 | ―"
+    ],
+    [
+      "tr",
+      "Remover Card | Card (armor) | 800 − 40 × Refinement level | ―"
+    ],
+    [
+      "tr",
+      "Archi Card | Card (shoes) | 500 | ―"
+    ],
+    [
+      "tr",
+      "Jitterbug Card | Card (headgear) | 500 | ―"
+    ],
+    [
+      "tr",
+      "Survivor's Rod (Dex) | Weapon | 300 | ―"
+    ],
+    [
+      "tr",
+      "Survivor's Rod (Dex) | Weapon | 400 | ―"
+    ],
+    [
+      "tr",
+      "Survivor's Rod (Int) | Weapon | 300 | ―"
+    ],
+    [
+      "tr",
+      "Survivor's Rod (Int) | Weapon | 400 | ―"
+    ],
+    [
+      "tr",
+      "Valkyrian Shoes | Footgear | 5 × Base level | ―"
+    ],
+    [
+      "tr",
+      "Bonus for Super Novices with a base level of 99 or higher | Special | 2000 | ―"
+    ],
+    [
+      "tr",
+      "Bonus for Super Novices with a base level of 150 or higher | Special | 2000 | ―"
+    ],
+    [
+      "tr",
+      "Lerad's Dew | Skill | 200 × Skill level + 300 × Count of other performers in the party | ―"
+    ],
+    [
+      "tr",
+      "12th Anniversary Crown [1] / 12th Anniversary Elven Ears | Equipment set (headgear) | 1200 | The headgear must be refined to +9 or higher."
+    ],
+    [
+      "tr",
+      "Angelic Cardigan [1] / Angelic Guard [1] / Angel's Kiss [1] / Angelic Protection [1] | Equipment set | 900 | ―"
+    ],
+    [
+      "tr",
+      "Nile Rose [1] | Accessory | 10 | ―"
+    ],
+    [
+      "tr",
+      "Chewy Gelato [1] | Headgear (upper) | 300 | ―"
+    ],
+    [
+      "tr",
+      "Puppy Ears Hat [1] | Headgear (upper) | 100 | ―"
+    ],
+    [
+      "tr",
+      "Donut in Mouth | Headgear (lower) | 100 | ―"
+    ],
+    [
+      "tr",
+      "Chocolate Donut | Headgear (lower) | 100 | ―"
+    ],
+    [
+      "tr",
+      "Bradium Shield [1] | Shield | 500 | ―"
+    ],
+    [
+      "h2",
+      "Multiplicative Modifiers"
+    ],
+    [
+      "h3",
+      "Headgear"
+    ],
+    [
+      "li",
+      "Lord Knight Card: -50%"
+    ],
+    [
+      "h3",
+      "Weapon"
+    ],
+    [
+      "li",
+      "Assassin Dagger: +20%"
+    ],
+    [
+      "h3",
+      "Shield"
+    ],
+    [
+      "li",
+      "Andre Egg Card: +5%"
+    ],
+    [
+      "h3",
+      "Armor"
+    ],
+    [
+      "li",
+      "Giant Octopus Card: +12%"
+    ],
+    [
+      "li",
+      "Glorious Suit: +20%"
+    ],
+    [
+      "li",
+      "Guardian Soul:"
+    ],
+    [
+      "li",
+      "If upgrade level is +7 or higher, +1% for every combined sum of 18 base Agi and Vit."
+    ],
+    [
+      "li",
+      "If upgrade level is +12 or higher, additional +1% for every combined sum of 18 base Agi and Vit."
+    ],
+    [
+      "li",
+      "If upgrade level is +15 or higher, additional +1% for every combined sum of 18 base Agi and Vit."
+    ],
+    [
+      "li",
+      "Kick Step Card: +8%"
+    ],
+    [
+      "li",
+      "Pecopeco Card: +10%"
+    ],
+    [
+      "li",
+      "Tao Gunka Card: +100%"
+    ],
+    [
+      "h3",
+      "Garment"
+    ],
+    [
+      "li",
+      "Aliot Card: +5% (if used by Swordman, Merchant and Thief)"
+    ],
+    [
+      "li",
+      "Alphoccio Basil Card: +10% (if used by Bard)"
+    ],
+    [
+      "li",
+      "Arch Bishop Margaretha Card: +10% (if used by Arch Bishop)"
+    ],
+    [
+      "li",
+      "Maestro Alphoccio Card: +15% (if used by Maestro)"
+    ],
+    [
+      "li",
+      "Sorcerer Celia Card: +10% (if used by Sorcerer)"
+    ],
+    [
+      "li",
+      "Sura Chen Card: +10% (if used by Sura)"
+    ],
+    [
+      "li",
+      "Trentini Card: +10% (if used by Dancer)"
+    ],
+    [
+      "li",
+      "Wanderer Trentini Card: +10% (if used by Wanderer)"
+    ],
+    [
+      "h3",
+      "Shoes"
+    ],
+    [
+      "li",
+      "Boss Egnigem Card: +10%"
+    ],
+    [
+      "li",
+      "Brynhild: +20 for every base level"
+    ],
+    [
+      "li",
+      "Cutie Card: +10%"
+    ],
+    [
+      "li",
+      "Eddga Card: -25%"
+    ],
+    [
+      "li",
+      "Ephemeral Sleipnir: +20%"
+    ],
+    [
+      "li",
+      "Firelock Soldier Card: +10%"
+    ],
+    [
+      "li",
+      "Green Ferus Card: +10%"
+    ],
+    [
+      "li",
+      "Lady Tanee Card: -40%"
+    ],
+    [
+      "li",
+      "Matyr Card: +10%"
+    ],
+    [
+      "li",
+      "Sealed Eddga Card: -50%. If upgrade level is +15 or higher, -35%."
+    ],
+    [
+      "li",
+      "Sleipnir: +20%"
+    ],
+    [
+      "li",
+      "Toxic Enhancement Chimera Card: +15% (if upgrade level is +12 or higher)"
+    ],
+    [
+      "li",
+      "Verit Card: +8%"
+    ],
+    [
+      "li",
+      "Tidal Shoes and Wool Scarf Set: +10%"
+    ],
+    [
+      "li",
+      "Variant Shoes: +20% (-1% Maximum HP and Maximum SP per upgrade)"
+    ],
+    [
+      "h3",
+      "Accessory"
+    ],
+    [
+      "li",
+      "Brooch of Hero: +10% (if used by Rune Knight & Royal Guard)"
+    ],
+    [
+      "li",
+      "Perverse Demon Mask: +1% for every 18 base Dex"
+    ],
+    [
+      "li",
+      "Temporal Ring: +10%"
+    ],
+    [
+      "h3",
+      "Skills"
+    ],
+    [
+      "li",
+      "Battle Chant HP Buff +100%"
+    ],
+    [
+      "li",
+      "Frenzy: +200%"
+    ],
+    [
+      "li",
+      "Deluge: see skill description"
+    ],
+    [
+      "li",
+      "Song of Lutie: see skill description"
+    ],
+    [
+      "li",
+      "Taekwon Mission: +200% for those who in /taekwon and have 90 baselvl"
+    ],
+    [
+      "li",
+      "Vanguard Force: see skill description"
+    ],
+    [
+      "li",
+      "Inspiration: see skill description"
+    ],
+    [
+      "h3",
+      "Enchantment"
+    ],
+    [
+      "li",
+      "Adamantine: see enchant description"
+    ],
+    [
+      "h2",
+      "Job Modifiers"
+    ],
+    [
+      "h3",
+      "Novices"
+    ],
+    [
+      "tr",
+      "Novice | Super Novice"
+    ],
+    [
+      "tr",
+      "0 | 0"
+    ],
+    [
+      "h3",
+      "First Jobs"
+    ],
+    [
+      "tr",
+      "Swordman | Archer | Thief | Acolyte | Merchant | Mage | TaeKwon Kid | Ninja | Gunslinger"
+    ],
+    [
+      "tr",
+      "0.7 | 0.5 | 0.5 | 0.4 | 0.4 | 0.3 | 0.7 | 0.75 | 0.9"
+    ],
+    [
+      "h3",
+      "2-1 Jobs"
+    ],
+    [
+      "tr",
+      "Knight | Hunter | Assassin | Priest | Blacksmith | Wizard | TaeKwon Master"
+    ],
+    [
+      "tr",
+      "1.5 | 0.85 | 1.1 | 0.75 | 0.9 | 0.55 | 0.9 (6.5)"
+    ],
+    [
+      "h3",
+      "2-2 Jobs"
+    ],
+    [
+      "tr",
+      "Crusader | Dancer / Bard | Rogue | Monk | Alchemist | Sage | Soul Linker"
+    ],
+    [
+      "tr",
+      "1.1 (7) | 0.75 (3) | 0.85 | 0.9 (6.5) | 0.9 | 0.75 | 0.75"
+    ]
+  ]
+}

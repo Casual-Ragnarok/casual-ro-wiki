@@ -122,6 +122,9 @@ def populate(c,guides=None):
         terms=pack({k:v for k,v in r.items() if k not in ('facts','images','url')})+pack({k:v for k,v in facts.items() if k not in ('images','relations')})
         terms+=' '+' '.join(f'{kind}:{num}' for kind,items in facts.get('entities',{}).items() for num in items)
         aliases=r['aliases']+[r['title'].removesuffix('转职')]
+        # A page slug is an exact lookup even when another walkthrough mentions it.
+        if r['id'].startswith('iro.link.'):
+            aliases.append(r['id'].removeprefix('iro.link.'))
         for route in r.get('walkthroughs',[]):
             if route['source'].startswith('本服流程'):
                 aliases.extend(['本服'+route['title'],route['file'],*route.get('relatedFiles',[])])

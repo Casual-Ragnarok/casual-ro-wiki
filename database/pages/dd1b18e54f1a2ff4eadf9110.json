@@ -1,0 +1,879 @@
+{
+  "sections": [
+    {
+      "title": "Location",
+      "anchor": "Location"
+    },
+    {
+      "title": "High Value Trader",
+      "anchor": "High_Value_Trader"
+    },
+    {
+      "title": "Tool Dealer",
+      "anchor": "Tool_Dealer"
+    },
+    {
+      "title": "Other NPCs",
+      "anchor": "Other_NPCs"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Eden_Group",
+    "Overcharge",
+    "Zeny",
+    "Discount",
+    "Kafra",
+    "Storage_Keeper",
+    "Dr._Jonesy",
+    "WoE_Point_System",
+    "Merry_Badger",
+    "Rune_Mastery"
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_paraup.png",
+      "alt": "moc_paraup.png",
+      "section": "Location",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9f/Mail_Annex_Station_NPC.png",
+      "alt": "",
+      "section": "Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mail_Annex_Station_NPC.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/auction_03.png",
+      "alt": "auction_03.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/69/High_Value_Trader_NPC.png",
+      "alt": "",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:High_Value_Trader_NPC.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/732.png",
+      "alt": "732.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/701.png",
+      "alt": "701.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/989.png",
+      "alt": "989.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7230.png",
+      "alt": "7230.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/706.png",
+      "alt": "706.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6091.png",
+      "alt": "6091.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7419.png",
+      "alt": "7419.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/731.png",
+      "alt": "731.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6611.png",
+      "alt": "6611.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7434.png",
+      "alt": "7434.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/732.png",
+      "alt": "732.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6612.png",
+      "alt": "6612.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7444.png",
+      "alt": "7444.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/745.png",
+      "alt": "745.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6613.png",
+      "alt": "6613.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7510.png",
+      "alt": "7510.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/747.png",
+      "alt": "747.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6648.png",
+      "alt": "6648.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6715.png",
+      "alt": "6715.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/748.png",
+      "alt": "748.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6719.png",
+      "alt": "6719.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6803.png",
+      "alt": "6803.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/749.png",
+      "alt": "749.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7023.png",
+      "alt": "7023.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7875.png",
+      "alt": "7875.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/750.png",
+      "alt": "750.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7140.png",
+      "alt": "7140.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/751.png",
+      "alt": "751.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7141.png",
+      "alt": "7141.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/969.png",
+      "alt": "969.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7170.png",
+      "alt": "7170.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/986.png",
+      "alt": "986.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7228.png",
+      "alt": "7228.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/988.png",
+      "alt": "988.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7229.png",
+      "alt": "7229.png",
+      "section": "High Value Trader",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/auction_03.png",
+      "alt": "auction_03.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/601.png",
+      "alt": "601.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/611.png",
+      "alt": "611.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/602.png",
+      "alt": "602.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13250.png",
+      "alt": "13250.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7521.png",
+      "alt": "7521.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/501.png",
+      "alt": "501.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1065.png",
+      "alt": "1065.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13251.png",
+      "alt": "13251.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7522.png",
+      "alt": "7522.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/502.png",
+      "alt": "502.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/911.png",
+      "alt": "911.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13252.png",
+      "alt": "13252.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7523.png",
+      "alt": "7523.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/503.png",
+      "alt": "503.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/910.png",
+      "alt": "910.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13253.png",
+      "alt": "13253.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7524.png",
+      "alt": "7524.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/506.png",
+      "alt": "506.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/912.png",
+      "alt": "912.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13254.png",
+      "alt": "13254.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6512.png",
+      "alt": "6512.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/504.png",
+      "alt": "504.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/717.png",
+      "alt": "717.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/13294.png",
+      "alt": "13294.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6513.png",
+      "alt": "6513.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/645.png",
+      "alt": "645.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1092.png",
+      "alt": "1092.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6493.png",
+      "alt": "6493.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6514.png",
+      "alt": "6514.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/656.png",
+      "alt": "656.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1093.png",
+      "alt": "1093.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2117.png",
+      "alt": "2117.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6515.png",
+      "alt": "6515.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/657.png",
+      "alt": "657.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2171.png",
+      "alt": "2171.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/601.png",
+      "alt": "601.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7134.png",
+      "alt": "7134.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15053.png",
+      "alt": "15053.png",
+      "section": "Tool Dealer",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/auction_03.png",
+      "alt": "auction_03.png",
+      "section": "Other NPCs",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/auction_03.png",
+      "alt": "auction_03.png",
+      "section": "Other NPCs",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/auction_03.png",
+      "alt": "auction_03.png",
+      "section": "Other NPCs",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/auction_03.png",
+      "alt": "auction_03.png",
+      "section": "Other NPCs",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/auction_03.png",
+      "alt": "auction_03.png",
+      "section": "Other NPCs",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22819.png",
+      "alt": "22819.png",
+      "section": "Other NPCs",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/auction_03.png",
+      "alt": "auction_03.png",
+      "section": "Other NPCs",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/auction_03.png",
+      "alt": "auction_03.png",
+      "section": "Other NPCs",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/auction_03.png",
+      "alt": "auction_03.png",
+      "section": "Other NPCs",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Kafra_Mail_Annex_Station",
+  "revision": 87322,
+  "fetched": "2026-12-27T10:37:45+00:00",
+  "fields": [],
+  "coordinates": [
+    [
+      "moc_paraup",
+      49,
+      181
+    ],
+    [
+      "auction_03",
+      156,
+      47
+    ],
+    [
+      "auction_03",
+      146,
+      47
+    ],
+    [
+      "auction_03",
+      152,
+      42
+    ],
+    [
+      "auction_03",
+      158,
+      35
+    ],
+    [
+      "auction_03",
+      145,
+      35
+    ],
+    [
+      "auction_03",
+      141,
+      35
+    ],
+    [
+      "auction_03",
+      158,
+      43
+    ],
+    [
+      "auction_03",
+      165,
+      41
+    ],
+    [
+      "auction_03",
+      165,
+      44
+    ],
+    [
+      "auction_03",
+      165,
+      49
+    ]
+  ],
+  "entities": {
+    "item": {
+      "701": "Ora Ora",
+      "989": "Emperium Anvil",
+      "7230": "Platinum Bullion",
+      "706": "Four-Leaf Clover",
+      "6091": "Darkred Scale Piece",
+      "7419": "Embryo Creation Guide",
+      "731": "2carat Diamond",
+      "6611": "Colorful Key",
+      "7434": "Elemental Potion Creation Guide",
+      "732": "3carat Diamond",
+      "6612": "Gold Coin Basket",
+      "7444": "Treasure Box",
+      "745": "Wedding Bouquet",
+      "6613": "Colorful Brooch",
+      "7510": "Valhala's Flower",
+      "747": "Crystal Mirror",
+      "6648": "Old Crown",
+      "6715": "Darklord Soulpiece",
+      "748": "Witherless Rose",
+      "6719": "Tooth Of Jitterbug",
+      "6803": "Shard of Gigantes",
+      "749": "Frozen Rose",
+      "7023": "Blade Lost in Darkness",
+      "7875": "Pirate Treasure",
+      "750": "Baphomet Doll",
+      "7140": "Seed of Life",
+      "751": "Osiris Doll",
+      "7141": "Morning Dew of Yggdrasil",
+      "969": "Gold",
+      "7170": "Tuxedo",
+      "986": "Anvil",
+      "7228": "Gold Bullion",
+      "988": "Golden Anvil",
+      "7229": "Silver Bullion",
+      "611": "Magnifier",
+      "602": "Butterfly Wing",
+      "13250": "Shuriken",
+      "7521": "Flame Stone",
+      "501": "Red Potion",
+      "1065": "Trap",
+      "13251": "Nimbus Shuriken",
+      "7522": "Ice Stone",
+      "502": "Orange Potion",
+      "911": "Scell",
+      "13252": "Flash Shuriken",
+      "7523": "Wind Stone",
+      "503": "Yellow Potion",
+      "910": "Garlet",
+      "13253": "Sharp Leaf Shuriken",
+      "7524": "Shadow Orb",
+      "506": "Green Potion",
+      "912": "Zargon",
+      "13254": "Thorn Needle Shuriken",
+      "6512": "Charm Fire",
+      "504": "White Potion",
+      "717": "Blue Gemstone",
+      "13294": "Explosive Kunai",
+      "6513": "Charm Ice",
+      "645": "Concentration Potion",
+      "1092": "Empty Test Tube",
+      "6493": "Makibishi",
+      "6514": "Charm Wind",
+      "656": "Awakening Potion",
+      "1093": "Empty Potion Bottle",
+      "2117": "Arm Guard",
+      "6515": "Charm Earth",
+      "657": "Berserk Potion",
+      "713": "Empty Bottle",
+      "2171": "Fox Armguard [1",
+      "601": "Fly Wing",
+      "7134": "Medicine Bowl",
+      "15053": "Special Ninja Suit",
+      "22819": "Citizen Oda's Miracle Elixr"
+    }
+  }
+}
