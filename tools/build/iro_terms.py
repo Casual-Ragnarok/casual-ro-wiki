@@ -2,6 +2,38 @@
 import re
 
 TERMS = dict(line.split('=',1) for line in """None=无
+When this set is assembled, the following effects are bestowed=集齐这套装备后获得以下效果
+This page has the previous version of this skill before the 2020 skill updates.=本页记录 2020 年技能调整前的旧版效果。
+This status ailment is caused by=以下情况会引发此异常状态
+Damage formula changed.=伤害公式已调整。
+Gramps=格兰普斯（Gramps）
+Basement Floor X Variant=地下 X 层变体
+Compounds On=可插卡部位
+Applications=用途
+Effects=效果
+Angel=天使系
+Star Emperor=拳皇
+Hunt=讨伐
+Grandmother=祖母
+Final Boss=最终首领
+Mistress=蜂后
+9193.png Mistress=蜂后
+Guild Master=公会会长
+Zombie Kid=僵尸小子
+Jiro=二郎
+Yoshiro=吉郎
+Firechan=Firechan
+Chaihokin=Chaihokin
+Brute=动物系
+Insect=昆虫系
+Formless=无形系
+Demon=恶魔系
+Demi-Human=人形系
+Flee=回避
+Hit=命中
+Amatsu=天津町
+Bijou=毕尤
+Drake=海盗之王
 Offensive=攻击型
 Active=主动
 Supportive=辅助型
@@ -220,15 +252,62 @@ This article or section needs to be updated.=本节资料有待更新。""".spli
 VALUES={'Small':'小型','Medium':'中型','Large':'大型','Neutral':'无属性','Holy':'圣属性','Poison':'毒属性',
         'Fire':'火属性','Wind':'风属性','Earth':'地属性','Water':'水属性','Ghost':'念属性','Shadow':'暗属性'}
 
+# Translate labels only. Keep the complete right-hand side, including the
+# source's operators, grouping, variable names and rounding conventions.
+FORMULAS = {
+    '/ ASPD Penalty':'攻速惩罚', 'ATK':'攻击力 ATK', 'StatBonus':'属性加成',
+    'Damage':'伤害', 'Damage for each hit':'每次命中伤害', 'Damage Formula':'伤害公式',
+    'Normal Damage':'普通伤害', 'Damage (Line)':'直线伤害',
+    'Initial Damage (MATK)':'初始伤害 (MATK)', 'Concealed Damage (ATK)':'隐匿伤害 (ATK)',
+    'Chain Damage Bonus (MATK)':'连锁伤害加成 (MATK)', 'Stat Increase Bonus':'属性提升加成',
+    'HP Restored':'HP 恢复量', 'HP Restored Bonus':'HP 恢复量加成', 'HP Recovery':'HP 恢复',
+    'Recovery (HP/SP)':'恢复量 (HP/SP)', 'Duration of Effect':'效果持续时间',
+    'Effect Duration':'效果持续时间', 'BaseDropRateMod':'基础掉落率修正',
+    'Chance of Effect':'生效概率', 'ASPD Drop':'攻速降低', 'MSPD Drop':'移速降低',
+    'Final DEF':'最终 DEF', 'Final MDEF':'最终 MDEF', 'DEF Boost':'DEF 加成',
+    'Old: HIT Boost':'旧版 HIT 加成', 'ASPD Increase':'攻速增加', 'ASPD Boost':'攻速加成',
+    'Soft DEF Increase':'素质防御增加', 'MDEF Boost':'MDEF 加成', 'New: ASPD Boost':'新版攻速加成',
+    'Perfect Dodge Boost':'完全回避加成', 'SP Cost Reduction':'SP 消耗减少',
+    'Max HP Boost':'最大 HP 加成', 'Max SP Boost':'最大 SP 加成',
+    'Damage after Hard MDEF':'计算装备魔法防御后的伤害', 'Damage after RES':'计算 RES 后的伤害',
+    'Cast Delay Reduction':'技能后延迟减少',
+}
+for stat in ('ATK','MATK'):
+    FORMULAS[f'Damage ({stat})']=f'伤害 ({stat})'
+    FORMULAS[f'Damage ({stat})%']=f'伤害 ({stat})%'
+    FORMULAS[f'Formula when above Level 100: Damage ({stat})']=f'超过 100 级后的伤害 ({stat})'
+
+
+def formula(text):
+    label,sep,body=text.partition(' = ')
+    if sep and label in FORMULAS:
+        return FORMULAS[label]+sep+body
+    if label in ('var LUCKY','var SPR'):
+        return text
+    label,sep,body=text.partition(':')
+    if sep and body.lstrip().startswith(('[','(')):
+        version={'New':'新版','Old':'旧版','Normal':'普通','Shadow Exceed':'Shadow Exceed 状态',
+                 'Old Bow':'旧版弓','Old Instrument':'旧版乐器','Purported Success Rate':'推测成功率'}
+        if label.strip() in version:
+            return version[label.strip()]+' '+body.strip()
+
+
 def cell(en,cn,terms,table):
     key=en.strip().rstrip(':').rstrip()
     if not key:return ''
+    if re.fullmatch(r'[\w@-]+\.(?:jpe?g|gif|png)',key,re.I):return en
+    if re.search(r'\bdamage\b',key,re.I) and not re.search(r'\b(break|repair|broken|destroy)\w*',key,re.I):
+        cn=cn.replace('损坏','伤害').replace('损害','伤害').replace('基础损伤','基础伤害')
+    if re.search(r'\bjob levels?\b',key,re.I):
+        cn=cn.replace('工作级别','职业等级')
     # NPCs is the plural of a game term, not the name of an institution.
     if re.search(r'\bNPCs?\b',key):
         cn=re.sub('国家计委|全国人民代表大会|全国人大代表|全国人大','NPC',cn)
     if table and key in ('ASPD','STR','AGI','VIT','INT','DEX','LUK','POW','STA','WIS','SPL','CON','CRT','NPC','SP','HP','AP','Zeny','MDEF','ATK','DEF','HIT','FLEE','MATK'):
         return key
     if key in terms:return terms[key]
+    expression=formula(en)
+    if expression:return expression
     if table and key in VALUES:return VALUES[key]
     if table and re.fullmatch(r'[\d., +×*/%()~\-]+',key):return key
     m=re.fullmatch(r'(\d+(?:\.\d+)?(?:~\d+(?:\.\d+)?)?) (seconds?|minutes?|hours?|cells?)',key)
@@ -237,6 +316,18 @@ def cell(en,cn,terms,table):
     if m:return m[1]+'（等级可选）'
     m=re.fullmatch(r'(Increases|Decreases) damage by (\d+(?:\.\d+)?)%[.]',key)
     if m:return '伤害'+('提高' if m[1]=='Increases' else '降低')+m[2]+'%。'
+    m=re.fullmatch(r'If (refine level is \+\d+|combined refine level is \d+|grade [A-D]) or higher, increases damage by (\d+(?:\.\d+)?)%\.',key)
+    if m:
+        condition=m[1].replace('combined refine level is ','精炼等级合计达到 ').replace('refine level is ','精炼等级达到 ').replace('grade ','评级达到 ')
+        return condition+' 或以上时，伤害提高 '+m[2]+'%。'
+    m=re.fullmatch(r'For every (\d+) base levels, increases damage by (\d+(?:\.\d+)?)%\.',key)
+    if m:return '基础等级每提高 '+m[1]+' 级，伤害提高 '+m[2]+'%。'
+    m=re.fullmatch(r'Reduces SP cost by (\d+%?)\.',key)
+    if m:return 'SP 消耗减少 '+m[1]+'。'
+    m=re.fullmatch(r'([\d,]+) \((non-VIP|VIP)\)',key)
+    if m:return m[1]+'（'+m[2].replace('non-', '非 ')+'）'
+    m=re.fullmatch(r'(Kafra Employee|Chef Assistant|Busy Boy) \((\d+,\d+)\)',key)
+    if m:return {'Kafra Employee':'卡普拉职员','Chef Assistant':'厨师助手','Busy Boy':'忙碌的男孩'}[m[1]]+' ('+m[2]+')'
     if table and 'Skill Level' in key and re.fullmatch(r'[\d .()+×*/%~\-]+',key.replace('Skill Level','1')):
         return key.replace('Skill Level','技能等级')
     return cn

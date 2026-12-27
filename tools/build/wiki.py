@@ -238,6 +238,10 @@ def build():
         'pages':len(articles),
         'blocks':sum(r['reading']['blocks'] for r in articles),
         'normalized_blocks':sum(r['reading'].get('normalizedBlocks',0) for r in articles),
+        'checked_blocks':sum(r['reading']['checkedBlocks'] for r in articles),
+        'fallback_pages':sum('fallbackBlocks' in r['reading'] for r in articles),
+        'fallback_blocks':sum(r['reading'].get('fallbackBlocks',0) for r in articles),
+        'reviewed_pages':sum('reviewedBlocks' in r['reading'] for r in articles),
         'reviewed_blocks':sum(r['reading'].get('reviewedBlocks',0) for r in articles),
         'unique_revisions':len({r['reading']['revision'] for r in articles}),
         'bilingual':sum(bool(r['reading'].get('zhBlocks')) for r in articles),
@@ -246,7 +250,8 @@ def build():
         'evidence_gaps':{r['id']:r['iroNote'] for r in rows if r.get('iroCoverage')=='missing'},
         'partial_routes':[r['id'] for r in rows if r.get('iroCoverage')=='partial'],
         'reference_only':[r['id'] for r in rows if r.get('iroCoverage')=='reference'],
-        'zh_routes':sum(w['source'].startswith(('iRO Wiki','iRO 官方','iRO 社区')) and r.get('iroCoverage') not in ('extract','partial') for r in rows for w in r.get('walkthroughs',[]))
+        'zh_summaries':sum(bool(w.get('summarySteps')) for r in articles for w in r.get('walkthroughs',[])),
+        'zh_routes':sum(w['source'].startswith(('iRO Wiki','iRO 官方','iRO 社区')) and r.get('iroCoverage') not in ('guide','event','partial') for r in rows for w in r.get('walkthroughs',[]))
     }
     docs={doc['key']:doc for r in rows for doc in r.get('documents',[])}
     report['job_documents']={'files':len(docs),'pages':sum(doc['pages'] for doc in docs.values())}
@@ -256,7 +261,7 @@ def build():
                             'by_source':dict(Counter(w['source'] for w in walks)),
                             'missing_job_guides':[r['id'] for r in rows if r['id'].startswith('kr.job.') and not r.get('walkthroughs')]}
     missing=[r for r in rows if not r.get('walkthroughs') and not r.get('relatedRoute') and
-             r['category'] in ('一转','二转','三转','四转','转职','扩展职业','副本相关','任务相关','日常相关','准入相关','任务技能')]
+             r['category'] in ('一转','二转','三转','四转','转职','扩展职业','副本相关','任务相关','日常相关','准入相关','任务技能','活动相关')]
     report['walkthroughs']['without_route_by_category']=dict(Counter(r['category'] for r in missing))
     missing=[r for r in missing if r.get('iroCoverage')!='reference']
     missing.extend(r for r in rows if r.get('iroCoverage')=='partial')

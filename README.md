@@ -20,15 +20,17 @@
 | 内容 | 收录量 |
 | --- | ---: |
 | iRO Wiki 离线中英对照正文 | 2,385 篇 |
-| 已校对的中文段落 | 3,326 段 |
-| 分步攻略与原文分段 | 789 个页面，876 条，其中 429 条是英文原文分段 |
+| 有逐段校对记录的中文正文 | 343 篇，共 3,615 段 |
+| 分步攻略与原文分段 | 810 个页面，897 条，其中 450 条含中文要点和英文分段 |
 | 其中 iRO 中文流程 | 285 条，包含技能页关联的学习步骤 |
 | 其中本服流程 | 156 条，含 35 项任务技能 |
 | 本地攻略配图和替代示意图 | 8,803 张 |
 
-本次核对的 649 个 iRO 候选入口包含 36 篇社区中文整理、14 篇官方公告整理、34 个技能学习入口、429 篇英文分段、36 个关联或重定向入口、98 篇资料索引和 2 篇局部记录。原文分段保留英文选项、地图代码和物品编号，按阅读顺序分页，分段序号不代表任务阶段。查中文对照可用 `guide_search(keywords="正文 Geffen Magic Tournament")`。
+已分类的 673 个 iRO 入口包括 36 篇社区中文整理、14 篇官方公告整理、34 个技能学习入口、450 篇中文要点、36 个关联或重定向入口、101 篇资料索引和 2 篇局部记录。450 篇要点包括此前只有英文分段的 429 篇和新增的 21 篇活动相关攻略。另有 3 篇活动档案计入资料索引。
 
-[沙比塔](https://ragnaplace.com/en/ro/international/item/1010)只核实了国际服 NPC 和交易记录。本服可单独查询「本服沙比塔」。[WoE 公会币日常](https://www.youtube.com/watch?v=GLm0f_7vMEY)只有历史玩家记录和城堡入口资料，接交位置和现行条件待核实。两页都列入构建报告的 `iro_text.partial_routes`。
+查询 `guide_search(keywords="国际服吉芬魔法大赛")` 时，前 `summarySteps` 段是中文要点及原文坐标，后续保留英文选项、地图代码和物品编号。用 `nextStep` 续读。分段序号表示阅读顺序，坐标可能来自不同分支。查询 `guide_search(keywords="正文 Geffen Magic Tournament")` 可读中文对照，改用「原文」前缀可读英文正文。
+
+[沙比塔](https://ragnaplace.com/en/ro/international/item/1010)只核实了国际服 NPC 和交易记录。本服可单独查询「本服沙比塔」。WoE 公会币日常的[第一组 #7541](https://ragnaplace.com/es/ro/international/mob/2416/assassin-eremes)和[第二组 #7542](https://ragnaplace.com/es/ro/international/mob/2420/priest-margaretha)已按国际服社区数据库区分。详细页列出六个魔物各自的记录。[历史玩家视频](https://www.youtube.com/watch?v=GLm0f_7vMEY)仅供参考，接交位置、开放状态、刷新时间和现行奖励尚待核实。两页都列入构建报告的 `iro_text.partial_routes`。
 
 同一页面可以同时列出本服与国际服的不同走法。中文正文仍有机译部分，可打开中英对照核实。114 篇国际服原页标注未开放，保留历史正文和道具检索，但不把这些页面列作当前任务奖励或材料需求。此标记只适用于国际服。
 
@@ -68,7 +70,7 @@ Bot 可以按任务脚本与 NPC 坐标查询。例如调用 `guide_search(keywo
 
 构建后运行 `python -X utf8 wiki.py verify_routes ../casualro-server`，核对本服及复兴版任务技能的来源文件、NPC 坐标和传送落点。脚本里有位置记录只能证明坐标有出处，仍需结合任务阶段验证 NPC 是否可用。国际服原文与本服流程分开保留。
 
-`sources/iro-references.json` 记录缺图时采用的底图、位置示意及对应依据。离线可用数包含这些替代图。原始链接仍保存在采集数据中。`sources/coverage.json` 分开统计术语规则调整的段落和逐段校对记录，两者可能重叠。
+`sources/iro-references.json` 记录缺图时采用的底图、位置示意及对应依据。离线可用数包含这些替代图。原始链接仍保存在采集数据中。`sources/coverage.json` 分开统计术语规则调整的段落和逐段校对记录，两者可能重叠。自动检查覆盖其余 132,661 个原文段落，包括数字、部分公式运算符、地图坐标及译文中引用的道具和魔物编号。无法通过检查的单元格会保留英文，修订号和原文段号记入 [待核对清单](sources/iro-proofread.json)。清单为空只表示规则未再发现冲突。2,042 篇尚无逐段校对记录，仍需对照原文。
 
 ### 转职图文与国际服正文
 
@@ -88,7 +90,7 @@ Bot 可以按任务脚本与 NPC 坐标查询。例如调用 `guide_search(keywo
 2. 执行 `python -X utf8 wiki.py sync_offline --publish-first --batch 128` 处理队列。每批下载后在本地翻译、重建网页和 SQLite，再检查网页与 MCP。命令中的 publish 仅指更新本地文件。一次运行只处理启动时队列中的数量，失败的链接保留到下一轮。创建空文件 `.pause-sync` 可以暂停抓取。移除标记后用原命令继续。
 3. 执行 `python -X utf8 wiki.py sync_reference_images --all` 增量保存插图。创建 `.pause-iro-images` 可暂停。图片按内容去重，独立保存来源链接。不要同时运行两个写入同一图片清单的任务。若抓图晚于最后一次构建，重跑 `python -X utf8 wiki.py build` 和验证。遇到访问限制停止该批下载。
 4. `sources/iro-expanded.json` 记录已取回的原页和修订号。只有中英数据齐全的新增正文才进入成品。相同修订且正文相同的新增链接并入已有页面的检索别名。正文和修订号均来自 iRO，技能异名在 `sources/zh-CN/iro-skill-ids.json` 对应技能编号，其余译名在 `sources/zh-CN/iro-guides.json` 维护。正文校对在 `content/community/iro/zh-CN/reviewed.json` 按修订号及段落编号记录。
-5. 查看 `sources/coverage.json`。pages 是可读页面数，unique_revisions 是去重修订数，image_only 是纯图片页，zh_routes 是国际服中文流程数，包含按职业技能攻略拆出的学习入口。英文分段、资料索引和局部记录单列在 supplement 中。补充流程见 `content/community/iro/zh-CN/supplement.json`，分类及选段见同目录 `route-index.json`。blocks 为从 0 开始、含起点不含终点的原文段落范围，末尾为 null 表示读到文末。原文修订后须复核选段，重定向还须比对完整正文。images.unresolved_urls 仅计没有本地文件且没有同编号本地图标的外链。可在 `sources/missing-images.json` 按原图网址反查受影响的页面编号。
+5. 查看 `sources/coverage.json`。pages 是可读页面数，unique_revisions 是去重修订数，image_only 是纯图片页，zh_routes 是国际服中文流程数，包含按职业技能攻略拆出的学习入口。zh_summaries 单列含中文要点的原文分段，supplement 还记录资料索引和局部记录。补充流程见 `content/community/iro/zh-CN/supplement.json`，分类及选段见同目录 `route-index.json`。blocks 为从 0 开始、含起点不含终点的原文段落范围，末尾为 null 表示读到文末。原文修订后须复核选段，重定向还须比对完整正文。images.unresolved_urls 仅计没有本地文件且没有同编号本地图标的外链。可在 `sources/missing-images.json` 按原图网址反查受影响的页面编号。
 
 通过 `item_lookup(query="ra:item:6008")` 或 `item_sources(item_id=6008,map_name="int_land")` 查询新手岛木材。普通掉落在 drops，任务限定掉落在 quest_drops。只有任务 requires_active_quest 进行中，击杀相应魔物才会触发该记录。rate 是数据库万分比，maps 是同编号魔物的静态分布。
 

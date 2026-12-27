@@ -1,7 +1,7 @@
 """Build navigable excerpts from pinned community articles. Never infer a quest from a link."""
 import re
 
-EXCERPT = 'iRO Wiki · 英文原文分段'
+EXCERPT = 'iRO Wiki · 中文要点与英文原文分段'
 OFFICIAL = 'iRO 官方公告'
 COMMUNITY = 'iRO Wiki · 国际服社区资料'
 REFERENCE = '资料或索引页，按原文查阅，不作为任务流程。'
@@ -96,9 +96,18 @@ def extract(spec, article):
             steps[-1]+='　'+text
         else:steps.extend(split(text))
     if not steps:raise ValueError('Empty excerpt '+article['url'])
+    summary=list(spec['summary'])
+    if not summary or any(not re.search('[一-龥]',s) or len(s)>190 for s in summary):
+        raise ValueError('Invalid Chinese summary '+article['url'])
+    # An article may describe multiple branches. These points are references, not a route.
+    points=dict.fromkeys(f'{name.lower()} {x},{y}' for name,x,y in
+                         re.findall(r'\(([a-zA-Z0-9_@]+) (\d{1,3})/(\d{1,3})\)',' '.join(steps)))
+    points=[p for p in points if not any(p in s for s in summary)]
+    if points:
+        summary.append('原文坐标摘录（可能含分支）　'+'　'.join(points[:5]))
     return dict(title=spec['title'],revision=spec['revision'],source=EXCERPT,
                 requires=''.join(notices)+('，'.join(requirements) or '按原文章节查阅，分支及表格请对照中英正文。'),
-                steps=steps)
+                summarySteps=len(summary),steps=summary+steps)
 
 
 def prepare(index, manual, routes, by_id):
@@ -111,6 +120,8 @@ def prepare(index, manual, routes, by_id):
         row['iroCoverage']=kind
         if kind in ('missing','reference'):
             row['iroNote']=spec.get('note',REFERENCE)
+            if spec.get('title') and spec['title'] not in row['aliases']:
+                row['aliases'].append(spec['title'])
         elif kind=='skill':
             teacher=routes[spec['target']]
             steps=teacher['steps']
@@ -118,7 +129,7 @@ def prepare(index, manual, routes, by_id):
                 steps=[steps[spec['step']-1]]
             routes[slug]=dict(title=spec['title'],revision=spec['revision'],steps=steps,
                               requires=teacher['requires'],origin=spec['target'],originRevision=teacher['revision'])
-        elif kind not in ('related','redirect','extract'):raise ValueError(slug)
+        elif kind not in ('related','redirect','guide','event'):raise ValueError(slug)
     for slug,spec in manual.items():
         row=by_id['iro.link.'+slug]
         row['iroCoverage']='official' if 'official' in spec else 'manual'

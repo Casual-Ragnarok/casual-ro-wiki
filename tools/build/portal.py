@@ -35,7 +35,7 @@ def build():
         if r.get('iroCoverage') in ('related','redirect'):
             routes=[w for w in routes if w['title']==r['relatedTitle']]
         steps = [text for w in routes for text in [w['source']+' · '+w['title'],w['requires'],*(f'{n}. {s}' for n,s in enumerate(w['steps'],1))]]
-        if r.get('iroCoverage') in ('extract','related','redirect') and routes:
+        if r.get('iroCoverage') in ('guide','event','related','redirect') and routes:
             # Keep the home search lightweight. The linked guide contains every section.
             steps=[routes[0]['title'],routes[0]['requires'],'打开攻略查看完整步骤。']
         add(group, r['region'] if r['region'] in ('kRO','iRO') else r['source'], guide(r)[0], '',

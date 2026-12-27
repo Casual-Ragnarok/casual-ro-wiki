@@ -79,15 +79,26 @@ function card(r){
  for(const w of r.walkthroughs||[]){
    a.className='has-route'
    const block=add(a,'div','');block.className='route'
-   const excerpt=r.iroCoverage==='extract'
-   add(block,'small',w.source+' · '+w.steps.length+(excerpt?(locale.en?' excerpts':' 段'):(locale.en?' steps':' 步')))
-   if(w.community)add(block,'a',locale.en?'Community source':'社区来源').href=w.community
+   const count=w.summarySteps||w.steps.length
+   add(block,'small',w.source+' · '+count+(w.summarySteps?(locale.en?' highlights':' 条要点'):(locale.en?' steps':' 步')))
+   if(w.community)add(block,'a',w.targets?(locale.en?'Player video':'历史玩家视频'):(locale.en?'Community source':'社区来源')).href=w.community
+   if(w.targets){
+     const links=add(block,'div',locale.en?'Quest targets ':'讨伐依据 ')
+     for(const [id,url] of Object.entries(w.targets))add(links,'a','#'+id+' ').href=url
+   }
    if(w.official)add(block,'a',locale.en?'Official notice':'查看官方公告').href=w.official
    if(w.origin)add(block,'a',locale.en?'Source guide':'查看流程出处').href='guides.html?id='+encodeURIComponent(w.origin)
    if(w.title!==r.title)add(block,'h3',w.title)
    add(block,'p',w.requires)
    const ol=add(block,'ol','')
-   for(const s of w.steps)add(ol,'li',s)
+   for(const s of w.steps.slice(0,count))add(ol,'li',s)
+   if(w.summarySteps){
+     const more=add(block,'details','')
+     add(more,'summary',(locale.en?'English excerpts':'英文原文分段')+' · '+(w.steps.length-count))
+     const original=add(more,'ol','')
+     original.start=count+1
+     for(const s of w.steps.slice(count))add(original,'li',s)
+   }
  }
  if(r.walkthroughs?.length)add(a,'b',r.region+(locale.en?' · Reference':' · 原站参考资料'))
  if(r.requires)add(a,'div',locale.en?r.requires:r.requiresZh||r.requires)

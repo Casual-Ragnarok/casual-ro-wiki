@@ -107,8 +107,11 @@ for row in rows:
         assert match['title']==row['relatedTitle'] and match['origin']==row['relatedRoute'],row['id']
     if kind in ('missing','reference'):
         assert row['iroNote'] and not row.get('walkthroughs'),row['id']
-    if kind=='extract':
-        assert row['walkthroughs'][0]['source']=='iRO Wiki · 英文原文分段'
+    if kind in ('guide','event'):
+        w=row['walkthroughs'][0]
+        assert w['source']=='iRO Wiki · 中文要点与英文原文分段'
+        assert 1<w['summarySteps']<len(w['steps'])
+        assert guide_search(w['title'],1)[0]['walkthrough']['summarySteps']==w['summarySteps']
         if row.get('iroUnavailable'):assert '未开放' in row['walkthroughs'][0]['requires']
 flight=iro_instance('Airship_Crash')
 assert 'casualro_reference' in flight and 'id=358' in flight['international_guide']['official']
@@ -117,6 +120,12 @@ assert '沙比塔' in guide_search('本服沙比塔',1)[0]['walkthrough']['title
 assert 'RagnaPlace' in guide_search('国际服沙比塔所在位置',1)[0]['walkthrough']['source']
 woe=guide_search('WoE_Coin_Daily_Quests',1)[0]['walkthrough']
 assert '未核实' in woe['requires'] and 'GLm0f_7vMEY' in woe['community']
+targets=skill_pages['WoE_Coin_Daily_Quests']['walkthroughs'][0]['targets']
+for mob in range(2415,2421):
+    assert f'/international/mob/{mob}/' in targets[str(mob)]
+    assert f'#{mob}' in woe['steps'][1+(mob-2415)//3]
+assert '7541' in woe['steps'][1] and '7542' in woe['steps'][2]
+assert all('各 30 只' in step for step in woe['steps'][1:])
 assert '玩家记录' in woe['source'] and woe['origin']=='iro.link.War_of_Emperium_Training_Edition'
 assert 'RagnaPlace' in guide_search('国际服Cavitar Quest',1)[0]['walkthrough']['source']
 
@@ -135,6 +144,23 @@ assert all(r.get('documents') for r in rows if r['id'].startswith('kr.job.'))
 readings=[r['reading'] for r in rows if 'reading' in r]
 assert len(readings)==wiki.read('sources/coverage.json')['iro_text']['pages']
 assert all((root/m['path']).is_file() and m['blocks'] and m['zhBlocks'] for m in readings)
+from iro_proofread import check
+from iro_terms import normalize, TERMS
+assert check('Price | 15 Zeny','价格 | 15 美元',{},TERMS)==('价格 | 15 Zeny',{'wording'})
+assert check('20% | 3','2% | 3',{},TERMS)==('20% | 3',{'number'})
+assert check('(payon 33/12)','斐扬 (payon 12/33)',{},TERMS)[1]=={'coordinate'}
+assert check('1 Potion','1 药水 #123',{},TERMS)[1]=={'entity'}
+assert check('1 Potion','1 药水 #123',{'123':[('Potion','药水')]},TERMS)[1]==set()
+formula='Damage (ATK) = [Base Damage × (BaseLv ÷ 100)]%'
+assert normalize('p',formula,'损坏',TERMS)[1]=='伤害 (ATK) = [Base Damage × (BaseLv ÷ 100)]%'
+audit=wiki.read('sources/iro-proofread.json')
+coverage=wiki.read('sources/coverage.json')['iro_text']
+assert len(audit)==coverage['fallback_pages']
+assert coverage['fallback_blocks']==sum(len({i for ids in a['blocks'].values() for i in ids}) for a in audit.values())
+assert coverage['zh_summaries']==sum('summarySteps' in w for w in walks)
+assert all(m['checkedBlocks']+m.get('reviewedBlocks',0)>0 for m in readings)
+assert '彩带' in guide_search('国际服2026 复活节寻蛋',1)[0]['walkthrough']['steps'][1]
+assert skill_pages['USRC']['iroCoverage']=='reference'
 print(len(docs),'PDFs and',len(readings),'bilingual pages linked')
 assert not guide_search('本服国际服龙骑士转职',1)
 assert '20 秒' in str(guide_search('本服装死任务',1)[0]['walkthrough']['steps'])

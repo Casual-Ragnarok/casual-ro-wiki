@@ -508,7 +508,7 @@
   },
   {
     "dlc": "0212",
-    "title": "赚钱攻略 · P 点抽奖（开发服走访）",
+    "title": "赚钱攻略 · P 点抽奖",
     "aliases": [
       "赚钱",
       "P 点抽奖",
@@ -517,8 +517,8 @@
       "卡普拉点数",
       "Zeny"
     ],
-    "requirements": "走访测试开放时可用。每次消耗账号 100 P 点，先确认愿意花掉这些点数。",
-    "reward": "每次有 30% 概率获得 10 万 Zeny，其余 70% 抽中道具。只算现金，平均每抽 3 万 Zeny。急用钱时无法保证到账。",
+    "requirements": "每次消耗 10 P 点。每个账号每天最多抽 3 次，按服务器时间在零点重置。",
+    "reward": "每次有 30% 概率获得 50 万 Zeny，其余 70% 抽中道具。只算现金，平均每抽 15 万 Zeny。连续三次也可能只得到道具。",
     "steps": [
       {
         "source": "_cro/dlc/0212-rewards/npc/events/online_points_lottery.txt",
@@ -526,7 +526,7 @@
         "x": 160,
         "y": 155,
         "name": "P 点抽奖",
-        "goal": "在斐扬找「P 点抽奖」，确认账号余额。预留背包空间、负重和至少 10 万 Zeny 的余额空间。",
+        "goal": "在斐扬找「P 点抽奖」，确认账号余额和今日剩余次数。预留背包空间、负重和至少 50 万 Zeny 的余额空间。",
         "entry": true
       },
       {
@@ -540,10 +540,10 @@
       }
     ],
     "training": [
-      "这是随机抽奖，不能按固定汇率兑换。"
+      "成功抽奖计入当天签到活跃任务。需要确定金额时，去朱诺（yuno，145，90）找老爷爷，每 1 P 点兑换 1 万 Zeny。"
     ],
     "reviewed": {
-      "_cro/dlc/0212-rewards/npc/events/online_points_lottery.txt": "e770862eb3352387129e1095766dfddf5754b3201f04c3ef8ea03e08dbfb4996"
+      "_cro/dlc/0212-rewards/npc/events/online_points_lottery.txt": "974183281a1e211cdc1f4847e19c187bddd72fdfe8c46583c1954c3ec6a7d5a7"
     }
   }
 ]

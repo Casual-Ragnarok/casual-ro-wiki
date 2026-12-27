@@ -522,15 +522,24 @@
   "WoE_Coin_Daily_Quests": {
     "title": "WoE 公会币日常",
     "revision": 48723,
-    "requires": "历史玩家记录，仅限 WoE TE 的 Gloria 公会地下城。iRO Wiki 任务页无正文，接交 NPC、当前开放状态和刷新时间未核实。",
+    "requires": "WoE TE 的 Gloria 公会地下城。国际服社区数据库列出讨伐目标，接交 NPC、当前开放状态、重置时间与奖励未核实。",
     "steps": [
       "按 iRO Wiki 的 WoE TE 城堡表，先到 prt_gld 120,153 的训练版城堡区域入口。按所在城堡找地下城入口，例如 Gloria 1 的讲台在 96,200。",
-      "玩家记录提到两组讨伐。一组是骑士、牧师和铁匠，另一组是巫师、猎人和刺客。",
-      "记录中两组都写了 30 和每项 1 枚公会币。没有说明每种各 30 还是合计 30，请以角色任务栏为准。"
+      "Gloria Challenge 1（#7541）在 teg_dun01 分别击杀 Knight Seyren #2415、Assassin Eremes #2416、Blacksmith Howard #2417，各 30 只。",
+      "Gloria Challenge 2（#7542）在 teg_dun01 分别击杀 Hunter Cecil #2418、Wizard Kathryne #2419、Priest Margaretha #2420，各 30 只。",
+      "历史玩家记录提到每项可得 1 枚公会币，但分组与数据库不一致。请按游戏内任务编号核对目标及奖励。"
     ],
     "community": "https://www.youtube.com/watch?v=GLm0f_7vMEY",
     "origin": "War_of_Emperium_Training_Edition",
     "originRevision": 85504,
-    "partial": true
+    "partial": true,
+    "targets": {
+      "2415": "https://ragnaplace.com/de/ro/international/mob/2415/knight-seyren",
+      "2416": "https://ragnaplace.com/es/ro/international/mob/2416/assassin-eremes",
+      "2417": "https://ragnaplace.com/pt/ro/international/mob/2417/blacksmith-howard",
+      "2418": "https://ragnaplace.com/es/ro/international/mob/2418/hunter-cecil",
+      "2419": "https://ragnaplace.com/fr/ro/international/mob/2419/wizard-kathryne",
+      "2420": "https://ragnaplace.com/es/ro/international/mob/2420/priest-margaretha"
+    }
   }
 }

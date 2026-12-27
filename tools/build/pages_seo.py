@@ -105,12 +105,21 @@ def publish_guides(rows, local_guides, write):
             body.append('<p>iRO Wiki 标记该任务在国际服未开放。请按下方来源区分各服流程。</p>')
         for w in routes:
             credit=''
-            if w.get('community'):credit=f'<a href="{escape(w["community"])}">社区来源</a>'
+            if w.get('community'):
+                label='历史玩家视频' if w.get('targets') else '社区来源'
+                credit=f'<a href="{escape(w["community"])}">{label}</a>'
             if w.get('official'):credit=f'<a href="{escape(w["official"])}">查看官方公告</a>'
             if w.get('origin'):credit+=f'<a href="../guides.html?id={quote(w["origin"])}">查看流程出处</a>'
-            if row.get('iroCoverage')=='extract':
+            if w.get('targets'):
+                credit+='　讨伐依据 '+' '.join(
+                    f'<a href="{escape(url)}">#{mob}</a>' for mob,url in w['targets'].items())
+            if w.get('summarySteps'):
                 credit=f'<a href="../{row["reading"]["path"]}">中英原文、作者与 GFDL 许可</a>'
-            steps = ''.join('<li>' + escape(s) + '</li>' for s in w['steps'])
+            count=w.get('summarySteps',len(w['steps']))
+            steps=''.join('<li>'+escape(s)+'</li>' for s in w['steps'][:count])
+            if w.get('summarySteps'):
+                original=''.join('<li>'+escape(s)+'</li>' for s in w['steps'][count:])
+                credit=f'<details><summary>英文原文分段</summary><ol start="{count+1}">{original}</ol></details>'+credit
             body.append(f'<section><h2>{escape(w["title"])}</h2><b>{escape(w["source"])}</b>'
                         f'<p>{escape(w["requires"])}</p><ol>{steps}</ol>{credit}</section>')
         link = '../guides.html?id=' + quote(row['id'], safe='')

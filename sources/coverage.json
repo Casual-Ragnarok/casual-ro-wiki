@@ -343,8 +343,12 @@
     ],
     "pages": 2385,
     "blocks": 142619,
-    "normalized_blocks": 31145,
-    "reviewed_blocks": 3326,
+    "normalized_blocks": 38424,
+    "checked_blocks": 132661,
+    "fallback_pages": 0,
+    "fallback_blocks": 0,
+    "reviewed_pages": 343,
+    "reviewed_blocks": 3615,
     "unique_revisions": 2330,
     "bilingual": 2385,
     "short_references": [
@@ -367,12 +371,13 @@
       "iro.link.Support"
     ],
     "supplement": {
-      "extract": 429,
+      "guide": 429,
+      "event": 21,
       "official": 14,
       "redirect": 11,
       "manual": 36,
       "related": 25,
-      "reference": 98,
+      "reference": 101,
       "skill": 34,
       "partial": 2
     },
@@ -456,6 +461,8 @@
       "iro.link.War_of_Emperium_Training_Edition",
       "iro.link.Warp_Portal",
       "iro.link.Weapon",
+      "iro.link.Weekly_Turn-In_Events/2011",
+      "iro.link.Weekly_Turn-In_Events/Archive",
       "iro.link.Whip",
       "iro.link.World_Map",
       "iro.link.AI",
@@ -479,8 +486,10 @@
       "iro.link.Sound_Effects",
       "iro.link.Spotlight",
       "iro.link.Tools",
+      "iro.link.USRC",
       "iro.link.Support"
     ],
+    "zh_summaries": 450,
     "zh_routes": 285
   },
   "job_documents": {
@@ -488,20 +497,20 @@
     "pages": 713
   },
   "walkthroughs": {
-    "pages": 789,
-    "routes": 876,
-    "steps": 14618,
+    "pages": 810,
+    "routes": 897,
+    "steps": 16388,
     "by_source": {
       "本服流程 · CasualRO 0101": 98,
       "iRO Wiki · 国际服社区资料": 271,
       "ro-docs · 社区流程": 4,
       "本服流程 · CasualRO 0204": 19,
-      "iRO Wiki · 英文原文分段": 429,
+      "iRO Wiki · 中文要点与英文原文分段": 450,
       "iRO 官方公告": 14,
       "本服流程 · CasualRO 0101 任务技能": 35,
       "iRO 社区数据库 · RagnaPlace": 1,
       "本服流程 · CasualRO 0201 EP20": 4,
-      "iRO 社区玩家记录 · 历史参考": 1
+      "iRO 社区数据库 · RagnaPlace 与历史玩家记录": 1
     },
     "missing_job_guides": [],
     "without_route_by_category": {
@@ -509,7 +518,8 @@
       "任务相关": 17,
       "日常相关": 6,
       "副本相关": 5,
-      "准入相关": 1
+      "准入相关": 1,
+      "活动相关": 3
     },
     "pending_by_category": {
       "任务相关": 2

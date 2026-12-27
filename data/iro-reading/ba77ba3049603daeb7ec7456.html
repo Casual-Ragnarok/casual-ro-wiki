@@ -10,9 +10,9 @@
 <p><span class="zh" lang="zh-CN">要获得最终的损伤,先应用硬MDEF,然后应用软MDEF.</span><small>To obtain the final damage,apply Hard MDEF first and then apply soft MDEF.</small></p>
 <p><span class="zh" lang="zh-CN">它在状态窗口中显示为A+B,其中A代表软MDEF,B代表硬MDEF.</span><small>It is shown as A + B in the Status Window, where A represents the Soft MDEF and B represents the Hard MDEF.</small></p>
 <h2><span class="zh" lang="zh-CN">硬 MDEF 键</span><small>Hard MDEF</small></h2>
-<p><span class="zh" lang="zh-CN">硬MDEF对所造成的损害的影响</span><small>Effects of Hard MDEF on incoming damage</small></p>
+<p><span class="zh" lang="zh-CN">硬MDEF对所造成的伤害的影响</span><small>Effects of Hard MDEF on incoming damage</small></p>
 <p><span class="zh" lang="zh-CN">硬米防,又称&quot;装甲&quot;或&quot;装备&quot;m防减,传入魔法损伤多变.</span><small>Hard m. defense, also known as &quot;armor&quot; or &quot;equipment&quot; m. defense reduces, incoming magic damage multiplicatively.</small></p>
-<p>• <span class="zh" lang="zh-CN">硬MDEF = 损坏x[(1 000 + 硬MDEF) + +(1 000 + 硬MDEF × 10]</span><small>Damage after Hard MDEF = Damage × [(1,000 + HardMDEF) ÷ (1,000 + HardMDEF × 10)]</small></p>
+<p>• <span class="zh" lang="zh-CN">计算装备魔法防御后的伤害 = Damage × [(1,000 + HardMDEF) ÷ (1,000 + HardMDEF × 10)]</span><small>Damage after Hard MDEF = Damage × [(1,000 + HardMDEF) ÷ (1,000 + HardMDEF × 10)]</small></p>
 <p>For example, a player with a Hard MDEF of 60 will have incoming m. damage reduced by about ⅓, and a player with a Hard MDEF of 125 will have incoming damage reduced by half.</p>
 <p><span class="zh" lang="zh-CN">硬米防御基值为0,通过设备,一些技能和物品增加.</span><small>Hard m. defense has a base value of 0, and is increased by equipment, some skills, and items.</small></p>
 <p>Every 1 Hard M.DEF provides resistance vs. the following Status Effects:</p>
@@ -59,12 +59,12 @@
 <h3><span class="zh" lang="zh-CN">乘法修改器</span><small>Multiplicative Modifiers</small></h3>
 <h2><span class="zh" lang="zh-CN">绕行 MDEF</span><small>Bypassing MDEF</small></h2>
 <h3><span class="zh" lang="zh-CN">计算</span><small>Calculation</small></h3>
-<p><span class="zh" lang="zh-CN">最终MDEF=(Total_Mdef - Sum_MdefReduceValues)×(1 - Sum_MdefBypassPercent ××100)</span><small>Final MDEF = (Total_Mdef - Sum_MdefReduceValues) × (1 − Sum_MdefBypassPercent ÷ 100)</small></p>
+<p><span class="zh" lang="zh-CN">最终 MDEF = (Total_Mdef - Sum_MdefReduceValues) × (1 − Sum_MdefBypassPercent ÷ 100)</span><small>Final MDEF = (Total_Mdef - Sum_MdefReduceValues) × (1 − Sum_MdefBypassPercent ÷ 100)</small></p>
 <p>• <span class="zh" lang="zh-CN">Total_Mdef = 状态窗口中显示的总硬MDEF.</span><small>Total_Mdef = Total Hard MDEF shown in the Status Window.</small></p>
 <p>• <span class="zh" lang="zh-CN">Sum_MdefReduceValues = 平方值和减少MDEF,如奥丁的功率.</span><small>Sum_MdefReduceValues = sum of flat values that reduce MDEF, like Odin&#x27;s Power.</small></p>
 <p>• <span class="zh" lang="zh-CN">Sum_MdefBypassPercent = 绕过 MDEF 的修饰器总和,比方说 Expiatio 和 白丝威胴丸 #15419 .</span><small>Sum_MdefBypassPercent = sum of modifiers that bypass MDEF by a percent, like Expiatio and Armor of White Thread [1].</small></p>
 <p>• <span class="zh" lang="zh-CN">例如,如果玩家有25%的MDEF Bypass来自Expiatio buff,70%的MDEF Bypass来自白丝威胴丸 #15419,而奥丁的动力等级 2 (-40 MDEF)被投放到了100 Hard MDEF的敌人身上,则敌人的最终MDEF被计算为:</span><small>For example, if a player has 25% MDEF Bypass from Expiatio buff, 70% MDEF Bypass from Armor of White Thread [1], and Odin&#x27;s Power Level 2 (-40 MDEF) is casted on an enemy with 100 Hard MDEF, the enemy&#x27;s final MDEF is calculated as:</small></p>
-<p>• <span class="zh" lang="zh-CN">最终MDEF=(100 - 40) x(1 - (25+70) + + 100) // .</span><small>Final MDEF = (100 - 40) x (1 - (25+70) ÷ 100) / /</small></p>
+<p>• <span class="zh" lang="zh-CN">最终 MDEF = (100 - 40) x (1 - (25+70) ÷ 100) / /</span><small>Final MDEF = (100 - 40) x (1 - (25+70) ÷ 100) / /</small></p>
 <p><span class="zh" lang="zh-CN">已知以下的技能及设备会绕过MDEF. 所有效果堆栈添加剂.</span><small>The skills and equipment below are known to bypass MDEF. All effects stack additively.</small></p>
 <h3><span class="zh" lang="zh-CN">技能</span><small>Skills</small></h3>
 <section><table>

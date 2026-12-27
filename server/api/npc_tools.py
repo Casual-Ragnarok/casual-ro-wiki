@@ -150,7 +150,7 @@ def pdf_search(c,term,limit,step):
 
 
 def guide_search(keywords:str,limit:int=5,step:int=1):
-    """查攻略。walkthrough 为可离线查询的独立流程，step 从 1 开始，每页最多 3 步。按技能名或转职名精确查询。“本服”只查已核实的本服流程。在标题前加“国际服”查国际服流程或标明来源的英文分段，加“正文 ”读中文机译参考，加“原文 ”逐段读 iRO 英文正文及题表。加“图文 ”查 ro-docs 文件名、职业、关键词或文档编号。国际服和韩服规则可能不同。"""
+    """查攻略。walkthrough 为可离线查询的独立流程，step 从 1 开始，每页最多 3 步。按技能名或转职名精确查询。“本服”只查已核实的本服流程。在标题前加“国际服”查国际服流程或中文要点及英文分段（summarySteps 为要点条数），加“正文 ”读中文机译参考，加“原文 ”逐段读 iRO 英文正文及题表。加“图文 ”查 ro-docs 文件名、职业、关键词或文档编号。国际服和韩服规则可能不同。"""
     from wiki_index import find
     with closing(connect()) as c:
         keywords=keywords.strip()
@@ -221,8 +221,9 @@ def guide_search(keywords:str,limit:int=5,step:int=1):
                 total=len(chosen['steps'])
                 walk=dict(title=chosen['title'],source=chosen['source'],requires=chosen['requires'],
                           stepStart=start,total=total,steps=chosen['steps'][start-1:start+2])
-                if r.get('iroCoverage')=='extract':
+                if chosen.get('summarySteps'):
                     walk['format']='excerpt'
+                    walk['summarySteps']=chosen['summarySteps']
                 if r.get('iroCoverage')=='partial' and chosen.get('community'):
                     walk['partial']=True
                 if chosen.get('community'):walk['community']=chosen['community']

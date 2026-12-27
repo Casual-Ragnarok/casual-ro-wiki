@@ -229,7 +229,9 @@
   "Terra_Gloria": {
     "revision": 87027,
     "blocks": {
-      "17": "前往里希塔乐镇机场右侧，在 lhz_airport 189,39 找克鲁斯（Crux）。"
+      "17": "前往里希塔乐镇机场右侧，在 lhz_airport 189,39 找克鲁斯（Crux）。",
+      "91": "Heart Hunter War Base 1 副本",
+      "179": "解锁 Heart Hunter War Base 2 重复任务。"
     }
   },
   "Dewata_Legend_Quest": {
@@ -345,7 +347,8 @@
       "19": "到迷宫尽头 163,300 找茹茹，从她身边的传送点进入下一区域。",
       "20": "下楼，在艾贝尔旁边与茹茹交谈。第二项可以缩短对白。",
       "21": "击败艾贝尔。",
-      "22": "回到楼梯上方，等传送点出现后进入，离开副本。"
+      "22": "回到楼梯上方，等传送点出现后进入，离开副本。",
+      "0": "Heart Hunter War Base 2 副本"
     }
   },
   "Werner_Laboratory_Central_Room": {
@@ -913,7 +916,8 @@
     "revision": 87262,
     "blocks": {
       "27": "@7135 | @7128 | @7134 × 1 | @713 × 1 | @1059 × 1 | @970 × 1",
-      "28": "@7136 | @7129 | @7134 × 1 | @713 × 1 | @929 × 1"
+      "28": "@7136 | @7129 | @7134 × 1 | @713 × 1 | @929 × 1",
+      "3": "配药等级 1~10 的基础成功率依次为 3%、6%、9%、12%、15%、18%、21%、24%、27%、30% | 药水研究等级 1~10 的成功率加成依次为 1%、2%、3%、4%、5%、6%、7%、8%、9%、10% | Instruction Change 等级 1~5 的成功率加成依次为 1%、2%、3%、4%、5%"
     }
   },
   "Acid_Bomb": {
@@ -936,13 +940,16 @@
     "blocks": {
       "64": "交通服务",
       "65": "骷髅门位于汶巴拉 umbala 219,191 附近。near 在原页表示“附近”。",
-      "66": "可免费进入萨满之家，具体条件参见原页说明。"
+      "66": "可免费进入萨满之家，具体条件参见原页说明。",
+      "83": "当地 NPC"
     }
   },
   "Leveling_Spots/Old": {
     "revision": 83921,
     "blocks": {
-      "0": "旧版练级参考，数据已经过时。请优先查看 Leveling Spots 的现行资料。"
+      "0": "旧版练级参考，数据已经过时。请优先查看 Leveling Spots 的现行资料。",
+      "26": "伊达平原 ra_fild12 | 100 | 107~110 | Sky Blow | Roween | 使用插了兽人战士卡的 Round Buckler 和插了赤苍蝇卡的 Carga Mace。绕地图拉怪，再连续施放 Sky Blow，靠墙施放能更快清怪。",
+      "27": "Audhumbla 草原 ra_fild01 | 110 | 115 | Sky Blow、Windmill | 沙漠之狼 | 使用插了兽人战士卡的 Round Buckler 和插了赤苍蝇卡的 Carga Mace。绕地图拉怪，先用 Windmill，再连续施放 Sky Blow，靠墙施放更快。推荐使用 Riderword Hat 并提高 VIT。"
     }
   },
   "Hidden_Enchant": {
@@ -1006,7 +1013,9 @@
       "7": "使用 @6418 或 @6423 时，可选近战、远程或魔法。",
       "8": "三孔武器只可附魔一次。",
       "9": "各类代币的基础用量",
-      "18": "10 枚同级代币可换 26～29 枚低一级代币，30 枚可换 7～9 枚高一级代币。10 个猕猴桃果实可换 26～29 枚 A 级代币，不能反向兑换。"
+      "18": "10 枚同级代币可换 26～29 枚低一级代币，30 枚可换 7～9 枚高一级代币。10 个猕猴桃果实可换 26～29 枚 A 级代币，不能反向兑换。",
+      "247": "国际服显示为 MATK +1~2%。",
+      "254": "国际服显示为 MATK +1~2%。"
     }
   },
   "Malangdo_Costume_Enchants": {
@@ -1113,7 +1122,8 @@
   "Acolyte_Training_Quest": {
     "revision": 66219,
     "blocks": {
-      "30": "如果两件武器都用不上，@1510 卖给 NPC 的价格更高。"
+      "30": "如果两件武器都用不上，@1510 卖给 NPC 的价格更高。",
+      "27": "d) 从 Asthe 旁建筑的北门（prt_monk 245/139）进去，就能找到 Priest Karven（monk_in 102,175）。"
     }
   },
   "Book": {
@@ -1131,13 +1141,24 @@
   "Super_Novice": {
     "revision": 86397,
     "blocks": {
-      "258": "低价买进 | 向 NPC 购买道具时，价格降低 7%～24%。 | 10 | 被动"
+      "258": "低价买进 | 向 NPC 购买道具时，价格降低 7%～24%。 | 10 | 被动",
+      "142": "拉怪或扛一群魔物时，尤其是靠范围技能练级时，需要准备恢复道具，有时还得连续使用。",
+      "234": "挑衅 | 有 53~80% 概率使目标 ATK 提高 5~32%，DEF 降低 10~55%。 | 10 | 主动",
+      "248": "圣灵召唤 | 向单个目标发射 1~5 个灵体，每个造成 MATK ×100% 的念属性伤害。对不死属性敌人额外造成 MATK 5~50% 的伤害。 | 10 | 攻击型",
+      "285": "光猎 | 揭露周围 5×5 范围内的隐藏敌人，并造成 MATK ×145% 的伤害。 | 1 | 攻击型",
+      "317": "怒雷强击 | 雷击 9×9 范围，造成 MATK ×5~14 的风属性伤害，有 4~40% 概率使敌人失明。 | 10 | 攻击型",
+      "329": "武器研究 | 命中提高 2~20%，ATK 提高 2~20，武器锻造成功率提高 1~10%。 | 10 | 被动"
     }
   },
   "Expanded_Super_Novice": {
     "revision": 86125,
     "blocks": {
-      "189": "低价买进 | 向 NPC 购买道具时，价格降低 7%～24%。 | 10 | 被动"
+      "189": "低价买进 | 向 NPC 购买道具时，价格降低 7%～24%。 | 10 | 被动",
+      "165": "挑衅 | 有 53~80% 概率使目标 ATK 提高 5~32%，DEF 降低 10~55%。 | 10 | 主动",
+      "179": "圣灵召唤 | 向单个目标发射 1~5 个灵体，每个造成 MATK ×100% 的念属性伤害。对不死属性敌人额外造成 MATK 5~50% 的伤害。 | 10 | 攻击型",
+      "216": "光猎 | 揭露周围 5×5 范围内的隐藏敌人，并造成 MATK ×145% 的伤害。 | 1 | 攻击型",
+      "248": "怒雷强击 | 雷击 9×9 范围，造成 MATK ×5~14 的风属性伤害，有 4~40% 概率使敌人失明。 | 10 | 攻击型",
+      "260": "武器研究 | 命中提高 2~20%，ATK 提高 2~20，武器锻造成功率提高 1~10%。 | 10 | 被动"
     }
   },
   "IRO_8th_Anniversary_Event": {
@@ -1175,7 +1196,8 @@
   "Old_Glast_Heim": {
     "revision": 83517,
     "blocks": {
-      "41": "上楼梯，经北面的传送点进入二楼。从 NPC 身边走过，等海因里希与霸肋门德再次交谈后，西侧会出现传送点。"
+      "41": "上楼梯，经北面的传送点进入二楼。从 NPC 身边走过，等海因里希与霸肋门德再次交谈后，西侧会出现传送点。",
+      "63": "此时留意会连续施放陨石术的 Flame of Destruction，可以用 Magic Mirror 击杀。"
     }
   },
   "Rachel_Sanctuary_Quest": {
@@ -1382,7 +1404,9 @@
     "blocks": {
       "1": "姜饼城简介",
       "2": "姜饼城常年庆祝圣诞节。城里可以找到圣诞老人、雪人和玩具工厂入口。",
-      "3": "到艾尔帕兰东北角 aldebaran 223,222 找 Mr. Claus，免费传送到姜饼城郊外 xmas_fild01。穿过北侧传送点即可进城。"
+      "3": "到艾尔帕兰东北角 aldebaran 223,222 找 Mr. Claus，免费传送到姜饼城郊外 xmas_fild01。穿过北侧传送点即可进城。",
+      "11": "3 号礼品店 (173,131)",
+      "15": "7 号武器店 (172,159) 和 (182,170)"
     }
   },
   "Coal_Mine": {
@@ -1680,7 +1704,8 @@
       "92": "稀有级",
       "110": "独特级",
       "120": "传说级",
-      "121": "传说级模组共用限额。每双幻象战靴只能装一个。"
+      "121": "传说级模组共用限额。每双幻象战靴只能装一个。",
+      "65": "高级武器改造装置（物理）#23777，第一、第二附魔的范围见原表。对特定属性物理伤害 +3~20%，对特定种族 +3~15%，ATK +15~40，对特定体型 +3~15%，类型 2 ATK +1~10%，暴击伤害 +3~15%，HIT +3~15，远程伤害 +3~15%，暴击 +3~15，ASPD +3~15% 或 +1，回避 +5~30，SP 消耗 -1~5%。 | 高级武器改造装置（魔法）#23780，第一、第二附魔的范围见原表。对特定属性魔法伤害 +3~20%，对特定种族 +3~15%，MATK +15~40，对特定体型 +3~15%，MATK +1~10%，可变咏唱 -3~15%，ASPD +3~10% 或 +1，回避 +5~30，SP 消耗 -1~5%。 | "
     }
   },
   "New_Poison_Creation": {
@@ -1940,7 +1965,9 @@
       "2": "依斯鲁得的接待员能辨认已婚伴侣，收取 10 万 Zeny 后送夫妻二人前往蜜月岛。岛上有四种主题客房，酒馆也供应酒类。",
       "16": "冰淇淋商人（jawaii 183,173 附近）",
       "17": "冰淇淋",
-      "19": "酒保（酒馆）"
+      "19": "酒保（酒馆）",
+      "29": "职员 Alowa (141,200)",
+      "37": "水手 (239,112)"
     }
   },
   "Dewata": {
@@ -2226,7 +2253,8 @@
       "1": "移动状态 | 每格耗时（秒）",
       "2": "无移速修正 | 0.15",
       "3": "使用坐骑缰绳 | 0.12（约为正常速度的 125%）",
-      "4": "加速术 | 0.11（约为正常速度的 140%）"
+      "4": "加速术 | 0.11（约为正常速度的 140%）",
+      "53": "手推车使用术，装备手推车时移动速度降低 50% − 5% × 技能等级。"
     }
   },
   "Undead_(race)": {
@@ -2983,7 +3011,10 @@
     "revision": 83705,
     "blocks": {
       "0": "USRC 是国际服曾在夏季举办的美国仙境传说锦标赛，属于世界赛的选拔赛事。原文记录的是七人组队、周末淘汰赛制，冠军代表国际服参加世界赛。",
-      "1": "历届成绩"
+      "1": "历届成绩",
+      "13": "第一名 | - | Megingjard / 10 旧卡册 / 10 公会团结之证 / 10 老旧紫色箱子 / 6 个月游戏时间 / RO 周边 | Megingjard / 10 旧卡册 / 10 公会团结之证 / 10 老旧紫色箱子 / 6 个月游戏时间 / RO 周边 | Mjolnir / 10 旧卡册 / 10 公会团结之证 / 10 老旧紫色箱子 / 6 个月游戏时间 | Asprika / Kafra Pack / 20 旧卡册 / 3 个月游戏时间 | Megingjard / 7 Kafra Packs / 21 旧卡册 / 3 个月游戏时间 | Megingjard / 3 个月游戏时间 / 7 Party Hard Packs | +10 道具升级 / 3 个月 VIP 会员 / 1000 Playspan 点数 / Named USRC Seller Headgear / 100 WPS 点数（每队） | 150 美元礼品卡",
+      "14": "第二名 | - | Brisingamen / 10 旧卡册 / 10 公会团结之证 / 3 个月游戏时间 / RO 周边 | Brisingamen / 10 旧卡册 / 10 公会团结之证 / 3 个月游戏时间 | Sleipnir / 10 旧卡册 / 10 公会团结之证 / 10 老旧紫色箱子 / 3 个月游戏时间 | Brynhild / Kafra Pack / 20 旧卡册 / 1 个月游戏时间 | Brisingamen / Kafra Pack / 21 旧卡册 / 1 个月游戏时间 | Mjolnir / 3 个月游戏时间 / 7 Party Hard Packs | +10 道具升级 / 1 个月 VIP 会员 / 500 Playspan 点数 / Named USRC Seller Headgear / 50 WPS 点数（每队） | 85 美元礼品卡",
+      "15": "第三名 | - | 10 旧卡册 / 10 公会团结之证 / 2 个月游戏时间 / RO 周边 | Solar God Helm / 10 老旧紫色箱子 / 10 旧卡册 / 10 公会团结之证 / 2 个月游戏时间 | Solar God Helm / 10 旧卡册 / 10 公会团结之证 / 10 老旧紫色箱子 / 2 个月游戏时间 | Brisingamen / Kafra Pack / 20 旧卡册 | Kafra Pack / 20 旧卡册 | Brynhild / 1 个月游戏时间 / 7 Party Hard Packs | 14 天 VIP 会员 / 500 Playspan 点数 / Named USRC Seller Headgear | 50 美元礼品卡"
     }
   },
   "Overseas_Care_Package": {
@@ -4005,6 +4036,1144 @@
       "280": "魔物分布　无",
       "281": "第九间",
       "282": "目标为击败一只首领。"
+    }
+  },
+  "2018_Talk_Like_a_Pirate_Day:_The_Gilded_Galapagos": {
+    "revision": 58584,
+    "blocks": {
+      "10": "前往卢恩米德加尔特各地，收集魔物掉落的古代藏宝图碎片。藏宝图共 5 张，每张分成 4 块。"
+    }
+  },
+  "2019_Talk_Like_a_Pirate_Day:_The_Gilded_Galapagos": {
+    "revision": 60358,
+    "blocks": {
+      "10": "前往卢恩米德加尔特各地，收集魔物掉落的古代藏宝图碎片。藏宝图共 5 张，每张分成 4 块。"
+    }
+  },
+  "2022_Halloween_Event": {
+    "revision": 70682,
+    "blocks": {
+      "13": "找到一群幽灵（Ludes），和 Heureureung 交谈后会被传送到尼芙菲姆。"
+    }
+  },
+  "2022_Royal_Hunt": {
+    "revision": 69335,
+    "blocks": {
+      "10": "向 Nadezhda 指挥官（prt_fild01 98/171）报名皇家狩猎。参加前要通过实力考验，第一项是消灭 30 只动物系魔物，等级不限。"
+    }
+  },
+  "2024_Snow_Festa_Event": {
+    "revision": 80663,
+    "blocks": {
+      "8": "本页为初稿，仍在修订中。请稍后回来查看更新。"
+    }
+  },
+  "2024_Sweets_Festival": {
+    "revision": 75247,
+    "blocks": {
+      "8": "找庆典主席 Chocolate（prontera 163/98）了解情况。任务要求你消灭 10 只带着可可豆逃跑的 Sweet Drops。"
+    }
+  },
+  "2025_Sweets_Festival": {
+    "revision": 82553,
+    "blocks": {
+      "9": "找到庆典主席 Chocolate（prontera 163/98）。"
+    }
+  },
+  "2026_Valentines_Day_Sweet_Festival_Event": {
+    "revision": 86604,
+    "blocks": {
+      "3": "在卢恩米德加尔特各地击败 Sweets Drop，捡取 Stolen Cacao Bean，再找巧克力工厂老板（prontera 163/98）兑换。"
+    }
+  },
+  "20th_Anniversary_Event": {
+    "revision": 73774,
+    "blocks": {
+      "16": "开始前请留出至少 2 个物品栏空位和 1,000 点可用负重。"
+    }
+  },
+  "Cool_Event": {
+    "revision": 70954,
+    "blocks": {
+      "6": "各地的 Cool Event 职员提供的服务有所不同。虽然公司总部就在里希塔乐镇贸易公司大楼内（lighthalzen 238/219），当地却没有这些服务。"
+    }
+  },
+  "Easter_Egg_Hunt_Event_2026": {
+    "revision": 86703,
+    "blocks": {
+      "11": "活动主持人 Eggministrator（lasagna 318/87）请你到 Ravioli Forest 的彩蛋上收集 5 条 [Event] Easter Egg Ribbon。",
+      "12": "向东进入 Ravioli Forest，沿路找会出现的彩蛋 NPC（lasa_fild02 117/136）。",
+      "14": "点击彩蛋可获得 [Event] 2026 Easter Egg 和 [Event] Easter Egg Ribbon，还有机会找到 [Event] Rainbow Eggshell。",
+      "15": "集齐 5 条彩带后向 Eggministrator 回报，即可领取下列奖励。"
+    }
+  },
+  "Fishing_Event": {
+    "revision": 83495,
+    "blocks": {
+      "12": "向艾尔贝塔的 Fishy Man（alberta 208/72）索要钓竿。",
+      "13": "他会请你带来制作钓竿的材料。"
+    }
+  },
+  "Halloween_Event_(2014)": {
+    "revision": 50044,
+    "blocks": {
+      "8": "去普隆德拉教堂后方找 Undead Danielle（prontera 273/343）。她会请你去尼芙菲姆见她的朋友。"
+    }
+  },
+  "Lunar_Event:_Rites_of_the_Three_Souls_2026-03-04": {
+    "revision": 86637,
+    "blocks": {
+      "2": "找普隆德拉喷泉旁的 Emissary（prontera 161/189）传送到龙之城。"
+    }
+  },
+  "Memorial_Dungeon_Reset_Event_2025": {
+    "revision": 86565,
+    "blocks": {
+      "12": "活动期间，普隆德拉中央喷泉旁会出现 Reset Artifact（prontera 147/191）。",
+      "13": "下列副本通关后若仍在冷却，可与 Reset Artifact 对话，付费重置冷却并立即再次挑战。"
+    }
+  },
+  "Operation_Santa_Claus_(2025_Christmas_Event)": {
+    "revision": 86388,
+    "blocks": {
+      "13": "去姜饼城北部找需要帮手的 Troubled Cookie（xmas 130/231）。",
+      "49": "Almighty（活动道具）",
+      "217": "最大 SP 5~20%"
+    }
+  },
+  "Pintados_Festival_Event": {
+    "revision": 59534,
+    "blocks": {
+      "7": "国际服的彩绘节常开，随时可以制作纹身，无须先按下文的方法启动活动。"
+    }
+  },
+  "Preparing_for_the_Firework_Festival": {
+    "revision": 67694,
+    "blocks": {
+      "12": "到洛克理奇排水沟南段与 Demon（harboro2 164/80）交谈。",
+      "13": "消灭 15 只 Gaster，并带齐下列材料。"
+    }
+  },
+  "Temporary_Event_Kill_Quest": {
+    "revision": 31068,
+    "blocks": {
+      "2": "只要角色等级还在规定范围内，就可以重复接取各项任务。",
+      "3": "佣兵击杀的魔物不计入讨伐数。"
+    }
+  },
+  "Thanksgiving_Event_(2014)": {
+    "revision": 49873,
+    "blocks": {
+      "9": "1. 找梦罗克的 Turpeco（morocc 193/58）。他想赢得比赛，请你带来 50 个 Jellopy。"
+    }
+  },
+  "Weekly_Turn-In_Events/2011": {
+    "revision": 65875,
+    "blocks": {
+      "72": "生体研究所 3 层的魔物按正常频率刷新，表中列出的交付经验已含双倍加成。"
+    }
+  },
+  "Weekly_Turn-In_Events/Archive": {
+    "revision": 81254,
+    "blocks": {
+      "3": "这里保存了每周讨伐活动页面当年的记录。"
+    }
+  },
+  "Hood_Quest": {
+    "revision": 52772,
+    "blocks": {
+      "0": "这项任务必须在转职剑士前、仍是初心者时接取！"
+    }
+  },
+  "Temple_of_Demon_God": {
+    "revision": 77325,
+    "blocks": {
+      "21": "向 Commander Hiva Agip（moro_vol 108/88）和 Abidal 接取两项讨伐副本首领的任务。"
+    }
+  },
+  "Domestic_Dispute": {
+    "revision": 61677,
+    "blocks": {
+      "3": "前置任务 | 仅限尚未完成汶巴拉语言任务的角色接取。",
+      "11": "6. 被赶出屋后，你会看到地上有片叶子。拾取可得 1 片 Yggdrasil Leaf，选择 Leave it 则没有奖励。Transcendence 版本拾取时获得 Yggdrasil Berry。"
+    }
+  },
+  "Acolyte_Job_Change_Guide": {
+    "revision": 56935,
+    "blocks": {
+      "11": "2a. 梦罗克的 Mother Marthilda。第 12 章更新后，最方便的走法是用卡普拉传送到梦罗克，从北门进入苏克拉特沙漠 07（moc_fild07），去西北角 (41, 355) 找她。回普隆德拉建议再用卡普拉传送，步行需要穿过危险的次元峡谷（moc_fild20）。"
+    }
+  },
+  "Mage_Job_Change_Guide": {
+    "revision": 56650,
+    "blocks": {
+      "20": "[2] 从斐扬右上方的传送点进弓箭手村，在 (118, 100) 向 Dollshoi 取得斐扬水溶液试管。"
+    }
+  },
+  "Mage_Job_Change_Guide/Restart": {
+    "revision": 56937,
+    "blocks": {
+      "18": "[2] 从斐扬右上方的传送点进弓箭手村，在 (118, 100) 向 Dollshoi 取得斐扬水溶液试管。"
+    }
+  },
+  "Alchemist_Job_Change_Guide": {
+    "revision": 87261,
+    "blocks": {
+      "54": "打 76 折（优惠 24%）后为 53,960。"
+    }
+  },
+  "Kagerou_Job_Change_Guide": {
+    "revision": 86683,
+    "blocks": {
+      "83": "第 08 格猜拳 | 第 16 格支付 2 LP 掷两次骰子，点数相同就到第 30 格。原作者建议重新登录重考。 | 第 24 格支付 2 点掷骰子。两骰合计大于 8 时任选第 25 至 30 格，否则退回第 19 格。 | 第 32 格猜拳 | 第 40 格终点"
+    }
+  },
+  "Ranger_Job_Change_Guide": {
+    "revision": 81290,
+    "blocks": {
+      "40": "提示 2　如果前面的考试还有余箭，先别领纸，沿路用箭清掉植物，再找 NPC 领纸和 Bombring 胶囊。植物不会刷新。把胶囊放入快捷栏，边走边用，与召出的魔物保持距离。箭和时间都有限，优先清掉会治疗的植物和攻速快、伤害高的 Nepenthes，站在能射到它而它打不到你的位置。其他植物可用 Arrow Repel 击退以节省箭矢。回避或距离足够时，Flora、Mandragora 等打不到你，可以绕过。"
+    }
+  },
+  "Rune_Knight_Job_Change_Guide": {
+    "revision": 86759,
+    "blocks": {
+      "11": "前往克雷斯特汉姆古城（glast_01）西北部。",
+      "13": "从古城（glast_01 76/193）前往骑士团 2 层（gl_knt02）。",
+      "46": "Wunjo | 绿色星星"
+    }
+  },
+  "Night_Watch": {
+    "revision": 87318,
+    "blocks": {
+      "68": "AGI | 100 - 110 | 提高攻击速度，尽量接近 193，以便连续施放技能。"
+    }
+  },
+  "ATK": {
+    "revision": 78910,
+    "blocks": {
+      "106": "只加 1 张武器卡片时，True Randel Lawrence Card（Earth Drive 伤害 +60%）和 Polluted Wander Man Card（体型伤害 +30%）哪张更强？前者为 (1 + 84% + 70% + 60%) = 314%，后者为 (1 + 84% + 70%) × (1 + 30%) ≈ 330%。在这个配置下，后者伤害更高。"
+    }
+  },
+  "Access_Quests": {
+    "revision": 71037,
+    "blocks": {
+      "14": "Heart Hunter War Base 2 副本 | Terra Gloria | 100 | 否 | 完成时 | 无"
+    }
+  },
+  "Accessories": {
+    "revision": 40830,
+    "blocks": {
+      "1": "饰品通常有插槽，大多无法向 NPC 购买。饰品的 DEF 很低或为零，且无法精炼。"
+    }
+  },
+  "Acolyte": {
+    "revision": 86101,
+    "blocks": {
+      "49": "拉怪或扛一群魔物时，尤其是靠范围技能练级时，需要准备恢复道具，有时还得连续使用。"
+    }
+  },
+  "Archer": {
+    "revision": 86103,
+    "blocks": {
+      "50": "拉怪或扛一群魔物时，尤其是靠范围技能练级时，需要准备恢复道具，有时还得连续使用。"
+    }
+  },
+  "Bard": {
+    "revision": 86112,
+    "blocks": {
+      "71": "拉怪或扛一群魔物时，尤其是靠范围技能练级时，需要准备恢复道具，有时还得连续使用。"
+    }
+  },
+  "Dancer": {
+    "revision": 86119,
+    "blocks": {
+      "71": "拉怪或扛一群魔物时，尤其是靠范围技能练级时，需要准备恢复道具，有时还得连续使用。"
+    }
+  },
+  "Gunslinger": {
+    "revision": 86078,
+    "blocks": {
+      "69": "拉怪或扛一群魔物时，尤其是靠范围技能练级时，需要准备恢复道具，有时还得连续使用。",
+      "30": "Desperado 是手枪专用的快速范围技能。每次消耗 10 发子弹，攻击自身周围 7×7 区域，无须选定目标。可冲进怪群连续施放，无须 Coin Flip 产生的硬币。对付单只魔物可用 Trigger Happy Shot 或 Tracking 节省弹药。"
+    }
+  },
+  "Hunter": {
+    "revision": 85924,
+    "blocks": {
+      "69": "拉怪或扛一群魔物时，尤其是靠范围技能练级时，需要准备恢复道具，有时还得连续使用。"
+    }
+  },
+  "Ninja": {
+    "revision": 86077,
+    "blocks": {
+      "72": "拉怪或扛一群魔物时，尤其是靠范围技能练级时，需要准备恢复道具，有时还得连续使用。",
+      "45": "投掷型忍者前期缺少快速群攻，还要管理弹药。投掷飞镖是消耗低、出手快的单体技能，可用高 ASPD 弥补伤害不足。它无视命中判定，每次消耗 1 枚飞镖。投掷苦无更强，属性苦无还能进一步提高伤害，每次消耗 1 枚，短暂冷却限制了连发速度。投掷风魔手里剑适合清怪练级，但咏唱和技能后延迟都很长，没有队友扛怪或昂贵装备时较难发挥。使用前须装备风魔手里剑。",
+      "158": "投掷苦无消耗的苦无需要制作，不能像飞镖一样直接从 NPC 购买。只有忍者能找天津町忍者公会的 NPC 制作。"
+    }
+  },
+  "Sniper": {
+    "revision": 85918,
+    "blocks": {
+      "97": "拉怪或扛一群魔物时，尤其是靠范围技能练级时，需要准备恢复道具，有时还得连续使用。"
+    }
+  },
+  "Summoner": {
+    "revision": 86958,
+    "blocks": {
+      "78": "拉怪或扛一群魔物时，尤其是靠范围技能练级时，需要准备恢复道具，有时还得连续使用。",
+      "156": "Tuna Party | 护盾可抵挡伤害并防止受击僵直，护盾 HP 相当于施法者最大 HP 的 10%~50%。 | 5 | 辅助"
+    }
+  },
+  "TaeKwon_Kid": {
+    "revision": 86076,
+    "blocks": {
+      "119": "拉怪或扛一群魔物时，尤其是靠范围技能练级时，需要准备恢复道具，有时还得连续使用。",
+      "67": "这种配点依靠攻速与回避，回避很容易超过 200，可以在大部分敏捷型职业练级的地方单练。少量 INT 用于上榜后恢复 SP，每踢一次只消耗 2 点 SP，但连踢也会逐渐耗尽。缺点是怕晕，在 PvP 中生存能力较差。90 多级上榜后，药水相对最大 HP 的恢复量不高，因为恢复效率很依赖 VIT。初期推荐 Heel、Counter 或 Roundhouse。",
+      "101": "Sprint 后学 Mild Wind，也可自行决定是否先学踢技。尤其是已经上榜时，建议先把 Mild Wind 学到 4 级，然后练踢技。连续踢击比暗属性赋予更有用，因为职业 50 级前很少碰到弱圣、暗或念属性的魔物。例外有 Zenorc、同样怕火的低级不死系和盗虫。",
+      "102": "学 Mild Wind 前先把 Kihop 点满，可以提前解锁跆拳任务并获得 ATK 加成。练级时可问路过的玩家是否愿意组队，其他职业的队友也能提供 Kihop 加成。许多单练玩家愿意加入，若对方拒绝就继续练级。"
+    }
+  },
+  "Taekwon_Kid": {
+    "revision": 86076,
+    "blocks": {
+      "119": "拉怪或扛一群魔物时，尤其是靠范围技能练级时，需要准备恢复道具，有时还得连续使用。",
+      "67": "这种配点依靠攻速与回避，回避很容易超过 200，可以在大部分敏捷型职业练级的地方单练。少量 INT 用于上榜后恢复 SP，每踢一次只消耗 2 点 SP，但连踢也会逐渐耗尽。缺点是怕晕，在 PvP 中生存能力较差。90 多级上榜后，药水相对最大 HP 的恢复量不高，因为恢复效率很依赖 VIT。初期推荐 Heel、Counter 或 Roundhouse。",
+      "101": "Sprint 后学 Mild Wind，也可自行决定是否先学踢技。尤其是已经上榜时，建议先把 Mild Wind 学到 4 级，然后练踢技。连续踢击比暗属性赋予更有用，因为职业 50 级前很少碰到弱圣、暗或念属性的魔物。例外有 Zenorc、同样怕火的低级不死系和盗虫。",
+      "102": "学 Mild Wind 前先把 Kihop 点满，可以提前解锁跆拳任务并获得 ATK 加成。练级时可问路过的玩家是否愿意组队，其他职业的队友也能提供 Kihop 加成。许多单练玩家愿意加入，若对方拒绝就继续练级。"
+    }
+  },
+  "Acolyte_Job_Change_Guide/Restart": {
+    "revision": 56940,
+    "blocks": {
+      "10": "2a. 梦罗克的 Mother Marthilda。使用卡普拉传送到梦罗克，从北门进入苏克拉特沙漠 07（moc_fild07），前往地图西北角 (41, 355)。"
+    }
+  },
+  "Advanced_Summoner": {
+    "revision": 87340,
+    "blocks": {
+      "52": "喵族能穿的通用装备较少。100、140、175 级各有一套专属防具，可提供咏唱不被打断、固定咏唱缩短、最大 HP 提升等效果。非专属的铠甲、披肩和鞋子也能用，预算充足时再考虑。三套喵族装备都不提供 MDEF。完成 Terra Gloria 可取得 Imperial 装备，完成 Illusion 系列任务可取得 Grace 装备。"
+    }
+  },
+  "Alchemist": {
+    "revision": 84665,
+    "blocks": {
+      "27": "以手推车攻击（Cart Revolution）集中清怪。提高 ASPD 有助于连续施放，推怪靠墙时尤为有效。单体输出仍可用金钱攻击。",
+      "123": "药水研究 | 制药成功率提高 1~10%，饮用药水的效果提高 5~50%。 | 10 | 被动",
+      "124": "配药 | 使用药草等材料制作药水，成功率为 3~30%。 | 10 | 辅助"
+    }
+  },
+  "Amatsu": {
+    "revision": 72758,
+    "blocks": {
+      "36": "武器包括 Main Gauche、Stiletto、Blade、Ring Pommel Saber、Katana、Bastard Sword、Pike、Partizan、Hammer、Chain。"
+    }
+  },
+  "Kunlun": {
+    "revision": 48543,
+    "blocks": {
+      "42": "武器包括 Main Gauche、Stiletto、Blade、Ring Pommel Saber、Katana、Bastard Sword、Pike、Partizan、Hammer、Chain。",
+      "41": "武器商人 (174,101)"
+    }
+  },
+  "Louyang": {
+    "revision": 44648,
+    "blocks": {
+      "37": "武器包括 Main Gauche、Stiletto、Blade、Ring Pommel Saber、Katana、Bastard Sword、Pike、Partizan、Hammer、Chain。",
+      "21": "农产品店 (317,175)",
+      "25": "武器店 (145,173)"
+    }
+  },
+  "April_Fool's_Quest_(2007/03/27)_~_(2007/04/03)": {
+    "revision": 55504,
+    "blocks": {
+      "17": "注意，选择 “What do i care, jerk?” 会获得一个 OBB，随后被 Geshalt 杀死，任务结束。",
+      "50": "RSX 0806 | 200 个 Battered Kettle | 100 块 Used Iron Plate |  | "
+    }
+  },
+  "Summoner_Event_(2009/02/24)_~_(2009/03/10)": {
+    "revision": 55504,
+    "blocks": {
+      "17": "注意，选择 “What do i care, jerk?” 会获得一个 OBB，随后被 Geshalt 杀死，任务结束。",
+      "50": "RSX 0806 | 200 个 Battered Kettle | 100 块 Used Iron Plate |  | "
+    }
+  },
+  "Summoner_Event_(2010/08/19)_~_(2010/09/16)": {
+    "revision": 55509,
+    "blocks": {
+      "53": "RSX 0806 | 200 个 Battered Kettle | 100 块 Used Iron Plate |  | "
+    }
+  },
+  "Arbitrium": {
+    "revision": 86411,
+    "blocks": {
+      "31": "第 2 击为 1750+(Fidus Animus 等级 ×50)%，造成 Quiet 的概率为 25%。"
+    }
+  },
+  "Arc_Quests": {
+    "revision": 87147,
+    "blocks": {
+      "34": "飞空艇船票任务（10.1）"
+    }
+  },
+  "Assassin_Cross": {
+    "revision": 84697,
+    "blocks": {
+      "20": "致命涂毒能显著增强大部分攻击和技能，因此刺客系即使只用 Ctrl 加单击持续普攻，也能有效输出。",
+      "62": "高阶拳刃修炼 | 拳刃伤害提高 12~20%。 | 5 | 被动"
+    }
+  },
+  "Back_to_School_Event_(2006/09/19)_~_(2006/09/26)": {
+    "revision": 30287,
+    "blocks": {
+      "2": "NPC | 父亲 | 女儿 | 祖母 | 母亲 | 儿子"
+    }
+  },
+  "Blacksmith": {
+    "revision": 84688,
+    "blocks": {
+      "40": "以手推车攻击（Cart Revolution）集中清怪。铁匠也能为队伍扛怪和拉怪，尤其适合换上幸运短剑和插了种族减伤卡的盾。Skin Tempering 额外提供 5% 无属性减伤，可与幽灵剑士卡及其他无属性减伤装备叠加。提高 ASPD 有助于连续施放手推车攻击，推怪靠墙时尤为有效。可用 Hammer Fall 暂时击晕魔物，单体输出仍可用金钱攻击。",
+      "64": "职业等级每提高 1 级，锻造成功率数值增加 0.2。",
+      "67": "拉怪或扛怪时，尤其是靠范围技能练级时，常常要连续使用恢复道具。Fresh Fish 便宜又轻，可以在艾尔贝塔码头 (167, 134) 的厨师助手等 NPC 处购买。每个 250 Zeny，低价买进满级时为 190 Zeny。"
+    }
+  },
+  "Crusader": {
+    "revision": 84679,
+    "blocks": {
+      "159": "拉怪或扛怪时，尤其是靠范围技能练级时，常常要连续使用恢复道具。Fresh Fish 便宜又轻，可以在艾尔贝塔码头 (167, 134) 的厨师助手等 NPC 处购买。每个 250 Zeny，低价买进满级时为 190 Zeny。"
+    }
+  },
+  "Knight": {
+    "revision": 84677,
+    "blocks": {
+      "55": "拉怪或扛怪时，尤其是靠范围技能练级时，常常要连续使用恢复道具。Fresh Fish 便宜又轻，可以在艾尔贝塔码头 (167, 134) 的厨师助手等 NPC 处购买。每个 250 Zeny，低价买进满级时为 190 Zeny。"
+    }
+  },
+  "Blessing_of_Mystical_Creatures": {
+    "revision": 80311,
+    "blocks": {
+      "21": "1 | 200（原表跨 5 行）"
+    }
+  },
+  "Bull's_Eye": {
+    "revision": 54103,
+    "blocks": {
+      "11": "瞄准单个目标射击。目标为动物系或人形系时，造成 500% 远程物理伤害，有 0.1% 概率使其陷入濒死。每次消耗 1 枚硬币。"
+    }
+  },
+  "Calamity_Gale": {
+    "revision": 85862,
+    "blocks": {
+      "32": "AP 消耗从 200 降至 125。"
+    }
+  },
+  "Call_Agni": {
+    "revision": 79081,
+    "blocks": {
+      "39": "Fire Walk 伤害提高 (JobLv ÷ 2)%，Warmer 效果提高 (WarmerLv × 1~3)%。"
+    }
+  },
+  "Elemental_Spirit_System": {
+    "revision": 76735,
+    "blocks": {
+      "39": "Fire Walk 伤害提高 (JobLv ÷ 2)%，Warmer 效果提高 (WarmerLv × 1~3)%。"
+    }
+  },
+  "Catnip_Meteor": {
+    "revision": 86292,
+    "blocks": {
+      "154": "Grace Catnip Robe [1]、Grace Magic Manteau [1] 和 Grace Magic Boots [1] 组成的套装"
+    }
+  },
+  "Cautious_Village": {
+    "revision": 86872,
+    "blocks": {
+      "5": "基础经验 | 普通 200,000，VIP 300,000",
+      "6": "职业经验 | 普通 200,000，VIP 300,000"
+    }
+  },
+  "Christmas_Event_(2006/12/19)_~_(2007/01/02)": {
+    "revision": 49824,
+    "blocks": {
+      "30": "13. 出门找他的妹妹 Isite（xmas 137,233）。她想当冒险者，请你带一份万能药给她。"
+    }
+  },
+  "Christmas_Event_(2007/12/18)_~_(2008/01/04)": {
+    "revision": 49972,
+    "blocks": {
+      "47": "3. 回去找骑士考官，他会请你依次拜访下列 NPC。"
+    }
+  },
+  "Cicada_Skin_Shed": {
+    "revision": 56305,
+    "blocks": {
+      "8": "忍者技能 Shadow Leap 5 级"
+    }
+  },
+  "Clementia": {
+    "revision": 87010,
+    "blocks": {
+      "29": "Robe Of Affection 可减少 50 点 SP 消耗。"
+    }
+  },
+  "Climax": {
+    "revision": 82410,
+    "blocks": {
+      "18": "1 | 花蕾出现速度翻倍 | 为周围友方附加 900 秒 Crystal Impact，水属性抗性 +30%，DEF +300，MDEF +100，水属性魔法伤害 +30% | 额外造成 MATK 500% 的风属性魔法伤害 | 伤害降低，但每次召唤 2 块岩石",
+      "25": "AP 消耗从 200 降至 150。"
+    }
+  },
+  "Constellation_Tower": {
+    "revision": 83071,
+    "blocks": {
+      "82": "#21047 | Banshee（女妖） | 245 | 40,000,000 | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | ?? | 1@ch_t"
+    }
+  },
+  "Cooking": {
+    "revision": 83709,
+    "blocks": {
+      "52": "绿色标出的材料可向 NPC 购买。",
+      "136": "高级料理器具 #12127，可从 Miyabi Doll、Venatu、Orc Lady、Magnolia、Violy 取得。"
+    }
+  },
+  "Cross_Impact": {
+    "revision": 82431,
+    "blocks": {
+      "108": "SP 消耗从 25 增至 40。"
+    }
+  },
+  "Curse_Explosion": {
+    "revision": 81243,
+    "blocks": {
+      "56": "SP 消耗减少 25 点。"
+    }
+  },
+  "Dazzler": {
+    "revision": 78197,
+    "blocks": {
+      "26": "喂，你这小子！！",
+      "43": "喂，你这小子——！！",
+      "97": "你这卑鄙的家伙！！"
+    }
+  },
+  "Direction_of_Prayer": {
+    "revision": 87148,
+    "blocks": {
+      "390": "运气不好可能要试几次，第一项最简单。连续按回车即可。"
+    }
+  },
+  "Divest_Weapon": {
+    "revision": 51727,
+    "blocks": {
+      "12": "流氓技能 Divest Armor 5 级"
+    }
+  },
+  "Down_Tempo": {
+    "revision": 66108,
+    "blocks": {
+      "20": "SP 消耗从 30 增至 120。"
+    }
+  },
+  "Dragon_Breath": {
+    "revision": 86685,
+    "blocks": {
+      "135": "精炼 +14 以上的 Abydos Morning Star [2] 搭配 Osiris Card"
+    }
+  },
+  "EDDA_Somatology_Laboratory_-_Expeditionary_Journey": {
+    "revision": 86416,
+    "blocks": {
+      "22": "和 Seyren 及他的坐骑 Meg 沿走廊向北再向西，前往地图左上角。放走 Meg，希望它能回到 Seyren 的父亲身边。"
+    }
+  },
+  "Earth_Strain": {
+    "revision": 78402,
+    "blocks": {
+      "33": "冷却期间无法手动连续施放，但第一次施放进入冷却后，仍可用 Release 多次释放该技能。"
+    }
+  },
+  "Eden_Group_Equipments_Quests": {
+    "revision": 80438,
+    "blocks": {
+      "12": "装备可以卖给 NPC。"
+    }
+  },
+  "Einbech_Dungeon_3": {
+    "revision": 81749,
+    "blocks": {
+      "116": "ATK 5~45（类型 2），ATK 1~10% | HIT 5~35，FLEE 7~35，ASPD 1~2 或 5~10%，暴击伤害增加 5~20%，对某一属性敌人的物理伤害增加 3~20%，暴击 2~10 | 对某一种族、普通或首领敌人的物理伤害分别增加 3~20%、3~20%、3~20%。无视某一种族敌人 3~25% 或普通敌人 3~18% 的物理防御",
+      "127": "Grinder Huuma Shuriken [2] #13346 | 风魔手里剑 | 艾音布罗克工地使用的切割机，因便携、切割力强而常被挪作他用。ATK +15%，Swirling Petal 伤害 +15%。精炼 +7 以上时 ATK +60，可变咏唱时间 -15%。+9 以上时 Swirling Petal 伤害额外 +20%，物理攻击有概率在 10 秒内对所有体型敌人额外造成 20% 伤害。+11 以上时 Swirling Petal 冷却减少 1 秒，技能后延迟 -20%。攻击 280，重量 180，武器等级 4，需求等级 170，忍者系可用。"
+    }
+  },
+  "Enchantedstone_Craft": {
+    "revision": 47770,
+    "blocks": {
+      "5": "铁匠技能 Iron Tempering 1 级"
+    }
+  },
+  "Equipment_Sets": {
+    "revision": 78921,
+    "blocks": {
+      "2094": "Ring of Flame Lord | 饰品 | STR +2，VIT +1，ATK +15，火属性抗性提高 5%，攻击时有 2~5% 概率自动施放攻击技能。",
+      "2095": "Ring of Resonance | 饰品 | AGI +2，VIT +1，MDEF +2，受到攻击时有 2~5% 概率自动施放防御或辅助技能。"
+    }
+  },
+  "Swordman": {
+    "revision": 86099,
+    "blocks": {
+      "145": "挑衅 | 有 53~80% 概率使目标 ATK 提高 5~32%，DEF 降低 10~55%。 | 10 | 主动"
+    }
+  },
+  "Swordsman": {
+    "revision": 86099,
+    "blocks": {
+      "145": "挑衅 | 有 53~80% 概率使目标 ATK 提高 5~32%，DEF 降低 10~55%。 | 10 | 主动"
+    }
+  },
+  "Wizard": {
+    "revision": 84512,
+    "blocks": {
+      "80": "怒雷强击 | 雷击 9×9 范围，造成 MATK ×5~14 的风属性伤害，有 4~40% 概率使敌人失明。 | 10 | 攻击型",
+      "76": "霜冻之术 | 攻击自身周围 5×5 区域内的敌人，造成 MATK ×1.1~2 的水属性伤害，有 38~83% 概率冻结。 | 10 | 攻击型"
+    }
+  },
+  "Falcon_Eyes": {
+    "revision": 85917,
+    "blocks": {
+      "28": "开启 10 级 Falcon Eyes 后，5 级 Focused Arrow Strike 造成 1,820% ATK（1,800% + 20%）的伤害。"
+    }
+  },
+  "Friendship_Quest": {
+    "revision": 72459,
+    "blocks": {
+      "12": "真是无可救药！",
+      "13": "你还是这么顽固！"
+    }
+  },
+  "Geffenia": {
+    "revision": 65165,
+    "blocks": {
+      "94": "花 150 Zeny 买 1 个携带用熔矿炉。"
+    }
+  },
+  "Glitch_in_Time": {
+    "revision": 38489,
+    "blocks": {
+      "14": "朱诺"
+    }
+  },
+  "Glossary": {
+    "revision": 78612,
+    "blocks": {
+      "303": "Tao 指 MVP 魔物 Tao Gunka。"
+    }
+  },
+  "God_Items_Quest_3": {
+    "revision": 83379,
+    "blocks": {
+      "52": "神器任务 3 的两条路线均未列基础等级限制。星期二到 Gloria 东部找 Feynman（te_prt_gld 232/190）。【Hervor Alvitr】先交 Tears of Warrior、Anger of Warrior、Guardian of Flower、Proof of Warrior，再交谈。击杀 550 只 Aunoe、550 只 Banshee Master、100 只 Fanat 后回报，交 1 个 Hervor、20 个 Gold 和 20 个 Elunium 换 Hervor Alvitr。① Tears of Warrior 需要 Breath of Spirit ×2、Hero's Remains ×1、Goddess Tear ×1、Valkyrie's Token ×1、Spirit of Fish ×2、Thor's Gauntlets ×2、Iron Maiden ×2、Wheel of the Unknown ×2。在 Luina 公会地下城找 Disciple No,1，击杀 Giant Hornet、Killer Mantis 各 200 只后回报。② Anger of Warrior 需要 Wrath of Valkyrie、Amblem of the Sun God、Sinew of Bear、Woman's Moustache、Billow 各 2 个，Brynhild Armor Piece 和 Andvari's Ring 各 1 个。在 Baldur 公会地下城找 Disciple No,2，击杀 250 只 Gullinbursti、350 只 Skeleton General 后回报。③ Guardian of Flower 列出 Four Leaf Clover ×20、Proof of Warrior ×150。原文对交付地点及公会宝箱掉落条件存疑。【Ganbantein】先交 Silence of God、White Snake Scale、Dwarf's Treasure、Dwarf's Sweat，再交谈。击杀 Zakudam、Hell Apocalypse、Cobalt Mineral 各 500 只后回报，交 1 个 Jormungand、20 个 Cracked Diamond、20 个 Oridecon 换 Ganbantein。① Silence of God 需要 Ripple、Omen of Tempest、Drifting Air、Freya's Jewel、Cat Tread 各 2 个，Dusk Glow 和 Dawn Essence 各 1 个。在 Valkyrie 公会地下城找 Disciple No,1，击杀 210 只 Caterpillar、150 只 Dark Kobold Archer 后回报。② White Snake Scale 需要 Silver Ornament、Snow Crystal、Feather of Angel Wing、Sputum of Bird、Root of Stone 各 2 个，Cold Moonlight 和 Hazy Starlight 各 1 个。在 Britoniah 公会地下城找 Disciple No,2，击杀 500 只 Zombie Master、350 只 Dark Frame 后回报。③ Dwarf's Treasure 列出 Flame Heart ×50、Dwarf's Sweat ×150。原文对交付地点及宝箱掉落的道具和条件存疑。"
+    }
+  },
+  "Guillotine_Cross": {
+    "revision": 86870,
+    "blocks": {
+      "41": "Venom Impression | 使目标的毒属性抗性降低 10~50%，持续 10~50 秒。 | 5 | 主动",
+      "595": "Safety Glasses [1] #19337，来自 Heart Hunter War Base 2 副本。",
+      "601": "Almighty（活动专用万能年糕）#12883"
+    }
+  },
+  "Shadow_Cross": {
+    "revision": 87310,
+    "blocks": {
+      "589": "Safety Glasses [1] #19337，来自 Heart Hunter War Base 2 副本。",
+      "595": "Almighty（活动专用万能年糕）#12883"
+    }
+  },
+  "Hawk_Boomerang": {
+    "revision": 86259,
+    "blocks": {
+      "12": "风鹰狩猎者技能 Hawk Rush 5 级"
+    }
+  },
+  "Headgear": {
+    "revision": 46031,
+    "blocks": {
+      "1": "头饰是装备在头部的物品，可由 NPC 制作或由魔物掉落。有些头饰没有任何魔物掉落，也没有 NPC 制作，且无法锻造，目前无法取得。"
+    }
+  },
+  "Terra_Gloria_Daily_Quests": {
+    "revision": 87142,
+    "blocks": {
+      "210": "Heart Hunter War Base 2 副本",
+      "204": "需要讨伐的 3 种魔物都只在 Heart Hunter War Base 2 副本内出现。"
+    }
+  },
+  "High_Wizard": {
+    "revision": 84624,
+    "blocks": {
+      "204": "Survivor's Manteau #2509 提供 DEF +10、VIT +10。搭配 Survivor's Rod [1] 的 DEX 版或 INT 版，最大 HP +300，魔法伤害 -5%。武器精炼每级增加 1% 魔法伤害，披肩精炼每级减少 3% 无属性攻击伤害，两者均最多计算至 +10。"
+    }
+  },
+  "Homunculus_System": {
+    "revision": 87091,
+    "blocks": {
+      "45": "饥饿度低于 11% | *",
+      "55": "4 ~ 10 | 憎恶（Hate）"
+    }
+  },
+  "Horror_Toy_Factory": {
+    "revision": 70418,
+    "blocks": {
+      "72": "Celine's Ribbon [1] / Lush Rose [1] / Shadow Walk | 第 4 槽 | 100% | Fighting Spirit 2~5 / Sharp 1~3 / MATK 1%~2% / Spell 3~6 / ASPD 6%~10%"
+    }
+  },
+  "IRO_10th_Anniversary_Event": {
+    "revision": 50040,
+    "blocks": {
+      "10": "任务分两部分。除非能单独击败兽人英雄或不使用强力地震的较弱兽人酋长，否则建议组队。队友落后时先别和下一名 NPC 说话，等大家到齐。这里的 NPC 通常会直接把你传送到下一处，不会先询问。"
+    }
+  },
+  "IRO_9th_Anniversary_Event": {
+    "revision": 50010,
+    "blocks": {
+      "7": "基础经验 | 普通 1,750,000，VIP 2,625,000",
+      "8": "职业经验 | 普通 475,000，VIP 712,500",
+      "69": "职业经验为普通 75,000，VIP 112,500。",
+      "80": "职业经验为普通 75,000，VIP 112,500。",
+      "94": "职业经验为普通 75,000，VIP 112,500。"
+    }
+  },
+  "Illusion_of_Frozen": {
+    "revision": 83717,
+    "blocks": {
+      "6": "基础经验 | 主线 2,000,000，每项日常 500,000",
+      "7": "职业经验 | 主线 2,000,000，每项日常 500,000"
+    }
+  },
+  "Illusion_of_Teddy_Bear": {
+    "revision": 87299,
+    "blocks": {
+      "111": "Sinister Dwelling Obsidian Card #27290 | 披肩卡片 | 基础 AGI 每 10 点，FLEE +3，攻击后延迟 -1%。基础 AGI 达 120 时 ASPD +1。"
+    }
+  },
+  "Instance": {
+    "revision": 86779,
+    "blocks": {
+      "33": "第 16.2 章 Heart Hunter War Base 2 | 100 | 1+ | 16 小时 | Heart Hunter Ebel | Schwartz's Honor Token #25155"
+    }
+  },
+  "Juno": {
+    "revision": 87114,
+    "blocks": {
+      "84": "Noyee（164,200）"
+    }
+  },
+  "Kafra_Shop": {
+    "revision": 79139,
+    "blocks": {
+      "3": "卡普拉商城点数（KP）可在 Warp Portal 网站购买，也可兑换零售店出售的 Gravity 游戏预付卡。原页以 Target 为例，并称一次购买越多通常越划算。历史参考换算为 1 美元约 100 KP。"
+    }
+  },
+  "Kiel_Hyre_Quest": {
+    "revision": 83394,
+    "blocks": {
+      "5": "基础经验 | 普通 2,700,000，VIP 3,000,000"
+    }
+  },
+  "Lady_Luck": {
+    "revision": 79262,
+    "blocks": {
+      "40": "暴击伤害还会提高 (技能等级 × 2)%。"
+    }
+  },
+  "Lasagna": {
+    "revision": 87210,
+    "blocks": {
+      "30": "这项任务介绍罗扎纳的历史与现状，会开启一条很长的任务链。完成整条任务链前，将无法使用 Eggling 的传送服务。"
+    }
+  },
+  "Lost_Spirits": {
+    "revision": 75249,
+    "blocks": {
+      "10": "在伊甸园厨房找 Bathory（moc_para01 174/33），前往尼芙菲姆。"
+    }
+  },
+  "Nifflheim_Spotlight": {
+    "revision": 75249,
+    "blocks": {
+      "10": "在伊甸园厨房找 Bathory（moc_para01 174/33），前往尼芙菲姆。"
+    }
+  },
+  "MVP": {
+    "revision": 84150,
+    "blocks": {
+      "78": "Heart Hunter Ebel 出现在 Heart Hunter War Base 2 副本中。",
+      "89": "白素贞 | Ktullanux | Memory of Thanatos | RSX 0806 | Evil Snake Lord | 海龟将军 | Atroce | Kiel-D-01 | "
+    }
+  },
+  "Maestro": {
+    "revision": 87006,
+    "blocks": {
+      "70": "要连续施放 1、4 或 5 级技能，关键是尽可能把冷却分别缩短至 5 秒、6.5 秒或 7 秒。"
+    }
+  },
+  "Wanderer": {
+    "revision": 87005,
+    "blocks": {
+      "72": "要连续施放 1、4 或 5 级技能，关键是尽可能把冷却分别缩短至 5 秒、6.5 秒或 7 秒。"
+    }
+  },
+  "Magnetic_Field": {
+    "revision": 87343,
+    "blocks": {
+      "16": "机械工匠技能 Cooldown 1 级"
+    }
+  },
+  "Malangdo_Culvert": {
+    "revision": 70882,
+    "blocks": {
+      "23": "魔物会反复施放水球术和全卸除。困难模式还会施放 Evil Land。"
+    }
+  },
+  "Marriage_System": {
+    "revision": 75003,
+    "blocks": {
+      "15": "结婚契约（Marriage Covenant）是卡普拉商城道具，原页标价 500 币（5 美元）。新郎和新娘各需 1 份。"
+    }
+  },
+  "Mechanic": {
+    "revision": 87138,
+    "blocks": {
+      "98": "AGI 加 80~100，便于连续施放 High Speed Cart Ram，提高单体输出。"
+    }
+  },
+  "Merchant": {
+    "revision": 86406,
+    "blocks": {
+      "35": "另一种玩法只适合资金充裕的玩家。金钱攻击没有咏唱和技能后延迟，只受动作延迟限制。ASPD 和 Zeny 足够时可连续使用，取代普攻。"
+    }
+  },
+  "Monk": {
+    "revision": 87158,
+    "blocks": {
+      "88": "连招接阿修罗霸凰拳时，只按一次快捷键。它通常需要指定单体目标，反复按键会取消施放，不能像 Raging Quadruple Blow 和 Raging Thrust 那样连按。延迟从 Raging Thrust 的动作结束时开始，看到伤害数字出现就按键。"
+    }
+  },
+  "Mug": {
+    "revision": 86826,
+    "blocks": {
+      "7": "流氓技能 Gank 4 级"
+    }
+  },
+  "NPC_EARTHQUAKE": {
+    "revision": 86141,
+    "blocks": {
+      "78": "RSX 0806（魔物）"
+    }
+  },
+  "Nameless_Island": {
+    "revision": 41979,
+    "blocks": {
+      "10": "这座岛消失了很多年，最近才有传闻说它重现了。许多人前去寻宝，从此杳无音信。少数回来的人也吓得失了神智，连身强力壮的盗贼都只会喃喃念着诅咒与邪祟。"
+    }
+  },
+  "Nameless_Island_Abbey": {
+    "revision": 41979,
+    "blocks": {
+      "10": "这座岛消失了很多年，最近才有传闻说它重现了。许多人前去寻宝，从此杳无音信。少数回来的人也吓得失了神智，连身强力壮的盗贼都只会喃喃念着诅咒与邪祟。"
+    }
+  },
+  "Niflheim": {
+    "revision": 66729,
+    "blocks": {
+      "33": "Egnigem（109,254）"
+    }
+  },
+  "Nightmare_Pyramids": {
+    "revision": 70593,
+    "blocks": {
+      "9": "金字塔挑战地下城又称噩梦金字塔，在原金字塔地下城的基础上新增两层。挑战地下城是热门练级地点的高难度版本，魔物更强，经验也更多。金字塔是首个挑战地下城，随第 14.2 章 Eclage 开放。完成简短的准入任务即可进入，这里还有独立版本的 MVP 阿蒙拉。",
+      "11": "从梦罗克西北角出城，前往地图左上角的金字塔地下城入口。"
+    }
+  },
+  "Offertorium": {
+    "revision": 77283,
+    "blocks": {
+      "9": "大主教技能 High Heal 2 级"
+    }
+  },
+  "Oliver_Wolf_Hood_Quest": {
+    "revision": 74841,
+    "blocks": {
+      "27": "回广场，到中心东北方向找 Sack Merchant（ecl_in01 70/88）询问羽毛的事。冒险队建议回去找 Moreng。"
+    }
+  },
+  "One-Hand_Quicken": {
+    "revision": 47720,
+    "blocks": {
+      "10": "骑士技能 Twohand Quicken 10 级"
+    }
+  },
+  "Overbrand": {
+    "revision": 70766,
+    "blocks": {
+      "42": "SP 消耗减少 20 点。"
+    }
+  },
+  "Overlook_Water_Dungeon_Quests": {
+    "revision": 70471,
+    "blocks": {
+      "21": "完成全部 5 层后，再与任意告示牌交谈，选择下列卡片之一。不要连按回车，以免选错。如果在选卡前关闭对话框，就无法自行领奖，需要提交工单联系 GM。"
+    }
+  },
+  "Quest_Items": {
+    "revision": 87336,
+    "blocks": {
+      "303": "黄金 #969 | 用于 4 级武器（类型 1）、Koschei the Immortal、头饰 Crown of Ancient Queen、Crown of Mistress、Decorative Golden Bell、Grief for Greed、Hat of the Sun God，神器 Sleipnir、Megingjard、Brisingamen、Mjolnir 及二代神器 Brynhild 的组件，还有特殊配药 Golden X Potion。"
+    }
+  },
+  "Religio": {
+    "revision": 84153,
+    "blocks": {
+      "25": "连续使用此技能有助于积攒 AP。"
+    }
+  },
+  "Royal_Guard": {
+    "revision": 86187,
+    "blocks": {
+      "76": "AGI | 80~100 | 提升回避和攻击速度，以最快速度连续施放此技能。",
+      "237": "AGI | 80~100 | 提升回避和攻击速度，以最快速度连续施放此技能。"
+    }
+  },
+  "Rune_Knight": {
+    "revision": 87241,
+    "blocks": {
+      "13": "卢恩骑士可以使用卢恩石获得增益或发动攻击。这类消耗品能大幅提高 DEF、MDEF、药水恢复效果或伤害。制作卢恩石需要消耗材料，但效果很强。原作者建议所有卢恩骑士都学满卢恩精通。"
+    }
+  },
+  "SP_Recovery": {
+    "revision": 58988,
+    "blocks": {
+      "15": "Arc Angeling Card 在基础 LUK ≥ 77 时加成 +100%。"
+    }
+  },
+  "Sage": {
+    "revision": 84639,
+    "blocks": {
+      "128": "地震术 | 对单个目标造成最高 500% 地属性伤害。 | 5 | 攻击型"
+    }
+  },
+  "Sashimi_Knife_Quest": {
+    "revision": 62349,
+    "blocks": {
+      "8": "1. 从 amatsu 217/116 进入天津町寿司店，找寿司师傅（ama_in01 162,17）选择第 3 项。他会请你收集材料，带回来后可获得生鱼片或寿司。"
+    }
+  },
+  "Scar_of_Tarou": {
+    "revision": 86248,
+    "blocks": {
+      "13": "召唤师技能 Arclouse Dash 3 级"
+    }
+  },
+  "Scholar": {
+    "revision": 84700,
+    "blocks": {
+      "60": "Double Bolt | 获得增益，施放一次箭系魔法时有 40%~80% 概率触发两次。 | 5 | 辅助",
+      "63": "Indulge | 消耗自身最大 HP 的 10%，恢复相当于消耗量 10%~50% 的 SP。 | 5 | 辅助",
+      "64": "Mind Breaker | 目标 MATK 提高 20%~100%，素质魔法防御降低 12~60。 | 5 | 攻击型",
+      "66": "Soul Siphon | 有 40%~70% 概率抽空目标的 SP。 | 5 | 攻击型"
+    }
+  },
+  "Shadow_Chaser": {
+    "revision": 86206,
+    "blocks": {
+      "334": "AGI | 100~120 | 提高攻击速度和回避，主要用于频繁触发自动咏唱。"
+    }
+  },
+  "Shadow_Equipment": {
+    "revision": 83660,
+    "blocks": {
+      "1075": "Steal Shadow Weapon #24147 | 可使用 1 级偷窃。偷窃的 SP 消耗增加 50 点，每精炼 1 级减少 5 点。",
+      "1076": "Steal Shadow Armor #24144 | 可使用 1 级偷窃。偷窃的 SP 消耗增加 50 点，每精炼 1 级减少 5 点。"
+    }
+  },
+  "Shattering_Storm": {
+    "revision": 81084,
+    "blocks": {
+      "16": "集中火力扫射单个目标，对其周围所有敌人造成远程物理伤害。破坏敌人头饰的基础概率为 2~3%。"
+    }
+  },
+  "Skill": {
+    "revision": 87356,
+    "blocks": {
+      "35": "要靠属性完全消除可变咏唱时间，DEX × 2 + INT 必须至少达到 530。"
+    }
+  },
+  "Skills": {
+    "revision": 87356,
+    "blocks": {
+      "35": "要靠属性完全消除可变咏唱时间，DEX × 2 + INT 必须至少达到 530。"
+    }
+  },
+  "Sky_Fortress": {
+    "revision": 85594,
+    "blocks": {
+      "25": "原页在 2025 年提醒玩家不要一击击杀首领，否则副本会卡住。改用低伤害攻击，累计打掉其最大 HP 的约 10~15%。魔物消失并出现对应 NPC 后再继续。"
+    }
+  },
+  "Smite": {
+    "revision": 50902,
+    "blocks": {
+      "27": "攻城战中击退效果无效，ASPD 高的角色可连续使用此技能击晕对手。"
+    }
+  },
+  "Sonic_Acceleration": {
+    "revision": 73651,
+    "blocks": {
+      "21": "命中加成在命中率确定后生效。例如原本有 30% 概率击中魔物，使用此技能后会提高到 57%，即 (30 × 1.9)%。"
+    }
+  },
+  "Soul_Linker": {
+    "revision": 84668,
+    "blocks": {
+      "187": "Kaite | 接下来 1~2 次指向目标的攻击魔法会反射给施法者。反射的治疗魔法不会治疗原施法者。不能反射高于 80 级的魔物或首领的魔法。目标受到的攻击伤害额外增加 300%，并移除 Assumptio。 | 7 | 主动"
+    }
+  },
+  "Spooky_Machine": {
+    "revision": 80649,
+    "blocks": {
+      "19": "2024 年圣诞雪花节期间，Christmas Myst Case 有机会掉落 Snow Festa Card Pack，可开出多种蓝色字母卡，其中 B 和 O 各有约 6% 概率。"
+    }
+  },
+  "Stats": {
+    "revision": 87170,
+    "blocks": {
+      "70": "陷入混乱的概率降低 2/3%（沿用原页写法）。",
+      "227": "暴击率（CRIT/CRI）影响暴击触发。暴击会使伤害增加 (40 + C.RATE)%。除 Focused Arrow Strike 等少数例外，攻击技能不考虑 CRIT。暴击无视回避，但仍受完全回避和 DEF 影响。装备拳刃时暴击率翻倍，状态栏不显示此加成。目标的暴击防护会降低实际暴击率。",
+      "283": "暴击防护会降低攻击者的暴击率，数值为 floor(敌人基础等级 ÷ 15) + floor(敌人 LUK ÷ 5)。例如 125 级的 Kiel-D-01 有 180 LUK，暴击防护为 8 + 36 = 44。若玩家的暴击率为 96，对它的实际暴击率就是 96 − 44 = 52。",
+      "300": "100 级以前，从 X 级升到 X + 1 级可得 floor(X ÷ 5) + 3 点属性点。例如从 94 升至 95 级，可得 floor(94 ÷ 5) + 3 = 21 点。",
+      "301": "100 至 150 级，从 X 级升到 X + 1 级可得 floor(X ÷ 10) + 13 点属性点。例如从 141 升至 142 级，可得 floor(141 ÷ 10) + 13 = 27 点。",
+      "302": "151 至 200 级，从 X 级升到 X + 1 级可得 floor((X − 150) ÷ 7) + 28 点属性点。例如从 171 升至 172 级，可得 floor((171 − 150) ÷ 7) + 28 = 31 点。",
+      "315": "当 X 为 1 至 99 的整数时，把属性从 X 提高到 X + 1 要消耗 floor[(X − 1) ÷ 10] + 2 点属性点。"
+    }
+  },
+  "Storm_Slash": {
+    "revision": 83194,
+    "blocks": {
+      "10": "龙骑士技能 Hack and Slash 5 级"
+    }
+  },
+  "Taekwon_Mission": {
+    "revision": 47074,
+    "blocks": {
+      "15": "输入 /taekwon 查看排名。跆拳少年或少女排名前十且超过 90 级时，最大 HP 和 SP 变为 3 倍，并能使用全部本职业技能。上榜后可无限衔接四种踢技。先准备至少一种对应姿态，触发后交替按踢技快捷键，连续两次使用同一种会中断连招。Flying Kick 不能续接连招，但可照常无须触发姿态连续使用。"
+    }
+  },
+  "The_Littlest_Isis": {
+    "revision": 38493,
+    "blocks": {
+      "11": "Madam Leota（229,131）会请你消灭 10 只 Raggler 和 5 只 Crab。"
+    }
+  },
+  "The_Royal_Banquet": {
+    "revision": 87065,
+    "blocks": {
+      "1": "这是第 16.1 章更新的别称，围绕七大王族中谁将成为新国王展开。新增 3 个副本（其中 2 个可以重复）和 2 座地下城，普隆德拉及王宫的画面也大幅更新。本次还加入 Noblesse 装备，随时可以找出售装备的 NPC。"
+    }
+  },
+  "Venom_Knife": {
+    "revision": 73652,
+    "blocks": {
+      "28": "SP 消耗从 15 增至 35。"
+    }
+  },
+  "War_of_Emperium_2": {
+    "revision": 84360,
+    "blocks": {
+      "72": "Nidhoggur 4 号 | Hljod | (137, 98)"
+    }
+  },
+  "Xeno_Slasher": {
+    "revision": 63726,
+    "blocks": {
+      "36": "旧版为 500%~900%。"
+    }
+  },
+  "Zen": {
+    "revision": 70517,
+    "blocks": {
+      "7": "武僧技能 Fury 5 级"
+    }
+  },
+  "Item_Mixing": {
+    "revision": 50777,
+    "blocks": {
+      "1": "这些道具由 NPC 制作。各页列出了成品、所需材料、制作 NPC 和所在地图位置。"
+    }
+  },
+  "Illusion_Dungeons": {
+    "revision": 87296,
+    "blocks": {
+      "69": "职业经验 18,000,000 | 职业经验 23,400,000",
+      "71": "职业经验 19,600,000 | 职业经验 25,480,000",
+      "73": "职业经验 22,750,000 | 职业经验 29,575,000",
+      "75": "职业经验 45,000,000 | 职业经验 58,500,000"
+    }
+  },
+  "iro.water": {
+    "revision": 66978,
+    "blocks": {
+      "7": "消耗品 | 1 个空瓶",
+      "12": "施法者须站在浅水中，取脚下的水制作 1 瓶圣水。每次消耗 1 个空瓶。"
+    }
+  },
+  "iro.poison": {
+    "revision": 64064,
+    "blocks": {
+      "10": "尝试制作 1 瓶毒药瓶。失败时，施法者受到相当于自身最大 HP 20% 的伤害。",
+      "14": "空瓶 #713",
+      "15": "菠色克药水 #657",
+      "16": "卡勒波迪药水 #972",
+      "17": "毒魔菇芽孢 #7033",
+      "18": "蜂针 #939",
+      "19": "仙人掌刺 #952",
+      "20": "毒牙 #937"
+    }
+  },
+  "2011_Pirate_Day_Event": {
+    "revision": 53901,
+    "blocks": {
+      "26": "Scurvy（坏血病）"
+    }
+  },
+  "2021_Summer_Noodle_Festival": {
+    "revision": 73404,
+    "blocks": {
+      "53": "建议出发前先和所有相关 NPC 交谈，接齐日常任务，只跑一趟 Nyail Cave 就能一起完成。",
+      "82": "建议出发前先和所有相关 NPC 交谈，接齐日常任务，只跑一趟 Nyail Cave 就能一起完成。",
+      "105": "建议出发前先和所有相关 NPC 交谈，接齐日常任务，只跑一趟 Nyail Cave 就能一起完成。"
+    }
+  },
+  "2022_Summer_Noodle_Festival": {
+    "revision": 68969,
+    "blocks": {
+      "64": "建议出发前先和所有相关 NPC 交谈，接齐日常任务，只跑一趟 Nyail Cave 就能一起完成。",
+      "90": "建议出发前先和所有相关 NPC 交谈，接齐日常任务，只跑一趟 Nyail Cave 就能一起完成。",
+      "113": "建议出发前先和所有相关 NPC 交谈，接齐日常任务，只跑一趟 Nyail Cave 就能一起完成。",
+      "133": "建议出发前先和所有相关 NPC 交谈，接齐日常任务，只跑一趟 Nyail Cave 就能一起完成。"
+    }
+  },
+  "2023_Summer_Noodle_Festival": {
+    "revision": 73404,
+    "blocks": {
+      "53": "建议出发前先和所有相关 NPC 交谈，接齐日常任务，只跑一趟 Nyail Cave 就能一起完成。",
+      "82": "建议出发前先和所有相关 NPC 交谈，接齐日常任务，只跑一趟 Nyail Cave 就能一起完成。",
+      "105": "建议出发前先和所有相关 NPC 交谈，接齐日常任务，只跑一趟 Nyail Cave 就能一起完成。"
+    }
+  },
+  "Port_Malaya_Daily_Summary": {
+    "revision": 51237,
+    "blocks": {
+      "54": "回去找铁匠 Pandoi（malaya 119/217）。"
     }
   }
 }

@@ -5,13 +5,13 @@
 <p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/DEF">Source</a> · Revision 86024 · <a href="https://irowiki.org/wiki/DEF?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
 <p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
 <nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
-<p><span class="zh" lang="zh-CN">防御是将物理损害作为因素的总的物理防御,一般以ATK整体或部分为基础. 然而,也有例外。</span><small>Defense is the total physical defense that is factored upon physical damage, which is generally based on ATK as whole or partially. However, there are exceptions.</small></p>
+<p><span class="zh" lang="zh-CN">防御是将物理伤害作为因素的总的物理防御,一般以ATK整体或部分为基础. 然而,也有例外。</span><small>Defense is the total physical defense that is factored upon physical damage, which is generally based on ATK as whole or partially. However, there are exceptions.</small></p>
 <p><span class="zh" lang="zh-CN">这里使用的描述参考了硬软DEF. 这些名字用于澄清. 绝大多数玩家在一般对话中不使用这些术语,转而参考Armor Def(硬)和VIT Def(软). 硬DEF作为相对还原作用,而软DEF则是减值还原作用.</span><small>The descriptions used here refer to Hard and Soft DEF. These names are used for clarity. The vast majority of players do not use these terms in general conversation, and instead refer Armor Def (hard) and VIT Def (soft). Hard DEF works as a relative reduction, whereas Soft DEF is a subtractive reduction.</small></p>
 <p><span class="zh" lang="zh-CN">要获得最终的损伤,先应用硬DEF,然后应用软DEF.</span><small>To obtain the final damage,apply Hard DEF first and then apply soft DEF.</small></p>
 <p><span class="zh" lang="zh-CN">它在状态窗口中显示为A+B,其中A代表软DEF,B代表硬DEF.</span><small>It is shown as A + B in the Status Window, where A represents the Soft DEF and B represents the Hard DEF.</small></p>
 <h2><span class="zh" lang="zh-CN">硬 DEF 键</span><small>Hard DEF</small></h2>
-<p><span class="zh" lang="zh-CN">硬DEF对所造成的损害的影响</span><small>Effects of Hard DEF on incoming damage</small></p>
-<p><span class="zh" lang="zh-CN">硬防,又称&quot;装甲&quot;或&quot;装备&quot;防御减少,进场物理损害多变.</span><small>Hard defense, also known as &quot;armor&quot; or &quot;equipment&quot; defense reduces, incoming physical damage multiplicatively.</small></p>
+<p><span class="zh" lang="zh-CN">硬DEF对所造成的伤害的影响</span><small>Effects of Hard DEF on incoming damage</small></p>
+<p><span class="zh" lang="zh-CN">硬防,又称&quot;装甲&quot;或&quot;装备&quot;防御减少,进场物理伤害多变.</span><small>Hard defense, also known as &quot;armor&quot; or &quot;equipment&quot; defense reduces, incoming physical damage multiplicatively.</small></p>
 <p>• Damage after Hard DEF = Damage × [(4000 + HardDEF) ÷ (4000 + HardDEF × 10)]</p>
 <p>For example, a player with a Hard DEF of 275 will have incoming damage reduced by about ⅓, and a player with a Hard DEF of 500 will have incoming damage reduced by half.</p>
 <p><span class="zh" lang="zh-CN">受到两个以上魔物的攻击,每增加魔物个硬防御和软防御减少5%. 当同时受到超过21 魔物的攻击时,两个防御值均降低100%.</span><small>Being attacked by more than two monsters decreases Hard Defense and Soft Defense by 5% per every additional monster. When attacked by more than 21 monsters at once, both defense value is reduced by 100%.</small></p>
@@ -89,7 +89,7 @@
 <section><table>
 <tr><td><span class="zh" lang="zh-CN">这一部分不完全. . / 本部分仍在建设中. 可能还有更多条目没有被注意. 更多信息见“谈话页”。</span><small>This section is incomplete . / This section is still under construction. There may be more entries that have not been noted. See the Talk Page for more information. /</small></td></tr>
 </table></section>
-<p><span class="zh" lang="zh-CN">软防,又称&quot;VIT防&quot;,直接减少即将到来的物理损害.</span><small>Soft defense, also known as &quot;VIT&quot; defense, reduces incoming physical damage directly.</small></p>
+<p><span class="zh" lang="zh-CN">软防,又称&quot;VIT防&quot;,直接减少即将到来的物理伤害.</span><small>Soft defense, also known as &quot;VIT&quot; defense, reduces incoming physical damage directly.</small></p>
 <p>SoftDEF = floor((VIT ÷ 2) + (AGI ÷ 5) + (BaseLv ÷ 2)) TotalSoftDEF = [(SoftDEF + BonusA) × (1 + BonusB ÷ 100)]</p>
 <p>• <span class="zh" lang="zh-CN">奖金(BonusA)是添加剂奖金的总和.</span><small>BonusA is the sum of additive bonuses.</small></p>
 <p>• <span class="zh" lang="zh-CN">奖金B是多倍奖金的总和.</span><small>BonusB is the sum of multiplicative bonuses.</small></p>
@@ -107,20 +107,20 @@
 </table></section>
 <h2><span class="zh" lang="zh-CN">绕行 DEF</span><small>Bypassing DEF</small></h2>
 <h3><span class="zh" lang="zh-CN">计算</span><small>Calculation</small></h3>
-<p><span class="zh" lang="zh-CN">最终DEF=(Total_Def - Sum_DefReduceValues)×(1 - Sum_DefBypassPercent ××100)</span><small>Final DEF = (Total_Def - Sum_DefReduceValues) × (1 − Sum_DefBypassPercent ÷ 100)</small></p>
+<p><span class="zh" lang="zh-CN">最终 DEF = (Total_Def - Sum_DefReduceValues) × (1 − Sum_DefBypassPercent ÷ 100)</span><small>Final DEF = (Total_Def - Sum_DefReduceValues) × (1 − Sum_DefBypassPercent ÷ 100)</small></p>
 <p>• <span class="zh" lang="zh-CN">Total_Def = 状态窗口中显示的总硬DEF.</span><small>Total_Def = Total Hard DEF shown in the Status Window.</small></p>
 <p>• <span class="zh" lang="zh-CN">Sum_DefReduceValues = 平方值和减少DEF,如奥丁的功率.</span><small>Sum_DefReduceValues = sum of flat values that reduce DEF, like Odin&#x27;s Power.</small></p>
 <p>• <span class="zh" lang="zh-CN">Sum_DefBypassPercent = 绕过 DEF 的修饰器总和,比方说 Expiatio 和 天邪鬼的鬼面 #28565 .</span><small>Sum_DefBypassPercent = sum of modifiers that bypass DEF by a percent, like Expiatio and Perverse Demon Mask [1].</small></p>
 <p>• <span class="zh" lang="zh-CN">例如,如果玩家有25%的DEF Bypass来自Expiatio buff,30%的DEF Bypass来自Perverse Demon Mask[1],而Odin的动力等级 2 (-40 DEF)被投放到敌人身上,并配有500 Hard DEF,敌人最后的DEF则被计算为:</span><small>For example, if a player has 25% DEF Bypass from Expiatio buff, 30% DEF Bypass from Perverse Demon Mask[1], and Odin&#x27;s Power Level 2 (-40 DEF) is casted on an enemy with 500 Hard DEF, the enemy&#x27;s final DEF is calculated as:</small></p>
-<p>• <span class="zh" lang="zh-CN">最终DEF=(500 - 40) x(1 - (25+30) + + + 100) // .</span><small>Final DEF = (500 - 40) x (1 - (25+30) ÷ 100) / /</small></p>
-<p><span class="zh" lang="zh-CN">已知技能及以下设备绕过DEF,或产生反向效应,从而加大了数量的损坏.</span><small>The skills and equipment below are known to either bypass DEF, or have a reversed effect, thus increasing damage from the amount it.</small></p>
+<p>• <span class="zh" lang="zh-CN">最终 DEF = (500 - 40) x (1 - (25+30) ÷ 100) / /</span><small>Final DEF = (500 - 40) x (1 - (25+30) ÷ 100) / /</small></p>
+<p><span class="zh" lang="zh-CN">已知技能及以下设备绕过DEF,或产生反向效应,从而加大了数量的伤害.</span><small>The skills and equipment below are known to either bypass DEF, or have a reversed effect, thus increasing damage from the amount it.</small></p>
 <h3><span class="zh" lang="zh-CN">技能</span><small>Skills</small></h3>
 <section><table>
 <tr><td><span class="zh" lang="zh-CN">本条或一节需要有关该主题的专家注意。 . . 请帮助招聘或改进本条。 详情见谈话页。</span><small>This article or section is in need of attention from an expert on the subject . / Please help recruit one or improve this article yourself. See the talk page for details. /</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">技能</span><small>Skill</small></td><td><span class="zh" lang="zh-CN">备注</span><small>Notes</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">加农炮</span><small>Arm Cannon</small></td><td><span class="zh" lang="zh-CN">将硬防视为软防.</span><small>Treats Hard Defense as Soft Defense .</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">圣音</span><small>Battle Chant</small></td><td><span class="zh" lang="zh-CN">申请了针对敌人的负面效果机会选项之一。</span><small>Applied for one of the Negative Effect chance options against enemies.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">集束炸弹</span><small>Bomb Cluster</small></td><td><span class="zh" lang="zh-CN">只有损坏公式的Stat部分绕过DEF.</span><small>Only the Stat portion of the damage formula bypasses DEF.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">集束炸弹</span><small>Bomb Cluster</small></td><td><span class="zh" lang="zh-CN">只有伤害公式的Stat部分绕过DEF.</span><small>Only the Stat portion of the damage formula bypasses DEF.</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">卡特大炮</span><small>Cart Cannon</small></td><td><span class="zh" lang="zh-CN">将硬防视为软防.</span><small>Treats Hard Defense as Soft Defense .</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">反击斩</span><small>Counter Slash</small></td><td><span class="zh" lang="zh-CN">将硬防视为软防.</span><small>Treats Hard Defense as Soft Defense .</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">龙之吐息</span><small>Dragon Breath</small></td><td><span class="zh" lang="zh-CN">将硬防视为软防.</span><small>Treats Hard Defense as Soft Defense .</small></td></tr>
@@ -152,14 +152,14 @@
 <tr><td><span class="zh" lang="zh-CN">除灵短剑 #1233</span><small>1233.png Exorciser</small></td><td><span class="zh" lang="zh-CN">只能对付恶魔目标</span><small>Only against Demon targets.</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">加野矛 #1474</span><small>1474.png Gae Bolg</small></td><td><span class="zh" lang="zh-CN">只对付龙靶</span><small>Only against Dragon targets.</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">狩猎长矛 #1422</span><small>1422.png Hunting Spear</small></td><td><span class="zh" lang="zh-CN">只能对付布鲁特的目标</span><small>Only against Brute targets.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">破甲短锥 #1230 破甲短锥 #13017</span><small>1230.png Ice Pick 13017.png Ice Pick [1]</small></td><td><span class="zh" lang="zh-CN">根据目标DEF.+1 ATK / 2 Hard DEF*增加损坏.</span><small>Increases damage based on target&#x27;s DEF. +1 ATK per 2 Hard DEF * .</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">破甲短锥 #1230 破甲短锥 #13017</span><small>1230.png Ice Pick 13017.png Ice Pick [1]</small></td><td><span class="zh" lang="zh-CN">根据目标DEF.+1 ATK / 2 Hard DEF*增加伤害.</span><small>Increases damage based on target&#x27;s DEF. +1 ATK per 2 Hard DEF * .</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">钢爪拳套 #1837</span><small>1837.png Iron Nail [1]</small></td><td></td></tr>
 <tr><td><span class="zh" lang="zh-CN">天龙的遗产 #1559</span><small>1559.png Legacy of Dragon</small></td><td><span class="zh" lang="zh-CN">只对付龙靶</span><small>Only against Dragon targets.</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">斯勒特斧 #1367</span><small>1367.png Slaughter</small></td><td><span class="zh" lang="zh-CN">只能对付布鲁特的目标</span><small>Only against Brute targets.</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">锄草短剑 #1227</span><small>1227.png Weeder Knife</small></td><td><span class="zh" lang="zh-CN">只能对付Plant目标</span><small>Only against Plant targets.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">夜胜魔的双子锐剑(红) #13413</span><small>13413.png Twin Edge of Naght Sieger (Red) [3]</small></td><td><span class="zh" lang="zh-CN">5%的机会处理身体损害。</span><small>5% chance when dealing physical damage.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">夜胜魔的双子锐剑(蓝) #13412</span><small>13412.png Twin Edge of Naght Sieger (Blue) [3]</small></td><td><span class="zh" lang="zh-CN">5%的机会处理身体损害。</span><small>5% chance when dealing physical damage.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">湛紫魔剑 #1185</span><small>1185.png Violet Fear [2]</small></td><td><span class="zh" lang="zh-CN">5%的机会处理身体损害。</span><small>5% chance when dealing physical damage.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">夜胜魔的双子锐剑(红) #13413</span><small>13413.png Twin Edge of Naght Sieger (Red) [3]</small></td><td><span class="zh" lang="zh-CN">5%的机会处理身体伤害。</span><small>5% chance when dealing physical damage.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">夜胜魔的双子锐剑(蓝) #13412</span><small>13412.png Twin Edge of Naght Sieger (Blue) [3]</small></td><td><span class="zh" lang="zh-CN">5%的机会处理身体伤害。</span><small>5% chance when dealing physical damage.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">湛紫魔剑 #1185</span><small>1185.png Violet Fear [2]</small></td><td><span class="zh" lang="zh-CN">5%的机会处理身体伤害。</span><small>5% chance when dealing physical damage.</small></td></tr>
 </table></section>
 <h3><span class="zh" lang="zh-CN">铠甲</span><small>Armor</small></h3>
 <section><table>

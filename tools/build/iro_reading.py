@@ -5,6 +5,7 @@ from urllib.parse import quote
 from acquisition import read_atlas
 from iro_terms import TERMS,normalize
 import iro_routes
+import iro_proofread
 import hashlib
 import json
 import re
@@ -117,6 +118,9 @@ def attach(c, rows):
     labels=load('sources/zh-CN/instances.json') | load('sources/zh-CN/jobs.json')
     c.execute('CREATE TABLE iro_reading(id TEXT PRIMARY KEY, revision INTEGER, blocks TEXT,zh TEXT)')
     terms={r['title']:r['zhTitle'] for r in rows if r.get('zhTitle') and r['category']=='技能资料'} | TERMS
+    mobs=load('sources/zh-CN/mobs.json')
+    dictionaries={'item':names,'mob':mobs,'monster':mobs,'skill':load('sources/zh-CN/skills.json')}
+    fallback={}
     normalized=0
     done=set()
     for r in rows:
@@ -150,7 +154,7 @@ def attach(c, rows):
                 edited+=int(new_cn!=cn)
                 a['blocks'][len(zh)][1]=new_en
                 zh.append(new_cn)
-        slug=r['id'][9:]
+        slug=r['id'].removeprefix('iro.link.')
         changes=reviewed.pop(slug,None)
         if changes:
             if changes['revision']!=a['revision'] or not zh:
@@ -160,6 +164,17 @@ def attach(c, rows):
                 if not 0<=i<len(zh) or not text.strip() or a['blocks'][i][1].count(' | ')!=text.count(' | '):
                     raise ValueError('Invalid correction '+slug+' '+block_index)
                 zh[i]=expand(text)
+        # Revision-pinned human edits take precedence over machine checks.
+        manual=changes['blocks'] if changes else {}
+        entities=iro_proofread.entities(r,dictionaries)
+        issues={}
+        for i,((kind,en),cn) in enumerate(zip(a['blocks'],zh,strict=True)):
+            if str(i) in manual:continue
+            zh[i],reasons=iro_proofread.check(en,cn,entities,terms)
+            for reason in sorted(reasons):
+                issues.setdefault(reason,[]).append(i)
+        if issues:
+            fallback[slug]=dict(revision=a['revision'],blocks=issues)
         render(r,a,ROOT/ref,zh)
         def chunks(lines):
             result=[]
@@ -176,11 +191,13 @@ def attach(c, rows):
         translated=chunks(zh)
         c.execute('INSERT INTO iro_reading VALUES(?,?,?,?)',(r['id'],a['revision'],json.dumps(blocks,ensure_ascii=False),json.dumps(translated,ensure_ascii=False)))
         r['reading']=dict(path=ref,revision=a['revision'],blocks=len(blocks),zhBlocks=len(translated))
+        r['reading']['checkedBlocks']=len(zh)-len(manual)
+        if issues:r['reading']['fallbackBlocks']=len({i for group in issues.values() for i in group})
         normalized+=edited
         if edited:r['reading']['normalizedBlocks']=edited
         if len(blocks)<=3:r['reading']['brief']=True
         if changes:r['reading']['reviewedBlocks']=len(changes['blocks'])
-        if r.get('iroCoverage')=='extract':
+        if r.get('iroCoverage') in ('guide','event'):
             routes[slug]=iro_routes.extract(index[slug],a)
         if slug not in routes:
             continue
@@ -190,6 +207,8 @@ def attach(c, rows):
         title=w['title']
         route=dict(title='国际服'+title,source=w.get('source',iro_routes.COMMUNITY),file=src.relative_to(ROOT).as_posix(),
                    revision=a['revision'],requires=expand(w['requires']),steps=[expand(s) for s in w['steps']])
+        if 'summarySteps' in w:
+            route['summarySteps']=w['summarySteps']
         if 'community' in w:
             if w['community'].startswith('https://ragnaplace.com/en/ro/international/'):
                 credit='iRO 社区数据库 · RagnaPlace'
@@ -197,6 +216,11 @@ def attach(c, rows):
                 credit='iRO 社区玩家记录 · 历史参考'
             else:raise ValueError('Review community URL '+slug)
             route.update(source=credit,community=w['community'],file=SRC+'/zh-CN/supplement.json')
+        if 'targets' in w:
+            for mob,url in w['targets'].items():
+                if not mob.isdigit() or not re.fullmatch(r'https://ragnaplace\.com/[a-z]{2}/ro/international/mob/'+mob+'/[a-z-]+',url):
+                    raise ValueError('Review target URL '+slug)
+            route.update(source='iRO 社区数据库 · RagnaPlace 与历史玩家记录',targets=w['targets'])
         if 'official' in w:
             if not w['official'].startswith('https://renewal.playragnarok.com/news/'):
                 raise ValueError('Review official URL '+slug)
@@ -216,6 +240,7 @@ def attach(c, rows):
                 r['aliases'].append(alias)
         done.add(slug)
     iro_routes.relate(index,by_id,original_text)
+    (ROOT/'sources/iro-proofread.json').write_text(json.dumps(fallback,ensure_ascii=False,indent=2)+'\n',encoding='utf8',newline='\n')
     for row in rows:
         if row['id'].startswith('kr.job.') and not row.get('walkthroughs'):
             name=row['aliases'][0].replace(' ','_').replace('Rebellion','Rebel')+'_Job_Change_Guide'
