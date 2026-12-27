@@ -27,6 +27,9 @@ short={
  'veins':'伯仁斯','rachel':'拉赫','einbroch':'艾音布罗克','einbech':'艾音贝赫',
  'hugel':'毁葛','brasilis':'巴西利斯','eclage':'埃克拉珠','manuk':'玛努克',
  'glast_01':'克雷斯特汉姆古城',
+ # The client world sheet starts Geffen Dungeon at F1 (gef_dun00).
+ **{f'gef_dun0{i}':f'吉芬地下密穴 {i+1}层' for i in range(4)},
+ **{f'abyss_0{i}':f'毁葛深渊湖水 地下洞穴{i}层' for i in range(1,4)},
  # 0101 garden_of_time, for_dun, arena, TrainingZone123, WaterGarden and iRO locations.
  't_garden':'时间花园','for_dun01':'生命殿堂 1 层','for_dun02':'生命殿堂 2 层',
  'force_4-1':'限时激斗模式 4','force_5-1':'限时激斗模式 5','auction_03':'卡普拉邮件附属站',

@@ -34,10 +34,19 @@ for region in world['regions']:
         x, y, width, height = cell['box']
         assert 0 <= x < x+width <= region['width'] and 0 <= y < y+height <= region['height']
         assert cell['maps'] or cell.get('label')
+        if len(cell['maps']) > 1:
+            assert len(cell['heading']) == 2 and all(cell['heading'])
+            assert all(len(m['short']) == 2 and all(m['short']) for m in cell['maps'])
+            for lang in (0, 1):
+                assert len({m['short'][lang] for m in cell['maps']}) == len(cell['maps']), cell['heading']
         for entry in cell['maps']:
             assert entry['id'] not in codes, entry['id']
             codes.add(entry['id'])
 assert {'prontera', 'prt_sewb4', 'icecastle'} <= codes
+groups = {c['maps'][0]['id']: c for r in world['regions'] for c in r['cells'] if c.get('heading')}
+assert [m['short'][0] for m in groups['pay_dun00']['maps']] == [f'{n}层' for n in range(1,6)]
+assert [m['short'][1] for m in groups['moc_pryd01']['maps']] == ['1F','2F','3F','4F','B1F','B2F']
+assert not groups['gl_cas01']['floors'] and not groups['ra_san01']['floors']
 assert set(world['extra']) <= codes
 for key in world['extra']:
     with Image.open(base/'world'/(key+'.bmp')) as image:

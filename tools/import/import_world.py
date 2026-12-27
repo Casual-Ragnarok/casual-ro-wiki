@@ -8,6 +8,7 @@ from pathlib import Path
 
 from PIL import Image
 from grf_images import files, index, read
+from world_labels import describe
 
 ROOT = Path(__file__).resolve().parents[2]
 ART = ROOT / 'assets/wiki'
@@ -71,6 +72,7 @@ def import_world(client, patch):
                 raise ValueError(filename)
             entry = dict(id=code, name=names.get(code, code), level=level)
             if number in markers:
+                entry['worldTitle'] = labels.get(message.split('.')[-1], '')
                 markers[number]['maps'].append(entry)
             else:
                 cells.append(dict(box=bounds(values), maps=[entry]))
@@ -81,6 +83,10 @@ def import_world(client, patch):
         for marker in markers.values():
             if not marker['maps'] and not marker.get('label'):
                 raise ValueError((key, marker))
+            if len(marker['maps']) > 1:
+                describe(marker)
+            elif marker['maps']:
+                marker['maps'][0].pop('worldTitle')
             cells.append(marker)
         regions.append(dict(name=name, en=REGIONS[key], image=asset, width=width, height=height, cells=cells))
     atlas = dict(regions=regions, extra=extra)

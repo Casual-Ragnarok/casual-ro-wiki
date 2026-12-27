@@ -8,8 +8,8 @@
 #mapMode button[aria-pressed=true]{color:#a12a59;background:white;box-shadow:0 1px 5px #56223c18;font-weight:bold}
 .atlasOpen .grid{grid-template-columns:minmax(340px,1.7fr) minmax(295px,1fr);gap:16px}
 .atlasOpen article{padding:18px}
-.atlasBar,.atlasFoot,.atlasFloors{display:flex;align-items:center;gap:6px;padding:10px 12px}
-.atlasBar select,.atlasFoot select,.atlasFloors select{flex:1;border:1px solid #ecdee6;border-radius:9px;font-size:14px;color:#67384e;text-overflow:ellipsis}
+.atlasBar,.atlasFoot{display:flex;align-items:center;gap:6px;padding:10px 12px}
+.atlasBar select,.atlasFoot select{flex:1;border:1px solid #ecdee6;border-radius:9px;font-size:14px;color:#67384e;text-overflow:ellipsis}
 .atlasBar select{font-weight:bold;margin-right:auto;flex:0 1 245px}
 .atlasBar button,.atlasLocate{background:#fcf1f6;text-align:center;border-radius:9px;color:#a33965}
 .atlasBar button{font-size:19px;width:34px;height:34px;line-height:1}
@@ -26,17 +26,28 @@
 .atlasArea:is(:hover,:focus-visible,[aria-current]){background:#ffeff244;outline:2px solid #fff8da;box-shadow:0 0 0 4px #632b4799}
 .atlasArea[aria-current]{outline:2px solid white;box-shadow:0 0 0 5px #cc376f,inset 0 0 8px #eb236d}
 .atlasArea.entrance{z-index:1;width:15px!important;height:15px!important;background:#50233f;box-shadow:0 1px 5px #20151b8c;border-radius:50%;border:1px solid white}
-.entrance:after{content:'';display:block;width:45%;height:45%;margin:auto;transform:rotate(45deg);background:#ffe6a5}
+.entrance:not(.multiple):after{content:'';display:block;width:45%;height:45%;margin:auto;transform:rotate(45deg);background:#ffe6a5}
 .entrance[aria-current]{background:#d71d65;outline:3px solid white}
 .atlasCaption,.atlasHint{color:#88697b;font-size:12px}
 .atlasCaption{max-width:47%;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
 .atlasHint{padding:0 14px 11px}
-.atlasFloors{padding:0 0 12px;border-bottom:1px solid #f2e6ed;margin-bottom:12px}
+.atlasFloors{padding:0 0 14px;border-bottom:1px solid #f2e6ed;margin-bottom:12px}
+.floorHeader{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.floorHeader .muted{white-space:nowrap}
+.floorChoices{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(95px,100%),1fr));gap:6px;}
+.floorChoices .floorChoice{border:1px solid #eedde5;border-radius:10px;padding:6px;min-height:46px;line-height:1.25;color:#65364f;font-size:12px}
+.floorChoice small{display:block;font-size:11px;color:#846575;margin-top:2px}
+.floorChoice .thumb{border-radius:5px;overflow:hidden;background:#f9edf3}
+.floorChoice:hover,.floorChoice:focus-visible{background:#fff5f8;border-color:#cc7398;outline-offset:-3px}
+.floorChoice[aria-current]{background:#fcebf2;border-color:#be4777;box-shadow:inset 0 0 0 1px #be4777;color:#98214f}
+.atlasArea.entrance.multiple{width:20px!important;height:20px!important;color:#fff;text-align:center;font:bold 11px/1 system-ui;background:#63233e}
+.atlasArea.entrance.multiple:is(:hover,:focus-visible,[aria-current]){background:#c72660}
 @media(max-width:720px){
  .mapsPage .bar{gap:6px}
  .mapsPage .bar h2{font-size:16px}
  #mapMode button{padding:5px 8px}
  .atlasArea.entrance{width:11px!important;height:11px!important}
+ .atlasArea.entrance.multiple{width:16px!important;height:16px!important;font-size:10px}
  .atlasBar,.atlasFoot{padding:8px}
  .atlasBar select{flex:1}
  .atlasCaption{max-width:35%}

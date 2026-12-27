@@ -26,6 +26,10 @@ if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
   let region, selected, currentCell, activeButton, scale=1
   let regionMenu, areaMenu, viewport, sheet, caption, zoomOut, zoomIn, fit, toggle, listing
   const pins=new Map()
+  function destinationCount(cell){
+    const n=cell.maps.length
+    return cell.floors?label(n+' 层',n+' floors'):label(n+' 个区域',n+' areas')
+  }
   function name(map){
     const title=titles(rowFor(map.id))
     return title===map.id?title:title+' · '+map.id
@@ -67,8 +71,8 @@ if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
     areaMenu=createMenu(foot,label('本区域地图','Maps in this region'))
     areaMenu.onchange=()=>select(areaMenu.value,true)
     caption=add(foot,'span','','atlasCaption')
-    add(atlas,'div',label('客户端世界地图 · 点击格子查看详情，◆ 可选入口，放大后可拖动',
-      'Client atlas · Select a cell or ◆ entrance. Zoom in to pan.'),'atlasHint')
+    add(atlas,'div',label('点击地图格查看详情 · ◆ 单一入口 · 数字表示楼层或区域数 · 放大后可拖动',
+      'Select a cell · ◆ Single entrance · Numbers show floors or areas · Zoom to pan'),'atlasHint')
   }
   function enablePan(){
     let drag
@@ -115,10 +119,10 @@ if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
       if(cell.marker)markers.push({pin,cx,cy})
       else occupied.push([cx,cy,3])
     }
-    const radius=markers[0]?.pin.offsetWidth/2
-    for(const {pin,cx,cy} of markers){
+    for(const marker of markers)marker.radius=marker.pin.offsetWidth/2
+    for(const {pin,cx,cy,radius} of markers){
       let x=cx,y=cy
-      for(let i=0;i<150;i++){
+      for(let i=0;i<500;i++){
         const angle=i*2.4,dist=2*Math.sqrt(i)
         x=Math.min(width-radius,Math.max(radius,cx+Math.cos(angle)*dist))
         y=Math.min(height-radius,Math.max(radius,cy+Math.sin(angle)*dist))
@@ -154,7 +158,11 @@ if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
         left:(x+w/2)*100/region.width+'%',top:(y+h/2)*100/region.height+'%',
         width:w*100/region.width+'%',height:h*100/region.height+'%'
       })
-      const title=name(first)+(cell.maps.length>1?' (×'+cell.maps.length+')':'')
+      const title=cell.heading?label(...cell.heading)+' · '+destinationCount(cell):name(first)
+      if(cell.heading){
+        pin.classList.add('multiple')
+        pin.textContent=cell.maps.length
+      }
       pin.setAttribute('aria-label',title)
       pin.onmouseenter=pin.onfocus=()=>{
         caption.textContent=title
@@ -168,7 +176,10 @@ if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
       }
       pin.onmouseleave=pin.onblur=()=>{caption.textContent=summary();tip.hidden=true}
       pin.onclick=()=>select(first.id,false,true)
-      for(const map of cell.maps)add(areaMenu,'option',name(map)).value=map.id
+      for(const map of cell.maps){
+        const text=map.short?label(...cell.heading)+' · '+label(...map.short)+' · '+map.id:name(map)
+        add(areaMenu,'option',text).value=map.id
+      }
     }
   }
   function summary(){
@@ -208,6 +219,34 @@ if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
       menu.onchange()
     }
   }
+  function floorPicker(cell,id){
+    const panel=add(detail,'div','','atlasFloors')
+    const header=add(panel,'div','','floorHeader')
+    add(header,'strong',label(...cell.heading))
+    add(header,'span',destinationCount(cell),'muted')
+    const choices=add(panel,'div','','floorChoices')
+    choices.setAttribute('role','group')
+    choices.setAttribute('aria-label',label('切换楼层或区域','Select floor or area'))
+    for(const map of cell.maps){
+      const b=add(choices,'button','','floorChoice')
+      b.dataset.map=map.id
+      const short=label(...map.short)
+      b.title=name(map)
+      b.setAttribute('aria-label',[short,map.id,map.level&&label('客户端标注等级 ','Client level ')+map.level].filter(Boolean).join(' · '))
+      if(map.id===id)b.setAttribute('aria-current','true')
+      wikiPicture(b,'maps',map.id,true)
+      const text=add(b,'span','')
+      add(text,'b',short)
+      if(map.level)add(text,'small','Lv. '+map.level)
+      b.onclick=()=>{
+        if(map.id===id)return
+        const keyboard=document.activeElement===b
+        select(map.id)
+        if(keyboard)detail.querySelector('.floorChoice[aria-current]').focus({preventScroll:true})
+      }
+    }
+    detail.prepend(panel)
+  }
   function select(id,recenter=false,jump=false){
     const {cell}=locations.get(id)
     sheet.querySelector('.atlasTip').hidden=true
@@ -222,15 +261,7 @@ if(globalThis.wikiWorld)globalThis.wikiAtlas=(()=>{
     const row=rowFor(id)
     show(row)
     npcLocator(id,row)
-    if(cell.maps.length>1){
-      const floors=add(detail,'div','','atlasFloors')
-      const menu=createMenu(floors,label('切换楼层或目的地','Select floor or destination'))
-      for(const m of cell.maps)add(menu,'option',name(m)).value=m.id
-      menu.value=id
-      menu.onchange=()=>{select(menu.value);detail.querySelector('.atlasFloors select').focus({preventScroll:true})}
-      add(floors,'span',cell.maps.length+label(' 个目的地',' destinations'),'muted')
-      detail.prepend(floors)
-    }
+    if(cell.heading)floorPicker(cell,id)
     const [x,y,w,h]=cell.box
     for(const note of region.cells.filter(c=>!c.maps.length)){
       const [u,v]=note.box
