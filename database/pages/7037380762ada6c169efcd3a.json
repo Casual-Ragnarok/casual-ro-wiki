@@ -1,0 +1,147 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Mage",
+    "Fire_Bolt",
+    "Sage",
+    "Study",
+    "Scholar",
+    "Fire",
+    "MATK"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/3/3e/Endow_Blaze.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Endow_Blaze.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ed/Endow_Blaze_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Endow_Blaze_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6360.png",
+      "alt": "6360.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cf/I_EndowBlaze.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_EndowBlaze.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dicastes01.png",
+      "alt": "dicastes01.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Endow_Blaze",
+  "revision": 73631,
+  "fetched": "2026-12-26T18:42:22+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "SP Cost",
+        "40"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "5 x (Skill Level + 1) minutes"
+      ],
+      [
+        "",
+        "Target",
+        "Self or Party member"
+      ],
+      [
+        "",
+        "Range",
+        "9 cells"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Scarlet Point"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "dicastes01",
+      207,
+      200
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6360": "Scarlet Point",
+      "5658": "Imp Hat",
+      "1818": "Magma Fist",
+      "990": "Red Blood"
+    }
+  }
+}

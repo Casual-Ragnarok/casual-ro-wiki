@@ -1,0 +1,109 @@
+{
+  "url": "https://irowiki.org/wiki/Stasis",
+  "revision": 66220,
+  "history": "https://irowiki.org/wiki/Stasis?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Stasis"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 40 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 3 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 minutes"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 19x19 ~ 27x27"
+    ],
+    [
+      "tr",
+      "Status | Stasis"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Warlock ) Drain Life Lv. 1"
+    ],
+    [
+      "p",
+      "Stasis (Alt: Stasis) is a 3rd class active skill available as Warlock."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Places a debuff on the caster and all players in a set area around them that blocks the use of skills for at least 5 seconds."
+    ],
+    [
+      "tr",
+      "Level | Area of Effect | Base Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 19 x 19 | 20s | 50"
+    ],
+    [
+      "tr",
+      "2 | 21 x 21 | 30s | 60"
+    ],
+    [
+      "tr",
+      "3 | 23 x 23 | 40s | 70"
+    ],
+    [
+      "tr",
+      "4 | 25 x 25 | 50s | 80"
+    ],
+    [
+      "tr",
+      "5 | 27 x 27 | 60s | 90"
+    ],
+    [
+      "pre",
+      "Effect Duration = [Base_Duration − (Target_VIT + Target_DEX) ÷ 20]s"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

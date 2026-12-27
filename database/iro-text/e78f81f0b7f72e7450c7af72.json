@@ -1,0 +1,441 @@
+{
+  "url": "https://irowiki.org/wiki/Ammunition",
+  "revision": 40436,
+  "history": "https://irowiki.org/wiki/Ammunition?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "Ammunition is a type of projectile that is used from a specific weapon. Bows use Arrows, Guns use Bullets, and Mechanics and Geneticists use Cannon Balls through Arm Cannon and Cart Cannon, respectively. Ninja classes can also use ammunition, like Kunai and Shurikens."
+    ],
+    [
+      "h2",
+      "Arrows"
+    ],
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "h3",
+      "Neutral Arrows"
+    ],
+    [
+      "tr",
+      "Name | ATK | Weight | Buyable | Price | Req. Level"
+    ],
+    [
+      "tr",
+      "1750.png Arrow | 25 | 0.1 | Yes | 1z | -"
+    ],
+    [
+      "tr",
+      "1770.png Iron Arrow | 30 | 0.1 | Yes | 3z | -"
+    ],
+    [
+      "tr",
+      "1753.png Steel Arrow | 40 | 0.1 | No | - | -"
+    ],
+    [
+      "tr",
+      "1765.png Oridecon Arrow | 50 | 0.1 | No | - | -"
+    ],
+    [
+      "tr",
+      "1773.png Elven Arrow | 45 | 0.1 | Yes | 5z | 100"
+    ],
+    [
+      "tr",
+      "1774.png Hunting Arrow | 35 | 0.1 | Yes | 5z | -"
+    ],
+    [
+      "h3",
+      "Elemental Arrows"
+    ],
+    [
+      "tr",
+      "Name | ATK | Weight | Buyable | Price | Element"
+    ],
+    [
+      "tr",
+      "1751.png Silver Arrow | 30 | 0.1 | Yes | 5z | Holy"
+    ],
+    [
+      "tr",
+      "1752.png Fire Arrow | 30 | 0.1 | Yes | 5z | Fire"
+    ],
+    [
+      "tr",
+      "1754.png Crystal Arrow | 30 | 0.1 | Yes | 5z | Water"
+    ],
+    [
+      "tr",
+      "1755.png Wind Arrow | 30 | 0.1 | Yes | 5z | Wind"
+    ],
+    [
+      "tr",
+      "1756.png Stone Arrow | 30 | 0.1 | Yes | 5z | Earth"
+    ],
+    [
+      "tr",
+      "1757.png Immaterial Arrow | 30 | 0.1 | Yes | 5z | Ghost"
+    ],
+    [
+      "tr",
+      "1762.png Rusty Arrow | 30 | 0.1 | Yes | 5z | Poison"
+    ],
+    [
+      "tr",
+      "1766.png Arrow of Counter Evil | 50 | 0.3 | No | - | Holy"
+    ],
+    [
+      "tr",
+      "1767.png Shadow Arrow | 30 | 0.1 | Yes | 5z | Shadow"
+    ],
+    [
+      "h3",
+      "Status/Miscellaneous Arrows"
+    ],
+    [
+      "tr",
+      "Name | ATK | Weight | Effect | Element"
+    ],
+    [
+      "tr",
+      "1758.png Stun Arrow | 1 | 0.1 | Stun by chance | Neutral"
+    ],
+    [
+      "tr",
+      "1761.png Cursed Arrow | 1 | 0.1 | Curse by chance | Neutral"
+    ],
+    [
+      "tr",
+      "1769.png Mute Arrow | 1 | 0.1 | Silence by chance | Neutral"
+    ],
+    [
+      "tr",
+      "1760.png Flash Arrow | 1 | 0.1 | Blind by chance | Neutral"
+    ],
+    [
+      "tr",
+      "1759.png Frozen Arrow | 1 | 0.1 | Freeze by chance | Water"
+    ],
+    [
+      "tr",
+      "1763.png Poison Arrow | 1 | 0.1 | Poison by chance | Poison"
+    ],
+    [
+      "tr",
+      "1768.png Sleep Arrow | 1 | 0.1 | Sleep by chance | Neutral"
+    ],
+    [
+      "tr",
+      "1772.png Holy Arrow | 50 | 0.1 | +5% damage against Demon race | Holy"
+    ],
+    [
+      "tr",
+      "1764.png Sharp Arrow | 10 | 0.3 | CRIT +20 | Neutral"
+    ],
+    [
+      "h2",
+      "Bullets"
+    ],
+    [
+      "h3",
+      "Bullets"
+    ],
+    [
+      "h3",
+      "Neutral Bullets"
+    ],
+    [
+      "tr",
+      "Name | ATK | Weight | Price | Req. Level | Effect"
+    ],
+    [
+      "tr",
+      "13200.png Bullet | 25 | 0.1 | 1z | - | -"
+    ],
+    [
+      "tr",
+      "13215.png Armor Piercing Bullet | 50 | 0.1 | 5z | 100 | -"
+    ],
+    [
+      "tr",
+      "13222.png Bloody Shell | 30 | 0.1 | 5z | - | Bleeding by chance"
+    ],
+    [
+      "tr",
+      "13210.png Slug Shot L | 30 | 25 | 250z | - | -"
+    ],
+    [
+      "tr",
+      "13211.png Slug Shot M | 30 | 50 | 500z | - | -"
+    ],
+    [
+      "tr",
+      "13212.png Slug Shot H | 30 | 75 | 750z | - | -"
+    ],
+    [
+      "tr",
+      "13208.png GongBug | 50 | 1 | 100 Malang SP Can | - | Stun by chance"
+    ],
+    [
+      "h3",
+      "Elemental Bullets"
+    ],
+    [
+      "tr",
+      "Name | ATK | Weight | Price | Property | Req. Level"
+    ],
+    [
+      "tr",
+      "13221.png Silver Bullet | 15 | 0.1 | 5z | Holy | -"
+    ],
+    [
+      "tr",
+      "13220.png Purifying Bullet | 40 | 0.1 | 5z | Holy | 100"
+    ],
+    [
+      "tr",
+      "13232.png Blinding Bullet | 20 | 0.1 | 5z | Shadow | -"
+    ],
+    [
+      "tr",
+      "13231.png Poison Bullet | 20 | 0.1 | 5z | Poison | -"
+    ],
+    [
+      "tr",
+      "13228.png Flare Bullet | 20 | 0.1 | 5z | Fire | -"
+    ],
+    [
+      "tr",
+      "13216.png Blazing Bullet | 40 | 0.1 | 5z | Fire | 100"
+    ],
+    [
+      "tr",
+      "13230.png Ice Bullet | 20 | 0.1 | 5z | Water | -"
+    ],
+    [
+      "tr",
+      "13217.png Freezing Bullet | 40 | 0.1 | 5z | Water | 100"
+    ],
+    [
+      "tr",
+      "13229.png Lightning Bullet | 20 | 0.1 | 5z | Wind | -"
+    ],
+    [
+      "tr",
+      "13218.png Lightning Bullet | 40 | 0.1 | 5z | Wind | 100"
+    ],
+    [
+      "tr",
+      "13219.png Magic Stone Bullet | 40 | 0.1 | 5z | Earth | 100"
+    ],
+    [
+      "h3",
+      "Spheres (Phased Out)"
+    ],
+    [
+      "tr",
+      "Name | ATK | Weight | Price | Property | Effects"
+    ],
+    [
+      "tr",
+      "13223.png Incendiary Grenade | 50 | 0.5 | 15z | Fire | -"
+    ],
+    [
+      "tr",
+      "13224.png Lightning Grenade | 50 | 0.5 | 15z | Wind | -"
+    ],
+    [
+      "tr",
+      "13227.png Cryo Grenade | 50 | 0.5 | 15z | Water | -"
+    ],
+    [
+      "tr",
+      "13225.png Poison Grenade | 50 | 0.5 | 15z | Poison | Poison by chance"
+    ],
+    [
+      "tr",
+      "13226.png Flash Grenade | 50 | 0.5 | 15z | Shadow | Blind by chance"
+    ],
+    [
+      "h3",
+      "Catalyst"
+    ],
+    [
+      "tr",
+      "Name | Weight | Price | Skill"
+    ],
+    [
+      "tr",
+      "7663.png Full Metal Jacket | 0.1 | 15z | Mass Spiral"
+    ],
+    [
+      "tr",
+      "7664.png Projectile Mine | 0.1 | 30z | Howling Mine"
+    ],
+    [
+      "tr",
+      "7665.png Dragon Tail Missile | 0.1 | 15z | Dragon Tail"
+    ],
+    [
+      "tr",
+      "25187.png Slug Bullet | 120 | 1,000z | Slug Shot"
+    ],
+    [
+      "tr",
+      "1000564.png Throwing Grenade | 0.1 | 30z | Basic Grenade / Hasty Fire in the Hole / Grenades Dropping"
+    ],
+    [
+      "h3",
+      "Bullet Case"
+    ],
+    [
+      "p",
+      "Similar to Arrow Quiver, each Bullet Case contain 500 pieces of bullet. Kenny at the Gunslinger Guild, Alberta, and Izlude can pack your bullets."
+    ],
+    [
+      "tr",
+      "NPC Location | Bullet Case"
+    ],
+    [
+      "tr",
+      "Bullet Merchant Kenny / Alberta (alberta 118/157) alberta.png / Izlude (izlude_in 74/104) izlude_in.png / Einbroch (que_ng 187/149) que_ng.png | 13200.png Bullet | 12149.png Cartridge"
+    ],
+    [
+      "tr",
+      "13222.png Bloody Shell | 22737.png Bloody Bullet Case"
+    ],
+    [
+      "tr",
+      "13221.png Silver Bullet | 22738.png Silver Bullet Case"
+    ],
+    [
+      "tr",
+      "13215.png Armor Pierce Bullet | 22744.png Ammo AP Bullet Case"
+    ],
+    [
+      "tr",
+      "13216.png Blazing Bullet | 22745.png Ammo Blazing Bullet Case"
+    ],
+    [
+      "tr",
+      "13217.png Freezing Bullet | 22746.png Ammo Freezing Bullet Case"
+    ],
+    [
+      "tr",
+      "13218.png Lightning Bullet | 22747.png Ammo Lightning Bullet Case"
+    ],
+    [
+      "tr",
+      "13219.png Magic Stone Bullet | 22748.png Ammo Magic Stone Bullet Case"
+    ],
+    [
+      "tr",
+      "13220.png Purifying Bullet | 22749.png Ammo Purifying Bullet Case"
+    ],
+    [
+      "tr",
+      "Sphere Pack"
+    ],
+    [
+      "tr",
+      "13224.png Lightning Grenade | 22739.png Sphere Pack Lightning"
+    ],
+    [
+      "tr",
+      "13226.png Flash Grenade | 22740.png Sphere Pack Blind"
+    ],
+    [
+      "tr",
+      "13225.png Poison Grenade | 22741.png Sphere Pack Poison"
+    ],
+    [
+      "tr",
+      "13227.png Cryo Grenade | 22742.png Sphere Pack Ice"
+    ],
+    [
+      "tr",
+      "13223.png Incendiary Grenade | 12148.png Flare Sphere Pack"
+    ],
+    [
+      "h2",
+      "Cannon Balls"
+    ],
+    [
+      "tr",
+      "Name | ATK | Weight | Price | Element | Cannon Ball Box"
+    ],
+    [
+      "tr",
+      "18000.png Cannon Ball | 100 | 0.1 | 30z | Neutral | 100171.png Cannon Ball Box"
+    ],
+    [
+      "tr",
+      "18001.png Holy Cannon Ball | 120 | 0.1 | 50z | Holy | 100177.png Holy Cannon Ball Box"
+    ],
+    [
+      "tr",
+      "18002.png Dark Cannon Ball | 120 | 0.1 | 50z | Shadow | 100176.png Dark Cannon Ball Box"
+    ],
+    [
+      "tr",
+      "18003.png Soul Cannon Ball | 120 | 0.1 | 50z | Ghost | 100173.png Soul Cannon Ball Box"
+    ],
+    [
+      "tr",
+      "18004.png Iron Cannon Ball | 250 | 0.1 | 80z | Neutral | 100172.png Iron Cannon Ball Box"
+    ],
+    [
+      "tr",
+      "18008.png Flare Cannon Ball | 120 | 0.1 | 50z | Fire | 101110.png Flare Cannon Ball Box"
+    ],
+    [
+      "tr",
+      "18005.png Ice Cannon Ball | 120 | 0.1 | 50z | Water | 101107.png Ice Cannon Ball Box"
+    ],
+    [
+      "tr",
+      "18006.png Lightning Cannon Ball | 120 | 0.1 | 50z | Wind | 101108.png Lightning Cannon Ball Box"
+    ],
+    [
+      "tr",
+      "18007.png Stone Cannon Ball | 120 | 0.1 | 50z | Earth | 101109.png Stone Cannon Ball Box"
+    ],
+    [
+      "tr",
+      "18009.png Poison Cannon Ball | 120 | 0.1 | 50z | Poison | 101111.png Poison Cannon Ball Box"
+    ],
+    [
+      "h2",
+      "Kunai"
+    ],
+    [
+      "p",
+      "Kunai are a type of ammunition used for the skill Throw Kunai. Only Ninjas can make Kunai through an NPC at the Ninja Guild in Amatsu or Prontera. They are made in sets of 10 each."
+    ],
+    [
+      "li",
+      "Dried Squid and Flying Fish can be purchased at Malangdo Island from Roving Merchant <malangdo 150,135> for a cost of 200 Malang Sp Can, each box contains 200 items."
+    ],
+    [
+      "li",
+      "It's important to notice that you can use a Merchant with Discount to buy the requirements to manufacture the Kunai, that practice could be in handy to Conserving Zeny."
+    ],
+    [
+      "li",
+      "Similar to Arrow Quiver, each Scroll/Summon Scroll contain 500 pieces of Kunai. Scroll can be traded to the Ninja Tool Merchant inside the Weapon/Armor Dealer in any town or city."
+    ],
+    [
+      "h2",
+      "List of Kunai"
+    ],
+    [
+      "tr",
+      "Name | ATK | Weight | Element | Effect Shurikens Name ATK Weight Effect Element Req. Lv Price 13250.png Shuriken 10 0.1 - Neutral - 2z 13251.png Nimbus Shuriken 30 0.1 - Neutral 20 4z 13252.png Flash Shuriken 45 0.1 - Neutral 40 6z 13291.png Starfish 110 0.1 Stun by chance Neutral 50 - 13253.png Sharp Leaf Shuriken 70 0.1 - Neutral 60 12z 13254.png Thorn Needle Shuriken 100 0.1 - Neutral 80 20z /"
+    ]
+  ]
+}

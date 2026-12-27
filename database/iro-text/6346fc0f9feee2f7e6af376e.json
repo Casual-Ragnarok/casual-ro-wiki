@@ -1,0 +1,217 @@
+{
+  "url": "https://irowiki.org/wiki/High_Heal",
+  "revision": 59149,
+  "history": "https://irowiki.org/wiki/High_Heal?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "High Heal"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 40 + (Skill Level × 30)"
+    ],
+    [
+      "tr",
+      "Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Any Entity"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Arch Bishop ) Renovatio Lv.1"
+    ],
+    [
+      "p",
+      "High Heal (Alt: Highness Heal) is a 3rd class supportive skill available as Arch Bishop."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Restores a lot of HP of a single target. Versus Undead property targets, inflicts Holy property damage equal to half the amount of the HP restored."
+    ],
+    [
+      "tr",
+      "Level | Healing Rate | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 200% | 70"
+    ],
+    [
+      "tr",
+      "2 | 230% | 100"
+    ],
+    [
+      "tr",
+      "3 | 260% | 130"
+    ],
+    [
+      "tr",
+      "4 | 290% | 160"
+    ],
+    [
+      "tr",
+      "5 | 320% | 190"
+    ],
+    [
+      "pre",
+      "HP Restored = Healing_Rate × {[(INT + BaseLv) ÷ 8] × [(Heal_Lv × 8) + 4] × [Card_Mod + Weap_Mod]}"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The Heal skill itself is not affected by this skill at all, and can be used during the cooldown of this skill."
+    ],
+    [
+      "li",
+      "One must have access to the Heal skill in order to use this skill (i.e. Shadow Chaser's Reproduce)."
+    ],
+    [
+      "li",
+      "The cooldown of this skill can be completely removed with one Cure Lv1 enchant, which can be enchanted on the Light of Cure accessory. However, the Cast Delay still remains, which can only be reduced by Magic Strings usually since Kiel-D-01 Cards would be unaffordable by most players."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Clergy Nurse Cap [1]:"
+    ],
+    [
+      "li",
+      "Increases efficiency by 3%."
+    ],
+    [
+      "li",
+      "Additional 6% if upgrade Level is +5."
+    ],
+    [
+      "li",
+      "Additional 9% if upgrade Level is +7."
+    ],
+    [
+      "li",
+      "Additional 12% if upgrade Level is +9."
+    ],
+    [
+      "li",
+      "Additional 4% per upgrade level of Croce Staff [1]."
+    ],
+    [
+      "li",
+      "Rosary's Necklace:"
+    ],
+    [
+      "li",
+      "Increases efficiency by 3%."
+    ],
+    [
+      "li",
+      "Additional 2% per upgrade level of Clergy Nurse Cap"
+    ],
+    [
+      "li",
+      "Healing Staff - Increases efficiency by (1.5 × Upgrade Level)%"
+    ],
+    [
+      "li",
+      "Elder Staff [3]:"
+    ],
+    [
+      "li",
+      "Increases efficiency by 10%."
+    ],
+    [
+      "li",
+      "Additional 5% if Upgrade Level is +7 or higher"
+    ],
+    [
+      "li",
+      "Additional 10% if Upgrade Level is +9 or higher"
+    ],
+    [
+      "li",
+      "Rose of Eden - Increases efficiency by 10%."
+    ],
+    [
+      "li",
+      "Bible of Promise Vol 2. - Increases efficiency by 5%."
+    ],
+    [
+      "li",
+      "Angelic Ring - May increase efficiency by 20% temporarily when using this skill."
+    ],
+    [
+      "li",
+      "Arch Bishop Ring - Increases efficiency by 15%."
+    ],
+    [
+      "li",
+      "Light of Cure - Increases efficiency by 2%."
+    ],
+    [
+      "li",
+      "Ring of Archbishop - Increases efficiency by 2%."
+    ],
+    [
+      "li",
+      "Seal Of Cathedral - Increases efficiency by 2%."
+    ],
+    [
+      "li",
+      "Cure Lv1 - Reduces cooldown by 3 seconds."
+    ],
+    [
+      "li",
+      "Arch Bishop Ring & Archbishop Lv1 Set:"
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 100%."
+    ],
+    [
+      "li",
+      "Increases efficiency by 3%."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

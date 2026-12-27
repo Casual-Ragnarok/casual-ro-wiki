@@ -1,0 +1,301 @@
+{
+  "url": "https://irowiki.org/wiki/Hack_and_Slash",
+  "revision": 85648,
+  "history": "https://irowiki.org/wiki/Hack_and_Slash?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Hack and Slash"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30 + (Skill Level × 4)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3~9x9"
+    ],
+    [
+      "tr",
+      "Weapon : | Two-Handed Sword or Two-Handed Spear"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Dragon Knight Two-handed Defense Lv. 10"
+    ],
+    [
+      "p",
+      "Hack and Slash (Alt: Hack and Slasher) is a 4th class offensive skill available as Dragon Knight."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Violently swing your weapon twice at target enemy, inflicting damage to them and all enemies around them."
+    ],
+    [
+      "li",
+      "When you use a Two-Handed Sword class weapon, this skill deals Melee damage."
+    ],
+    [
+      "li",
+      "When you use a Two-Handed Spear class weapon, this skill deals Ranged damage."
+    ],
+    [
+      "li",
+      "This skill can deal Critical Hits. Critical Chance for this skill is based on your Critical Rate."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the user's base level and POW, and critical damage is applied according to the user's critical probability. In the case of critical damage, half of the total critical damage increase options are applied."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 750% | 3x3"
+    ],
+    [
+      "tr",
+      "2 | 1,000%"
+    ],
+    [
+      "tr",
+      "3 | 1,250%"
+    ],
+    [
+      "tr",
+      "4 | 1,500% | 5x5"
+    ],
+    [
+      "tr",
+      "5 | 1,750%"
+    ],
+    [
+      "tr",
+      "6 | 2,000%"
+    ],
+    [
+      "tr",
+      "7 | 2,250% | 7x7"
+    ],
+    [
+      "tr",
+      "8 | 2,500%"
+    ],
+    [
+      "tr",
+      "9 | 2,750%"
+    ],
+    [
+      "tr",
+      "10 | 3,000% | 9x9"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = [(Base_Damage + 5 × POW) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h3",
+      "Bestowed By"
+    ],
+    [
+      "li",
+      "490614.png Memory Records of Nostalgia [1] + 29594.png Seyren's Memory"
+    ],
+    [
+      "li",
+      "Hack and SlashLv. 1; When equipped by Rune Knight class and using Hundred Spears, 20% chance to autocast, if user has higher level, that level will be auto-cast instead."
+    ],
+    [
+      "li",
+      "600059.png Furious Slayer [2] + 470265.png Furious Boots [1]"
+    ],
+    [
+      "li",
+      "Hack and SlashLv. 5; 5% chance to autocast when physically attacking. User must have learned the skill at level 5 or higher for auto-casting."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450442.png Saint Knight Armor [1]"
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher, increases damage by 1% for every 3 base levels."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "600041.png Execution Great Sword [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400374.png Crown of Good and Evil (Dragon Knight) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 312021.png Evil Spell, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When enchanted with 312450.png Evil Vigor (Dragon Knight), increases damage by 20%."
+    ],
+    [
+      "li",
+      "21063.png Solid Claymore [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When enchanted with 311030.png Hack and Slasher Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "24920.png Hack Slasher Shadow Armor"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "24921.png Hack Slasher Shadow Shoes"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "313059.png Dragon Knight Stone (Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 310882.png Rune Knight Stone (Middle), increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "600059.png Furious Slayer [2] + 470265.png Furious Boots [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "600059.png Furious Slayer [2] + 400628.png Furious Crown (Dragon Knight) [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ]
+  ]
+}

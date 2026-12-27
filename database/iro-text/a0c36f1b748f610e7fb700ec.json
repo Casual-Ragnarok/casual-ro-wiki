@@ -1,0 +1,153 @@
+{
+  "url": "https://irowiki.org/wiki/Guard",
+  "revision": 71372,
+  "history": "https://irowiki.org/wiki/Guard?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Guard"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 10 + (Skill Level × 2)"
+    ],
+    [
+      "tr",
+      "Duration: | 5 minutes; / Until recast"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Equipment | Shield"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "None"
+    ],
+    [
+      "p",
+      "Guard (Alt: Auto Guard) is a 2nd class supportive skill available as Crusader, Paladin and some Mercenaries."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Allows the user to block physical attacks with the equipped shield by chance for five minutes. This skill can be switched on and off."
+    ],
+    [
+      "tr",
+      "Level | Chance of Effect | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 5% | 12"
+    ],
+    [
+      "tr",
+      "2 | 10% | 14"
+    ],
+    [
+      "tr",
+      "3 | 14% | 16"
+    ],
+    [
+      "tr",
+      "4 | 18% | 18"
+    ],
+    [
+      "tr",
+      "5 | 21% | 20"
+    ],
+    [
+      "tr",
+      "6 | 24% | 22"
+    ],
+    [
+      "tr",
+      "7 | 26% | 24"
+    ],
+    [
+      "tr",
+      "8 | 28% | 26"
+    ],
+    [
+      "tr",
+      "9 | 29% | 28"
+    ],
+    [
+      "tr",
+      "10 | 30% | 30"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The player will be forced to pause momentarily whenever this skill blocks damage. For example, if the user is attacking a monster while this skill is activated and they guard an attack, they will stop attacking the monster for a brief period of time."
+    ],
+    [
+      "li",
+      "If the user was standing still or running when this skill blocked an attack, they will still be penalized with a short period of time until they can attack or use skills."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "Consider not to use this skill for running, use Endure instead. The movement delay when guarding an attack will slow the user down considerably."
+    ],
+    [
+      "li",
+      "If the shield is stripped, this skill will cease to function."
+    ],
+    [
+      "li",
+      "Magnum Break does not work well with this skill. It will do no damage/knockback if this skill blocks an attack at the same time when Magnum Break activates its effect."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Clock Card - Level 3; Autocast when physically attacked"
+    ],
+    [
+      "li",
+      "Randel Lawrence Card - Level 3; Usable"
+    ],
+    [
+      "li",
+      "Ur's Set - Level 1; Usable"
+    ]
+  ]
+}

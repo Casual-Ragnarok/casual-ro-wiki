@@ -1,0 +1,114 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Alchemist",
+    "Prepare_Potion",
+    "Biochemist",
+    "PvM",
+    "Autocast",
+    "Heal",
+    "Max_HP",
+    "Undead"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/6/60/Summon_Flora.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Summon_Flora.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f9/Summon_Flora_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Summon_Flora_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Summon_Flora",
+  "revision": 64096,
+  "fetched": "2026-12-26T18:59:52+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "20"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "0.4 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "1.6 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "(6 − Skill Level) minutes; Until is killed"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "4 cells"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Plant Bottle"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7137": "Plant Bottle"
+    },
+    "monster": {
+      "1020": "Mandragora",
+      "1068": "Hydra",
+      "1118": "Flora",
+      "1500": "Parasite",
+      "1368": "Geographer"
+    }
+  }
+}

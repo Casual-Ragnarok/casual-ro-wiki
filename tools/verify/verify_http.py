@@ -9,7 +9,7 @@ import httpx
 
 BASE = 'http://127.0.0.1:20812'
 cases = {
-    'item_lookup':dict(query='ra:item:929'),
+    'item_lookup':dict(query='ra:item:6008'),
     'recipe':dict(item_id=7136),
     'find_npc':dict(name='Tool Dealer',map_name='alb2trea'),
     'npc_actions':dict(npc_id=1709),
@@ -42,6 +42,9 @@ async def check():
                     assert not result.isError and response.status_code==200,name
                     actual=[json.loads(part.text) for part in result.content]
                     expected=response.json()
+                    if name=='item_lookup':
+                        assert any(d['requires_active_quest']==21008 and d['mob']=='2401'
+                                   for d in expected['quest_drops']), 'stale wiki service'
                     assert expected==(actual if isinstance(expected,list) else actual[0]),name
         for path,code in [('sql',404),('recipe',400),('recipe?item_id=bad',400),
                           ('recipe?item_id=1&item_id=2',400),('recipe?item_id=1&unexpected=2',400)]:

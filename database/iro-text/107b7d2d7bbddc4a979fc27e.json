@@ -1,0 +1,301 @@
+{
+  "url": "https://irowiki.org/wiki/Shield_Shooting",
+  "revision": 82679,
+  "history": "https://irowiki.org/wiki/Shield_Shooting?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Shield Shooting"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 second"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | ? cells"
+    ],
+    [
+      "tr",
+      "Equipment | Shield"
+    ],
+    [
+      "tr",
+      "AP Generated: | 2"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Imperial Guard Shield Mastery Lv. 5 Attack Stance Lv. 2"
+    ],
+    [
+      "p",
+      "Shield Shooting is a 4th class offensive skill available as Imperial Guard."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Throw your shield at an enemy dealing damage to them, and nearby enemies."
+    ],
+    [
+      "li",
+      "Requires the user to be in Attack Stance."
+    ],
+    [
+      "li",
+      "After casting this skill, you will gain the Shield Power status for 10 seconds."
+    ],
+    [
+      "li",
+      "Shield Power increases the base damage of -"
+    ],
+    [
+      "li",
+      "Rapid Smiting"
+    ],
+    [
+      "li",
+      "Shield Press"
+    ],
+    [
+      "li",
+      "Earth Drive"
+    ],
+    [
+      "li",
+      "Skill damage increases depending on your Base Level and POW and your shield's weight and upgrade level."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Shield Mastery Lv Multiplier"
+    ],
+    [
+      "tr",
+      "1 | 600 | 15"
+    ],
+    [
+      "tr",
+      "2 | 1,200 | 30"
+    ],
+    [
+      "tr",
+      "3 | 1,800 | 45"
+    ],
+    [
+      "tr",
+      "4 | 2,400 | 60"
+    ],
+    [
+      "tr",
+      "5 | 3,000 | 75"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = Base_Damage + (Shield_Mastery_Lv x Shield_Mastery_Lv_Multiplier + 500) % (Base Level, POW, shield's weight and upgrade level TBD)"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed By"
+    ],
+    [
+      "li",
+      "490615.png Memory Records of Reminiscences [1] + 29601.png Randel's Memory"
+    ],
+    [
+      "li",
+      "Shield ShootingLv. 1; 25% chance to autocast when using Shield Press, highest level learnt will be casted."
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400582.png Wolf Rayet [1]"
+    ],
+    [
+      "li",
+      "For every 10 base Levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "400650.png Furious Crown (Imperial Guard) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 4%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "530009.png Fortified Spear [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "530058.png Furious Lance [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If user's base level is 220 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 470265.png Furious Boots [1], increases damage by 1% per refine level of combined sum of refine levels."
+    ],
+    [
+      "li",
+      "530023.png Solid Spear [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 6%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311047.png Shield Shooting Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If weapon is grade D or higher, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If weapon is grade A, increases damage by 7%."
+    ],
+    [
+      "h4",
+      "Shield"
+    ],
+    [
+      "li",
+      "460072.png Furious Shield [1]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 5%."
+    ],
+    [
+      "li",
+      "460013.png Poenitentia Aegis [1]"
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 12%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "530019.png Aquatic Spear-LT [2] + 490155.png Heroic Token (Imperial Guard) [1]"
+    ],
+    [
+      "li",
+      "If refine level of weapon is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 10%."
+    ]
+  ]
+}

@@ -1,0 +1,1598 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Materials",
+      "anchor": "Materials"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Geneticist",
+    "NPC",
+    "Item_Sling"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/1/19/Change_Material.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Change_Material.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/50/Change_Material_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Change_Material_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1010.png",
+      "alt": "1010.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/908.png",
+      "alt": "908.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/746.png",
+      "alt": "746.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/971.png",
+      "alt": "971.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/915.png",
+      "alt": "915.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/966.png",
+      "alt": "966.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1051.png",
+      "alt": "1051.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1098.png",
+      "alt": "1098.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/916.png",
+      "alt": "916.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1033.png",
+      "alt": "1033.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/917.png",
+      "alt": "917.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1044.png",
+      "alt": "1044.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/974.png",
+      "alt": "974.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/937.png",
+      "alt": "937.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/924.png",
+      "alt": "924.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1056.png",
+      "alt": "1056.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/747.png",
+      "alt": "747.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1031.png",
+      "alt": "1031.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1061.png",
+      "alt": "1061.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/928.png",
+      "alt": "928.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/735.png",
+      "alt": "735.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/703.png",
+      "alt": "703.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/744.png",
+      "alt": "744.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1017.png",
+      "alt": "1017.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1003.png",
+      "alt": "1003.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2101.png",
+      "alt": "2101.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/999.png",
+      "alt": "999.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1119.png",
+      "alt": "1119.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7166.png",
+      "alt": "7166.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1059.png",
+      "alt": "1059.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1059.png",
+      "alt": "1059.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7166.png",
+      "alt": "7166.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2267.png",
+      "alt": "2267.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1309.png",
+      "alt": "1309.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/992.png",
+      "alt": "992.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7066.png",
+      "alt": "7066.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/968.png",
+      "alt": "968.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/902.png",
+      "alt": "902.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1018.png",
+      "alt": "1018.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1030.png",
+      "alt": "1030.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/906.png",
+      "alt": "906.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/736.png",
+      "alt": "736.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1008.png",
+      "alt": "1008.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/754.png",
+      "alt": "754.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1057.png",
+      "alt": "1057.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1064.png",
+      "alt": "1064.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/742.png",
+      "alt": "742.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/740.png",
+      "alt": "740.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1009.png",
+      "alt": "1009.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/904.png",
+      "alt": "904.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1062.png",
+      "alt": "1062.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/970.png",
+      "alt": "970.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/931.png",
+      "alt": "931.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/932.png",
+      "alt": "932.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7063.png",
+      "alt": "7063.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/949.png",
+      "alt": "949.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/916.png",
+      "alt": "916.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/973.png",
+      "alt": "973.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/923.png",
+      "alt": "923.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/934.png",
+      "alt": "934.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1038.png",
+      "alt": "1038.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/953.png",
+      "alt": "953.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/907.png",
+      "alt": "907.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1046.png",
+      "alt": "1046.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/955.png",
+      "alt": "955.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/753.png",
+      "alt": "753.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1045.png",
+      "alt": "1045.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/940.png",
+      "alt": "940.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/942.png",
+      "alt": "942.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1020.png",
+      "alt": "1020.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/738.png",
+      "alt": "738.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1029.png",
+      "alt": "1029.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1041.png",
+      "alt": "1041.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/943.png",
+      "alt": "943.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1032.png",
+      "alt": "1032.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1026.png",
+      "alt": "1026.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/952.png",
+      "alt": "952.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/946.png",
+      "alt": "946.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/958.png",
+      "alt": "958.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/905.png",
+      "alt": "905.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1036.png",
+      "alt": "1036.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1040.png",
+      "alt": "1040.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/939.png",
+      "alt": "939.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1039.png",
+      "alt": "1039.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1012.png",
+      "alt": "1012.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/926.png",
+      "alt": "926.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/972.png",
+      "alt": "972.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1024.png",
+      "alt": "1024.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/948.png",
+      "alt": "948.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/737.png",
+      "alt": "737.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1025.png",
+      "alt": "1025.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/951.png",
+      "alt": "951.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1048.png",
+      "alt": "1048.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1019.png",
+      "alt": "1019.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/930.png",
+      "alt": "930.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1052.png",
+      "alt": "1052.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/962.png",
+      "alt": "962.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/957.png",
+      "alt": "957.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1028.png",
+      "alt": "1028.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1013.png",
+      "alt": "1013.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/947.png",
+      "alt": "947.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/912.png",
+      "alt": "912.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1058.png",
+      "alt": "1058.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/749.png",
+      "alt": "749.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/903.png",
+      "alt": "903.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/960.png",
+      "alt": "960.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/938.png",
+      "alt": "938.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1055.png",
+      "alt": "1055.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/967.png",
+      "alt": "967.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/914.png",
+      "alt": "914.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/741.png",
+      "alt": "741.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1043.png",
+      "alt": "1043.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/945.png",
+      "alt": "945.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/910.png",
+      "alt": "910.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1035.png",
+      "alt": "1035.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/751.png",
+      "alt": "751.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/918.png",
+      "alt": "918.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1049.png",
+      "alt": "1049.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/936.png",
+      "alt": "936.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1047.png",
+      "alt": "1047.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1037.png",
+      "alt": "1037.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/913.png",
+      "alt": "913.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1063.png",
+      "alt": "1063.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1021.png",
+      "alt": "1021.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/954.png",
+      "alt": "954.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1053.png",
+      "alt": "1053.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1022.png",
+      "alt": "1022.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/919.png",
+      "alt": "919.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/739.png",
+      "alt": "739.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1034.png",
+      "alt": "1034.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/909.png",
+      "alt": "909.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/745.png",
+      "alt": "745.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1014.png",
+      "alt": "1014.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/743.png",
+      "alt": "743.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/748.png",
+      "alt": "748.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/964.png",
+      "alt": "964.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/750.png",
+      "alt": "750.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1023.png",
+      "alt": "1023.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1050.png",
+      "alt": "1050.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/922.png",
+      "alt": "922.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/949.png",
+      "alt": "949.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1053.png",
+      "alt": "1053.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/925.png",
+      "alt": "925.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1059.png",
+      "alt": "1059.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1016.png",
+      "alt": "1016.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/921.png",
+      "alt": "921.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1060.png",
+      "alt": "1060.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1061.png",
+      "alt": "1061.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1057.png",
+      "alt": "1057.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/911.png",
+      "alt": "911.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/991.png",
+      "alt": "991.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/920.png",
+      "alt": "920.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/959.png",
+      "alt": "959.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/935.png",
+      "alt": "935.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1015.png",
+      "alt": "1015.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/963.png",
+      "alt": "963.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/944.png",
+      "alt": "944.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/965.png",
+      "alt": "965.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1615.png",
+      "alt": "1615.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7752.png",
+      "alt": "7752.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7753.png",
+      "alt": "7753.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1042.png",
+      "alt": "1042.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/920.png",
+      "alt": "920.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/911.png",
+      "alt": "911.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/961.png",
+      "alt": "961.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/956.png",
+      "alt": "956.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/929.png",
+      "alt": "929.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1011.png",
+      "alt": "1011.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/950.png",
+      "alt": "950.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/752.png",
+      "alt": "752.png",
+      "section": "Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Change_Material",
+  "revision": 79490,
+  "fetched": "2026-12-26T18:24:20+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "1"
+      ],
+      [
+        "",
+        "SP Cost",
+        "10"
+      ],
+      [
+        "",
+        "Catalyst",
+        "See Table"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1010": "Phracon",
+      "908": "Spawn",
+      "746": "Glass Bead",
+      "971": "Detrimindexta",
+      "915": "Chrysalis",
+      "966": "Clam Flesh",
+      "1051": "Detonator",
+      "1098": "Manacles",
+      "916": "Bird Feather",
+      "1033": "Maneater Root",
+      "917": "Talon",
+      "1044": "Zenorc's Fang",
+      "974": "Mixture",
+      "937": "Venom Canine",
+      "924": "Butterfly Powder",
+      "1056": "Grit",
+      "747": "Crystal Mirror",
+      "1031": "Mantis Scythe",
+      "1061": "Witch Starsand",
+      "928": "Insect Feeler",
+      "735": "Chung Jah",
+      "703": "Hinalle",
+      "744": "Bouquet",
+      "1017": "Mole Whiskers",
+      "1003": "Coal",
+      "2101": "Guard",
+      "999": "Steel",
+      "1119": "Tsurugi [1]",
+      "7166": "Soft Silk",
+      "1059": "Fabric",
+      "2267": "Cigarette",
+      "1309": "Orcish Axe [4]",
+      "992": "Wind of Verdure",
+      "7066": "Ice Cubic",
+      "968": "Heroic Emblem (Disabled on iRO)",
+      "902": "Tree Root",
+      "1018": "Mole Claw",
+      "1030": "Tiger's Footskin (Disabled on iRO)",
+      "906": "Pointed Scale",
+      "736": "China",
+      "1008": "Necklace of Oblivion",
+      "754": "Racoon Doll",
+      "1057": "Moth Dust",
+      "1064": "Reins",
+      "742": "Chonchon Doll",
+      "740": "Puppet",
+      "1009": "Hand of God (Disabled on iRO)",
+      "904": "Scorpion Tail",
+      "1062": "Jack o' Pumpkin",
+      "970": "Alcohol",
+      "931": "Orcish Voucher",
+      "932": "Skeleton Bone",
+      "7063": "Soft Feather",
+      "949": "Feather",
+      "973": "Counteragent",
+      "923": "Evil Horn",
+      "934": "Memento",
+      "1038": "Little Evil Horn",
+      "953": "Stone Heart",
+      "907": "Resin",
+      "1046": "Scorpion Nipper",
+      "955": "Insect Peeling",
+      "753": "Yoyo Doll",
+      "1045": "Cultish Masque",
+      "940": "Grasshopper's Leg",
+      "942": "Monkey Tail",
+      "1020": "Black Hair",
+      "738": "Pencil Case",
+      "1029": "Tiger Skin",
+      "1041": "Lantern",
+      "943": "Solid Shell",
+      "1032": "Maneater's Blossom",
+      "1026": "Acorn",
+      "952": "Cactus Needle",
+      "946": "Snail's Shell",
+      "958": "Horrendous Mouth",
+      "905": "Stem",
+      "1036": "Dragon Scale",
+      "1040": "Elder Pixie's Moustache",
+      "939": "Bee Stinger",
+      "1039": "Little Evil Wing",
+      "1012": "Frill",
+      "926": "Snake Scale",
+      "972": "Karvodailnirol",
+      "1024": "Squid Ink",
+      "948": "Bear's Footskin",
+      "737": "Black Laddle",
+      "1025": "Cobweb",
+      "951": "Fin",
+      "1048": "Horrendous Hair",
+      "1019": "Trunk",
+      "930": "Rotten Bandage",
+      "1052": "Single Cell",
+      "962": "Tentacle",
+      "957": "Decayed Nail",
+      "1028": "Mane",
+      "1013": "Rainbow Shell",
+      "947": "Horn",
+      "912": "Zargon",
+      "1058": "Moth Wings",
+      "749": "Frozen Rose",
+      "903": "Reptile Tongue",
+      "960": "Nipper",
+      "938": "Sticky Mucus",
+      "1055": "Earthworm Peeling",
+      "967": "Turtle Shell",
+      "914": "Fluff",
+      "741": "Poring Doll",
+      "1043": "Orc Claw",
+      "945": "Raccoon Leaf",
+      "910": "Garlet",
+      "1035": "Dragon Canine",
+      "751": "Osiris Doll",
+      "918": "Sticky Webfoot",
+      "1049": "Skirt of Virgin",
+      "936": "Scale Shell",
+      "1047": "Dead Medusa",
+      "1037": "Dragon Tail",
+      "913": "Tooth of Bat",
+      "1063": "Fang",
+      "1021": "Dokebi Horn",
+      "954": "Shining Scale",
+      "1053": "Ancient Lips",
+      "1022": "Nine Tails",
+      "919": "Animal Skin",
+      "739": "Rouge",
+      "1034": "Blue Hair",
+      "909": "Jellopy",
+      "745": "Wedding Bouquet",
+      "1014": "Ant Jaw",
+      "743": "Spore Doll",
+      "748": "Witherless Rose",
+      "964": "Crab Shell",
+      "750": "Baphomet Doll",
+      "1023": "Fish Tail",
+      "1050": "Tendon",
+      "922": "Orc's Fang",
+      "925": "Bill of Birds",
+      "1016": "Rat Tail",
+      "921": "Mushroom Spore",
+      "1060": "Golden Hair",
+      "911": "Scell",
+      "991": "Crystal Blue",
+      "920": "Wolf Claw",
+      "959": "Stinky Scale",
+      "935": "Shell",
+      "1015": "Tongue",
+      "963": "Sharp Scale",
+      "944": "Horseshoe",
+      "965": "Clam Shell",
+      "1615": "Evil Bone Wand",
+      "7752": "Clattering Skull",
+      "7753": "Broken Farming Utensil",
+      "1042": "Bug Leg",
+      "961": "Conch",
+      "956": "Gill",
+      "929": "Immortal Heart",
+      "1011": "Emveretarcon",
+      "950": "Mermaid's Heart",
+      "752": "Rocker Doll"
+    }
+  }
+}

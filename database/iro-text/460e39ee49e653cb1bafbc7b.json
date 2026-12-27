@@ -1,0 +1,905 @@
+{
+  "url": "https://irowiki.org/wiki/Psychic_Wave",
+  "revision": 81652,
+  "history": "https://irowiki.org/wiki/Psychic_Wave?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Psychic Wave"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 48~78"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.1 − (Skill Level × 0.1) seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | (Skill Level + 7) seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | [1 + (Skill Level × 0.5)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7 ~ 11x11"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Sage Dispell Lv. 2"
+    ],
+    [
+      "p",
+      "Psychic Wave (Alt: Psychic Wave) is a 3rd class offensive skill available as Sorcerer."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Emits a swirling wave of psychic energy on a targeted location that will inflict Neutral property magic damage every half a second to all enemies within its area of effect."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Area of Effect | Cast Time (Fix + Var) | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 70% | 7x7 | (1.0 + 8)s | 1.5s | 48"
+    ],
+    [
+      "tr",
+      "2 | 140% | (0.9 + 9)s | 2.0s | 56"
+    ],
+    [
+      "tr",
+      "3 | 210% | 9x9 | (0.8 + 10)s | 2.5s | 64"
+    ],
+    [
+      "tr",
+      "4 | 280% | (0.7 + 11)s | 3.0s | 70"
+    ],
+    [
+      "tr",
+      "5 | 350% | 11x11 | (0.6 + 12)s | 3.5s | 78"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [{Base_Damage + (INT × 3)} × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This spell will hit twice when used with Book or Staff."
+    ],
+    [
+      "li",
+      "Elemental Spirits with their Level 2 Passive skills engaged can endow the property of this skill."
+    ],
+    [
+      "li",
+      "Summon Elemental Serpens can change the property of this skill into Poison."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "300006.png Jewelry Ant Card"
+    ],
+    [
+      "li",
+      "Psychic WaveLv. 1; chance to autocast when performing a physical attack."
+    ],
+    [
+      "li",
+      "28744.png Magic Sword [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, Psychic WaveLv. 3; random chance to autocast on target when performing a melee physical attack."
+    ],
+    [
+      "li",
+      "2980.png Evil Spirit Glove [1]"
+    ],
+    [
+      "li",
+      "Psychic WaveLv. 1; 0.1% chance to autocast on target when performing a physical attack."
+    ],
+    [
+      "li",
+      "When further equipped with 2976.png Red Lantern [1] and 20955.png +10 or higher Christmas Guardian Tree [1], has a chance to autocast Psychic WaveLv. 3 when dealing physical damage."
+    ],
+    [
+      "li",
+      "Hurt Mind & Kind Heart Set"
+    ],
+    [
+      "li",
+      "Psychic WaveLv. 1; 0.1% chance to autocast on target when performing a physical attack."
+    ],
+    [
+      "li",
+      "510030.png Thanatos Dagger-AD [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, Psychic WaveLv. 4; has a chance to autocast when deeling normal physical damage."
+    ],
+    [
+      "li",
+      "510040.png Madogum-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, Psychic WaveLv. 5; chance to autocast on target when performing a melee physical attack."
+    ],
+    [
+      "h4",
+      "Shadow Chaser Only"
+    ],
+    [
+      "li",
+      "24527.png Shadowspell Shadow Weapon"
+    ],
+    [
+      "li",
+      "Psychic WaveLv. 3; chance to autocast when performing a physical attack."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increased 1% chance to autocast Psychic WaveLv. 3 or highest when performing a physical attack."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increased 2% chance to autocast Psychic WaveLv. 3 or highest when performing a physical attack."
+    ],
+    [
+      "h4",
+      "Super Novice Only"
+    ],
+    [
+      "li",
+      "550080.png Freedom Stick [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, can use Psychic WaveLv. 3."
+    ],
+    [
+      "li",
+      "550081.png Awakened Freedom Stick [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, can use Psychic WaveLv. 5."
+    ],
+    [
+      "li",
+      "550082.png Freedom Stick-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, can use Psychic WaveLv. 5."
+    ],
+    [
+      "li",
+      "450122.png Noblesse Super Novice Robe [1] + 480014.png Noblesse Magic Manteau [1] + 470017.png Noblesse Magic Boots [1] + 490015.png Noblesse Magic Ring [1]"
+    ],
+    [
+      "li",
+      "Chance of casting Psychic WaveLv. 1 during physical attacks."
+    ],
+    [
+      "li",
+      "450124.png Imperial Super Novice Robe [1] + 480017.png Imperial Magic Manteau [1] + 470019.png Imperial Magic Boots [1] + 490018.png Imperial Magic Ring [1]"
+    ],
+    [
+      "li",
+      "Chance of casting Psychic WaveLv. 1 during physical attacks."
+    ],
+    [
+      "li",
+      "450126.png Grace Super Novice Robe [1] + 480019.png Grace Magic Manteau [1] + 470021.png Grace Magic Boots [1] + 490020.png Grace Magic Ring [1]"
+    ],
+    [
+      "li",
+      "Chance of casting Psychic WaveLv. 1 during physical attacks."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "h5",
+      "Upper"
+    ],
+    [
+      "li",
+      "19483.png Circlet of Time(Sorcerer) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 20%."
+    ],
+    [
+      "li",
+      "400219.png Helm of Faith II (Sorcerer) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine level, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 540019.png Adulter Fides Magic Book [2] OR 540024.png Vivatus Fides Magic Book [2], increases damage by 5% per 3 refine levels of weapon."
+    ],
+    [
+      "h5",
+      "Middle"
+    ],
+    [
+      "li",
+      "410067.png Professor Mini Glasses [1]"
+    ],
+    [
+      "li",
+      "When learned Psychic WaveLv. 5, reduces fixed casting time by 100%."
+    ],
+    [
+      "h5",
+      "Lower"
+    ],
+    [
+      "li",
+      "420182.png Book of Sorcery"
+    ],
+    [
+      "li",
+      "When learned Extreme VacuumLv. 5, chance to reduce SP consumption by 79 for 10 seconds, when performing magic attack."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "15094.png Hero Magic Coat [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "h5",
+      "Staff"
+    ],
+    [
+      "li",
+      "26118.png Shadow Staff [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "1654.png Mental Stick [2]"
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 3%."
+    ],
+    [
+      "li",
+      "Increases SP cost by 60."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, for every refine level, increases damage by 2%."
+    ],
+    [
+      "li",
+      "When further equipped with 19249.png Spell Circuit [1], increases damage by 5% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "550012.png Awakened Shadow Staff [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "26159.png Psychic Spear Rod [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "When enchanted with 29604.png Celia's Memory, increases damage by 7% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "550045.png Shadow Staff-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 35%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher,"
+    ],
+    [
+      "li",
+      "Increases damage 15%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "550023.png Thanatos Staff-AD [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "When enchanted with -"
+    ],
+    [
+      "li",
+      "311373.png Gray Spell (Magic) Lv 1, increases damage by 6% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "311374.png Gray Spell (Magic) Lv 2, increases damage by 9% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "311375.png Gray Spell (Magic) Lv 3, increases damage by 12% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "550019.png Poenitentia Scipio [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage 25%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1.5 seconds."
+    ],
+    [
+      "h6",
+      "Super Novice Only"
+    ],
+    [
+      "li",
+      "550081.png Awakened Freedom Stick [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "550082.png Freedom Stick-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "h5",
+      "Book"
+    ],
+    [
+      "li",
+      "540019.png Adulter Fides Magic Book [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage 25%."
+    ],
+    [
+      "li",
+      "540024.png Vivatus Fides Magic Book [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage 25%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increase damage 15%."
+    ],
+    [
+      "li",
+      "540041.png Solid Manual [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When enchanted with 311042.png Psychic wave Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1.5 seconds."
+    ],
+    [
+      "li",
+      "If Grade D or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If Grade B or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If Grade A, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "480520.png Royal Geffen Cape [1]"
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "If grade A and refine level is +14 or higher, increases damage by 50%."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470258.png Zodiac Boots(Mage) [1]"
+    ],
+    [
+      "li",
+      "For every 4 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When weapon is enchanted with 29604.png Celia's Memory, reduces cooldown by 1 second."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490038.png Sixth Sense Ring [1]"
+    ],
+    [
+      "li",
+      "For every 5 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "When Extreme VacuumLv. 5,"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 20."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "490418.png Record of Mage vol.2 [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When further equipped with 490288.png Record of Mage [1] and 18980.png Old Wind Whisper [1], increases damage by 10% for every 3 refine levels of helmet."
+    ],
+    [
+      "li",
+      "2853.png Telekinetic Orb"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "Increases SP cost by 50."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "300104.png Bookworm Card"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 300081.png Research Assistant Bot Card and 300124.png Blue Pitaya Card,"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of shoes, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "24554.png Psychic Shadow Armor"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24556.png Psychic Shadow Shoes"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 4%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases SP cost by 1%."
+    ],
+    [
+      "li",
+      "24554.png Psychic Shadow Armor + 24555.png Psychic Shadow Shield + 24556.png Psychic Shadow Shoes"
+    ],
+    [
+      "li",
+      "For every refine level in sum of refine levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "24527.png Shadowspell Shadow Weapon + 24528.png Shadowspell Shadow Pendant + 24529.png Shadowspell Shadow Earring"
+    ],
+    [
+      "li",
+      "For every refine level in sum of refine levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Enchants"
+    ],
+    [
+      "li",
+      "310149.png Automatic Orb (Warmer Wave)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310538.png Wolf Orb (Varetyr Wave)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29435.png Sorcerer Stone (Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 29432.png Professor Stone (Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 311012.png Sorcerer Stone (Middle), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 29434.png Professor Stone (Lower), reduces cooldown by 2 seconds."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "Illusion Muffler & Illusion Staff of Bordeaux Set"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "Scorpio Celestial Coronet & Rutilus Stick-OS Set"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increases damage by 3%."
+    ],
+    [
+      "li",
+      "450045.png Noblesse Psychic Robe [1] + 480014.png Noblesse Magic Manteau [1] + 470017.png Noblesse Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490015.png Noblesse Magic Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450078.png Imperial Psychic Robe [1] + 480017.png Imperial Magic Manteau [1] + 470019.png Imperial Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490018.png Imperial Magic Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450112.png Grace Psychic Robe [1] + 480019.png Grace Magic Manteau [1] + 470021.png Grace Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When further equipped with 490020.png Grace Magic Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450112.png Grace Psychic Robe [1] + 490206.png Noblesse Oblige [1]"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "450122.png Noblesse Super Novice Robe [1] + 480014.png Noblesse Magic Manteau [1] + 470017.png Noblesse Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "450124.png Imperial Super Novice Robe [1] + 480017.png Imperial Magic Manteau [1] + 470019.png Imperial Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "450126.png Grace Super Novice Robe [1] + 480019.png Grace Magic Manteau [1] + 470021.png Grace Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "510030.png Thanatos Dagger-AD [2] + 400146.png Thanatos Magic Helmet [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increase damage by 10%."
+    ],
+    [
+      "li",
+      "510030.png Thanatos Dagger-AD [2] + 400145.png Thanatos Magic Helmet-LT [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increase damage by 12%."
+    ],
+    [
+      "li",
+      "510030.png Thanatos Dagger-AD [2] + 311373.png Gray Spell (Magic) Lv 1"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "510030.png Thanatos Dagger-AD [2] + 311374.png Gray Spell (Magic) Lv 2"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "510030.png Thanatos Dagger-AD [2] + 311375.png Gray Spell (Magic) Lv 3"
+    ],
+    [
+      "li",
+      "Increases damage by 25%."
+    ],
+    [
+      "li",
+      "490288.png Record of Mage [1] and 18980.png Old Wind Whisper [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Skill hits twice when used with Book or Staff."
+    ]
+  ]
+}

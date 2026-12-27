@@ -1,0 +1,121 @@
+{
+  "url": "https://irowiki.org/wiki/Striking",
+  "revision": 70476,
+  "history": "https://irowiki.org/wiki/Striking?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Striking"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 45 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 2 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 90 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self or Ally"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Sage ) Endow Blaze Lv. 1, Endow Tsunami Lv. 1, Endow Tornado Lv. 1, Endow Quake Lv. 1"
+    ],
+    [
+      "p",
+      "Striking (Alt: Striking) is a 3rd class supportive skill available as Sorcerer."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Boosts attack (Equipment) and Perfect Hit of a single target. As long as this skill is active, it will drain SP every second."
+    ],
+    [
+      "tr",
+      "Level | Base ATK Boost | Perfect Hit | SP Drain | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 20 | 30 | 5 / 1s | 50"
+    ],
+    [
+      "tr",
+      "2 | 40 | 40 | 4 / 1s | 55"
+    ],
+    [
+      "tr",
+      "3 | 60 | 50 | 3 / 1s | 60"
+    ],
+    [
+      "tr",
+      "4 | 80 | 60 | 2 / 1s | 65"
+    ],
+    [
+      "tr",
+      "5 | 100 | 70 | 1 / 1s | 70"
+    ],
+    [
+      "h2",
+      "Known Bugs"
+    ],
+    [
+      "li",
+      "Although it does not work on monsters, Elemental Spirits, Mercenaries and other non-party entities, its SP Cost is still applied but its Cooldown isn't."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "ATK boost is now flat (Skill_Level × 20)."
+    ],
+    [
+      "li",
+      "Removed Crit Bonus."
+    ],
+    [
+      "li",
+      "Added Perfect Hit Bonus (20 + Skill_Level × 10)."
+    ]
+  ]
+}

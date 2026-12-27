@@ -1,0 +1,365 @@
+{
+  "url": "https://irowiki.org/wiki/Only_One_Bullet",
+  "revision": 82652,
+  "history": "https://irowiki.org/wiki/Only_One_Bullet?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Only One Bullet"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30 + (2 × Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.35 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Ammunition | 1 Bullets"
+    ],
+    [
+      "tr",
+      "Weapon : | Pistol or Rifle"
+    ],
+    [
+      "tr",
+      "AP Generated: | 1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Night Watch P.F.I Lv. 3 Intensive Aim Lv. 1"
+    ],
+    [
+      "p",
+      "Only One Bullet (Alt: Only One Bullet) is a 4th Expanded class active skill available as Night Watch."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Fires a single shot to the target, inflicting ranged physical damage."
+    ],
+    [
+      "li",
+      "If a Pistol is equipped, ignores physical defense of targets."
+    ],
+    [
+      "li",
+      "If a Rifle is equipped, inflicts half of the total Critical Damage based on the caster's Critical chance."
+    ],
+    [
+      "li",
+      "If you have an Aiming Count active, the skill consumes all the Aiming Count and skill damage is increased according to the amount of Aiming Count consumed."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) - Pistol | Base Damage (ATK) - Rifle | Aiming Count Multiplier"
+    ],
+    [
+      "tr",
+      "1 | 2,500% | 1,350% | 250"
+    ],
+    [
+      "tr",
+      "2 | 3,500% | 2,200% | 500"
+    ],
+    [
+      "tr",
+      "3 | 4,500% | 3,050% | 750"
+    ],
+    [
+      "tr",
+      "4 | 5,500% | 3,900% | 1000"
+    ],
+    [
+      "tr",
+      "5 | 6,500% | 4,750% | 1250"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + (Aiming Count x Multiplier) + 5 x CON) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400601.png Steamroller [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "800010.png Scrap Pistol [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 6%."
+    ],
+    [
+      "li",
+      "800026.png Devil's Bullet [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400392.png Crown of Good and Evil (Night Watch - Revolver) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When headgear is enchanted with 312021.png Evil Spell, increases damage by 15%."
+    ],
+    [
+      "li",
+      "810027.png Last Dawn [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400395.png Crown of Good and Evil (Night Watch - Rifle) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When headgear is enchanted with 312014.png Good Spell, increases damage by 20%."
+    ],
+    [
+      "li",
+      "800009.png Precision Pistol [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311055.png Only One Bullet Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If grade A or higher, increases damage by 6%."
+    ],
+    [
+      "li",
+      "800011.png Poenitentia Flamen [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400625.png Poenetentia Willful Crown [1], increases damage by 10% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "810007.png Poenitentia Penet [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Shadows"
+    ],
+    [
+      "li",
+      "24928.png Wild Bullet Shadow Armor"
+    ],
+    [
+      "li",
+      "Increases damage by 8%."
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "810008.png Vivatus Fides Rifle [2] + 400237.png Helm of Faith (Rebellion) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "810042.png Furious Rifle [2] + 400696.png Furious Crown (Night Watch) [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 25%."
+    ],
+    [
+      "li",
+      "810042.png Furious Rifle [2] + 470265.png Furious Boots [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 25%."
+    ],
+    [
+      "li",
+      "830038.png Furious Night Gatling Gun [2] + 470265.png Furious Boots [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 25%."
+    ],
+    [
+      "li",
+      "450386.png Bacchus Armor-LT [1] + 490617.png Dictator Bracelet [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If armor is grade A, increases damage by 10%."
+    ],
+    [
+      "li",
+      "19488.png Circlet of Time(Rebellion) [1] + 490647.png Brave Heart (Night Watch) [1]"
+    ],
+    [
+      "li",
+      "If refine level is +12 or higher, increases damage by 50%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

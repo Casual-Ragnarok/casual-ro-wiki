@@ -1,0 +1,201 @@
+{
+  "url": "https://irowiki.org/wiki/Shield_Press",
+  "revision": 67700,
+  "history": "https://irowiki.org/wiki/Shield_Press?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Information in this article has not been verified and may not be reliable. You can help iRO Wiki by editing it ."
+    ],
+    [
+      "tr",
+      "Reason: Stun duration reduced by Base Level."
+    ],
+    [
+      "tr",
+      "Shield Press"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 8 + (Skill Level x 2)"
+    ],
+    [
+      "tr",
+      "Cooldown | 2 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Equipment | Shield"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Crusader ) Smite Lv. 3"
+    ],
+    [
+      "p",
+      "Shield Press (Alt: Shield Press) is a 3rd class offensive skill available to Royal Guard."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflict melee physical damage to a single target. Requires to have a shield equipped."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 200% | 10"
+    ],
+    [
+      "tr",
+      "2 | 400% | 12"
+    ],
+    [
+      "tr",
+      "3 | 600% | 14"
+    ],
+    [
+      "tr",
+      "4 | 800% | 16"
+    ],
+    [
+      "tr",
+      "5 | 1,000% | 18"
+    ],
+    [
+      "tr",
+      "6 | 1,200% | 20"
+    ],
+    [
+      "tr",
+      "7 | 1,400% | 22"
+    ],
+    [
+      "tr",
+      "8 | 1,600% | 24"
+    ],
+    [
+      "tr",
+      "9 | 1,800% | 26"
+    ],
+    [
+      "tr",
+      "10 | 2,000% | 28"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [{Base_Damage + Shield_Weight + STR} × (BaseLv ÷ 100)]% + (VIT × Shield_Upgrade)"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Cards that increase damage percentage-wise do not affect Shield Weight and Shield Refine on skills that consider those into damage calculation. They will affect Weapon Attack and Equip Attack only."
+    ],
+    [
+      "li",
+      "Weapons that ignore defense work with this skill, as does the Ice Pick effect."
+    ],
+    [
+      "li",
+      "This skill has no Cast Time, but has a 1 second animation. Enemies with the \"Cast Sensor\" flag will usually get one attack in in retaliation before the damage is applied."
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of 5 hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Imperial Guard [1] - Increases damage by 20%, additional 2% per upgrade level of the item past the refine level of 6."
+    ],
+    [
+      "li",
+      "Imperial Set - Reduces SP cost by 5."
+    ],
+    [
+      "li",
+      "Imperial Ring & Imperial Guard Set - Increases damage by 8% per upgrade level of Imperial Guard past the upgrade level of 5."
+    ],
+    [
+      "li",
+      "Gloomy Shyness - Increases damage by 10% ~ 100%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "December 15th, 2021"
+    ],
+    [
+      "li",
+      "Levels increased from 5 to 10."
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [{(Skill Level x 150) + Shield_Weight + STR} × (BaseLv ÷ 100)]% + (VIT × Shield_Upgrade)"
+    ],
+    [
+      "li",
+      "New: [{(Skill Level x 200) + Shield_Weight + STR} × (BaseLv ÷ 100)]% + (VIT × Shield_Upgrade)"
+    ],
+    [
+      "li",
+      "SP cost changed."
+    ],
+    [
+      "li",
+      "Old: 16 at all skill levels."
+    ],
+    [
+      "li",
+      "New: 8 + (Skill Level x 2)"
+    ],
+    [
+      "li",
+      "Skill no longer inflicts stun."
+    ]
+  ]
+}

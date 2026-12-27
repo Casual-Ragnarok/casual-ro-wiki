@@ -1,0 +1,145 @@
+{
+  "url": "https://irowiki.org/wiki/Pinpoint_Attack",
+  "revision": 68013,
+  "history": "https://irowiki.org/wiki/Pinpoint_Attack?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Pinpoint Attack"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50"
+    ],
+    [
+      "tr",
+      "Cast Time | None"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 5 cells"
+    ],
+    [
+      "tr",
+      "Status | Bleeding or Equip Break"
+    ],
+    [
+      "tr",
+      "Weapon : | Spear"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Royal Guard ) Vanishing Point Lv. 5"
+    ],
+    [
+      "p",
+      "Pinpoint Attack (Alt: Pinpoint Attack) is a 3rd class offensive skill available as Royal Guard."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Leaps toward a single target and inflicts Ranged Critical Damage. It has a chance of either leaving them bleeding or breaking a piece of their equipment, depending on the skill level. Requires to have a Spear class weapon equiped and uses 50 SP regardless of the skill level."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Base Chance of Effect | Effect Applied"
+    ],
+    [
+      "tr",
+      "1 | 100% | 35% | Bleeding"
+    ],
+    [
+      "tr",
+      "2 | 200% | 40% | Remove Spirit Spheres"
+    ],
+    [
+      "tr",
+      "3 | 300% | 45% | Break Shield"
+    ],
+    [
+      "tr",
+      "4 | 400% | 50% | Break Armor"
+    ],
+    [
+      "tr",
+      "5 | 500% | 55% | Break Weapon"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [{Base_Damage + (AGI × 5)} × (BaseLv ÷ 120)]%"
+    ],
+    [
+      "pre",
+      "Chance of Effect = [Base_Chance_of_Effect + {(AGI + BaseLv) ÷ 10}]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill is ranged, therefore blockable by Pneuma. When damage is negated in this way, no status is applied."
+    ],
+    [
+      "li",
+      "Always deals Critical Damage, regardless of user's Critical Hit Rate."
+    ],
+    [
+      "li",
+      "Due to the circumstances of the sieges, the user will not be moved to the target's position, turning this skill into a general ranged skill."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "In PvP environment, this skill is useful for breaking equipment. Used in combination with Shield Spell Lv. 3, a single strike may break both the opponent's Armor and Helm, Shield or Weapon."
+    ],
+    [
+      "li",
+      "During PvP, but not War of Emperium, the leap effect allows the user to quickly approach a target, in range to use another skill such as Overbrand or Exceed Break."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Bellum Spear: If upgrade level is +6 or higher, increases damage by 80% (WoE and PvP only)."
+    ]
+  ]
+}

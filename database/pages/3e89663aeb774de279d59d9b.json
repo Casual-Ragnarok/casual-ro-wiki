@@ -1,0 +1,129 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Known Bugs",
+      "anchor": "Known_Bugs"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Element",
+    "Fire",
+    "Mage",
+    "Fire_Wall",
+    "Super_Novice",
+    "Super_Novice_Expansion_Quest",
+    "Wizard",
+    "High_Wizard",
+    "MATK",
+    "Jupitel_Thunder",
+    "Magnum_Break"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/b/b8/Fire_Pillar.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fire_Pillar.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/42/Fire_Pillar_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fire_Pillar_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Fire_Pillar",
+  "revision": 86444,
+  "fetched": "2026-12-26T18:34:34+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10 (Selectable)"
+      ],
+      [
+        "",
+        "SP Cost",
+        "75"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "[0.528 − (Skill Level × 0.048)] seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "[2.112 − (Skill Level × 0.192)] seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "30 seconds; Until triggered"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "Magic"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "3x3 ~ 7x7"
+      ],
+      [
+        "",
+        "Property",
+        "Fire"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "5421": "Ifrit's Ears",
+      "4380": "Red Ferus Card",
+      "4429": "Salamander Card"
+    }
+  }
+}

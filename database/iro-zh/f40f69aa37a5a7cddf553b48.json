@@ -1,0 +1,33 @@
+{
+  "revision": 56644,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "增加 HP 回收量",
+    "类型 : | 被动技能",
+    "级别 : | 10",
+    "先决条件",
+    "无",
+    "Increase HP Recovery (Alt: Increase Recuperative Power) is a 1st class passive skill available as Swordman and 超级初学者.",
+    "效果",
+    "在用户不移动时,每10秒允许自动恢复额外的 HP 。 这种技能也提高了疗效(HP)的效能.",
+    "等级 | HP 恢复 | H. 道具 收益/ (HP)",
+    "基质Regen | 推荐书。 奖金",
+    "1 | 5 | 0.2% | 10%",
+    "2 | 10 | 0.4% | 20%",
+    "3 | 15 | 0.6% | 30%",
+    "4 | 20 | 0.8% | 40%",
+    "5 | 25 | 1.0% | 50%",
+    "6 | 30 | 1.2% | 60%",
+    "7 | 35 | 1.4% | 70%",
+    "8 | 40 | 1.6% | 80%",
+    "9 | 45 | 1.8% | 90%",
+    "10 | 50 | 2.0% | 100%",
+    "备注",
+    "愈合项目效力的提高,与VIT的增加相加.",
+    "如果不允许正常的HP再生,则不恢复HP(即用户超重).",
+    "HP 将会被补充, 只要用户不从它所在的任意单元格中移动。 This means if they attack a 魔物 for twenty seconds while staying on the same cell, some of their HP will be restored twice.",
+    "应用程序",
+    "这种技巧有助于剑客班的存活;它赋予他们将大量HP从消耗药剂恢复到其他许多班次的寿命的能力,或者进一步在击打困难的魔物时占优势.",
+    "/"
+  ]
+}

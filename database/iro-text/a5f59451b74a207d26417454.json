@@ -1,0 +1,553 @@
+{
+  "url": "https://irowiki.org/wiki/Crescive_Bolt",
+  "revision": 85886,
+  "history": "https://irowiki.org/wiki/Crescive_Bolt?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Crescive Bolt"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 47 ~ 65"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.7 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.35 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 11 cells"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Arrow"
+    ],
+    [
+      "tr",
+      "AP Generated: | 1 to 3 (see notes)"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Ranger Aimed Bolt Lv. 5"
+    ],
+    [
+      "p",
+      "Crescive Bolt (Alt: Crescive Bolt) is a 4th class offensive skill available to Windhawk."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Shoots an arrow infused with the power of the wind that inflicts Ranged Physical damage to a target once. This skill gains a damage bonus in exchange for increased SP cost every skill cast, stacking up to three times. This stack is removed if the player moves, has been pushed away from their location (such as from a Knockback effect), or if the user did not cast the skill again after 10 seconds (see notes below for more information). The amount of AP generated depends on this stack, starting at 1, but maxes out at 3 per cast."
+    ],
+    [
+      "li",
+      "This skill has a chance to inflict Critical damage, which applies half of the player's total Critical Damage bonus."
+    ],
+    [
+      "li",
+      "Damage increases additionally depending on the player's Base Level and CON, as well as its \"Stack Count\"."
+    ],
+    [
+      "li",
+      "If the buff Calamity Gale is active, this skill does 20% more damage as well as increasing damage against Brute and Fish race monsters by 50%."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK )"
+    ],
+    [
+      "tr",
+      "1 | 1300%"
+    ],
+    [
+      "tr",
+      "2 | 2200%"
+    ],
+    [
+      "tr",
+      "3 | 3100%"
+    ],
+    [
+      "tr",
+      "4 | 4000%"
+    ],
+    [
+      "tr",
+      "5 | 4900%"
+    ],
+    [
+      "tr",
+      "6 | 5800%"
+    ],
+    [
+      "tr",
+      "7 | 6700%"
+    ],
+    [
+      "tr",
+      "8 | 7600%"
+    ],
+    [
+      "tr",
+      "9 | 8500%"
+    ],
+    [
+      "tr",
+      "10 | 9400%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + (CON × 10)) × (1 + (Stack_Count × 0.1)) × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h2",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill will increase in damage by 10% and SP Cost by 20 each time it is used, up to 3 times, if the user has not moved from their location while casting the skill in succession and it has less than 10 seconds. Once the stack has reached maximum, the AP regen becomes 3 on the succeeding skill casts."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by:"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400453.png Invicible Crest Hat [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "400142.png Thanatos Shooter Helmet-LT [1]"
+    ],
+    [
+      "li",
+      "When equipped with 700029.png Thanatos Bow-AD [2]:"
+    ],
+    [
+      "li",
+      "If enchanted with 311370.png Gray Spell (Shooter) Lv 1, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If enchanted with 311371.png Gray Spell (Shooter) Lv 2, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If enchanted with 311372.png Gray Spell (Shooter) Lv 3, increases damage by 25%."
+    ],
+    [
+      "li",
+      "When equipped with 490660.png Memento Mind (Wind Hawk) [1]:"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level of weapon is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "400608.png Furious Crown (Windhawk) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 4%."
+    ],
+    [
+      "li",
+      "When equipped with 700101.png Furious Tornado Bow [2], increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450293.png Ceres Leather Armor-LT [1]"
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "700029.png Thanatos Bow-AD [2]"
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 490642.png Memento Mori (Wind Hawk) [1]:"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "700065.png Angel Wing Bow [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400384.png Crown of Good and Evil (Windhawk) [1]:"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 312014.png Good Spell, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 490808.png Ring of Good (Windhawk) [1]:"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If weapon is +10 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 20% and reduces cooldown by 0.2 seconds."
+    ],
+    [
+      "li",
+      "When headgear is enchanted with 312014.png Good Spell, has a 40% chance to auto-cast this skill on the target at Lv.1 (or if a higher level is learned, auto-casts the learned level instead) when casting Gale Storm."
+    ],
+    [
+      "li",
+      "700023.png Poenitentia Nervus [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 12%."
+    ],
+    [
+      "li",
+      "When equipped with 400469.png Poenetentia Purity Crown [1]:"
+    ],
+    [
+      "li",
+      "Increases damage by 8% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "When equipped with 490771.png Falcon Claw [1]:"
+    ],
+    [
+      "li",
+      "If weapon is +10 or higher, increases damage by 35%."
+    ],
+    [
+      "li",
+      "When equipped with 490772.png Poenitentia Ring (Wind Hawk) [1]:"
+    ],
+    [
+      "li",
+      "If weapon is +10 or higher, has a 40% chance to auto-cast this skill on the target at Lv.5 when casting Aimed Bolt."
+    ],
+    [
+      "li",
+      "700101.png Furious Tornado Bow [2]"
+    ],
+    [
+      "li",
+      "If user's Base Level is 220 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490471.png Ring of Artemis [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "490771.png Falcon Claw [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 25%."
+    ],
+    [
+      "li",
+      "490772.png Poenitentia Ring (Wind Hawk) [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 25%."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "24912.png Crescive Shadow Armor"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "24913.png Crescive Shadow Shoes"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "700032.png Vivatus Fides Aiming Bow [2] + 400199.png Helm of Faith II (Ranger) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "700046.png Scarlet Dragon Leather Bow-LT [2] + 490153.png Heroic Token (Windhawk) [1]"
+    ],
+    [
+      "li",
+      "If refine level of weapon is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "700109.png Divine Bow Gandiva [2] + 490471.png Ring of Artemis [1]"
+    ],
+    [
+      "li",
+      "If refine level of weapon is +13 or higher, increases damage by 30%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "July 8th, 2025 (Mass Skill Rebalance)"
+    ],
+    [
+      "li",
+      "Increase base damage from 2000% ATK to 3400% ATK based on Level 10."
+    ],
+    [
+      "li",
+      "SP cost reduced:"
+    ],
+    [
+      "li",
+      "Old: 50 + (Skill Level × 5)"
+    ],
+    [
+      "li",
+      "New: 65 at Level 10"
+    ],
+    [
+      "li",
+      "Global delay reduced from 0.5 seconds to 0.3 seconds."
+    ],
+    [
+      "li",
+      "When reaching 3 stacks of the consecutive attack buff, the duration of the buff will be refreshed when reusing the skill."
+    ],
+    [
+      "li",
+      "July 8th, 2025 (Mass Skill Rebalance)"
+    ],
+    [
+      "li",
+      "Increase base damage from 3400% ATK to 9400% ATK based on Level 10."
+    ],
+    [
+      "li",
+      "Cooldown increased from 0.15 seconds to 0.35 seconds."
+    ],
+    [
+      "li",
+      "Global delay increased from 0.3 seconds to 0.7 seconds."
+    ],
+    [
+      "h2",
+      "Future Changelog"
+    ],
+    [
+      "li",
+      "iRO: Not Yet Implemented"
+    ],
+    [
+      "li",
+      "Damage formula changed ???."
+    ],
+    [
+      "li",
+      "Sound effect changed."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

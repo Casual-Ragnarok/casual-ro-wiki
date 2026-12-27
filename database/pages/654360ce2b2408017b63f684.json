@@ -1,0 +1,353 @@
+{
+  "sections": [
+    {
+      "title": "Related Links",
+      "anchor": "Related_Links"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Blacksmith_Job_Change_Guide",
+    "Merchant",
+    "Blacksmith",
+    "Alberta",
+    "Status_Effects",
+    "Hammer_Fall",
+    "Stun",
+    "Skills",
+    "Increase_AGI",
+    "Geffen",
+    "DEF",
+    "Weapon_Level",
+    "Refinement_System",
+    "Aldebaran",
+    "Zeny",
+    "Vending",
+    "Discount",
+    "Enlarge_Weight_Limit",
+    "Mammonite",
+    "Overcharge",
+    "Kafra",
+    "Wind",
+    "Water",
+    "Crazy_Uproar",
+    "Change_Cart",
+    "Einbroch",
+    "DEX"
+  ],
+  "step_index": [
+    {
+      "section": "",
+      "order": 1,
+      "coordinates": [
+        [
+          "Geffen",
+          "179",
+          "61"
+        ],
+        [
+          "geffen_in",
+          "110",
+          "169"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/Geffen.png",
+        "https://db.irowiki.org/image/map/normal/geffen_in.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 2,
+      "coordinates": [
+        [
+          "Alberta",
+          "117",
+          "41"
+        ],
+        [
+          "alberta_in",
+          "174",
+          "22"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/Alberta.png",
+        "https://db.irowiki.org/image/map/normal/alberta_in.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 3,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 4,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 5,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 6,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 7,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 8,
+      "coordinates": [
+        [
+          "Morocc",
+          "94",
+          "132"
+        ]
+      ],
+      "links": [],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/Morocc.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 9,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/Geffen.png",
+      "alt": "Geffen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/geffen_in.png",
+      "alt": "geffen_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/Alberta.png",
+      "alt": "Alberta.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta_in.png",
+      "alt": "alberta_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/Comodo.png",
+      "alt": "Comodo.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/Geffen.png",
+      "alt": "Geffen.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/Izlude.png",
+      "alt": "Izlude.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/Payon.png",
+      "alt": "Payon.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/Morocc.png",
+      "alt": "Morocc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/Morocc.png",
+      "alt": "Morocc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "999": "Steel"
+      },
+      "condition": "30 Steel (Job Level 50) -OR- 5 Steel (Job Level < 50)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Blacksmith_Job_Change_Guide(Classic)",
+  "revision": 62546,
+  "fetched": "2026-12-26T18:18:48+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "40"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Merchant"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "30 Steel (Job Level 50) -OR- 5 Steel (Job Level < 50)"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Jobchange to Blacksmith"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "Geffen",
+      179,
+      61
+    ],
+    [
+      "geffen_in",
+      110,
+      169
+    ],
+    [
+      "Alberta",
+      117,
+      41
+    ],
+    [
+      "alberta_in",
+      174,
+      22
+    ],
+    [
+      "Comodo",
+      158,
+      342
+    ],
+    [
+      "Geffen",
+      46,
+      164
+    ],
+    [
+      "Izlude",
+      69,
+      181
+    ],
+    [
+      "Payon",
+      214,
+      79
+    ],
+    [
+      "Morocc",
+      27,
+      112
+    ],
+    [
+      "Morocc",
+      94,
+      132
+    ]
+  ],
+  "entities": {
+    "item": {
+      "999": "Steel",
+      "1516": "Sword Mace",
+      "717": "Blue Gemstones?",
+      "1551": "Bible",
+      "2311": "Mink Coat",
+      "1019": "Trunks",
+      "2280": "Sakkat",
+      "909": "Jellopy",
+      "1163": "Claymore",
+      "1002": "Iron Ore",
+      "998": "Iron",
+      "511": "Green Herb",
+      "919": "Animal Skin",
+      "1122": "Ring Pommel Saber",
+      "2212": "Eye Patch",
+      "1713": "Arbalest Bow",
+      "930": "Rotten Bandage",
+      "1610": "Arc Wand",
+      "1001": "Star Dust",
+      "932": "Skel-Bone",
+      "912": "Zargon",
+      "1219": "Gladius",
+      "1003": "Coal",
+      "935": "Shell",
+      "990": "Red Blood",
+      "1119": "Tsurugi",
+      "994": "Flame Heart",
+      "1005": "Hammer of Blacksmith"
+    },
+    "monster": {
+      "1206": "Anolian",
+      "4092": "Skel Worker"
+    }
+  }
+}

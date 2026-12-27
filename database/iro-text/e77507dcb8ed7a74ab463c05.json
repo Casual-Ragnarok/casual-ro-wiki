@@ -1,0 +1,193 @@
+{
+  "url": "https://irowiki.org/wiki/Sound_Blend",
+  "revision": 82712,
+  "history": "https://irowiki.org/wiki/Sound_Blend?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Sound Blend"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 68 + (Skill Level x 12)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.15 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 second"
+    ],
+    [
+      "tr",
+      "Duration: | 10 ~ 20 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Status | Sonic Brand"
+    ],
+    [
+      "tr",
+      "Weapon : | Instrument or Whip"
+    ],
+    [
+      "tr",
+      "AP Generated: | 1 ~ 2"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Maestro / Wanderer Metallic Sound Lv. 5"
+    ],
+    [
+      "p",
+      "Sound Blend (Alt: Sound Blend) is a 4th class active skill available as Troubadour and Trouvere."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts magical damage and Sonic Brand status to the target."
+    ],
+    [
+      "li",
+      "The Sonic Brand duration depends on the skill level and inflicts damage before it explodes."
+    ],
+    [
+      "li",
+      "Element depends on the equipped Arrow."
+    ],
+    [
+      "li",
+      "Targets marked with Sonic Brand will receive more damage from -"
+    ],
+    [
+      "li",
+      "Reverberation"
+    ],
+    [
+      "li",
+      "Metallic Sound"
+    ],
+    [
+      "li",
+      "Rose Blossom"
+    ],
+    [
+      "li",
+      "Rhythm Shooting"
+    ],
+    [
+      "tr",
+      "Level | Damage ( MATK ) | Duration (in seconds) | AP Generated"
+    ],
+    [
+      "tr",
+      "1 | 120% | 10 | 1"
+    ],
+    [
+      "tr",
+      "2 | 240%"
+    ],
+    [
+      "tr",
+      "3 | 360% | 15"
+    ],
+    [
+      "tr",
+      "4 | 480% | 2"
+    ],
+    [
+      "tr",
+      "5 | 600% | 20"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [((Base_Damage + 5 × SPL) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "570036.png Crime Violin [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400385.png Crown of Good and Evil (Trouvere & Troubadour) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When enchanted with 312021.png Evil Spell, increases damage by 20%."
+    ],
+    [
+      "li",
+      "580037.png Crime Whip [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400385.png Crown of Good and Evil (Trouvere & Troubadour) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When enchanted with 312021.png Evil Spell, increases damage by 20%."
+    ]
+  ]
+}

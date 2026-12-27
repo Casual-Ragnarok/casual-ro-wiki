@@ -1,0 +1,124 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Arch_Bishop",
+    "Coluseo_Heal",
+    "Max_HP",
+    "Undead",
+    "Frenzy"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/1/1d/Renovatio.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Renovatio.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bc/Renovatio_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Renovatio_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2e/I_Renovatio.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Renovatio.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Renovatio",
+  "revision": 67506,
+  "fetched": "2026-12-26T18:58:59+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "4"
+      ],
+      [
+        "",
+        "SP Cost",
+        "200 + (Skill Level × 40)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "3 seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "60 + (Skill Level × 30) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "31x31"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "2990": "Pendant Of Harmony"
+    }
+  }
+}

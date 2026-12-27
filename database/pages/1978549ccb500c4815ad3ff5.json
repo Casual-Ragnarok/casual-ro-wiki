@@ -1,0 +1,119 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Effects",
+    "Divest",
+    "Status_Icons",
+    "Rogue",
+    "Divest_Weapon",
+    "Shadow_Chaser",
+    "PvM",
+    "DEX",
+    "LUK",
+    "INT",
+    "Manhole",
+    "Full_Strip"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/b/b4/Clockimportant.png/30px-Clockimportant.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Clockimportant.png",
+      "variants": "/w/images/thumb/b/b4/Clockimportant.png/60px-Clockimportant.png 2x",
+      "original": "https://irowiki.org/w/images/b/b4/Clockimportant.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/ae/Divest_Accessory.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Divest_Accessory.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/ab/Divest_Accessory_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Divest_Accessory_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/39/I_Divest_Accessory.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Divest_Accessory.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Divest_Accessory",
+  "revision": 64057,
+  "fetched": "2026-12-26T18:28:48+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "SP Cost",
+        "12 + (Skill Level x 3)"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "[50 + (Skill Level x 10)] seconds (modified)"
+      ],
+      [
+        "",
+        "Target",
+        "All Entity"
+      ],
+      [
+        "",
+        "Range",
+        "3 cells"
+      ],
+      [
+        "",
+        "Status",
+        "Divest"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {}
+}

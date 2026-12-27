@@ -17,9 +17,25 @@ assert not any('%2F' in r['url'] for r in rows)
 assert all(r['facts']['revision']>0 for r in rows if 'facts' in r)
 print('Reference data checks passed')
 
+assert not any(r['id'] in ('iro.link.Guide','iro.link.Talk') for r in rows)
+for k in ('2018_Talk_Like_a_Pirate_Day:_The_Gilded_Galapagos','2019_Talk_Like_a_Pirate_Day:_The_Gilded_Galapagos','Guide:Beginner_Tips'):
+    assert next(r for r in rows if r['id']=='iro.link.'+k)['reading']['zhBlocks']>3
+skill_pages={r['id'][9:]:r for r in rows if r['id'].startswith('iro.link.')}
+dictionary=wiki.read('sources/zh-CN/skills.json')
+for key,skill in wiki.read('sources/zh-CN/iro-skill-ids.json').items():
+    assert skill_pages[key]['zhTitle']==dictionary[str(skill)],key
+for key,title in wiki.read('sources/zh-CN/iro-guides.json').items():
+    assert skill_pages[key]['zhTitle']==title,key
 # The offline page and Bot must use the same, complete sequence without the source website.
 from npc_tools import guide_search
 import json
+performance=next(r for r in rows if r['id']=='iro.link.Performance_Skills')
+assert performance['reading']['blocks']==23 and performance['reading']['zhBlocks']==23
+assert (wiki.ROOT/performance['reading']['path']).read_text(encoding='utf8').count('href="../../guides.html?id=iro.link.')==23
+assert not wiki.read('sources/coverage.json')['walkthroughs']['missing_job_guides']
+for name,code in [('浪姬舞者',4069),('符文骑士',4054),('咒术士',4055),('魅影追踪者',4072)]:
+    assert guide_search(name+'转职',1)[0]['id']=='kr.job.'+str(code)
+assert '想离开星辰之房' in guide_search('npc/jobs/2-1e/StarGladiator.txt job_star 161,33',1,7)[0]['walkthrough']['steps'][0]
 walks=[w for r in rows for w in r.get('walkthroughs',[])]
 assert len(walks)==wiki.read('sources/coverage.json')['walkthroughs']['routes']
 for w in walks:
@@ -47,6 +63,8 @@ assert '熔矿炉' in guide_search('npc/merchants/refine.txt',1,2)[0]['walkthrou
 assert '雷赐' in guide_search('npc/quests/counteragent_mixture.txt',1,6)[0]['walkthrough']['steps'][0]
 assert '红豹乔' in guide_search('影狼转职',1,5)[0]['walkthrough']['steps'][0]
 assert guide_search('魂灵师转职',1)[0]['walkthrough']['total']==8
+assert '#6008' in guide_search('本服新手岛最初的战斗',1,3)[0]['walkthrough']['steps'][0]
+assert '#12324 × 10' in guide_search('本服依斯鲁得导览人员的礼物',1,3)[0]['walkthrough']['steps'][0]
 bard=next(r for r in rows if r['id']=='kr.job.19')
 assert len(bard['images'])==16 and all(i.get('local') and '原文图' not in i['alt'] for i in bard['images'])
 assert '第三个区域' in guide_search('国际服兽人的记忆',1,4)[0]['walkthrough']['steps'][0]

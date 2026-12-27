@@ -9,7 +9,7 @@ from localize import NAMES, guide, export, prepare
 
 GROUPS = {
     'jobs': ['职业相关', '转职', '一转', '二转', '三转', '四转', '扩展职业'],
-    'skills': ['任务技能'], 'instances': ['副本相关'], 'recipes': ['配药', '技能制作'],
+    'skills': ['任务技能','技能资料'], 'instances': ['副本相关'], 'recipes': ['配药', '技能制作'],
 }
 
 
@@ -25,7 +25,7 @@ def build():
     for r in guides:
         group = next((k for k, cats in GROUPS.items() if r['category'] in cats), 'quests')
         title = r['title']
-        if 'event' in title.lower():
+        if r['category']=='活动相关' or 'event' in title.lower():
             group = 'events'
         elif 'episode' in title.lower():
             group = 'episodes'
@@ -57,6 +57,10 @@ def build():
             label = ('MVP ' if category == 'MvpDrops' else '') + f'{int(rate)/100:g}%'
             links['item',item]['掉落魔物'].append([mob,label])
             links['monster',mob]['掉落道具'].append([item,label])
+        for item,mob,rate,q in c.execute("SELECT item,mob,rate,quest FROM quest_drop ORDER BY quest,mob,item"):
+            label=f'#{q} · {rate/100:g}%'
+            links['item',item]['任务限定魔物'].append([mob,label])
+            links['monster',mob]['任务限定掉落'].append([item,label])
         en_items = {i:[title] for i,title in c.execute("SELECT id,title FROM records WHERE src='ra' AND kind='item'")}
         for src, k, id_, title, body in c.execute("SELECT src,kind,id,title,body FROM records WHERE kind NOT IN ('guide','guides') ORDER BY src,kind,id"):
             d = json.loads(body)

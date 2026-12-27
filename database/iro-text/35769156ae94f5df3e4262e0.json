@@ -1,0 +1,265 @@
+{
+  "url": "https://irowiki.org/wiki/Terra_Drive",
+  "revision": 82668,
+  "history": "https://irowiki.org/wiki/Terra_Drive?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Terra Drive"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 80 + (Skill Level × 4)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 2 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 9x9"
+    ],
+    [
+      "tr",
+      "Property | Earth"
+    ],
+    [
+      "tr",
+      "Status | Crystallized"
+    ],
+    [
+      "tr",
+      "AP Generated: | 5"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Elemental Master Magic Book Mastery Lv. 2"
+    ],
+    [
+      "p",
+      "Terra Drive (Alt: Terra Drive) is a 4th class offensive skill available as Elemental Master."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Makes the ground soar in the targeted area of 9x9 cells, inflicting Earth elemental magic damage."
+    ],
+    [
+      "li",
+      "Can inflict Crystallized status."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( MATK ) | Base Damage ( Terremotus summoned) | Crystallized Chance"
+    ],
+    [
+      "tr",
+      "1 | 1,250% | 5,250% | 50%"
+    ],
+    [
+      "tr",
+      "2 | 2,500% | 7,000% | 60%"
+    ],
+    [
+      "tr",
+      "3 | 3,750% | 8,750% | 70%"
+    ],
+    [
+      "tr",
+      "4 | 5,000% | 10,500% | 80%"
+    ],
+    [
+      "tr",
+      "5 | 6,250% | 12,250% | 90%"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [(Base_Damage + 5 x SPL) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400662.png Furious Crown (Elemental Master) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 4%."
+    ],
+    [
+      "li",
+      "When equipped with 540091.png Furious Grimoire [2], increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450411.png Tir na nog [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "540091.png Furious Grimoire [2]"
+    ],
+    [
+      "li",
+      "If user's base level is 220 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "540060.png Blessed Bible [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400377.png Crown of Good and Evil (Elemental Master) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When enchanted with 312014.png Good Spell, increases damage by 20%."
+    ],
+    [
+      "li",
+      "540014.png Poenitentia Codex [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 12%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490359.png Lord of Elemental [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "490453.png Elemental Jewel [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "550045.png Shadow Staff-LT [2] + 490171.png Heroic Token (Elemental Master) [1]"
+    ],
+    [
+      "li",
+      "If refine level of weapon is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Skills"
+    ],
+    [
+      "li",
+      "Summon Elemental Terremotus"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ]
+  ]
+}

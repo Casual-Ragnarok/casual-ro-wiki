@@ -1,0 +1,821 @@
+{
+  "url": "https://irowiki.org/wiki/Adoramus",
+  "revision": 83006,
+  "history": "https://irowiki.org/wiki/Adoramus?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Adoramus"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 24 + (Skill Level × 6)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 2.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7 ~ 11x11"
+    ],
+    [
+      "tr",
+      "Property | Holy"
+    ],
+    [
+      "tr",
+      "Status | Blind"
+    ],
+    [
+      "tr",
+      "Catalyst: | 717.png Blue Gemstone"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Priest Magnus Exorcismus Lv. 1 Arch Bishop Judex Lv. 5 Ancilla Lv. 1"
+    ],
+    [
+      "p",
+      "Adoramus (Alt: Adoramus) is a 3rd class offensive skill available as Arch Bishop."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Holy property Magic Damage to a single target and to all enemies around the target."
+    ],
+    [
+      "li",
+      "It has a chance of applying the effects of Decrease AGI and leaving them Blind."
+    ],
+    [
+      "li",
+      "Each cast consumes 717.png Blue Gemstone unless there is another Acolyte class character adjacent to the caster, who will also incur an SP cost instead."
+    ],
+    [
+      "li",
+      "Under the effects of 12333.png Ancilla, the skill property is converted to Neutral."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( MATK ) | Blind / Decrease AGI Chance | Area of Effect | SP Cost (to other Acolyte )"
+    ],
+    [
+      "tr",
+      "1 | 550% | 4% | 7x7 | 2"
+    ],
+    [
+      "tr",
+      "2 | 800% | 8% | 4"
+    ],
+    [
+      "tr",
+      "3 | 1,050% | 12% | 6"
+    ],
+    [
+      "tr",
+      "4 | 1,300% | 16% | 8"
+    ],
+    [
+      "tr",
+      "5 | 1,550% | 20% | 10"
+    ],
+    [
+      "tr",
+      "6 | 1,800% | 24% | 12"
+    ],
+    [
+      "tr",
+      "7 | 2,050% | 28% | 11x11 | 14"
+    ],
+    [
+      "tr",
+      "8 | 2,300% | 32% | 16"
+    ],
+    [
+      "tr",
+      "9 | 2,550% | 36% | 18"
+    ],
+    [
+      "tr",
+      "10 | 2,800% | 40% | 20"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [Base_Damage × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "pre",
+      "Chance of Effect = [Base_Chance_of_Effect + (JobLv ÷ 2)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of 10 hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "li",
+      "This skill now does not affect targets on Magnetic Earth."
+    ],
+    [
+      "li",
+      "Example of how SP cost works if an Acolyte class is next to caster:"
+    ],
+    [
+      "li",
+      "Casting AdoramusLv. 1 will require the caster 30 SP and the acolyte 2 SP, but no one uses any Blue Gemstone."
+    ],
+    [
+      "li",
+      "Casting AdoramusLv. 10 will require the caster 84 SP and the acolyte 20 SP, but no one uses any Blue Gemstone."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "h5",
+      "Upper"
+    ],
+    [
+      "li",
+      "19469.png Sacred Crown"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 15."
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "Reduces Variable Casting Time by 5% per level of Oratio known."
+    ],
+    [
+      "li",
+      "If upgrade level is +7 or higher, increases damage by an additional 30%."
+    ],
+    [
+      "li",
+      "If upgrade level is +9 or higher, increases damage by an additional 50%."
+    ],
+    [
+      "li",
+      "19480.png Circlet of Time(Archbishop) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 20%."
+    ],
+    [
+      "li",
+      "400189.png Helm of Faith(Archbishop) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 550024.png Adulter Fides Wand [2] OR 550029.png Vivatus Fides Wand [2], increases damage by 5% for every 3 refine levels of weapon."
+    ],
+    [
+      "h5",
+      "Middle"
+    ],
+    [
+      "li",
+      "400113.png Victory Wing Ear"
+    ],
+    [
+      "li",
+      "When learned AdoramusLv. 10, casting does not consume blue gemstone."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450291.png Amazing Grace [1]"
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "15095.png Hero Judgement Shawl [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 32222.png Brooch of Hero [1], increases damage by 5% per refine level of armor."
+    ],
+    [
+      "li",
+      "450297.png Venus Feather Armor-LT [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "590003.png Saint Mace [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine level, increases damage by 5%."
+    ],
+    [
+      "li",
+      "16089.png Ultio-OS [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 480088.png Ultio Magic Cloak [1] -"
+    ],
+    [
+      "li",
+      "If refine level of weapon is +12 or higher, reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 480428.png Ultio Magic Cloak-LT [1] -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 20%."
+    ],
+    [
+      "li",
+      "590012.png Awakened Saint Hall [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine level, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "16099.png Rubber Hammer [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "26165.png Royal Cleric Staff [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "590044.png Ultio-OSAD [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "When equipped with 480428.png Ultio Magic Cloak-LT [1] -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 400265.png Phantom Cap-LT [1], increases damage by 5% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "2057.png Adorare Staff [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped with 400118.png Biolab Cancer Diadem [1], for every refine level of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When enchanted with 29599.png Margaretha's Memory, for every 3 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "550024.png Adulter Fides Wand [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "590030.png Saint Mace-LT [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine level, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "550029.png Vivatus Fides Wand [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "550020.png Poenitentia Crystallum [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine level, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by additional 30%."
+    ],
+    [
+      "li",
+      "When equipped with 400482.png Poenetentia Glory Crown [1]"
+    ],
+    [
+      "li",
+      "Reduce cooldown by 1 second."
+    ],
+    [
+      "li",
+      "For every 2 refine level of weapon, increases damage by 10%."
+    ],
+    [
+      "h5",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470270.png Zodiac Boots(Acolyte) [1]"
+    ],
+    [
+      "li",
+      "For every 4 refine level, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When weapon is enchanted with 29599.png Margaretha's Memory, reduces cooldown by 1.5 seconds."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490118.png Ring of Adoramus [1]"
+    ],
+    [
+      "li",
+      "For every 3 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "300115.png Magic-poisoned Sanare Card"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 27308.png Heart Hunter Sanare Card and 300093.png Papila Ruba Card"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of shoes, increases damage by 5%."
+    ],
+    [
+      "li",
+      "4685.png True Margaretha Sorin Card"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "When compounded to a level 4 weapon, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Shadows"
+    ],
+    [
+      "li",
+      "24492.png Adoramus Shadow Pendant"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine level, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24493.png Adoramus Shadow Earring"
+    ],
+    [
+      "li",
+      "Reduces SP consumption by 2%."
+    ],
+    [
+      "li",
+      "For every 2 refine level, reduces SP consumption by 1%."
+    ],
+    [
+      "li",
+      "24491.png Adoramus Shadow Weapon + 24492.png Adoramus Shadow Pendant + 24493.png Adoramus Shadow Earring"
+    ],
+    [
+      "li",
+      "For every 2 collective refine levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "24305.png Arch Bishop Shadow Shield"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every refine level, increases damage by an 5%."
+    ],
+    [
+      "li",
+      "When equipped with 24292.png Arch Bishop Shadow Weapon, reduces cooldown by 1 second."
+    ],
+    [
+      "h4",
+      "Enchants"
+    ],
+    [
+      "li",
+      "310151.png Automatic Orb (Magnusmus)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310540.png Wolf Orb (Magnus Adoramus)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29516.png Arch Bishop Stone(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 29513.png High Priest Stone(Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 29514.png High Priest Stone(Middle), reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "When equipped with 29515.png High Priest Stone(Lower), reduces fixed casting time by 0.5 seconds."
+    ],
+    [
+      "li",
+      "When equipped with 311357.png Archbishop Stone (Middle), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "Amistr Beret & Holy Stick Set"
+    ],
+    [
+      "li",
+      "Increases damage by 30% for every 2 upgrade level of Holy Stick."
+    ],
+    [
+      "li",
+      "Brooch of Hero & Hero Judgement Shawl Set"
+    ],
+    [
+      "li",
+      "Increases damage by 5% per upgrade level of the armor."
+    ],
+    [
+      "li",
+      "Holy Stick & Shoes of Punishment Set"
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 5% per level of Oratio known."
+    ],
+    [
+      "li",
+      "Increases damage by 10% per level of Lauda Ramus, Lauda Agnus, and Clearance known."
+    ],
+    [
+      "li",
+      "If Holy Stick [1] upgrade level is +9 or higher, increases damage by an additional 20%."
+    ],
+    [
+      "li",
+      "Judgement Set and Judgement (Empowered) Set"
+    ],
+    [
+      "li",
+      "Increases damage by 200%"
+    ],
+    [
+      "li",
+      "Increases SP cost by 30."
+    ],
+    [
+      "li",
+      "450026.png Noblesse Adora Robe [1] + 480014.png Noblesse Magic Manteau [1] + 470017.png Noblesse Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490015.png Noblesse Magic Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450060.png Imperial Adora Robe [1] + 480017.png Imperial Magic Manteau [1] + 470019.png Imperial Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490018.png Imperial Magic Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450094.png Grace Adora Robe [1] + 480019.png Grace Magic Manteau [1] + 470021.png Grace Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When further equipped with 490020.png Grace Magic Ring [1], increases damage by 10%."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2021 skill updates."
+    ],
+    [
+      "h2",
+      "Etymology"
+    ],
+    [
+      "li",
+      "Adoramus is Latin for \"we adore\" or \"we worship\". In religious contexts, it used to express reverence or deep respect."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "December 15th, 2021"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [(500 + (Skill Level x 100)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "New: [(330 + (Skill Level x 70)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "Area of effect changed."
+    ],
+    [
+      "li",
+      "Old: Single target."
+    ],
+    [
+      "li",
+      "New: 7x7 at level 1 ~ 6, 11x11 at level 7 ~ 10."
+    ],
+    [
+      "li",
+      "Does not affect targets on Magnetic Earth."
+    ],
+    [
+      "li",
+      "0.5s fixed casting time added."
+    ],
+    [
+      "li",
+      "Cooldown increased from 2 seconds to 2.5 seconds."
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [(330 + (Skill Level x 70)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "New: [(300 + (Skill Level x 250)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "After consuming 12333.png Ancilla, element is converted to Neutral for 60 seconds."
+    ]
+  ]
+}

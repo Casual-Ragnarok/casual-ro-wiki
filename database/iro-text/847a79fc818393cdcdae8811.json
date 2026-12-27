@@ -1,0 +1,197 @@
+{
+  "url": "https://irowiki.org/wiki/Talisman_of_Blue_Dragon",
+  "revision": 82638,
+  "history": "https://irowiki.org/wiki/Talisman_of_Blue_Dragon?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Talisman of Blue Dragon"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 37 + (Skill Level x 5)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Ammunition | 1 1000563.png Soul Talisman"
+    ],
+    [
+      "tr",
+      "AP Generated: | 2"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Soul Ascetic Talisman of Soul Stealing Lv. 1"
+    ],
+    [
+      "p",
+      "Talisman of Blue Dragon (Alt: Talisman of Blue Dragon) is a 4th expanded class active skill available as Soul Ascetic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Throws an amulet imbued the power of Cheongnyong, guardian deity of the east, to the target and inflicts Neutral elemental magic damage to it and apply Blessing of the East effect to yourself."
+    ],
+    [
+      "li",
+      "Inflicts more damage when the caster is under the effect of Blessing of the Four Directions."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the Talisman Mastery, the caster's Base Level and SPL."
+    ],
+    [
+      "li",
+      "The damage element is according on the used Mild Wind."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Under Blessing of Four Directions | Bonus Damage (Talisman Lvl) Multiplier"
+    ],
+    [
+      "tr",
+      "1 | 900 | 1,350 | 15"
+    ],
+    [
+      "tr",
+      "2 | 1,800 | 2,700 | 30"
+    ],
+    [
+      "tr",
+      "3 | 2,700 | 4,050 | 45"
+    ],
+    [
+      "tr",
+      "4 | 3,600 | 5,400 | 60"
+    ],
+    [
+      "tr",
+      "5 | 4,500 | 6.750 | 75"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [((Base_Damage + ((Talisman Mastery Lvl) x Bonus Damage Multiplier)) + 5 × SPL) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400644.png Spiritual Crown [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450404.png Bougainvillea [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490481.png Five Elements Sealing Talisman [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Costume"
+    ],
+    [
+      "li",
+      "313361.png Soul Ascetic Stone (Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 311466.png Soul Reaper Stone (Upper), increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "550068.png Spirit Pendulum-LT [2] + 490186.png Heroic Token (Soul Ascetic) [1]"
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

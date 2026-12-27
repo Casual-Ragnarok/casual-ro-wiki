@@ -1,0 +1,285 @@
+{
+  "url": "https://irowiki.org/wiki/Earth_Spike",
+  "revision": 67430,
+  "history": "https://irowiki.org/wiki/Earth_Spike?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Earth Spike"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 10 + (Skill Level × 2)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.2 + (Skill Level × 0.2) seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.7 + (Skill Level × 0.5) seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | [0.9 + (Skill Level × 0.1) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Property | Earth"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mage ) Stone Curse Lv. 1, ( Super Novice ) Quest , ( Sage ) Endow Quake Lv. 1"
+    ],
+    [
+      "p",
+      "Earth Spike (Alt: Earth Spike) is a 2nd class offensive skill available as Wizard, High Wizard, Sage, Scholar and expanded Super Novice."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Commands the ground beneath a single target to rise into spikes, where each spike will inflict 200% Earth property magic damage."
+    ],
+    [
+      "tr",
+      "Level | Hits Inflicted | Cast Time | Cast Delay | SP Cost"
+    ],
+    [
+      "tr",
+      "Fixed | Variable"
+    ],
+    [
+      "tr",
+      "1 | 1 | 0.4s | 1.2s | 1.0s | 12"
+    ],
+    [
+      "tr",
+      "2 | 2 | 0.6s | 1.7s | 1.1s | 14"
+    ],
+    [
+      "tr",
+      "3 | 3 | 0.8s | 2.2s | 1.2s | 16"
+    ],
+    [
+      "tr",
+      "4 | 4 | 1.0s | 2.7s | 1.3s | 18"
+    ],
+    [
+      "tr",
+      "5 | 5 | 1.2s | 3.2s | 1.4s | 20"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Despite the animation, all damage is connected in one single bundle."
+    ],
+    [
+      "li",
+      "This skill is the only single-target spell (cast by players) capable of hitting hidden enemies. However, it must be cast while the enemy is still visible."
+    ],
+    [
+      "li",
+      "Since this is not a Bolt skill (despite being triggered by Vanilmirth's Caprice), it is completely unaffected by Double Bolt and cannot be used in conjunction with Spell Fist."
+    ],
+    [
+      "li",
+      "In addition to Level 1 Stone Curse, Sage classes also have a prerequisite of Level 1 Endow Quake while Super Novices have a prerequisite of doing the Expansion Quest instead. Wizard classes only require Level 1 Stone Curse."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "h4",
+      "Items"
+    ],
+    [
+      "li",
+      "Level 3 Earth Spike - Level 3; Once"
+    ],
+    [
+      "li",
+      "Level 5 Earth Spike - Level 5; Once"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "Earth Goddess Flower - Level 5; Usable"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "Elemental Sword - Level 3; Autocast on target when using Lightning Bolt"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "Earth Pedigree Book:"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "Increases damage by an additional 1% per upgrade level of the item."
+    ],
+    [
+      "li",
+      "Forest Staff [2] - Increases damage by 10% (Warlock only)."
+    ],
+    [
+      "li",
+      "Empowered Forest Staff [2] - Increases damage by 30% (Warlock only)."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "Forest Robe [2] - Reduces variable casting time by 1 second (Warlock only)."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "Elemental Boots [1]:"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "Increases damage by an additional 2% per upgrade level of the item."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "Magical Ring [1] - Increases damage by 1% for every 5 Base Levels."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "Pitman Card - Increases damage by 5%."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: Skill Level x 100%"
+    ],
+    [
+      "li",
+      "New: Skill Level x 200%"
+    ],
+    [
+      "li",
+      "Fixed casting time changed."
+    ],
+    [
+      "li",
+      "Old: (Skill Level × 0.112) seconds."
+    ],
+    [
+      "li",
+      "New: 0.2 + (Skill Level × 0.2) seconds."
+    ],
+    [
+      "li",
+      "Variable casting time changed."
+    ],
+    [
+      "li",
+      "Old: (Skill Level × 0.448) seconds."
+    ],
+    [
+      "li",
+      "New: 0.7 + (Skill Level × 0.5) seconds."
+    ],
+    [
+      "li",
+      "Global delay of skills reduced."
+    ],
+    [
+      "li",
+      "Old: [0.8 + (Skill Level × 0.2) seconds."
+    ],
+    [
+      "li",
+      "New: [0.9 + (Skill Level × 0.1) seconds."
+    ]
+  ]
+}

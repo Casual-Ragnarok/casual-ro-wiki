@@ -1,0 +1,573 @@
+{
+  "url": "https://irowiki.org/wiki/Triangle_Shot",
+  "revision": 81281,
+  "history": "https://irowiki.org/wiki/Triangle_Shot?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Triangle Shot"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20 + (Skill Level x 2)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.35 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.2 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 7 ~ 11 cells"
+    ],
+    [
+      "tr",
+      "Knock Back: | 3 cells"
+    ],
+    [
+      "tr",
+      "Weapon : | Bow"
+    ],
+    [
+      "tr",
+      "Ammunition: | 3 Arrows"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Rogue Double Strafe Lv. 7"
+    ],
+    [
+      "p",
+      "Triangle Shot is a 3rd class offensive skill available as Shadow Chaser."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Fires a triple shot against a single target, dealing damage."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Range | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 230% | 7 cells | 22"
+    ],
+    [
+      "tr",
+      "2 | 460% | 24"
+    ],
+    [
+      "tr",
+      "3 | 690% | 26"
+    ],
+    [
+      "tr",
+      "4 | 920% | 9 cells | 28"
+    ],
+    [
+      "tr",
+      "5 | 1,150% | 30"
+    ],
+    [
+      "tr",
+      "6 | 1,380% | 32"
+    ],
+    [
+      "tr",
+      "7 | 1,610% | 34"
+    ],
+    [
+      "tr",
+      "8 | 1,840% | 11 cells | 36"
+    ],
+    [
+      "tr",
+      "9 | 2,070% | 38"
+    ],
+    [
+      "tr",
+      "10 | 2,300% | 40"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + 3 x AGI) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed by"
+    ],
+    [
+      "li",
+      "700109.png Divine Bow Gandiva [2] + 490471.png Ring of Artemis [1]"
+    ],
+    [
+      "li",
+      "Enables Triangle ShotLv. 10, selectable."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "18975.png Old Shadow Handicraft [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 25%."
+    ],
+    [
+      "li",
+      "When equipped with 32242.png Old Detachments Ring, increases damage by 70%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "15176.png Vigilante Suit [1]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "450214.png Dark Triad [1]"
+    ],
+    [
+      "li",
+      "For every level of Triangle Shot learnt, increases damage by 7%."
+    ],
+    [
+      "li",
+      "15097.png Hero Hidden Cloth [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "450416.png Lycanthrope Armor [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 10%, upto Base Level 250."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "700069.png Triangle Disaster [1]"
+    ],
+    [
+      "li",
+      "For every base level, increases damage by 1%."
+    ],
+    [
+      "li",
+      "18180.png AC-B44-OS [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "700008.png Gula Gun [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "18184.png Rapid Fire [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 29603.png Gertie's Memory, increases damage by 7% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "When equipped with 400120.png Biolab Capricorn Crown [1], increases damage by 10% for every refine level of weapon."
+    ],
+    [
+      "li",
+      "18191.png Guardian Knight Crossbow [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "700056.png AC-B44-OSAD [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "700030.png Adulter Fides Crossbow [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "700033.png Vivatus Fides Crossbow [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "700022.png Poenitentia Tenon [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped with 400469.png Poenetentia Purity Crown [1], increases damage by 8% for every 2 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "480081.png Glotoneria [1]"
+    ],
+    [
+      "li",
+      "For every level of Maelstrom learnt, increases damage by 50%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "28379.png Shadow Ring [1]"
+    ],
+    [
+      "li",
+      "For every 3 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "490394.png Record of Thief vol.2 [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped by Shadow Chaser and with 490229.png Record of Thief [1], reduces variable casting time by 100%."
+    ],
+    [
+      "li",
+      "When equipped with 490229.png Record of Thief [1] and 18975.png Old Shadow Handicraft [1], increases damage by 10% for every 3 refine levels of helmet."
+    ],
+    [
+      "li",
+      "490606.png Document Thief [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped with 18975.png Old Shadow Handicraft [1], for every 2 refine levels of helmet, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Cards"
+    ],
+    [
+      "li",
+      "300108.png Sewage Venenum Card"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 27172.png Cowraiders Class 3 Card and 300097.png Aries Card -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "24524.png Triangle Shadow Armor"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24526.png Triangle Shadow Shoes"
+    ],
+    [
+      "li",
+      "Reduces SP consumption by 2%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, reduces SP consumption by 1%."
+    ],
+    [
+      "li",
+      "24295.png Shadow Chaser Shadow Weapon"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every refine level, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 24308.png Shadow Chaser Shadow Shield, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310144.png Automatic Orb (Angle Shot)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310533.png Wolf Orb (Triangle Shot)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29480.png Shadowchaser Stone(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 29477.png Stalker Stone(Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 311363.png Shadow Chaser Stone (Middle), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 29479.png Stalker Stone(Lower), reduces SP consumption by 10%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "Fancy Feather Hat & Ancient Cape Set"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of garment, increases damage by 15%."
+    ],
+    [
+      "li",
+      "Vigilante Set"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 10."
+    ],
+    [
+      "li",
+      "19479.png Circlet of Time(ShadowChaser) [1] + 490258.png Time Thief Earring [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 10%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "No longer knocks back."
+    ],
+    [
+      "li",
+      "Reduced delay, added cooldown."
+    ],
+    [
+      "li",
+      "Improved damage"
+    ],
+    [
+      "li",
+      "Old: [300 + (Skill_Level - 1) × 0.5 × AGI]%"
+    ],
+    [
+      "li",
+      "New: [230 × Skill_Level + 3 × AGI]%"
+    ],
+    [
+      "li",
+      "Improved base level scaling."
+    ],
+    [
+      "li",
+      "Removed Variable Cast Time."
+    ]
+  ]
+}

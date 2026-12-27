@@ -1,0 +1,109 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Ninja",
+    "Shadow_Slash",
+    "Cicada_Skin_Shed",
+    "Ninja_Aura",
+    "Killing_Stroke",
+    "ATK"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/e/e2/Mirror_Image.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mirror_Image.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/24/Mirror_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mirror_Image_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6e/I_MirrorImage.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_MirrorImage.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Mirror_Image",
+  "revision": 62511,
+  "fetched": "2026-12-26T18:43:01+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10"
+      ],
+      [
+        "",
+        "SP Cost",
+        "28 + (Skill Level × 2)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "3.2 ~ 0.8 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "0.8 ~ 0.2 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "40 + (Skill Level × 20) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Shadow Orb"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7524": "Shadow Orb"
+    }
+  }
+}

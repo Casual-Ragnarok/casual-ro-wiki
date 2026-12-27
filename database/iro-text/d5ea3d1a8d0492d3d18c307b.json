@@ -1,0 +1,153 @@
+{
+  "url": "https://irowiki.org/wiki/Reproduce",
+  "revision": 69565,
+  "history": "https://irowiki.org/wiki/Reproduce?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Reproduce"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 35 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Duration: | Until SP reaches 0 or recast"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Rogue ) Intimidate Lv. 5"
+    ],
+    [
+      "p",
+      "Reproduce (Alt: Reproduce) is a 3rd class active skill available as Shadow Chaser."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Allows the user to obtain the last skill that was inflicted by the enemy while this skill is active, which does not need to connect in order to be reproduced. Using the skill again will cancel this effect and the user will preserve the newly acquired skill. The level of reproduce affects the level of the skill learned from reproduce's effect. For example: if Level 2 Bash was used upon the user and he/she has learned Level 8 Reproduce, the user will obtain Level 8 Bash through this skill. Maintaining this skill active will drain SP."
+    ],
+    [
+      "dd",
+      "For a list of 1st and 2nd class skills that can be reproduced, see here."
+    ],
+    [
+      "dd",
+      "For a list of 3rd class skills that can be reproduced, see here."
+    ],
+    [
+      "tr",
+      "Level | Obtained Skill Level | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 1 | 40"
+    ],
+    [
+      "tr",
+      "2 | 2 | 45"
+    ],
+    [
+      "tr",
+      "3 | 3 | 50"
+    ],
+    [
+      "tr",
+      "4 | 4 | 55"
+    ],
+    [
+      "tr",
+      "5 | 5 | 60"
+    ],
+    [
+      "tr",
+      "6 | 6 | 65"
+    ],
+    [
+      "tr",
+      "7 | 7 | 70"
+    ],
+    [
+      "tr",
+      "8 | 8 | 75"
+    ],
+    [
+      "tr",
+      "9 | 9 | 80"
+    ],
+    [
+      "tr",
+      "10 | 10 | 85"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill does not copy monster skills or transcendent skills."
+    ],
+    [
+      "li",
+      "Only one skill can be copied at a time; a new skill will override the last reproduced skill."
+    ],
+    [
+      "li",
+      "Only skills that can inflict damage can be copied."
+    ],
+    [
+      "li",
+      "Skills copied through this skill will have 30% more SP Cost."
+    ],
+    [
+      "li",
+      "Copied skills also carry the requirements to be used. (Item Requirements, Weapon Requirements, etc.)"
+    ],
+    [
+      "li",
+      "It is not possible to exceed the limit of player level skills for copying. For example: A player can learn Water Ball up to Level 5. Due to this, the user can only copy Level 5 Water Ball even if the level of Reproduce is higher than 5."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "June 9th, 2022"
+    ],
+    [
+      "li",
+      "Copied skills SP cost increase reduced from 100% to 30%."
+    ]
+  ]
+}

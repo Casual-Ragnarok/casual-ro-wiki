@@ -1,0 +1,149 @@
+{
+  "url": "https://irowiki.org/wiki/Cantocandidus",
+  "revision": 87011,
+  "history": "https://irowiki.org/wiki/Cantocandidus?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Cantocandidus"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 3, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 130 + (Skill Level × 15)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 3 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | (Skill Level + 1) minutes"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7 ~ 31x31"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Acolyte ) Increase AGI Lv. 1"
+    ],
+    [
+      "p",
+      "Cantocandidus (Alt: Canto Candidus) is a 3rd class supportive skill available as Arch Bishop."
+    ],
+    [
+      "p",
+      "Applies all the effects of Increase AGI on the user and all party members in a set area around the user."
+    ],
+    [
+      "tr",
+      "Level | Area of Effect | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 7x7 | 2m | 200"
+    ],
+    [
+      "tr",
+      "2 | 15x15 | 3m | 220"
+    ],
+    [
+      "tr",
+      "3 | 31x31 | 4m | 240"
+    ],
+    [
+      "pre",
+      "Stat Increase Bonus = Floor(JobLv ÷ 10)"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Uses the highest level learned of Increase AGI."
+    ],
+    [
+      "li",
+      "If there is someone who can't be buffed (Madogear Mechanic or an Undead property player), the effect of this skill will only be delivered to the caster and whoever is between the party leader and the Undead property player / Madogear Mechanic in the Party Window."
+    ],
+    [
+      "li",
+      "Skill will fail if the user does not have access to Increase AGI skill."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "470467.png Heretic Taekwon Boots [1]"
+    ],
+    [
+      "li",
+      "When shoes is Grade D or higher, enables CantocandidusLv. 2."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "314181.png Archbishop Stone II (Upper) and 314184.png Cardinal Stone II (Garment) set."
+    ],
+    [
+      "li",
+      "Every level of Cantocandidus user learned, increases physical and magical damage against all size enemies by 3%."
+    ],
+    [
+      "li",
+      "When equipped with Archbishop Stone II (Upper), every 2 levels of Mace & Book Mastery user learned, increases physical damage against all race monsters (except players) by 3%, every 2 levels of Fidus Animus user learned, increases magical damage against all race monsters (except players) by 3%."
+    ],
+    [
+      "h2",
+      "Etymology"
+    ],
+    [
+      "li",
+      "The Canto is a principal form of division in a long poem, especially the epic. The word comes from Italian, meaning \"song\" or singing."
+    ],
+    [
+      "li",
+      "In Latin, candidus/candida means \"clear and white\"."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

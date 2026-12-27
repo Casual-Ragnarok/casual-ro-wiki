@@ -1,0 +1,105 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Kagerou",
+    "Shadow_Trampling"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/b/b4/Clockimportant.png/30px-Clockimportant.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Clockimportant.png",
+      "variants": "/w/images/thumb/b/b4/Clockimportant.png/60px-Clockimportant.png 2x",
+      "original": "https://irowiki.org/w/images/b/b4/Clockimportant.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/52/Empty_Shadow.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Empty_Shadow.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Empty_Shadow_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cc/I_Empty_Shadow.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Empty_Shadow.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Empty_Shadow",
+  "revision": 77921,
+  "fetched": "2026-12-26T18:29:18+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "SP Cost",
+        "50"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 Second"
+      ],
+      [
+        "",
+        "Cooldown",
+        "20 Seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "5 + (Skill Level x 5) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Shadow Orb"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7524": "Shadow Orb"
+    }
+  }
+}

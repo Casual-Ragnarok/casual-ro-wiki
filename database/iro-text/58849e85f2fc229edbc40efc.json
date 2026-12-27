@@ -1,0 +1,417 @@
+{
+  "url": "https://irowiki.org/wiki/Heal",
+  "revision": 76543,
+  "history": "https://irowiki.org/wiki/Heal?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Heal"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 10 + (Skill Level × 3)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Target: | Any Entity"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Acolyte & Super Novice ) None; / ( Crusader ) Faith Lv. 10, Demon Bane Lv. 5"
+    ],
+    [
+      "p",
+      "Heal (Alt: Heal) is a 1st class supportive skill available as Acolyte, Crusader and Super Novice."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Restores HP of a single target. Versus Undead property targets, inflicts Holy property damage equal to half the amount of the HP restored."
+    ],
+    [
+      "tr",
+      "Level | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 13"
+    ],
+    [
+      "tr",
+      "2 | 16"
+    ],
+    [
+      "tr",
+      "3 | 19"
+    ],
+    [
+      "tr",
+      "4 | 22"
+    ],
+    [
+      "tr",
+      "5 | 25"
+    ],
+    [
+      "tr",
+      "6 | 28"
+    ],
+    [
+      "tr",
+      "7 | 31"
+    ],
+    [
+      "tr",
+      "8 | 34"
+    ],
+    [
+      "tr",
+      "9 | 37"
+    ],
+    [
+      "tr",
+      "10 | 40"
+    ],
+    [
+      "pre",
+      "HP Restored = floor((BLv + INT)/5) × SkillLv × 3 × (1 + RecoveryEffect% + H.PLUS%) + MATK"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "HP Restored and Damage are also influenced by Weapon Level."
+    ],
+    [
+      "li",
+      "This skill is only affected by Weapon MATK and Status MATK."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "h4",
+      "Items"
+    ],
+    [
+      "li",
+      "Level 3 Heal - Level 3; Only once"
+    ],
+    [
+      "li",
+      "Level 5 Heal - Level 5; Only once"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "Candy Hat - Level 3; Usable"
+    ],
+    [
+      "li",
+      "Leaf Cat Hat - Level 3; Autocast on self when physically attacked"
+    ],
+    [
+      "li",
+      "Shrine Maiden Hat - Level 1; Autocast on self when physically or magically attacked"
+    ],
+    [
+      "li",
+      "Valkyrie Feather Band - Level 1; Autocast on self when physically attacked"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "Brionac - Level 5; Usable"
+    ],
+    [
+      "li",
+      "Hakujin (and slotted) - Level 1; Autocast on self when physically attacking"
+    ],
+    [
+      "li",
+      "Light Epsilon - Level 3; Usable"
+    ],
+    [
+      "li",
+      "Rudra Bow - Level 1; Usable"
+    ],
+    [
+      "li",
+      "Safety Rod - Level 1; Autocast on self when physically attacked"
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "Heal Amistr Bag - Level 1; Usable"
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "Angel Poring Shoes - Level 1; Usable"
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "Acolyte Manual - Level 1; Usable"
+    ],
+    [
+      "li",
+      "Hibram's Gloves - Level 3; Usable"
+    ],
+    [
+      "li",
+      "Cute Grass Necklace - Level 5/7/9; Usable when wearing with the Doram armor sets and their respective charm."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "Chepet Card - Level 5; Autocast on enemy when physically attacking"
+    ],
+    [
+      "li",
+      "Enchanted Peach Tree Card - Level 1; Autocast on self when physically attacking"
+    ],
+    [
+      "li",
+      "Loli Ruri Card - Level 3; Autocast on self when physically attacked"
+    ],
+    [
+      "li",
+      "Muscipular Card - Level 1; Autocast on self when physically attacked"
+    ],
+    [
+      "li",
+      "Vitata Card - Level 1; Usable"
+    ],
+    [
+      "li",
+      "Diligent Vitata Card - Level 5; Usable"
+    ],
+    [
+      "h4",
+      "Costume"
+    ],
+    [
+      "li",
+      "Heal Stone (Lower) - Level 1; Usable"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "Clergy Nurse Cap [1]:"
+    ],
+    [
+      "li",
+      "Increases efficiency by 3%."
+    ],
+    [
+      "li",
+      "Additional 6% if upgrade Level is +5."
+    ],
+    [
+      "li",
+      "Additional 9% if upgrade Level is +7."
+    ],
+    [
+      "li",
+      "Additional 12% if upgrade Level is +9."
+    ],
+    [
+      "li",
+      "Additional 4% per upgrade level of Croce Staff [1]."
+    ],
+    [
+      "li",
+      "Gift of Panagia [1]:"
+    ],
+    [
+      "li",
+      "Increases recovery rate by 10%."
+    ],
+    [
+      "li",
+      "If upgrade level is +7 or higher, increases recovery rate by an additional 10%."
+    ],
+    [
+      "li",
+      "If upgrade level is +9 or higher, increases recovery rate by an additional 10%."
+    ],
+    [
+      "li",
+      "Increases effectiveness by 10%."
+    ],
+    [
+      "li",
+      "Rosary's Necklace:"
+    ],
+    [
+      "li",
+      "Increases efficiency by 3%."
+    ],
+    [
+      "li",
+      "Additional 2% per upgrade level of Clergy Nurse Cap"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "Healing Staff - Increases recovery rate by 1.5% per upgrade level of the item."
+    ],
+    [
+      "li",
+      "Elder Staff [3]:"
+    ],
+    [
+      "li",
+      "Increases efficiency by 10%."
+    ],
+    [
+      "li",
+      "Additional 5% if Upgrade Level is +7 or higher"
+    ],
+    [
+      "li",
+      "Additional 10% if Upgrade Level is +9 or higher"
+    ],
+    [
+      "li",
+      "Veteran Hammer [2] - Increases recovery rate by 1% per level of Divine Protection known."
+    ],
+    [
+      "h4",
+      "Shield"
+    ],
+    [
+      "li",
+      "Rose of Eden [1] - Increases efficiency by 10%."
+    ],
+    [
+      "li",
+      "Bible of Promise Vol 2. [1] - Increases efficiency by 5%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "Angelic Ring - May increase efficiency by 20% temporarily when using this skill."
+    ],
+    [
+      "li",
+      "Arch Bishop Ring [1] - Increases efficiency by 15%."
+    ],
+    [
+      "li",
+      "Light of Cure - Increases efficiency by 2%."
+    ],
+    [
+      "li",
+      "Ring of Archbishop - Increases efficiency by 2%."
+    ],
+    [
+      "li",
+      "Seal of Cathedral - Increases efficiency by 2%."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "Parus Card - Increases efficiency by 3%."
+    ],
+    [
+      "li",
+      "White Lady Card - Increases recovery rate by 30%."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "Acolyte Shadow Earring:"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 20%."
+    ],
+    [
+      "li",
+      "For every upgrade level, reduces SP cost by an additional 3%."
+    ],
+    [
+      "li",
+      "Healing Shadow Weapon:"
+    ],
+    [
+      "li",
+      "Matk + 10."
+    ],
+    [
+      "li",
+      "If upgrade level is +7 or higher, increases the recovery rate of recovery skills by 5%."
+    ]
+  ]
+}

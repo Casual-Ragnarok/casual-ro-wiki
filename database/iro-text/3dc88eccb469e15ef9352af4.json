@@ -1,0 +1,153 @@
+{
+  "url": "https://irowiki.org/wiki/Shadow_Exceed",
+  "revision": 82454,
+  "history": "https://irowiki.org/wiki/Shadow_Exceed?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Shadow Exceed"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 100"
+    ],
+    [
+      "tr",
+      "AP Cost: | 150"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 60 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | [40 + (Skill Level × 20)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Shadow Cross Shadow Sense Lv. 7 Enchanting Shadow Lv. 5 Potent Venom Lv. 3"
+    ],
+    [
+      "p",
+      "Shadow Exceed (Alt: Shadow Exceed) is a 4th class offensive skill available as Shadow Cross."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Maximizes the user ability to increases Savage Impact and Eternal Slash damage for the skill duration."
+    ],
+    [
+      "tr",
+      "Level | Duration (in seconds)"
+    ],
+    [
+      "tr",
+      "1 | 60"
+    ],
+    [
+      "tr",
+      "2 | 80"
+    ],
+    [
+      "tr",
+      "3 | 100"
+    ],
+    [
+      "tr",
+      "4 | 120"
+    ],
+    [
+      "tr",
+      "5 | 140"
+    ],
+    [
+      "tr",
+      "6 | 160"
+    ],
+    [
+      "tr",
+      "7 | 180"
+    ],
+    [
+      "tr",
+      "8 | 200"
+    ],
+    [
+      "tr",
+      "9 | 220"
+    ],
+    [
+      "tr",
+      "10 | 240"
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "[??? ???]"
+    ],
+    [
+      "li",
+      "AP cost changed."
+    ],
+    [
+      "li",
+      "Old: 150 at all skill levels."
+    ],
+    [
+      "li",
+      "New: 155 - (Skill Level x 3)"
+    ],
+    [
+      "li",
+      "1 second global delay removed."
+    ],
+    [
+      "li",
+      "Duration changed."
+    ],
+    [
+      "li",
+      "Old: 40 + (Skill Level x 20) seconds."
+    ],
+    [
+      "li",
+      "New: Skill Level x 30 seconds."
+    ]
+  ]
+}

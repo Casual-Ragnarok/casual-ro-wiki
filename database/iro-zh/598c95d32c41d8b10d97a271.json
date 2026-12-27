@@ -1,0 +1,33 @@
+{
+  "revision": 61694,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "散开射击",
+    "类型 : | 攻击性技能",
+    "级别 : | 10",
+    "SP 费用 : | 10 + (技能 等级×5)",
+    "铸造延迟 | 1秒钟",
+    "目标: | 敌人",
+    "范围 : | (中文(简体) ). 范围 + 蛇眼 ) 单元格",
+    "影响领域 | 3x3 ~ 9x9",
+    "弹药 | 5 发子弹",
+    "武器: | 猎枪或榴弹发射器",
+    "先决条件",
+    "( 枪手 //Gunslinger ) Single Action Lv. 5",
+    "散射(英語:Spared Shoit (Alt: Spared Attack))是一种扩展级进攻技能,可用为枪手 //Gunslinger.",
+    "效果",
+    "Barrages a single target to inflict ranged physical damage to all enemies around the target. Each use consumes five ammo.",
+    "等级 | 损坏(ATK) | 影响领域 | SP 费用",
+    "1 | 230% | 3x3 | 15",
+    "2 | 260% | 20",
+    "3 | 290% | 25",
+    "4 | 320% | 5x5 | 30",
+    "5 | 350% | 35",
+    "6 | 380% | 40",
+    "7 | 410% | 7x7 | 45",
+    "8 | 440% | 50",
+    "9 | 470% | 55",
+    "10 | 550% | 9x9 | 60",
+    "/"
+  ]
+}

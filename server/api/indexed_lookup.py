@@ -73,8 +73,21 @@ def ra(c,term):
             out['drops'].append(dict(mob=m,name=name,rate=int(rate),category=category,maps=[a for a, in c.execute("SELECT DISTINCT map FROM spawns WHERE src='ra' AND mob=?",(m,))]))
         for field,column in [('recipes','item'),('used_in','ingredient')]:
             out[field]=[json.loads(v) for v, in c.execute("SELECT body FROM records WHERE src='ra' AND kind='recipe' AND id IN (SELECT recipe FROM recipes WHERE src='ra' AND "+column+"=?)",(i,))]
+    if kind in ('item','monster'):
+        conditional=quest_drops(c,kind,i)
+        if conditional:out['quest_drops']=conditional
     if kind=='monster':out['spawns']=[json.loads(v) for v, in c.execute("SELECT detail FROM spawns WHERE src='ra' AND mob=?",(i,))]
     return out
+def quest_drops(c,kind,key,map_name=''):
+    column={'item':'item','monster':'mob'}[kind]
+    output=[]
+    for quest,title,item,mob,rate in c.execute(
+            'SELECT quest,title,item,mob,rate FROM quest_drop WHERE '+column+'=? ORDER BY quest,mob,item',(str(key),)):
+        maps=[m for m, in c.execute("SELECT DISTINCT map FROM spawns WHERE src='ra' AND mob=? ORDER BY map",(mob,))]
+        if map_name and map_name not in maps:continue
+        output.append(dict(requires_active_quest=quest,quest_title=title,item=item,mob=mob,rate=rate,maps=maps))
+    return output
+
 def lookup(term):
     from lookup import query
     with closing(connect()) as c:

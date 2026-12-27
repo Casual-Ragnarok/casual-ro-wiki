@@ -1,0 +1,677 @@
+{
+  "url": "https://irowiki.org/wiki/Aimed_Bolt",
+  "revision": 80883,
+  "history": "https://irowiki.org/wiki/Aimed_Bolt?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Aimed Bolt"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 40"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 2 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | (10 + Vulture's Eye Level) cells"
+    ],
+    [
+      "tr",
+      "Ammunition | 3 arrows"
+    ],
+    [
+      "tr",
+      "Weapon : | Bow"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Hunter Ankle Snare Lv. 5"
+    ],
+    [
+      "p",
+      "Aimed Bolt is a 3rd class offensive skill available as Ranger."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Shoot well-aimed arrows at a single target for ranged physical damage hitting the enemy for 5 times. The skill deals additional damage while Fear Breeze is active."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | w/ Fear Breeze"
+    ],
+    [
+      "tr",
+      "1 | 520% | 835%"
+    ],
+    [
+      "tr",
+      "2 | 540% | 870%"
+    ],
+    [
+      "tr",
+      "3 | 560% | 905%"
+    ],
+    [
+      "tr",
+      "4 | 580% | 940%"
+    ],
+    [
+      "tr",
+      "5 | 600% | 975%"
+    ],
+    [
+      "tr",
+      "6 | 620% | 1,010%"
+    ],
+    [
+      "tr",
+      "7 | 640% | 1,045%"
+    ],
+    [
+      "tr",
+      "8 | 660% | 1,080%"
+    ],
+    [
+      "tr",
+      "9 | 680% | 1,115%"
+    ],
+    [
+      "tr",
+      "10 | 700% | 1,150%"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = (Base_Damage × (BaseLv ÷ 100))"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h5",
+      "Headgear"
+    ],
+    [
+      "li",
+      "19484.png Circlet of Time(Ranger) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher and when equipped with 490586.png Black Eagle Ring [1], reduces variable casting time by 100%."
+    ],
+    [
+      "li",
+      "When enchanted with 29674.png Temporal Jewel(Str) lv.3 and equipped with 490586.png Black Eagle Ring [1], increases damage by 20% per 2 refine levels."
+    ],
+    [
+      "li",
+      "400199.png Helm of Faith II (Ranger) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 700032.png Adulter Fides Aiming Bow [2] OR 700035.png Vivatus Fides Aiming Bow [2], increases damage by 5% per 3 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "700003.png Scarlet Dragon Leather Bow [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 35%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "700019.png Awakened Scarlet Dragon Bow [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 35%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 10%."
+    ],
+    [
+      "li",
+      "18190.png Bolt Shooter [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "18198.png Guardian Knight Archer Bow [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "18186.png Aiming Bow [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher -"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "When equipped with 400116.png Biolab Virgo Diadem [1], increases damage by 10% per refine level of weapon."
+    ],
+    [
+      "li",
+      "700032.png Adulter Fides Aiming Bow [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "700046.png Scarlet Dragon Leather Bow-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "700035.png Vivatus Fides Aiming Bow [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "700023.png Poenitentia Nervus [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "When equipped with 400469.png Poenetentia Purity Crown [1], increases damage by 8% per 2 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "480417.png Bear Aimed Bag [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "If refine level is +12 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "480094.png Erymanthian Skin [1]"
+    ],
+    [
+      "li",
+      "For every level of Aimed Bolt, increases damage by 2% to all size monsters."
+    ],
+    [
+      "li",
+      "20816.png Yoichi's Muffler [1]"
+    ],
+    [
+      "li",
+      "When learnt Aimed BoltLv. 10, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 1% for every 30 base levels."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "2479.png White Wing Boots [1]"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 10."
+    ],
+    [
+      "li",
+      "470263.png Zodiac Boots (Archer) [1]"
+    ],
+    [
+      "li",
+      "For every 4 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When weapon is enchanted with 29600.png Cecil's Memory, reduces variable casting time by 35%."
+    ],
+    [
+      "li",
+      "When equipped with 400116.png Biolab Virgo Diadem [1] and weapon is enchanted with 29600.png Cecil's Memory, if total refine level of helmet, weapon and shoes is +33 or higher and using No Limits, increases damage by 250% for 30 seconds."
+    ],
+    [
+      "li",
+      "470329.png Ancient Ranger Shoes [1]"
+    ],
+    [
+      "li",
+      "If refine level is +14 or higher -"
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 100%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "Increases damage by 100%."
+    ],
+    [
+      "li",
+      "If equipped with 4157.png Goblin Archer Card, increases damage by 40%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 100%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490145.png Ring of Ceyneian [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "490471.png Ring of Artemis [1]"
+    ],
+    [
+      "li",
+      "Reduces fixed casting time by 100%."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "24456.png Aimed Shadow Pendant"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "When further equipped with 24455.png Aimed Shadow Weapon and 24457.png Aimed Shadow Earring, for every refine level in sum of refines, increases damage by 1%."
+    ],
+    [
+      "li",
+      "24311.png Ranger Shadow Shield"
+    ],
+    [
+      "li",
+      "Reduces SP consumption by 20%."
+    ],
+    [
+      "li",
+      "For every refine level, reduces SP consumption by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 24298.png Ranger Shadow Weapon, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310159.png Automatic Orb (Aimed Storm)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310548.png Wolf Orb (Aimed Storm)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "310003.png Ranger Stone II(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 310000.png Sniper Stone II(Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 310001.png Sniper Stone II(Middle), reduces variable casting time by 1 second."
+    ],
+    [
+      "li",
+      "When equipped with 311360.png Ranger Stone (Middle), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "Gray Wing Boots & Black Wing Suit Set:"
+    ],
+    [
+      "li",
+      "If Black Wing Suit refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If Black Wing Suit refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "450023.png Noblesse Aim Suit [1] + 480012.png Noblesse Attack Manteau [1] + 470016.png Noblesse Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490014.png Noblesse Attack Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450057.png Imperial Aim Suit [1] + 480016.png Imperial Attack Manteau [1] + 470018.png Imperial Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490017.png Imperial Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450091.png Grace Aim Suit [1] + 480018.png Grace Attack Manteau [1] + 470020.png Grace Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When further equipped with 490019.png Grace Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "420312.png Sparkling Stick and 18164.png Illusion Hunter Bow [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 35%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "Dec 21st, 2021"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [(500 + (Skill Level x 50)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "New: [(500 + (Skill Level x 20)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "Fixed casting time changed."
+    ],
+    [
+      "li",
+      "Old: 0.5 seconds at all skill levels."
+    ],
+    [
+      "li",
+      "New: 1 seconds at all skill levels."
+    ],
+    [
+      "li",
+      "Variable casting time changed."
+    ],
+    [
+      "li",
+      "Old: 4 seconds at all skill levels."
+    ],
+    [
+      "li",
+      "New: 2 seconds at all skill levels."
+    ],
+    [
+      "li",
+      "1 seconds cooldown added."
+    ],
+    [
+      "li",
+      "SP cost set to 40 at all skill levels."
+    ],
+    [
+      "li",
+      "Number of hit no longer depend on the immobilize status of target."
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Added Bonus Damage When Fear Breeze is Active."
+    ],
+    [
+      "li",
+      "Damage: [(800 + (Skill Level x 35)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "Skill Hits 5 Times Regardless of Size."
+    ]
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "url": "https://irowiki.org/wiki/Wind-Charm",
+  "revision": 70921,
+  "history": "https://irowiki.org/wiki/Wind-Charm?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Wind-Charm"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 1"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | None"
+    ],
+    [
+      "tr",
+      "Cooldown | None"
+    ],
+    [
+      "tr",
+      "Duration: | 300 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Charm Wind"
+    ],
+    [
+      "p",
+      "Wind Charm (Alt: Kazehu Seiran) is an Expanded 2nd class active skill available as Kagerou and Oboro."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "This summons a Wind Charm. These orbit your head like a Monk's Spirit Sphere. You may have up to 10 wind charms up at once. If you have 10 wind charms, increases physical damage against water property enemies by 30%."
+    ],
+    [
+      "p",
+      "Wind Charms increase damage inflicted with wind element Ninja skills: /"
+    ],
+    [
+      "li",
+      "Wind Blade: +20% per charm (+200% with 10 charms) /"
+    ],
+    [
+      "li",
+      "Lightning Jolt: +20% per charm (+200% with 10 charms) /"
+    ],
+    [
+      "li",
+      "First Wind: +100% per charm (+1000% with 10 charms) /"
+    ],
+    [
+      "p",
+      "The damage is added on skills' MATK rate, instead of directly amplifying the skill damage."
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Summoning charms of any other element will remove all charms."
+    ],
+    [
+      "li",
+      "Charms are removed by skills that remove spirit spheres."
+    ],
+    [
+      "li",
+      "Charms will disappear when relog or move to other maps server."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "Oct 13, 2022"
+    ],
+    [
+      "li",
+      "Increases Lightning Jolt damage bonus from 15% to 20% per 1 charm."
+    ],
+    [
+      "li",
+      "Increases First Wind damage bonus from 10% to 100% per 1 charm."
+    ],
+    [
+      "li",
+      "If 10 Wind Charms are collected. No longer enchants weapon with wind property and adds the effect to increases physical damage against water property enemies by 30%."
+    ]
+  ]
+}

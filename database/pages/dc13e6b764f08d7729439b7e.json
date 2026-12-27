@@ -1,0 +1,102 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "Known by",
+      "anchor": "Known_by"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Status_Effects",
+    "Monster",
+    "Skills"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/7/7f/NPC_Skill_Icon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:NPC_Skill_Icon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/65/I_SlowCast.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_SlowCast.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/NPC_SLOWCAST",
+  "revision": 50807,
+  "fetched": "2026-12-26T18:48:40+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "Duration",
+        "30 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Area",
+        "5x5 ~ 29x29"
+      ],
+      [
+        "",
+        "Status",
+        "Slow Casting"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "13028": "Tooth Blade"
+    },
+    "monster": {
+      "1870": "Necromancer",
+      "1871": "Fallen Bishop",
+      "1874": "Beelzebub (True Form)",
+      "1918": "Incarnation of Morocc (Angel)",
+      "2016": "Aqua Elemental",
+      "2022": "Nidhoggur's Shadow",
+      "2131": "Wandering Purple Dragon"
+    }
+  }
+}

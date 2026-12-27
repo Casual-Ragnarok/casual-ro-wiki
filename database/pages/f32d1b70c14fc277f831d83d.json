@@ -1,0 +1,99 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Base_EXP",
+    "Job_EXP"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/25250.png",
+      "alt": "25250.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/harboro1.png",
+      "alt": "harboro1.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/8/8c/Guardian_of_Rock_Ridge_%28Normal%29-Start_Location.jpg/350px-Guardian_of_Rock_Ridge_%28Normal%29-Start_Location.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Guardian_of_Rock_Ridge_(Normal)-Start_Location.jpg",
+      "variants": "/w/images/thumb/8/8c/Guardian_of_Rock_Ridge_%28Normal%29-Start_Location.jpg/700px-Guardian_of_Rock_Ridge_%28Normal%29-Start_Location.jpg 2x",
+      "original": "https://irowiki.org/w/images/8/8c/Guardian_of_Rock_Ridge_%28Normal%29-Start_Location.jpg"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "25250": "Rock Ridge Coin"
+      },
+      "condition": "2 Rock Ridge Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Guardian_of_Rock_Ridge_(Normal)",
+  "revision": 67682,
+  "fetched": "2026-12-26T18:19:33+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "??"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "monsters in Rock Ridge"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "varies"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "varies"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "2 Rock Ridge Coin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "harboro1",
+      357,
+      155
+    ]
+  ],
+  "entities": {
+    "item": {
+      "25250": "Rock Ridge Coin"
+    }
+  }
+}

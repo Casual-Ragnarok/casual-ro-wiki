@@ -1,0 +1,141 @@
+{
+  "url": "https://irowiki.org/wiki/Fatal_Shadow_Claw",
+  "revision": 82456,
+  "history": "https://irowiki.org/wiki/Fatal_Shadow_Claw?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Fatal Shadow Claw"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 150"
+    ],
+    [
+      "tr",
+      "AP Cost: | 150"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 4 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 60 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Shadow Cross Shadow Stab Lv. 5 Impact Crater Lv. 5"
+    ],
+    [
+      "p",
+      "Fatal Shadow Claw is a 4th class offensive skill available as Shadow Cross."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Dashes to the target, inflicting melee physical damage to the target and surrounding enemies."
+    ],
+    [
+      "li",
+      "Triggers Dark Claw with the same level as the caster learned it, to all targets which were hit by this skill."
+    ],
+    [
+      "li",
+      "Inflicts additional damage against Demi-Human and Dragon race monsters."
+    ],
+    [
+      "li",
+      "If it crits, it adds and inflicts half of the total of your Critical Damage Bonus options as damage."
+    ],
+    [
+      "tr",
+      "Level | Base Damage"
+    ],
+    [
+      "tr",
+      "ATK | Demi Human / Dragon"
+    ],
+    [
+      "tr",
+      "1 | 650% | 950%"
+    ],
+    [
+      "tr",
+      "2 | 1,300% | 1,900%"
+    ],
+    [
+      "tr",
+      "3 | 2,950% | 2,850%"
+    ],
+    [
+      "tr",
+      "4 | 2,600% | 3,800%"
+    ],
+    [
+      "tr",
+      "5 | 3,250% | 4,750%"
+    ],
+    [
+      "tr",
+      "6 | 3,900% | 5,700%"
+    ],
+    [
+      "tr",
+      "7 | 4,550% | 6,650%"
+    ],
+    [
+      "tr",
+      "8 | 5,200% | 7,600%"
+    ],
+    [
+      "tr",
+      "9 | 5,850% | 8,550%"
+    ],
+    [
+      "tr",
+      "10 | 6,500% | 9,500%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage + (POW x 10)] x Base_Lv ÷ 100]%"
+    ]
+  ]
+}

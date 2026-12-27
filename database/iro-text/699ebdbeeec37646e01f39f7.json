@@ -1,0 +1,385 @@
+{
+  "url": "https://irowiki.org/wiki/Rhythm_Shooting",
+  "revision": 82718,
+  "history": "https://irowiki.org/wiki/Rhythm_Shooting?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Rhythm Shooting"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 60 + (Skill Level x 6)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.15 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.35 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Ammunition | 1 Arrows"
+    ],
+    [
+      "tr",
+      "Weapon : | Instrument or Whip or Bow"
+    ],
+    [
+      "tr",
+      "AP Generated: | 1~2"
+    ],
+    [
+      "p",
+      "Rhythm Shooting (Alt: Rhythm Shooting) is a 4th class active skill available as Troubadour and Trouvere."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Fires an arrow at the target inflicting 3 ranged physical attacks."
+    ],
+    [
+      "li",
+      "When Stage Etiquette is learnt, damage scales off of CON."
+    ],
+    [
+      "tr",
+      "Level | Damage ( ATK ) | AP Generated"
+    ],
+    [
+      "tr",
+      "1 | 120% | 1"
+    ],
+    [
+      "tr",
+      "2 | 240%"
+    ],
+    [
+      "tr",
+      "3 | 360%"
+    ],
+    [
+      "tr",
+      "4 | 480% | 2"
+    ],
+    [
+      "tr",
+      "5 | 600%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [((Base_Damage + 5 × CON) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400581.png Passion Rabbit Ribbon [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "570016.png Thanatos Violin-AD [2]"
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with -"
+    ],
+    [
+      "li",
+      "311370.png Gray Spell (Shooter) Lv 1, increases damage by 15%."
+    ],
+    [
+      "li",
+      "311371.png Gray Spell (Shooter) Lv 2, increases damage by 20%."
+    ],
+    [
+      "li",
+      "311372.png Gray Spell (Shooter) Lv 3, increases damage by 25%."
+    ],
+    [
+      "li",
+      "580016.png Thanatos Whipsword-AD [2]"
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with -"
+    ],
+    [
+      "li",
+      "311370.png Gray Spell (Shooter) Lv 1, increases damage by 15%."
+    ],
+    [
+      "li",
+      "311371.png Gray Spell (Shooter) Lv 2, increases damage by 20%."
+    ],
+    [
+      "li",
+      "311372.png Gray Spell (Shooter) Lv 3, increases damage by 25%."
+    ],
+    [
+      "li",
+      "570037.png Light Power Harp [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "400385.png Crown of Good and Evil (Trouvere & Troubadour) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 312014.png Good Spell, increases damage by 15%."
+    ],
+    [
+      "li",
+      "580038.png Light Power Spark [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "400385.png Crown of Good and Evil (Trouvere & Troubadour) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 312014.png Good Spell, increases damage by 15%."
+    ],
+    [
+      "li",
+      "570028.png Precision Lute [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311061.png Rose Shooting Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 6%."
+    ],
+    [
+      "li",
+      "580028.png Precision Whip [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311061.png Rose Shooting Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 6%."
+    ],
+    [
+      "li",
+      "700025.png Poenitentia Vatia [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 12%."
+    ],
+    [
+      "li",
+      "When equipped with 400469.png Poenetentia Purity Crown [1], increases damage by 10% for every 2 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "700049.png Narcis Bow-LT [2] + 490172.png Heroic Token (Troubadour/Trouvere) [1]"
+    ],
+    [
+      "li",
+      "If refine level of weapon is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "570019.png Vivatus Fides Violin [2] + 400229.png Helm of Faith II (Minstrel & Wanderer) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "580019.png Vivatus Fides Chain Rope [2] + 400229.png Helm of Faith II (Minstrel & Wanderer) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 15%."
+    ]
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "url": "https://irowiki.org/wiki/Howling_of_Chulho",
+  "revision": 82185,
+  "history": "https://irowiki.org/wiki/Howling_of_Chulho?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Howling of Chulho"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 7, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 27 + (Skill Level x 5)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 second"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Status | Hogogong Effect"
+    ],
+    [
+      "tr",
+      "AP Generated: | 2"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Spirit Handler Mystical Creature Mastery Lv. 3 Chulho Sonic Claw Lv. 3"
+    ],
+    [
+      "p",
+      "Howling of Chulho (Alt: Howling of Chulho) is a 4th Expanded class offensive skill available as Spirit Handler."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts ranged physical damage to enemies within the surrounding range by roaring with all the strength of Chulho."
+    ],
+    [
+      "li",
+      "Inflicts the Hogogong Effect to the targets for 12 seconds."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the Mystical Creature Mastery level, the caster's Base Level and POW."
+    ],
+    [
+      "li",
+      "If Commune with Chulho has been learned, it increases the skill's damage and AoE."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Base Damage (ATK) ( Commune with Chulho ) | Mastery Lvl Multiplier | Mastery Lvl Multiplier ( Commune with Chulho ) | Area of Effect | Area of Effect ( Commune with Chulho )"
+    ],
+    [
+      "tr",
+      "1 | 1,250% | 1,550% | 30 | 50 | 5x5 | 7x7"
+    ],
+    [
+      "tr",
+      "2 | 2,000% | 2,500%"
+    ],
+    [
+      "tr",
+      "3 | 2,750% | 3,450%"
+    ],
+    [
+      "tr",
+      "4 | 3,500% | 4,400% | 7x7 | 9x9"
+    ],
+    [
+      "tr",
+      "5 | 4,250% | 5,350%"
+    ],
+    [
+      "tr",
+      "6 | 5,000% | 6,300%"
+    ],
+    [
+      "tr",
+      "7 | 5,750% | 7,250% | 9x9 | 11x11"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [((Base_Damage + ((Mystical Creature Mastery Lvl) x Bonus Damage Multiplier)) + 5 x POW) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450368.png Howling Tiger Pajama [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "550058.png Relapse Plant [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "550056.png Wicked Plant [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 6%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311063.png Howling Strike Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 7%."
+    ],
+    [
+      "li",
+      "If Grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If Grade B or higher, increases damage by 6%."
+    ],
+    [
+      "li",
+      "If Grade A or higher, increases damage by 7%."
+    ]
+  ]
+}

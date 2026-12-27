@@ -1,0 +1,149 @@
+{
+  "url": "https://irowiki.org/wiki/Rising_Sun",
+  "revision": 82686,
+  "history": "https://irowiki.org/wiki/Rising_Sun?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Rising Sun"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 25"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Status | Sunrise / Noon / Sunset"
+    ],
+    [
+      "tr",
+      "AP Generated: | 2"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Sky Emperor Sky Mastery Lv. 1"
+    ],
+    [
+      "p",
+      "Rising Sun (Alt: Rising Sun) is a 4th Expanded class active skill available as Sky Emperor."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Gathers the power of the sun which illuminates the day, inflicting melee physical damage to the target."
+    ],
+    [
+      "li",
+      "The Sunrise, Noon and Sunset effects are applied to the caster sequentially."
+    ],
+    [
+      "li",
+      "(However, after Sunset, only the power of the Moon can travel through the sky)."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the Sky Mastery level, the caster's Base Level and POW."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Additional Damage (Sky Mastery)"
+    ],
+    [
+      "tr",
+      "1 | 900% | Sky Mastery Lvl x 5"
+    ],
+    [
+      "tr",
+      "2 | 1,300% | Sky Mastery Lvl x 10"
+    ],
+    [
+      "tr",
+      "3 | 1,700% | Sky Mastery Lvl x 15"
+    ],
+    [
+      "tr",
+      "4 | 2,100% | Sky Mastery Lvl x 20"
+    ],
+    [
+      "tr",
+      "5 | 2,500% | Sky Mastery Lvl x 25"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + Additional Damage + 5 × POW) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "540042.png Wicked Book [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 8%."
+    ],
+    [
+      "li",
+      "When enchanted with 311052.png Rising Sun Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 10%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

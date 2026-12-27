@@ -19,6 +19,10 @@ def read_atlas():
     if not path.is_file():return {}
     return json.loads(path.read_text(encoding='utf8').split('=',1)[1].rstrip(';\r\n'))['item']
 
+@lru_cache(maxsize=1)
+def references():
+    return json.loads(read('sources/iro-references.json'))
+
 def media(raw):
     manifest=ROOT/'sources/iro-local.json'
     local=iro_local(manifest.stat().st_mtime_ns) if manifest.exists() else {}
@@ -26,11 +30,24 @@ def media(raw):
     # Retain the original archive but omit those illustrations in the local guide.
     if raw.get('url','').rsplit('/',1)[-1] in {"Orc's_Memory","PvP","War_of_Emperium_Training_Edition"}:
         raw['images']=[img for img in raw.get('images',[]) if img['src']!='https://irowiki.org/images/db/item/512.png']
-    for img in raw.get('images',[]):
+    # Malformed navi templates and an interface icon are not guide images.
+    invalid={'https://db.irowiki.org/image/map/normal/?.png',
+             'https://db.irowiki.org/image/map/normal/VIP.png',
+             'https://irowiki.org/images/db/item/id.png',
+             'https://irowiki.org/w/images/c/c5/WikimediaUI-Search.svg'}
+    raw['images']=[i for i in raw.get('images',[]) if i['src'] not in invalid]
+    if 'coordinates' in raw:
+        raw['coordinates']=[v for v in raw['coordinates'] if v[0] not in ('VIP','?')]
+    for img in raw['images']:
         src=img['src']
         if src in local and (ROOT/local[src]['local']).is_file():
             img.update(local[src])
             continue
+        if src in references():
+            ref=references()[src]
+            if ref.get('itemIcon') in read_atlas() or (ref.get('local') and (ROOT/ref['local']).is_file()):
+                img.update(ref)
+                continue
         icon=re.fullmatch(r'https?://(?:irowiki[.]org/images/db|db[.]irowiki[.]org/image)/item/(\d+)[.]png',src)
         if icon:
             slot=read_atlas().get(icon[1])
@@ -77,6 +94,8 @@ def media(raw):
                 img['diagram']='原图失效，按 rAthena 地图缓存绘制通行示意图，地图 '+mapped+'。'
                 if mapped=='1@ch_t':img['diagram']='社区原图失效，仅提供本服星座之塔入口层 1@ch_t 示意图。未验证与 c_tower 对应，不可套用社区坐标。'
                 if mapped=='abyss_03':img['diagram']+='国际服页面的地图拼写与本服不同，图中未标注任务点。'
+                if mapped!=name[:-4].lower():
+                    img['diagram']+='原站标为 '+name[:-4]+'，此图只作地形参考，不标记任务坐标。'
                 if mapped=='job_gun':img['diagram']+='社区页写作 job_dun，此处根据反叛者转职任务的自动铁砧位置推定。'
             elif (ROOT/alternate).is_file():
                 img['local']=alternate
@@ -153,9 +172,20 @@ def build(rows,report):
     report['map_external']=sorted({i['src'] for i in images if i['src'].startswith('https://db.irowiki.org/image/map/') and 'local' not in i})
     report['kro_screenshots']=sum(1 for r in rows for img in r.get('images',[]) if 'local' in img)
     report['kro_unresolved']={k:[v['order'] for v in values if not v.get('src')] for k,values in json.loads(read('sources/kro-images.json')).items() if any(not v.get('src') for v in values)}
+    missing={}
+    for row in rows:
+        for img in row.get('images',row.get('facts',{}).get('images',[])):
+            if img.get('local') or img.get('itemIcon'):continue
+            pages=missing.setdefault(img['src'],[])
+            if row['id'] not in pages:pages.append(row['id'])
+    dump('sources/missing-images.json',dict(sorted(missing.items())))
     report['images']={'references':len(images),'unique_urls':len(set(i['src'] for i in images)),
                       'offline_unique':len(set(i['local'] for i in images if i.get('local'))),
-                      'external_by_host':dict(Counter(urlsplit(i['src']).netloc for i in images if not i.get('local')))}
+                      'offline_icon_ids':len({i['itemIcon'] for i in images if i.get('itemIcon')}),
+                      'unresolved_urls':len(missing),
+                      'unresolved_pages':sum(any(not i.get('local') and not i.get('itemIcon')
+                                               for i in r.get('images',r.get('facts',{}).get('images',[]))) for r in rows),
+                      'external_by_host':dict(Counter(urlsplit(i['src']).netloc for i in images if not i.get('local') and not i.get('itemIcon')))}
     report['lookup']={k:len(v) for k,v in data.items()}
     report['lookup'].update({'items_with_'+k:sum(bool(v.get(k)) for v in items.values()) for k in ('drops','drop_hints','special','shops','recipe','rewards','required')})
     report['lookup']['mentions_only']=sum(not any(k in v for k in ('url','shops','recipe','drops','special','drop_hints','rewards','required','used_in','guides_for')) for v in items.values())

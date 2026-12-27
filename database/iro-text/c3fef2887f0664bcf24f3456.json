@@ -1,0 +1,221 @@
+{
+  "url": "https://irowiki.org/wiki/Power_Swing",
+  "revision": 80598,
+  "history": "https://irowiki.org/wiki/Power_Swing?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Power Swing"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 18 + (Skill Level × 2)"
+    ],
+    [
+      "tr",
+      "Cast Time | None"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | None"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Status | Stun"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mechanic ) Axe Boomerang Lv. 3"
+    ],
+    [
+      "p",
+      "Power Swing (Alt: Power Swing) is a 3rd class offensive skill available as Mechanic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Melee Physical Damage to a single target. It has a 10% chance of leaving the target stunned for 2 seconds and may autocast Axe Boomerang upon inflicting damage if used with an Axe class weapon. The damage is increased and split to two hit during ABR - Battle Warrior."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Base Damage( ABR ) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 400% | 650% | 20"
+    ],
+    [
+      "tr",
+      "2 | 500% | 800% | 22"
+    ],
+    [
+      "tr",
+      "3 | 600% | 950% | 24"
+    ],
+    [
+      "tr",
+      "4 | 700% | 1,100% | 26"
+    ],
+    [
+      "tr",
+      "5 | 800% | 1,250% | 28"
+    ],
+    [
+      "tr",
+      "6 | 900% | 1,400% | 30"
+    ],
+    [
+      "tr",
+      "7 | 1,000% | 1,550% | 32"
+    ],
+    [
+      "tr",
+      "8 | 1,100% | 1,700% | 34"
+    ],
+    [
+      "tr",
+      "9 | 1,200% | 1,850% | 36"
+    ],
+    [
+      "tr",
+      "10 | 1,300% | 2,000% | 38"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = [(Base_Damage + STR + DEX) × (BaseLv ÷ 100)}]%"
+    ],
+    [
+      "p",
+      "During ABR - Battle Warrior:"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = [(Base_Damage × 2 + STR + DEX) × (BaseLv ÷ 100)}]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill can be used even when wearing the Madogear."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Old Driver Band - Increases damage by 20% for every 2 upgrade levels."
+    ],
+    [
+      "li",
+      "Mountain Helmet [1]:"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "Increases damage by additional 50% if upgrade level is +7 or higher."
+    ],
+    [
+      "li",
+      "Increases damage by additional 70% if upgrade level is +9 or higher."
+    ],
+    [
+      "h4",
+      "Weapom"
+    ],
+    [
+      "li",
+      "Bellum Guillotine - Increases damage by 80% if upgrade level is +6 or higher."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "Magma Manteau [1] - Increases damage by 20% per level of Axe Boomerang known."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "Arquien's Necklace:"
+    ],
+    [
+      "li",
+      "Increases damage by 1% for every 5 base levels."
+    ],
+    [
+      "li",
+      "Reduces SP cost by 2."
+    ],
+    [
+      "li",
+      "Military Glove [1] - Increases damage by 1% for every 2 base levels."
+    ],
+    [
+      "li",
+      "Power Machine Arm [1] - Increases damage by 1% for every 2 Base Level."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Base damage now also scale with base level."
+    ],
+    [
+      "li",
+      "Removed Axe Boomerang auto-casts."
+    ]
+  ]
+}

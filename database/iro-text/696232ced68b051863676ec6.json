@@ -1,0 +1,153 @@
+{
+  "url": "https://irowiki.org/wiki/Shield_Spell",
+  "revision": 84739,
+  "history": "https://irowiki.org/wiki/Shield_Spell?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Shield Spell"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 3, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50"
+    ],
+    [
+      "tr",
+      "Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 2 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 90 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Equipment | Shield"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Royal Guard ) Shield Press Lv. 3, Earth Drive Lv. 2"
+    ],
+    [
+      "p",
+      "Shield Spell (Alt: Shield Spell) is a 3rd class active skill available as Royal Guard."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Evokes one of many magical spells based on the skill level used."
+    ],
+    [
+      "tr",
+      "Level | Effect"
+    ],
+    [
+      "tr",
+      "1 | Recover 5% HP every 3 seconds"
+    ],
+    [
+      "tr",
+      "2 | Recover 3% SP every 5 seconds"
+    ],
+    [
+      "tr",
+      "3 | ATK & MATK + 150"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Only one spell can be active at any time."
+    ],
+    [
+      "li",
+      "Spells cast from this skill are not canceled when the shield is unequipped. It will last for the full duration or until..."
+    ],
+    [
+      "li",
+      "The user is dispelled by Dispell, Battle Chant, Hermode's Rod, and Clearance."
+    ],
+    [
+      "li",
+      "This skill is cast again."
+    ],
+    [
+      "li",
+      "The user dies."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "490318.png Archangel Ring [1] - Level 2; Usable"
+    ],
+    [
+      "li",
+      "410348.png Divine Protect Shield - Level 3; Usable"
+    ],
+    [
+      "li",
+      "28900.png Royal Guard Shield [1] - Level 1; Usable"
+    ],
+    [
+      "li",
+      "480504.png +14 Royal Payon Cape [1] - Level 3; Usable"
+    ],
+    [
+      "li",
+      "480479.png +14 Royal Prontera Cape [1] - Level 3; Usable"
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Effects are no longer affected by DEF, MDEF or refine. Effects are no longer random."
+    ]
+  ]
+}

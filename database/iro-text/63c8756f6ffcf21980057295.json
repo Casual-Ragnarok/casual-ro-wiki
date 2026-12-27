@@ -1,0 +1,237 @@
+{
+  "url": "https://irowiki.org/wiki/Napalm_Vulcan_Strike",
+  "revision": 82076,
+  "history": "https://irowiki.org/wiki/Napalm_Vulcan_Strike?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Napalm Vulcan Strike"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 38 + (Skill Level x 2)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7"
+    ],
+    [
+      "tr",
+      "Property | Ghost"
+    ],
+    [
+      "tr",
+      "Status | Curse"
+    ],
+    [
+      "tr",
+      "AP Generated: | 5"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Hyper Novice Self Study Sorcery Lv. 5"
+    ],
+    [
+      "p",
+      "Napalm Vulcan Strike (Alt: Napalm Vulcan Strike) is a 4th expanded class active skill available as Hyper Novice."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Unleashes a strong wave attack through telekinesis on a target and enemies within a 7x7 cell range around it, inflicting Ghost elemental magic damage."
+    ],
+    [
+      "li",
+      "Has a chance to inflict Curse status, the chance and duration are affected by the target's resistance to status abnormalities."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the Self Study Sorcery level, the caster's Base Level and SPL."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Bonus Damage (Self Study Sorcery Lvl) Multiplier"
+    ],
+    [
+      "tr",
+      "1 | 500% | 4"
+    ],
+    [
+      "tr",
+      "2 | 750% | 8"
+    ],
+    [
+      "tr",
+      "3 | 1,000% | 12"
+    ],
+    [
+      "tr",
+      "4 | 1,250% | 16"
+    ],
+    [
+      "tr",
+      "5 | 1,500% | 20"
+    ],
+    [
+      "tr",
+      "6 | 1,750% | 24"
+    ],
+    [
+      "tr",
+      "7 | 2,000% | 28"
+    ],
+    [
+      "tr",
+      "8 | 2,250% | 32"
+    ],
+    [
+      "tr",
+      "9 | 2,500% | 36"
+    ],
+    [
+      "tr",
+      "10 | 2,750% | 40"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [((Base_Damage + ((Self Study Sorcery Lvl) x Bonus Damage Multiplier)) + 5 x SPL) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "Enhanced By"
+    ],
+    [
+      "h3",
+      "Weapon"
+    ],
+    [
+      "li",
+      "500062.png Devil Cursed Sword [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400389.png Crown of Good and Evil (Hyper Novice) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 4%."
+    ],
+    [
+      "li",
+      "When headgear is enchanted with 312021.png Evil Spell, increases damage by 15%."
+    ],
+    [
+      "li",
+      "550055.png Solid Rod [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 10%."
+    ],
+    [
+      "h3",
+      "Shadows"
+    ],
+    [
+      "li",
+      "24944.png Vulcan Jack Shadow Earring"
+    ],
+    [
+      "li",
+      "Increases damage by 4%."
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 1%."
+    ],
+    [
+      "h3",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "312694.png Hyper Novice Stone (Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "h3",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "450391.png Janus Armor-LT [1] + 490617.png Dictator Bracelet [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If armor is grade A, increases damage by 10%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "url": "https://irowiki.org/wiki/Killing_Cloud",
+  "revision": 85035,
+  "history": "https://irowiki.org/wiki/Killing_Cloud?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Killing Cloud"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 60 + (Skill Level × 4)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | [0.9 − (Skill Level × 0.2)] seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [2.1 + (Skill Level × 0.2)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | (Skill Level × 1) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7"
+    ],
+    [
+      "tr",
+      "Property | Poison"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Sage ) Heaven's Drive Lv. 5"
+    ],
+    [
+      "p",
+      "Killing Cloud (Alt: Cloud Kill) is a 3rd class offensive skill available as Sorcerer."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Summon a cloud of poison on a targeted location that will inflict Poison property magic damage three times per second to all enemies within the Area of Effect. A maximum of one cloud can be summoned at the same time, the next one will cancel the last one. Enemies affected by this skill may receive Cloud Poison for 5 seconds, which lowers their Poison resistance by up to 25%."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( MATK ) | Resistance Reduction | Cast Time (Fix + Var) | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 40% | 5% | (0.7 + 2.3)s | 1s | 64"
+    ],
+    [
+      "tr",
+      "2 | 80% | 10% | (0.5 + 2.5)s | 2s | 68"
+    ],
+    [
+      "tr",
+      "3 | 120% | 15% | (0.3 + 2.7)s | 3s | 72"
+    ],
+    [
+      "tr",
+      "4 | 160% | 20% | (0.1 + 2.9)s | 4s | 76"
+    ],
+    [
+      "tr",
+      "5 | 200% | 25% | (0.0 + 3.0)s * | 5s | 80"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [(Base_Damage + INT × 3) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Immortal Wind Ghost Card - Level 5; Autocast on target when magically attacking"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "li",
+      "Level 2 Tera on Passive Mode."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Removed Catalyst Requirement."
+    ],
+    [
+      "li",
+      "Removed Poison Infliction, Inflicts Cloud Poison instead."
+    ]
+  ]
+}

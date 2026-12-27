@@ -1,0 +1,177 @@
+{
+  "url": "https://irowiki.org/wiki/Rising_Dragon",
+  "revision": 82933,
+  "history": "https://irowiki.org/wiki/Rising_Dragon?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Rising Dragon"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 120"
+    ],
+    [
+      "tr",
+      "Cooldown | 30 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 100 + (Skill Level × 20) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Sura Power Implantation Lv. 1"
+    ],
+    [
+      "p",
+      "Rising Dragon (Alt: Rising Dragon) is a 3rd class supportive skill available as Sura."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Temporarily increase your mind and spiritual power."
+    ],
+    [
+      "li",
+      "Places a temporary buff on the user that extends the limit of Spirit Spheres the user can have, increases Max HP and Max SP, and applies all the effects of Fury."
+    ],
+    [
+      "tr",
+      "Level | Sphere Limit | Max HP & SP Increase | Duration"
+    ],
+    [
+      "tr",
+      "1 | 6 | 1% | 120s"
+    ],
+    [
+      "tr",
+      "2 | 7 | 2% | 140s"
+    ],
+    [
+      "tr",
+      "3 | 8 | 3% | 160s"
+    ],
+    [
+      "tr",
+      "4 | 9 | 4% | 180s"
+    ],
+    [
+      "tr",
+      "5 | 10 | 5% | 200s"
+    ],
+    [
+      "tr",
+      "6 | 11 | 6% | 220s"
+    ],
+    [
+      "tr",
+      "7 | 12 | 7% | 240s"
+    ],
+    [
+      "tr",
+      "8 | 13 | 8% | 260s"
+    ],
+    [
+      "tr",
+      "9 | 14 | 9% | 280s"
+    ],
+    [
+      "tr",
+      "10 | 15 | 10% | 300s"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The Fury status from this skill does not stack with normal Fury. When this skill expires, the Fury status will immediately stop, regardless of normal Fury."
+    ],
+    [
+      "li",
+      "While this skill will not be cancelled by Dispel, the Fury status will."
+    ],
+    [
+      "li",
+      "When this skill is cast, the maximum amount of Spirit Spheres is instantly summoned. When this skill expires, the number of Spirit Spheres fall back to a normal maximum of 5."
+    ],
+    [
+      "li",
+      "Both Spiritual Cadence and Monk Spirit bypass the SP Recovery penalty from the Fury status."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "Fury only requires 5 Spirit Spheres. Having at least 10 Spirit Spheres before casting Fury allows to use Guillotine Fist immediately."
+    ],
+    [
+      "li",
+      "A successful Guillotine Fist will end the Fury status from this skill, but the other effects will still be active. If the player wishes to use Fury again while the this skill is active, simply activate Fury normally."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "June 10th, 2021"
+    ],
+    [
+      "li",
+      "Prerequisites changed."
+    ],
+    [
+      "li",
+      "Old: Rampage Blast level 3, Gentle Touch-Energy Gain level 3."
+    ],
+    [
+      "li",
+      "New: Power Implantation level 1."
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Reduced HP/SP Amount to (Skill_Lvl)%."
+    ],
+    [
+      "li",
+      "Increased Duration."
+    ],
+    [
+      "li",
+      "Removed HP/SP Recovery Penalty, Removed HP Drain."
+    ]
+  ]
+}

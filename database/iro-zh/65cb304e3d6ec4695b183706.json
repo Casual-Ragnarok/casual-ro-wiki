@@ -1,0 +1,32 @@
+{
+  "revision": 48568,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "星期六晚上发烧",
+    "类型 : | 活动技能",
+    "级别 : | 5",
+    "SP 费用: | 170 — (错误 × 17)",
+    "固定铸造时间 | 1秒钟",
+    "可变的铸造时间 | (技能 等级 秒)",
+    "铸造延迟 | 1秒钟",
+    "冷却时间 | 3分钟",
+    "持续时间 : | [5+(技能等级×5)]秒",
+    "目标: | 自己",
+    "影响领域 | 7x7 ~ 15x15",
+    "武器: | 仪器或鞭子",
+    "状态图标 | ",
+    "先决条件",
+    "( Maestro & 冷艳舞者 ) Dances with Wargs Lv. 1",
+    "星期六夜热(英語:Saturday Night Fever)是一门3级活跃的合唱技巧,作为大师和冷艳舞者可供使用. 本表演属于B组.",
+    "效果",
+    "表演非常兴奋的合唱,可能会将用户周围的所有玩家都扔进狂热中,在这种游戏中攻击力大为增强,但防御力和闪光率却大降,他们的HP和SP不断下降,并阻断了项目的使用. Once the frenzy wears off, the affected players will be forced to sit on the ground for three seconds. If more than seven players are affected by this skill, the Lord of Madness will appear to inflict 9,999 damage to them. 这种技能只能用于PvP环境,并要求表演者使用一个乐器或鞭子.",
+    "等级 | 效果的可能基础 | ATK 脚 | DEF 丢弃 | 跳伞 | HP & SP 排水沟 | 影响领域 | 铸造时间( Fix + Var) | 会期",
+    "1 | 4% | 100 | 20% | 50% | 1% / 10s | 7x7 | (1 + 1)s | 10s",
+    "2 | 8% | 200 | 30% | 60% | 1% / 8s | 9x9 | (1 + 2)s | 15s",
+    "3 | 12% | 300 | 40% | 70% | 1% / 6s | 11x11 | (1 + 3)s | 20s",
+    "4 | 16% | 400 | 50% | 80% | 1% / 4s | 13x13 | (1 + 4)s | 25s",
+    "5 | 20% | 500 | 60% | 90% | 1% / 2s | 15x15 | (1 + 5)s | 30s",
+    "Chance of Effect = [Base_Chance_of_Effect + (INT ÷ 6) + (JobLv ÷ 5)]%",
+    "/"
+  ]
+}

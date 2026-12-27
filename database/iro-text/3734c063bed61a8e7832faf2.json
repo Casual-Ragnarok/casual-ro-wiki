@@ -1,0 +1,77 @@
+{
+  "url": "https://irowiki.org/wiki/Warg_Dash",
+  "revision": 52419,
+  "history": "https://irowiki.org/wiki/Warg_Dash?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Warg Dash"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 1"
+    ],
+    [
+      "tr",
+      "SP Cost: | 40"
+    ],
+    [
+      "tr",
+      "Cast Delay | 2 seconds"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Warg Rider Lv. 1"
+    ],
+    [
+      "p",
+      "Warg Dash (Alt: Wug Dash) is a 3rd class active skill available as Ranger."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Usable only when mounted on your Warg. Your warg will run in a straight line, and re-using the skill orders it to stop. You will automatically stop when colliding with another object be it a wall, NPC or etc."
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The rider needs at least one open cell in front to use the skill."
+    ],
+    [
+      "li",
+      "This is a really good skill to escape from mobs since you almost guaranteed to get off from the mob when you use this skill (as long as there is no monster in front of you), therefore this skill is perfect for pulling and kiting."
+    ],
+    [
+      "li",
+      "Current walking speed affects warg dash speed, it is recommended to use wind walker first before performing warg dash."
+    ],
+    [
+      "li",
+      "You will deal damage in a 3x3 area when you stop (either by reusing the skill or hitting an object)."
+    ],
+    [
+      "li",
+      "Damage formula : ATK 300% + (Caster’s Current Weight x 10 / 8) + Tooth of Warg bonus"
+    ],
+    [
+      "li",
+      "If you are hit, immobilized, or stopped by certain skills, you will stop moving but still be considered in dash status - therefore, the rider needs to use the skill again before acting normally."
+    ]
+  ]
+}

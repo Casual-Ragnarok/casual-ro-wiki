@@ -1,0 +1,103 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Priest",
+    "Kyrie_Eleison",
+    "Magnificat",
+    "Super_Novice",
+    "Sanctuary",
+    "High_Priest",
+    "Super_Novice_Expansion_Quest",
+    "Stats",
+    "Party"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/2/2b/Gloria.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Gloria.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4f/Gloria_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Gloria_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/04/I_Gloria.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Gloria.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Gloria",
+  "revision": 68140,
+  "fetched": "2026-12-26T18:57:18+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, fixed"
+      ],
+      [
+        "",
+        "SP Cost",
+        "20"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "[5 + (Skill Level × 5)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "470006": "Sniping Shoes",
+      "5182": "Puppy Hat",
+      "4161": "Grand Peco Card"
+    }
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "url": "https://irowiki.org/wiki/Fire_Wall",
+  "revision": 85623,
+  "history": "https://irowiki.org/wiki/Fire_Wall?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Fire Wall"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 40"
+    ],
+    [
+      "tr",
+      "Cast Time | 2.15 − (Skill Level × 0.15) seconds"
+    ],
+    [
+      "tr",
+      "Duration: | (Skill Level + 4) seconds / (Skill Level + 2) hits"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Knock Back: | 2 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 1x3"
+    ],
+    [
+      "tr",
+      "Property | Fire"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mage & Super Novice ) Fire Ball Lv. 5, Sight Lv. 1"
+    ],
+    [
+      "p",
+      "Fire Wall (Alt: Fire Wall) is a 1st class offensive skill available as Mage and Super Novice."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Creates a wall of flame on a targeted location that will inflict 50% Fire property magic damage and push enemies two cells backwards upon contact."
+    ],
+    [
+      "tr",
+      "Level | Cast Time | Duration | Hit Limit"
+    ],
+    [
+      "tr",
+      "1 | 2.00s | 5s | 3"
+    ],
+    [
+      "tr",
+      "2 | 1.85s | 6s | 4"
+    ],
+    [
+      "tr",
+      "3 | 1.70s | 7s | 5"
+    ],
+    [
+      "tr",
+      "4 | 1.55s | 8s | 6"
+    ],
+    [
+      "tr",
+      "5 | 1.40s | 9s | 7"
+    ],
+    [
+      "tr",
+      "6 | 1.25s | 10s | 8"
+    ],
+    [
+      "tr",
+      "7 | 1.10s | 11s | 9"
+    ],
+    [
+      "tr",
+      "8 | 0.95s | 12s | 10"
+    ],
+    [
+      "tr",
+      "9 | 0.80s | 13s | 11"
+    ],
+    [
+      "tr",
+      "10 | 0.65s | 14s | 12"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "A maximum of three fire walls can be created before the first one expires."
+    ],
+    [
+      "li",
+      "This skill hits at a very high rate of attack: approximately 40 to 50 times per second. Be aware that if there is any significant lag, fast-moving enemies can pass through fire walls without being hit."
+    ],
+    [
+      "li",
+      "If the user is incapacitated (Stunned, Frozen, Petrified), then this skill will not process attacks."
+    ],
+    [
+      "li",
+      "Boss monsters are not pushed back by this skill. However, they must take all hits in a fire wall cell before they can proceed."
+    ],
+    [
+      "li",
+      "Fire walls are aligned such that they are generally perpendicular to a line formed by the caster and the cast point, with the center cell being on the cast point. Fire walls with the caster's position as the cast point are aligned north-south on the map."
+    ],
+    [
+      "li",
+      "Immobile enemies, when hit by this skill, will be pushed southward."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "Since Undead property entities are neither blocked nor pushed back by this skill, they may pass through any active cell before it has delivered all its hits. Quagmire may be used to slow down fast-moving Undead property enemies so that more hits are inflicted."
+    ],
+    [
+      "li",
+      "See Mystical Amplification for special notes on Fire Wall usage with that skill."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Level 1 Fire Wall - Level 1; Once"
+    ],
+    [
+      "li",
+      "Level 5 Fire Wall - Level 5; Once"
+    ],
+    [
+      "li",
+      "Mage Manual - Level 1; Usable"
+    ],
+    [
+      "li",
+      "490410.png Into The Abyss [1] - Level 10; Usable"
+    ],
+    [
+      "li",
+      "490733.png Khalitzburg White Gauntlets [1] - Level 10; Usable"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "New Year Hairpin - Increases the damage by 5% per refine level when equipped with Bloody Butterfly Card"
+    ],
+    [
+      "li",
+      "Bloody Butterfly Card - Increases the damage by 5%"
+    ],
+    [
+      "li",
+      "Magician Shadow Pendant:"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every upgrade level, increases damage by an additional 5%."
+    ],
+    [
+      "h2",
+      "External Links"
+    ],
+    [
+      "li",
+      "Firewall techniques"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

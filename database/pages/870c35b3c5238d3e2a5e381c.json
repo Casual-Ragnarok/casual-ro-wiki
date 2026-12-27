@@ -1,0 +1,105 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Geneticist",
+    "Special_Pharmacy"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/6/61/Blood_Sucker.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Blood_Sucker.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Blood_Sucker_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/15/I_Blood_Sucker.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Blood_Sucker.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Blood_Sucker",
+  "revision": 78298,
+  "fetched": "2026-12-26T18:26:12+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "45 + (Skill Level x 5)"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "1.5 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "[-20 + (Skill Level × 60)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Player"
+      ],
+      [
+        "",
+        "Range",
+        "11 cells"
+      ],
+      [
+        "",
+        "Catalyst",
+        "5 Bloodsuck Plant Seed"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "6211": "Bloodsuck Plant Seed"
+    }
+  }
+}

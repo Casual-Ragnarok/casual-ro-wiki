@@ -1,0 +1,161 @@
+{
+  "url": "https://irowiki.org/wiki/Flame_Launcher",
+  "revision": 64432,
+  "history": "https://irowiki.org/wiki/Flame_Launcher?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "This article or section is in need of attention from an expert on the subject . / Please help recruit one or improve this article yourself. See the talk page for details. /"
+    ],
+    [
+      "tr",
+      "Flame Launcher"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 3, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | (Skill Level × 0.5) seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | [2.0 − (Skill Level × 0.5)] seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | None"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 5 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5 ~ 9x9"
+    ],
+    [
+      "tr",
+      "Property | Fire"
+    ],
+    [
+      "tr",
+      "Status | Burning"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Magic Gear Fuel"
+    ],
+    [
+      "tr",
+      "Item: | Flamethrower"
+    ],
+    [
+      "tr",
+      "Mount: | Madogear"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mechanic ) Vulcan Arm Lv. 1"
+    ],
+    [
+      "dd",
+      "This article is about the Mechanic skill. For information about the Sage skill, see Endow Blaze."
+    ],
+    [
+      "p",
+      "Flame Launcher (Alt: Flame Launcher) is a 3rd class Madogear offensive skill available as Mechanic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Fire property Ranged Physical Damage to all enemies in a set area around a single target. It has a chance of leaving them burning. Cast Time cannot be interrupted, requires to have a Flamethrower in the inventory and each cast consumes 1 Magic Gear Fuel and 20 SP regardless of the skill level."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Chance of Effect | Effect Duration | Area of Effect | Cast Time (Fix + Var) | Cast Delay"
+    ],
+    [
+      "tr",
+      "1 | 600% | 30% | 7s | 5x5 | (0.5 + 0.5)s | 1.5s"
+    ],
+    [
+      "tr",
+      "2 | 900% | 40% | 14s | 7x7 | (0.5 + 1.0)s | 1.0s"
+    ],
+    [
+      "tr",
+      "3 | 1,200% | 50% | 21s | 9x9 | (0.5 + 1.5)s | 0.5s"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage × (BaseLv ÷ 150)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill has a 'dead zone' at its maximum range. It will fire at targets 5 cells away from the user, but only cause damage to those within 4 squares."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Mechanic Shadow Shield:"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every upgrade level, increases damage by an additional 5%."
+    ],
+    [
+      "li",
+      "Old Detachments Ring & Old Driver Band (Red) / Old Driver Band (Yellow) Set - Increases damage by 70%."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

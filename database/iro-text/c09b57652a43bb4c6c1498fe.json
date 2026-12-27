@@ -1,0 +1,185 @@
+{
+  "url": "https://irowiki.org/wiki/Shadow_Flash",
+  "revision": 87033,
+  "history": "https://irowiki.org/wiki/Shadow_Flash?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Shadow Flash"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 33 + (3 x Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.25 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x10"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Shinkiro / Shiranui ) Shadow Dance Lv. 5"
+    ],
+    [
+      "p",
+      "Shadow Flash (Alt: Shadow Flash) is a 3rd expanded class active skill available as Shinkiro and Shiranui."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Fires powerful shadow sword energy in a straight line, inflicting melee physical damage to all enemies within 3x10 cells in front."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Mastery Lvl Multiplier"
+    ],
+    [
+      "tr",
+      "1 | 2,500% | 100"
+    ],
+    [
+      "tr",
+      "2 | 3,300% | 200"
+    ],
+    [
+      "tr",
+      "3 | 4,100% | 300"
+    ],
+    [
+      "tr",
+      "4 | 4,900% | 400"
+    ],
+    [
+      "tr",
+      "5 | 5,700% | 500"
+    ],
+    [
+      "tr",
+      "6 | 6,500% | 600"
+    ],
+    [
+      "tr",
+      "7 | 7,300% | 700"
+    ],
+    [
+      "tr",
+      "7 | 8,100% | 800"
+    ],
+    [
+      "tr",
+      "7 | 8,900% | 900"
+    ],
+    [
+      "tr",
+      "7 | 9,700% | 1,000"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [((Base_Damage + ((Shadow Dance Lvl) x Bonus Damage Multiplier)) + 5 x POW) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400602.png White Fox Bamboo Hat [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "510052.png Wicked Edge [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 7%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "450389.png Mercury Suit-LT [1] + 490617.png Dictator Bracelet [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If armor is grade A, increases damage by 10%."
+    ],
+    [
+      "li",
+      "650028.png Dim Glacier Huuma Shuriken [1] + 490944.png Dim Glacier Ring of Resonance (Shinkiro & Shiranui) [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level of weapon is +10 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If armor is grade C, increases damage by 25%."
+    ]
+  ]
+}

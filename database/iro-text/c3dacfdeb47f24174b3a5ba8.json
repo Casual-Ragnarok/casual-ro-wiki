@@ -1,0 +1,137 @@
+{
+  "url": "https://irowiki.org/wiki/Maelstrom",
+  "revision": 56028,
+  "history": "https://irowiki.org/wiki/Maelstrom?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "tr",
+      "Maelstrom"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 3"
+    ],
+    [
+      "tr",
+      "Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 2 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | (Skil Level * 7) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 7 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Catalyst: | 2 Surface Paint / 1 Paint Brush"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Shadow Chaser ) Chaos Panic Lv. 3, Masquerade-Unlucky Lv. 3"
+    ],
+    [
+      "p",
+      "Maelstrom (Alt: Maelstrom) is a 3rd class active skill available as Shadow Chaser."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Paint a swirling circle (5x5 area) on the ground that absorbs certain ground-targeted skills."
+    ],
+    [
+      "tr",
+      "Level | SP cost | Duration"
+    ],
+    [
+      "tr",
+      "1 | 50 | 7s"
+    ],
+    [
+      "tr",
+      "2 | 55 | 14s"
+    ],
+    [
+      "tr",
+      "3 | 60 | 21s"
+    ],
+    [
+      "pre",
+      "SP Recovery: {(Skill Level x Absorbed Skill Level) + (Caster's Job/5)} /2"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Does not recover SP from absorbed traps or monster skills"
+    ],
+    [
+      "li",
+      "This is a unique skill that treats the affected areas like dead cells. Any ground targetted skill that does not work on a dead cell will not work on areas affected by Maelstrom."
+    ],
+    [
+      "li",
+      "This skill prevents ground paint and AoE magic working or cast within the area."
+    ],
+    [
+      "li",
+      "This skill prevents traps from being placed within AoE."
+    ],
+    [
+      "li",
+      "Other traps can be pushed in and/or damage targets inside AoE."
+    ],
+    [
+      "li",
+      "Shields enemies, allies, and the user who steps within its AoE."
+    ],
+    [
+      "li",
+      "Magnetic Earth prevents casting of this skill."
+    ],
+    [
+      "li",
+      "Does not clear already placed traps or other static ground-based skills eg. Sage's Elemental fields."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

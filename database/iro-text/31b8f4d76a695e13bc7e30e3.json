@@ -1,0 +1,269 @@
+{
+  "url": "https://irowiki.org/wiki/Madness_Crusher",
+  "revision": 82735,
+  "history": "https://irowiki.org/wiki/Madness_Crusher?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Madness Crusher"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30 + (Skill Level × 4)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.4 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.4 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.35 seconds"
+    ],
+    [
+      "tr",
+      "Range: | 7 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3~7x7"
+    ],
+    [
+      "tr",
+      "Weapon : | Two-Handed Sword or Two-Handed Spear"
+    ],
+    [
+      "tr",
+      "AP Generated: | 2"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Dragon Knight Charging Pierce Lv. 5 Hack and Slash Lv. 10"
+    ],
+    [
+      "p",
+      "Madness Crusher (Alt: Madness Crusher) is a 4th class offensive skill available as Dragon Knight."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Crush target enemy with your weapon up to 7 cells away, dealing damage to all enemies in the area around them."
+    ],
+    [
+      "li",
+      "This skill additionally increases damage depending on your Base Level, POW, Weapon Level and Weapon Weight."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 600% | 3x3"
+    ],
+    [
+      "tr",
+      "2 | 1,200% | 5x5"
+    ],
+    [
+      "tr",
+      "3 | 1,800%"
+    ],
+    [
+      "tr",
+      "4 | 2,400% | 7x7"
+    ],
+    [
+      "tr",
+      "5 | 3,000%"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = [(Base_Damage + 5 × POW + Weapon_Weight × Weapon_Level) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400628.png Furious Crown (Dragon Knight) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 4%."
+    ],
+    [
+      "li",
+      "When equipped with 630045.png Furious Trident [2], increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "630045.png Furious Trident [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If user's base level is 220 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 470265.png Furious Boots [1], increases damage by 1% for every refine level in sum of refine levels."
+    ],
+    [
+      "li",
+      "When equipped with id.png name [slot]"
+    ],
+    [
+      "li",
+      "630027.png Jupiter Spear [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400374.png Crown of Good and Evil (Dragon Knight) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When enchanted with 312014.png Good Spell, increases damage by 20%."
+    ],
+    [
+      "li",
+      "630009.png Poenitentia Katapulta [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 12%."
+    ],
+    [
+      "li",
+      "When equipped with 400447.png Poenetentia Courage Crown [1], increases damage by 10% for every 2 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "630013.png Vivatus Fides Lance [2] + 400227.png Helm of Faith II (Rune Knight) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "450216.png Twinhead Dragonmail [1] + 420329.png Twinhead Dragon Scale"
+    ],
+    [
+      "li",
+      "For every level of Two-handed Defense learnt, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level of armor is +14 or higher, increases damage by 100%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "November 5th, 2024"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "New: [(Skill Level x 600% + 5 × POW + Weapon_Weight × Weapon_Level) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "li",
+      "Cooldown reduced from 2 seconds to 0.35 seconds."
+    ]
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "url": "https://irowiki.org/wiki/Frost_Diver",
+  "revision": 67425,
+  "history": "https://irowiki.org/wiki/Frost_Diver?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Frost Diver"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | (26 − Skill Level)"
+    ],
+    [
+      "tr",
+      "Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Property | Water"
+    ],
+    [
+      "tr",
+      "Status | Frozen"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mage & Super Novice ) Cold Bolt Lv. 5"
+    ],
+    [
+      "p",
+      "Frost Driver (Alt: Frost Diver) is a 1st class offensive skill available as Mage and Super Novice."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Releases a stream of frigid ice at a single target to inflict Water property magic damage. It has a chance of leaving the target frozen."
+    ],
+    [
+      "tr",
+      "Level | Damage (MATK) | Frozen | SP Cost"
+    ],
+    [
+      "tr",
+      "Chance | Duration"
+    ],
+    [
+      "tr",
+      "1 | 110% | 38% | 3s | 25"
+    ],
+    [
+      "tr",
+      "2 | 120% | 41% | 6s | 24"
+    ],
+    [
+      "tr",
+      "3 | 130% | 44% | 9s | 23"
+    ],
+    [
+      "tr",
+      "4 | 140% | 47% | 12s | 22"
+    ],
+    [
+      "tr",
+      "5 | 150% | 50% | 15s | 21"
+    ],
+    [
+      "tr",
+      "6 | 160% | 53% | 18s | 20"
+    ],
+    [
+      "tr",
+      "7 | 170% | 56% | 21s | 19"
+    ],
+    [
+      "tr",
+      "8 | 180% | 59% | 24s | 18"
+    ],
+    [
+      "tr",
+      "9 | 190% | 62% | 27s | 17"
+    ],
+    [
+      "tr",
+      "10 | 200% | 65% | 30s | 16"
+    ],
+    [
+      "dd",
+      "The Chance and Duration are affected by target's magic defense."
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This is a disabling skill, since Frozen status stops any monsters immediately. From this point, it is possible to cast a high-damage skill without fearing retaliation from the monster, unless it breaks free in time."
+    ],
+    [
+      "li",
+      "Frozen enemies become Level 1 Water property regardless of their original property. This means they become more vulnerable to Wind property skills, such as Lightning Bolt or Jupitel Thunder, while frozen."
+    ],
+    [
+      "li",
+      "This skill does not freeze Boss or Undead property monsters, although it will still deal damage to them."
+    ],
+    [
+      "li",
+      "If a Mage decides to become a Wizard, the skill Storm Gust can replace the need of this skill for mobs. The other disabling skill, Stone Curse, is also an option."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Level 1 Frost Diver - Level 1; Once"
+    ],
+    [
+      "li",
+      "Level 5 Frost Diver - Level 5; Once"
+    ],
+    [
+      "li",
+      "Blue Twin Edge of Naght Sieger - Level 5; Usable"
+    ],
+    [
+      "li",
+      "Gelato Hat - Level 1; Usable"
+    ],
+    [
+      "li",
+      "Ice Cream Hat - Level 3; Usable"
+    ],
+    [
+      "li",
+      "Hatii Bebe Card - Level 3; Autocast on target when physically attacking."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Aqua Staff - Increases damage by 10%"
+    ],
+    [
+      "li",
+      "Empowered Aqua Staff - Increases damage by 30%"
+    ],
+    [
+      "li",
+      "Miyabi Doll Card - Increases damage by 5%"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Global delay of skills reduced from 1.5 seconds to 0.5 seconds."
+    ]
+  ]
+}

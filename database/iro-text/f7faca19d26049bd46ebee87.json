@@ -1,0 +1,89 @@
+{
+  "url": "https://irowiki.org/wiki/Release",
+  "revision": 79413,
+  "history": "https://irowiki.org/wiki/Release?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Release"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 2, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | Variable"
+    ],
+    [
+      "tr",
+      "Cast Delay | ASPD Based* ; / Same as the released spell"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "None"
+    ],
+    [
+      "p",
+      "Release (Alt: Release) is a 3rd class active skill available as Warlock."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Magic Damage to a single target one or multiple times by using the elemental orbs summoned through their respective skills (Fire, Water, Lightning, Stone). This skill can also be used to quickly let out one of the sealed spells at random through Reading Spell Book."
+    ],
+    [
+      "tr",
+      "Level | Effect | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | Release Memorized Spell | 3"
+    ],
+    [
+      "tr",
+      "2 | Release All Element Balls | 20"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "For released ground spells like Storm Gust and Comet, the target will be the center of the area of effect. The exception to this is Earth Strain, where the location of the target only indicates the direction the spell will travel to."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Level 1 no longer release elemental balls"
+    ]
+  ]
+}

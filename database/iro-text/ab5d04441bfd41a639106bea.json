@@ -1,0 +1,245 @@
+{
+  "url": "https://irowiki.org/wiki/Ground_Gravitation",
+  "revision": 82184,
+  "history": "https://irowiki.org/wiki/Ground_Gravitation?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Ground Gravitation"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 68 + (Skill Level x 2)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5 ~ 9x9"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "Status | Gravitational Field"
+    ],
+    [
+      "tr",
+      "AP Generated: | 5"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Hyper Novice Self Study Sorcery Lv. 5"
+    ],
+    [
+      "p",
+      "Ground Gravitation (Alt: Ground Gravitation) is a 4th expanded class active skill available as Hyper Novice."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Spreads a powerful gravitational field around you, which inflicts Neutral elemental magic damage due to strong impact to enemies within range."
+    ],
+    [
+      "li",
+      "The gravitational field lasts for 5 seconds and inflicts additional Neutral elemental magic damage to enemies within range every 0.5 seconds."
+    ],
+    [
+      "li",
+      "During it's duration, it applies Gravitational Field effect to the targets."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the Self Study Sorcery level, the caster's Base Level and SPL."
+    ],
+    [
+      "h3",
+      "Initial Damage"
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Bonus Damage (Self Study Sorcery Lvl) Multiplier | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 4,500% | 4 | 5x5"
+    ],
+    [
+      "tr",
+      "2 | 6,000% | 8"
+    ],
+    [
+      "tr",
+      "3 | 7,500% | 12"
+    ],
+    [
+      "tr",
+      "4 | 9,000% | 16 | 7x7"
+    ],
+    [
+      "tr",
+      "5 | 10,500% | 20"
+    ],
+    [
+      "tr",
+      "6 | 12,000% | 24"
+    ],
+    [
+      "tr",
+      "7 | 13,500% | 28 | 9x9"
+    ],
+    [
+      "tr",
+      "8 | 15,000% | 32"
+    ],
+    [
+      "tr",
+      "9 | 16,500% | 36"
+    ],
+    [
+      "tr",
+      "10 | 18,000% | 40"
+    ],
+    [
+      "h3",
+      "Gravitational Field Damage"
+    ],
+    [
+      "tr",
+      "Level | Field Damage (MATK) | Bonus Damage (Self Study Sorcery Lvl) Multiplier | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 700% | 2 | 5x5"
+    ],
+    [
+      "tr",
+      "2 | 1,000% | 4"
+    ],
+    [
+      "tr",
+      "3 | 1,300% | 6"
+    ],
+    [
+      "tr",
+      "4 | 1,600% | 8 | 7x7"
+    ],
+    [
+      "tr",
+      "5 | 1,900% | 10"
+    ],
+    [
+      "tr",
+      "6 | 2,200% | 12"
+    ],
+    [
+      "tr",
+      "7 | 2,500% | 14 | 9x9"
+    ],
+    [
+      "tr",
+      "8 | 2,800% | 16"
+    ],
+    [
+      "tr",
+      "9 | 3,100% | 18"
+    ],
+    [
+      "tr",
+      "10 | 3,400% | 20"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [((Base_Damage + ((Self Study Sorcery Lvl) x Bonus Damage Multiplier)) + 5 x SPL) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "Enhanced By"
+    ],
+    [
+      "h3",
+      "Weapon"
+    ],
+    [
+      "li",
+      "500062.png Devil Cursed Sword [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400389.png Crown of Good and Evil (Hyper Novice) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When headgear is enchanted with 312021.png Evil Spell, increases damage by 20%."
+    ],
+    [
+      "h3",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "550082.png Freedom Stick-LT [2] + 490220.png Heroic Token (Hyper Novice) [1]"
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

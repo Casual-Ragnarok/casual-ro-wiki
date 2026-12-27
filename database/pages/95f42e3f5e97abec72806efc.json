@@ -1,0 +1,107 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Information",
+      "anchor": "Information"
+    },
+    {
+      "title": "General Trap information",
+      "anchor": "General_Trap_information"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Ranger",
+    "Trap_Research",
+    "Fire",
+    "Keen_Nose",
+    "Arrow_Shower",
+    "Magnum_Break",
+    "Trample",
+    "Manhole"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/e/e3/Magenta_Trap.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Magenta_Trap.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Magenta_Trap_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Magenta_Trap",
+  "revision": 48899,
+  "fetched": "2026-12-26T18:42:40+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "1"
+      ],
+      [
+        "",
+        "SP Cost",
+        "10"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "2s"
+      ],
+      [
+        "",
+        "Duration",
+        "15 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "3 cells cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "5x5"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Special Alloy Trap and 1 Red Blood"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7940": "Special Alloy Trap",
+      "990": "Red Blood"
+    }
+  }
+}

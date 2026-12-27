@@ -1,0 +1,177 @@
+{
+  "url": "https://irowiki.org/wiki/Reading_Spell_Book",
+  "revision": 80794,
+  "history": "https://irowiki.org/wiki/Reading_Spell_Book?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Reading Spell Book"
+    ],
+    [
+      "tr",
+      "Type: | Passive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 1"
+    ],
+    [
+      "tr",
+      "Item: | Spell Books"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "None"
+    ],
+    [
+      "p",
+      "Reading Spell Book (Alt: Reading Spellbook) is a 3rd class active skill available as Warlock."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Memorize a spell inscribed by the used Spell Book by first putting it on the skill bar and then pressing that key. Then the sealed skills can be released on a target at any time with Release Level 1."
+    ],
+    [
+      "h3",
+      "Mind Slots"
+    ],
+    [
+      "p",
+      "Each Warlock has a number of maximum Mind Slots in which they can memorize spells, which is determined by Base Level, INT and the level of Freezing Spell if the player has learned it. This determines how many skills they can keep memorized at any given time. A maximum of 7 spells can be memorized regardless of mind slots."
+    ],
+    [
+      "p",
+      "Note that this is an implicit mechanic. There is no visible indication of how many spells a player can memorize or has memorized."
+    ],
+    [
+      "pre",
+      "Mind Slots = (FreezingSpell_Lv × 8) + Floor(BaseLv ÷ 10) + Floor(INT ÷ 10)"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Minimum of Level 1 Freezing Spell is required in order to read Spellbook."
+    ],
+    [
+      "li",
+      "Upon sealing a spell up, its SP Cost is applied immediately."
+    ],
+    [
+      "li",
+      "Attempting to read a Spell Book for a skill the caster does not know will fail and put the caster to sleep."
+    ],
+    [
+      "h2",
+      "Spell Books"
+    ],
+    [
+      "p",
+      "Spell Books can be bought from Lea in the Mage Guild (geffen_in 175/112) geffen_in.png after talking to Wizard Administrator Velopos."
+    ],
+    [
+      "li",
+      "Spell Books do not disappear when used."
+    ],
+    [
+      "li",
+      "Spell Books are tradeable and can be bought any amount of times as long as one has enough zeny."
+    ],
+    [
+      "li",
+      "If your Spell Book is an ETC item, it is an outdated version and can be thrown away."
+    ],
+    [
+      "li",
+      "Ultimate Spellbooks Quest must be completed before ultimate rank can be purchased."
+    ],
+    [
+      "h3",
+      "List of Spell Books"
+    ],
+    [
+      "tr",
+      "Spell Book Rank | Spell Book | Mind Slots | Zeny Cost"
+    ],
+    [
+      "tr",
+      "Intermediate"
+    ],
+    [
+      "tr",
+      "6193.png Spell Book ( Lord of Vermilion ) | 10 | 100,000"
+    ],
+    [
+      "tr",
+      "6194.png Spell Book ( Meteor Storm ) | 10 | 100,000"
+    ],
+    [
+      "tr",
+      "6192.png Spell Book ( Storm Gust ) | 10 | 100,000"
+    ],
+    [
+      "tr",
+      "Advanced | 6203.png Spell Book ( Chain Lightning ) | 12 | 500,000"
+    ],
+    [
+      "tr",
+      "6204.png Spell Book ( Crimson Rock ) | 12 | 500,000"
+    ],
+    [
+      "tr",
+      "6205.png Spell Book ( Drain Life ) | 8 | 500,000"
+    ],
+    [
+      "tr",
+      "6202.png Spell Book ( Earth Strain ) | 12 | 500,000"
+    ],
+    [
+      "tr",
+      "Ultimate | 6195.png Spell Book ( Comet ) | 22 | 1,000,000"
+    ],
+    [
+      "tr",
+      "6196.png Spell Book ( Tetra Vortex ) | 22 | 1,000,000"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2022 skill update."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Changed to passive skill, Spellbooks are now usable item and will memorize the corresponding spell used."
+    ],
+    [
+      "li",
+      "Removed lower tier Spellbooks."
+    ],
+    [
+      "li",
+      "Increased Mind Slots."
+    ]
+  ]
+}

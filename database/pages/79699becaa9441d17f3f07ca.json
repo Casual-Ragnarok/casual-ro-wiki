@@ -1,0 +1,122 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Etymology",
+      "anchor": "Etymology"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Priest",
+    "Gloria",
+    "Increase_SP_Recovery",
+    "Transcendent",
+    "High_Priest",
+    "Holy",
+    "Shadow",
+    "Undead"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/e/ea/Basilica.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Basilica.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Basilica_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3f/I_Basilica.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Basilica.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Basilica",
+  "revision": 79087,
+  "fetched": "2026-12-26T18:56:51+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "30 + (Skill Level x 10)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "3 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Cooldown",
+        "30 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "30 + (Skill Level x 30) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "717": "Blue Gemstone",
+      "716": "Red Gemstone",
+      "715": "Yellow Gemstone",
+      "523": "Holy Water"
+    }
+  }
+}

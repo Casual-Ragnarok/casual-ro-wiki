@@ -1,0 +1,265 @@
+{
+  "url": "https://irowiki.org/wiki/Clashing_Spiral",
+  "revision": 86033,
+  "history": "https://irowiki.org/wiki/Clashing_Spiral?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "This article or section is in need of attention from an expert on the subject . / Please help recruit one or improve this article yourself. See the talk page for details. /"
+    ],
+    [
+      "tr",
+      "Clashing Spiral"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 15 + (Skill Level × 3)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.25 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 5 cells"
+    ],
+    [
+      "tr",
+      "Weapon : | Spear or One Handed Sword or Two Handed Sword"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Knight ) Pierce Lv. 5, Spear Mastery Lv. 5, Spear Stab Lv. 5"
+    ],
+    [
+      "p",
+      "Clashing Spiral (Alt: Spiral Pierce) is a Transcendent 2nd class offensive skill available as Lord Knight and some Mercenaries."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Skewers a single target five times with a spiral technique, where each hit will inflict ranged physical damage. The damage is greatly affected by the weight of the equipped weapon."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 200% | 18"
+    ],
+    [
+      "tr",
+      "2 | 250% | 21"
+    ],
+    [
+      "tr",
+      "3 | 300% | 24"
+    ],
+    [
+      "tr",
+      "4 | 350% | 27"
+    ],
+    [
+      "tr",
+      "5 | 400% | 30"
+    ],
+    [
+      "pre",
+      "Damage for each hit = [floor((ATK + Weight) x 0.7 x SizeModifier) + masteryATK) x floor(Base_Damage) x (BaseLvl ÷ 100)]"
+    ],
+    [
+      "p",
+      "where SizeModifier is as follow:"
+    ],
+    [
+      "li",
+      "Large: 1"
+    ],
+    [
+      "li",
+      "Medium: 1.15"
+    ],
+    [
+      "li",
+      "Small: 1.3"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Despite the animation, all damage is connected in one single bundle."
+    ],
+    [
+      "li",
+      "The affected target will be unable to move for one second while the hits of this skill are being inflicted (similar to being \"crit locked\")."
+    ],
+    [
+      "li",
+      "Damage increasing cards or items that increase the final damage by a relative amount, such as The Sign, affect this skill."
+    ],
+    [
+      "li",
+      "Gigantic Lance is the best weapon to use with this skill as weapon weight adds the most damage to date."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "h3",
+      "PvM"
+    ],
+    [
+      "li",
+      "This skill can be used primarily to level by Teleporting (by skill or Fly Wings) around a map and one-shotting monsters."
+    ],
+    [
+      "h3",
+      "PvP"
+    ],
+    [
+      "li",
+      "While this skill usually requires Magic Strings to gain more damage per minute than other skills, a Lexed Gloomy Clashing Spiral can instantly kill many classes."
+    ],
+    [
+      "li",
+      "Additionally, it does have many advantages since it can deal so much damage at once. However, there are many cards that will reduce a good portion of damage of this skill. It can also be quickly blocked by Pneuma."
+    ],
+    [
+      "li",
+      "A user can endow its weapon with the Wind property and use Marina or Stormy Knight cards to freeze enemies, inflicting further damage when the Wind property damage hits a frozen enemy."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "Bellum Glaive - Increases damage by 100% if refined to +6 or higher (Only in PvP environment)"
+    ],
+    [
+      "li",
+      "Marlin - Increases damage by 100%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "Ur's Seal [1] - Reduces SP cost by 5."
+    ],
+    [
+      "h4",
+      "Skills"
+    ],
+    [
+      "li",
+      "Gloomy Shyness - Increases damage by 10% ~ 100%"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Fixed casting time changed."
+    ],
+    [
+      "li",
+      "Old: 0.15 ~ 0.5 seconds."
+    ],
+    [
+      "li",
+      "New: 0.3 seconds at all skill levels."
+    ],
+    [
+      "li",
+      "Variable casting time changed."
+    ],
+    [
+      "li",
+      "Old: 0.15 ~ 0.5 seconds."
+    ],
+    [
+      "li",
+      "New: 0.25 seconds at all skill levels."
+    ],
+    [
+      "li",
+      "Global delay of skills changed."
+    ],
+    [
+      "li",
+      "Old: 1 + (Skill Level × 0.2) seconds"
+    ],
+    [
+      "li",
+      "New: 1 second at all skill levels."
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: (1 + (skill_lvl × 0.5)) × (floor((ATK + Weight) × 0.7) + masteryATK)"
+    ],
+    [
+      "li",
+      "New: [(floor(statusATK x 0.9) + floor((ATK + Weight) x 0.7) + masteryATK) x floor(Base_Damage) x (BaseLvl / 100)]"
+    ]
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Tips",
+      "anchor": "Tips"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Known By:",
+      "anchor": "Known_By:"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Monster",
+    "Movement_Speed",
+    "FLEE",
+    "Dispell",
+    "Clearance",
+    "Decrease_AGI",
+    "Perfect_Hit"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/7/7f/NPC_Skill_Icon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:NPC_Skill_Icon.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/NPC_AGIUP",
+  "revision": 66147,
+  "fetched": "2026-12-26T18:24:38+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "Duration",
+        "[5 + (Skill Level × 5)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "monster": {
+      "1514": "Zhu Po Long",
+      "2313": "Tikbalang",
+      "1059": "Mistress",
+      "1751": "Valkyrie Randgris",
+      "20340": "EL1_A17T",
+      "3628": "Heart Hunter Ebel",
+      "3621": "Pet Child"
+    }
+  }
+}

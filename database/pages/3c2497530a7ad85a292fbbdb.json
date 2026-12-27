@@ -1,0 +1,93 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Mechanic",
+    "Juno"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1415": "Brocca",
+        "999": "Steel",
+        "7325": "Flexible Tube"
+      },
+      "condition": "1 Brocca , 50 Steel , 30 Flexible Tube"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "999": "Steel"
+      },
+      "condition": "200 Steel"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "1549": "Pile Bunker",
+        "1360": "Two-Handed Axe"
+      },
+      "condition": "1 Pile Bunker , 1 Two-Handed Axe"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Pile_Bunker_quest",
+  "revision": 40301,
+  "fetched": "2026-12-26T18:20:21+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "Any"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Mechanic"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Brocca , 50 Steel , 30 Flexible Tube"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "200 Steel"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Pile Bunker , 1 Two-Handed Axe"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1415": "Brocca",
+      "999": "Steel",
+      "7325": "Flexible Tube",
+      "1549": "Pile Bunker",
+      "1360": "Two-Handed Axe"
+    }
+  }
+}

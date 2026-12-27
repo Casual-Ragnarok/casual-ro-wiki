@@ -1,0 +1,317 @@
+{
+  "url": "https://irowiki.org/wiki/Feint_Bomb",
+  "revision": 83383,
+  "history": "https://irowiki.org/wiki/Feint_Bomb?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Feint Bomb"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20 + (4 x Skill Level)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Knock Back: | (Skill Level × 3) cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 6123.png Surface Paint"
+    ],
+    [
+      "tr",
+      "Item: | 6122.png Paint Brush"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Shadow Chaser Dimensional Door Lv. 3"
+    ],
+    [
+      "p",
+      "Feint Bomb (Alt: Feint Bomb) is a 3nd class offensive skill available as Shadow Chaser."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Draws a copycat of the user on the ground, then slides backward and immediately hides. After a while, the copycat explodes, dealing physical melee damage to all enemies in a 5x5 area around the copycat, at which moment the user becomes visible again. Requires to have a 6122.png Paint Brush and consumes a 6123.png Surface Paint."
+    ],
+    [
+      "tr",
+      "Level | Back Slide Distance (cells)"
+    ],
+    [
+      "tr",
+      "1 | 1"
+    ],
+    [
+      "tr",
+      "2 | 2"
+    ],
+    [
+      "tr",
+      "3 | 3"
+    ],
+    [
+      "tr",
+      "4 | 4"
+    ],
+    [
+      "tr",
+      "5 | 5"
+    ],
+    [
+      "tr",
+      "6 | 6"
+    ],
+    [
+      "tr",
+      "7 | 7"
+    ],
+    [
+      "tr",
+      "8 | 8"
+    ],
+    [
+      "tr",
+      "9 | 9"
+    ],
+    [
+      "tr",
+      "10 | 10"
+    ],
+    [
+      "pre",
+      "Damage: ATK [(Skill Level + 1) × (Caster’s DEX ÷ 2) × (Caster’s Job Level ÷ 10) × (Caster’s Base Level ÷ 120)] %"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The copycat seems to explode around 0.5 seconds after the backslide."
+    ],
+    [
+      "li",
+      "If there is no enemy near the copycat, nothing will happen."
+    ],
+    [
+      "li",
+      "This skill is usable in War of Emperium, complete with backslide effect."
+    ],
+    [
+      "li",
+      "If the user is under the effects of Warg Bite, the user cannot walk, but Feint Bomb can still be used."
+    ],
+    [
+      "li",
+      "This skill does not take 1734.png Orc Archer Bow and 1753.png Steel Arrow combo into the damage calculation."
+    ],
+    [
+      "li",
+      "When the user hides at the end of casting this skill, monsters will not follow the user but remain fixated on the afterimage. Demon, Insect and Boss monsters will also remain in place and do not chase after the user once he/she has hidden after drawing the copycat."
+    ],
+    [
+      "li",
+      "Skills can be used during \"post-copycat hiding\". The user can also move during this time. If Hiding or Stealth is used while in \"post-copycat hiding\", the bomb will not go off and the user will be visible even during Hiding or Stealth."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "19409.png Black Feather"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "19479.png Circlet of Time(ShadowChaser) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "480081.png Glotoneria [1]"
+    ],
+    [
+      "li",
+      "For every level of Maelstrom learnt, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Cards"
+    ],
+    [
+      "li",
+      "4694.png True Gertie Wie Card"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "When compounded to a level 4 weapon, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Shadow Equipments"
+    ],
+    [
+      "li",
+      "24535.png Feint Shadow Earrings"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 0.2 seconds."
+    ],
+    [
+      "li",
+      "For every 3 refine levels, reduces cooldown by 0.1 seconds."
+    ],
+    [
+      "li",
+      "24534.png Feint Shadow Pendant"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24533.png Feint Shadow Weapon + 24534.png Feint Shadow Pendant + 24535.png Feint Shadow Earrings"
+    ],
+    [
+      "li",
+      "For every 2 refine levels in sum of refine levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29480.png Shadowchaser Stone(Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 311362.png Shadow Chaser Stone (Upper), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "470272.png Zodiac Boots(Thief) [1] + 400120.png Biolab Capricorn Crown [1] + weapon enchanted with 29603.png Gertie's Memory"
+    ],
+    [
+      "li",
+      "If sum of refine levels of helmet, weapon and shoes is +33 or higher, reduces cooldown by 1.8 seconds."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the December 2021 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "December 15th, 2021"
+    ],
+    [
+      "li",
+      "Skill Levels increased from 3 to 10."
+    ],
+    [
+      "li",
+      "Back Slide Distance changed from (3 x Skill Level) to (1 x Skill Level)."
+    ],
+    [
+      "li",
+      "SP Cost changed from 32 SP to [20 + (4 x Skill Level)] SP"
+    ]
+  ]
+}

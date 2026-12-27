@@ -1,0 +1,121 @@
+{
+  "url": "https://irowiki.org/wiki/1st_Transcendent_Spirit",
+  "revision": 79948,
+  "history": "https://irowiki.org/wiki/1st_Transcendent_Spirit?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "1st Transcendent Spirit"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, fixed"
+    ],
+    [
+      "tr",
+      "SP Cost: | 560 − (Skill Level × 100)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Duration: | [100 + (Skill Level × 50)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | High First Class"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Soul Linker ) Super Novice Spirit Lv. 5"
+    ],
+    [
+      "p",
+      "1st Transcendent Spirit (Alt: Rebirth Spirit) is an Expanded class supportive skill available as Soul Linker."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Calls forth the spirits of history's most powerful High First Class warriors and imbues their abilities upon the targeted High First Class entity temporarily."
+    ],
+    [
+      "tr",
+      "Level | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 150s | 460"
+    ],
+    [
+      "tr",
+      "2 | 200s | 360"
+    ],
+    [
+      "tr",
+      "3 | 250s | 260"
+    ],
+    [
+      "tr",
+      "4 | 300s | 160"
+    ],
+    [
+      "tr",
+      "5 | 350s | 60"
+    ],
+    [
+      "h3",
+      "Effects on the target"
+    ],
+    [
+      "li",
+      "If its stats are lower than (Target_BaseLv − 10), then this skill will increase them up to the forementioned value."
+    ],
+    [
+      "li",
+      "The increase of each stat will not be higher than 50."
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill is only usable on entities up to Base Level 69."
+    ],
+    [
+      "h2",
+      "Known Bugs & Glitches"
+    ],
+    [
+      "li",
+      "iRO: This skill is currently bugged, increasing the stats of a linked character with a buff such as Blessing or Increase AGI will cancel the link."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

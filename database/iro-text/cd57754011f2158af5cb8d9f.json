@@ -1,0 +1,305 @@
+{
+  "url": "https://irowiki.org/wiki/Double_Bowling_Bash",
+  "revision": 87112,
+  "history": "https://irowiki.org/wiki/Double_Bowling_Bash?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Double Bowling Bash"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 52 + (2 × Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.35 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.7 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7"
+    ],
+    [
+      "tr",
+      "AP Generated: | 2"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Hyper Novice Self Study Tactics Lv. 5"
+    ],
+    [
+      "p",
+      "Double Bowling Bash (Alt: Double Bowling Bash) is a 4th Expanded class active skill available as Hyper Novice."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts melee physical damage to the target and surrounding enemies within 7x7 cells and knocks them back."
+    ],
+    [
+      "li",
+      "The number of attacks increases according to the number of enemies within range: 1 enemy = 3 attacks, 2-3 enemies = 4 attacks, and 4+ enemies = 5 attacks."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the Self Study Tactics level, the caster's Base Level and POW."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) per Hit | Bonus Multiplier"
+    ],
+    [
+      "tr",
+      "1 | 300% | 3"
+    ],
+    [
+      "tr",
+      "2 | 500% | 6"
+    ],
+    [
+      "tr",
+      "3 | 700% | 9"
+    ],
+    [
+      "tr",
+      "4 | 900% | 12"
+    ],
+    [
+      "tr",
+      "5 | 1,100% | 15"
+    ],
+    [
+      "tr",
+      "6 | 1,300% | 18"
+    ],
+    [
+      "tr",
+      "7 | 1,500% | 21"
+    ],
+    [
+      "tr",
+      "8 | 1,700% | 24"
+    ],
+    [
+      "tr",
+      "9 | 1,900% | 27"
+    ],
+    [
+      "tr",
+      "10 | 2,100% | 30"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + (Self Study Tactics Lvl x Bonus Multiplier) + 5 × POW) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400672.png Cute Marin Hat [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "400675.png Furious Crown (Hyper Novice) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 4%."
+    ],
+    [
+      "li",
+      "When equipped with 500103.png Furious White Sword [2], reduces cooldown by 0.15 seconds."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "510054.png Fortified Edge [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "500103.png Furious White Sword [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If user's base level is 220 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 470265.png Furious Boots [1], increases damage by 1% for every refine level in sum of refine levels."
+    ],
+    [
+      "li",
+      "500044.png Solid Edge [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 6%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311057.png Double Bowling Bash Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 6%."
+    ],
+    [
+      "li",
+      "500046.png Poenitentia Orbis [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "510072.png Blessed Knife-LT [2] + 490220.png Heroic Token (Hyper Novice) [1]"
+    ],
+    [
+      "li",
+      "If refine rate of weapon is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "450391.png Janus Armor-LT [1] + 490617.png Dictator Bracelet [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If armor is grade A, increases damage by 10%."
+    ],
+    [
+      "li",
+      "19491.png +12 or more Circlet of Time(Super Novice) [1] + 490646.png Brave Heart (Hyper Novice) [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 60%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

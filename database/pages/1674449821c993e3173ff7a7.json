@@ -1,0 +1,110 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Archer",
+    "Payon",
+    "Training_Grounds"
+  ],
+  "step_index": [
+    {
+      "section": "",
+      "order": 1,
+      "coordinates": [
+        [
+          "pay_arche",
+          "-1",
+          "-1"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Archer",
+        "https://irowiki.org/wiki/Payon"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/pay_arche.png"
+      ]
+    },
+    {
+      "section": "",
+      "order": 2,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "",
+      "order": 3,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Archer"
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/pay_arche.png",
+      "alt": "pay_arche.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "1702": "Bow",
+        "1750": "Arrows"
+      },
+      "condition": "Bow , Arrows"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Archer_Job_Change_Guide/Restart",
+  "revision": 56916,
+  "fetched": "2026-12-26T18:18:56+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "10"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Bow , Arrows"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Jobchange to Archer"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1702": "Bow",
+      "1750": "Arrows",
+      "1019": "Trunk",
+      "1068": "Barren Trunk",
+      "1067": "Solid Trunk",
+      "1066": "Fine-grained Trunk"
+    },
+    "monster": {
+      "1010": "Willow",
+      "1033": "Elder Willows"
+    }
+  }
+}

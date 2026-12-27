@@ -1,0 +1,313 @@
+{
+  "url": "https://irowiki.org/wiki/Soul_Destroyer",
+  "revision": 78834,
+  "history": "https://irowiki.org/wiki/Soul_Destroyer?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Soul Destroyer"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 60"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.25 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.25 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.25 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 4 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "High Thief Double Attack Lv. 5 Envenom Lv. 5 Assassin Cross Cloaking Lv. 3 Enchant Poison Lv. 6"
+    ],
+    [
+      "p",
+      "Soul Destroyer (Alt: Soul Breaker) is a transcendent 2nd class offensive skill available as Assassin Cross."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Looses a shockwave at a single target to inflict ranged physical damage. The skill can trigger critical damage based on half of user's crit status, but only half of the critical damage bonus is applied."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK)"
+    ],
+    [
+      "tr",
+      "1 | 150%"
+    ],
+    [
+      "tr",
+      "2 | 300%"
+    ],
+    [
+      "tr",
+      "3 | 450%"
+    ],
+    [
+      "tr",
+      "4 | 600%"
+    ],
+    [
+      "tr",
+      "5 | 750%"
+    ],
+    [
+      "tr",
+      "6 | 900%"
+    ],
+    [
+      "tr",
+      "7 | 1,050%"
+    ],
+    [
+      "tr",
+      "8 | 1,200%"
+    ],
+    [
+      "tr",
+      "9 | 1,350%"
+    ],
+    [
+      "tr",
+      "10 | 1,500%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + STR + INT) × (Base_Lv ÷ 100)]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Nab Set"
+    ],
+    [
+      "li",
+      "Soul Destroyer Lv. 1; Autocast on target when physically attacking."
+    ],
+    [
+      "li",
+      "500005.png Infinity Blade [1]"
+    ],
+    [
+      "li",
+      "Soul Destroyer Lv. 3; Autocast on target when physically attacking."
+    ],
+    [
+      "li",
+      "Soul DestroyerLv. 5; Usable, if refine level is +11 or higher."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400396.png Ghost Whisper [1]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 1% for every base level, up to level 210."
+    ],
+    [
+      "li",
+      "If refine level is +12 or higher, increases damage by 1% for every base level, up to level 210."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "2568.png Loki's Muffler"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470272.png Zodiac Boots(Thief) [1]"
+    ],
+    [
+      "li",
+      "For every 4 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When weapon is enchanted with 29596.png Eremes's Memory -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 0.1 second."
+    ],
+    [
+      "li",
+      "When further equipped with 400121.png Biolab Gemini Crown [1] and if sum of helmet, weapon and shoes refine levels is +33 or higher, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310141.png Automatic Orb (Berserk Slash)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310530.png Wolf Orb (Soul Slash)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Skill modifier no longer halved with Enchant Deadly Poison active."
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: (350 + (Skill Level x 50))% (ATK + MATK)"
+    ],
+    [
+      "li",
+      "New: [((Skill Level x 150) + STR + INT) x (BaseLv ÷ 100)]% ATK"
+    ],
+    [
+      "li",
+      "Skill can now deal critical damage, with half of the critical chance status and half of the critical damage bonus."
+    ],
+    [
+      "li",
+      "Damage type changed from special ranged physical damage to normal ranged physical damage."
+    ],
+    [
+      "li",
+      "0.25 seconds cooldown added."
+    ],
+    [
+      "li",
+      "Global delay of skills changed."
+    ],
+    [
+      "li",
+      "Old: 0.8 + (Skill Level × 0.2) seconds."
+    ],
+    [
+      "li",
+      "New: 1 second at all skill levels."
+    ],
+    [
+      "li",
+      "SP cost increased."
+    ],
+    [
+      "li",
+      "Old: 20 ~ 30"
+    ],
+    [
+      "li",
+      "New: 60 at all skill levels."
+    ],
+    [
+      "li",
+      "Range decreased from 10 cells to 4 cells."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

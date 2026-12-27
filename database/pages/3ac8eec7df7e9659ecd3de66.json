@@ -1,0 +1,752 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Copyable skills",
+      "anchor": "Copyable_skills"
+    },
+    {
+      "title": "Swordman Class",
+      "anchor": "Swordman_Class"
+    },
+    {
+      "title": "Mage Class",
+      "anchor": "Mage_Class"
+    },
+    {
+      "title": "Archer Class",
+      "anchor": "Archer_Class"
+    },
+    {
+      "title": "Merchant Class",
+      "anchor": "Merchant_Class"
+    },
+    {
+      "title": "Thief Class",
+      "anchor": "Thief_Class"
+    },
+    {
+      "title": "Acolyte Class",
+      "anchor": "Acolyte_Class"
+    },
+    {
+      "title": "Extended Classes",
+      "anchor": "Extended_Classes"
+    },
+    {
+      "title": "Other",
+      "anchor": "Other"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Rogue",
+    "Snatch",
+    "Stalker",
+    "Bash",
+    "Sonic_Blow",
+    "Swordman",
+    "Magnum_Break",
+    "Knight",
+    "Bowling_Bash",
+    "Crusader",
+    "Grand_Cross",
+    "Holy_Cross",
+    "Shield_Boomerang",
+    "Smite",
+    "Mage",
+    "Cold_Bolt",
+    "Fire_Ball",
+    "Fire_Bolt",
+    "Fire_Wall",
+    "Frost_Diver",
+    "Lightning_Bolt",
+    "Napalm_Beat",
+    "Soul_Strike",
+    "Thunderstorm",
+    "Wizard",
+    "Earth_Spike",
+    "Fire_Pillar",
+    "Frost_Nova",
+    "Heaven%27s_Drive",
+    "Jupitel_Thunder",
+    "Lord_of_Vermilion",
+    "Meteor_Storm",
+    "Sightrasher",
+    "Storm_Gust",
+    "Water_Ball",
+    "Sage",
+    "Archer",
+    "Arrow_Repel",
+    "Arrow_Shower",
+    "Double_Strafe",
+    "Hunter",
+    "Blast_Mine",
+    "Claymore_Trap",
+    "Land_Mine",
+    "Merchant",
+    "Mammonite",
+    "Alchemist",
+    "Acid_Terror",
+    "Bomb",
+    "Thief",
+    "Envenom",
+    "Sand_Attack",
+    "Stone_Fling",
+    "Assassin",
+    "Venom_Knife",
+    "Venom_Splasher",
+    "Back_Stab",
+    "Acolyte",
+    "Heal",
+    "Holy_Light",
+    "Ruwach",
+    "Priest",
+    "Aspersio",
+    "B.S_Sacramenti",
+    "Magnus_Exorcismus",
+    "Resurrection",
+    "Sanctuary",
+    "Turn_Undead",
+    "Monk",
+    "Guillotine_Fist",
+    "Occult_Impaction",
+    "Raging_Trifecta_Blow",
+    "Throw_Spirit_Sphere",
+    "TaeKwon_Kid",
+    "Flying_Kick",
+    "Ninja",
+    "Blaze_Shield",
+    "Exploding_Dragon",
+    "First_Wind",
+    "Flaming_Petals",
+    "Flip_Tatami",
+    "Freezing_Spear",
+    "Haze_Slasher",
+    "Lightning_Jolt",
+    "Snow_Flake_Draft",
+    "Shadow_Slash",
+    "Wind_Blade",
+    "Tomahawk_Throwing",
+    "Transcendent",
+    "Blessing",
+    "Increase_AGI",
+    "NPC_CHANGEUNDEAD",
+    "Equipment",
+    "Card_System"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/7/72/Intimidate.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Intimidate.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b8/Intimidate_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Intimidate_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d8/Bash.png",
+      "alt": "",
+      "section": "Swordman Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c1/Magnum_Break.png",
+      "alt": "",
+      "section": "Swordman Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/53/Bowling_Bash.png",
+      "alt": "",
+      "section": "Swordman Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/92/Grand_Cross.png",
+      "alt": "",
+      "section": "Swordman Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bb/Holy_Cross.png",
+      "alt": "",
+      "section": "Swordman Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/dd/Shield_Boomerang.png",
+      "alt": "",
+      "section": "Swordman Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/05/Smite.png",
+      "alt": "",
+      "section": "Swordman Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c9/Cold_Bolt.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d6/Fire_Ball.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e7/Fire_Bolt.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/8b/Fire_Wall.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c1/Frost_Diver.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/fd/Lightning_Bolt.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/54/Napalm_Beat.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/fc/Soul_Strike.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7a/Thunderstorm.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/70/Earth_Spike.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b8/Fire_Pillar.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/46/Frost_Nova.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/ce/Heaven%27s_Drive.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7d/Jupitel_Thunder.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/42/Lord_of_Vermilion.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/33/Meteor_Storm.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/20/Sightrasher.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/09/Storm_Gust.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6a/Water_Ball.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/70/Earth_Spike.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/ce/Heaven%27s_Drive.png",
+      "alt": "",
+      "section": "Mage Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/01/Arrow_Repel.png",
+      "alt": "",
+      "section": "Archer Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d9/Arrow_Shower.png",
+      "alt": "",
+      "section": "Archer Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6e/Double_Strafe.png",
+      "alt": "",
+      "section": "Archer Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/27/Blast_Mine.png",
+      "alt": "",
+      "section": "Archer Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/92/Claymore_Trap.png",
+      "alt": "",
+      "section": "Archer Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/37/Land_Mine.png",
+      "alt": "",
+      "section": "Archer Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/09/Mammonite.png",
+      "alt": "",
+      "section": "Merchant Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f6/Acid_Terror.png",
+      "alt": "",
+      "section": "Merchant Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3b/Bomb.png",
+      "alt": "",
+      "section": "Merchant Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/17/Envenom.png",
+      "alt": "",
+      "section": "Thief Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b3/Sand_Attack.png",
+      "alt": "",
+      "section": "Thief Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4f/Stone_Fling.png",
+      "alt": "",
+      "section": "Thief Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/0c/Venom_Knife.png",
+      "alt": "",
+      "section": "Thief Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f6/Venom_Splasher.png",
+      "alt": "",
+      "section": "Thief Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/af/Back_Stab.png",
+      "alt": "",
+      "section": "Thief Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6e/Double_Strafe.png",
+      "alt": "",
+      "section": "Thief Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6e/Heal.png",
+      "alt": "",
+      "section": "Acolyte Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9b/Holy_Light.png",
+      "alt": "",
+      "section": "Acolyte Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/44/Ruwach.png",
+      "alt": "",
+      "section": "Acolyte Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/70/Aspersio.png",
+      "alt": "",
+      "section": "Acolyte Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/58/B.S_Sacramenti.png",
+      "alt": "",
+      "section": "Acolyte Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/8f/Magnus_Exorcismus.png",
+      "alt": "",
+      "section": "Acolyte Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e1/Resurrection.png",
+      "alt": "",
+      "section": "Acolyte Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ed/Sanctuary.png",
+      "alt": "",
+      "section": "Acolyte Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/1a/Turn_Undead.png",
+      "alt": "",
+      "section": "Acolyte Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9d/Guillotine_Fist.png",
+      "alt": "",
+      "section": "Acolyte Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c4/Occult_Impaction.png",
+      "alt": "",
+      "section": "Acolyte Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/13/Raging_Trifecta_Blow.png",
+      "alt": "",
+      "section": "Acolyte Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/52/Throw_Spirit_Sphere.png",
+      "alt": "",
+      "section": "Acolyte Class",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/82/Flying_Kick.png",
+      "alt": "",
+      "section": "Extended Classes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/98/Blaze_Shield.png",
+      "alt": "",
+      "section": "Extended Classes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3f/Exploding_Dragon.png",
+      "alt": "",
+      "section": "Extended Classes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/1c/First_Wind.png",
+      "alt": "",
+      "section": "Extended Classes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3e/Flaming_Petals.png",
+      "alt": "",
+      "section": "Extended Classes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/de/Flip_Tatami.png",
+      "alt": "",
+      "section": "Extended Classes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d0/Freezing_Spear.png",
+      "alt": "",
+      "section": "Extended Classes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/99/Haze_Slasher.png",
+      "alt": "",
+      "section": "Extended Classes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f5/Lightning_Jolt.png",
+      "alt": "",
+      "section": "Extended Classes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3f/Snow_Flake_Draft.png",
+      "alt": "",
+      "section": "Extended Classes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/45/Shadow_Slash.png",
+      "alt": "",
+      "section": "Extended Classes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c4/Wind_Blade.png",
+      "alt": "",
+      "section": "Extended Classes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a9/Tomahawk_Throwing.png",
+      "alt": "",
+      "section": "Other",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Intimidate",
+  "revision": 62064,
+  "fetched": "2026-12-26T18:51:20+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Passive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {}
+}

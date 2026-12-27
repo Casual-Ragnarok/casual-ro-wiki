@@ -1,0 +1,106 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Madogear",
+    "Mechanic",
+    "Infrared_Scan",
+    "DEF",
+    "MDEF",
+    "Boss_Protocol",
+    "Monster"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/8/8a/Analyze.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Analyze.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/31/Analyze_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Analyze_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Analyze",
+  "revision": 85761,
+  "fetched": "2026-12-26T18:24:43+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "3"
+      ],
+      [
+        "",
+        "SP Cost",
+        "30"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "20 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Range",
+        "9 cells"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Magic Gear Fuel"
+      ],
+      [
+        "",
+        "Mount",
+        "Madogear"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "6146": "Magic Gear Fuel"
+    }
+  }
+}

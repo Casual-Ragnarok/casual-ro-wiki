@@ -1,0 +1,165 @@
+{
+  "url": "https://irowiki.org/wiki/Pile_Bunker",
+  "revision": 60182,
+  "history": "https://irowiki.org/wiki/Pile_Bunker?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Pile Bunker"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 3, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50"
+    ],
+    [
+      "tr",
+      "Cast Time | None"
+    ],
+    [
+      "tr",
+      "Cast Delay | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | [2 + (Skill Level × 1)] cells"
+    ],
+    [
+      "tr",
+      "Item: | Pile Bunker *"
+    ],
+    [
+      "tr",
+      "Mount: | Madogear"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mechanic ) Knuckle Boost Lv. 2"
+    ],
+    [
+      "p",
+      "Pile Bunker (Alt: Pile Bunker) is a 3rd class Madogear offensive skill available as Mechanic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Physical Damage to a single target and may nullify several of their active benefits. Requires to have a Pile Bunker equipped and uses 50 SP regardless of the skill level."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Range | Chance of Effect"
+    ],
+    [
+      "tr",
+      "1 | 400% | 3 | 40%"
+    ],
+    [
+      "tr",
+      "2 | 500% | 4 | 55%"
+    ],
+    [
+      "tr",
+      "3 | 600% | 5 | 70%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + STR) × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "List of affected benefits"
+    ],
+    [
+      "li",
+      "Assumptio"
+    ],
+    [
+      "li",
+      "Banding"
+    ],
+    [
+      "li",
+      "Defending Aura"
+    ],
+    [
+      "li",
+      "Gentle Touch-Convert"
+    ],
+    [
+      "li",
+      "Gentle Touch-Revitalize"
+    ],
+    [
+      "li",
+      "Guard*"
+    ],
+    [
+      "li",
+      "Kyrie Eleison*"
+    ],
+    [
+      "li",
+      "Mental Strength"
+    ],
+    [
+      "li",
+      "Millenium Shield"
+    ],
+    [
+      "li",
+      "Prestige"
+    ],
+    [
+      "li",
+      "Reflect Damage"
+    ],
+    [
+      "li",
+      "Shield Reflect"
+    ],
+    [
+      "p",
+      "*If this protects the user from damage, it will not be nullified."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Guardian Processor & Pile Bunker Set: If Pile Bunker upgrade level is +10 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

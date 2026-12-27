@@ -1,0 +1,125 @@
+{
+  "url": "https://irowiki.org/wiki/Divest_Armor",
+  "revision": 51724,
+  "history": "https://irowiki.org/wiki/Divest_Armor?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Divest Armor"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 15 + (Skill Level × 2)"
+    ],
+    [
+      "tr",
+      "Cast Time | 0.5 + (Skill Level × 0.2) second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Duration: | 60 + (Skill Level × 15) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Status | Divest (Armor)"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Rogue ) Divest Shield Lv. 5"
+    ],
+    [
+      "p",
+      "Divest Armor (Alt: Strip Armor) is a 2nd class active skill available as Rogue and Stalker."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Attempt to forcibly strip the equipped armor off a single target and prevents it to equip any armor temporarily. Against monsters, this will decrease their VIT by 40% temporarily."
+    ],
+    [
+      "tr",
+      "Level | Effect | Cast Time | SP Cost"
+    ],
+    [
+      "tr",
+      "Base Chance | Base Duration"
+    ],
+    [
+      "tr",
+      "1 | 10% | 75s | 0.7s | 17"
+    ],
+    [
+      "tr",
+      "2 | 15% | 90s | 0.9s | 19"
+    ],
+    [
+      "tr",
+      "3 | 20% | 105s | 1.1s | 21"
+    ],
+    [
+      "tr",
+      "4 | 25% | 120s | 1.3s | 23"
+    ],
+    [
+      "tr",
+      "5 | 30% | 135s | 1.5s | 25"
+    ],
+    [
+      "li",
+      "Both Base Chance and Base Duration are affected by the difference between both the user's and target's DEX. (Chance, Duration)"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill only shows animation on success."
+    ],
+    [
+      "li",
+      "This skill can be used on Boss monsters."
+    ],
+    [
+      "li",
+      "The effect of this skill does not break off from frozen and stone statuses."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

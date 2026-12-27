@@ -1,0 +1,124 @@
+{
+  "sections": [
+    {
+      "title": "Story",
+      "anchor": "Story"
+    },
+    {
+      "title": "Quests",
+      "anchor": "Quests"
+    },
+    {
+      "title": "Dungeons",
+      "anchor": "Dungeons"
+    },
+    {
+      "title": "Amatsu Dungeon",
+      "anchor": "Amatsu_Dungeon"
+    },
+    {
+      "title": "Structures",
+      "anchor": "Structures"
+    },
+    {
+      "title": "Buildings",
+      "anchor": "Buildings"
+    },
+    {
+      "title": "Billboards",
+      "anchor": "Billboards"
+    },
+    {
+      "title": "NPCs",
+      "anchor": "NPCs"
+    },
+    {
+      "title": "Regulars",
+      "anchor": "Regulars"
+    },
+    {
+      "title": "Store NPCs",
+      "anchor": "Store_NPCs"
+    },
+    {
+      "title": "Trade NPCs",
+      "anchor": "Trade_NPCs"
+    },
+    {
+      "title": "Quest NPCs",
+      "anchor": "Quest_NPCs"
+    },
+    {
+      "title": "Travel NPCs",
+      "anchor": "Travel_NPCs"
+    },
+    {
+      "title": "Background NPCs",
+      "anchor": "Background_NPCs"
+    },
+    {
+      "title": "Other",
+      "anchor": "Other"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Amatsu_Dungeon",
+    "Alberta",
+    "Quests",
+    "Amatsu_Dungeon_Entrance_Quest",
+    "Sashimi_Knife_Quest",
+    "Dokebi_Battle_Quest"
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta.png",
+      "alt": "alberta.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9c/Amatsu_guide.jpg",
+      "alt": "",
+      "section": "Quests",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Amatsu_guide.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/41/Amatsu-dungeon_22.jpg",
+      "alt": "",
+      "section": "Amatsu Dungeon",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Amatsu-dungeon_22.jpg",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Amatsu",
+  "revision": 72758,
+  "fetched": "2026-12-26T18:20:07+00:00",
+  "fields": [],
+  "coordinates": [
+    [
+      "alberta",
+      245,
+      74
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "1492": "Samurai Specter"
+    },
+    "item": {
+      "996": "Rough Wind",
+      "994": "Flame Heart",
+      "995": "Mystic Frozen",
+      "997": "Great Nature",
+      "7160": "Feudal Lord Permit"
+    }
+  }
+}

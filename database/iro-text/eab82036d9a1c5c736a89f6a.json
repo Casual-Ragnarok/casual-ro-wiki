@@ -1,0 +1,197 @@
+{
+  "url": "https://irowiki.org/wiki/Shadow_Dance",
+  "revision": 82207,
+  "history": "https://irowiki.org/wiki/Shadow_Dance?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Shadow Dance"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 27 + (3 × Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.25 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.4 seconds"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5×5~7×7"
+    ],
+    [
+      "tr",
+      "AP Generated: | 1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Shinkiro / Shiranui Shadow Hunting Lv. 3"
+    ],
+    [
+      "p",
+      "Shadow Dance (Alt: Shadow Dance) is a 3rd expanded class active skill available as Shinkiro and Shiranui."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Swipe a shadow to inflict melee physical damage to enemies within an area around you."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Shadow Hunting Level Multiplier | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 1,100% | 50 | 5×5"
+    ],
+    [
+      "tr",
+      "2 | 1,700% | 100"
+    ],
+    [
+      "tr",
+      "3 | 2,300% | 150"
+    ],
+    [
+      "tr",
+      "4 | 2,900% | 200"
+    ],
+    [
+      "tr",
+      "5 | 3,500% | 250"
+    ],
+    [
+      "tr",
+      "6 | 4,100% | 300 | 7×7"
+    ],
+    [
+      "tr",
+      "7 | 4,700% | 350"
+    ],
+    [
+      "tr",
+      "8 | 5,300% | 400"
+    ],
+    [
+      "tr",
+      "9 | 5,900% | 450"
+    ],
+    [
+      "tr",
+      "10 | 6,500% | 500"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + (Shadow Hunting Lvl x Multiplier) + 5 × POW) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400602.png White Fox Bamboo Hat [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450389.png Mercury Suit-LT [1]"
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "510055.png Relapse Edge [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 4%."
+    ],
+    [
+      "li",
+      "510052.png Wicked Edge [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "When enchanted with 311059.png Shadow Dance Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 5%."
+    ]
+  ]
+}

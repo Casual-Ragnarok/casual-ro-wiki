@@ -1,0 +1,185 @@
+{
+  "url": "https://irowiki.org/wiki/Electric_Shock",
+  "revision": 60379,
+  "history": "https://irowiki.org/wiki/Electric_Shock?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Electric Shock"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 1"
+    ],
+    [
+      "tr",
+      "SP Cost: | 35"
+    ],
+    [
+      "tr",
+      "Animation: | ASPD Based"
+    ],
+    [
+      "tr",
+      "Duration: | 15 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 3 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Special Alloy Trap"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Hunter ) Shockwave Trap Lv.5"
+    ],
+    [
+      "p",
+      "Electric Shock (Alt: Electric Shocker) is a 3rd class active skill available as Ranger."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Causes immobilization in a 5x5 area around this trap and drains the targets' SP for 20s. Electric Shock cannot be removed with the hunter skill Remove Trap. You need 1 Special Alloy Trap to place this trap. You can only place 3 at a time."
+    ],
+    [
+      "tr",
+      "Level | SP Drain per sec (%)"
+    ],
+    [
+      "tr",
+      "1 | 5%"
+    ],
+    [
+      "tr",
+      "2 | 10%"
+    ],
+    [
+      "tr",
+      "3 | 15%"
+    ],
+    [
+      "tr",
+      "4 | 20%"
+    ],
+    [
+      "tr",
+      "5 | 25%"
+    ],
+    [
+      "pre",
+      "Duration = (18 + 2 * Skill Level) - [(Target’s AGI + VIT)/10] * 0.7 seconds"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This trap can only be placed up to 2 cells next to players and monsters."
+    ],
+    [
+      "li",
+      "Unlike other traps however, this trap's placement is also blocked by homunculi, pets, and visible AND invisible NPC's."
+    ],
+    [
+      "li",
+      "This trap will yield 1 Special Alloy Trap when affected by Keen Nose."
+    ],
+    [
+      "li",
+      "This trap has a 3x3 activation area and can only activate 0.5s after it has been placed."
+    ],
+    [
+      "li",
+      "This trap's activation cannot be avoided with Hover."
+    ],
+    [
+      "li",
+      "This trap disappears instantly once activated, therefore trap skills that can be placed under target feet (fire trap, ice trap, element changing trap) can be used."
+    ],
+    [
+      "li",
+      "This trap can be destroyed by Trample."
+    ],
+    [
+      "li",
+      "This trap can be knocked back."
+    ],
+    [
+      "li",
+      "If the triggering player or monster cannot be knocked back (Players using Strong Shield or in WoE and Boss monsters for example), they may move past a snare before coming to a stop. They may also occupy multiple snares. When this happens, the Immobilization Duration of the first snare they encountered determines how long they remain trapped. All of the snares they occupy will vanish at the same time."
+    ],
+    [
+      "h2",
+      "General Trap information"
+    ],
+    [
+      "li",
+      "Trap Duration (but not Immobilization Duration) lasts 4 times as long in WoE."
+    ],
+    [
+      "li",
+      "Traps occupy 1 cell."
+    ],
+    [
+      "li",
+      "Traps can only be placed up to 2 cells next to another Trap."
+    ],
+    [
+      "li",
+      "Traps can be activated by and will affect both allies and enemies in PVP and WoE."
+    ],
+    [
+      "li",
+      "Traps will not activate if the caster is under the effect of Manhole."
+    ],
+    [
+      "li",
+      "Traps cannot be activated by the Maestro or Wanderer that charmed the caster with Siren's Voice."
+    ],
+    [
+      "li",
+      "Siren's Voice protects the Maestro or Wanderer from traps of charmed trappers."
+    ],
+    [
+      "li",
+      "Traps can be removed by Ganbantein, Earth Drive and Crazy Vines."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Gray Wing Boots & Black Wing Suit Set - Reduces SP cost by 30."
+    ]
+  ]
+}

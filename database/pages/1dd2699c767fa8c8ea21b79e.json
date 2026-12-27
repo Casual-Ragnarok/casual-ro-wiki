@@ -1,0 +1,66 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Blacksmith",
+    "Iron_Tempering",
+    "Mastersmith",
+    "Refining"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/c/c1/Steel_Tempering.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Steel_Tempering.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/8d/Passive_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Steel_Tempering_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Steel_Tempering",
+  "revision": 47786,
+  "fetched": "2026-12-26T18:44:37+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Passive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Mini Furnace , 5 Iron , 1 Coal"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "612": "Mini Furnace",
+      "998": "Iron",
+      "1003": "Coal",
+      "999": "steel"
+    }
+  }
+}

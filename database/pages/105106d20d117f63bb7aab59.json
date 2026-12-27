@@ -1,0 +1,122 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Applications",
+      "anchor": "Applications"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "ASPD",
+    "Weapons",
+    "Two_Handed_Sword",
+    "Status_Icons",
+    "Swordman",
+    "Provoke",
+    "Two-Handed_Sword_Mastery",
+    "Knight",
+    "Twohand_Quicken",
+    "Transcendent",
+    "Lord_Knight",
+    "Mercenary_System",
+    "ATK",
+    "Guard",
+    "Lex_Aeterna",
+    "High_Speed_Cart_Ram",
+    "Soul_Destroyer",
+    "Acid_Bomb",
+    "Status_Effects",
+    "Two_Hand_Quicken",
+    "Card_Reference",
+    "Guillotine_Fist",
+    "Demi_Human",
+    "Spear",
+    "Area_of_Effect",
+    "PvM"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/4/44/Parry.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Parry.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/ad/Parry_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Parry_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/93/I_Parry.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Parry.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Parry",
+  "revision": 47545,
+  "fetched": "2026-12-26T18:59:23+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "50"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "ASPD"
+      ],
+      [
+        "",
+        "Duration",
+        "[10 + (Skill Level × 5)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Weapon ",
+        "Two Handed Sword"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "4058": "Cranial Shield"
+    }
+  }
+}

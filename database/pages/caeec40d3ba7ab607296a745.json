@@ -1,0 +1,120 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Monk",
+    "Raging_Thrust",
+    "Champion",
+    "Movement_Speed",
+    "ASPD",
+    "Spirit_Sphere",
+    "DEF",
+    "MDEF",
+    "Gentle_Touch-Energy_Gain"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/4/4f/Mental_Strength.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mental_Strength.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e3/Mental_Strength_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Mental_Strength_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/60/I_Mental_Strength.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Mental_Strength.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Mental_Strength",
+  "revision": 65314,
+  "fetched": "2026-12-26T18:56:02+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, fixed"
+      ],
+      [
+        "",
+        "SP Cost",
+        "200"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "2.5 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "2.5 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "(Skill Duration)"
+      ],
+      [
+        "",
+        "Duration",
+        "(Skill Level × 30) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Spirit Spheres",
+        "5"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "22145": "Tengu Shoes"
+    }
+  }
+}

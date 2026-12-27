@@ -1,0 +1,702 @@
+{
+  "sections": [
+    {
+      "title": "Asura [3] Quest",
+      "anchor": "Asura_[3]_Quest"
+    },
+    {
+      "title": "Murasame [1] Quest",
+      "anchor": "Murasame_[1]_Quest"
+    },
+    {
+      "title": "Jitte [0] Quest",
+      "anchor": "Jitte_[0]_Quest"
+    },
+    {
+      "title": "Hakujin [0] Quest",
+      "anchor": "Hakujin_[0]_Quest"
+    },
+    {
+      "title": "Khukri [0] Quest",
+      "anchor": "Khukri_[0]_Quest"
+    },
+    {
+      "title": "Huuma Wing Shuriken [0] Quest",
+      "anchor": "Huuma_Wing_Shuriken_[0]_Quest"
+    },
+    {
+      "title": "Huuma Giant Wheel Shuriken [3] Quest",
+      "anchor": "Huuma_Giant_Wheel_Shuriken_[3]_Quest"
+    },
+    {
+      "title": "Huuma Giant Wheel Shuriken [4] Quest",
+      "anchor": "Huuma_Giant_Wheel_Shuriken_[4]_Quest"
+    },
+    {
+      "title": "Huuma Blaze Shuriken [0] Quest",
+      "anchor": "Huuma_Blaze_Shuriken_[0]_Quest"
+    },
+    {
+      "title": "Raksasa Dagger [1] Quest",
+      "anchor": "Raksasa_Dagger_[1]_Quest"
+    },
+    {
+      "title": "Mikatsuki [1] Quest",
+      "anchor": "Mikatsuki_[1]_Quest"
+    },
+    {
+      "title": "Huuma Swirling Petal [2] Quest",
+      "anchor": "Huuma_Swirling_Petal_[2]_Quest"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Ninja",
+    "Amatsu"
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Asura [3] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Murasame [1] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Jitte [0] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Hakujin [0] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Khukri [0] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Huuma Wing Shuriken [0] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Huuma Giant Wheel Shuriken [3] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Huuma Giant Wheel Shuriken [4] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Huuma Blaze Shuriken [0] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Raksasa Dagger [1] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Mikatsuki [1] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Huuma Swirling Petal [2] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "999": "Steel",
+        "7099": "Worn-Out Magic Scroll"
+      },
+      "condition": "25 Steel , 5 Worn-Out Magic Scroll"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13011": "Asura"
+      },
+      "condition": "Asura"
+    },
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "999": "Steel",
+        "720": "Aquamarine"
+      },
+      "condition": "30 Steel , 10 Aquamarine"
+    },
+    {
+      "table": 2,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13012": "Murasame"
+      },
+      "condition": "Murasame"
+    },
+    {
+      "table": 3,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "999": "Steel",
+        "7022": "Old Hilt"
+      },
+      "condition": "30 Steel , 1 Old Hilt"
+    },
+    {
+      "table": 3,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13007": "Jitte"
+      },
+      "condition": "Jitte"
+    },
+    {
+      "table": 4,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "932": "Skel-Bone",
+        "722": "Pearl",
+        "12001": "Level 3 Heal"
+      },
+      "condition": "500 Skel-Bone , 5 Pearl , 10 Level 3 Heal"
+    },
+    {
+      "table": 4,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13014": "Hakujin"
+      },
+      "condition": "Hakujin"
+    },
+    {
+      "table": 5,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1036": "Dragon Scale",
+        "7123": "Dragon Skin",
+        "984": "Oridecon"
+      },
+      "condition": "400 Dragon Scale , 30 Dragon Skin , 5 Oridecon"
+    },
+    {
+      "table": 5,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13006": "Khukri"
+      },
+      "condition": "Khukri"
+    },
+    {
+      "table": 6,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "999": "Steel",
+        "7115": "Harpy Feather",
+        "984": "Oridecon"
+      },
+      "condition": "50 Steel , 20 Harpy Feather , 5 Oridecon"
+    },
+    {
+      "table": 6,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13300": "Huuma Wing Shuriken"
+      },
+      "condition": "Huuma Wing Shuriken"
+    },
+    {
+      "table": 7,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "999": "Steel",
+        "7301": "Tassel",
+        "984": "Oridecon"
+      },
+      "condition": "30 Steel , 100 Tassel , 2 Oridecon"
+    },
+    {
+      "table": 7,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13301": "Huuma Giant Wheel Shuriken"
+      },
+      "condition": "Huuma Giant Wheel Shuriken"
+    },
+    {
+      "table": 8,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "13301": "Huuma Giant Wheel Shuriken",
+        "733": "Cracked Diamond",
+        "984": "Oridecon"
+      },
+      "condition": "1 Huuma Giant Wheel Shuriken , 20 Cracked Diamond , 3 Oridecon"
+    },
+    {
+      "table": 8,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13302": "Huuma Giant Wheel Shuriken"
+      },
+      "condition": "Huuma Giant Wheel Shuriken"
+    },
+    {
+      "table": 9,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7521": "Flame Stone",
+        "999": "Steel",
+        "7097": "Burning Heart",
+        "7098": "Live Coal"
+      },
+      "condition": "50 Flame Stone , 50 Steel , 100 Burning Heart , 100 Live Coal"
+    },
+    {
+      "table": 9,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13303": "Huuma Blaze Shuriken"
+      },
+      "condition": "Huuma Blaze Shuriken"
+    },
+    {
+      "table": 10,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "13013": "Murasame [2",
+        "718": "Garnet"
+      },
+      "condition": "1 Murasame [2 ] , 1 Garnet"
+    },
+    {
+      "table": 10,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13076": "Raksasa Dagger"
+      },
+      "condition": "Raksasa Dagger"
+    },
+    {
+      "table": 11,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "13015": "Hakujin [1",
+        "727": "Opal"
+      },
+      "condition": "1 Hakujin [1 ] , 1 Opal"
+    },
+    {
+      "table": 11,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13078": "Mikatsuki"
+      },
+      "condition": "Mikatsuki"
+    },
+    {
+      "table": 12,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "13304": "Huuma Calm Mind [2",
+        "7156": "Broken Shuriken"
+      },
+      "condition": "1 Huuma Calm Mind [2 ] , 100 Broken Shuriken"
+    },
+    {
+      "table": 12,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13313": "Huuma Swirling Petal"
+      },
+      "condition": "Huuma Swirling Petal"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Ninja_Weapon_Quests",
+  "revision": 83440,
+  "fetched": "2026-12-26T18:24:25+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "25 Steel , 5 Worn-Out Magic Scroll"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "32,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Asura"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Steel , 10 Aquamarine"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "48,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Murasame"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Steel , 1 Old Hilt"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "20,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Jitte"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "500 Skel-Bone , 5 Pearl , 10 Level 3 Heal"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "120,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Hakujin"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "400 Dragon Scale , 30 Dragon Skin , 5 Oridecon"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "200,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Khukri"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "50 Steel , 20 Harpy Feather , 5 Oridecon"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "90,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Huuma Wing Shuriken"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Steel , 100 Tassel , 2 Oridecon"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "40,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Huuma Giant Wheel Shuriken"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Huuma Giant Wheel Shuriken , 20 Cracked Diamond , 3 Oridecon"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "40,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Huuma Giant Wheel Shuriken"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "50 Flame Stone , 50 Steel , 100 Burning Heart , 100 Live Coal"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "78,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Huuma Blaze Shuriken"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Murasame [2 ] , 1 Garnet"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Raksasa Dagger"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Hakujin [1 ] , 1 Opal"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Mikatsuki"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Huuma Calm Mind [2 ] , 100 Broken Shuriken"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Huuma Swirling Petal"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "que_ng",
+      72,
+      34
+    ],
+    [
+      "que_ng",
+      22,
+      62
+    ],
+    [
+      "que_ng",
+      23,
+      70
+    ]
+  ],
+  "entities": {
+    "item": {
+      "999": "Steel",
+      "7099": "Worn-Out Magic Scroll",
+      "13011": "Asura",
+      "720": "Aquamarine",
+      "13012": "Murasame",
+      "7022": "Old Hilt",
+      "13007": "Jitte",
+      "932": "Skel-Bone",
+      "722": "Pearl",
+      "12001": "Level 3 Heal",
+      "13014": "Hakujin",
+      "1036": "Dragon Scale",
+      "7123": "Dragon Skin",
+      "984": "Oridecon",
+      "13006": "Khukri",
+      "7115": "Harpy Feather",
+      "13300": "Huuma Wing Shuriken",
+      "7301": "Tassel",
+      "13301": "Huuma Giant Wheel Shuriken",
+      "733": "Cracked Diamond",
+      "13302": "Huuma Giant Wheel Shuriken",
+      "7521": "Flame Stone",
+      "7097": "Burning Heart",
+      "7098": "Live Coal",
+      "13303": "Huuma Blaze Shuriken",
+      "13013": "Murasame [2",
+      "718": "Garnet",
+      "13076": "Raksasa Dagger",
+      "13015": "Hakujin [1",
+      "727": "Opal",
+      "13078": "Mikatsuki",
+      "13304": "Huuma Calm Mind [2",
+      "7156": "Broken Shuriken",
+      "13313": "Huuma Swirling Petal"
+    }
+  }
+}

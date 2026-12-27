@@ -1,0 +1,185 @@
+{
+  "url": "https://irowiki.org/wiki/Sanctuary",
+  "revision": 67115,
+  "history": "https://irowiki.org/wiki/Sanctuary?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Sanctuary"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 12 + (Skill Level × 3)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 4 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | [1 + (Skill Level × 3)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Knock Back: | 2 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Property | Holy"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Blue Gemstone"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Priest & Expanded Super Novice ) Heal Lv. 1"
+    ],
+    [
+      "p",
+      "Sanctuary (Alt: Sanctuary) is a 2nd class supportive skill available as Priest and High Priest."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Creates a soothing area on a targeted location that will restore HP of all entities within the area of effect every second. Against Undead property and Demon race monsters, this skill will inflict Holy property damage equal to half of the healing value and push them 2 cells backwards. Each cast consumes a Blue Gemstone."
+    ],
+    [
+      "tr",
+      "Level | For each wave | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "Healing Value | Target Limit"
+    ],
+    [
+      "tr",
+      "1 | 100 | 4 | 4s | 15"
+    ],
+    [
+      "tr",
+      "2 | 200 | 5 | 7s | 18"
+    ],
+    [
+      "tr",
+      "3 | 300 | 6 | 10s | 21"
+    ],
+    [
+      "tr",
+      "4 | 400 | 7 | 13s | 24"
+    ],
+    [
+      "tr",
+      "5 | 500 | 8 | 16s | 27"
+    ],
+    [
+      "tr",
+      "6 | 600 | 9 | 19s | 30"
+    ],
+    [
+      "tr",
+      "7 | 777 | 10 | 22s | 33"
+    ],
+    [
+      "tr",
+      "8 | 11 | 25s | 36"
+    ],
+    [
+      "tr",
+      "9 | 12 | 28s | 39"
+    ],
+    [
+      "tr",
+      "10 | 13 | 31s | 42"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Creating an instance of this skill over another will replace the existing one."
+    ],
+    [
+      "li",
+      "This skill can heal Mado Mechanics and Homunculi, which can't be healed by normal healing skills."
+    ],
+    [
+      "li",
+      "This skill cast by monsters will also heal players and damage other Undead property and Demon monsters on it."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Gift of Panagia [1]:"
+    ],
+    [
+      "li",
+      "Increases recovery rate by 10%."
+    ],
+    [
+      "li",
+      "If upgrade level is +7 or higher, increases recovery rate by an additional 10%."
+    ],
+    [
+      "li",
+      "If upgrade level is +9 or higher, increases recovery rate by an additional 10%."
+    ],
+    [
+      "li",
+      "Healing Staff - Increases recovery rate by 1.5% per upgrade level of the item."
+    ],
+    [
+      "li",
+      "Spiritual Ring + (Clip OR Rosary/slotted) - Damage +50%"
+    ],
+    [
+      "li",
+      "White Lady Card - Increases recovery rate by 30%."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

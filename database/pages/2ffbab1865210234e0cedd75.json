@@ -1,0 +1,224 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Level 1 Aqua",
+      "anchor": "Level_1_Aqua"
+    },
+    {
+      "title": "Bonus Stats for Aqua",
+      "anchor": "Bonus_Stats_for_Aqua"
+    },
+    {
+      "title": "Aquaplay",
+      "anchor": "Aquaplay"
+    },
+    {
+      "title": "Water Screen",
+      "anchor": "Water_Screen"
+    },
+    {
+      "title": "Ice Needle",
+      "anchor": "Ice_Needle"
+    },
+    {
+      "title": "Level 2 Aqua",
+      "anchor": "Level_2_Aqua"
+    },
+    {
+      "title": "Bonus Stats for Aqua",
+      "anchor": "Bonus_Stats_for_Aqua_2"
+    },
+    {
+      "title": "Cooler",
+      "anchor": "Cooler"
+    },
+    {
+      "title": "Water Drop",
+      "anchor": "Water_Drop"
+    },
+    {
+      "title": "Water Screw",
+      "anchor": "Water_Screw"
+    },
+    {
+      "title": "Water Screw Attack",
+      "anchor": "Water_Screw_Attack"
+    },
+    {
+      "title": "Level 3 Aqua",
+      "anchor": "Level_3_Aqua"
+    },
+    {
+      "title": "Bonus Stats for Aqua",
+      "anchor": "Bonus_Stats_for_Aqua_3"
+    },
+    {
+      "title": "Chilly Air",
+      "anchor": "Chilly_Air"
+    },
+    {
+      "title": "Water Barrier",
+      "anchor": "Water_Barrier"
+    },
+    {
+      "title": "Tidal Weapon",
+      "anchor": "Tidal_Weapon"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Sorcerer",
+    "Spirit_Control",
+    "Diamond_Dust",
+    "Elemental_Spirit_System",
+    "Water",
+    "MATK",
+    "MDEF",
+    "Cold_Bolt",
+    "Frost_Diver",
+    "Status_Effects",
+    "Psychic_Wave",
+    "Wind",
+    "Endow_Tsunami",
+    "Deluge",
+    "ATK",
+    "FLEE"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/0/0e/Call_Aqua.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Call_Aqua.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/52/Call_Aqua_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Call_Aqua_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/991.png",
+      "alt": "991.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/991.png",
+      "alt": "991.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/995.png",
+      "alt": "995.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c4/El_Aqua_S.gif",
+      "alt": "",
+      "section": "Level 1 Aqua",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:El_Aqua_S.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/98/El_Aqua_M.gif",
+      "alt": "",
+      "section": "Level 2 Aqua",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:El_Aqua_M.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/12/El_Aqua_L.gif",
+      "alt": "",
+      "section": "Level 3 Aqua",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:El_Aqua_L.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Call_Aqua",
+  "revision": 47705,
+  "fetched": "2026-12-26T18:26:25+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "3 (Selectable)"
+      ],
+      [
+        "",
+        "SP Cost",
+        "50 + (Skill Level × 50)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "(Skill Level) seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "1 minute"
+      ],
+      [
+        "",
+        "Duration",
+        "5 + (Skill Level × 5) minutes"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Catalyst",
+        "3, 6 Crystal Blue or 1 Mystic Frozen"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "991": "Crystal Blue",
+      "995": "Mystic Frozen",
+      "715": "Yellow Gemstone"
+    }
+  }
+}

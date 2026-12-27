@@ -1,0 +1,109 @@
+{
+  "url": "https://irowiki.org/wiki/Moon_Slasher",
+  "revision": 69664,
+  "history": "https://irowiki.org/wiki/Moon_Slasher?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Moon Slasher"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 16 + (Skill Level × 4)"
+    ],
+    [
+      "tr",
+      "Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | (7 − Skill Level) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7"
+    ],
+    [
+      "tr",
+      "Weapon : | Spear"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Crusader ) Spear Mastery Lv. 1"
+    ],
+    [
+      "p",
+      "Moonslasher (Alt: Moon Slasher) is a 3rd class offensive skill available as Royal Guard."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Melee Physical Damage to all enemies in a 7x7 area around the user. The level learned of Overbrand affects the damage of this skill. The skill grants user a buff that will increase damage dealt by Overbrand."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Buff Duration | Cooldown | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 120% | 2s | 6s | 20"
+    ],
+    [
+      "tr",
+      "2 | 240% | 4s | 5s | 24"
+    ],
+    [
+      "tr",
+      "3 | 360% | 6s | 4s | 28"
+    ],
+    [
+      "tr",
+      "4 | 480% | 8s | 3s | 32"
+    ],
+    [
+      "tr",
+      "5 | 600% | 10s | 2s | 36"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [{Base_Damage + (Overbrand_Lv × 80)} × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Removed Status Infliction. Added a buff that increase damage dealt by Overbrand."
+    ]
+  ]
+}

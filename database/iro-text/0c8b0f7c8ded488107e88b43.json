@@ -1,0 +1,177 @@
+{
+  "url": "https://irowiki.org/wiki/Gentle_Touch-Cure",
+  "revision": 82965,
+  "history": "https://irowiki.org/wiki/Gentle_Touch-Cure?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Gentle Touch-Cure"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | [0.5 + (Skill Level × 0.5)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Player or Caster"
+    ],
+    [
+      "tr",
+      "Range: | 2 cells"
+    ],
+    [
+      "tr",
+      "Spirit Spheres: | 1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Sura Gentle Touch-Silence Lv. 1"
+    ],
+    [
+      "p",
+      "Gentle Touch-Cure (Alt: Pressure Point: Recovery) is a 3rd class supportive skill available as Sura."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Using the knowledge of pressure point techniques, you cure a target's abnormal status and recovers the target's HP."
+    ],
+    [
+      "li",
+      "Cures following status effects -"
+    ],
+    [
+      "li",
+      "Blind"
+    ],
+    [
+      "li",
+      "Frozen"
+    ],
+    [
+      "li",
+      "Hallucination"
+    ],
+    [
+      "li",
+      "Poison"
+    ],
+    [
+      "li",
+      "Silence"
+    ],
+    [
+      "li",
+      "Stone"
+    ],
+    [
+      "li",
+      "Stun"
+    ],
+    [
+      "tr",
+      "Level | HP Restored (Base + %) | Base Success Rate | Cooldown"
+    ],
+    [
+      "tr",
+      "1 | 120 + 1% | 5% | 1.0s"
+    ],
+    [
+      "tr",
+      "2 | 240 + 2% | 10% | 1.5s"
+    ],
+    [
+      "tr",
+      "3 | 360 + 3% | 15% | 2.0s"
+    ],
+    [
+      "tr",
+      "4 | 480 + 4% | 20% | 2.5s"
+    ],
+    [
+      "tr",
+      "5 | 600 + 5% | 25% | 3.0s"
+    ],
+    [
+      "pre",
+      "Success Rate = [{Base_Success_Rate + (DEX + BaseLv) ÷ 4} − Random(1, 10)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Can be used on barricades and boss monsters to great effect."
+    ],
+    [
+      "li",
+      "Bypasses many healing restrictions, such as Undead property, players in Frenzy, Golden Thiefbug Card wearers, and Madogear users."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Deprived by"
+    ],
+    [
+      "li",
+      "5901.png Focus Beret [1]"
+    ],
+    [
+      "li",
+      "Increases cooldown by 3 seconds."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "June 10th, 2021"
+    ],
+    [
+      "li",
+      "Sphere cost reduced from (Skill Level) to 1."
+    ],
+    [
+      "li",
+      "Prerequisites changed."
+    ],
+    [
+      "li",
+      "Old: Power AbsorbLv. 1."
+    ],
+    [
+      "li",
+      "New: Gentle Touch-SilenceLv. 1."
+    ]
+  ]
+}

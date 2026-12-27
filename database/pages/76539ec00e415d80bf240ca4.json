@@ -1,0 +1,503 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    },
+    {
+      "title": "Headgear",
+      "anchor": "Headgear"
+    },
+    {
+      "title": "Armor",
+      "anchor": "Armor"
+    },
+    {
+      "title": "Weapon",
+      "anchor": "Weapon"
+    },
+    {
+      "title": "Accessory",
+      "anchor": "Accessory"
+    },
+    {
+      "title": "Cards",
+      "anchor": "Cards"
+    },
+    {
+      "title": "Shadow Equipments",
+      "anchor": "Shadow_Equipments"
+    },
+    {
+      "title": "Equipment Enchants",
+      "anchor": "Equipment_Enchants"
+    },
+    {
+      "title": "Costume Enchants",
+      "anchor": "Costume_Enchants"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Sura",
+    "Earth_Shaker",
+    "ATK",
+    "Fury",
+    "Knuckle_Arrow",
+    "Base_level",
+    "Inquisitor"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/6/69/Rampage_Blast.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Rampage_Blast.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Rampage_Blast_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/79/Earth_Shaker.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/fb/I_Fury.png",
+      "alt": "Fury",
+      "section": "Effect",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Fury.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/79/Earth_Shaker.png",
+      "alt": "",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18979.png",
+      "alt": "18979.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480149.png",
+      "alt": "480149.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490334.png",
+      "alt": "490334.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490610.png",
+      "alt": "490610.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/420198.png",
+      "alt": "420198.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cf/Knuckle_Arrow.png",
+      "alt": "",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450374.png",
+      "alt": "450374.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450297.png",
+      "alt": "450297.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1847.png",
+      "alt": "1847.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1862.png",
+      "alt": "1862.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400061.png",
+      "alt": "400061.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/560008.png",
+      "alt": "560008.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/560034.png",
+      "alt": "560034.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400261.png",
+      "alt": "400261.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1870.png",
+      "alt": "1870.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/560019.png",
+      "alt": "560019.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/560026.png",
+      "alt": "560026.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/560021.png",
+      "alt": "560021.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/560013.png",
+      "alt": "560013.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400457.png",
+      "alt": "400457.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490110.png",
+      "alt": "490110.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490436.png",
+      "alt": "490436.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490334.png",
+      "alt": "490334.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490334.png",
+      "alt": "490334.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18979.png",
+      "alt": "18979.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490610.png",
+      "alt": "490610.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4693.png",
+      "alt": "4693.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/300116.png",
+      "alt": "300116.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/27311.png",
+      "alt": "27311.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/300093.png",
+      "alt": "300093.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24476.png",
+      "alt": "24476.png",
+      "section": "Shadow Equipments",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24478.png",
+      "alt": "24478.png",
+      "section": "Shadow Equipments",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24293.png",
+      "alt": "24293.png",
+      "section": "Shadow Equipments",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24306.png",
+      "alt": "24306.png",
+      "section": "Shadow Equipments",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24476.png",
+      "alt": "24476.png",
+      "section": "Shadow Equipments",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24477.png",
+      "alt": "24477.png",
+      "section": "Shadow Equipments",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24478.png",
+      "alt": "24478.png",
+      "section": "Shadow Equipments",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310155.png",
+      "alt": "310155.png",
+      "section": "Equipment Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310544.png",
+      "alt": "310544.png",
+      "section": "Equipment Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/29426.png",
+      "alt": "29426.png",
+      "section": "Costume Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/29423.png",
+      "alt": "29423.png",
+      "section": "Costume Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311429.png",
+      "alt": "311429.png",
+      "section": "Costume Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Rampage_Blast",
+  "revision": 83677,
+  "fetched": "2026-12-26T18:56:06+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "SP Cost",
+        "100"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Cooldown",
+        "10 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "7x7"
+      ],
+      [
+        "",
+        "Spirit Spheres",
+        "3"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "18979": "Old Blazing Soul [1]",
+      "450374": "Orc Ancestor Armor [1]",
+      "1862": "Burning Knuckle-OS [2]",
+      "560034": "Burning Knuckle-OSAD [2]",
+      "400457": "Poenetentia Ambition Crown [1]",
+      "4693": "True Chen Lio Card",
+      "300116": "Powerful Magic Card",
+      "300093": "Papila Ruba Card"
+    }
+  }
+}

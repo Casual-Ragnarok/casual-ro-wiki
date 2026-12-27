@@ -1,0 +1,153 @@
+{
+  "url": "https://irowiki.org/wiki/Frost_Misty",
+  "revision": 83664,
+  "history": "https://irowiki.org/wiki/Frost_Misty?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Frost Misty"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 32 + (Skill Level × 8)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1.5 + (Skill Level × 0.5) seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 8 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7~11x11"
+    ],
+    [
+      "tr",
+      "Property | Water"
+    ],
+    [
+      "tr",
+      "Status | Frost"
+    ],
+    [
+      "tr",
+      "Spell Book: | No"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Warlock ) Summon Water Ball Lv. 1"
+    ],
+    [
+      "p",
+      "Frost Misty (Alt: Frost Misty) is a 3rd class offensive skill available as Warlock."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Water property Magic Damage to all enemies in an area around the caster. It has a chance of leaving them in Frost for 10 seconds. Enemies in Frost will take additional damage from Jack Frost."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Hits | Area of Effect | Chance of Effect | Cast Time (Fix + Var) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 300% | 1 | 7x7 | 30% | (0.5 + 2.0)s | 40"
+    ],
+    [
+      "tr",
+      "2 | 400% | 2 | 35% | (0.5 + 2.5)s | 48"
+    ],
+    [
+      "tr",
+      "3 | 500% | 3 | 9x9 | 40% | (0.5 + 3.0)s | 56"
+    ],
+    [
+      "tr",
+      "4 | 600% | 4 | 45% | (0.5 + 3.5)s | 64"
+    ],
+    [
+      "tr",
+      "5 | 700% | 5 | 11x11 | 50% | (0.5 + 4.0)s | 72"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [Base_Damage × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "La'cryma Stick & Geffenia Water Book Set - Reduces Variable Cast Time by (Geffenia Water Book Upgrade level × 4)%"
+    ],
+    [
+      "li",
+      "490603.png Ice Crystal Circle [1] + 19482.png Circlet of Time(Warlock) [1]"
+    ],
+    [
+      "li",
+      "If helmet is enchanted with 29683.png Temporal Jewel (Int) lv.3: Reduce Frost Misty cooldown by 3 seconds."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Changes damage from 7 split hits to (skill level) cumulative hits."
+    ],
+    [
+      "li",
+      "Lowered AoE."
+    ],
+    [
+      "li",
+      "Changed status effect to new Frost."
+    ]
+  ]
+}

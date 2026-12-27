@@ -1,0 +1,121 @@
+{
+  "url": "https://irowiki.org/wiki/Masquerade-Ignorance",
+  "revision": 70987,
+  "history": "https://irowiki.org/wiki/Masquerade-Ignorance?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "tr",
+      "Masquerade-Ignorance"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 3, selectable"
+    ],
+    [
+      "tr",
+      "Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 2 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 5 + (Skill Level * 5) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 3 cells"
+    ],
+    [
+      "tr",
+      "Status | Masquerade"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Face Paint"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Shadow Chaser ) Body Painting Lv. 1"
+    ],
+    [
+      "p",
+      "Masquerade-Ignorance (Alt: Masquerade-Ignorance) is a 3rd class active skill available as Shadow Chaser."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Remove a target's ability to use active Skills. Additionally, an amount of SP is drained, while the user regains half of it. When used against monsters, the SP recovered is equal to the monster's level."
+    ],
+    [
+      "tr",
+      "Level | SP Taken | Duration"
+    ],
+    [
+      "tr",
+      "1 | 100 | 10 sec"
+    ],
+    [
+      "tr",
+      "2 | 200 | 15 sec"
+    ],
+    [
+      "tr",
+      "3 | 300 | 20 sec"
+    ],
+    [
+      "pre",
+      "Success Rate = {(Caster’s Base Level / 10) + Random number between [(Caster’s DEX / 12) ~ (Caster’s DEX / 4)] + (Caster’s Job Level) + (Skill Level x 10) - < (Target’s Base Level / 10) + [Random number between [(Target’s AGI / 6) ~ (Target’s AGI / 3)] + (Target’s LUK / 10) + [(Target’s Maximum Weight - Current weight) / 100]>] %"
+    ],
+    [
+      "p",
+      "Minimum of (Skill Level + (DEX / 20)) % success rate"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Monsters can be affected by Ignorance, however Boss protocol monsters cannot."
+    ],
+    [
+      "li",
+      "Skill does not work in Endless Tower and other Instance dungeons."
+    ],
+    [
+      "li",
+      "Passive skills and buffs will continue to function as normal."
+    ]
+  ]
+}

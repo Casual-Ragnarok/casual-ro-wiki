@@ -1,0 +1,79 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Alchemist",
+    "Lif",
+    "Acolyte",
+    "Heal"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/e/e8/Healing_Hands.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Healing_Hands.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f0/Healing_Hands_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Healing_Hands_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Healing_Hands",
+  "revision": 49041,
+  "fetched": "2026-12-26T18:42:31+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "10 + (Skill Level × 3)"
+      ],
+      [
+        "",
+        "Cooldown",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Alchemist"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Condensed Red Potion"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "545": "Condensed Red Potion"
+    }
+  }
+}

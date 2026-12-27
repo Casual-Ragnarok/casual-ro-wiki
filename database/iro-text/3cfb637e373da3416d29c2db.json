@@ -1,0 +1,165 @@
+{
+  "url": "https://irowiki.org/wiki/Star_Cannon",
+  "revision": 86937,
+  "history": "https://irowiki.org/wiki/Star_Cannon?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Star Cannon"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 25 + (Skill Level * 4)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 second"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Area of Effect | 13x13~9x9"
+    ],
+    [
+      "tr",
+      "AP Generated: | 2"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Sky Emperor Sky Mastery Lv. 3 Star Burst Lv. 1"
+    ],
+    [
+      "p",
+      "Star Cannon (Alt: Star Cannon) is a 4th Expanded class active skill available as Sky Emperor."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Uses the star constellation to drop a shooting star once every 0.5 seconds for 2.5 seconds within an area around it."
+    ],
+    [
+      "li",
+      "Can only be used within the range of the caster's Twinkling Galaxy."
+    ],
+    [
+      "li",
+      "Stops Twinkling Galaxy and focuses on dropping shooting stars towards a target."
+    ],
+    [
+      "li",
+      "Drops up to 2 shooting stars once every 0.5 seconds for 2.5 seconds and inflict melee physical damage to targets within a 5x5 cell range."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the Sky Mastery level, the caster's Base Level and POW."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Additional Damage (Sky Mastery) | Area of Effect | Stars per Drop"
+    ],
+    [
+      "tr",
+      "1 | 800% | Sky Mastery Lvl x 5 | 13x13 | 1"
+    ],
+    [
+      "tr",
+      "2 | 1,350% | Sky Mastery Lvl x 10"
+    ],
+    [
+      "tr",
+      "3 | 1,900% | Sky Mastery Lvl x 15 | 11x11 | 1"
+    ],
+    [
+      "tr",
+      "4 | 2,450% | Sky Mastery Lvl x 20"
+    ],
+    [
+      "tr",
+      "5 | 3,000% | Sky Mastery Lvl x 25 | 9x9 | 2"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + Additional Damage + 5 × POW) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "460166.png Falling Star Shield [1]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduce cooldown by 0.3 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +12 or higher, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "540045.png Vivatus Fides Stardust Book [2] + 400242.png Helm of Faith II (Star Emperor) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "19486.png Circlet of Time(Star Emperor) [1] + 490663.png Brave Heart (Sky Emperor) [1]"
+    ],
+    [
+      "li",
+      "If refine level of headgear is +12 or higher, increases damage by 50%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

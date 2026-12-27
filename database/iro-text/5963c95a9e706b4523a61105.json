@@ -1,0 +1,437 @@
+{
+  "url": "https://irowiki.org/wiki/Arrow_Vulcan",
+  "revision": 78886,
+  "history": "https://irowiki.org/wiki/Arrow_Vulcan?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Arrow Vulcan"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 10 + (Skill Level × 2)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 10 cells"
+    ],
+    [
+      "tr",
+      "Ammunition | 1 Arrow"
+    ],
+    [
+      "tr",
+      "Weapon : | Instrument or Whip"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Archer Arrow Shower Lv. 5 Minstrel Melody Strike Lv. 1 Gypsy Slinging Arrow Lv. 1"
+    ],
+    [
+      "p",
+      "Arrow Vulcan (Alt: Arrow Vulcan) is a Transcendent 2nd class offensive skill available as Minstrel and Gypsy."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Slings a barrage of nine bolts at a single target using the equipped instrument or whip to inflict ranged physical damage. Each cast uses one arrow, the property of which depends the property of this skill."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 600% | 12"
+    ],
+    [
+      "tr",
+      "2 | 700% | 14"
+    ],
+    [
+      "tr",
+      "3 | 800% | 16"
+    ],
+    [
+      "tr",
+      "4 | 900% | 18"
+    ],
+    [
+      "tr",
+      "5 | 1,000% | 20"
+    ],
+    [
+      "tr",
+      "6 | 1,100% | 22"
+    ],
+    [
+      "tr",
+      "7 | 1,200% | 24"
+    ],
+    [
+      "tr",
+      "8 | 1,300% | 26"
+    ],
+    [
+      "tr",
+      "9 | 1,400% | 28"
+    ],
+    [
+      "tr",
+      "10 | 1,500% | 30"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = (Base_Damage × BaseLv ÷ 100)"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of nine hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed by"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "1972.png Electric Eel [2]"
+    ],
+    [
+      "li",
+      "Arrow Vulcan; 5% chance to autocast on target when physically attacking, level equal to the refine level of the weapon to a maximum of 10."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "h5",
+      "Maestro"
+    ],
+    [
+      "li",
+      "18976.png Old Maestro Song's Hat [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 20%."
+    ],
+    [
+      "h5",
+      "Wanderer"
+    ],
+    [
+      "li",
+      "18981.png Old Dying Swan [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "h5",
+      "Instrument"
+    ],
+    [
+      "li",
+      "1922.png Oriental Lute [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "1924.png Brave Guitar"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "h5",
+      "Whip"
+    ],
+    [
+      "li",
+      "1976.png Queen's Whip [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "1978.png Brave Lariat"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "480465.png Melody Wing [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 2%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "28411.png Emerald Earrings [1]"
+    ],
+    [
+      "li",
+      "For every base level, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Shadow Equipments"
+    ],
+    [
+      "li",
+      "24504.png Arrow Vulcan Shadow Pendant"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24505.png Arrow Vulcan Shadow Earrings"
+    ],
+    [
+      "li",
+      "Reduces cooltime by 0.2 seconds."
+    ],
+    [
+      "li",
+      "For every 3 refine levels, reduces cooltime by 0.1 seconds."
+    ],
+    [
+      "li",
+      "24503.png Arrow Vulcan Shadow Weapon + 24504.png Arrow Vulcan Shadow Pendant + 24505.png Arrow Vulcan Shadow Earrings"
+    ],
+    [
+      "li",
+      "For every refine level in sum of refine levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310162.png Automatic Orb (Vulcan Severe)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "310551.png Wolf Orb (Vulcan Rainstorm)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29487.png Minstrel/Gypsy Stone(Lower)"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "1935.png Ukulele Of Newoz [2] + 2988.png Hero Ring Of Newoz [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 200%."
+    ],
+    [
+      "li",
+      "Increases SP cost by 50."
+    ],
+    [
+      "li",
+      "1990.png Floral Mic Of Aigu [2] + 2989.png Floral Bracelet Of Aigu [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 200%."
+    ],
+    [
+      "li",
+      "Bard and Dancer Card Set"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [200 + (Skill Level x 100)]%"
+    ],
+    [
+      "li",
+      "New: [(500 + (Skill Level x 100)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "Fixed casting time changed."
+    ],
+    [
+      "li",
+      "Old: 0.36 + (Skill Level × 0.04) seconds"
+    ],
+    [
+      "li",
+      "New: 0.5 seconds at all skill levels."
+    ],
+    [
+      "li",
+      "Variable casting time changed."
+    ],
+    [
+      "li",
+      "Old: 1.44 + (Skill Level × 0.16) seconds"
+    ],
+    [
+      "li",
+      "New: 1.5 seconds at all skill levels."
+    ],
+    [
+      "li",
+      "Global delay of skills reduced from 2 seconds to 0.5 seconds."
+    ],
+    [
+      "li",
+      "1.5 seconds cooldown added."
+    ],
+    [
+      "li",
+      "Attack motion removed."
+    ]
+  ]
+}

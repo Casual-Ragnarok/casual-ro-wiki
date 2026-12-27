@@ -1,0 +1,225 @@
+{
+  "url": "https://irowiki.org/wiki/Gravitational_Field",
+  "revision": 86443,
+  "history": "https://irowiki.org/wiki/Gravitational_Field?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Gravitational Field"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5 (Selectable)"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "Spell Book: | No"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Wizard ) Quagmire Lv. 1, ( High Wizard ) Stave Crasher Lv. 1, Mystical Amplification Lv. 10"
+    ],
+    [
+      "p",
+      "Gravitational Field (Alt: Gravitation Field) is a Transcendent 2nd class offensive skill available as High Wizard."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Neutral property magic damage to all enemies in a 5x5 area around the targeted location."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Hits Inflicted | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 100% | 2 | 60"
+    ],
+    [
+      "tr",
+      "2 | 200% | 4 | 70"
+    ],
+    [
+      "tr",
+      "3 | 300% | 6 | 80"
+    ],
+    [
+      "tr",
+      "4 | 400% | 8 | 90"
+    ],
+    [
+      "tr",
+      "5 | 500% | 10 | 100"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = Base_Damage x BaseLv ÷ 100%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "In game description is incorrect, hurray."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "CD in Mouth Type K & Old Parasol Set - Level 3; Autocast below target when melee attacking"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: 500 + (Skill Level x 100) every 0.5 seconds for [4 + (Skill Level x 1)] seconds"
+    ],
+    [
+      "li",
+      "New: (Skill Level x 50)% MATK x [8 + (Skill Level x 2)] hits"
+    ],
+    [
+      "li",
+      "Base level damage scaling added."
+    ],
+    [
+      "li",
+      "Attack speed debuff removed."
+    ],
+    [
+      "li",
+      "SP cost changed."
+    ],
+    [
+      "li",
+      "Old: Skill Level x 20"
+    ],
+    [
+      "li",
+      "New: 50 + (Skill Level x 10)"
+    ],
+    [
+      "li",
+      "Fixed casting time reduced from 5 seconds to 1 second."
+    ],
+    [
+      "li",
+      "5 seconds variable casting time added."
+    ],
+    [
+      "li",
+      "Global delay of skills reduced from 9 second to 1 second."
+    ],
+    [
+      "li",
+      "5 seconds cooldown added."
+    ],
+    [
+      "li",
+      "Blue Gemstone catalyst removed."
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Old: (Skill Level x 50)%"
+    ],
+    [
+      "li",
+      "New: (Skill Level x 100)%"
+    ],
+    [
+      "li",
+      "Hits reduced."
+    ],
+    [
+      "li",
+      "Old: 8 + (Skill Level x 2) hits"
+    ],
+    [
+      "li",
+      "New: Skill Level x 2 hits"
+    ]
+  ]
+}

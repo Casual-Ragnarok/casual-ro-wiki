@@ -1,0 +1,145 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Applications",
+      "anchor": "Applications"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Enhanced By",
+      "anchor": "Enhanced_By"
+    },
+    {
+      "title": "Equipment Sets",
+      "anchor": "Equipment_Sets"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Sage",
+    "Volcano",
+    "Whirlwind",
+    "Sorcerer",
+    "Status_Effects",
+    "Magnetic_Earth",
+    "Wizard",
+    "Storm_Gust",
+    "MVP",
+    "Sanctuary",
+    "War_of_Emperium",
+    "Undead",
+    "Frenzy",
+    "Mechanic",
+    "Madogear",
+    "Call_Agni"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/7/7a/Warmer.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Warmer.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/0f/Warmer_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Warmer_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/61/I_Warmer.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Warmer.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Warmer",
+  "revision": 68558,
+  "fetched": "2026-12-26T19:03:12+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "28 + (Skill Level × 12)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "[2 − (Skill Level × 0.2)] seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "[2 + (Skill Level × 0.2)] seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Cooldown",
+        "[30 + (Skill Level × 5)] seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "[35 + (Skill Level × 5)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "9 cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "7x7"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "28394": "Spirit King's Ring"
+    }
+  }
+}

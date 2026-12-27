@@ -1,0 +1,94 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Known Bugs",
+      "anchor": "Known_Bugs"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Alchemist",
+    "Biochemist",
+    "Alchemist_Spirit",
+    "Classes",
+    "Levels"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/8/84/Aid_Berserk_Potion.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Aid_Berserk_Potion.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/fe/Aid_Berserk_Potion_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Aid_Berserk_Potion_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Aid_Berserk_Potion",
+  "revision": 47718,
+  "fetched": "2026-12-26T18:42:00+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "1"
+      ],
+      [
+        "",
+        "SP Cost",
+        "10"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "15 minutes"
+      ],
+      [
+        "",
+        "Target",
+        "Player"
+      ],
+      [
+        "",
+        "Range",
+        "9 cells"
+      ],
+      [
+        "",
+        "Catalyst",
+        "2 Berserk Potions"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "657": "Berserk Potions"
+    }
+  }
+}

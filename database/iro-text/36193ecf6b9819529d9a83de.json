@@ -1,0 +1,193 @@
+{
+  "url": "https://irowiki.org/wiki/Chain_Reaction_Shot",
+  "revision": 83688,
+  "history": "https://irowiki.org/wiki/Chain_Reaction_Shot?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Chain Reaction Shot"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3 ~ 7x7"
+    ],
+    [
+      "tr",
+      "Ammunition | 7 Arrows"
+    ],
+    [
+      "tr",
+      "Weapon : | Bow"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Shadow Chaser Triangle Shot Lv. 5 Abyss Chaser Dagger & Bow Mastery Lv. 3"
+    ],
+    [
+      "p",
+      "Chain Reaction Shot (Alt: Chain Reaction Shot) is a 4th class offensive skill available as Abyss Chaser."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts ranged physical damage to the target and surrounding enemies."
+    ],
+    [
+      "li",
+      "Inflicts additional ranged physical damage to targets within 3x3 cells around them."
+    ],
+    [
+      "li",
+      "You must have at least 8 arrows to activate this skill."
+    ],
+    [
+      "tr",
+      "Level | Damage ( ATK ) | Area of Effect"
+    ],
+    [
+      "tr",
+      "Initial | Subsequent"
+    ],
+    [
+      "tr",
+      "1 | 600% | 950% | 3x3"
+    ],
+    [
+      "tr",
+      "2 | 1,200% | 1,900%"
+    ],
+    [
+      "tr",
+      "3 | 1,800% | 2,850% | 5x5"
+    ],
+    [
+      "tr",
+      "4 | 2,400% | 3,800%"
+    ],
+    [
+      "tr",
+      "5 | 3,000% | 4,750% | 7x7"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + 5 x CON) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "700066.png Dark Angel Ray Bow [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400383.png Crown of Good and Evil (Abyss Chaser) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 312021.png Evil Spell, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "312692.png Abyss Chaser Stone (Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 311364.png Shadow Chaser Stone (Lower), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "19479.png Circlet of Time(ShadowChaser) [1] + 490258.png Time Thief Earring [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of headgear, increases damage by 5%."
+    ]
+  ]
+}

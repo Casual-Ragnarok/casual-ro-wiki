@@ -1,0 +1,201 @@
+{
+  "url": "https://irowiki.org/wiki/Golden_Dragon_Cannon",
+  "revision": 86777,
+  "history": "https://irowiki.org/wiki/Golden_Dragon_Cannon?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Golden Dragon Cannon"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 28 + (2 x Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 3 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3~5x5"
+    ],
+    [
+      "tr",
+      "Property | Earth"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 1000568.png Haze of The Earth"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "None"
+    ],
+    [
+      "p",
+      "Golden Dragon Cannon (Alt: Golden Dragon Cannon) is a 3rd expanded class active skill available as Shinkiro and Shiranui."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Throws a 1000568.png Haze of The Earth to the target, which inflicts Earth elemental magical damage to the target and surrounding enemies."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the Darkening Cannon level, the caster's Base Level and SPL."
+    ],
+    [
+      "li",
+      "Damage is not affected by Earth Charm."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) % | Bonus Damage (Darkening Cannon Lvl) Multiplier | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 370 | 7 | 3x3"
+    ],
+    [
+      "tr",
+      "2 | 590 | 14"
+    ],
+    [
+      "tr",
+      "3 | 810 | 21"
+    ],
+    [
+      "tr",
+      "4 | 1,030 | 28"
+    ],
+    [
+      "tr",
+      "5 | 1,250 | 35"
+    ],
+    [
+      "tr",
+      "6 | 1,470 | 42 | 5x5"
+    ],
+    [
+      "tr",
+      "7 | 1,690 | 49"
+    ],
+    [
+      "tr",
+      "8 | 1,910 | 56"
+    ],
+    [
+      "tr",
+      "9 | 2,130 | 63"
+    ],
+    [
+      "tr",
+      "10 | 2,350 | 70"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [((Base_Damage + ((Darkening Cannon Lvl) x Bonus Damage Multiplier)) + 5 x SPL) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450389.png Mercury Suit-LT [1]"
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "If grade A or higher, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "650049.png Furious Wheel Shuriken [2]"
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 470265.png Furious Boots [1], increases damage by 1% for every refine level in sum of refine levels."
+    ],
+    [
+      "li",
+      "When equipped with 400652.png Furious Crown (Shinkiro & Shiranui) [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "510057.png Poenitentia Jana [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 5%."
+    ]
+  ]
+}

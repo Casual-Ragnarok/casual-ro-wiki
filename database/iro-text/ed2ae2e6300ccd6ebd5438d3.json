@@ -1,0 +1,125 @@
+{
+  "url": "https://irowiki.org/wiki/Servant_Weapon_-_Demolition",
+  "revision": 82760,
+  "history": "https://irowiki.org/wiki/Servant_Weapon_-_Demolition?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Servant Weapon - Demolition"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 25 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Area of Effect | 13x13"
+    ],
+    [
+      "tr",
+      "AP Generated: | 3"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Dragon Knight Servant Weapon - Phantom Lv. 5"
+    ],
+    [
+      "p",
+      "Servant Weapon - Demolition (Alt: Servant Weapon - Demolition) is a 4th class offensive skill available as Dragon Knight."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Consume all of your Servant Weapons to deal damage to all enemies in a 13x13 AoE around you that have been marked with Servant Weapon - Sign."
+    ],
+    [
+      "li",
+      "After casting this skill you will restore a Servant Weapon for every enemy that is hit."
+    ],
+    [
+      "li",
+      "This skill can deal Critical Hits. Critical Chance for this skill is based on your Critical Rate."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK )"
+    ],
+    [
+      "tr",
+      "1 | 150%"
+    ],
+    [
+      "tr",
+      "2 | 300%"
+    ],
+    [
+      "tr",
+      "3 | 450%"
+    ],
+    [
+      "tr",
+      "4 | 600%"
+    ],
+    [
+      "tr",
+      "5 | 750%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + 5 × POW) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400481.png Flash of Lightning [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ]
+  ]
+}

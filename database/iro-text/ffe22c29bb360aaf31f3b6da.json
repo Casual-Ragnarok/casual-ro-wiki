@@ -1,0 +1,109 @@
+{
+  "url": "https://irowiki.org/wiki/Resurrection",
+  "revision": 66039,
+  "history": "https://irowiki.org/wiki/Resurrection?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Resurrection"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 4, fixed"
+    ],
+    [
+      "tr",
+      "SP Cost: | 60"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | [1.6 − (Skill Level × 0.4)] seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [6.4 − (Skill Level × 1.6)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | (Skill Level − 1) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Any entity"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Blue Gemstone"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Priest ) Increase SP Recovery Lv. 4, Status Recovery Lv. 1"
+    ],
+    [
+      "p",
+      "Resurrection (Alt: Resurrection) is a 2nd class supportive skill available as Priest and High Priest."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Returns a single dead player to life. Acts as Turn Undead when used against Undead property monsters. Each cast consumes a Blue Gemstone."
+    ],
+    [
+      "tr",
+      "Level | HP Revival | Cast Time (Fix + Var) | Cast Delay"
+    ],
+    [
+      "tr",
+      "1 | 10% | (1.2 + 4.8)s | None"
+    ],
+    [
+      "tr",
+      "2 | 30% | (0.8 + 3.2)s | 1s"
+    ],
+    [
+      "tr",
+      "3 | 50% | (0.4 + 1.6)s | 2s"
+    ],
+    [
+      "tr",
+      "4 | 80% | None | 3s"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Arch Angelring Balloon - Level 1; Usable"
+    ],
+    [
+      "li",
+      "Holy Egg - Level 2; Only once"
+    ],
+    [
+      "li",
+      "Yggdrasil Leaf - Level 1; Only once"
+    ]
+  ]
+}

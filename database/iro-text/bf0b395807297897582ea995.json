@@ -1,0 +1,149 @@
+{
+  "url": "https://irowiki.org/wiki/Sacrifice",
+  "revision": 79099,
+  "history": "https://irowiki.org/wiki/Sacrifice?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Sacrifice"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 25"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 3 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | [15 + (Skill Level × 15)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Party member"
+    ],
+    [
+      "tr",
+      "Range: | (Skill Level + 6) cells"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Crusader ) Grand Cross Lv. 4, Shield Reflect Lv. 5"
+    ],
+    [
+      "dd",
+      "This article is about the Crusader skill which allows one to take damage for another. For the Paladin skill where health is traded for increased damage, see Martyr's Reckoning."
+    ],
+    [
+      "p",
+      "Sacrifice (Alt: Devotion) is a 2nd class supportive skill available as Crusader, Paladin and some Mercenaries."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Links to a single target to take all of the damage in its place. This skill only works if the target is within ten levels of the user."
+    ],
+    [
+      "tr",
+      "Level | Link Limit | Range | Duration"
+    ],
+    [
+      "tr",
+      "1 | 1 | 7c | 30s"
+    ],
+    [
+      "tr",
+      "2 | 2 | 8c | 45s"
+    ],
+    [
+      "tr",
+      "3 | 3 | 9c | 60s"
+    ],
+    [
+      "tr",
+      "4 | 4 | 10c | 75s"
+    ],
+    [
+      "tr",
+      "5 | 5 | 11c | 90s"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Crusaders cannot be targeted by this skill."
+    ],
+    [
+      "li",
+      "The damage that the user receives from this skill is affected by the party member's defense, rather than the user's."
+    ],
+    [
+      "li",
+      "If a player goes beyond the range of this skill, their link line will graphically disappear. This skill does not deactivate until a player takes damage when out of range of the skill, or the duration of the skill expires."
+    ],
+    [
+      "li",
+      "When a player is linked to the user, none of their skills can be interrupted by physical or magical attacks as they are not actually receiving any damage. However, certain skills such as Provoke and Gloria Domini, bypass this protective effect."
+    ],
+    [
+      "li",
+      "If the user receives damage that exceeds their remaining HP through this skill, they will die, and any damage exceeding the user's HP does not pass to the original target receiving the damage."
+    ],
+    [
+      "li",
+      "Certain abilities function through this skill: Guard, Shield Reflect, Defending Aura, and autocast skills that trigger when taking damage. Guard works as if the linked target had the skill active, also inducing physical attack delay when activated. Shield Reflect only works on melee skills when applied through this skill. This includes Guillotine Fist, as well as Arrow Shower cast by a monster. Defending Aura currently will slow down all linked targets when activated, but only apply a reduced damage reduction compared to the 80% reduction on the user."
+    ],
+    [
+      "li",
+      "Skills like Guard, Shield Reflect, and Defending Aura need to be re-cast after casting this skill on a player for their effects to function."
+    ],
+    [
+      "li",
+      "This skill will prevent the Soul Linker skill Kaite from functioning since damage is redirected toward the character using this skill."
+    ],
+    [
+      "li",
+      "Refreshing this skill (recasting it on a linked target before its duration ends) requires that the number of players currently being linked to the user is at least one less than the limit."
+    ],
+    [
+      "li",
+      "Using King's Grace removes this skill from protected party members."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "url": "https://irowiki.org/wiki/B.S_Sacramenti",
+  "revision": 47501,
+  "history": "https://irowiki.org/wiki/B.S_Sacramenti?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "B.S Sacramenti"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20"
+    ],
+    [
+      "tr",
+      "Duration: | (Skill Level × 40) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Priest ) Aspersio Lv. 5, Gloria Lv. 3"
+    ],
+    [
+      "p",
+      "B.S Sacramenti (Alt: Benedictio Sanctissimi Sacramenti) is a 2nd class supportive skill available as Priest and High Priest."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Blesses a targeted location to endow the armor of all players within the area of effect with the Holy property. Requires the user to have two Acolyte class players horizontally adjacent to the user (default camera view), whose SP is deducted by 10. Acts as Offensive Endowment when used against Undead property and Demon race monsters, which inflict Holy property damage that equals the half of the recovered HP from the Heal skill."
+    ],
+    [
+      "tr",
+      "Level | Duration"
+    ],
+    [
+      "tr",
+      "1 | 40s"
+    ],
+    [
+      "tr",
+      "2 | 80s"
+    ],
+    [
+      "tr",
+      "3 | 120s"
+    ],
+    [
+      "tr",
+      "4 | 160s"
+    ],
+    [
+      "tr",
+      "5 | 200s"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Even though this skill requires the user to have 2 Acolyte classes next to the user, the skill will still work even if they are hidden, dead, not in the same guild and unpartied. The only requirement is for them to be next to the user in a horizontal line."
+    ],
+    [
+      "li",
+      "The skill will fail if any of the required Acolyte classes has under 10 SP."
+    ],
+    [
+      "li",
+      "Can be used by having Game Masters instead of Acolyte class players."
+    ],
+    [
+      "li",
+      "Unequipping armor does not cancel this skill, so elemental armor is rendered useless when under the effects of this skill."
+    ],
+    [
+      "h2",
+      "Etymology"
+    ],
+    [
+      "li",
+      "The full name of this skill is Benedictio Sanctissimi Sacramenti, which meaning is Benediction of the most Sacred Sacrament."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

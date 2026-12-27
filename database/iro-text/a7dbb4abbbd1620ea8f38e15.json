@@ -1,0 +1,169 @@
+{
+  "url": "https://irowiki.org/wiki/Forging",
+  "revision": 40376,
+  "history": "https://irowiki.org/wiki/Forging?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "For a pre-Renewal version of this article, click here."
+    ],
+    [
+      "tr",
+      "For materials lists, see Weapon Materials ."
+    ],
+    [
+      "h2",
+      "General"
+    ],
+    [
+      "p",
+      "Blacksmiths can forge weapons from different materials. The materials used decide the weapon to be created as well as any additional properties, such as element, the weapon will have. Forged weapons do not have Card Slots. Rods, Bows, Instruments, Books and Katars cannot be forged, nor can Level 4 weapons."
+    ],
+    [
+      "p",
+      "When forging a weapon there are 3 available slots for modifying items. Items such as Flame Heart, Mystic Frozen, Rough Wind and Great Nature can be used to imbue the weapon with the Fire, Water, Wind and Earth properties, respectively. A weapon may only have one element at a time and using more than one elemental stone will cause the forge to fail. Slots may also be fitted with Star Crumbs. One, two, and three Star Crumbs will (respectively) add +5, +10, and +40 Mastery ATK to all attacks from the weapon."
+    ],
+    [
+      "h2",
+      "Process"
+    ],
+    [
+      "li",
+      "Make sure that all of the necessary items are in your inventory (not your cart). Then use the necessary hammer for the weapon level you wish to create. Once you click OK (or press Enter) the hammer will be consumed even if you quit."
+    ],
+    [
+      "li",
+      "A list of weapons you can forge will appear. Select the weapon you wish to create and continue."
+    ],
+    [
+      "li",
+      "A second window will appear detailing which items will be used up by the forging attempt. There are also 3 slots to place an Elemental Stone and/or Star Crumbs."
+    ],
+    [
+      "li",
+      "Drag and drop the extra materials from your inventory to the slots to add them to the weapon. Even if the forging attempt fails the items on the list as well as those in the slots will be consumed."
+    ],
+    [
+      "li",
+      "If the forge is successful the newly created weapon will appear in your inventory."
+    ],
+    [
+      "h2",
+      "Success Rates"
+    ],
+    [
+      "tr",
+      "Smith [Weapon] skill Level Base Success Rate 1 10% 2 20% 3 30% | Anvils Anvil Success Rate Bonus 986.png Anvil 0% 987.png Oridecon Anvil +3% 988.png Golden Anvil +5% 989.png Emperium Anvil +10% | Weapon Level Level Success Rate Penalty 1 0% 2 -20% 3 -30%"
+    ],
+    [
+      "li",
+      "Success Rate is decided by Forging Equipment, Skills, DEX, LUK and Job Level."
+    ],
+    [
+      "li",
+      "Forging Equipment includes Anvil, Oridecon Anvil, Golden Anvil, Emperium Anvil, Iron Hammer, Golden Hammer and Oridecon Hammer."
+    ],
+    [
+      "li",
+      "Hammers are used to begin the forging process. Iron Hammers are used to forge Level 1 Weapons, Golden Hammers are used to forge Level 2 Weapons and Oridecon Hammers are used to forge Level 3 Weapons."
+    ],
+    [
+      "li",
+      "Anvils are kept in the main inventory and increase Success Rate. You cannot forge weapons with Weapon Level higher than your Smith [Weapon] skill level."
+    ],
+    [
+      "li",
+      "In addition to the Success Rate from the Smith [Weapon] skill, Weaponry Research and Oridecon Research also affect the Success Rates of forging different weapons as well as which weapons are available to forge."
+    ],
+    [
+      "li",
+      "Each point of DEX and LUK is believed to add 0.1% chance to successfully forging a weapon. For example, a Blacksmith with DEX 19 and LUK 1 would gain an additional 2% chance to forge a weapon, after taking other factors into account."
+    ],
+    [
+      "li",
+      "Each Job Level is believed to add 0.2% to the overall Success Rate."
+    ],
+    [
+      "li",
+      "Using forging slots decreases the success rate of the forge attempt. An elemental stone takes off 20% and each Star Crumb takes off 15%."
+    ],
+    [
+      "h2",
+      "Ranking System"
+    ],
+    [
+      "p",
+      "For Forgers there is a system in which players are ranked based on who can make the most weapons."
+    ],
+    [
+      "li",
+      "Rank Point +1: For upgrading a Level 1 weapon that the player has forged to +10."
+    ],
+    [
+      "li",
+      "Rank Point +10: For successfully creating a Level 3 weapon that contains 3 stones (either 2 Star Crumbs and an Elemental Stone, or three Star Crumbs)."
+    ],
+    [
+      "li",
+      "Rank Point +25: For upgrading a Level 2 weapon that you have forged to +10."
+    ],
+    [
+      "li",
+      "Rank Point +1000: For upgrading a Level 3 weapon that you have forged to +10."
+    ],
+    [
+      "p",
+      "Blacksmith ranks can be checked via usage of /Blacksmith command ingame. A weapon created by ranked Blacksmith will deal an extra +10 Mastery ATK damage."
+    ],
+    [
+      "h2",
+      "Item Look & Feel"
+    ],
+    [
+      "li",
+      "When a weapon is forged successfully, its name will have the forger's name attached."
+    ],
+    [
+      "dd",
+      "Yeef's Sword"
+    ],
+    [
+      "li",
+      "Normally the forger's name will appear in blue. However, if the character that forged the weapon has been deleted, the forger's name is lost, and the weapons becomes Nameless."
+    ],
+    [
+      "dd",
+      "Nameless's Sword"
+    ],
+    [
+      "li",
+      "When imbued with an element, the name of the element will appear before the weapon's name and after the forger's name."
+    ],
+    [
+      "dd",
+      "Yeef's Fire Sword"
+    ],
+    [
+      "li",
+      "When imbued with one or more Star Crumbs, the term 'Very' will appear before the forger's name for each Star Crumb used followed by 'Strong'."
+    ],
+    [
+      "dd",
+      "Very Very Very Strong Yeef's Sword"
+    ],
+    [
+      "li",
+      "When imbued with both an element and Star Crumbs, the weapon's name will follow the naming conventions in the following order: Star Crumbs, Forger's Name, Element, Weapon Name."
+    ],
+    [
+      "dd",
+      "Very Very Strong Yeef's Fire Sword"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

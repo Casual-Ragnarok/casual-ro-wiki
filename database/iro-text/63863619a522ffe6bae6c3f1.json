@@ -1,0 +1,129 @@
+{
+  "url": "https://irowiki.org/wiki/16th_Night",
+  "revision": 78636,
+  "history": "https://irowiki.org/wiki/16th_Night?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "16th Night"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 65 + (Skill Level x 5)"
+    ],
+    [
+      "tr",
+      "Cooldown | 60 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | [15 + (15 x Skill Level)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Ninja ) Ninja Mastery Lv. 5"
+    ],
+    [
+      "p",
+      "16th Night (Alt: Izayoi) is an Expanded 2nd class active skill available as Kagerou and Oboro."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Buffs the caster with 16th Night status. For the duration of the skill:"
+    ],
+    [
+      "li",
+      "MATK is increased by [(Job Level / 2) x Skill Level]."
+    ],
+    [
+      "li",
+      "Fixed cast time is reduced by 100%."
+    ],
+    [
+      "li",
+      "Variable cast time is reduced by 50%. The variable cast reduction stacks multiplicatively with variable cast reduction from other sources (e.g. Malangdo Enchants)."
+    ],
+    [
+      "tr",
+      "Level | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 30s | 70"
+    ],
+    [
+      "tr",
+      "2 | 45s | 75"
+    ],
+    [
+      "tr",
+      "3 | 60s | 80"
+    ],
+    [
+      "tr",
+      "4 | 75s | 85"
+    ],
+    [
+      "tr",
+      "5 | 90s | 90"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Recasting the skill before the skill still inflicts the cooldown, but does NOT reset the duration."
+    ],
+    [
+      "li",
+      "The skill does not drain SP every second, despite the in game buff icon stating that it does."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "Rasen Fuma's Orb [1]"
+    ],
+    [
+      "li",
+      "If Pure Soul is level 5, reduces cooldown by 25 seconds."
+    ]
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Madogear",
+    "Mechanic",
+    "Madogear_License",
+    "Max_HP"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/e/e2/Repair.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Repair.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Repair_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12392.png",
+      "alt": "12392.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12393.png",
+      "alt": "12393.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12394.png",
+      "alt": "12394.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Repair",
+  "revision": 51357,
+  "fetched": "2026-12-26T18:44:04+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "20 + (Skill Level × 5)"
+      ],
+      [
+        "",
+        "Cast Time",
+        "[0.1 + (Skill Level × 0.1)] seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Target",
+        "Player or Caster"
+      ],
+      [
+        "",
+        "Range",
+        "5 cells"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Repair ( A , B or C )"
+      ],
+      [
+        "",
+        "Item",
+        "Repair Kit"
+      ],
+      [
+        "",
+        "Mount",
+        "Madogear"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "12392": "A",
+      "12393": "B",
+      "12394": "C",
+      "2807": "Repair Kit",
+      "6146": "Magic Gear Fuels"
+    }
+  }
+}

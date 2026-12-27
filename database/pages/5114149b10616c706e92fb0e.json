@@ -1,0 +1,115 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Archer",
+    "Improve_Concentration",
+    "Transcendent",
+    "Sniper",
+    "Movement_Speed",
+    "FLEE",
+    "Increase_AGI",
+    "Warg_Rider",
+    "Masquerade-Enervation"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/c/c2/Wind_Walker.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Wind_Walker.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/35/Wind_Walker_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Wind_Walker_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/74/I_WindWalker.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_WindWalker.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Wind_Walker",
+  "revision": 68800,
+  "fetched": "2026-12-26T19:03:05+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "40 + (Skill Level × 6)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "0.4 + (Skill Level × 0.1) seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "1.2 + (Skill Level × 0.3) seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "100 + (Skill Level × 30) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "28492": "Thieves' Guide Vol. 1"
+    }
+  }
+}

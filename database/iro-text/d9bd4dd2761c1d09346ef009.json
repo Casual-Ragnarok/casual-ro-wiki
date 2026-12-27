@@ -1,0 +1,161 @@
+{
+  "url": "https://irowiki.org/wiki/Safety_Wall",
+  "revision": 67086,
+  "history": "https://irowiki.org/wiki/Safety_Wall?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Safety Wall"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30/35/40"
+    ],
+    [
+      "tr",
+      "Cast Time | [4.4 − (Skill Level × 0.4)] seconds"
+    ],
+    [
+      "tr",
+      "Duration: | (Skill Level × 5) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Blue Gemstone"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mage & Super Novice ) Napalm Beat Lv. 7, Soul Strike Lv. 5 / ( Priest ) Aspersio Lv. 4, Sanctuary Lv. 3"
+    ],
+    [
+      "p",
+      "Safety Wall (Alt: Safety Wall) is a 1st class supportive skill available as Mage, Priest, High Priest and Super Novice."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Creates a pink light pillar on a targeted location that blocks every form of close range physical damage until its durability wears off or expires. Each cast consumes a Blue Gemstone."
+    ],
+    [
+      "tr",
+      "Level | Base Durability (HP) | Cast Time | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 300 | 4.0s | 5s | 30"
+    ],
+    [
+      "tr",
+      "2 | 600 | 3.6s | 10s"
+    ],
+    [
+      "tr",
+      "3 | 900 | 3.2s | 15s"
+    ],
+    [
+      "tr",
+      "4 | 1,200 | 2.8s | 20s | 35"
+    ],
+    [
+      "tr",
+      "5 | 1,500 | 2.4s | 25s"
+    ],
+    [
+      "tr",
+      "6 | 1,800 | 2.0s | 30s"
+    ],
+    [
+      "tr",
+      "7 | 2,100 | 1.6s | 35s | 40"
+    ],
+    [
+      "tr",
+      "8 | 2,400 | 1.2s | 40s"
+    ],
+    [
+      "tr",
+      "9 | 2,700 | 0.8s | 45s"
+    ],
+    [
+      "tr",
+      "10 | 3,000 | 0.4s | 50s"
+    ],
+    [
+      "pre",
+      "Durability (HP) = Base_Durability + 7000 × (1 + 0.1 × Job_Lv ÷ 50) + 65 × INT + Max_SP"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill cannot be overlapped or cast on an instance of Magnetic Earth or Pneuma. Likewise, Pneuma cannot be cast on an instance of this skill."
+    ],
+    [
+      "li",
+      "This skill does not protect against status effects or knock back unless they are side effects of a blocked attack."
+    ],
+    [
+      "li",
+      "Against monsters, this skill blocks all regular attacks, Melee skills, and some ranged skills when used at close range."
+    ],
+    [
+      "li",
+      "This skill will always block at least one hit because the hit that breaks it will be completely absorbed."
+    ],
+    [
+      "li",
+      "Armor DEF and reductions decrease the damage Safety Wall takes."
+    ],
+    [
+      "li",
+      "Perfect Dodge and missed attacks do not reduce Safety Wall durability. Check out Kyrie Eleison for more details."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "This skill can be used to easily tank low ASPD monsters in PvM environments. High ASPD monsters can also be dealt with if the user is capable of casting this skill fast enough once it wore off, or by simply casting a new instance of this skill in a neighboring cell and moving when the previous one is about to expire. It is less effective for tanking multiple monsters, as it will quickly consume the safety wall. This is highly effective for tanking MVPs, as long as its mob can be tanked by a separate character."
+    ],
+    [
+      "li",
+      "In PvP, this skill is useful for tanking offensive melee skills such as Guillotine Fist, Martyr's Reckoning or Sonic Blow boosted with Enchant Deadly Poison. For this to be effective, the user requires sufficient DEX to cast this skill quickly before the attack occurs. Magnetic Earth and Ganbantein can remove safety walls."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

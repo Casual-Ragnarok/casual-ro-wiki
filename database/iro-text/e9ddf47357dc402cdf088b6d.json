@@ -1,0 +1,189 @@
+{
+  "url": "https://irowiki.org/wiki/All_Bloom",
+  "revision": 82784,
+  "history": "https://irowiki.org/wiki/All_Bloom?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "All Bloom"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 70 + (10 × Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 4 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 6 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7~9x9"
+    ],
+    [
+      "tr",
+      "Property | Fire"
+    ],
+    [
+      "tr",
+      "Status | Climax Bloom"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Arch Mage Floral Flare Road Lv. 3"
+    ],
+    [
+      "p",
+      "All Bloom (Alt: All Bloom) is a 4th class active skill available as Arch Mage."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Create a number of exploding flower buds over an area, the buds explode periodically inflicting Fire magical damage in a 7x7 area."
+    ],
+    [
+      "li",
+      "If you have Climax status active, the effect will change according to the Climax skill level."
+    ],
+    [
+      "tr",
+      "Level | Flower Buds | Base Damage ( MATK ) | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 4 | 100% | 7x7"
+    ],
+    [
+      "tr",
+      "2 | 8 | 200%"
+    ],
+    [
+      "tr",
+      "3 | 12 | 300% | 9x9"
+    ],
+    [
+      "tr",
+      "4 | 16 | 400%"
+    ],
+    [
+      "tr",
+      "5 | 20 | 500%"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [(Base_Damage + 5 × SPL) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h3",
+      "Climax Effect"
+    ],
+    [
+      "tr",
+      "Climax Level | Effect"
+    ],
+    [
+      "tr",
+      "1 | The delay between explosion is halved"
+    ],
+    [
+      "tr",
+      "2 | Half the damage but 2 Flower bud will explode at once"
+    ],
+    [
+      "tr",
+      "3 | Damage increased by 100%"
+    ],
+    [
+      "tr",
+      "4 | Skill no longer spawn Flower buds but enemies in the area will be inflicted by Climax Bloom for 30 seconds"
+    ],
+    [
+      "tr",
+      "5 | When all Flower buds explode, inflict an additional 7,000% Fire magical damage"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "24972.png Flare Bloom Shadow Pendant"
+    ],
+    [
+      "li",
+      "Increases damage by 8%."
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 2%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "640053.png Furious Flame Staff [2] + 470265.png Furious Boots [1]"
+    ],
+    [
+      "li",
+      "For every refine level in sum of refine levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "640053.png Furious Flame Staff [2] + 400694.png Furious Crown (Arch Mage) [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 25%."
+    ]
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "url": "https://irowiki.org/wiki/Mixed_Cooking",
+  "revision": 83325,
+  "history": "https://irowiki.org/wiki/Mixed_Cooking?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Mixed Cooking"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 2, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 5/40"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Catalyst: | See Table"
+    ],
+    [
+      "tr",
+      "Item: | 11022.png Cooking Book: Mix Cooking"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Geneticist ) Special Pharmacy Lv. 1"
+    ],
+    [
+      "p",
+      "Mixed Cooking (Alt: Mix Cooking) is a 3rd class active skill available as Geneticist."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Prepares delicious dishes by mixing various ingredients. These dishes boost a Primary Stat by 20 for 5 minutes. Requires the user to have the Cooking Book: Mix Cooking book in the inventory."
+    ],
+    [
+      "h2",
+      "Success Rate"
+    ],
+    [
+      "p",
+      "Success Rate compares two values: Creation and Difficulty. If Creation results higher than Difficulty, dishes are successfully prepared, otherwise the cooking fails."
+    ],
+    [
+      "pre",
+      "Creation = (Job_Lv ÷ 4) + (DEX ÷ 3) + (LUK ÷ 2) Difficulty = Random(30, 150) + Item_Rate"
+    ],
+    [
+      "p",
+      "For Level 2:"
+    ],
+    [
+      "li",
+      "If Creation > Difficulty by at least 30, 10~12 dishes are prepared."
+    ],
+    [
+      "li",
+      "If Creation > Difficulty by at least 10, 10 dishes are prepared."
+    ],
+    [
+      "li",
+      "If Creation < Difficulty by exactly 10, 8 dishes are prepared."
+    ],
+    [
+      "li",
+      "If Creation < Difficulty by at least 30, 5 dishes are prepared."
+    ],
+    [
+      "li",
+      "If Creation < Difficulty by at least 50, the cooking fails."
+    ],
+    [
+      "h2",
+      "Recipes"
+    ],
+    [
+      "tr",
+      "Dish | Materials | Item Rates"
+    ],
+    [
+      "tr",
+      "12429.png Savage BBQ | 6248.png 1 Melange Pot | 6250.png 1 Cooking Skewer | 6251.png 1 Black Charcoal | 6249.png 1 Savage Meat | 15"
+    ],
+    [
+      "tr",
+      "12430.png Warg Blood Cocktail | 6248.png 1 Melange Pot | 6253.png 2 Cold Ice | 6252.png 3 Blood Of Wolf | 15"
+    ],
+    [
+      "tr",
+      "12431.png Minor Brisket | 6248.png 1 Melange Pot | 6255.png 1 Large Cookpot | 6254.png 2 Beef Head | 15"
+    ],
+    [
+      "tr",
+      "12432.png Siroma Icetea | 6248.png 1 Melange Pot | 6258.png 1 Comodo Tropical Fruit | 6257.png 2 Ice Crystal | 6256.png 3 Ice Piece | 15"
+    ],
+    [
+      "tr",
+      "12433.png Drosera Herb Stew | 6248.png 1 Melange Pot | 6255.png 1 Large Cookpot | 507.png 3 Red Herb | 509.png 3 White Herb | 510.png 3 Blue Herb | 6259.png 3 Drosera Tentacle | 15"
+    ],
+    [
+      "tr",
+      "12434.png Petite Tail Noodles | 6248.png 1 Melange Pot | 6262.png 1 Cool Gravy | 6261.png 1 Fine Noodle | 6260.png 2 Petite's Tail | 15"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Melange Pot, Large Cookpot, Cooking Skewer, Black Charcoal, Cool Gravy, and Fine Noodle can be bought from Material Seller (alde_alche 38/184) alde_alche.png in Al De Baran, south-west corner building."
+    ],
+    [
+      "li",
+      "Comodo Tropical Fruit can be bought from Comodo Tropical Fruit Dealer. (comodo 106/213) comodo.png"
+    ],
+    [
+      "li",
+      "When the cooking fails, it results in either Black Thing, Black Lump, Black Hard Lump, Very Hard Lump, or Mysterious Powder."
+    ],
+    [
+      "li",
+      "Level 1 requires one set of ingredients, while Level 2 requires 10 sets of ingredients."
+    ],
+    [
+      "li",
+      "Level 2 has the same success rate with Level 1. However, it does have a chance to prepare more dishes than normal with the same number of ingredients if Stats are high enough."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

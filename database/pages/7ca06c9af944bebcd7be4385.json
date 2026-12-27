@@ -1,0 +1,133 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Applications",
+      "anchor": "Applications"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Monk",
+    "Summon_Spirit_Sphere",
+    "Champion",
+    "ATK",
+    "DEF",
+    "Spirit_Sphere",
+    "Root",
+    "Card_System",
+    "Rogue",
+    "Intimidate",
+    "Stats",
+    "Magic_Strings"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/c/c4/Occult_Impaction.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Occult_Impaction.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/fc/Occult_Impaction_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Occult_Impaction_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Occult_Impaction",
+  "revision": 75107,
+  "fetched": "2026-12-26T18:46:07+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5 (Selectable)"
+      ],
+      [
+        "",
+        "SP Cost",
+        "(10 + (Skill Level x 11) - (Skill Level) ^2 ) ÷ 2"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Range",
+        "Melee"
+      ],
+      [
+        "",
+        "Spirit Spheres",
+        "1"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1230": "Ice",
+      "13017": "Pick",
+      "4562": "Champion Card",
+      "24274": "Monk Shadow Armor"
+    }
+  }
+}

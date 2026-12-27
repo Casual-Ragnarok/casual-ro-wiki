@@ -1,0 +1,978 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Success Rate",
+      "anchor": "Success_Rate"
+    },
+    {
+      "title": "Item Creation",
+      "anchor": "Item_Creation"
+    },
+    {
+      "title": "Hunting Guide for Materials",
+      "anchor": "Hunting_Guide_for_Materials"
+    },
+    {
+      "title": "Monster Drops",
+      "anchor": "Monster_Drops"
+    },
+    {
+      "title": "Buyable",
+      "anchor": "Buyable"
+    },
+    {
+      "title": "Crafted or Otherwise",
+      "anchor": "Crafted_or_Otherwise"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Geneticist",
+    "Juno",
+    "Magma_Dungeon",
+    "Geffen",
+    "Potion_Creation"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/1/13/Special_Pharmacy.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Special_Pharmacy.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Special_Pharmacy_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6210.png",
+      "alt": "6210.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6284.png",
+      "alt": "6284.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/576.png",
+      "alt": "576.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6211.png",
+      "alt": "6211.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1033.png",
+      "alt": "1033.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6212.png",
+      "alt": "6212.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/921.png",
+      "alt": "921.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7033.png",
+      "alt": "7033.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6244.png",
+      "alt": "6244.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12428.png",
+      "alt": "12428.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6285.png",
+      "alt": "6285.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1092.png",
+      "alt": "1092.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/504.png",
+      "alt": "504.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/509.png",
+      "alt": "509.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/970.png",
+      "alt": "970.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12436.png",
+      "alt": "12436.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1092.png",
+      "alt": "1092.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/514.png",
+      "alt": "514.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/518.png",
+      "alt": "518.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/510.png",
+      "alt": "510.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12437.png",
+      "alt": "12437.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1092.png",
+      "alt": "1092.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/645.png",
+      "alt": "645.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/656.png",
+      "alt": "656.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7455.png",
+      "alt": "7455.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12475.png",
+      "alt": "12475.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1092.png",
+      "alt": "1092.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/525.png",
+      "alt": "525.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/511.png",
+      "alt": "511.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/522.png",
+      "alt": "522.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/610.png",
+      "alt": "610.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1100003.png",
+      "alt": "1100003.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1093.png",
+      "alt": "1093.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/11621.png",
+      "alt": "11621.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1100004.png",
+      "alt": "1100004.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1093.png",
+      "alt": "1093.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/11624.png",
+      "alt": "11624.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1100005.png",
+      "alt": "1100005.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1093.png",
+      "alt": "1093.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/11623.png",
+      "alt": "11623.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/11622.png",
+      "alt": "11622.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/100232.png",
+      "alt": "100232.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1092.png",
+      "alt": "1092.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/507.png",
+      "alt": "507.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/608.png",
+      "alt": "608.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/100233.png",
+      "alt": "100233.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1092.png",
+      "alt": "1092.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/510.png",
+      "alt": "510.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/608.png",
+      "alt": "608.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/100231.png",
+      "alt": "100231.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1092.png",
+      "alt": "1092.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/607.png",
+      "alt": "607.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/969.png",
+      "alt": "969.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12422.png",
+      "alt": "12422.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/11023.png",
+      "alt": "11023.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/528.png",
+      "alt": "528.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/509.png",
+      "alt": "509.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7455.png",
+      "alt": "7455.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12423.png",
+      "alt": "12423.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/509.png",
+      "alt": "509.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/508.png",
+      "alt": "508.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7455.png",
+      "alt": "7455.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12424.png",
+      "alt": "12424.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/509.png",
+      "alt": "509.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/522.png",
+      "alt": "522.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/523.png",
+      "alt": "523.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7455.png",
+      "alt": "7455.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12425.png",
+      "alt": "12425.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/11024.png",
+      "alt": "11024.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/568.png",
+      "alt": "568.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/514.png",
+      "alt": "514.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7453.png",
+      "alt": "7453.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12426.png",
+      "alt": "12426.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/518.png",
+      "alt": "518.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/510.png",
+      "alt": "510.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7453.png",
+      "alt": "7453.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12427.png",
+      "alt": "12427.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/526.png",
+      "alt": "526.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/510.png",
+      "alt": "510.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7453.png",
+      "alt": "7453.png",
+      "section": "Item Creation",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/pay_fild08.png",
+      "alt": "pay_fild08.png",
+      "section": "Monster Drops",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gef_dun00.png",
+      "alt": "gef_dun00.png",
+      "section": "Monster Drops",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ein_dun01.png",
+      "alt": "ein_dun01.png",
+      "section": "Monster Drops",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/tur_dun03.png",
+      "alt": "tur_dun03.png",
+      "section": "Monster Drops",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_church.png",
+      "alt": "gl_church.png",
+      "section": "Monster Drops",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/chyard.png",
+      "alt": "chyard.png",
+      "section": "Monster Drops",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/pay_fild04.png",
+      "alt": "pay_fild04.png",
+      "section": "Monster Drops",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ba_lost.png",
+      "alt": "ba_lost.png",
+      "section": "Monster Drops",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_ruins.png",
+      "alt": "moc_ruins.png",
+      "section": "Buyable",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2976.png",
+      "alt": "2976.png",
+      "section": "Crafted or Otherwise",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Special_Pharmacy",
+  "revision": 84887,
+  "fetched": "2026-12-26T18:44:29+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "12"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Catalyst",
+        "See table"
+      ],
+      [
+        "",
+        "Item",
+        "See table"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "6210": "Thorn Plant Seed",
+      "6284": "How To Grow Plant Genes",
+      "576": "Prickly Fruit",
+      "6211": "Blood Sucker Plant Seed",
+      "1033": "Maneater Root",
+      "6212": "Bomb Mushroom Spore",
+      "921": "Mushroom Spore",
+      "7033": "Poison Spore",
+      "6244": "Gun Powder",
+      "12428": "Enriched White PotionZ",
+      "6285": "How To Make High Quality Potion",
+      "1092": "Empty Test Tube",
+      "504": "White Potion",
+      "509": "White Herb",
+      "970": "Alcohol",
+      "12436": "Vitata500",
+      "514": "Grape",
+      "518": "Honey",
+      "510": "Blue Herb",
+      "12437": "Enrich Celermine Juice",
+      "645": "Concentration Potion",
+      "656": "Awakening Potion",
+      "7455": "Spicy Sauce",
+      "12475": "Cure Free",
+      "525": "Panacea",
+      "511": "Green Herb",
+      "522": "Mastela Fruit",
+      "610": "Yggdrasil Leaf",
+      "1100003": "Concentrated Red Syrup Potion",
+      "1093": "Empty Potion Bottle",
+      "713": "Empty Bottle",
+      "11621": "Red Syrup",
+      "1100004": "Concentrated Blue Syrup Potion",
+      "11624": "Blue Syrup",
+      "1100005": "Concentrated Golden Syrup Potion",
+      "11623": "White Syrup",
+      "11622": "Yellow Syrup",
+      "100232": "Red Herb Activator",
+      "507": "Red Herb",
+      "608": "Yggdrasil Seed",
+      "100233": "Blue Herb Activator",
+      "100231": "Golden X Potion",
+      "607": "Yggdrasil Berry",
+      "969": "Gold",
+      "12422": "Increase HP Potion (Small)",
+      "11023": "How To Increase Stamina",
+      "528": "Monster Feed",
+      "12423": "Increase HP Potion (Medium)",
+      "508": "Yellow Herb",
+      "12424": "Increase HP Potion (Large)",
+      "523": "Holy Water",
+      "12425": "Increase SP Potion (Small)",
+      "11024": "How To Increase Vitality",
+      "568": "Lemon",
+      "7453": "Sweet Sauce",
+      "12426": "Increase SP Potion (Medium)",
+      "12427": "Increase SP Potion (Large)",
+      "526": "Royal Jelly",
+      "2976": "Red Lantern [1]"
+    },
+    "monster": {
+      "1633": "Beholder",
+      "3444": "Watcher",
+      "1368": "Geographer",
+      "1162": "Rafflesia",
+      "1084": "Black Mushroom",
+      "1085": "Red Mushroom",
+      "1014": "Spores",
+      "1077": "Poison Spore",
+      "1616": "Pitman",
+      "1036": "Ghoul",
+      "1082": "White Plant",
+      "1367": "Blazer",
+      "1366": "Lava Golem",
+      "1031": "Poporing",
+      "20652": "Pitaya",
+      "1060": "Bigfoot",
+      "1079": "Blue Plant",
+      "1372": "Goat",
+      "1061": "Nightmare"
+    }
+  }
+}

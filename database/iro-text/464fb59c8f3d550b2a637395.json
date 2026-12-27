@@ -1,0 +1,225 @@
+{
+  "url": "https://irowiki.org/wiki/Guillotine_Fist",
+  "revision": 74525,
+  "history": "https://irowiki.org/wiki/Guillotine_Fist?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Guillotine Fist"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, fixed"
+    ],
+    [
+      "tr",
+      "SP Cost: | Remaining SP"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 2.25 - (Skill Level × 0.25) seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2.25 - (Skill Level × 0.25) seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 3.5 − (Skill Level × 0.5) seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy (multiple methods)"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "Spirit Spheres: | All"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Monk ) Throw Spirit Sphere Lv. 3, Fury Lv. 3"
+    ],
+    [
+      "p",
+      "Guillotine Fist (Alt: Asura Strike) is a 2nd class offensive skill available as Monk and Champion. This can be the last skill of the \"combo skills\" group."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Performs an ultimate, devastating strike at a single/current target to inflict massive piercing physical damage at cost of all of the user's SP. This skill can also be used after Raging Thrust, Chain Crush Combo, or Root. Requires the user to be in Fury status and each cast uses all Spirit Spheres."
+    ],
+    [
+      "tr",
+      "Base Damage"
+    ],
+    [
+      "tr",
+      "ATK × (8 + (SP-1) ÷ 10)"
+    ],
+    [
+      "tr",
+      "Level | Bonus Damage | Cast Time (Fixed + Variable) | Cast Delay"
+    ],
+    [
+      "tr",
+      "1 | 400 | (2 + 2) s | 3.0s"
+    ],
+    [
+      "tr",
+      "2 | 550 | (1.75 + 1.75) s | 2.5s"
+    ],
+    [
+      "tr",
+      "3 | 700 | (1.5 + 1.5) s | 2.0s"
+    ],
+    [
+      "tr",
+      "4 | 850 | (1.25 + 1.25) s | 1.5s"
+    ],
+    [
+      "tr",
+      "5 | 1,000 | (1 + 1) s | 1.0s"
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "There are four ways this skill can be used, in all of them Fury status is required:"
+    ],
+    [
+      "li",
+      "5 Spirit Spheres: can be used in the same manner as single-target skills; by selecting Guillotine Fist through a hotkey and clicking on a target."
+    ],
+    [
+      "li",
+      "1 Spirit Sphere: can be used during the delay of Raging Thrust. This will bypass the Cast Time."
+    ],
+    [
+      "li",
+      "1 Spirit Sphere: can be used on the target while it has been Rooted with Level 5 Root."
+    ],
+    [
+      "li",
+      "1 Spirit Sphere: can be used during the delay of Chain Crush Combo. This will bypass the Cast Time."
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Although this skill disregards the defense calculation, it's still affected by cards."
+    ],
+    [
+      "li",
+      "Dispell and Spiritual Sphere Absorption will not disrupt the execution of this skill."
+    ],
+    [
+      "li",
+      "A line of sight must be available when this skill activates, otherwise it will inflict no damage and still drain the user's SP."
+    ],
+    [
+      "li",
+      "After the execution of this skill, the user cannot regenerate SP naturally for 3 seconds afterwards unless he/she is under the influence of Monk Spirit. Spiritual Cadence and relogging bypass this restriction."
+    ],
+    [
+      "li",
+      "During the cooldown of this skill, the user is unable to use SP Healing Items."
+    ],
+    [
+      "li",
+      "On some version of RO, this skill is known as Extremity Fist."
+    ],
+    [
+      "li",
+      "Mastery ATK is not used for this skill."
+    ],
+    [
+      "li",
+      "Damage is doubled when used with more than 5 spheres, this includes the bonus damage."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Bellum Claw - Reduces Variable Casting Time by 100% if refine level is +10 or higher, (PVP and WoE only)."
+    ],
+    [
+      "li",
+      "Brave Battle Fist - Reduces Variable Casting Time by 25%"
+    ],
+    [
+      "li",
+      "Glorious Fist - Reduces Variable Casting Time by 100% if refine level is +9 or higher"
+    ],
+    [
+      "li",
+      "Monk Card Set - Increases damage by 10%"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "When used during the delay of Raging Thrust or Root, minimum spirit sphere requirement reduced from 4 to 1."
+    ],
+    [
+      "li",
+      "Increases damage by 100% when there are 6 spirit sphere or more remaining."
+    ],
+    [
+      "li",
+      "SP recovery penalty duration reduced from 10 seconds to 3 seconds."
+    ]
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "url": "https://irowiki.org/wiki/Gloria_Domini",
+  "revision": 76980,
+  "history": "https://irowiki.org/wiki/Gloria_Domini?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Information in this article has not been verified and may not be reliable. You can help iRO Wiki by editing it ."
+    ],
+    [
+      "tr",
+      "Reason: Cast time interruption."
+    ],
+    [
+      "tr",
+      "Gloria Domini"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 25 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Cast Time | 1.0 seconds (variable) + 0.4 seconds (fixed)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1.0 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Property | Holy"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Swordman ) Endure Lv. 5, ( Crusader ) Faith Lv. 5, Smite Lv. 2"
+    ],
+    [
+      "p",
+      "Gloria Domini (Alt: Pressure) is a Transcendent 2nd class offensive skill available as Paladin."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Calls forth a massive crucifix to crush a single target, inflicting Holy property Magic Damage."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Variable Cast Time | Fixed Cast Time | Cast Delay | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 650% | 1.0s | 0.4s | 1.0s | 30"
+    ],
+    [
+      "tr",
+      "2 | 800% | 1.0s | 0.4s | 1.0s | 35"
+    ],
+    [
+      "tr",
+      "3 | 950% | 1.0s | 0.4s | 1.0s | 40"
+    ],
+    [
+      "tr",
+      "4 | 1,100% | 1.0s | 0.4s | 1.0s | 45"
+    ],
+    [
+      "tr",
+      "5 | 1,250% | 1.0s | 0.4s | 1.0s | 50"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = Base_Damage x (BaseLv ÷ 100)%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Angry Moonlight Flower Card - Level 4; Usable"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Light Blade [2] - For every 3 upgrade levels, increases damage by 5%."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "SP draining on target removed."
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [500 + (Skill Level x 300)]"
+    ],
+    [
+      "li",
+      "New: [500 + (Skill Level x 150)] x (BaseLv ÷ 100)%"
+    ],
+    [
+      "li",
+      "Variable casting time reduced from 4 second to 1 second."
+    ],
+    [
+      "li",
+      "Global delay of skills reduced from 4 seconds to 1 second."
+    ],
+    [
+      "li",
+      "Base level damage scaling added."
+    ]
+  ]
+}

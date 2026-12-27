@@ -1,0 +1,149 @@
+{
+  "url": "https://irowiki.org/wiki/Manufacture_Machine",
+  "revision": 78294,
+  "history": "https://irowiki.org/wiki/Manufacture_Machine?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Information in this article has not been verified and may not be reliable. You can help iRO Wiki by editing it ."
+    ],
+    [
+      "tr",
+      "Reason: Item Production Formula in general."
+    ],
+    [
+      "tr",
+      "Manufacture Machine"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20 + (Skill Level x 10)"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Catalyst: | See table"
+    ],
+    [
+      "tr",
+      "Item: | See table"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "None"
+    ],
+    [
+      "p",
+      "Manufacture Machine is a 4rd class active skill available as Meister."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Create capsules used for Meister skills."
+    ],
+    [
+      "tr",
+      "Level | Maximum Item Created | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 8 | 30"
+    ],
+    [
+      "tr",
+      "2 | 9 | 40"
+    ],
+    [
+      "tr",
+      "3 | 10 | 50"
+    ],
+    [
+      "tr",
+      "4 | 11 | 60"
+    ],
+    [
+      "tr",
+      "5 | 12 | 70"
+    ],
+    [
+      "h2",
+      "Success Rate"
+    ],
+    [
+      "p",
+      "Success Rate is influenced by caster's BaseLv, Dex, Luk, CRT and Weaponry Research Lv."
+    ],
+    [
+      "pre",
+      "Creation = (Base_Lv − 200) × 3 + DEX + LUK + CRT + Random[x, y] + (Weaponry_Research_Lv × 15) - Item_Rate"
+    ],
+    [
+      "p",
+      "x and y is proposed to be around -400 and 0 respectively."
+    ],
+    [
+      "p",
+      "Creation rate is proposed by: a twRO Forum post"
+    ],
+    [
+      "p",
+      "Output is determined by comparing two values: Creation and Difficulty."
+    ],
+    [
+      "p",
+      "/ Output:"
+    ],
+    [
+      "li",
+      "If Creation > 700, creates the maximum number of potions allowed."
+    ],
+    [
+      "li",
+      "If Creation > 450, creates 4 potions below the maximum allowed."
+    ],
+    [
+      "li",
+      "If Creation > 0, creates 5 potions below the maximum allowed."
+    ],
+    [
+      "li",
+      "Otherwise creates 6 potions below the maximum allowed."
+    ],
+    [
+      "h2",
+      "Item Creation"
+    ],
+    [
+      "tr",
+      "Item Set | Book Needed | Materials | Item Rate"
+    ],
+    [
+      "tr",
+      "1000289.png Machine Capsule | 1000352.png Machine Creation Guide | 612.png 5 Mini Furnace | 615.png 5 Oridecon Hammer | 6146.png 50 Madogear Fuel | Proposed to be 50"
+    ],
+    [
+      "tr",
+      "1000290.png ABR Capsule | 612.png 5 Mini Furnace | 615.png 5 Oridecon Hammer | 6146.png 75 Madogear Fuel | Proposed to be 80"
+    ]
+  ]
+}

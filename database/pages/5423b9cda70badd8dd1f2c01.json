@@ -1,0 +1,156 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "General Trap information",
+      "anchor": "General_Trap_information"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "ASPD",
+    "Trap_Research",
+    "Skills",
+    "Element",
+    "Neutral",
+    "Status_Effects",
+    "Status_Icons",
+    "Ranger",
+    "Detonator",
+    "Freezing",
+    "Keen_Nose",
+    "Hover",
+    "Arrow_Shower",
+    "Magnum_Break",
+    "Trample",
+    "Guard",
+    "Parry",
+    "Weapon_Blocking",
+    "DEF",
+    "Flee",
+    "Race",
+    "Size",
+    "PvP",
+    "WoE",
+    "PVP",
+    "Manhole",
+    "Maestro",
+    "Wanderer",
+    "Siren%27s_Voice",
+    "Ganbantein",
+    "Earth_Drive",
+    "Crazy_Vines",
+    "Melee",
+    "Safety_Wall",
+    "Shield_Reflect",
+    "SP"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/1/18/Ice_Trap.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Ice_Trap.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Ice_Trap_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bb/I_Freezing.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Freezing.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Ice_Trap",
+  "revision": 62859,
+  "fetched": "2026-12-26T18:35:34+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, fixed"
+      ],
+      [
+        "",
+        "SP Cost",
+        "10"
+      ],
+      [
+        "",
+        "Animation",
+        "ASPD Based"
+      ],
+      [
+        "",
+        "Duration",
+        "20 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "3 cells + Trap Research Bonus cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "5x5"
+      ],
+      [
+        "",
+        "Property",
+        "Neutral"
+      ],
+      [
+        "",
+        "Status",
+        "Freezing"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Special Alloy Trap"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7940": "Special Alloy Trap",
+      "2524": "Valkyrian Manteau",
+      "4279": "Earth Deleter Card",
+      "4411": "Vanberk Card",
+      "1234": "Moonlight Dagger",
+      "4281": "Zipper Bear Card"
+    }
+  }
+}

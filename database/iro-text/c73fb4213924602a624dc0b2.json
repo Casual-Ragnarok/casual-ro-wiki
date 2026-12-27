@@ -1,0 +1,281 @@
+{
+  "url": "https://irowiki.org/wiki/Lion%27s_Howl",
+  "revision": 84149,
+  "history": "https://irowiki.org/wiki/Lion%27s_Howl?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Lion's Howl"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, fixed"
+    ],
+    [
+      "tr",
+      "SP Cost: | 70"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 10 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5 ~ 9x9"
+    ],
+    [
+      "tr",
+      "Spirit Spheres: | 3"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Sura Power Absorb Lv. 1 Lightning Ride Lv. 3"
+    ],
+    [
+      "p",
+      "Lion's Howl (Alt: Howling of Lion) is a 3rd class offensive skill available as Sura."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Creates a Lion's Howl that inflicts Ranged Physical Damage all targets in an area around you."
+    ],
+    [
+      "li",
+      "If the targets were under the effect of a Maestro or Wanderer's song, that effect is cancelled."
+    ],
+    [
+      "li",
+      "Each cast uses 3 Spirit Spheres."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 500% | 5x5"
+    ],
+    [
+      "tr",
+      "2 | 1,000%"
+    ],
+    [
+      "tr",
+      "3 | 1,500% | 7x7"
+    ],
+    [
+      "tr",
+      "4 | 2,000%"
+    ],
+    [
+      "tr",
+      "5 | 2,500% | 9x9"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "h5",
+      "Upper"
+    ],
+    [
+      "li",
+      "400307.png Ally of the Demons [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 50%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 75%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 100%."
+    ],
+    [
+      "li",
+      "19329.png Devil's Hand"
+    ],
+    [
+      "li",
+      "Reduces fixed cast time by 100%."
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher -"
+    ],
+    [
+      "li",
+      "If Lightning RideLv. 5 is learnt, reduces variable casting time by 50%."
+    ],
+    [
+      "li",
+      "If Earth ShakerLv. 5 is learnt, reduces cooldown by 9.5 seconds, if not equipped with 480557.png Ghostly Ears [1]."
+    ],
+    [
+      "h5",
+      "Middle"
+    ],
+    [
+      "li",
+      "410125.png Ghostly Ears [1]"
+    ],
+    [
+      "li",
+      "If Earth ShakerLv. 5 is learnt -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 9.5 seconds."
+    ],
+    [
+      "li",
+      "Reduces fixed cast time by 100%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "560004.png Ira Fist [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490013.png Devil Ring [1]"
+    ],
+    [
+      "li",
+      "When Earth ShakerLv. 5 is learnt, reduces SP consumption by 35."
+    ],
+    [
+      "li",
+      "When Rampage BlastLv. 5 is learnt, increases damage by 30%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "470187.png Beast Territory Boots [1] + 480149.png Battle Aura Manteau [1]"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 3 seconds."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of garment, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level of garment is +12 or higher, reduces cooldown by 5 seconds."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Old: (300 × Skill_Lvl)%"
+    ],
+    [
+      "li",
+      "New: (500 × Skill_Lvl)%"
+    ],
+    [
+      "li",
+      "Improved Base Level Scaling."
+    ],
+    [
+      "li",
+      "Removed Status Infliction."
+    ],
+    [
+      "li",
+      "Unified Sphere Cost to 3."
+    ],
+    [
+      "li",
+      "Lowered AoE"
+    ]
+  ]
+}

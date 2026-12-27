@@ -1,0 +1,213 @@
+{
+  "url": "https://irowiki.org/wiki/Axe_Boomerang",
+  "revision": 80599,
+  "history": "https://irowiki.org/wiki/Axe_Boomerang?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Axe Boomerang"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 18 + (Skill Level × 2)"
+    ],
+    [
+      "tr",
+      "Cast Delay | ASPD Based"
+    ],
+    [
+      "tr",
+      "Cooldown | [5.5 − (Skill Level × 0.5)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | (Skill Level + 3) cells"
+    ],
+    [
+      "tr",
+      "Knock Back: | (Skill Level + 1) cells"
+    ],
+    [
+      "tr",
+      "Weapon : | Axe"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mechanic ) Axe Mastery Lv. 1"
+    ],
+    [
+      "p",
+      "Axe Boomerang (Alt: Axe Boomerang) is a 3rd class offensive skill available as Mechanic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Ranged Physical Damage to a single target and pushes it backwards. Requires to have an Axe class weapon equipped and the damage is greatly affected by its weight."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Range | Knock Back | Cooldown | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 300% | 4 | 2 | 5.0s | 20"
+    ],
+    [
+      "tr",
+      "2 | 350% | 5 | 3 | 4.5s | 22"
+    ],
+    [
+      "tr",
+      "3 | 400% | 6 | 4 | 4.0s | 24"
+    ],
+    [
+      "tr",
+      "4 | 450% | 7 | 5 | 3.5s | 26"
+    ],
+    [
+      "tr",
+      "5 | 500% | 8 | 6 | 3.0s | 28"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + Weapon_Weight) × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill can be used even when wearing the Madogear."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "Sea Captain Hat [1]:"
+    ],
+    [
+      "li",
+      "Reduced cooldown by 1 second."
+    ],
+    [
+      "li",
+      "If upgrade level is +9 or higher, increases damage by 40%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "Avenger [2] - If upgrade level is +9 or higher, increases damage by 40%."
+    ],
+    [
+      "li",
+      "Bellum Guillotine - Increases damage by 80% if upgrade level is +6 or higher."
+    ],
+    [
+      "li",
+      "Illusion War Axe [2]:"
+    ],
+    [
+      "li",
+      "Increases damage by 100%."
+    ],
+    [
+      "li",
+      "If upgrade level is +7 or higher, increases damage by an additional 20%."
+    ],
+    [
+      "li",
+      "If upgrade level is +9 or higher, increases damage by an additional 20%."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "Illusion Military Boots - Increases damage by 20% per level of Axe Boomerang known."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "Power Machine Arm [1] - Increases damage by 1% for every 2 Base Level."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "Illusion Shoes & Illusion War Axe Set - If Illusion Shoes and Illusion War Axe upgrade level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "Supplement Part Str & Supplement Part Dex Set:"
+    ],
+    [
+      "li",
+      "Increases damage by 100%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2 seconds."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "Step Card:"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "If upgrade level of the compounded item is +10 or higher, increases damage by an additional 30%."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "url": "https://irowiki.org/wiki/Ominous_Moonlight",
+  "revision": 77925,
+  "history": "https://irowiki.org/wiki/Ominous_Moonlight?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Ominous Moonlight"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 10 + (Skill Level x 10)"
+    ],
+    [
+      "tr",
+      "Cast Time | 2 seconds (fixed) + [0.5+ (0.5 x Skill Lv.)] seconds (var)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 30 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 5 + (Skill Level x 5) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 7 cells cells"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Oboro ) Distorted Crescent Lv. 2"
+    ],
+    [
+      "p",
+      "Ominous Moonlight (Alt: Akaitsuki) is an Expanded 2nd class active skill available as Oboro."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Changes HP recover skills into damage skills for a certain period of time. When receiving a HP recovery skill, it receives damage of half the recovery rate instead of being healed therefore, a target expected to be healed by 100 HP receives 50 HP damage."
+    ],
+    [
+      "li",
+      "Acolyte : Heal"
+    ],
+    [
+      "li",
+      "Priest : Sanctuary"
+    ],
+    [
+      "li",
+      "Arch Bishop : High Heal / Renovatio"
+    ],
+    [
+      "li",
+      "Bard : Song of Lutie"
+    ],
+    [
+      "li",
+      "Sorcerer : Warmer"
+    ],
+    [
+      "p",
+      "If healed by any of the skills above and has the Ominous Crescent debuff, the target receives damage instead of being healed. Also, with the debuff, target does not auto-recover."
+    ],
+    [
+      "tr",
+      "Level | 1 | 2 | 3 | 4 | 5"
+    ],
+    [
+      "tr",
+      "Duration | 10 sec | 15 sec | 20 sec | 25 sec | 30 sec"
+    ],
+    [
+      "tr",
+      "SP Cost | 20 | 30 | 40 | 50 | 60"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Cannot use on bosses."
+    ]
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "url": "https://irowiki.org/wiki/Cart_Tornado",
+  "revision": 83064,
+  "history": "https://irowiki.org/wiki/Cart_Tornado?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Cart Tornado"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 2 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Add-on: | Pushcart"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Geneticist Cart Remodeling Lv. 1"
+    ],
+    [
+      "p",
+      "Cart Tornado (Alt: Cart Tornado) is a 3rd class offensive skill available as Geneticist."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Spins the pushcart like a tornado to inflict physical damage to all enemies around the user."
+    ],
+    [
+      "li",
+      "The damage is greatly affected by Cart Remodeling."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK )"
+    ],
+    [
+      "tr",
+      "1 | 200%"
+    ],
+    [
+      "tr",
+      "2 | 400%"
+    ],
+    [
+      "tr",
+      "3 | 600%"
+    ],
+    [
+      "tr",
+      "4 | 800%"
+    ],
+    [
+      "tr",
+      "5 | 1,000%"
+    ],
+    [
+      "tr",
+      "6 | 1,200%"
+    ],
+    [
+      "tr",
+      "7 | 1,400%"
+    ],
+    [
+      "tr",
+      "8 | 1,600%"
+    ],
+    [
+      "tr",
+      "9 | 1,800%"
+    ],
+    [
+      "tr",
+      "10 | 2,000%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage + (Cart_Remodeling_Lv × 50) + {Curr_Cart_Weight ÷ (150 − Base_STR)}]%"
+    ],
+    [
+      "p",
+      "During Wooden Warrior:"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage × 2 + (Cart_Remodeling_Lv × 50) + {Curr_Cart_Weight ÷ (150 − Base_STR)}]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed by"
+    ],
+    [
+      "li",
+      "460030.png +14 or more Fake Alloy Pot [1] + 490628.png Fake Alloy G Module [1]"
+    ],
+    [
+      "li",
+      "Cart TornadoLv. 1; 40% chance to autocast when performing melee attack, if higher level is learnt it will be cast instead and materials will be used accordingly."
+    ],
+    [
+      "li",
+      "460066.png +14 or more Fake Alloy Pot-LT [1] + 490628.png Fake Alloy G Module [1]"
+    ],
+    [
+      "li",
+      "Cart TornadoLv. 1; 80% chance to autocast when performing melee attack, if higher level is learnt it will be cast instead and materials will be used accordingly."
+    ],
+    [
+      "h4",
+      "Super Novice Only"
+    ],
+    [
+      "li",
+      "450391.png Janus Armor-LT [1]"
+    ],
+    [
+      "li",
+      "Cart TornadoLv. 10; Enable to use."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "19125.png Cylinder Hairband [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "Reduces SP cost by 5."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +8 or higher, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "1326.png Illusion War Axe [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 75%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "500004.png Slate Sword [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450208.png Paracelsus Coat [1]"
+    ],
+    [
+      "li",
+      "If Fire ExpansionLv. 5 is learnt, increases damage by 1% for every base level."
+    ],
+    [
+      "li",
+      "450391.png Janus Armor-LT [1]"
+    ],
+    [
+      "li",
+      "When equipped by Super Novice class, reduces cooldown by 1 second."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470061.png Cylinder Boots [1]"
+    ],
+    [
+      "li",
+      "For every level of Crazy Vines known, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "28533.png Chemical Glove [1]"
+    ],
+    [
+      "li",
+      "For every 30 base levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "For every level of Cart Remodeling known, reduces SP cost by 1."
+    ],
+    [
+      "li",
+      "490628.png Fake Alloy G Module [1]"
+    ],
+    [
+      "li",
+      "When equipped by Geneticist class -"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "When equipped with 460030.png Fake Alloy Pot [1], increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped with 460066.png Fake Alloy Pot-LT [1], increases damage by 50%."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "Card True Flamel Emure Card 4691.png"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "When compounded to a level 4 weapon, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "24291.png Geneticist Shadow Weapon"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every refine level, increases damage by an additional 5%."
+    ],
+    [
+      "li",
+      "24560.png Cart Tornado Shadow Armor"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24562.png Cart Tornado Shadow Shoes"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 2%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, reduces SP cost by 1%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "December 15th, 2021"
+    ],
+    [
+      "li",
+      "Levels increased from 5 to 10."
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [(Skill Level x 50) + (Cart_Remodeling_Lv × 50) + {Curr_Cart_Weight ÷ (150 − Base_STR)}]%"
+    ],
+    [
+      "li",
+      "New: [(Skill Level x 100) + (Cart_Remodeling_Lv × 50) + {Curr_Cart_Weight ÷ (150 − Base_STR)}]%"
+    ],
+    [
+      "li",
+      "Knockback effect removed."
+    ],
+    [
+      "li",
+      "Global delay of skills increased from 0.5 seconds to 1 second."
+    ],
+    [
+      "li",
+      "Cooldown changed."
+    ],
+    [
+      "li",
+      "Old: [-0.5 + (Skill Level × 0.5)] seconds."
+    ],
+    [
+      "li",
+      "New: 2 seconds at all skill levels."
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Old: [(Skill Level x 100) + (Cart_Remodeling_Lv × 50) + {Curr_Cart_Weight ÷ (150 − Base_STR)}]%"
+    ],
+    [
+      "li",
+      "New: [(Skill Level x 200) + (Cart_Remodeling_Lv × 50) + {Curr_Cart_Weight ÷ (150 − Base_STR)}]%"
+    ]
+  ]
+}

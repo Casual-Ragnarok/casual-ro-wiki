@@ -1,0 +1,257 @@
+{
+  "url": "https://irowiki.org/wiki/Hogogong_Strike",
+  "revision": 86943,
+  "history": "https://irowiki.org/wiki/Hogogong_Strike?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Hogogong Strike"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 7, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 47 + (Skill Level x 3)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.35 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Target"
+    ],
+    [
+      "tr",
+      "Range: | 7x7 ~ 11x11 cells"
+    ],
+    [
+      "tr",
+      "AP Generated: | 1 (2 with Commune with Chulho )"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Spirit Handler Mystical Creature Mastery Lv. 5 Howling of Chulho Lv. 3"
+    ],
+    [
+      "p",
+      "Hogogong Strike (Alt: Hogogong Strike) is a 4th Expanded class offensive skill available as Spirit Handler."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Punches the front paws of Chulho to nearby targets affected by Hogogong Effect, inflicting ranged physical damage."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the Mystical Creature Mastery level, the caster's Base Level and POW and has a chance to inflict half of the total Critical Damage according to the caster's Critical chance."
+    ],
+    [
+      "li",
+      "If Commune with Chulho has been learned, it increases skill damage and AP Recovery Amount."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Base Damage (ATK) ( Commune with Chulho ) | Mastery Lvl Multiplier | Mastery Lvl Multiplier ( Commune with Chulho ) | Range"
+    ],
+    [
+      "tr",
+      "1 | 300% | 300% | 10 | 20 | 7x7"
+    ],
+    [
+      "tr",
+      "2 | 400% | 500%"
+    ],
+    [
+      "tr",
+      "3 | 500% | 700%"
+    ],
+    [
+      "tr",
+      "4 | 600% | 900% | 9x9"
+    ],
+    [
+      "tr",
+      "5 | 700% | 1,100%"
+    ],
+    [
+      "tr",
+      "6 | 800% | 1,300%"
+    ],
+    [
+      "tr",
+      "7 | 900% | 1,500% | 11x11"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [((Base_Damage + ((Mystical Creature Mastery Lvl) x Bonus Damage Multiplier)) + 5 x POW) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450368.png Howling Tiger Pajama [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "450387.png Diana Suit-LT [1]"
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "When equipped with 490617.png Dictator Bracelet [1] -"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If armor is grade A, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "550116.png Lightforce Foxtail Wand [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400390.png Crown of Good and Evil (Spirit Handler) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When enchanted with 312014.png Good Spell, increases damage by 20%."
+    ],
+    [
+      "li",
+      "550056.png Wicked Plant [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 6%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311063.png Howling Strike Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 7%."
+    ],
+    [
+      "li",
+      "If Grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If Grade B or higher, increases damage by 6%."
+    ],
+    [
+      "li",
+      "If Grade A or higher, increases damage by 7%."
+    ],
+    [
+      "h4",
+      "Costume"
+    ],
+    [
+      "li",
+      "313326.png Spirit Handler Stone (Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 311920.png Summoner Stone (Lower), increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "550067.png Meow Meow Foxtail-LT [2] + 490188.png Heroic Token (Spirit Handler) [1]"
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "550143.png Furious Foxtail [2] + 400630.png Furious Crown (Spirit Handler) [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "550143.png Furious Foxtail [2] + 470265.png Furious Boots [1]"
+    ],
+    [
+      "li",
+      "For every refine level in the sum of refine levels, increases damage by 1%."
+    ]
+  ]
+}

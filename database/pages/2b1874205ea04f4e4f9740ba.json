@@ -1,0 +1,102 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Rock_Ridge_Culvert"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/25250.png",
+      "alt": "25250.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/harboro1.png",
+      "alt": "harboro1.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/d/d4/Maintain_the_Colored_Pipes-Start_Location.jpg/250px-Maintain_the_Colored_Pipes-Start_Location.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Maintain_the_Colored_Pipes-Start_Location.jpg",
+      "variants": "/w/images/thumb/d/d4/Maintain_the_Colored_Pipes-Start_Location.jpg/500px-Maintain_the_Colored_Pipes-Start_Location.jpg 2x",
+      "original": "https://irowiki.org/w/images/d/d4/Maintain_the_Colored_Pipes-Start_Location.jpg"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/1/16/Maintain_the_Colored_Pipes-Blue_Pipe.jpg/200px-Maintain_the_Colored_Pipes-Blue_Pipe.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Maintain_the_Colored_Pipes-Blue_Pipe.jpg",
+      "variants": "/w/images/1/16/Maintain_the_Colored_Pipes-Blue_Pipe.jpg 2x",
+      "original": "https://irowiki.org/w/images/1/16/Maintain_the_Colored_Pipes-Blue_Pipe.jpg"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "25250": "Rock Ridge Coin"
+      },
+      "condition": "2 Rock Ridge Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Maintain_the_Colored_Pipes",
+  "revision": 67673,
+  "fetched": "2026-12-26T18:19:49+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "??"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "0"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "0"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "2 Rock Ridge Coin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "harboro1",
+      335,
+      135
+    ]
+  ],
+  "entities": {
+    "item": {
+      "25250": "Rock Ridge Coin"
+    }
+  }
+}

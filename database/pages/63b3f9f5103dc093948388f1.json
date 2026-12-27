@@ -1,0 +1,183 @@
+{
+  "sections": [
+    {
+      "title": "First Aid Quest",
+      "anchor": "First_Aid_Quest"
+    },
+    {
+      "title": "Play Dead Quest",
+      "anchor": "Play_Dead_Quest"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Novice_Skill_Quest",
+    "Novice",
+    "First_Aid",
+    "Monk",
+    "NPC",
+    "High_Novice",
+    "Prontera",
+    "Play_Dead"
+  ],
+  "step_index": [
+    {
+      "section": "First Aid Quest",
+      "order": 1,
+      "coordinates": [
+        [
+          "prontera",
+          "-1",
+          "-1"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Prontera"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/prontera.png"
+      ]
+    },
+    {
+      "section": "First Aid Quest",
+      "order": 2,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Prontera",
+        "https://irowiki.org/wiki/Prontera"
+      ],
+      "images": []
+    },
+    {
+      "section": "First Aid Quest",
+      "order": 3,
+      "coordinates": [],
+      "links": [],
+      "images": []
+    },
+    {
+      "section": "Play Dead Quest",
+      "order": 4,
+      "coordinates": [
+        [
+          "prontera",
+          "-1",
+          "-1"
+        ]
+      ],
+      "links": [
+        "https://irowiki.org/wiki/Prontera",
+        "https://irowiki.org/wiki/Prontera",
+        "https://irowiki.org/wiki/Prontera"
+      ],
+      "images": [
+        "https://db.irowiki.org/image/map/normal/prontera.png"
+      ]
+    },
+    {
+      "section": "Play Dead Quest",
+      "order": 5,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Prontera"
+      ],
+      "images": []
+    },
+    {
+      "section": "Play Dead Quest",
+      "order": 6,
+      "coordinates": [],
+      "links": [
+        "https://irowiki.org/wiki/Prontera"
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "First Aid Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Play Dead Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "507": "Red Herbs",
+        "705": "Clovers"
+      },
+      "condition": "3 Red Herbs and 3 Clovers (Outside Training Grounds)"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Novice_Skill_Quest(Classic)",
+  "revision": 64710,
+  "fetched": "2026-12-26T18:19:05+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "4 (Outside Training Grounds)"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Novice"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "3 Red Herbs and 3 Clovers (Outside Training Grounds)"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use First Aid"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Level",
+        "7"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Novice"
+      ],
+      [
+        "Requirements",
+        "Skill Requirements",
+        "First Aid"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Ability to use Play Dead"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "507": "Red Herbs",
+      "705": "Clovers"
+    }
+  }
+}

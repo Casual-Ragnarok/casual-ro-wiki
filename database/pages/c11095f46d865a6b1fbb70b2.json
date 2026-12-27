@@ -1,0 +1,118 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Knights_of_the_Neighborhood",
+    "Mora_Village",
+    "Base_EXP",
+    "Job_EXP"
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mora.png",
+      "alt": "mora.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/bif_fild01.png",
+      "alt": "bif_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6383": "Lope's Clues"
+      },
+      "condition": "30 Lope's Clues"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6380": "Mora Coin"
+      },
+      "condition": "10 Mora Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Helping_Lope_and_Euridi",
+  "revision": 52471,
+  "fetched": "2026-12-26T18:16:39+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "100"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Lope's Clues"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "1,000,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "2,000,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "10 Mora Coin"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Knights of the Neighborhood"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "mora",
+      117,
+      66
+    ],
+    [
+      "mora",
+      65,
+      145
+    ],
+    [
+      "bif_fild01",
+      131,
+      338
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6383": "Lope's Clues",
+      "6380": "Mora Coin",
+      "6384": "Lope's Ring"
+    }
+  }
+}

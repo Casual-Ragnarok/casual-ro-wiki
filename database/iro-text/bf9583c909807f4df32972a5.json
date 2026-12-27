@@ -1,0 +1,177 @@
+{
+  "url": "https://irowiki.org/wiki/Old/Magnum_Break",
+  "revision": 61614,
+  "history": "https://irowiki.org/wiki/Old/Magnum_Break?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Old/Magnum Break"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, fixed"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30"
+    ],
+    [
+      "tr",
+      "HP Cost: | 20 ~ 16"
+    ],
+    [
+      "tr",
+      "Cast Delay | 2 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Knock Back: | 2 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Property | Fire"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Swordman & Super Novice ) Bash Lv. 5"
+    ],
+    [
+      "p",
+      "Magnum Break (Alt: Magnum Break) is a 1st class offensive skill available as Swordman, Super Novice and some Mercenaries."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Produces a fire blast from the user to inflict Fire property physical damage to all enemies in a 5x5 area around the user and push them 2 cells backwards. This skill also adds 20% Fire property damage to all attacks for 10 seconds. Each cast drains a small amount of HP."
+    ],
+    [
+      "tr",
+      "Level | Damage (ATK) | HIT Bonus | HP Cost"
+    ],
+    [
+      "tr",
+      "1 | 120% | 10% | 20"
+    ],
+    [
+      "tr",
+      "2 | 140% | 20%"
+    ],
+    [
+      "tr",
+      "3 | 160% | 30% | 19"
+    ],
+    [
+      "tr",
+      "4 | 180% | 40%"
+    ],
+    [
+      "tr",
+      "5 | 200% | 50% | 18"
+    ],
+    [
+      "tr",
+      "6 | 220% | 60%"
+    ],
+    [
+      "tr",
+      "7 | 240% | 70% | 17"
+    ],
+    [
+      "tr",
+      "8 | 260% | 80%"
+    ],
+    [
+      "tr",
+      "9 | 280% | 90% | 16"
+    ],
+    [
+      "tr",
+      "10 | 300% | 100%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "It is a common misconception that this skill endows weapons with the Fire property during its 10-second buff. In actuality, this skill adds an additional 20% Fire property damage on top of all normal attacks for ten seconds. This means that if the user does a Neutral property attack, only the 20% Fire property damage will be affected by the opponent's Element."
+    ],
+    [
+      "li",
+      "The Fire property damage bonus pierces defense. It is also calculated into every hit of this skill (this skill, when mastered, will inflict [250% + (20% × 250%)] = 300% physical damage, but 1/6th of that damage will be of Fire property that pierces defense)."
+    ],
+    [
+      "li",
+      "Since some skills are pseudo-elemental, the 20% of Fire element bonus is pseudo-elemental too."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "This skill is useful for pushing players out of Pneuma, as it position bugs them, unlike Bowling Bash or Brandish Spear, making it difficult for them to re-Pneuma. This is helpful for aiding party members with ranged attacks, or following up with an attack such as Clashing Spiral or Acid Bomb."
+    ],
+    [
+      "li",
+      "The 10-second buff is not an effective tool for bypassing Ghostring carded armor, even if the user's weapon is not Neutral property. Aspersio, scrolls, endows, Enchant Poison, or Cursed Water are far better methods."
+    ],
+    [
+      "li",
+      "Because statuses from cards or weapons can be transferred through this skill, it can be a mean of inflicting many players at once with statuses. While Brandish Spear has more range and thereby can inflict more people with statuses in precast lines, Mailbreakers and Swordbreakers can be used with this skill. Although, Bowling Bash can also have more range when its \"bowling\" effect works."
+    ],
+    [
+      "li",
+      "Many Priests or other classes also use this skill in either PvP or WoE to inflict statuses, such as with a Wrench."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Marine Sphere Card - Lv. 3"
+    ],
+    [
+      "li",
+      "Turtle General Card - Lv. 10; Autocast when attacking"
+    ],
+    [
+      "li",
+      "Magnum Break Amistr Bag - Level 1; Usable"
+    ],
+    [
+      "li",
+      "Fairy Leaf Powder - Level 3; Usable"
+    ]
+  ]
+}

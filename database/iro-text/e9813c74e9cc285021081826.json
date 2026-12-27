@@ -1,0 +1,217 @@
+{
+  "url": "https://irowiki.org/wiki/Lady_Luck",
+  "revision": 79262,
+  "history": "https://irowiki.org/wiki/Lady_Luck?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Lady Luck"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10 (Selectable)"
+    ],
+    [
+      "tr",
+      "SP Cost: | 35 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 20 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 180 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 31x31"
+    ],
+    [
+      "tr",
+      "Weapon : | Whip or Instrument"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Dancer ) Hip Shaker Lv. 3"
+    ],
+    [
+      "p",
+      "Lady Luck (Alt: Fortune's Kiss) is a 2nd class supportive skill available as Dancer and Gypsy."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Performs a dance that will boost the critical hit rate and critical damage of the user and party members around the performer. Maintaining this skill active will drain 1 SP every 4 seconds."
+    ],
+    [
+      "tr",
+      "Level | CRIT Boost | CRIT Damage Boost | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 1% | 2% | 40"
+    ],
+    [
+      "tr",
+      "2 | 2% | 4% | 45"
+    ],
+    [
+      "tr",
+      "3 | 3% | 6% | 50"
+    ],
+    [
+      "tr",
+      "4 | 4% | 8% | 55"
+    ],
+    [
+      "tr",
+      "5 | 5% | 10% | 60"
+    ],
+    [
+      "tr",
+      "6 | 6% | 12% | 65"
+    ],
+    [
+      "tr",
+      "7 | 7% | 14% | 70"
+    ],
+    [
+      "tr",
+      "8 | 8% | 16% | 75"
+    ],
+    [
+      "tr",
+      "9 | 9% | 18% | 80"
+    ],
+    [
+      "tr",
+      "10 | 10% | 20% | 85"
+    ],
+    [
+      "h2",
+      "Soul Link"
+    ],
+    [
+      "li",
+      "The effects of Bard and Dancer Spirits allow a Bard class to use this skill at level 10 if he has mastered Magic Strings."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Gypsy Card - Level 10; Usable, if equipped with a Musical Instrument/Whip"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Effect formula changed (Luk and Dance Lessons skill level influence are removed)."
+    ],
+    [
+      "li",
+      "Old: CRIT Boost = [(Skill Level) + Floor(LUK ÷ 10) + Dance_Lessons_Lv]%"
+    ],
+    [
+      "li",
+      "New: CRIT Boost = (Skill Level)%"
+    ],
+    [
+      "li",
+      "Also increases critical damage by (Skill Level x 2)%"
+    ],
+    [
+      "li",
+      "SP cost changed."
+    ],
+    [
+      "li",
+      "Old: 40 + (Skill Level × 3)"
+    ],
+    [
+      "li",
+      "New: 35 + (Skill Level × 5)"
+    ],
+    [
+      "li",
+      "1 second casting time added."
+    ],
+    [
+      "li",
+      "0.5 seconds global delay of skills added."
+    ],
+    [
+      "li",
+      "20 seconds cooldown added."
+    ],
+    [
+      "li",
+      "Duration reduced from 120 seconds to 60 seconds."
+    ],
+    [
+      "li",
+      "Area of effect increased from 7x7 to 31x31."
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Duration Increased to 180 seconds."
+    ],
+    [
+      "p",
+      "Category:Performance Skills]]"
+    ]
+  ]
+}

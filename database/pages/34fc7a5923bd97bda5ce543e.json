@@ -1,0 +1,802 @@
+{
+  "sections": [
+    {
+      "title": "Fishing Rod",
+      "anchor": "Fishing_Rod"
+    },
+    {
+      "title": "Bait",
+      "anchor": "Bait"
+    },
+    {
+      "title": "How to Fish",
+      "anchor": "How_to_Fish"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Fishing Location",
+      "anchor": "Fishing_Location"
+    },
+    {
+      "title": "Exchange Rate",
+      "anchor": "Exchange_Rate"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/998.png",
+      "alt": "998.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1068.png",
+      "alt": "1068.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1025.png",
+      "alt": "1025.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5855.png",
+      "alt": "5855.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2764.png",
+      "alt": "2764.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta.png",
+      "alt": "alberta.png",
+      "section": "Fishing Rod",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/5/57/Fishing-Welsley.png/250px-Fishing-Welsley.png",
+      "alt": "",
+      "section": "Fishing Rod",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishing-Welsley.png",
+      "variants": "/w/images/5/57/Fishing-Welsley.png 2x",
+      "original": "https://irowiki.org/w/images/5/57/Fishing-Welsley.png"
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/567.png",
+      "alt": "567.png",
+      "section": "Bait",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/957.png",
+      "alt": "957.png",
+      "section": "Bait",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/966.png",
+      "alt": "966.png",
+      "section": "Bait",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/962.png",
+      "alt": "962.png",
+      "section": "Bait",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/960.png",
+      "alt": "960.png",
+      "section": "Bait",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/623.png",
+      "alt": "623.png",
+      "section": "Bait",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1055.png",
+      "alt": "1055.png",
+      "section": "Bait",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/928.png",
+      "alt": "928.png",
+      "section": "Bait",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/955.png",
+      "alt": "955.png",
+      "section": "Bait",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/909.png",
+      "alt": "909.png",
+      "section": "Bait",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1024.png",
+      "alt": "1024.png",
+      "section": "Bait",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/579.png",
+      "alt": "579.png",
+      "section": "Bait",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/517.png",
+      "alt": "517.png",
+      "section": "Bait",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/0d/Fishiz1.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishiz1.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2a/Fishiz2.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishiz2.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/55/Fishiz3.png",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishiz3.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7a/Fishpront1.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishpront1.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d1/Fishpront2.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishpront2.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/87/Fishpront3.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishpront3.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/95/Fishcom1.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishcom1.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2f/Fishcom2.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishcom2.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/1c/Fishcom3.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishcom3.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6f/AlbertaFish1.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:AlbertaFish1.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/24/Fishalb2.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishalb2.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3f/Fishalb3.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishalb3.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a3/Fishayo1.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishayo1.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a8/Fishayo2.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishayo2.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/46/Fishayo3.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishayo3.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3f/Fishby1.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishby1.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4f/Fishby2.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishby2.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b7/Fishby3.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishby3.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/1b/Fishnif1.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishnif1.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cb/Fishnif2.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishnif2.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/0c/Fishnif3.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishnif3.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ed/Fishhu1.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishhu1.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6e/Fishhu2.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishhu2.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/66/Fishhu3.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishhu3.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/98/Fishgla1.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishgla1.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/de/Fishgla2.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishgla2.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d1/Fishgla3.jpeg",
+      "alt": "",
+      "section": "Fishing Location",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fishgla3.jpeg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alberta.png",
+      "alt": "alberta.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6770.png",
+      "alt": "6770.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6771.png",
+      "alt": "6771.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6772.png",
+      "alt": "6772.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6773.png",
+      "alt": "6773.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6774.png",
+      "alt": "6774.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6775.png",
+      "alt": "6775.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6778.png",
+      "alt": "6778.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6899.png",
+      "alt": "6899.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6902.png",
+      "alt": "6902.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6901.png",
+      "alt": "6901.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6897.png",
+      "alt": "6897.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/31055.png",
+      "alt": "31055.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/31090.png",
+      "alt": "31090.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/31054.png",
+      "alt": "31054.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20349.png",
+      "alt": "20349.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20279.png",
+      "alt": "20279.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20298.png",
+      "alt": "20298.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20301.png",
+      "alt": "20301.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20294.png",
+      "alt": "20294.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20281.png",
+      "alt": "20281.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20312.png",
+      "alt": "20312.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6897.png",
+      "alt": "6897.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/31055.png",
+      "alt": "31055.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/31090.png",
+      "alt": "31090.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/31054.png",
+      "alt": "31054.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20349.png",
+      "alt": "20349.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20294.png",
+      "alt": "20294.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20281.png",
+      "alt": "20281.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20312.png",
+      "alt": "20312.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6897.png",
+      "alt": "6897.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15138.png",
+      "alt": "15138.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20756.png",
+      "alt": "20756.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22059.png",
+      "alt": "22059.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22621.png",
+      "alt": "22621.png",
+      "section": "Exchange Rate",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "998": "Iron",
+        "1068": "Barren Trunk",
+        "1025": "Cobweb"
+      },
+      "condition": "Various bait 1x Iron 1x Barren Trunk 1x Cobweb"
+    },
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Not Consumed)",
+      "items": {
+        "5855": "Fishing Rod",
+        "2764": "Small Fishing Rod"
+      },
+      "condition": "Fishing Rod OR Small Fishing Rod"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Fishing_Event",
+  "revision": 83495,
+  "fetched": "2026-12-26T18:19:29+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Various bait 1x Iron 1x Barren Trunk 1x Cobweb"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Not Consumed)",
+        "Fishing Rod OR Small Fishing Rod"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Various item"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "alberta",
+      208,
+      72
+    ],
+    [
+      "alberta",
+      193,
+      148
+    ]
+  ],
+  "entities": {
+    "item": {
+      "998": "Iron",
+      "1068": "Barren Trunk",
+      "1025": "Cobweb",
+      "5855": "Fishing Rod",
+      "2764": "Small Fishing Rod",
+      "567": "Shrimp",
+      "957": "Decayed Nail",
+      "966": "Clam Flesh",
+      "962": "Tentacle",
+      "960": "Nipper",
+      "623": "Earthworm The Dude",
+      "1055": "Earthworm Peeling",
+      "928": "Insect Feeler",
+      "955": "Worm Peeling",
+      "909": "Jellopy",
+      "1024": "Squid Ink",
+      "579": "Fresh Fish",
+      "517": "Meat",
+      "6770": "Shark",
+      "6771": "Tuna",
+      "6772": "Octopus",
+      "6773": "Snapper",
+      "6774": "Piranha",
+      "6775": "Salmon",
+      "6778": "Squid",
+      "6899": "Giant Octopus",
+      "6902": "Jumbo Shrimp",
+      "6901": "Sturgeon",
+      "6897": "Blue Whales",
+      "31055": "Costume Poring Bubble Pipe",
+      "31090": "Costume Flapping Angeling",
+      "31054": "Costume Sting Hat",
+      "20349": "Costume Flying Galapago",
+      "20279": "Costume L Whistle",
+      "20298": "Costume Happy Droopy Lunatic Ear",
+      "20301": "Costume Golden Savage Hat",
+      "20294": "Costume Maximilian Von Babe XXIX",
+      "20281": "Costume Kindergartender's Hat",
+      "20312": "Costume Baron's Evil Eye",
+      "15138": "Egir Armou [1]",
+      "20756": "Egir Manteau [1]",
+      "22059": "Egir Shoes [1]",
+      "22621": "Squid Bbq"
+    }
+  }
+}

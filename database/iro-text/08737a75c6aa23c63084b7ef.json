@@ -1,0 +1,113 @@
+{
+  "url": "https://irowiki.org/wiki/Kaahi",
+  "revision": 69289,
+  "history": "https://irowiki.org/wiki/Kaahi?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Kaahi"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 7, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30"
+    ],
+    [
+      "tr",
+      "Duration: | 350 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Player"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Soul Linker ) Priest Spirit Lv. 1, Crusader Spirit Lv. 1"
+    ],
+    [
+      "p",
+      "Kaahi (Alt: Kaahi) is an Expanded class supportive skill available as Soul Linker. As a Ka- skill, this can only be used on self, family members and other Soul Linkers."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Coats a single target with spiritual energy that restores HP each time an enemy uses a regular attack, whether or not it misses, at cost of some of the target's SP."
+    ],
+    [
+      "tr",
+      "Level | HP Restored/Hit | SP Drain/Hit"
+    ],
+    [
+      "tr",
+      "1 | 200 | 5"
+    ],
+    [
+      "tr",
+      "2 | 400 | 10"
+    ],
+    [
+      "tr",
+      "3 | 600 | 15"
+    ],
+    [
+      "tr",
+      "4 | 800 | 20"
+    ],
+    [
+      "tr",
+      "5 | 1,000 | 25"
+    ],
+    [
+      "tr",
+      "6 | 1,200 | 30"
+    ],
+    [
+      "tr",
+      "7 | 1,400 | 35"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill does not trigger if the target's HP is at 100%."
+    ],
+    [
+      "li",
+      "This skill is triggered before the attack inflicts damage."
+    ],
+    [
+      "li",
+      "The healing effects of this skill are not visible to other players."
+    ],
+    [
+      "li",
+      "This skill disappears if the player with the effect changes map servers."
+    ]
+  ]
+}

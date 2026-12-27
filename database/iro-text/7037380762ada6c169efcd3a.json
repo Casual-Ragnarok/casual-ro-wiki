@@ -1,0 +1,169 @@
+{
+  "url": "https://irowiki.org/wiki/Endow_Blaze",
+  "revision": 73631,
+  "history": "https://irowiki.org/wiki/Endow_Blaze?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Endow Blaze"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 40"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Duration: | 5 x (Skill Level + 1) minutes"
+    ],
+    [
+      "tr",
+      "Target: | Self or Party member"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Catalyst: | 6360.png 1 Scarlet Point"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mage ) Fire Bolt Lv. 1, ( Sage ) Study Lv. 5"
+    ],
+    [
+      "p",
+      "Endow Blaze (Alt: Flame Launcher) is a 2nd class supportive skill available as Sage and Scholar."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Endow a single target's weapon with Fire property and increases Fire property magic damage temporarily. Each cast consumes 1 Scarlet Point which are sold by Point Seller in El Dicastes (dicastes01 207/200) dicastes01.png ."
+    ],
+    [
+      "tr",
+      "Level | Fire Magic Damage Boost | Duration"
+    ],
+    [
+      "tr",
+      "1 | 1% | 10m"
+    ],
+    [
+      "tr",
+      "2 | 2% | 15m"
+    ],
+    [
+      "tr",
+      "3 | 3% | 20m"
+    ],
+    [
+      "tr",
+      "4 | 4% | 25m"
+    ],
+    [
+      "tr",
+      "5 | 5% | 30m"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Imp Hat - Level 1; Autocast on self when attacking"
+    ],
+    [
+      "li",
+      "Magma Fist - Level 5; Autocast on self when attacking"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Fixed cast time reduced from 3 seconds to 1 second."
+    ],
+    [
+      "li",
+      "1 second variable cast time added."
+    ],
+    [
+      "li",
+      "Catalyst changed."
+    ],
+    [
+      "li",
+      "Old: Red Blood"
+    ],
+    [
+      "li",
+      "New: Scarlet Point"
+    ],
+    [
+      "li",
+      "Also increases fire property magic damage by (Skill Level)%."
+    ],
+    [
+      "li",
+      "Failure chance removed."
+    ],
+    [
+      "li",
+      "Duration changed."
+    ],
+    [
+      "li",
+      "Old: 20 minutes (Level 1 ~ 4), 30 minutes (Level 5)"
+    ],
+    [
+      "li",
+      "New: 5 x (Skill Level + 1) minutes"
+    ]
+  ]
+}

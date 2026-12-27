@@ -1,0 +1,389 @@
+{
+  "url": "https://irowiki.org/wiki/Falling_Stars",
+  "revision": 79063,
+  "history": "https://irowiki.org/wiki/Falling_Stars?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Falling Stars"
+    ],
+    [
+      "tr",
+      "Type: | Buff Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 25 + (5 × Skill Level)"
+    ],
+    [
+      "tr",
+      "Cooldown | none"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Star Emperor Solar, Lunar, and Stellar Record Lv. 1 Stellar Stance Lv. 1 Flash Kick Lv. 7"
+    ],
+    [
+      "p",
+      "Falling Stars (Alt: Falling Stars) is a 3rd Expanded class supportive skill available as Star Emperor."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "When attacking enemies during the effect, there is a 15% chance to trigger additional melee physical damage to all enemies marked by Flash Kick within a 5x5 AoE. At the same time, all targets within 3x3 AoE will receive half the damage."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Duration (Seconds)"
+    ],
+    [
+      "tr",
+      "1 | 200% | 120"
+    ],
+    [
+      "tr",
+      "2 | 300% | 140"
+    ],
+    [
+      "tr",
+      "3 | 400% | 160"
+    ],
+    [
+      "tr",
+      "4 | 500% | 180"
+    ],
+    [
+      "tr",
+      "5 | 600% | 200"
+    ],
+    [
+      "tr",
+      "6 | 700% | 220"
+    ],
+    [
+      "tr",
+      "7 | 800% | 240"
+    ],
+    [
+      "tr",
+      "8 | 900% | 260"
+    ],
+    [
+      "tr",
+      "9 | 1000% | 280"
+    ],
+    [
+      "tr",
+      "10 | 1100% | 300"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage] x (BaseLv ÷ 100)%"
+    ],
+    [
+      "p",
+      "Given the following targets:"
+    ],
+    [
+      "pre",
+      "A B C D E F A B C"
+    ],
+    [
+      "p",
+      "If F is marked and Falling Stars proc'd on F."
+    ],
+    [
+      "li",
+      "F will splash to CE will for 50% of the damage."
+    ],
+    [
+      "li",
+      "In total:"
+    ],
+    [
+      "tr",
+      "A | B | C | D | E | F"
+    ],
+    [
+      "tr",
+      "0% | 0% | 50% | 0% | 50% | 200%"
+    ],
+    [
+      "p",
+      "If DF are marked and Falling Stars proc'd on F."
+    ],
+    [
+      "li",
+      "F will splash to CE will for 50% of the damage."
+    ],
+    [
+      "li",
+      "D will splash to AE for another 50% of the damage."
+    ],
+    [
+      "li",
+      "In total:"
+    ],
+    [
+      "tr",
+      "A | B | C | D | E | F"
+    ],
+    [
+      "tr",
+      "50% | 0% | 50% | 200% | 100% | 200%"
+    ],
+    [
+      "p",
+      "If BDF are marked and Falling Stars proc'd on F."
+    ],
+    [
+      "li",
+      "F will splash to CE will for 50% of the damage."
+    ],
+    [
+      "li",
+      "B will splash to ACE where E takes 50% damage twice and AC takes 50% damage."
+    ],
+    [
+      "li",
+      "D will splash to AE for another 50% of the damage."
+    ],
+    [
+      "li",
+      "In total:"
+    ],
+    [
+      "tr",
+      "A | B | C | D | E | F"
+    ],
+    [
+      "tr",
+      "100% | 200% | 100% | 200% | 200% | 200%"
+    ],
+    [
+      "p",
+      "If BDFE are marked and Falling Stars proc'd on F."
+    ],
+    [
+      "li",
+      "F will splash to CE will for 50% of the damage."
+    ],
+    [
+      "li",
+      "B will splash to ACE where E takes 50% damage twice and AC takes 50% damage."
+    ],
+    [
+      "li",
+      "D will splash to AE for another 50% of the damage."
+    ],
+    [
+      "li",
+      "E will splash to DBF for 50% of the damage."
+    ],
+    [
+      "li",
+      "In total:"
+    ],
+    [
+      "tr",
+      "A | B | C | D | E | F"
+    ],
+    [
+      "tr",
+      "100% | 200% | 100% | 200% | 400% | 200%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of 3 hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "li",
+      "The damage is applied twice every proc, causing 6 hits in total to the main target."
+    ],
+    [
+      "li",
+      "The damage can be triggered even when attacking enemies not marked by Flash Kick, but will only inflict damage to those that are marked."
+    ],
+    [
+      "li",
+      "If it's only doing 3 hit, you probably killed the target."
+    ],
+    [
+      "li",
+      "Only usable in Stellar Stance and Universal Stance."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "19486.png Circlet of Time(Star Emperor) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 30%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "540023.png Adulter Fides Stardust Book [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "300088.png Greater Broken Gardener Beta Card"
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "300118.png Boiling Phen Card"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 300088.png Greater Broken Gardener Beta Card and 300085.png Special Alnoldi Card -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of shoes, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Enchants"
+    ],
+    [
+      "li",
+      "310165.png Automatic Orb (Falling Flash)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310554.png Wolf Orb (Flash Falling)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29658.png Star Emperor Stone(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 29656.png Taekwon Master Stone(Middle), increases damage by 15%."
+    ],
+    [
+      "li",
+      "311462.png Star Emperor Stone (Lower)"
+    ],
+    [
+      "li",
+      "For every level of Stellar Blessings learned, increases damage by 4%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "420312.png Sparkling Stick + 28626.png Illusion Tablet [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "Needs updates"
+    ]
+  ]
+}

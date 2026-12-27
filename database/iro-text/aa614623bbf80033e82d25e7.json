@@ -1,0 +1,349 @@
+{
+  "url": "https://irowiki.org/wiki/Potion_Creation",
+  "revision": 87262,
+  "history": "https://irowiki.org/wiki/Potion_Creation?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "In order to create potions, an Alchemist needs a specific type of manual, the skill Prepare Potion and different types of materials. Potions are a type of usable item typically used to aid players in surviving or attacking. Players also brew potions for sale to other players especially since lightweight condensed potions are not sold in NPC shops. While not strictly a consumable potion, the potion creation skill is used to create an embryo from which a homunculus is obtained."
+    ],
+    [
+      "h2",
+      "Formula"
+    ],
+    [
+      "p",
+      "Potion creation math is still disputed; however, the following equation appears to be most accurate at the moment:"
+    ],
+    [
+      "tr",
+      "Prepare Potion Level Base Brewing Rate 1 3% 2 6% 3 9% 4 12% 5 15% 6 18% 7 21% 8 24% 9 27% 10 30% | Potion Research Level Brewing Rate Bonus 1 1% 2 2% 3 3% 4 4% 5 5% 6 6% 7 7% 8 8% 9 9% 10 10% | Instruction Change Level Brewing Rate Bonus 1 1% 2 2% 3 3% 4 4% 5 5%"
+    ],
+    [
+      "pre",
+      "Brewing Rate = [(PreparePotion_Lv × 3) + (PotionResearch_Lv) + (InstructionChange_Lv) + (JobLv × 0.2) + (DEX × 0.1) + (LUK × 0.1) + (INT × 0.05) + Potion_Rate]%"
+    ],
+    [
+      "tr",
+      "Potion Rate | Potion"
+    ],
+    [
+      "tr",
+      "+15% ~ +25% | Red Potion, Yellow Potion, White Potion"
+    ],
+    [
+      "tr",
+      "+5% ~ +15% | Alcohol"
+    ],
+    [
+      "tr",
+      "-5% ~ +5% | Acid Bottle, Marine Sphere Bottle, Bottle Grenade, Plant Bottle"
+    ],
+    [
+      "tr",
+      "-5% | Blue Potion, Anodyne, Aloevera, Embryo, Elemental Potions, Condensed Red Potion"
+    ],
+    [
+      "tr",
+      "-10% ~ -5% | Condensed Yellow Potion"
+    ],
+    [
+      "tr",
+      "-15% ~ -5% | Condensed White Potion, Glistening Coat"
+    ],
+    [
+      "h2",
+      "Potion Materials"
+    ],
+    [
+      "p",
+      "Manuals are items needed to create potions. They can be purchased from the Alchemist Guild in Al de Baran, except for the Elemental Potion Creation Guide, which is obtained through a quest. Note that the Medicine Bowl is not an actual ingredient, but a catalyst for Prepare Potion."
+    ],
+    [
+      "tr",
+      "Potion | Creation Guide | Materials"
+    ],
+    [
+      "tr",
+      "501.png Red Potion | 7144.png Potion Creation Guide | 7134.png 1 Medicine Bowl | 1093.png 1 Empty Potion Bottle | 507.png 1 Red Herb"
+    ],
+    [
+      "tr",
+      "503.png Yellow Potion | 508.png 1 Yellow Herb"
+    ],
+    [
+      "tr",
+      "504.png White Potion | 509.png 1 White Herb"
+    ],
+    [
+      "tr",
+      "505.png Blue Potion | 510.png 1 Blue Herb | 911.png 1 Scell"
+    ],
+    [
+      "tr",
+      "605.png Anodyne | 713.png 1 Empty Bottle | 970.png 1 Alcohol | 708.png 1 Ment"
+    ],
+    [
+      "tr",
+      "606.png Aloevera | 518.png 1 Honey | 704.png 1 Aloe"
+    ],
+    [
+      "tr",
+      "7142.png Embryo * | 7141.png 1 Morning Dew of Yggdrasil | 7140.png 1 Seed of Life | 7143.png 1 Glass Tube"
+    ],
+    [
+      "tr",
+      "100371.png Homunculus Tablet * | 508.png 1 Yellow Herb | 7140.png 1 Seed of Life | 713.png 1 Empty Bottle"
+    ],
+    [
+      "tr",
+      "545.png Condensed Red Potion | 7133.png Condensed Potion Creation Guide | 7134.png 1 Medicine Bowl | 1092.png 1 Empty Test Tube | 501.png 1 Red Potion | 952.png 1 Cactus Needle"
+    ],
+    [
+      "tr",
+      "546.png Condensed Yellow Potion | 503.png 1 Yellow Potion | 1017.png 1 Mole Whiskers"
+    ],
+    [
+      "tr",
+      "547.png Condensed White Potion | 504.png 1 White Potion | 1061.png 1 Witch Starsand"
+    ],
+    [
+      "tr",
+      "970.png Alcohol | 7127.png Alcohol Creation Guide | 7134.png 1 Medicine Bowl | 1092.png 1 Empty Test Tube | 713.png 1 Empty Bottle | 905.png 5 Stem | 7033.png 5 Poison Spore"
+    ],
+    [
+      "tr",
+      "7135.png Bottle Grenade | 7128.png Bottle Grenade Creation Guide | 7134.png 1 Medicine Bowl | 713.png 1 Empty Bottle | 1059.png 1 Fabric | 970.png 1 Alcohol"
+    ],
+    [
+      "tr",
+      "7136.png Acid Bottle | 7129.png Acid Bottle Creation Guide | 7134.png 1 Medicine Bowl | 713.png 1 Empty Bottle | 929.png 1 Immortal Heart"
+    ],
+    [
+      "tr",
+      "7139.png Glistening Coat | 7132.png Glistening Coat Creation Guide | 7134.png 1 Medicine Bowl | 713.png 1 Empty Bottle | 950.png 1 Mermaid's Heart | 1044.png 1 Zenorc's Fang | 970.png 1 Alcohol"
+    ],
+    [
+      "tr",
+      "7138.png Marine Sphere | 7131.png Marine Sphere Creation Guide | 7134.png 1 Medicine Bowl | 713.png 1 Empty Bottle | 1050.png 1 Tendon | 1051.png 1 Detonator"
+    ],
+    [
+      "tr",
+      "7137.png Plant Bottle | 7130.png Plant Bottle Creation Guide | 7134.png 1 Medicine Bowl | 713.png 1 Empty Bottle | 1032.png 2 Maneater Blossom"
+    ],
+    [
+      "tr",
+      "12119.png Coldproof Potion | 7434.png Elemental Potion Creation Guide | 7134.png 1 Medicine Bowl | 1093.png 1 Empty Potion Bottle | 717.png 1 Blue Gemstone | 950.png 3 Mermaid's Heart"
+    ],
+    [
+      "tr",
+      "12121.png Thunderproof Potion | 717.png 1 Blue Gemstone | 1057.png 3 Moth Dust"
+    ],
+    [
+      "tr",
+      "12120.png Earthproof Potion | 715.png 1 Yellow Gemstone | 7126.png 2 Large Jellopy"
+    ],
+    [
+      "tr",
+      "12118.png Fireproof Potion | 716.png 1 Red Gemstone | 1012.png 2 Frill"
+    ],
+    [
+      "p",
+      "*These items require Bioethics to be learned by the player in order to be made."
+    ],
+    [
+      "h2",
+      "Hunting Guide for Materials"
+    ],
+    [
+      "h3",
+      "Monster Drops"
+    ],
+    [
+      "li",
+      "Red Herb : Best from Familiar (Payon Caves) or Red Plant."
+    ],
+    [
+      "li",
+      "Yellow Herb : Best from Bongun (Payon Caves) or Yellow Plant."
+    ],
+    [
+      "li",
+      "White Herb : Best from Ghoul (Glast Heim ST. Abbey gl_church.png & Churchyard gl_chyard.png ), White Plant, Blazer and Lava Golem in Magma Dungeon."
+    ],
+    [
+      "li",
+      "Blue Herb : Found throughout Rune-Midgard, mainly through Blue Plant, Goat or Nightmare."
+    ],
+    [
+      "li",
+      "Alcohol : Low drop from Mushroom and a few other monsters. Mostly created using Prepare Potion or Change Material. Equipping Red Lantern will drop these when killing monsters."
+    ],
+    [
+      "li",
+      "Stem : Mandragora (North of Geffen) and Flora (Geffen and Comodo Field)."
+    ],
+    [
+      "li",
+      "Poison Spore : Poison Spore (Geffen Field)."
+    ],
+    [
+      "li",
+      "Cactus Needle : Muka (two South of Prontera)."
+    ],
+    [
+      "li",
+      "Mole Whiskers : Martin (upper two levels of Coal Mine)."
+    ],
+    [
+      "li",
+      "Witch Starsand : Bathory (Clock Tower Basement Level 4 alde_dun04.png )."
+    ],
+    [
+      "li",
+      "Fabric : Whisper (Glast Heim or Sunken Ship level 1 treasure01.png )"
+    ],
+    [
+      "li",
+      "Maneater Blossom : Geographer (Juno Fields) or Flora."
+    ],
+    [
+      "li",
+      "Tendon : Marine Sphere (Izlude Dungeon Level 3 iz_dun03.png and Level 4 iz_dun04.png )."
+    ],
+    [
+      "li",
+      "Detonator : Marine Sphere."
+    ],
+    [
+      "li",
+      "Immortal Heart : Verit (Pyramid). Equipping Green Operation Coat & Scalpel will drop these when killing Brute & Demi Human type monster."
+    ],
+    [
+      "li",
+      "Zenorc Fang : Zenorc (Orc Dungeon Level 2 orcsdun02.png )."
+    ],
+    [
+      "li",
+      "Mermaid's Heart: Obeaune (Izlude Dungeon Level 3) & Iara (Brasilis Dungeon Level 2)."
+    ],
+    [
+      "li",
+      "Honey : Generally found from Bigfoot and Turtles."
+    ],
+    [
+      "li",
+      "Aloe : Green Plant."
+    ],
+    [
+      "li",
+      "Ment : Red Plant."
+    ],
+    [
+      "h3",
+      "Buyable Materials"
+    ],
+    [
+      "li",
+      "Empty Potion Bottles : Found in the Mage Guild in Northwest Geffen."
+    ],
+    [
+      "li",
+      "Empty Test Tube : Found in the Mage Guild in Northwest Geffen."
+    ],
+    [
+      "li",
+      "Scell : Found in the Tool Shop in Southwest Geffen."
+    ],
+    [
+      "li",
+      "Medicine Bowl : Found in the Alchemist Guild in Southwest Al De Baran."
+    ],
+    [
+      "li",
+      "Empty Bottle : Found in most Tool Shops."
+    ],
+    [
+      "li",
+      "Red Potion : Found in any Tool Shop in any town map."
+    ],
+    [
+      "li",
+      "Yellow Potion : Found in any Tool Shop in any town map."
+    ],
+    [
+      "li",
+      "White Potion : Found in any Tool Shop in any town map."
+    ],
+    [
+      "li",
+      "Morning Dew of Yggdrasil : Found in the Alchemist Guild in Southwest Al De Baran."
+    ],
+    [
+      "li",
+      "Seed of Life : Found in the Alchemist Guild in Southwest Al De Baran."
+    ],
+    [
+      "li",
+      "Glass Tube : Found in the Alchemist Guild in Southwest Al De Baran."
+    ],
+    [
+      "h2",
+      "Fame System"
+    ],
+    [
+      "p",
+      "For Brewers there is a system in which players are ranked based on who can create the most potions."
+    ],
+    [
+      "li",
+      "Rank Point +1: 3 Condensed Potions created without failure in a row."
+    ],
+    [
+      "li",
+      "Rank Point +3: 5 Condensed Potions created without failure in a row."
+    ],
+    [
+      "li",
+      "Rank Point +10: 7 Condensed Potions created without failure in a row."
+    ],
+    [
+      "li",
+      "Rank Point +50: 10 Condensed Potions created without failure in a row."
+    ],
+    [
+      "li",
+      "A fully successful brew from Spiritual Potion Creation 2 will grant 1280 points."
+    ],
+    [
+      "p",
+      "Alchemist ranks can be checked via usage of the /alchemist command ingame. Potions made by an Alchemist class player who is in the top 10 list will receive a 50% bonus to their efficacy. This does not apply to potions used through Aid Potion or Aid Condensed Potion."
+    ],
+    [
+      "h2",
+      "Item Look & Feel"
+    ],
+    [
+      "li",
+      "When a potion is brewed successfully, its name will have the brewer's name attached."
+    ],
+    [
+      "dd",
+      "501.png Fay's Red Potion"
+    ],
+    [
+      "li",
+      "Normally the brewer's name will appear in blue. However, if the character that brewed the item has been deleted, the brewer's name is lost, and their items become Nameless."
+    ],
+    [
+      "dd",
+      "501.png Nameless's Red Potion"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

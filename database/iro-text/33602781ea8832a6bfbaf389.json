@@ -1,0 +1,353 @@
+{
+  "url": "https://irowiki.org/wiki/Soul_Expansion",
+  "revision": 82523,
+  "history": "https://irowiki.org/wiki/Soul_Expansion?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Soul Expansion"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 25 + (Skill Level x 5)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3 ~ 5x5"
+    ],
+    [
+      "tr",
+      "Property | Ghost"
+    ],
+    [
+      "tr",
+      "Spell Book: | No"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Warlock Drain Life Lv. 1"
+    ],
+    [
+      "p",
+      "Soul Expansion (Alt: Soul Expansion) is a 3rd class offensive skill available as Warlock."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Ghost property Magic Damage to all enemies in a set area around the target. If the enemy is caged in White Imprison, this skill inflicts double damage."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Area of Effect | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 1,200% | 3x3 | 30"
+    ],
+    [
+      "tr",
+      "2 | 1,400% | 35"
+    ],
+    [
+      "tr",
+      "3 | 1,600% | 40"
+    ],
+    [
+      "tr",
+      "4 | 1,800% | 5x5 | 45"
+    ],
+    [
+      "tr",
+      "5 | 2,000% | 50"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [{Base_Damage + INT} x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of 2 hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed by"
+    ],
+    [
+      "li",
+      "450135.png Bloody Celine Dress [1] + 2980.png Evil Spirit Glove [1]"
+    ],
+    [
+      "li",
+      "Soul ExpansionLv. 3; low chance to autocast when performing physical attack."
+    ],
+    [
+      "li",
+      "450272.png Bloody Celine Dress-LT [1] + 2980.png Evil Spirit Glove [1]"
+    ],
+    [
+      "li",
+      "Soul ExpansionLv. 5; 5% chance to autocast when performing physical attack."
+    ],
+    [
+      "li",
+      "28255.png +11 or higher Master Soul Rifle [2]"
+    ],
+    [
+      "li",
+      "Soul ExpansionLv. 3; 4% chance to autocast when performing ranged physical attack."
+    ],
+    [
+      "li",
+      "810001.png +11 or higher Awakened Master Soul Rifle [2]"
+    ],
+    [
+      "li",
+      "Soul ExpansionLv. 3; 7% chance to autocast when performing ranged physical attack."
+    ],
+    [
+      "h4",
+      "Super Novice"
+    ],
+    [
+      "li",
+      "450390.png Janus Armor [1]"
+    ],
+    [
+      "li",
+      "Soul ExpansionLv. 5; Enable to use."
+    ],
+    [
+      "li",
+      "450391.png Janus Armor-LT [1]"
+    ],
+    [
+      "li",
+      "Soul ExpansionLv. 5; Enable to use."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "18978.png Old Magic Stone Hat [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "400178.png Helm of Faith(Warlock) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 640020.png Adulter Fides Rod [2] or 640022.png Vivatus Fides Rod [2], increases damage by 5% for every 3 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450294.png Jupiter Light Armor-LT [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "810001.png +11 or higher Awakened Master Soul Rifle [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "640020.png Adulter Fides Rod [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "640022.png Vivatus Fides Rod [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "2055.png Staff of Miracle [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 400094.png Biolab Aquarius Crown [1], increases damage by 3% for every refine level of weapon."
+    ],
+    [
+      "li",
+      "When enchanted with 29598.png Kathryne's Memory, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "When equipped with 470058.png Disillusion Thoughtform Shoes [1], increases damage by 1% for every 3 base levels."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "2853.png Telekinetic Orb"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "Increases SP cost by 50."
+    ],
+    [
+      "li",
+      "490079.png Soul Expansion Ring [1]"
+    ],
+    [
+      "li",
+      "For every 7 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Cards"
+    ],
+    [
+      "li",
+      "300279.png Book of Death Card"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29471.png Warlock Stone(Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 310884.png Warlock Stone (Upper), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "490614.png Memory Records of Nostalgia [1] + 29598.png Kathryne's Memory"
+    ],
+    [
+      "li",
+      "Increases damage by 70%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Old: (400 + 100 x Skill_Level)%"
+    ],
+    [
+      "li",
+      "New: (1000 + 200 x Skill_Level)%"
+    ]
+  ]
+}

@@ -19,6 +19,35 @@ def entries(folder):
         if not title.startswith('# ') or not requires.startswith('条件　') or not all(line.startswith('- ') for line in steps):
             raise ValueError(path)
         yield dict(meta,title=title[2:],requires=requires[3:],steps=[line[2:] for line in steps])
+def expanded_articles(links):
+    """Only expose a new article after both language files have the same revision."""
+    from urllib.parse import unquote
+    new=read('sources/iro-expanded.json')
+    extra,aliases,seen={},{},{}
+    def text(url):
+        name=hashlib.sha256(url.encode()).hexdigest()[:24]+'.json'
+        return ROOT/'database/iro-text'/name
+    for slug in links:
+        path=text('https://irowiki.org/wiki/'+quote(slug,safe="()/'"))
+        if path.exists():
+            seen.setdefault(read(path)['revision'],(slug,path))
+    for slug,meta in new.items():
+        if slug in links:raise ValueError('Duplicate source '+slug)
+        url=meta['url']
+        if not url.startswith('https://irowiki.org/wiki/') or unquote(url.split('/wiki/',1)[1])!=slug:
+            raise ValueError('Check expanded link '+slug)
+        path=text(url)
+        a=read(path)
+        if a['url']!=url or meta['revision']!=a['revision']:raise ValueError(slug)
+        match=seen.get(a['revision'])
+        if match and a['blocks']==read(match[1])['blocks']:
+            aliases.setdefault(match[0],[]).append(slug)
+            continue
+        if not (ROOT/'database/iro-zh'/path.name).exists():continue
+        seen[a['revision']]=(slug,path)
+        extra[slug]=meta
+    return extra,aliases
+
 def records():
     names={}
     photos=read('sources/kro-images.json')
@@ -50,8 +79,20 @@ def records():
     names.update({'taekwon master':'拳圣','taekwon kid':'跆拳少年','swordman':'剑士','high priest':'神官','scholar':'智者','high wizard':'超魔导师','sniper':'神射手','assassin cross':'十字刺客','lord knight':'骑士领主','novice':'初心者','summoner':'召唤师 杜兰族','rebirth':'转生','super novice':'超级初心者','eden group':'伊甸园','kagerou':'影狼','oboro':'胧'})
     careers=read('sources/iro-careers.json')
     redirects={x['redirect'] for x in careers.values() if 'redirect' in x}
-    for slug,refs in sorted(read('sources/iro-links.json').items()):
-        if not slug or slug.startswith(('/', '.')) or ':' in slug or '..' in slug: raise ValueError(slug)
+    links=read('sources/iro-links.json')
+    extra,alias_keys=expanded_articles({k:v for k,v in links.items() if k not in redirects})
+    labels=read('sources/zh-CN/iro-guides.json')
+    links.update({k:v['refs'] for k,v in extra.items()})
+    skill_ids={}
+    skill_codes={}
+    regional_skills=read('sources/zh-CN/iro-skill-ids.json')
+    skill_names=read('sources/zh-CN/skills.json')
+    for skill in wiki_index.source('skill_db'):
+        skill_codes[skill['Name']]=str(skill['Id'])
+        name=skill.get('Description','').casefold()
+        if name:skill_ids.setdefault(name,[]).append(str(skill['Id']))
+    for slug,refs in sorted(links.items()):
+        if not slug or slug.startswith(('/', '.')) or (':' in slug and slug not in extra) or '..' in slug: raise ValueError(slug)
         if slug in redirects:continue
         meta=careers.get(slug,{})
         title=slug.replace('_',' ')
@@ -64,9 +105,13 @@ def records():
         elif 'Daily_Quest' in refs: cat='日常相关'
         elif 'Access_Quests' in refs: cat='准入相关'
         elif 'Classes' in refs: cat='职业相关'
+        elif 'Category:Instances' in refs: cat='副本相关'
+        elif any(x.endswith('Skills') for x in refs):cat='任务技能'
+        elif any('Quest' in x for x in refs):cat='任务相关'
         elif 'Quests' in refs or 'Quest_Table' in refs: cat='任务相关'
         else: cat='资料导航'
         url='https://irowiki.org/wiki/'+quote(slug,safe="()/'")
+        if slug in extra:url=extra[slug]['url']
         path=ROOT/'database/pages'/(hashlib.sha256(url.encode()).hexdigest()[:24]+'.json')
         facts={}
         if path.exists():
@@ -81,6 +126,41 @@ def records():
                 for mapname,x,y in raw['coordinates']:
                     if not mapname or not isinstance(x,int) or not isinstance(y,int):raise ValueError(path)
                 facts['facts']=raw
+        if slug in extra and any(key=='Type' and 'Skill' in val
+                                 for group in facts.get('facts',{}).get('fields',[]) for _,key,val in group):
+            cat='技能资料'
+            choices=[title]
+            text=read(ROOT/'database/iro-text'/path.name)
+            for _,line in text['blocks'][:32]:
+                if line.casefold().startswith(title.casefold()+' (alt: '):
+                    choices.append(line[len(title)+7:].split(')',1)[0].strip())
+            for choice in choices:
+                matches=skill_ids.get(choice.casefold(),[])
+                if len(matches)==1 and matches[0] in skill_names:
+                    tags.insert(0,skill_names[matches[0]])
+                    facts['zhTitle']=skill_names[matches[0]]
+                    break
+        if slug in regional_skills:
+            name=skill_names[str(regional_skills[slug])]
+            facts['zhTitle']=name
+            cat='技能资料'
+            if name not in tags:tags.insert(0,name)
+        if slug.startswith('NPC_') and skill_codes.get(slug) in skill_names:
+            cat='技能资料'
+            facts['zhTitle']='魔物技能 · '+skill_names[skill_codes[slug]]
+            tags.extend([facts['zhTitle'],slug])
+        if slug in ('Potion_Creation','Resistance_Potions'):cat='技能制作'
+        elif slug=='Guide:Beginner_Tips':cat='新手指南'
+        elif slug in extra and cat!='技能资料':
+            if '_Event' in slug or '_Festival' in slug or 'Talk_Like_a_Pirate_Day' in slug or slug=='2022_Royal_Hunt':
+                cat='活动相关'
+            elif cat=='资料导航' and ('Quest' in slug or any('Quests' in ref for ref in refs)):cat='任务相关'
+        if slug in labels:
+            facts['zhTitle']=labels[slug]
+            tags.insert(0,labels[slug])
+        if slug in alias_keys:
+            facts['alternatePages']=alias_keys[slug]
+            for key in alias_keys[slug]:tags.extend([key.replace('_',' '),'iro.link.'+key])
         if meta:
             tags=list(dict.fromkeys([meta['name'], '国际服'+meta['name'],*tags]))
             facts['careerTitle']=meta['name']
@@ -93,7 +173,7 @@ def records():
                 tags.extend([other.replace('_',' '),'iro.link.'+other])
                 facts['redirectFrom']=alt
         yield dict(id='iro.link.'+slug,title=title,aliases=tags,category=cat,source='iRO Wiki',region='iRO',
-                   mode=('结构数据' if any(raw.get(k) for k in ('images','fields','coordinates','entities','grids','step_index')) else '目录索引') if facts else '外链',refs=refs,url=url,indexed='2026-12-26' if meta else '2026-12-25',**facts)
+                   mode=('结构数据' if any(raw.get(k) for k in ('images','fields','coordinates','entities','grids','step_index')) else '目录索引') if facts else '外链',refs=refs,url=url,indexed=extra[slug]['indexed'] if slug in extra else '2026-12-26' if meta else '2026-12-25',**facts)
 def build():
     rows=list(records())
     ids=set()
@@ -118,11 +198,15 @@ def build():
     wiki_index.build(rows)
     report['counts']=dict(Counter(r['mode'] for r in rows))
     articles=[r for r in rows if 'reading' in r]
+    merged=sum(len(r.get('alternatePages',[])) for r in articles)+sum('redirectFrom' in r for r in articles)
     report['iro_text']={
-        'links':sum(r['source']=='iRO Wiki' for r in rows)+sum('redirectFrom' in r for r in rows),
-        'redirects_merged':sum('redirectFrom' in r for r in articles),
+        'links':sum(r['source']=='iRO Wiki' for r in rows)+merged,
+        'redirects_merged':merged,
+        'image_only':[r['id'] for r in rows if r['source']=='iRO Wiki' and not r.get('reading') and r.get('facts',{}).get('images')],
         'pages':len(articles),
         'blocks':sum(r['reading']['blocks'] for r in articles),
+        'normalized_blocks':sum(r['reading'].get('normalizedBlocks',0) for r in articles),
+        'reviewed_blocks':sum(r['reading'].get('reviewedBlocks',0) for r in articles),
         'unique_revisions':len({r['reading']['revision'] for r in articles}),
         'bilingual':sum(bool(r['reading'].get('zhBlocks')) for r in articles),
         'short_references':[r['id'] for r in articles if r['reading'].get('brief')],

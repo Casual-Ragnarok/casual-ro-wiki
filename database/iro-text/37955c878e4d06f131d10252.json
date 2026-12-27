@@ -1,0 +1,149 @@
+{
+  "url": "https://irowiki.org/wiki/Renovatio",
+  "revision": 67506,
+  "history": "https://irowiki.org/wiki/Renovatio?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Renovatio"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 4"
+    ],
+    [
+      "tr",
+      "SP Cost: | 200 + (Skill Level × 40)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 3 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 second"
+    ],
+    [
+      "tr",
+      "Duration: | 60 + (Skill Level × 30) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 31x31"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Arch Bishop ) Coluseo Heal Lv. 3"
+    ],
+    [
+      "p",
+      "Renovatio (Alt: Renovatio) is a 3rd class supportive skill available as Arch Bishop."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Places a temporary buff on the user and all party members in a set area around the user that regenerates a percentage of their Max HP every 5 seconds. This has no effect on undead property party members."
+    ],
+    [
+      "tr",
+      "Level | Regen % of Max HP | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 5% | 90s | 240"
+    ],
+    [
+      "tr",
+      "2 | 6% | 120s | 280"
+    ],
+    [
+      "tr",
+      "3 | 7% | 150s | 320"
+    ],
+    [
+      "tr",
+      "4 | 8% | 180s | 360"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill bypasses the healing restriction from Frenzy status."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Pendant Of Harmony - Level 1; Autocast on self when physically attacked"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2021 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "December 15th, 2021"
+    ],
+    [
+      "li",
+      "Levels increased from 1 to 4."
+    ],
+    [
+      "li",
+      "HP regen increased from 3% to (4 + Skill Level)%."
+    ],
+    [
+      "li",
+      "Target changed from single target to self (affect user and nearby party members)."
+    ],
+    [
+      "li",
+      "Duration increased from 90 seconds to [60 + (Skill Level × 30)] seconds."
+    ],
+    [
+      "li",
+      "SP cost increased from 70 to [200 + (Skill Level × 40)]."
+    ]
+  ]
+}

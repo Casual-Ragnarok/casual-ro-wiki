@@ -1,0 +1,141 @@
+{
+  "url": "https://irowiki.org/wiki/Meteor_Storm_Buster",
+  "revision": 82062,
+  "history": "https://irowiki.org/wiki/Meteor_Storm_Buster?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Meteor Storm Buster"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 52 + (Skill Level x 3)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 4 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7~9x9"
+    ],
+    [
+      "tr",
+      "Property | Fire"
+    ],
+    [
+      "tr",
+      "AP Generated: | 3"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Hyper Novice Self Study Sorcery Lv. 5"
+    ],
+    [
+      "p",
+      "Meteor Storm Buster (Alt: Meteor Storm Buster) is a 4th expanded class active skill available as Hyper Novice."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Drops meteorites at random locations within 9x9 cells on the ground, inflicting Fire elemental magic damage to enemies within 5x5 cells and has a chance to inflict Stun status."
+    ],
+    [
+      "li",
+      "Afterwards, it explodes, inflicting secondary Fire elemental magic damage. The Stun chance and duration are affected by the target's resistance to status abnormalities."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the Self Study Sorcery level, the caster's Base Level and SPL."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Explosion (MATK) | Bonus Damage (Self Study Sorcery Lvl) Multiplier | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 600 | 600 | 5 | 11x11"
+    ],
+    [
+      "tr",
+      "2 | 900 | 750 | 10"
+    ],
+    [
+      "tr",
+      "3 | 1,200 | 900 | 15"
+    ],
+    [
+      "tr",
+      "4 | 1,500 | 1,050 | 20"
+    ],
+    [
+      "tr",
+      "5 | 1,800 | 1,200 | 25"
+    ],
+    [
+      "tr",
+      "6 | 2,100 | 1,350 | 30"
+    ],
+    [
+      "tr",
+      "7 | 2,400 | 1,500 | 35"
+    ],
+    [
+      "tr",
+      "8 | 2,700 | 1,650 | 40 | 9x9"
+    ],
+    [
+      "tr",
+      "9 | 3,000 | 1,800 | 45"
+    ],
+    [
+      "tr",
+      "10 | 3,300 | 1,950 | 50"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [((Base_Damage + ((Self Study Sorcery Lvl) x Bonus Damage Multiplier)) + 5 × SPL) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "url": "https://irowiki.org/wiki/Magazine_for_One",
+  "revision": 86727,
+  "history": "https://irowiki.org/wiki/Magazine_for_One?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Magazine for One"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 27 + (3 × Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Ammunition | Pistol : 6 Bullets Gatling Gun : 10 Bullets"
+    ],
+    [
+      "tr",
+      "Weapon : | Pistol or Gatling Gun"
+    ],
+    [
+      "tr",
+      "AP Generated: | 1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Night Watch P.F.I Lv. 3 Intensive Aim Lv. 1"
+    ],
+    [
+      "p",
+      "Magazine for One (Alt: Magazine for One) is a 4th Expanded class active skill available as Night Watch."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Fires multiple bullets at one target, inflicting ranged physical damage to the target."
+    ],
+    [
+      "li",
+      "If a Gatling Gun is equipped, attacks 10 times."
+    ],
+    [
+      "li",
+      "If a Pistol is equipped -"
+    ],
+    [
+      "li",
+      "Attacks 6 times."
+    ],
+    [
+      "li",
+      "Inflicts half of the total Critical Damage based on the caster's Critical chance."
+    ],
+    [
+      "li",
+      "If you have an Aiming Count active, the skill consumes all the Aiming Count and skill damage is increased according to the amount of Aiming Count consumed."
+    ],
+    [
+      "h3",
+      "Gatling Gun"
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) Per Hit | Aiming Count Multiplier | Hits"
+    ],
+    [
+      "tr",
+      "1 | 500% | 50 | 10"
+    ],
+    [
+      "tr",
+      "2 | 800% | 100"
+    ],
+    [
+      "tr",
+      "3 | 1,100% | 150"
+    ],
+    [
+      "tr",
+      "4 | 1,400% | 200"
+    ],
+    [
+      "tr",
+      "5 | 1,700% | 250"
+    ],
+    [
+      "h3",
+      "Pistol"
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) Per Hit | Aiming Count Multiplier | Hits"
+    ],
+    [
+      "tr",
+      "1 | 500% | 50 | 6"
+    ],
+    [
+      "tr",
+      "2 | 900% | 100"
+    ],
+    [
+      "tr",
+      "3 | 1,300% | 150"
+    ],
+    [
+      "tr",
+      "4 | 1,700% | 200"
+    ],
+    [
+      "tr",
+      "5 | 2,100% | 250"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + (Aiming Count x Multiplier) + 5 x CON) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "830009.png Scrap Splatter [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 6%."
+    ],
+    [
+      "li",
+      "800027.png Devil Hunter [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400392.png Crown of Good and Evil (Night Watch - Revolver) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When headgear is enchanted with 312014.png Good Spell, increases damage by 15%."
+    ],
+    [
+      "li",
+      "830026.png Lightning Splatter [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400393.png Crown of Good and Evil (Night Watch - Gatling Gun) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When headgear is enchanted with 312014.png Good Spell, increases damage by 15%."
+    ],
+    [
+      "li",
+      "830008.png Precision Splatter [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311380.png Magazine for One Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If grade A or higher, increases damage by 6%."
+    ],
+    [
+      "li",
+      "800011.png Poenitentia Flamen [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400625.png Poenetentia Willful Crown [1], increases damage by 6% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "830010.png Poenitentia Veloci [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400625.png Poenetentia Willful Crown [1], increases damage by 7% for every 2 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490523.png Duelist Gold Coin [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "490749.png Dual Coin [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 25%."
+    ],
+    [
+      "li",
+      "When equipped with 800011.png Poenitentia Flamen [2], increases damage by 35%."
+    ],
+    [
+      "li",
+      "490750.png Poenitentia Ring (Night Watch) [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 25%."
+    ],
+    [
+      "li",
+      "When equipped with 800011.png Poenitentia Flamen [2], skill cooldown -0.2 sec."
+    ],
+    [
+      "h4",
+      "Shadows"
+    ],
+    [
+      "li",
+      "24927.png Spiral One Shadow Pendant"
+    ],
+    [
+      "li",
+      "Increases damage by 8%."
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 2%."
+    ],
+    [
+      "h4",
+      "Costume"
+    ],
+    [
+      "li",
+      "313061.png Nightwatch Stone (Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 311465.png Rebellion Stone (Lower), increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "800012.png Vivatus Fides Revolver [2] + 400237.png Helm of Faith (Rebellion) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "19488.png Circlet of Time(Rebellion) [1] + 490647.png Brave Heart (Night Watch) [1]"
+    ],
+    [
+      "li",
+      "If refine level is +12 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "800013.png Crimson Rose-LT [2] + 490185.png Heroic Token (Night Watch) [1]"
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "450386.png Bacchus Armor-LT [1] + 490617.png Dictator Bracelet [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If armor is grade A, increases damage by 10%."
+    ],
+    [
+      "li",
+      "830038.png Furious Night Gatling Gun [2] + 400696.png Furious Crown (Night Watch) [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

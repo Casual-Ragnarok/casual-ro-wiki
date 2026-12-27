@@ -1,0 +1,217 @@
+{
+  "url": "https://irowiki.org/wiki/Blitz_Beat",
+  "revision": 68187,
+  "history": "https://irowiki.org/wiki/Blitz_Beat?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Blitz Beat"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 7 + (Skill Level × 3)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1.2 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | (5 + Vulture's Eye ) cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "Add-on: | Falcon"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Hunter ) Falconry Mastery Lv. 1"
+    ],
+    [
+      "p",
+      "Blitz Beat (Alt: Blitz Beat) is a 2nd class offensive skill available as Hunter and Sniper."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Commands the Falcon to dive at a single target and strike repeatedly to inflict piercing ranged damage to all enemies in a 3x3 area around the target. This skill ignores the accuracy check and can be autocast when physically attacking with a bow, in which case no SP is consumed."
+    ],
+    [
+      "tr",
+      "Level | Hits Inflicted | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 1 | 10"
+    ],
+    [
+      "tr",
+      "2 | 2 | 13"
+    ],
+    [
+      "tr",
+      "3 | 3 | 16"
+    ],
+    [
+      "tr",
+      "4 | 4 | 19"
+    ],
+    [
+      "tr",
+      "5 | 5 | 22"
+    ],
+    [
+      "pre",
+      "Damage for each hit = (Skill Level x 20) + Steel_Crow_Lv × 6 + Floor(AGI ÷ 2) × 2 + Floor(DEX ÷ 10) × 2"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Despite the animation, all damage is connected in one single bundle."
+    ],
+    [
+      "li",
+      "Damage is unaffected by every form of damage modifier."
+    ],
+    [
+      "li",
+      "Bypasses defensive benefits such as Guard, Parry and Weapon Blocking."
+    ],
+    [
+      "h2",
+      "Auto-Blitz Beat"
+    ],
+    [
+      "li",
+      "Can be triggered even if the attack misses or is blocked."
+    ],
+    [
+      "li",
+      "For every 3 points of LUK the chance of auto-cast is increased by 1%."
+    ],
+    [
+      "li",
+      "Does not have Cast Time, but does have Cast Delay. Cast Delay, however, does not prevent blitzes from being triggered."
+    ],
+    [
+      "li",
+      "The number of times this skill will hit its target via auto-cast depends on the level of this skill and the user's Job Level. Job Levels 1-9 allow it to hit up to one time, while Job Levels 40 or higher allow the maximum of 5 hits if this skill is mastered."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Flying Galapago - Level 1; Autocast on target when performing a physical attack."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Flying Galapago: Increases damage by 40% per level of Steel Crow known."
+    ],
+    [
+      "li",
+      "Gray Wing Boots & White Wing Suit Set:"
+    ],
+    [
+      "li",
+      "Increases damage by 40% if White Wing Suit upgrade level is +7 or higher."
+    ],
+    [
+      "li",
+      "Increases damage by an additional 20% if White Wing Suit upgrade level is +9 or higher."
+    ],
+    [
+      "li",
+      "Yoichi's Muffler [1]:"
+    ],
+    [
+      "li",
+      "If Blitz Beat is level 5, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If upgrade level is +7 or higher, increases damage by 1% for every 5 base levels."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Damage formula changed"
+    ],
+    [
+      "li",
+      "Old: 80 + Steel_Crow_Lv × 6 + Floor(INT ÷ 2) × 2 + Floor(DEX ÷ 10) × 2"
+    ],
+    [
+      "li",
+      "New: (Skill Level x 20) + Steel_Crow_Lv × 6 + Floor(AGI ÷ 2) × 2 + Floor(DEX ÷ 10) × 2"
+    ],
+    [
+      "li",
+      "Auto Blitz Beat no longer split damage among multiple targets."
+    ]
+  ]
+}

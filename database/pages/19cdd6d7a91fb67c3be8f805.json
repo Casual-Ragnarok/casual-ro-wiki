@@ -1,0 +1,142 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Sage",
+    "Endow_Tornado",
+    "Scholar",
+    "Wind",
+    "Stats",
+    "Fire_Wall",
+    "Deluge",
+    "Volcano"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/e/e0/Whirlwind.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Whirlwind.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/76/Whirlwind_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Whirlwind_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/717.png",
+      "alt": "717.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/53/I_LandRecast.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_LandRecast.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Whirlwind",
+  "revision": 63909,
+  "fetched": "2026-12-26T19:02:51+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "SP Cost",
+        "50 − (Skill Level × 2)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "4 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "(Skill Level) minutes"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "2 cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "7x7"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Blue Gemstone"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "717": "Blue Gemstone",
+      "4632": "Owl Marquees Card",
+      "715": "Yellow Gemstone"
+    }
+  }
+}

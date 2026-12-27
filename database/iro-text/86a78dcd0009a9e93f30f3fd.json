@@ -1,0 +1,221 @@
+{
+  "url": "https://irowiki.org/wiki/Vanishing_Point",
+  "revision": 69661,
+  "history": "https://irowiki.org/wiki/Vanishing_Point?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Vanishing Point"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20/25"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 7 cells"
+    ],
+    [
+      "tr",
+      "Weapon : | Spear"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Crusader ) Spear Mastery Lv. 1"
+    ],
+    [
+      "p",
+      "Vanishing Point (Alt: Banishing Point) is a 3rd class offensive skill available as Royal Guard."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Ranged Physical Damage to a single target. Requires to have a Spear class weapon equipped and the damage is affected by the level learned of Bash."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | HIT Bonus | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 80% | 3 | 20"
+    ],
+    [
+      "tr",
+      "2 | 160% | 6"
+    ],
+    [
+      "tr",
+      "3 | 240% | 9"
+    ],
+    [
+      "tr",
+      "4 | 320% | 12"
+    ],
+    [
+      "tr",
+      "5 | 400% | 15"
+    ],
+    [
+      "tr",
+      "6 | 480% | 18 | 25"
+    ],
+    [
+      "tr",
+      "7 | 560% | 21"
+    ],
+    [
+      "tr",
+      "8 | 640% | 24"
+    ],
+    [
+      "tr",
+      "9 | 720% | 27"
+    ],
+    [
+      "tr",
+      "10 | 800% | 30"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [{Base_Damage + (Bash_Lv × 50)} × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "Aquatic Spear [2]:"
+    ],
+    [
+      "li",
+      "If upgrade level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If upgrade level is +11 or higher, increases damage by additional 20%."
+    ],
+    [
+      "li",
+      "Boost Lance-OS [2]:"
+    ],
+    [
+      "li",
+      "If upgrade level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If upgrade level is +11 or higher, increases damage by an additional 15%."
+    ],
+    [
+      "li",
+      "Imperial Spear [1]:"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "Increases damage by an additional 3% for every 2 upgrade levels."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "Hero Plate [1] - Increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "Imperial Boots - Increases damage by 10% for every level of Cannon Spear known."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "Brooch of Hero & Hero Plate Set - Increases damage by 5% per 2 upgrade levels of Hero Plate."
+    ],
+    [
+      "li",
+      "General Helm & Gungnir Set - Increases damage by 7% per 2 upgrade levels of the weapon."
+    ],
+    [
+      "li",
+      "Imperial Set - Reduces SP cost by 15."
+    ],
+    [
+      "li",
+      "Imperial Ring & Imperial Spear Set - Increases damage by 7% per 2 upgrade levels of Imperial Spear."
+    ],
+    [
+      "li",
+      "Illusion Shoes & Illusion Spectral Spear Set:"
+    ],
+    [
+      "li",
+      "If Illusion Shoes and Illusion Spectral Spear upgrade level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If the combined upgrade levels of Illusion Shoes and Illusion Spectral Spear are +22 or higher, increases the damage of Banishing Point by an additional 30%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Old Damage: [(50 x SkillLevel) + (30 x Bash_SkillLevel)]%"
+    ],
+    [
+      "li",
+      "New Damage: [(80 x SkillLevel) + (50 x Bash_SkillLevel)]%"
+    ]
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "url": "https://irowiki.org/wiki/Spear_Dynamo",
+  "revision": 61904,
+  "history": "https://irowiki.org/wiki/Spear_Dynamo?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Spear Dynamo"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20"
+    ],
+    [
+      "tr",
+      "Cast Delay | ASPD"
+    ],
+    [
+      "tr",
+      "Duration: | 60 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Swordman ) Increase HP Recovery Lv. 5, ( Knight ) Peco Peco Ride Lv. 1, Spear Mastery Lv. 5"
+    ],
+    [
+      "p",
+      "Spear Dynamo (Alt: Concentration) is a Transcendent 2nd class active skill available as Lord Knight."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Raises the concentration, which allows to resist flinching from enemy attacks temporarily. This skill also boosts attack power and Hit rate at cost of physical defense."
+    ],
+    [
+      "tr",
+      "Level | ATK Boost | HIT Boost | DEF Drop"
+    ],
+    [
+      "tr",
+      "1 | 7% | 10 | 7%"
+    ],
+    [
+      "tr",
+      "2 | 9% | 20 | 9%"
+    ],
+    [
+      "tr",
+      "3 | 11% | 30 | 11%"
+    ],
+    [
+      "tr",
+      "4 | 13% | 40 | 13%"
+    ],
+    [
+      "tr",
+      "5 | 15% | 50 | 15%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Despite the name, this skill actually works with any weapon and even disarmed."
+    ],
+    [
+      "li",
+      "The attack boost does not affect Clashing Spiral, Sword Mastery, Two-Handed Sword Mastery and Aura Blade."
+    ],
+    [
+      "li",
+      "The Endure effect does not work in WoE."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "This skill at Level 1 is good for taking advantage of the Endure effect for mobbing (not killing), mainly because not much defense is lost."
+    ],
+    [
+      "li",
+      "The defense reduction can help reduce damage from Occult Impaction and Ice Pick wielders."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Peuz's Set - Autocast on self when physically attacking"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Attack bonus changed."
+    ],
+    [
+      "li",
+      "Old: (Skill Level x 5)%"
+    ],
+    [
+      "li",
+      "New: [5 + (Skill Level x 2)]%"
+    ],
+    [
+      "li",
+      "Defense reduction changed."
+    ],
+    [
+      "li",
+      "Old: (Skill Level x 5)%"
+    ],
+    [
+      "li",
+      "New: [5 + (Skill Level x 2)]%"
+    ],
+    [
+      "li",
+      "SP cost changed."
+    ],
+    [
+      "li",
+      "Old: 10 + (Skill Level x 4)"
+    ],
+    [
+      "li",
+      "New: 20 at all skill levels."
+    ],
+    [
+      "li",
+      "Duration changed."
+    ],
+    [
+      "li",
+      "Old: 20 + (Skill Level x 5) seconds."
+    ],
+    [
+      "li",
+      "New: 60 seconds at all skill levels."
+    ]
+  ]
+}

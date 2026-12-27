@@ -1,0 +1,161 @@
+{
+  "url": "https://irowiki.org/wiki/Crescent_Elbow",
+  "revision": 82942,
+  "history": "https://irowiki.org/wiki/Crescent_Elbow?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Crescent Elbow"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 80"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | (Skill Level + 2) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Spirit Spheres: | 2"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Sura Windmill Lv. 1"
+    ],
+    [
+      "p",
+      "Crescent Elbow (Alt: Crescent Elbow) is a 3rd class offensive skill available as Sura."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Has a chance to counter an attack, deals damage and knocks back the enemy while taking part of the damage yourself."
+    ],
+    [
+      "li",
+      "The higher the HP of the target, the more damage it deals."
+    ],
+    [
+      "tr",
+      "Level | Base Success Rate | Damage Taken Mod. | Duration (in seconds)"
+    ],
+    [
+      "tr",
+      "1 | 55% | 1.2 | 3"
+    ],
+    [
+      "tr",
+      "2 | 60% | 1.4 | 4"
+    ],
+    [
+      "tr",
+      "3 | 65% | 1.6 | 5"
+    ],
+    [
+      "tr",
+      "4 | 70% | 1.8 | 6"
+    ],
+    [
+      "tr",
+      "5 | 75% | 2.0 | 7"
+    ],
+    [
+      "pre",
+      "Success Rate = [Base_Success_Rate + (JobLv ÷ 2)]%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [{(Target_HP ÷ 100) × SkillLv} × (BaseLv ÷ 125)]% + (Damage_Taken × Damage_Taken_Mod)"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The main damage has a limit of 5,000%."
+    ],
+    [
+      "li",
+      "The user still receives 10% of the damage."
+    ],
+    [
+      "li",
+      "This skill cannot be used against Boss monsters."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "15365.png Venus Feather Armor [1]"
+    ],
+    [
+      "li",
+      "If refine level is +12 or higher, reduces cooldown by 3 seconds."
+    ],
+    [
+      "li",
+      "450297.png Venus Feather Armor-LT [1]"
+    ],
+    [
+      "li",
+      "If grade D or higher, reduces cooldown by 1 seconds."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "June 10th, 2021"
+    ],
+    [
+      "li",
+      "Prerequisites changed from Sky BlowLv. 1 to WindmillLv. 1."
+    ]
+  ]
+}

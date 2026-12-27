@@ -1,0 +1,173 @@
+{
+  "url": "https://irowiki.org/wiki/Warmer",
+  "revision": 68558,
+  "history": "https://irowiki.org/wiki/Warmer?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Warmer"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 28 + (Skill Level × 12)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | [2 − (Skill Level × 0.2)] seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [2 + (Skill Level × 0.2)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | [30 + (Skill Level × 5)] seconds"
+    ],
+    [
+      "tr",
+      "Duration: | [35 + (Skill Level × 5)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Sage ) Volcano Lv. 1, Whirlwind Lv. 1"
+    ],
+    [
+      "p",
+      "Warmer (Alt: Warmer) is a 3rd class supportive skill available as Sorcerer."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Casts a swirl of warm energy on the targeted location, where entities will be cured and prevented of being frozen, freezing and crystallized, and will regain HP every 3 seconds."
+    ],
+    [
+      "tr",
+      "Level | HP Recovery | Cast Time (Fix + Var) | Cooldown | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 1% | (1.8 + 2.2)s | 35s | 40s | 40"
+    ],
+    [
+      "tr",
+      "2 | 2% | (1.6 + 2.4)s | 40s | 45s | 52"
+    ],
+    [
+      "tr",
+      "3 | 3% | (1.4 + 2.6)s | 45s | 50s | 64"
+    ],
+    [
+      "tr",
+      "4 | 4% | (1.2 + 2.8)s | 50s | 55s | 76"
+    ],
+    [
+      "tr",
+      "5 | 5% | (1.0 + 3.0)s | 55s | 60s | 88"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "There is no visual indicator or effect that shows the effects of this skill."
+    ],
+    [
+      "li",
+      "Even if this skill is blocked by Magnetic Earth, the Cooldown is still applied."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "In a party with Wizard classes using Storm Gust, using this skill on monsters will prevent them from being frozen, allowing to inflict maximum damage."
+    ],
+    [
+      "li",
+      "In MVP scenarios, this skill can be used to assist Sanctuary for healing."
+    ],
+    [
+      "li",
+      "This skill can rapidly heal barricades in War of Emperium."
+    ],
+    [
+      "li",
+      "This skill heals some characters in situations where normal healing skills would not, such as Undead property players, characters under Frenzy, and Mechanics wearing their Madogear."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "li",
+      "Spirit King's Ring [1]:"
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 50%."
+    ],
+    [
+      "li",
+      "Reduces fixed casting time by 50%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 15 seconds."
+    ],
+    [
+      "li",
+      "Level 2 Agni on Passive Mode"
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "Sorcerer Stone (Garment) & Professor Stone (Middle) - Reduces cooldown by 15 seconds."
+    ]
+  ]
+}

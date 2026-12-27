@@ -1,0 +1,145 @@
+{
+  "url": "https://irowiki.org/wiki/Hell_Plant",
+  "revision": 78078,
+  "history": "https://irowiki.org/wiki/Hell_Plant?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Hell Plant"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 45 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Cast Time | [2.5 + (Skill Level × 0.5)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | [60 × Skill Level] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Plant Bottle"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Geneticist ) Blood Sucker Lv. 3"
+    ],
+    [
+      "p",
+      "Hell Plant (Alt: Hell's Plant) is a 3rd class offensive skill available as Geneticist."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Attach a cannibal plant to the user, which will inflict damage to 5x5 area around the user every 0.3 second. Its damage is affected by Summon Flora and each cast consumes a Plant Bottle."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Cast Time (Var) | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 100% | 3.0s | 60s | 50"
+    ],
+    [
+      "tr",
+      "2 | 200% | 3.5s | 120s | 55"
+    ],
+    [
+      "tr",
+      "3 | 300% | 4.0s | 180s | 60"
+    ],
+    [
+      "tr",
+      "4 | 400% | 4.5s | 240s | 65"
+    ],
+    [
+      "tr",
+      "5 | 500% | 5.0s | 300s | 70"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [{Base Damage + INT × SummonFlora_Lv} × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The damage is determined at the time of applying the buff, meaning multiplier will persist even after buffs like Runaway Magic has expired."
+    ],
+    [
+      "li",
+      "The skill element can be changed by using converters and such."
+    ],
+    [
+      "li",
+      "The skill is affected by defense and flee."
+    ],
+    [
+      "li",
+      "The skill will not trigger reflect damage."
+    ],
+    [
+      "li",
+      "The skill will not trigger drain effect, such as Hunterfly card or Blood Sucker."
+    ],
+    [
+      "li",
+      "The skill will trigger gain HP/SP effect, such as Catherina Von Blood."
+    ],
+    [
+      "li",
+      "The skill will still do damage in Invisibility, Cloaking and or sitting down."
+    ],
+    [
+      "li",
+      "The skill will not do damage when the player is in Hiding, Stealth or over 90% overweight, ."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Skill reworked"
+    ]
+  ]
+}

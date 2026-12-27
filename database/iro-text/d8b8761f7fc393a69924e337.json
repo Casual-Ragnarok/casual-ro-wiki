@@ -1,0 +1,193 @@
+{
+  "url": "https://irowiki.org/wiki/Talisman_of_Soul_Stealing",
+  "revision": 82694,
+  "history": "https://irowiki.org/wiki/Talisman_of_Soul_Stealing?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Talisman of Soul Stealing"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2.2 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Ammunition | 1 1000563.png Soul Talisman"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Soul Ascetic Talisman Mastery Lv. 1 Soul Mastery Lv. 1"
+    ],
+    [
+      "p",
+      "Talisman of Soul Stealing (Alt: Talisman of Soul Stealing) is a 4th expanded class active skill available as Soul Ascetic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Throws a talisman at the target to inflict Neutral elemental magic damage and restores the caster's SP."
+    ],
+    [
+      "li",
+      "Damage is increased according to the Talisman Mastery and Soul Mastery level, the caster's Base Level and SPL."
+    ],
+    [
+      "li",
+      "SP Recovery is additionally increased by the caster's Base Level."
+    ],
+    [
+      "li",
+      "The damage element is according on the used Mild Wind."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( MATK ) | Bonus Damage (Talisman + Soul Mastery Lvl) Multiplier"
+    ],
+    [
+      "tr",
+      "1 | 1,500 | 7"
+    ],
+    [
+      "tr",
+      "2 | 2,000 | 14"
+    ],
+    [
+      "tr",
+      "3 | 2,500 | 21"
+    ],
+    [
+      "tr",
+      "4 | 3,000 | 28"
+    ],
+    [
+      "tr",
+      "5 | 3,500 | 35"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [((Base_Damage + ((Talisman Mastery Lvl + Soul Mastery Lvl) x Bonus Damage Multiplier)) + 5 × SPL) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "550093.png Soul Harvest [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400388.png Crown of Good and Evil (Soul Ascetic) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When enchanted with 312021.png Evil Spell, increases damage by 20%."
+    ],
+    [
+      "li",
+      "550054.png Solid Wand [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 8%."
+    ],
+    [
+      "li",
+      "When enchanted with 311054.png Talisman of Soul Stealing Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 10%."
+    ],
+    [
+      "li",
+      "550061.png Poenitentia Ramus [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 12%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

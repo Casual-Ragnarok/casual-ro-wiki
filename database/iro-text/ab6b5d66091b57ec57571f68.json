@@ -1,0 +1,137 @@
+{
+  "url": "https://irowiki.org/wiki/Picky_Peck",
+  "revision": 86244,
+  "history": "https://irowiki.org/wiki/Picky_Peck?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Picky Peck"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 8 + (Skill Level x 2)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 0 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Summoner Sprite Marble Lv. 1"
+    ],
+    [
+      "p",
+      "Picky Peck (Alt: Picky Peck) is a Doram initial animal-based offensive skill available as Summoner."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Shoot the Spirit of an angry Picky at an enemy."
+    ],
+    [
+      "p",
+      "Inflicts Ranged Physical Damage to a single target. Inflicts double damage on enemies with less than 50% of their max HP."
+    ],
+    [
+      "p",
+      "This skill has a chance of being activated twice when cast at Base Level 30 or above. This chance increases every 30 Base levels."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "tr",
+      "Level | Damage (ATK) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 300% | 10"
+    ],
+    [
+      "tr",
+      "2 | 400% | 12"
+    ],
+    [
+      "tr",
+      "3 | 500% | 14"
+    ],
+    [
+      "tr",
+      "4 | 600% | 16"
+    ],
+    [
+      "tr",
+      "5 | 700% | 18"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of 5 hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "li",
+      "After Base Level 30, this skill has a 20% chance of being dual-casted. Chance of dual-casting is believed to be increased by 10% for each 30 base levels."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Meowmeow Foxtail [2] - If upgrade level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "Plump Earthworm Charm - Increases damage by (Skill Level Learned)% for every 6 base DEX, and shortens Variable Cast Time of this skill by 50%"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

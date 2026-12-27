@@ -1,0 +1,253 @@
+{
+  "url": "https://irowiki.org/wiki/Talisman_of_Red_Phoenix",
+  "revision": 82640,
+  "history": "https://irowiki.org/wiki/Talisman_of_Red_Phoenix?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Talisman of Red Phoenix"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 55 + (Skill Level x 10)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.45 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3~7x7"
+    ],
+    [
+      "tr",
+      "Ammunition | 1 1000563.png Soul Talisman"
+    ],
+    [
+      "tr",
+      "AP Generated: | 1"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Soul Ascetic Talisman of White Tiger Lv. 1"
+    ],
+    [
+      "p",
+      "Talisman of Red Phoenix (Alt: Talisman of Red Phoenix) is a 4th expanded class active skill available as Soul Ascetic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Throws a talisman imbued the power of Jujak, guardian deity of the south, to the target and inflicts Neutral elemental magic damage to it to it and targets within its surrounding range."
+    ],
+    [
+      "li",
+      "If you have Blessing of the West active, it will be changed to Blessing of the South."
+    ],
+    [
+      "li",
+      "Inflicts more damage when the caster is under the effect of Blessing of the Four Directions."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the Talisman Mastery, the caster's Base Level and SPL."
+    ],
+    [
+      "li",
+      "The damage element is according on the used Mild Wind."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Under Blessing of Four Directions | Bonus Damage (Talisman Lvl) Multiplier | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 2,100 | 2,900 | 15 | 3x3"
+    ],
+    [
+      "tr",
+      "2 | 2,700 | 3,800 | 30"
+    ],
+    [
+      "tr",
+      "3 | 3,300 | 4,700 | 45 | 5x5"
+    ],
+    [
+      "tr",
+      "4 | 3,900 | 5,600 | 60"
+    ],
+    [
+      "tr",
+      "5 | 4,500 | 6,500 | 75 | 7x7"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [((Base_Damage + ((Talisman Mastery Lvl) x Bonus Damage Multiplier)) + 5 x SPL) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400644.png Spiritual Crown [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "400663.png Furious Crown (Soul Ascetic) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 4%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "490481.png Bougainvillea [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "550146.png Furious Spirit Stick [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "550094.png Soul Liberator [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400388.png Crown of Good and Evil (Soul Ascetic) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When helmet is enchanted with 312014.png Good Spell, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490549.png Five Elements Sealing Talisman [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Costume"
+    ],
+    [
+      "li",
+      "313361.png Soul Ascetic Stone (Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 311466.png Soul Reaper Stone (Upper), increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "550064.png Vivatus Fides Soul Stick [2] + 400239.png Helm of Faith (Soul Reaper) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increase damage by 7%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "url": "https://irowiki.org/wiki/Curse_Explosion",
+  "revision": 81243,
+  "history": "https://irowiki.org/wiki/Curse_Explosion?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Curse Explosion"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50~95"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 3 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7"
+    ],
+    [
+      "tr",
+      "Soul: | 1~0"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Soul Reaper Soul Collection Lv. 1 Soul Harvest Lv. 3 Evil Soul Curse Lv. 3"
+    ],
+    [
+      "p",
+      "Curse Explosion (Alt: Curse Explosion) is a 3rd class offensive skill available as Soul Reaper."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflict Shadow Magic damage on your target and surrounding enemies. Targets under Evil Soul Curse will receive additional damage."
+    ],
+    [
+      "tr",
+      "Level | Base Damage | Bonus Damage | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 500% | 1,700% | 50"
+    ],
+    [
+      "tr",
+      "2 | 600% | 1,900% | 55"
+    ],
+    [
+      "tr",
+      "3 | 700% | 2,100% | 60"
+    ],
+    [
+      "tr",
+      "4 | 800% | 2,300% | 65"
+    ],
+    [
+      "tr",
+      "5 | 900% | 2,500% | 70"
+    ],
+    [
+      "tr",
+      "6 | 1,000% | 2,700% | 75"
+    ],
+    [
+      "tr",
+      "7 | 1,100% | 2,900% | 80"
+    ],
+    [
+      "tr",
+      "8 | 1,200% | 3,100% | 85"
+    ],
+    [
+      "tr",
+      "9 | 1,300% | 3,300% | 90"
+    ],
+    [
+      "tr",
+      "10 | 1,400% | 3,500% | 95"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [Base_Damage]% Damage (Evil Curse) = [Base_Damage]% + [Bonus_Damage]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "19487.png Circlet of Time(Soul Reaper) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 20%."
+    ],
+    [
+      "li",
+      "400240.png Helm of Faith II (Soul Reaper) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 550026.png Adulter Fides Dark Wand [2] or 550063.png Vivatus Fides Dark Wand [2], increases damage by 5% for every 3 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450404.png Bougainvillea [1]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "li",
+      "450387.png Neptune Uniform-LT [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "550026.png Adulter Fides Dark Wand [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "550063.png Vivatus Fides Dark Wand [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490102.png Skull Ring [1]"
+    ],
+    [
+      "li",
+      "For every 7 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "When learnt Evil Soul CurseLv. 5 -"
+    ],
+    [
+      "li",
+      "Reduces SP Cost by 25"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "300112.png Magic-poisoned Dolor Card"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 300114.png Magic-poisoned Plaga Card and 300085.png Special Alnoldi Card -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of shoes, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Equipment Enchant"
+    ],
+    [
+      "li",
+      "310168.png Automatic Orb (Curse Explosion)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310557.png Wolf Orb (Curse Explosion)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchant"
+    ],
+    [
+      "li",
+      "311468.png Soul Reaper Stone (Lower)"
+    ],
+    [
+      "li",
+      "For every level of Curse Explosion learned, reduce its cooldown by 0.1 seconds."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "450049.png Noblesse Curse Robe [1] + 480014.png Noblesse Magic Manteau [1] + 470017.png Noblesse Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490015.png Noblesse Magic Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450085.png Imperial Curse Robe [1] + 480017.png Imperial Magic Manteau [1] + 470019.png Imperial Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490018.png Imperial Magic Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450119.png Grace Curse Robe [1] + 480019.png Grace Magic Manteau [1] + 470021.png Grace Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When further equipped with 490020.png Grace Magic Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450119.png Grace Curse Robe [1] + 490206.png Noblesse Oblige [1]"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

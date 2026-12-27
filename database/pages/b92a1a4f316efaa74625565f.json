@@ -1,0 +1,122 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Acolyte",
+    "Super_Novice",
+    "Divine_Protection",
+    "DEF",
+    "Max_HP"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/c/c4/Angelus.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Angelus.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/ac/Angelus_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Angelus_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/99/I_Angelus.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Angelus.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Angelus",
+  "revision": 67459,
+  "fetched": "2026-12-26T18:33:03+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "20 + (Skill Level × 3)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "0.15 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "0.35 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "3.5 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "(Skill Level × 30) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "14x14"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "5382": "Bell Ribbon",
+      "5340": "Defolty Doll Hat",
+      "5225": "Parade Hat"
+    }
+  }
+}

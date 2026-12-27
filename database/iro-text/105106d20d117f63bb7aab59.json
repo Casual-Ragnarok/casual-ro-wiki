@@ -1,0 +1,165 @@
+{
+  "url": "https://irowiki.org/wiki/Parry",
+  "revision": 47545,
+  "history": "https://irowiki.org/wiki/Parry?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Parry"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50"
+    ],
+    [
+      "tr",
+      "Cast Delay | ASPD"
+    ],
+    [
+      "tr",
+      "Duration: | [10 + (Skill Level × 5)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Weapon : | Two Handed Sword"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Swordman ) Provoke Lv. 5, Two-Handed Sword Mastery Lv. 10, ( Knight ) Twohand Quicken Lv. 3"
+    ],
+    [
+      "p",
+      "Parry (Alt: Parrying) is a Transcendent 2nd class active skill available as Lord Knight and some Mercenaries."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Allows the user to block physical attacks with the equipped two-handed sword by chance temporarily."
+    ],
+    [
+      "tr",
+      "Level | Chance of Effect | Duration"
+    ],
+    [
+      "tr",
+      "1 | 23% | 15s"
+    ],
+    [
+      "tr",
+      "2 | 26% | 20s"
+    ],
+    [
+      "tr",
+      "3 | 29% | 25s"
+    ],
+    [
+      "tr",
+      "4 | 32% | 30s"
+    ],
+    [
+      "tr",
+      "5 | 35% | 35s"
+    ],
+    [
+      "tr",
+      "6 | 38% | 40s"
+    ],
+    [
+      "tr",
+      "7 | 41% | 45s"
+    ],
+    [
+      "tr",
+      "8 | 44% | 50s"
+    ],
+    [
+      "tr",
+      "9 | 47% | 55s"
+    ],
+    [
+      "tr",
+      "10 | 50% | 60s"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The player will be forced to pause momentarily whenever this skill blocks damage. For example, if the user is attacking a monster while this skill is activated and they guard an attack, they will stop attacking the monster for a brief period of time."
+    ],
+    [
+      "li",
+      "If the user was standing still or running when this skill blocked an attack, they will still be penalized with a short period of time until they can attack or use skills."
+    ],
+    [
+      "li",
+      "Has the same properties as Guard for blocking damage, such as how an attack following Lex Aeterna will remove its effect if blocked."
+    ],
+    [
+      "li",
+      "If this skill blocks an attack while its user is casting an interruptible skill, the skill will be interrupted."
+    ],
+    [
+      "li",
+      "If this skill blocks an attack while the user is running, they will appear to stop quickly while the blocking animation plays, causing awful position lag. They are not actually stopped: the flinch caused from this skill blocking an attack stops a player from being able to attack for a short time, but does not immobilize them even if it appears so."
+    ],
+    [
+      "li",
+      "This skill will not block High Speed Cart Ram, Soul Destroyer or Acid Bomb at all."
+    ],
+    [
+      "li",
+      "This skill works even if a player is under the effect of status such as frozen or stone cursed."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "It is situational and up to the user to decide whether they feel a 50% chance to block entire physical attacks (and being able to use Two Hand Quicken) is better than wearing a shield (allowing them to have more defense and utilize items like cards that always give 30% less damage from certain races). If Guillotine Fist will inflict 24,000 damage before shield cards, they could possibly survive with a Cranial Shield (30% less damage taken from Demi Humans). However, if Guillotine Fist inflicted 40,000 damage, a Cranial Shield would likely not save them. This skill will have a chance to, though."
+    ],
+    [
+      "li",
+      "Skills requiring a Spear can not be used simultaneously with this skill. However, a user who attacks primarily with Spear is not necessarily discouraged to learn this skill."
+    ],
+    [
+      "li",
+      "Mobbing with this skill active can be annoying since the character pauses every time the animation of this skill plays from successfully blocking an attack (even though the player was not actually hit)."
+    ],
+    [
+      "li",
+      "This skill also benefits those who do not have area skills and so level with Twohand Quicken. Ultimately, learning this skill just for PvM-reasons is not recommended."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

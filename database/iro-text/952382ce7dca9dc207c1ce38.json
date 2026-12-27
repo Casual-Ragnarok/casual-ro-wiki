@@ -1,0 +1,149 @@
+{
+  "url": "https://irowiki.org/wiki/Full_Divestment",
+  "revision": 75508,
+  "history": "https://irowiki.org/wiki/Full_Divestment?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Full Divestment"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20 + (Skill Level x 2)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Duration: | 135 seconds +/-"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Status | Divest"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Rogue ) Divest Weapon Lv. 5"
+    ],
+    [
+      "p",
+      "Full Divestment (Alt: Full Strip) is a Transcendent 2nd class offensive skill available as Stalker."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Simultaneously casts Divest Helm, Divest Armor, Divest Shield and Divest Weapon."
+    ],
+    [
+      "tr",
+      "Level | Base Success Chance | Base Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 7% | 75s | 22"
+    ],
+    [
+      "tr",
+      "2 | 9% | 90s | 24"
+    ],
+    [
+      "tr",
+      "3 | 11% | 105s | 26"
+    ],
+    [
+      "tr",
+      "4 | 13% | 120s | 28"
+    ],
+    [
+      "tr",
+      "5 | 15% | 135s | 30"
+    ],
+    [
+      "pre",
+      "Success Rate (%) = Base_Success_Chance + (DEX - Enemy DEX) ÷ 5"
+    ],
+    [
+      "pre",
+      "Duration (s) = Base_Duration + (DEX - Enemy DEX) ÷ 2"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Skill fails when used on a player with Full Chemical Protection."
+    ],
+    [
+      "li",
+      "Can be used on Boss type monsters."
+    ],
+    [
+      "li",
+      "Only shows animation on success."
+    ],
+    [
+      "li",
+      "DEX difference between the caster and the target affects the success chance."
+    ],
+    [
+      "li",
+      "If the success rate drops below base success chance, the base success chance will be used instead."
+    ],
+    [
+      "li",
+      "The success rate is believed to be:"
+    ],
+    [
+      "li",
+      "Duration = 135 seconds +/- 1 second per 2 difference in DEX between caster and target"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Drill Katar - Level 1; Autocast on target when physically attacking, Assassin Cross only"
+    ],
+    [
+      "li",
+      "Stalker Card - Level 1; Autocast on enemy when physically attacked"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

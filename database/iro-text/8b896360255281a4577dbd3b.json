@@ -1,0 +1,241 @@
+{
+  "url": "https://irowiki.org/wiki/Grand_Cross",
+  "revision": 78681,
+  "history": "https://irowiki.org/wiki/Grand_Cross?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Grand Cross"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30 + (Skill Level × 7)"
+    ],
+    [
+      "tr",
+      "HP Cost: | 20% of current HP"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 second"
+    ],
+    [
+      "tr",
+      "Duration: | 0.9 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | Cross-shaped"
+    ],
+    [
+      "tr",
+      "Property | Holy"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Crusader ) Faith Lv. 10, Holy Cross Lv. 6"
+    ],
+    [
+      "p",
+      "Grand Cross (Alt: Grand Cross) is a 2nd class offensive skill available as Crusader and Paladin."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Holy property Hybrid Damage 1 to 3 times to all enemies in a cross-shaped area around the user. Cast Time cannot be interrupted, and each cast drains 20% of current HP."
+    ],
+    [
+      "tr",
+      "Level | Damage ((ATK + MATK) / 2) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 140% | 37"
+    ],
+    [
+      "tr",
+      "2 | 180% | 44"
+    ],
+    [
+      "tr",
+      "3 | 220% | 51"
+    ],
+    [
+      "tr",
+      "4 | 260% | 58"
+    ],
+    [
+      "tr",
+      "5 | 300% | 65"
+    ],
+    [
+      "tr",
+      "6 | 340% | 72"
+    ],
+    [
+      "tr",
+      "7 | 380% | 79"
+    ],
+    [
+      "tr",
+      "8 | 420% | 86"
+    ],
+    [
+      "tr",
+      "9 | 460% | 93"
+    ],
+    [
+      "tr",
+      "10 | 500% | 100"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The effect of this skill lasts for 0.9 seconds, during which time the user is immobilized."
+    ],
+    [
+      "li",
+      "This skill strikes between 1 and 3 times, depending highly on position and movement of enemy/enemies."
+    ],
+    [
+      "li",
+      "When one or more monsters are on a single cell of this skill, the number of hits are reduced by 1 per monster, to a minimum of one hit to one monster."
+    ],
+    [
+      "li",
+      "This skill does not work when wearing a shield with Golden Thiefbug Card."
+    ],
+    [
+      "li",
+      "The Holy property is applied at the end of calculations, which means the following: Holy × Weapon property for the physical portion, and Neutral × Holy property for the magic portion."
+    ],
+    [
+      "li",
+      "Though a Hybrid skill, it seems to scale far better with INT as the main stat and high Weapon Attack better than having high STR and low INT (Example: 50 STR and 90 INT with a decently high Weapon Attack damage will hit harder than 90 STR and 50 INT with the same weapon)."
+    ],
+    [
+      "li",
+      "Defense values are not applied to this skill in the same way as they are applied to other skills. It appears that Hard Defense is subtracted off the final damage value instead of reducing damage by a percent, basically treating it as Soft Defense."
+    ],
+    [
+      "li",
+      "The overall damage (including the magic portion) is strangely affected by long-ranged modifiers such as Archer Skeleton Card."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Lady Solace Card - Level 5; Autocast when physically attacking (Only to Priest class)"
+    ],
+    [
+      "li",
+      "Paladin Card - Level 10; Autocast on self when physically attacked"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Crusader Shadow Armor:"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every upgrade level, increases damage by an additional 5%."
+    ],
+    [
+      "li",
+      "Imperial Set - Reduces SP cost by 30."
+    ],
+    [
+      "li",
+      "Imperial Ring & Imperial Feather Set - Increases damage by 1% per Base Level. Reduces variable casting time by 100%."
+    ],
+    [
+      "li",
+      "Imperial Spear & Imperial Guard Set - Increases damage by 10%."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Fixed casting time reduced from 1.5 seconds to 0.5 seconds."
+    ],
+    [
+      "li",
+      "Variable casting time reduced from 1.5 second to 1 second."
+    ],
+    [
+      "li",
+      "Global delay of skills reduced from 1.5 seconds to 0.5 seconds."
+    ],
+    [
+      "li",
+      "1 second cooldown added."
+    ],
+    [
+      "li",
+      "Self recoil damage is removed."
+    ]
+  ]
+}

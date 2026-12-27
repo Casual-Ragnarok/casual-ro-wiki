@@ -1,0 +1,28 @@
+{
+  "revision": 70250,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "人类的复活",
+    "类型 : | 辅助技能",
+    "级别 : | 5, 可选择",
+    "SP 费用: | 80 - (技能级x6)",
+    "固定铸造时间 | 1秒钟",
+    "可变的铸造时间 | 2秒( 秒)",
+    "冷却时间 | 170 - (技能等级x30) 秒",
+    "目标: | 自己",
+    "先决条件",
+    "(炼金术师)呼叫Homunculus Lv. 1",
+    "Homunculus Resurrection (Alt: Resurrect Homunculus) is a 2nd class supportive skill available as 炼金术师 and Biochemist.",
+    "效果",
+    "击败在战场上被击败的霍蒙库鲁人",
+    "等级 | HP 复兴 | 冷却时间 | SP 费用",
+    "1 | 20% | 140s | 74",
+    "2 | 40% | 110s | 68",
+    "3 | 60% | 80s | 62",
+    "4 | 80% | 50s | 56",
+    "5 | 100% | 20s | 50",
+    "更改日志",
+    "October 13th, 2022",
+    "[170 - (Skill 等级 x 30)]秒冷却时间加码."
+  ]
+}

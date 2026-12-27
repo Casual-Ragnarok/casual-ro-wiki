@@ -1,0 +1,173 @@
+{
+  "url": "https://irowiki.org/wiki/Eraser_Cutter",
+  "revision": 63641,
+  "history": "https://irowiki.org/wiki/Eraser_Cutter?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Eraser Cutter"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1.5 ~ 3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Eira ) Level 106"
+    ],
+    [
+      "p",
+      "Eraser Cutter (Alt: Eraser Cutter) is a Homunculus S exclusive offensive skill available to Eira."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Eira attacks a single target with a sonic blade at long range to inflict Neutral property magic damage."
+    ],
+    [
+      "tr",
+      "Level | Damage (MATK) | Cast Time (Var) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 900% | 1.5s | 25"
+    ],
+    [
+      "tr",
+      "2 | 1,100% | 30"
+    ],
+    [
+      "tr",
+      "3 | 1,300% | 35"
+    ],
+    [
+      "tr",
+      "4 | 1,500% | 2.0s | 40"
+    ],
+    [
+      "tr",
+      "5 | 1,700% | 45"
+    ],
+    [
+      "tr",
+      "6 | 1,900% | 50"
+    ],
+    [
+      "tr",
+      "7 | 2,100% | 2.5s | 55"
+    ],
+    [
+      "tr",
+      "8 | 2,300% | 60"
+    ],
+    [
+      "tr",
+      "9 | 2,500% | 65"
+    ],
+    [
+      "tr",
+      "10 | 2,700% | 3.0s | 70"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The skill range is 7 cells. Lower than the majority of magic skills."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "February 3rd, 2020"
+    ],
+    [
+      "li",
+      "Level increased from 5 to 10."
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: 600% ~ 1200%"
+    ],
+    [
+      "li",
+      "New: [700 + (Skill Level x 200)]%"
+    ],
+    [
+      "li",
+      "Variable casting time changed."
+    ],
+    [
+      "li",
+      "Old: [0.5 + (Skill Level × 0.5)] seconds"
+    ],
+    [
+      "li",
+      "New: Level 1~3: 1.5 seconds. Level 4~6: 2.0 seconds. Level 7~9: 2.5 seconds. Level 10: 3.0 seconds"
+    ],
+    [
+      "li",
+      "2 seconds global delay of skills removed."
+    ],
+    [
+      "li",
+      "Property changed."
+    ],
+    [
+      "li",
+      "Old: Odd levels = Wind, Even levels = Neutral."
+    ],
+    [
+      "li",
+      "New: Neutral at all skill levels."
+    ]
+  ]
+}

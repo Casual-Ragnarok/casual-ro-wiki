@@ -1,0 +1,265 @@
+{
+  "url": "https://irowiki.org/wiki/From_the_Abyss",
+  "revision": 82659,
+  "history": "https://irowiki.org/wiki/From_the_Abyss?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "From the Abyss"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "Cooldown | 30 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 9x9"
+    ],
+    [
+      "tr",
+      "AP Generated: | 4 ~ 20"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Abyss Chaser Magic Sword Mastery Lv. 3"
+    ],
+    [
+      "p",
+      "From the Abyss (Alt: From the Abyss) is a 4th class supportive skill available as Abyss Chaser."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Summons spheres containing power of the abyss for the skill duration."
+    ],
+    [
+      "li",
+      "5 Abyss Spheres are summoned instantly upon using this skill."
+    ],
+    [
+      "li",
+      "Inflicting physical damage has a chance to consume 1 Abyss Sphere to inflict Neutral elemental magic damage to the target and surrounding enemies within 9x9 cells around the target 5 times."
+    ],
+    [
+      "li",
+      "Summons Abyss Spheres over time."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( MATK ) | Duration | Abyss Orb | SP Cost | AP Generated"
+    ],
+    [
+      "tr",
+      "1 | 220% | 30 seconds. | 3 seconds | 40 | 4"
+    ],
+    [
+      "tr",
+      "2 | 290% | 60 seconds | 2.5 seconds | 50 | 8"
+    ],
+    [
+      "tr",
+      "3 | 360% | 90 seconds | 2 seconds | 60 | 12"
+    ],
+    [
+      "tr",
+      "4 | 430% | 120 seconds | 1.5 seconds | 70 | 16"
+    ],
+    [
+      "tr",
+      "5 | 500% | 150 seconds | 1 second | 80 | 20"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [((Base_Damage + 5 × SPL) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400629.png Furious Crown (Abyss Chaser) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 4%."
+    ],
+    [
+      "li",
+      "When equipped with 510151.png Furious Demon Sword [2], increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "510030.png Thanatos Dagger-AD [2]"
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with -"
+    ],
+    [
+      "li",
+      "311373.png Gray Spell (Magic) Lv 1, increases damage by 15%."
+    ],
+    [
+      "li",
+      "311374.png Gray Spell (Magic) Lv 2, increases damage by 20%."
+    ],
+    [
+      "li",
+      "311375.png Gray Spell (Magic) Lv 3, increases damage by 25%."
+    ],
+    [
+      "li",
+      "510051.png Wicked Dagger [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311040.png From the Abyss Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 10%."
+    ],
+    [
+      "li",
+      "510151.png Furious Demon Sword [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If user's base level is 220 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 470265.png Furious Boots [1], increases damage by 1% for every refine level in sum of refine levels."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490410.png Into The Abyss [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "Nov 05th, 2024"
+    ],
+    [
+      "li",
+      "Sphere creation interval reduced"
+    ],
+    [
+      "li",
+      "Old: 2 seconds"
+    ],
+    [
+      "li",
+      "New: 1 second"
+    ],
+    [
+      "li",
+      "AoE increased"
+    ],
+    [
+      "li",
+      "Old: 7x7"
+    ],
+    [
+      "li",
+      "New: 9x9"
+    ]
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "url": "https://irowiki.org/wiki/Earth_Drive",
+  "revision": 86695,
+  "history": "https://irowiki.org/wiki/Earth_Drive?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Earth Drive"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 44 + (Skill Level × 8)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | (7 − Skill Level) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3 ~ 7x7"
+    ],
+    [
+      "tr",
+      "Equipment | Shield"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Royal Guard ) Reflect Damage Lv. 3"
+    ],
+    [
+      "p",
+      "Earth Drive (Alt: Earth Drive) is a 3rd class offensive skill available as Royal Guard."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Melee Physical Damage to all enemies in a set area around the user. This skill also sweeps any ongoing ground skills in its area of effect."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Area of Effect | SP Cost | Cooldown"
+    ],
+    [
+      "tr",
+      "1 | 380% | 3x3 | 52 | 7"
+    ],
+    [
+      "tr",
+      "2 | 760% | 60 | 6"
+    ],
+    [
+      "tr",
+      "3 | 1,140% | 5x5 | 68 | 5"
+    ],
+    [
+      "tr",
+      "4 | 1,520% | 76 | 4"
+    ],
+    [
+      "tr",
+      "5 | 1,900% | 7x7 | 84 | 3"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + STR + VIT) × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of 5 hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "li",
+      "Although it may sweep ground skills such as Extreme Vacuum and Manhole, players already trapped in these will still need to wait the full duration of those effects. A Royal Guard trapped in Extreme Vacuum can move by casting Battle Chant after a successful use of this skill."
+    ],
+    [
+      "li",
+      "This skill is capable of hitting concealed enemies and revealing them."
+    ],
+    [
+      "li",
+      "Despite of its name, this skill's element uses weapon's element."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "490615.png Memory Records of Reminiscences [1] + weapon enchanted with 29601.png Randel's Memory"
+    ],
+    [
+      "li",
+      "Earth DriveLv. 1; 80% chance to autocast on target when using Shield Press, if level learned is higher then it will be cast instead."
+    ],
+    [
+      "li",
+      "460130.png Legendary Stone Shield [1]"
+    ],
+    [
+      "li",
+      "Enables use of Earth DriveLv. 5"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Shield"
+    ],
+    [
+      "li",
+      "28922.png Illusion Sacred Mission [1]"
+    ],
+    [
+      "li",
+      "For every refine level, increases damage by 7%."
+    ],
+    [
+      "li",
+      "460130.png Legendary Stone Shield [1]"
+    ],
+    [
+      "li",
+      "Increase damage by 10% for every 5 base levels."
+    ],
+    [
+      "li",
+      "If refine level is +14, increases damage by 100% and reduce cooldown by 2.5 sec."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "32263.png Shield Ring [1]"
+    ],
+    [
+      "li",
+      "When learned InspirationLv. 5, reduces cooldown by 1.5 seconds."
+    ],
+    [
+      "li",
+      "When learned Pinpoint AttackLv. 5 -"
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 0.5 seconds."
+    ],
+    [
+      "li",
+      "Reduces SP cost by 25."
+    ],
+    [
+      "li",
+      "490376.png Record of Swordman vol.2 [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped with 490221.png Record of Swordman [1], reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "li",
+      "When equipped with 490221.png Record of Swordman [1] and 18983.png Old Casket of Protection [1], for every 3 refine levels of the helmet, increases damage by 10%."
+    ],
+    [
+      "li",
+      "490615.png Memory Records of Reminiscences [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 70%."
+    ],
+    [
+      "li",
+      "490605.png Document Swordsman [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped with 18983.png Old Casket of Protection [1] -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2.5 seconds."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of the helmet, increases damage by 30%."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "4689.png True Randel Lawrence Card"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "When compounded to a level 4 weapon, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "24444.png Royal Guard Shadow Shield"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every refine level, increases damage by 5%."
+    ],
+    [
+      "h5",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310128.png Automatic Orb (Drive Press)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310517.png Wolf Orb (Brand Drive)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "490221.png Record of Swordman [1] + 18983.png Old Casket of Protection [1]"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2.2 seconds."
+    ],
+    [
+      "li",
+      "490615.png Memory Records of Reminiscences [1] + weapon enchanted with 29601.png Randel's Memory"
+    ],
+    [
+      "li",
+      "Increases damage by 70%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Removed Shield Weight Influence. Removed Status Infliction. Added STR/VIT Influence. Removed Forced Earth Element. Removed Shield Destruction Chance."
+    ]
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Alchemist",
+    "Prepare_Potion",
+    "Biochemist",
+    "NPC_SELFDESTRUCTION",
+    "PvM",
+    "Fire",
+    "Monster",
+    "Mercenary_System",
+    "Homunculus_System",
+    "PvP",
+    "Plant",
+    "Experience"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/5/51/Summon_Marine_Sphere.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Summon_Marine_Sphere.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d5/Summon_Marine_Sphere_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Summon_Marine_Sphere_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Summon_Marine_Sphere",
+  "revision": 64097,
+  "fetched": "2026-12-26T18:59:53+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "SP Cost",
+        "10"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "0.4 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "1.6 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "30 seconds; Until explodes or is killed"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "1 cells"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Marine Sphere Bottle"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7138": "Marine Sphere Bottle"
+    },
+    "monster": {
+      "1142": "Marine Sphere"
+    }
+  }
+}

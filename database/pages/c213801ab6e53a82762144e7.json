@@ -1,0 +1,241 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    },
+    {
+      "title": "Accessory",
+      "anchor": "Accessory"
+    },
+    {
+      "title": "Equipment Enchants",
+      "anchor": "Equipment_Enchants"
+    },
+    {
+      "title": "Costume Enchants",
+      "anchor": "Costume_Enchants"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Element",
+    "Fire",
+    "Ninja",
+    "Ninja_Mastery",
+    "Blaze_Shield",
+    "MATK",
+    "Flaming_Petals"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/3/3f/Exploding_Dragon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Exploding_Dragon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2c/Exploding_Dragon_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Exploding_Dragon_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7521.png",
+      "alt": "7521.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b2/Ninja_Mastery.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/98/Blaze_Shield.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7521.png",
+      "alt": "7521.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28485.png",
+      "alt": "28485.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3e/Flaming_Petals.png",
+      "alt": "",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310174.png",
+      "alt": "310174.png",
+      "section": "Equipment Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310563.png",
+      "alt": "310563.png",
+      "section": "Equipment Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/29663.png",
+      "alt": "29663.png",
+      "section": "Costume Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/29659.png",
+      "alt": "29659.png",
+      "section": "Costume Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311916.png",
+      "alt": "311916.png",
+      "section": "Costume Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/29661.png",
+      "alt": "29661.png",
+      "section": "Costume Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Exploding_Dragon",
+  "revision": 79906,
+  "fetched": "2026-12-26T18:34:16+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "15 + (Skill Level × 5)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "0.8 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "0.3 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Range",
+        "Magic"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "5x5"
+      ],
+      [
+        "",
+        "Property",
+        "Fire"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Flame Stone"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7521": "Flame Stone",
+      "28485": "Shinobi Sash H [1]"
+    }
+  }
+}

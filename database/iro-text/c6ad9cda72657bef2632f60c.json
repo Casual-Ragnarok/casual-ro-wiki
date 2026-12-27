@@ -1,0 +1,153 @@
+{
+  "url": "https://irowiki.org/wiki/Gunslinger_Mine",
+  "revision": 61697,
+  "history": "https://irowiki.org/wiki/Gunslinger_Mine?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Gunslinger Mine"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | (Skill Level × 4)"
+    ],
+    [
+      "tr",
+      "Duration: | (Skill Level × 3) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | (Wpn. Range + Snake Eyes ) cells"
+    ],
+    [
+      "tr",
+      "Ammunition | 1 Bullets"
+    ],
+    [
+      "tr",
+      "Weapon : | Grenade Launcher"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Gunslinger ) Spread Shot Lv. 7"
+    ],
+    [
+      "p",
+      "Gunslinger Mine (Alt: Ground Drift) is an Expanded class offensive skill available as Gunslinger."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Plants a bullet on a targeted location that will explode when triggered, inflicting ranged physical damage. The effect varies according to the type of bullet used."
+    ],
+    [
+      "tr",
+      "Level | Damage Bonus | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 50 | 3s | 4"
+    ],
+    [
+      "tr",
+      "2 | 100 | 6s | 8"
+    ],
+    [
+      "tr",
+      "3 | 150 | 9s | 12"
+    ],
+    [
+      "tr",
+      "4 | 200 | 12s | 16"
+    ],
+    [
+      "tr",
+      "5 | 250 | 15s | 20"
+    ],
+    [
+      "tr",
+      "6 | 300 | 18s | 24"
+    ],
+    [
+      "tr",
+      "7 | 350 | 21s | 28"
+    ],
+    [
+      "tr",
+      "8 | 400 | 24s | 32"
+    ],
+    [
+      "tr",
+      "9 | 450 | 27s | 36"
+    ],
+    [
+      "tr",
+      "10 | 500 | 30s | 40"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "These mines differ from traps as they may be placed under players or monsters."
+    ],
+    [
+      "li",
+      "Cards will affect the damage of the bullet."
+    ],
+    [
+      "li",
+      "Card effects like Memory of Thanatos Card work with this skill."
+    ],
+    [
+      "li",
+      "Damage is calculated when somebody steps on the mine, this means that when the weapon is tagged, card effects like Hydra and Memory of Thanatos will work even if it wasn't the weapon the bullet was planted with."
+    ],
+    [
+      "li",
+      "The activation and damage of this skill are blocked by Magnetic Earth."
+    ],
+    [
+      "li",
+      "If this skill is used on a hidden target, the mine will explode (it assumes that a player or monster is occupying the cell) but no damage will be inflicted to the hidden target."
+    ],
+    [
+      "li",
+      "Pneuma also blocks damage given by mines and triggers the explosion."
+    ],
+    [
+      "li",
+      "Up to 25 mines can be active on screen."
+    ],
+    [
+      "li",
+      "When the user dies, the mines will not be removed from the screen but will still trigger when somebody walks over them, no damage will be dealt as well."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "url": "https://irowiki.org/wiki/Kyrie_Eleison",
+  "revision": 79083,
+  "history": "https://irowiki.org/wiki/Kyrie_Eleison?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Kyrie Eleison"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20~35"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.4 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1.6 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 2 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 2 minutes"
+    ],
+    [
+      "tr",
+      "Target: | Any entity"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Acolyte ) Angelus Lv. 2"
+    ],
+    [
+      "p",
+      "Kyrie Eleison (Alt: Kyrie Eleison) is a 2nd class supportive skill available as Priest and High Priest."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Creates a protective barrier on a single target that blocks every form of physical damage until its durability wears off or expires. Its durability is a portion of the target's Max HP. This skill CAN be used in conjunction with Assumptio since the May 1 Skill Rebalance Update on iRO."
+    ],
+    [
+      "tr",
+      "Level | Hits Blocked | Durability (HP) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 5 | 12% | 20"
+    ],
+    [
+      "tr",
+      "2 | 6 | 14%"
+    ],
+    [
+      "tr",
+      "3 | 16%"
+    ],
+    [
+      "tr",
+      "4 | 7 | 18% | 25"
+    ],
+    [
+      "tr",
+      "5 | 20%"
+    ],
+    [
+      "tr",
+      "6 | 8 | 22%"
+    ],
+    [
+      "tr",
+      "7 | 24% | 30"
+    ],
+    [
+      "tr",
+      "8 | 9 | 26%"
+    ],
+    [
+      "tr",
+      "9 | 28%"
+    ],
+    [
+      "tr",
+      "10 | 10 | 30% | 35"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Holy Light will immediately cancel the barrier on the targeted player."
+    ],
+    [
+      "li",
+      "Armor DEF and reductions decrease the damage Kyrie Eleison takes."
+    ],
+    [
+      "li",
+      "Order of which defensive mechanic is calculated first is:"
+    ],
+    [
+      "li",
+      "Perfect Dodge > Flee > Safety Wall > Kyrie Eleison > Pneuma"
+    ],
+    [
+      "li",
+      "For example, perfectly dodged and missed attacks will not reduce the number of hits the barrier can withstand."
+    ],
+    [
+      "li",
+      "If inside a Safety Wall, Safety Wall will absorb the damage first until broken before damage reduces Kyrie Eleison."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "For practical purposes, it is recommended to learn an even numbered level of this skill in order to maximize the number of hits blocked per skill point used."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Amon Ra Card - Level 10; Autocast on self when physically attacked"
+    ],
+    [
+      "li",
+      "Kyrie Stone (Lower) - Level 1; Usable"
+    ],
+    [
+      "h2",
+      "Etymology"
+    ],
+    [
+      "li",
+      "Kyrie Eleison is a Greek phrase means \"Lord, have mercy\"."
+    ]
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "url": "https://irowiki.org/wiki/Hawk_Rush",
+  "revision": 86258,
+  "history": "https://irowiki.org/wiki/Hawk_Rush?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Hawk Rush"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 40 ~ 56"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.15 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 15 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Windhawk Hawk Mastery Lv. 1"
+    ],
+    [
+      "p",
+      "Hawk Rush is a 4th class offensive skill available to Windhawks."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Instructs your Hawk to strike an enemy twice from afar like the piercing blow from a sword."
+    ],
+    [
+      "p",
+      "Inflicts Ranged Physical damage on a target enemy that hits twice. Much like the Hunter's Blitz Beat or the Ranger's Warg Strike, this skill can auto-cast on basic attacks, with the chance determined by CON and Nature's Friend skill level."
+    ],
+    [
+      "li",
+      "This skill has a chance to inflict Critical damage, which applies half of the player's total Critical Damage bonus."
+    ],
+    [
+      "li",
+      "Damage increases additionally depending on the player's Base Level and CON, as well as your level of Nature's Friend."
+    ],
+    [
+      "li",
+      "This skill can only be activated and used when equipped with a Bow and your Hawk has been summoned."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 500% | 40"
+    ],
+    [
+      "tr",
+      "2 | 1000% | 44"
+    ],
+    [
+      "tr",
+      "3 | 1500% | 48"
+    ],
+    [
+      "tr",
+      "4 | 2000% | 52"
+    ],
+    [
+      "tr",
+      "5 | 2500% | 56"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + (CON × 5)) × (1 + Nature's Friend Level × 0.1) × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "pre",
+      "Auto Cast Rate = (CON ÷ 3 + CON × Nature's Friend Bonus ÷ 5)%"
+    ],
+    [
+      "h2",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill is calculated once but is visually shown as two hits."
+    ],
+    [
+      "li",
+      "This skill is forced neutral."
+    ],
+    [
+      "li",
+      "Even though not stated in the skill description, this skill can be improved further by leveling up Nature's Friend. Each level of this passive skill increases the overall damage of Hawk Rush by 10%."
+    ],
+    [
+      "li",
+      "This skill is affected by ATK multipliers such as size, race, ranged, etc."
+    ],
+    [
+      "li",
+      "When both the Warg and Hawk are summoned together, the Warg Strike auto-cast chance while auto-attacking is reduced by 1/3."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400506.png Altair Hat [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450360.png Alpha Beast Armor [1]"
+    ],
+    [
+      "li",
+      "For every level of Steel Crow learned, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 60%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "July 8th, 2025 (Mass Skill Rebalance)"
+    ],
+    [
+      "li",
+      "Increase base damage from 1000% ATK to 2500% ATK based on Level 5."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

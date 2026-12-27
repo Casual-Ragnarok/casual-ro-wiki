@@ -1,0 +1,157 @@
+{
+  "url": "https://irowiki.org/wiki/Second_Judgement",
+  "revision": 82172,
+  "history": "https://irowiki.org/wiki/Second_Judgement?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Second Judgement"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 40 + (5 × Skill Level)"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 second"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3~7x7"
+    ],
+    [
+      "tr",
+      "AP Generated: | 2"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Inquisitor Judgement Lv. 1"
+    ],
+    [
+      "p",
+      "Second Judgement (Alt: Second Judgement) is a 4th class active skill available as Inquisitor."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts melee physical damage to target marked with First Brand or Second Brand and surrounding enemies within an area."
+    ],
+    [
+      "li",
+      "Can only be used during Judgement and Third Exorcism Flame."
+    ],
+    [
+      "li",
+      "The targed marked with First Brand status will then be marked by Second Brand for 5 seconds and its duration will be refreshed as well."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 500% | 3x3"
+    ],
+    [
+      "tr",
+      "2 | 1,000%"
+    ],
+    [
+      "tr",
+      "3 | 1,500% | 5x5"
+    ],
+    [
+      "tr",
+      "4 | 2,000%"
+    ],
+    [
+      "tr",
+      "5 | 2,500% | 7x7"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + 4 × POW) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "560011.png Scrap Fist [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "560030.png Precision Fist [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311045.png Second Order Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 6%."
+    ]
+  ]
+}

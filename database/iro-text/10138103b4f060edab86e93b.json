@@ -1,0 +1,441 @@
+{
+  "url": "https://irowiki.org/wiki/Guild_Skills",
+  "revision": 86614,
+  "history": "https://irowiki.org/wiki/Guild_Skills?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "For a pre-Renewal version of this article, click here."
+    ],
+    [
+      "h2",
+      "Overview"
+    ],
+    [
+      "p",
+      "The guild system of Ragnarok Online was made to allow the formation of communities with guild members and to form the basis to prepare for the War of Emperium."
+    ],
+    [
+      "h3",
+      "Guild Creation"
+    ],
+    [
+      "p",
+      "To make a guild, you will need an 'Emperium.' (When you use an Emperium to create a guild, you will not be able to get one back if you decide to break the guild.)"
+    ],
+    [
+      "p",
+      "If you have obtained an Emperium, and have it on the character you want to make the guild on, create a guild by typing /guild \"guild name\". The character you made the guild on is now the \"Guild Master.\" Once you have made a guild, the name cannot be changed (Unless there's something that goes against the TOS, in which case Gravity may either change the name and ask you to come up with a new one, or disband it). To change the guildmaster, simply hover the desired player in the Guildsmen Info tab, right click their name and select \"Entrust guild master\"."
+    ],
+    [
+      "h3",
+      "Guild Disband"
+    ],
+    [
+      "p",
+      "Kick all guild members, then type /breakguild \"my guild name\" as the master of the guild."
+    ],
+    [
+      "h3",
+      "Guild Window"
+    ],
+    [
+      "p",
+      "The guild window is accessed in-game, by pressing alt+G. This window is the interface used to change anything related to the guild, (that can be changed) and to view information such as who is currently online, the amount of people on, and the amount of people the guild can hold vs. the amount of people currently in the guild."
+    ],
+    [
+      "h4",
+      "Guild Info Tab"
+    ],
+    [
+      "p",
+      "General guild information, such as the current number of members, number of online members, leader, and guild level, is displayed here. Alliances are also listed here and the guild leader can remove alliances by right clicking an allied guild name. The tendency feature currently does not work."
+    ],
+    [
+      "h4",
+      "Guildsmen Tab"
+    ],
+    [
+      "p",
+      "All guild members are listed here. The leader is always first, with other members being ordered according to their title. Online members will be highlighted here. Members who have been taxed to provide the guild with experience can show the amount contributed as well. For the guild leader, titles of each member can be modified from this tab. Leaving the guild is also available by right clicking a member; guild members and members given the right to do so (via title) can kick anyone, while others can only kick themselves."
+    ],
+    [
+      "h4",
+      "Position Tab"
+    ],
+    [
+      "p",
+      "A total of 20 titles are available and can be set here by the guild leader. The order of titles here will influence the order of members in the Guildsmen tab. The permissions to invite players, kick members, or access guild storage is also given via titles."
+    ],
+    [
+      "h4",
+      "Guild Skills"
+    ],
+    [
+      "p",
+      "Available guild skills are displayed here. On obtaining a new guild level, the extra skill point is allocated via this tab. Using active guild skills is also done here."
+    ],
+    [
+      "h4",
+      "Expel History"
+    ],
+    [
+      "p",
+      "A list of recently kicked members are displayed here."
+    ],
+    [
+      "h4",
+      "Guild Notice"
+    ],
+    [
+      "p",
+      "The guild leader may write a two-line guild notice (one short and one long) that will be displayed to each member upon logging in or switching maps. Note that the second line is often overlapped by the chat box scroll bar, so a short and concise notice is preferable."
+    ],
+    [
+      "h3",
+      "Guild Master"
+    ],
+    [
+      "p",
+      "Guild masters can manage members' positions and set experience tax levels through Guild Titles. When being taxed in a guild, only your Base Experience is taxed. Your Job Experience will be unchanged by it. Taxes can only be set up to 50% of your Base Experience. Guild masters can also write messages, which are displayed when members log on/off, Teleport/flywing, or change maps."
+    ],
+    [
+      "li",
+      "Note: For people who do not wish to see messages, (such as when teleporting/changing maps often) the /li or /loginout command will disable these messages, as well as \"Guildsman _____ has dis/connected\" messages."
+    ],
+    [
+      "h3",
+      "Guild Titles"
+    ],
+    [
+      "p",
+      "Guild Titles are set by the Guild Master. They are used to set Guild Tax levels, and special names which can be entered in after a character's name. They also allow the Master to delegate various powers to other members such as inviting new members into the guild, kicking out members, or assigning who may access the guild's storage."
+    ],
+    [
+      "h3",
+      "Emblems"
+    ],
+    [
+      "p",
+      "Guilds can also have their own personalized \"emblem.\" An emblem is a small picture which can make it easy to identify members, especially in WoE. Emblem Creation:"
+    ],
+    [
+      "li",
+      "Select a design for the Emblem."
+    ],
+    [
+      "li",
+      "Emblems must be 24x24 pixels in either BMP format or GIF format (animated gif included) using 256 colors, the hot pink color (Red: 255 Green: 0 Blue: 255) will appear transparent ingame."
+    ],
+    [
+      "li",
+      "Create a folder named Emblem inside the Ragnarok Online folder (C:\\Program Files\\Gravity\\Ragnarok Online) and copy the emblem file into the Emblem folder. If you do not already have this folder, you will have to make it."
+    ],
+    [
+      "h3",
+      "Guild Size"
+    ],
+    [
+      "p",
+      "The amount of members a guild can hold is 16 (including the Master) by default. This limit can be increased via the Guild Extension skill up to a maximum of 56 members on iRO. Note that there are only 20 Guild Title slots, so grouping members into one or more \"default\" titles may be necessary with larger guilds."
+    ],
+    [
+      "h2",
+      "Guild Levels"
+    ],
+    [
+      "p",
+      "Guilds, like characters, have levels. Guilds gain levels by members who donate their base experience through taxes. After a guild gains a level, one skill point is obtained, which can then be used on a variety of guild skills."
+    ],
+    [
+      "h3",
+      "Guild Experience Chart"
+    ],
+    [
+      "tr",
+      "Level | Total EXP | EXP to next Level | Rise%"
+    ],
+    [
+      "tr",
+      "1 | 0 | 400,000 | 0"
+    ],
+    [
+      "tr",
+      "2 | 400,000 | 900,000 | 125"
+    ],
+    [
+      "tr",
+      "3 | 1,300,000 | 1,600,000 | 77.77777778"
+    ],
+    [
+      "tr",
+      "4 | 2,900,000 | 2,500,000 | 56.25"
+    ],
+    [
+      "tr",
+      "5 | 5,400,000 | 3,600,000 | 44"
+    ],
+    [
+      "tr",
+      "6 | 9,000,000 | 4,900,000 | 36.11111111"
+    ],
+    [
+      "tr",
+      "7 | 13,900,000 | 6,400,000 | 30.6122449"
+    ],
+    [
+      "tr",
+      "8 | 20,300,000 | 8,100,000 | 26.5625"
+    ],
+    [
+      "tr",
+      "9 | 28,400,000 | 10,000,000 | 23.45679012"
+    ],
+    [
+      "tr",
+      "10 | 38,400,000 | 12,100,000 | 21"
+    ],
+    [
+      "tr",
+      "11 | 50,500,000 | 14,400,000 | 19.00826446"
+    ],
+    [
+      "tr",
+      "12 | 64,900,000 | 16,900,000 | 17.36111111"
+    ],
+    [
+      "tr",
+      "13 | 81,800,000 | 19,600,000 | 15.97633136"
+    ],
+    [
+      "tr",
+      "14 | 101,400,000 | 22,500,000 | 14.79591837"
+    ],
+    [
+      "tr",
+      "15 | 123,900,000 | 25,600,000 | 13.77777778"
+    ],
+    [
+      "tr",
+      "16 | 149,500,000 | 28,900,000 | 12.890625"
+    ],
+    [
+      "tr",
+      "17 | 178,400,000 | 32,400,000 | 12.11072664"
+    ],
+    [
+      "tr",
+      "18 | 210,800,000 | 36,100,000 | 11.41975309"
+    ],
+    [
+      "tr",
+      "19 | 246,900,000 | 40,000,000 | 10.8033241"
+    ],
+    [
+      "tr",
+      "20 | 286,900,000 | 44,100,000 | 10.25"
+    ],
+    [
+      "tr",
+      "21 | 331,000,000 | 48,400,000 | 9.750566893"
+    ],
+    [
+      "tr",
+      "22 | 379,400,000 | 52,900,000 | 9.297520661"
+    ],
+    [
+      "tr",
+      "23 | 432,300,000 | 57,600,000 | 8.884688091"
+    ],
+    [
+      "tr",
+      "24 | 489,900,000 | 62,500,000 | 8.506944444"
+    ],
+    [
+      "tr",
+      "25 | 552,400,000 | 67,600,000 | 8.16"
+    ],
+    [
+      "tr",
+      "26 | 620,000,000 | 72,900,000 | 7.840236686"
+    ],
+    [
+      "tr",
+      "27 | 692,900,000 | 78,400,000 | 7.544581619"
+    ],
+    [
+      "tr",
+      "28 | 771,300,000 | 84,100,000 | 7.270408163"
+    ],
+    [
+      "tr",
+      "29 | 855,400,000 | 90,000,000 | 7.015457788"
+    ],
+    [
+      "tr",
+      "30 | 945,400,000 | 96,100,000 | 6.777777778"
+    ],
+    [
+      "tr",
+      "31 | 1,041,500,000 | 102,400,000 | 6.555671176"
+    ],
+    [
+      "tr",
+      "32 | 1,143,900,000 | 108,900,000 | 6.34765625"
+    ],
+    [
+      "tr",
+      "33 | 1,252,800,000 | 115,600,000 | 6.152433425"
+    ],
+    [
+      "tr",
+      "34 | 1,368,400,000 | 122,500,000 | 5.968858131"
+    ],
+    [
+      "tr",
+      "35 | 1,490,900,000 | 129,600,000 | 5.795918367"
+    ],
+    [
+      "tr",
+      "36 | 1,620,500,000 | 136,900,000 | 5.632716049"
+    ],
+    [
+      "tr",
+      "37 | 1,757,400,000 | 144,400,000 | 5.478451424"
+    ],
+    [
+      "tr",
+      "38 | 1,901,800,000 | 152,100,000 | 5.332409972"
+    ],
+    [
+      "tr",
+      "39 | 2,053,900,000 | 160,000,000 | 5.193951348"
+    ],
+    [
+      "tr",
+      "40 | 2,213,900,000 | 168,100,000 | 5.0625"
+    ],
+    [
+      "tr",
+      "41 | 2,382,000,000 | 176,400,000 | 4.93753718"
+    ],
+    [
+      "tr",
+      "42 | 2,558,400,000 | 184,900,000 | 4.818594104"
+    ],
+    [
+      "tr",
+      "43 | 2,743,300,000 | 193,600,000 | 4.705246079"
+    ],
+    [
+      "tr",
+      "44 | 2,936,900,000 | 202,500,000 | 4.597107438"
+    ],
+    [
+      "tr",
+      "45 | 3,139,400,000 | 211,600,000 | 4.49382716"
+    ],
+    [
+      "tr",
+      "46 | 3,351,000,000 | 220,900,000 | 4.395085066"
+    ],
+    [
+      "tr",
+      "47 | 3,571,900,000 | 230,400,000 | 4.300588502"
+    ],
+    [
+      "tr",
+      "48 | 3,802,300,000 | 240,100,000 | 4.210069444"
+    ],
+    [
+      "tr",
+      "49 | 4,042,400,000 | 250,000,000 | 4.123281966"
+    ],
+    [
+      "tr",
+      "50 | 4,292,400,000 | 0 | "
+    ],
+    [
+      "h2",
+      "Skills"
+    ],
+    [
+      "p",
+      "Guilds have certain skills which can be used in or outside of WoE. All \"Active\" skills can only be used by the Guild Master."
+    ],
+    [
+      "tr",
+      "Skill | Description | Levels | Type"
+    ],
+    [
+      "tr",
+      "Battle Command | All guild members and allies visible on the Guild Leader's screen will receive a +5 bonus to STR , DEX and INT for 180 seconds. | 1 | Supportive"
+    ],
+    [
+      "tr",
+      "Cold Heart | All guild members in a 5x5 area around the Guild Leader will receive a (1*SkillLV) AGI bonus. | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Contract with Kafra | Allows the hiring of a Kafra employee enabling teleportation and storage access when owning a castle. | 1 | Passive"
+    ],
+    [
+      "tr",
+      "Glorious Wounds | All guild members within 5x5 cells of the guild master receives (1*Skill Level) VIT bonus. | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Guild Leadership | All guild members within 5x5 cells of the guild master receives (1*Skill Level) STR bonus. | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Guardian Research | Enables guardians to be hired in defense of War of Emperium castles. | 1 | Passive"
+    ],
+    [
+      "tr",
+      "Guild Extension | Adds up to 40 guildsmen to a guild's capacity, for 56 total. | 10 | Passive"
+    ],
+    [
+      "tr",
+      "Guild Storage Extension | Allows guild masters and members to access the guild storage when they have permission. | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Official Guild Approval | Allows a guild to participate in the War of Emperium , War of Emperium 2 , and War of Emperium Training Edition . | 1 | Passive"
+    ],
+    [
+      "tr",
+      "Permanent Development | While investing , adds a 50% chance of getting an extra point for free. | 1 | Passive"
+    ],
+    [
+      "tr",
+      "Regeneration | All guild members visible on the Guild Leader's screen increase their HP and SP regeneration rate. | 3 | Supportive"
+    ],
+    [
+      "tr",
+      "Restoration | All guild members visible on the Guild Master's screen will have their HP and SP restored to 90% of the respective maximum. | 1 | Supportive"
+    ],
+    [
+      "tr",
+      "Sharp Gaze | All guild members in a 5x5 area around the Guild Leader will receive a (1*Skill Level) DEX bonus. | 5 | Passive"
+    ],
+    [
+      "tr",
+      "Strengthen Guardians | Enhance the Attack Strength and speed of Guardians that are protecting War of Emperium and TE Guild Castles ( WoE 2 excluded) in your Guild's possession. | 3 | Passive"
+    ],
+    [
+      "tr",
+      "Urgent Call | All guild members will be teleported next to the Guild Master. | 1 | Active"
+    ],
+    [
+      "h2",
+      "Guild Skill Tree"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

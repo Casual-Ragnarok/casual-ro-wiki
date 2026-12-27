@@ -1,0 +1,225 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Level 1 Tera",
+      "anchor": "Level_1_Tera"
+    },
+    {
+      "title": "Bonus Stats for Tera",
+      "anchor": "Bonus_Stats_for_Tera"
+    },
+    {
+      "title": "Petrology",
+      "anchor": "Petrology"
+    },
+    {
+      "title": "Solid Skin",
+      "anchor": "Solid_Skin"
+    },
+    {
+      "title": "Stone Hammer",
+      "anchor": "Stone_Hammer"
+    },
+    {
+      "title": "Level 2 Tera",
+      "anchor": "Level_2_Tera"
+    },
+    {
+      "title": "Bonus Stats for Tera",
+      "anchor": "Bonus_Stats_for_Tera_2"
+    },
+    {
+      "title": "Cursed Soil",
+      "anchor": "Cursed_Soil"
+    },
+    {
+      "title": "Stone Shield",
+      "anchor": "Stone_Shield"
+    },
+    {
+      "title": "Rock Crusher",
+      "anchor": "Rock_Crusher"
+    },
+    {
+      "title": "Rock Crusher Attack",
+      "anchor": "Rock_Crusher_Attack"
+    },
+    {
+      "title": "Level 3 Tera",
+      "anchor": "Level_3_Tera"
+    },
+    {
+      "title": "Bonus Stats for Tera",
+      "anchor": "Bonus_Stats_for_Tera_3"
+    },
+    {
+      "title": "Upheaval",
+      "anchor": "Upheaval"
+    },
+    {
+      "title": "Power of Gaia",
+      "anchor": "Power_of_Gaia"
+    },
+    {
+      "title": "Stone Rain",
+      "anchor": "Stone_Rain"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Sorcerer",
+    "Spirit_Control",
+    "Earth_Grave",
+    "Elemental_Spirit_System",
+    "Earth",
+    "ATK",
+    "DEF",
+    "Max_HP",
+    "Earth_Spike",
+    "Heaven%27s_Drive",
+    "Stone_Curse",
+    "Status_Effects",
+    "Killing_Cloud",
+    "Poison_Burst",
+    "Psychic_Wave",
+    "Fire",
+    "Movement_Speed",
+    "Endow_Quake"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/c/cb/Call_Tera.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Call_Tera.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/09/Call_Tera_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Call_Tera_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/993.png",
+      "alt": "993.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/993.png",
+      "alt": "993.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/997.png",
+      "alt": "997.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/8e/El_Tera_S.gif",
+      "alt": "",
+      "section": "Level 1 Tera",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:El_Tera_S.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6c/El_Tera_M.gif",
+      "alt": "",
+      "section": "Level 2 Tera",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:El_Tera_M.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/95/El_Tera_L.gif",
+      "alt": "",
+      "section": "Level 3 Tera",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:El_Tera_L.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Call_Tera",
+  "revision": 54767,
+  "fetched": "2026-12-26T18:26:29+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "3, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "50 + (Skill Level × 50)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "(Skill Level) seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "1 minute"
+      ],
+      [
+        "",
+        "Duration",
+        "5 + (Skill Level × 5) minutes"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Catalyst",
+        "3, 6 Green Live or 1 Great Nature"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "993": "Green Live",
+      "997": "Great Nature"
+    }
+  }
+}

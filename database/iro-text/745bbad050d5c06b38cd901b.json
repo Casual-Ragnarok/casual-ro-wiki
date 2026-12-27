@@ -1,0 +1,513 @@
+{
+  "url": "https://irowiki.org/wiki/Ignition_Break",
+  "revision": 83188,
+  "history": "https://irowiki.org/wiki/Ignition_Break?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Ignition Break"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 2 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 9x9"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Rune Knight Sonic Wave Lv. 2 Wind Cutter Lv. 3 Death Bound Lv. 5"
+    ],
+    [
+      "p",
+      "Ignition Break (Alt: Ignition Break) is a 3rd class offensive skill available as Rune Knight."
+    ],
+    [
+      "p",
+      "*Note: This skill when used by NPC (NPC_IGNITIONBREAK) is Forced Fire Element."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Ignite the equipped weapon and cause an explosion, which will inflict damage to all enemies within the Area of Effect. The skill can trigger critical damage based on user's crit status, but only half of the critical damage bonus is applied."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 450% | 35"
+    ],
+    [
+      "tr",
+      "2 | 900% | 40"
+    ],
+    [
+      "tr",
+      "3 | 1,350% | 45"
+    ],
+    [
+      "tr",
+      "4 | 1,800% | 50"
+    ],
+    [
+      "tr",
+      "5 | 2,250% | 55"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = (Base_Damage × BaseLv ÷ 100)%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "31024.png Immortal Cursed Knight Card"
+    ],
+    [
+      "li",
+      "Ignition BreakLv. 5; Autocast on target when physically attacking."
+    ],
+    [
+      "li",
+      "24445.png Ignition Shadow Weapon"
+    ],
+    [
+      "li",
+      "Ignition BreakLv. 3; Autocast on target when physically attacking, if level learned is higher then it will be cast instead."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases autocast chance by 1%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases autocast chance by 2%."
+    ],
+    [
+      "li",
+      "24288.png Rune Knight Shadow Weapon + 24288.png Rune Knight Shadow Shield"
+    ],
+    [
+      "li",
+      "Ignition BreakLv. 3; 3% chance to autocast on target when physically attacking."
+    ],
+    [
+      "li",
+      "480557.png Black Cat Backpack [1]"
+    ],
+    [
+      "li",
+      "When equipped by Thief Class, enables Ignition BreakLv. 5."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "h5",
+      "Upper"
+    ],
+    [
+      "li",
+      "5899.png Black Ribbon [1]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "18971.png Old Rune Circlet [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 20%."
+    ],
+    [
+      "li",
+      "400226.png Helm of Faith(Rune Knight) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 600017.png Adulter Fides Two-handed Sword [2] -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 600018.png Vivatus Fides Two-handed Sword [2] -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "h5",
+      "Middle"
+    ],
+    [
+      "li",
+      "410140.png Hairband of Asmodeus [1]"
+    ],
+    [
+      "li",
+      "When Ignition BreakLv. 5 is learnt, reduces cooldown by 100%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "21051.png Volar [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "When enchanted with 29594.png Seyren's Memory, increases damage by 5% per 3 refine levels."
+    ],
+    [
+      "li",
+      "When equipped with 400078.png Biolab Aries Crown [1], increases damage by 12% per refine level of weapon."
+    ],
+    [
+      "li",
+      "600014.png Poenitentia Ensis [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 0.7 seconds."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "480369.png Scarlet Hero Manteau [1]"
+    ],
+    [
+      "li",
+      "If equipped by Rune Knight with base level between 100 - 169, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "If equipped by Rune Knight with base level 170 or higher, reduces cooldown by 0.15 seconds."
+    ],
+    [
+      "li",
+      "480479.png Royal Prontera Cape [1]"
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "If grade A and refine level is +14 or higher, increases damage by 70%."
+    ],
+    [
+      "li",
+      "480557.png Black Cat Backpack [1]"
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher, increases damage by 40%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 50% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "When equipped with 27184.png Lord Sakray Card and refine level of weapon is +13 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490113.png Jasper Ring [1]"
+    ],
+    [
+      "li",
+      "For every 3 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "490605.png Document Swordsman [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped by Rune Knight / Dragon Knight class, reduces variable casting time by 100%."
+    ],
+    [
+      "li",
+      "When equipped with 18971.png Old Rune Circlet [1] -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1.5 seconds."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of the helmet, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "4689.png True Seyren Windsor Card"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "When compounded to a level 4 weapon, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "24444.png Ignition Shadow Pendant"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24445.png Ignition Shadow Earring"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 0.2 seconds."
+    ],
+    [
+      "li",
+      "For every 3 refine levels, reduces cooldown by 0.1 seconds."
+    ],
+    [
+      "li",
+      "24443.png Ignition Shadow Weapon + 24445.png Ignition Shadow Earring + 24444.png Ignition Shadow Pendant"
+    ],
+    [
+      "li",
+      "For every refine level in sum of refine levels, increases damage by 1%."
+    ],
+    [
+      "h5",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310128.png Automatic Orb (Wave Break)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 0.25 seconds."
+    ],
+    [
+      "li",
+      "310517.png Wolf Orb (Cutter Break)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 0.3 seconds."
+    ],
+    [
+      "h5",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "310257.png Rune Knight Stone II (Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 310259.png Lord Knight Stone II (Middle), increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 310883.png Rune Knight Stone (Lower), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "450019.png Noblesse Knight Armor [1] + 480012.png Noblesse Attack Manteau [1] + 470016.png Noblesse Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490014.png Noblesse Attack Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450053.png Imperial Knight Armor [1] + 480016.png Imperial Attack Manteau [1] + 470018.png Imperial Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490017.png Imperial Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450087.png Grace Knight Armor [1] + 480018.png Grace Attack Manteau [1] + 470020.png Grace Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When further equipped with 490019.png Grace Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450086.png Grace Breath Armor [1] + 490206.png Noblesse Oblige [1]"
+    ],
+    [
+      "li",
+      "For every 2 base levels, increases damage by 1%, upto level 240."
+    ],
+    [
+      "li",
+      "21018.png Lindy Hop [2] + 490208.png Palace Ring [1]"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1.5 seconds."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved, Added Crit Influence, Forced Fire Element Removed, AoE Reduced, Removed Damage Scaling Based on Distance, Removed Bonus Damage from Fire Element Weapon"
+    ]
+  ]
+}

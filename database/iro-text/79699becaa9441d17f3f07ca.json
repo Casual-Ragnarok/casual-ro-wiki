@@ -1,0 +1,201 @@
+{
+  "url": "https://irowiki.org/wiki/Basilica",
+  "revision": 79087,
+  "history": "https://irowiki.org/wiki/Basilica?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Basilica"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30 + (Skill Level x 10)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 3 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 30 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 30 + (Skill Level x 30) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Priest ) Gloria Lv. 2, Increase SP Recovery Lv. 1"
+    ],
+    [
+      "p",
+      "Basilica (Alt: Basilica) is a Transcendent 2nd class supportive skill available as High Priest."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Increases Holy property magical damage temporarily. Also, increases physical damage against Shadow and Undead property monsters temporarily."
+    ],
+    [
+      "tr",
+      "Level | Holy MATK Boost | ATK Boost | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 3% | 5% | 60s | 40"
+    ],
+    [
+      "tr",
+      "2 | 6% | 10% | 90s | 50"
+    ],
+    [
+      "tr",
+      "3 | 9% | 15% | 120s | 60"
+    ],
+    [
+      "tr",
+      "4 | 12% | 20% | 150s | 70"
+    ],
+    [
+      "tr",
+      "5 | 15% | 25% | 180s | 80"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Etymology"
+    ],
+    [
+      "li",
+      "Basilica (βασιλική) in Greek means \"royal\" or \"kingly\", derived from βασιλεῖος (basileios) meaning \"king\" or \"royal\"."
+    ],
+    [
+      "li",
+      "In ancient Rome, it referred to a spacious, rectangular public structure used for legal matters and various civic activities."
+    ],
+    [
+      "li",
+      "In religious context, it refers to a church that has been granted special privileges by the Pope."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Effect changed."
+    ],
+    [
+      "li",
+      "Old: Shields all characters in a 5 x 5 area around the caster against any attack, but prevents shielded characters from making attacks or using active skills."
+    ],
+    [
+      "li",
+      "New: Increases Holy property magical damage by (3 x Skill Level)% and increases physical damage against Shadow and Undead property monsters by (5 x Skill Level)%."
+    ],
+    [
+      "li",
+      "Fixed casting time reduced."
+    ],
+    [
+      "li",
+      "Old: (4 + Skill Level) seconds."
+    ],
+    [
+      "li",
+      "New: 1 second at all skill levels."
+    ],
+    [
+      "li",
+      "3 seconds variable casting time added."
+    ],
+    [
+      "li",
+      "Global delay of skills reduced."
+    ],
+    [
+      "li",
+      "Old: (1 + Skill Level) seconds."
+    ],
+    [
+      "li",
+      "New: 1 second at all skill levels."
+    ],
+    [
+      "li",
+      "30 seconds cooldown added."
+    ],
+    [
+      "li",
+      "SP cost reduced."
+    ],
+    [
+      "li",
+      "Old: 70 + (Skill Level x 10)"
+    ],
+    [
+      "li",
+      "New: 30 + (Skill Level x 10)"
+    ],
+    [
+      "li",
+      "Duration increased."
+    ],
+    [
+      "li",
+      "Old: (15 + (Skill Level x 5)) seconds"
+    ],
+    [
+      "li",
+      "New: (30 + (Skill Level x 30)) seconds"
+    ],
+    [
+      "li",
+      "Blue Gemstone, Red Gemstone, Yellow Gemstone, and Holy Water catalyst removed."
+    ]
+  ]
+}

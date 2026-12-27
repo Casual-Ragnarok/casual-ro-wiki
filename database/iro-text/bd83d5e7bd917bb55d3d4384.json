@@ -1,0 +1,129 @@
+{
+  "url": "https://irowiki.org/wiki/Glacier_Fist",
+  "revision": 62427,
+  "history": "https://irowiki.org/wiki/Glacier_Fist?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Glacier Fist"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 2 + (Skill Level × 2)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1.3 – [( AGI × 0.004) − ( DEX × 0.002)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy ( via Combo )"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Spirit Spheres: | 1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Monk ) Raging Thrust Lv.3"
+    ],
+    [
+      "p",
+      "Glacier Fist (Alt: Tiger Knuckle Fist) is a transcendent 2nd class offensive skill available as Champion. This can be the fourth skill of the \"combo skills\" group."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Strikes the current target with a blow that may immobilize it for a short period of time. This skill can only be used immediately after Raging Thrust and can be followed up with Chain Crush Combo. Each cast uses a Spirit Sphere."
+    ],
+    [
+      "tr",
+      "Level | Damage( ATK ) | Chance of Effect | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 650% | 20% | 4"
+    ],
+    [
+      "tr",
+      "2 | 800% | 30% | 6"
+    ],
+    [
+      "tr",
+      "3 | 950% | 40% | 8"
+    ],
+    [
+      "tr",
+      "4 | 1,100% | 50% | 10"
+    ],
+    [
+      "tr",
+      "5 | 1,250% | 60% | 12"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = Base_Damage x (BaseLv ÷ 100)%"
+    ],
+    [
+      "h2",
+      "Notes"
+    ],
+    [
+      "li",
+      "The user can target a different monster with this skill if he/she is quick enough to be able to target another monster, as if to do a normal attack, and hit the hotkey during the delay time of Raging Thrust."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [40 + (Skill Level x 100)]%"
+    ],
+    [
+      "li",
+      "New: [(500 + (Skill Level x 150)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "Base level damage scaling added."
+    ]
+  ]
+}

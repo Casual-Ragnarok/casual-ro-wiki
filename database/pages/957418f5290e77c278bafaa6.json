@@ -1,0 +1,115 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    },
+    {
+      "title": "Etymology",
+      "anchor": "Etymology"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Priest",
+    "Kyrie_Eleison",
+    "Arch_Bishop",
+    "ATK",
+    "Max_HP"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/6/6a/Praefatio.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Praefatio.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7d/Praefatio_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Praefatio_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/24/I_KyrieElieson.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_KyrieElieson.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Praefatio",
+  "revision": 64306,
+  "fetched": "2026-12-26T18:58:49+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, fixed"
+      ],
+      [
+        "",
+        "SP Cost",
+        "50 + (Skill Level × 10)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "[10 + (Skill Level × 3)] sec"
+      ],
+      [
+        "",
+        "Duration",
+        "2 minutes"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "22189": "Pilgrim Shoes"
+    }
+  }
+}

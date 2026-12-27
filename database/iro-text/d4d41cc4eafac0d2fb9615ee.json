@@ -1,0 +1,69 @@
+{
+  "url": "https://irowiki.org/wiki/Nature%27s_Friend",
+  "revision": 85837,
+  "history": "https://irowiki.org/wiki/Nature%27s_Friend?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Nature's Friend"
+    ],
+    [
+      "tr",
+      "Type: | Passive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "p",
+      "Nature's Friend (Alt: Nature Friendly) is a 4th class passive skill available to Windhawk."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Improves your wild animal training skills, allowing you to command a Hawk companion while still also commanding your Warg. Your Hawk becomes more proficient from this training, passively improving the chance of Hawk Rush activating while the user is auto-attacking."
+    ],
+    [
+      "li",
+      "Even though not stated in the skill description, this skill also increases the overall damage of Hawk Rush by 10% per level."
+    ],
+    [
+      "tr",
+      "Level | Hawk Rush Auto Chance"
+    ],
+    [
+      "tr",
+      "1 | 20%"
+    ],
+    [
+      "tr",
+      "2 | 40%"
+    ],
+    [
+      "tr",
+      "3 | 60%"
+    ],
+    [
+      "tr",
+      "4 | 80%"
+    ],
+    [
+      "tr",
+      "5 | 100%"
+    ],
+    [
+      "h2",
+      "Note"
+    ],
+    [
+      "li",
+      "This bonus is only applied to a portion of auto-cast chance, meaning that even though Level 5 says \"100%\", this does not mean it will auto-cast 100% of the time but rather it is a 100% chance bonus. See Hawk Rush for details on the formula used."
+    ]
+  ]
+}

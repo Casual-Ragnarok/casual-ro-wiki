@@ -1,0 +1,141 @@
+{
+  "url": "https://irowiki.org/wiki/Suicidal_Destruction",
+  "revision": 55779,
+  "history": "https://irowiki.org/wiki/Suicidal_Destruction?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "This article or section is in need of attention from an expert on the subject . / Please help recruit one or improve this article yourself. See the talk page for details. /"
+    ],
+    [
+      "tr",
+      "Suicidal Destruction"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 3, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 5"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [2.5 − (Skill Level × 0.5)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | None"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 minutes"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5 ~ 9x9"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "Catalyst: | 5 Magic Gear Fuel"
+    ],
+    [
+      "tr",
+      "Item: | Suicidal Device"
+    ],
+    [
+      "tr",
+      "Mount: | Madogear"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mechanic ) Remodel Mainframe Lv. 2"
+    ],
+    [
+      "dd",
+      "This article is about the Mechanic skill. For information about the homunculus skill, see Self-Destruction."
+    ],
+    [
+      "p",
+      "Suicidal Destruction (Alt: Self Destruction) is a 3rd class Madogear offensive skill available as Mechanic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Neutral property Physical Damage to all enemies in a set area around the user at cost of all SP and the Madogear itself. This skill ignores the accuracy check, Cast Time cannot be interrupted, requires to have a Suicidal Device in the inventory and each cast consumes 5 Magic Gear Fuels."
+    ],
+    [
+      "tr",
+      "Level | Area of Effect | Cast Time (Fix + Var)"
+    ],
+    [
+      "tr",
+      "1 | 5x5 | (0.5 + 2.0)s"
+    ],
+    [
+      "tr",
+      "2 | 7x7 | (0.5 + 1.5)s"
+    ],
+    [
+      "tr",
+      "3 | 9x9 | (0.5 + 1.0)s"
+    ],
+    [
+      "pre",
+      "Damage = [{(SkillLv + 1) × (Remodel_Mainframe_Level + 8) × (Curr_SP + VIT)} × (BaseLv ÷ 100)] + Curr_HP"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Does not hurt the caster, except through Reflect Damage and Shadow Formation."
+    ],
+    [
+      "li",
+      "Damage ignores reductions of Demi Human, Property and Size."
+    ],
+    [
+      "li",
+      "Enemy's Full Physical Defense is just substracted from the final damage. For example, if this skill would inflict 100,000 damage and the target's Physical Defense is 180 + 177, the resulting damage will then be 99,643."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Old Driver Band (Yellow) - Decreases cooldown by 10 seconds per 4 upgrade levels of the item."
+    ]
+  ]
+}

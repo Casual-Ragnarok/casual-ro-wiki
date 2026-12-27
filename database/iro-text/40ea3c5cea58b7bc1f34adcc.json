@@ -1,0 +1,629 @@
+{
+  "url": "https://irowiki.org/wiki/Axe_Tornado",
+  "revision": 85995,
+  "history": "https://irowiki.org/wiki/Axe_Tornado?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Axe Tornado"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 45"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | [4.5 − (Skill Level × 0.5)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5 ~ 7x7"
+    ],
+    [
+      "tr",
+      "Weapon : | Axe"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Mechanic Axe Mastery (Mechanic) Lv. 1"
+    ],
+    [
+      "p",
+      "Axe Tornado (Alt: Axe Tornado) is a 3rd class offensive skill available as Mechanic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "By spinning your axe around rapidly like a tornado, you inflict Melee Physical Damage to all enemies in a set area around you."
+    ],
+    [
+      "li",
+      "Requires having an Axe-type weapon equipped to use."
+    ],
+    [
+      "li",
+      "Damage is increased for a short time after using Axe Stomp."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Base Damage ( Axe Stomp ) | Area of Effect | Cooldown"
+    ],
+    [
+      "tr",
+      "1 | 380% | 480% | 5x5 | 4.0s"
+    ],
+    [
+      "tr",
+      "2 | 560% | 730% | 3.5s"
+    ],
+    [
+      "tr",
+      "3 | 740% | 980% | 7x7 | 3.0s"
+    ],
+    [
+      "tr",
+      "4 | 920% | 1,230% | 2.5s"
+    ],
+    [
+      "tr",
+      "5 | 1,100% | 1,480% | 2.0s"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + VIT) × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "p",
+      "After using Axe Stomp:"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + VIT × 2) × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of 6 hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "li",
+      "This skill can be used even when wearing the Madogear."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "19407.png Work Cap"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "15891.png Mountain Helmet [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When Axe BoomerangLv. 5, reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 70%."
+    ],
+    [
+      "li",
+      "5907.png Sea Captain Hat [1]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 40%."
+    ],
+    [
+      "li",
+      "400230.png Helm of Faith(Mechanic) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine level, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 520008.png Adulter Fides Axe [2] or 520009.png Vivatus Fides Axe [2], increases damage by 5% per 3 refine levels of weapon."
+    ],
+    [
+      "li",
+      "18973.png Old Driver Band (Red) [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine level, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "28101.png Tornado Axe [1]"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "When equipped with 19300.png Ruff Officer [1], increases damage by 15% per 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "28130.png Avenger [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 10%."
+    ],
+    [
+      "li",
+      "1326.png Illusion War Axe [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 100%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 420313.png Mysterious Red Plate, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "520002.png Pride Steel [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "620004.png Awakened Avenger [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "28141.png Guardian Knight Battle Axe [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "28138.png Maxi Spanner [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400098.png Biolab Taurus Crown [1], increases damage by 10% per refine level of weapon."
+    ],
+    [
+      "li",
+      "When enchanted with 29595.png Howard's Memory, increases damage by 7% per refine 3 levels of weapon."
+    ],
+    [
+      "li",
+      "620015.png Avenger-LT [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "620009.png Thanatos Axe-AD [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400134.png Thanatos Warrior Helmet [1], increases damage by 10% per 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "When equipped with 400135.png Thanatos Warrior Helmet-LT [1], increases damage by 12% per 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "When enchanted with 311367.png Gray Spell (Warrior) Lv 1, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When enchanted with 311368.png Gray Spell (Warrior) Lv 2, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When enchanted with 311369.png Gray Spell (Warrior) Lv 3, increases damage by 25%."
+    ],
+    [
+      "li",
+      "620006.png Poenitentia Axia [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "480077.png Magma Manteau [1]"
+    ],
+    [
+      "li",
+      "For every level of Axe Boomerang learned, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470036.png Illusion Military Boots [1]"
+    ],
+    [
+      "li",
+      "For every level of Axe Boomerang learned, increases damage by 20%."
+    ],
+    [
+      "li",
+      "470289.png Ancient Mechanic Greaves [1]"
+    ],
+    [
+      "li",
+      "When equipped with 4688.png True Howard Alt-Eisen Card, increases damage by 50%."
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "Increases damage by 150%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 150%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "28429.png Arquien's Necklace [1]"
+    ],
+    [
+      "li",
+      "For every 3 base level, increases damage by 1%."
+    ],
+    [
+      "li",
+      "490602.png Power Machine Arm [1]"
+    ],
+    [
+      "li",
+      "For every 2 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "490607.png Document Merchant [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped with 18973.png Old Driver Band (Red) [1] -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 seconds."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of helmet, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "4688.png True Howard Alt-Eisen Card"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "When compounded to a level 4 weapon, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Shadows"
+    ],
+    [
+      "li",
+      "24464.png Tornado Shadow Armor"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24466.png Tornado Shadow Shoes"
+    ],
+    [
+      "li",
+      "Reduces SP consumption by 2%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, reduces SP consumption by 1%."
+    ],
+    [
+      "h4",
+      "Enchants"
+    ],
+    [
+      "li",
+      "310135.png Automatic Orb (Tornado Swing)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310524.png Wolf Orb (Tornado Swing)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29484.png Mechanic Stone(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 29483.png Mechanic Stone (Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 29482.png Mastersmith Stone(Middle), reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "When equipped with 29483.png Mastersmith Stone(Lower), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "450028.png Noblesse Tornado Armor [1] + 480012.png Noblesse Attack Manteau [1] + 470016.png Noblesse Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490014.png Noblesse Attack Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450064.png Imperial Tornado Armor [1] + 480016.png Imperial Attack Manteau [1] + 470018.png Imperial Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490017.png Imperial Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450098.png Grace Tornado Armor [1] + 480018.png Grace Attack Manteau [1] + 470020.png Grace Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When further equipped with 490019.png Grace Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "Supplement Part Str & Supplement Part Con Set"
+    ],
+    [
+      "li",
+      "Increases damage by 25%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Removed Bonus Damage From Wind Element Weapon."
+    ],
+    [
+      "li",
+      "Removed Damage Loss on Outer Edge of AoE."
+    ],
+    [
+      "li",
+      "Removed HP Cost, Increase SP Cost."
+    ]
+  ]
+}

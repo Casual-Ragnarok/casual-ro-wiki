@@ -1,0 +1,181 @@
+{
+  "url": "https://irowiki.org/wiki/Circle_of_Directions_and_Elementals",
+  "revision": 82048,
+  "history": "https://irowiki.org/wiki/Circle_of_Directions_and_Elementals?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Circle of Directions and Elementals"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 75 + (Skill Level × 15)"
+    ],
+    [
+      "tr",
+      "AP Cost: | 150"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | (Skill Level x 30) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7~11x11"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Soul Ascetic Soul Mastery Lv. 3 Talisman of Five Elements Lv. 1 Talisman of Four Bearing God Lv. 1"
+    ],
+    [
+      "p",
+      "Circle of Directions and Elementals (Alt: Circle of Directions and Elementals) is a 4th expanded class active skill available as Soul Ascetic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts powerful Neutral elemental magic damage 5 times to the target and enemies in the surrounding range by fusing the power of the four gods and the five elements together."
+    ],
+    [
+      "li",
+      "Can only be used when Blessing of the North or Blessing of the Four Directions effect is active."
+    ],
+    [
+      "li",
+      "Additionally, Blessing of the North is changed to Blessing of the Four Directions and the caster's S.MATK is increased for a certain duration."
+    ],
+    [
+      "li",
+      "If Blessing of the Four Directions is already applied, the effect is renewed."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the Talisman Mastery and Soul Mastery level, the caster's Base Level and SPL."
+    ],
+    [
+      "li",
+      "The damage element is according on the used Mild Wind."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) per Hit | Bonus Damage (Talisman + Soul Mastery Lvl) Multiplier | Bonus S.MATK | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 2,500% | 15 | 5 | 7x7"
+    ],
+    [
+      "tr",
+      "2 | 4,500% | 30 | 10"
+    ],
+    [
+      "tr",
+      "3 | 6,500% | 45 | 15 | 9x9"
+    ],
+    [
+      "tr",
+      "4 | 8,500% | 60 | 20"
+    ],
+    [
+      "tr",
+      "5 | 10,500% | 75 | 25 | 11x11"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [(Base_Damage + 5 x SPL) x Base_Lv / 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400644.png Spiritual Crown [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450404.png Bougainvillea [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490481.png Five Elements Sealing Talisman [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

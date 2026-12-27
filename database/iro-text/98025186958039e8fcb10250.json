@@ -1,0 +1,217 @@
+{
+  "url": "https://irowiki.org/wiki/Melody_Strike",
+  "revision": 78896,
+  "history": "https://irowiki.org/wiki/Melody_Strike?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Melody Strike"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 12"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Ammunition | 1 Arrow"
+    ],
+    [
+      "tr",
+      "Weapon : | Instrument"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Bard Music Lessons Lv. 3"
+    ],
+    [
+      "p",
+      "Melody Strike (Alt: Musical Strike) is a 2nd class offensive skill available as Bard and Minstrel."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Slings a double bolt at a single target using the equipped instrument, inflicting two hits of long ranged physical damage. Each cast uses one arrow, the property of which depends the property of this skill."
+    ],
+    [
+      "tr",
+      "Level | Damage (ATK) x 2"
+    ],
+    [
+      "tr",
+      "1 | 150%"
+    ],
+    [
+      "tr",
+      "2 | 190%"
+    ],
+    [
+      "tr",
+      "3 | 230%"
+    ],
+    [
+      "tr",
+      "4 | 270%"
+    ],
+    [
+      "tr",
+      "5 | 310%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "1922.png Oriental Lute [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "28411.png Emerald Earrings [1]"
+    ],
+    [
+      "li",
+      "For every base level, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "4277.png Zealotus Card"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29486.png Minstrel/Gypsy Stone(Middle)"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "310268.png Minstrel Gypsy Stone II (Lower)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "Bard and Dancer Card Set"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [60 + (Skill Level x 40)]%"
+    ],
+    [
+      "li",
+      "New: [110 + (Skill Level x 40)]% x 2 hits"
+    ],
+    [
+      "li",
+      "SP cost changed."
+    ],
+    [
+      "li",
+      "Old: (Skill Level × 2) - 1"
+    ],
+    [
+      "li",
+      "New: 12 at all skill levels"
+    ],
+    [
+      "li",
+      "Variable casting time reduced from 1.5 seconds to 0.5 seconds"
+    ],
+    [
+      "li",
+      "0.3 seconds global delay of skills added."
+    ]
+  ]
+}

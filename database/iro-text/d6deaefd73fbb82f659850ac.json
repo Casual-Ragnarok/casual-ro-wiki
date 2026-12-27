@@ -1,0 +1,241 @@
+{
+  "url": "https://irowiki.org/wiki/Servant_Weapon",
+  "revision": 82749,
+  "history": "https://irowiki.org/wiki/Servant_Weapon?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Servant Weapon"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 2 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | (Skill Level × 30) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 9x9"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Rune Knight Sonic Wave Lv. 2 Death Bound Lv. 5 Wind Cutter Lv. 3"
+    ],
+    [
+      "p",
+      "Servant Weapon (Alt: Servant Weapon) is a 4th class offensive skill available as Dragon Knight."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Summon living weapons around yourself that will help you in combat."
+    ],
+    [
+      "li",
+      "When you auto attack, these weapons have a chance to attack your target and inflict 2 hits of melee physical damage to all enemies in a 9x9 AoE around them."
+    ],
+    [
+      "li",
+      "The summon interval to regain these weapons is faster at higher skill levels."
+    ],
+    [
+      "li",
+      "You can control up to 5 Servant Weapons at a single time."
+    ],
+    [
+      "li",
+      "This skill can deal Critical Hits and the Critical Chance for this skill is based on your Critical Rate."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Summon Interval | Hit Chance"
+    ],
+    [
+      "tr",
+      "1 | 250% | 5 | 5%"
+    ],
+    [
+      "tr",
+      "2 | 300% | 4 | 10%"
+    ],
+    [
+      "tr",
+      "3 | 350% | 3 | 15%"
+    ],
+    [
+      "tr",
+      "4 | 400% | 2 | 20%"
+    ],
+    [
+      "tr",
+      "5 | 450% | 1 | 25%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + 5 × POW) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400481.png Flash of Lightning [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "400628.png Furious Crown (Dragon Knight) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 4%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "600016.png Thanatos Great Sword-AD [2]"
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with -"
+    ],
+    [
+      "li",
+      "311367.png Gray Spell (Warrior) Lv 1, increases damage by 15%."
+    ],
+    [
+      "li",
+      "311368.png Gray Spell (Warrior) Lv 2, increases damage by 20%."
+    ],
+    [
+      "li",
+      "311369.png Gray Spell (Warrior) Lv 3, increases damage by 25%."
+    ],
+    [
+      "li",
+      "600059.png Furious Slayer [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If user's base level is 220 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "24919.png Storm Servant Shadow Pendant"
+    ],
+    [
+      "li",
+      "Increases damage by 8%."
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 2%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "600023.png Oriental Sword-LT [2] + 490166.png Heroic Token (Dragon Knight) [1]"
+    ],
+    [
+      "li",
+      "If refine level of weapon is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 10%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

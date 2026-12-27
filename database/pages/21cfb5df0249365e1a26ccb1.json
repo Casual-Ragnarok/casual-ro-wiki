@@ -1,0 +1,177 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Applications",
+      "anchor": "Applications"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Element",
+    "Water",
+    "Status_Effects",
+    "Status_Icons",
+    "Mage",
+    "Frost_Diver",
+    "Wizard",
+    "Jupitel_Thunder",
+    "High_Wizard",
+    "MATK",
+    "Boss_Protocol",
+    "Undead",
+    "War_of_Emperium",
+    "Lord_of_Vermilion",
+    "Priest",
+    "Magnus_Exorcismus",
+    "Area_of_Effect",
+    "MVP",
+    "Wind",
+    "DEF",
+    "Melee",
+    "Equipment_Sets"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/0/09/Storm_Gust.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Storm_Gust.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a3/Storm_Gust_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Storm_Gust_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a5/I_Frozen.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Frozen.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Storm_Gust",
+  "revision": 85400,
+  "fetched": "2026-12-26T18:40:23+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "78"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1.5 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "[4.3 + (Skill Level × 0.2)] seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Cooldown",
+        "6 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "4.5 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "Magic"
+      ],
+      [
+        "",
+        "Knock Back",
+        "2 cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "11x11"
+      ],
+      [
+        "",
+        "Property",
+        "Water"
+      ],
+      [
+        "",
+        "Status",
+        "Frozen"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "18929": "Elephant Model Hat",
+      "15093": "Hero Plate",
+      "4318": "Stormy Knight Card",
+      "1646": "La'cryma Stick [2",
+      "4350": "Laurell Weinder Card"
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "url": "https://irowiki.org/wiki/Pneumaticus_Procella",
+  "revision": 87360,
+  "history": "https://irowiki.org/wiki/Pneumaticus_Procella?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Pneumaticus Procella"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 150"
+    ],
+    [
+      "tr",
+      "AP Cost: | 30"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 4 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 12 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5×5~11×11"
+    ],
+    [
+      "tr",
+      "Property | Holy"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Cardinal Flamen Lv. 5 Arbitrium Lv. 10"
+    ],
+    [
+      "p",
+      "Pneumaticus Procella (Alt: Pneumaticus Procella) is a 4th class active skill available as Cardinal."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Calls a storm of holy spirit on the targeted area, inflicting Holy elemental magic damage to targets within skill range every 3 seconds for 12 seconds."
+    ],
+    [
+      "li",
+      "Deals additional damage to Demon and Undead race monsters."
+    ],
+    [
+      "tr",
+      "Level | Base Damage | Base Damage | Area of Effect"
+    ],
+    [
+      "tr",
+      "MATK | Demon / Undead"
+    ],
+    [
+      "tr",
+      "1 | 2,250% | 2,450% | 5x5"
+    ],
+    [
+      "tr",
+      "2 | 4,350% | 4,700%"
+    ],
+    [
+      "tr",
+      "3 | 6,450% | 6,950%"
+    ],
+    [
+      "tr",
+      "4 | 8,550% | 9,200% | 7x7"
+    ],
+    [
+      "tr",
+      "5 | 10,650% | 11,450%"
+    ],
+    [
+      "tr",
+      "6 | 12,750% | 13,700%"
+    ],
+    [
+      "tr",
+      "7 | 14,850% | 15,950% | 9x9"
+    ],
+    [
+      "tr",
+      "8 | 16,950% | 18,200%"
+    ],
+    [
+      "tr",
+      "9 | 19,050% | 20,450%"
+    ],
+    [
+      "tr",
+      "10 | 21,150% | 22,700% | 11x11"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [(Base_Damage + 3 × Fidus Animus Lv. + 10 × SPL) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400505.png Striped Ribbon Hat [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Accessories"
+    ],
+    [
+      "li",
+      "490244.png Cardinal Ring [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h2",
+      "Etymology"
+    ],
+    [
+      "li",
+      "Pneumaticus Procella means \"Air Storm\", derived from Latin where Pneumaticus means \"of the air\" or \"pneumatics\" and Procella means \"storm\" or \"tempest\"."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "August 7th, 2025"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [(Skill Level x 200)]% and [(Skill Level x 300]% against Demon/Undead."
+    ],
+    [
+      "li",
+      "New: [(150 + (Skill Level x 2,100)]% and [200 + (Skill Level x 2,250)]% against Demon/Undead."
+    ],
+    [
+      "li",
+      "Cast delay changed from 1.5s to 0s."
+    ],
+    [
+      "li",
+      "Cooldown changed from 60s to 5s."
+    ],
+    [
+      "li",
+      "AP cost changed from 150AP to 30AP."
+    ]
+  ]
+}

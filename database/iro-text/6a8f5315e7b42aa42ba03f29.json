@@ -1,0 +1,125 @@
+{
+  "url": "https://irowiki.org/wiki/Knuckle_Boost",
+  "revision": 69767,
+  "history": "https://irowiki.org/wiki/Knuckle_Boost?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Knuckle Boost"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | Skill Level × 5"
+    ],
+    [
+      "tr",
+      "Cast Time | (Skill Level × 0.1) seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | ?"
+    ],
+    [
+      "tr",
+      "Cooldown | None"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 11 cells"
+    ],
+    [
+      "tr",
+      "Mount: | Madogear"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mechanic ) Madogear License Lv. 1"
+    ],
+    [
+      "p",
+      "Knuckle Boost (Alt: Boost Knuckle) is a 3rd class Madogear offensive skill available as Mechanic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Ranged Physical Damage to a single target."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Cast Time (Var) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 300% | 0.1s | 5"
+    ],
+    [
+      "tr",
+      "2 | 500% | 0.2s | 10"
+    ],
+    [
+      "tr",
+      "3 | 700% | 0.3s | 15"
+    ],
+    [
+      "tr",
+      "4 | 900% | 0.4s | 20"
+    ],
+    [
+      "tr",
+      "5 | 1,100% | 0.5s | 25"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base Damage + DEX) × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Upgrade Part - Gun Barrel - Increases damage by 25%."
+    ],
+    [
+      "li",
+      "Guardian Processor & Pile Bunker Set:"
+    ],
+    [
+      "li",
+      "If Pile Bunker upgrade level is +7 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If Pile Bunker upgrade level is +9 or higher, increases damage by an additional 30%."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

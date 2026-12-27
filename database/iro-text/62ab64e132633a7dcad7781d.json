@@ -1,0 +1,237 @@
+{
+  "url": "https://irowiki.org/wiki/Bash",
+  "revision": 65479,
+  "history": "https://irowiki.org/wiki/Bash?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Bash"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 8/15"
+    ],
+    [
+      "tr",
+      "Cast Delay | ASPD"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Status | Stun ( Quest )"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "None"
+    ],
+    [
+      "p",
+      "Bash (Alt: Bash) is a 1st class offensive skill available as Swordman, Super Novice and some Mercenaries."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Strikes a single target with a strong blow to inflict physical damage. It has a chance of leaving the target stunned if the user has learned Fatal Blow."
+    ],
+    [
+      "tr",
+      "Level | Damage (ATK) | Accuracy Bonus | Stun Chance | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 130% | 5% | - | 8"
+    ],
+    [
+      "tr",
+      "2 | 160% | 10% | -"
+    ],
+    [
+      "tr",
+      "3 | 190% | 15% | -"
+    ],
+    [
+      "tr",
+      "4 | 220% | 20% | -"
+    ],
+    [
+      "tr",
+      "5 | 250% | 25% | -"
+    ],
+    [
+      "tr",
+      "6 | 280% | 30% | 5% | 15"
+    ],
+    [
+      "tr",
+      "7 | 310% | 35% | 10%"
+    ],
+    [
+      "tr",
+      "8 | 340% | 40% | 15%"
+    ],
+    [
+      "tr",
+      "9 | 370% | 45% | 20%"
+    ],
+    [
+      "tr",
+      "10 | 400% | 50% | 25%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The Accuracy gained is a percent of the user's Hit rate added to its Hit rate. Therefore, if there is a 67% chance of hitting a monster, this skill when mastered will increase it to 100% chance of hitting it. (67 × 1.5)%"
+    ],
+    [
+      "li",
+      "Base Level increases the Stun Chance."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "h3",
+      "PvM"
+    ],
+    [
+      "li",
+      "Leveling with this skill is a fast way to level up a Swordman, although quite SP-intensive. It adds a lot of damage even with low STR and helps compensate for the lack of Hit rate due to being low Level. One may want to get it early on if they have the resources to keep up with the high SP cost."
+    ],
+    [
+      "h3",
+      "PvP"
+    ],
+    [
+      "li",
+      "Every aspect of this skill can be employed at once or separately: a Knight may use it to deal decent damage to a high Flee rate character while rendering its opponent helpless by taking advantage of the stun chance, whereas a Grand Cross Crusader may wish to use this skill purely to stun victims before using Grand Cross, so the opponent cannot escape."
+    ],
+    [
+      "li",
+      "Attempting to stun high VIT characters with this skill is highly ineffective due to their increased Stun resistance."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "Star-Spangled Bandana [1] - Level 1; Usable"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "Cutlus - Level 5; Usable"
+    ],
+    [
+      "li",
+      "Dagger of Hunter [3] - Level 10, Autocast when using Back Stab"
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "Bongun Card - Level 1; Autocast when attacking, plus 5-cell pushback"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "Ifrit's Ears - Increases damage by 2%"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "Veteran Sword [1] - Increases damage by 50% if Bash skill level is 10"
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "Iron Wrist - Increases damage by 6%"
+    ],
+    [
+      "li",
+      "Toy Ring [1] - For every base level, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "Freezer Card - Increases damage by 10% if the Shoes' refine level is +9 or higher"
+    ],
+    [
+      "li",
+      "Sword Guardian Card - Increases damage by 25% when compounded into a One Handed Sword or Two-Handed Sword"
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "Swordman Shadow Earring:"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 20%."
+    ],
+    [
+      "li",
+      "For every upgrade level, reduces SP cost by an additional 3%."
+    ]
+  ]
+}

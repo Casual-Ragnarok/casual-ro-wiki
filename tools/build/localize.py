@@ -24,6 +24,7 @@ def guide(r):
     title=r['title']
     aliases=r.get('aliases',[])
     en=next((x for x in aliases if x.isascii() and re.search('[a-zA-Z]',x)),title) if han(title) else title
+    if r.get('zhTitle'):return r['zhTitle'],title
     if r.get('careerTitle'):return r['careerTitle'],title
     if han(title):
         return title,en+(' Job Change' if title.endswith('转职') and en!=title else '')

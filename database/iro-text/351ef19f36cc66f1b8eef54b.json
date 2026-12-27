@@ -1,0 +1,297 @@
+{
+  "url": "https://irowiki.org/wiki/Blast_Mine",
+  "revision": 64644,
+  "history": "https://irowiki.org/wiki/Blast_Mine?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Blast Mine"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 10"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | ASPD"
+    ],
+    [
+      "tr",
+      "Duration: | [30 − (Skill Level × 5)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 3 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3"
+    ],
+    [
+      "tr",
+      "Property | Wind"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1065.png 2 Traps , / or / 7940.png 1 Special Alloy Trap"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Hunter ) Freezing Trap Lv. 1, Land Mine Lv. 1, Sandman Lv. 1"
+    ],
+    [
+      "p",
+      "Blast Mine (Alt: Blast Mine) is a 2nd class offensive skill available as Hunter and Sniper."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Sets a trap that will explode after the trap duration expires or when an enemy steps on it, inflicting piercing Wind property damage to all enemies within its area of effect. This skill ignores the accuracy check."
+    ],
+    [
+      "tr",
+      "Level | Trap Duration"
+    ],
+    [
+      "tr",
+      "1 | 25s"
+    ],
+    [
+      "tr",
+      "2 | 20s"
+    ],
+    [
+      "tr",
+      "3 | 15s"
+    ],
+    [
+      "tr",
+      "4 | 10s"
+    ],
+    [
+      "tr",
+      "5 | 5s"
+    ],
+    [
+      "pre",
+      "Damage = [DEX × (3 + Base_Lv ÷ 100) × (1 + INT ÷ 35)] × Skill_Lv ± 10% + (Trap_Research_Lv × 40)"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This trap ignores the flag \"Always Takes 1 Damage\"."
+    ],
+    [
+      "li",
+      "This trap can activate leech effects like Hunter Fly Card, Rideword Hat, and etc."
+    ],
+    [
+      "li",
+      "This trap ignores every relative damage modifier such as Thara Frog, Tatacho, Ogretooth and Giant Hornet cards in PvP environments."
+    ],
+    [
+      "li",
+      "This trap bypasses defensive benefits such as Guard, Parry and Weapon Blocking."
+    ],
+    [
+      "li",
+      "This trap cannot be stacked as it will destroy all other traps in the area of effect."
+    ],
+    [
+      "li",
+      "A ranged attacker will attack this trap repeatedly even if /nc or /noctrl is disabled."
+    ],
+    [
+      "li",
+      "This trap can be activated by Detonator, although the 3x3 range will still limit possible applications."
+    ],
+    [
+      "li",
+      "This is the only known trap that can get pushed back by normal attacks. This trap gets pushed back an additional 3 cells every time it recieves physical damage, even after getting knocked back by other skills like Arrow Shower."
+    ],
+    [
+      "li",
+      "This trap can be pushed back. The direction depends on where the trap is relative to the attacker as as provided below. If the trap is in the same cell as the attacker, it will be pushed westward."
+    ],
+    [
+      "tr",
+      "Knock Back positions"
+    ],
+    [
+      "tr",
+      "↖ | ↖ | ↖ | ↑ | ↑ | ↑ | ↗ | ↗ | ↗"
+    ],
+    [
+      "tr",
+      "↖ | ↖ | ↖ | ↑ | ↑ | ↑ | ↗ | ↗ | ↗"
+    ],
+    [
+      "tr",
+      "↖ | ↖ | ↖ | ↖ | ↑ | ↗ | ↗ | ↗ | ↗"
+    ],
+    [
+      "tr",
+      "← | ← | ↖ | ↖ | ↑ | ↗ | ↗ | → | →"
+    ],
+    [
+      "tr",
+      "← | ← | ← | ← | A | → | → | → | →"
+    ],
+    [
+      "tr",
+      "← | ← | ↙ | ↙ | ↓ | ↘ | ↘ | → | →"
+    ],
+    [
+      "tr",
+      "↙ | ↙ | ↙ | ↙ | ↓ | ↘ | ↘ | ↘ | ↘"
+    ],
+    [
+      "tr",
+      "↙ | ↙ | ↙ | ↓ | ↓ | ↓ | ↘ | ↘ | ↘"
+    ],
+    [
+      "tr",
+      "↙ | ↙ | ↙ | ↓ | ↓ | ↓ | ↘ | ↘ | ↘"
+    ],
+    [
+      "h2",
+      "About Traps"
+    ],
+    [
+      "li",
+      "Trap damage is considered Melee."
+    ],
+    [
+      "li",
+      "Traps have a durability of 3,500 HP."
+    ],
+    [
+      "li",
+      "Traps occupy 1 cell."
+    ],
+    [
+      "li",
+      "Traps can only be placed up to 2 cells next to players, monsters or another trap."
+    ],
+    [
+      "li",
+      "If the player has learned Ranger's Trap Research, this skill can be used with Specialty Alloy Traps instead. In which case the skills Remove Trap and Keen Nose will yield a Special Alloy Trap instead of a plain Trap. If both kinds of trap are present in the inventory, the plain traps will take priority as catalyst for this skill."
+    ],
+    [
+      "li",
+      "Trap Duration lasts 4 times as long in War of Emperium."
+    ],
+    [
+      "li",
+      "Traps can be activated by and will affect allies, enemies and the user in PvP environments."
+    ],
+    [
+      "li",
+      "Traps will not activate if the user is under the effect of Manhole."
+    ],
+    [
+      "li",
+      "Traps cannot be activated by a Maestro or Wanderer that enticed the trapper with Siren's Voice."
+    ],
+    [
+      "li",
+      "Like ground skills, traps can also be swept by Ganbantein, Earth Drive and Crazy Vines."
+    ],
+    [
+      "li",
+      "This trap can be set into null cells. When using this skill onto a forbidden (black) area of the map, the skill will fail with a warning message, and no SP or Trap will be used. However, if the skill is cast onto a map square which is occupied by an object (not an entity), the SP and Trap will be consumed, but a trap will not be set and a warning message will not be issued. These map squares can be identified when the green targeting square vanishes. Clock Tower 3F c_tower3.png , is an example of a map full of (non-obvious) locations that will cause this. Many guild castles also contain map squares with this behavior, only the targeting square might not disappear."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h2",
+      "Related Skills"
+    ],
+    [
+      "li",
+      "Remove Trap"
+    ],
+    [
+      "li",
+      "Spring Trap"
+    ],
+    [
+      "li",
+      "Detonator"
+    ],
+    [
+      "li",
+      "Keen Nose"
+    ],
+    [
+      "li",
+      "Hover"
+    ],
+    [
+      "li",
+      "Trample"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Fixed casting time reduced from 1 second to 0.3 seconds."
+    ],
+    [
+      "li",
+      "0.5 seconds variable casting time added."
+    ],
+    [
+      "li",
+      "This trap can now activate HP/SP leech effects."
+    ]
+  ]
+}

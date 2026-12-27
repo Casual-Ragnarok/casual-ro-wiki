@@ -1,0 +1,237 @@
+{
+  "url": "https://irowiki.org/wiki/Jupitel_Thunder",
+  "revision": 67439,
+  "history": "https://irowiki.org/wiki/Jupitel_Thunder?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Jupitel Thunder"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10 (Selectable)"
+    ],
+    [
+      "tr",
+      "SP Cost: | 17 + (Skill Level × 3)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [1.8 + (Skill Level × 0.2)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Knock Back: | 2~7 cells"
+    ],
+    [
+      "tr",
+      "Property | Wind"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mage ) Napalm Beat Lv. 1, Lightning Bolt Lv. 1, ( Super Novice ) Quest"
+    ],
+    [
+      "p",
+      "Jupitel Thunder (Alt: Jupitel Thunder) is a 2nd class offensive skill available as Wizard, High Wizard and expanded Super Novice."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Fires a ball of crackling lightning at a single target that inflicts 100% Wind property magic damage each shock and pushes it backwards."
+    ],
+    [
+      "tr",
+      "Level | Hits Inflicted | Knock Back | Cast Time | SP Cost"
+    ],
+    [
+      "tr",
+      "Fixed | Variable"
+    ],
+    [
+      "tr",
+      "1 | 3 | 2c | 0.5s | 2.0s | 20"
+    ],
+    [
+      "tr",
+      "2 | 4 | 3c | 2.2s | 23"
+    ],
+    [
+      "tr",
+      "3 | 5 | 2.4s | 26"
+    ],
+    [
+      "tr",
+      "4 | 6 | 4c | 2.6s | 29"
+    ],
+    [
+      "tr",
+      "5 | 7 | 2.8s | 32"
+    ],
+    [
+      "tr",
+      "6 | 8 | 5c | 3.0s | 35"
+    ],
+    [
+      "tr",
+      "7 | 9 | 3.2s | 38"
+    ],
+    [
+      "tr",
+      "8 | 10 | 6c | 3.4s | 41"
+    ],
+    [
+      "tr",
+      "9 | 11 | 3.6s | 44"
+    ],
+    [
+      "tr",
+      "10 | 12 | 7c | 3.8s | 47"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Despite the animation, all damage is connected in one single bundle."
+    ],
+    [
+      "li",
+      "Some monsters have a more powerful variation of this skill, which inflicts 30 hits and pushes back 15 cells backward."
+    ],
+    [
+      "li",
+      "In addition to Level 1 Napalm Beat and Level 1 Lightning Bolt, Super Novices also have a prerequisite of doing the Expansion Quest. Wizard classes only require the aforementioned skills."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "This skill has no cast delay at all, so this skill can be cast again right before the target has even been hit (ordering another cast before the first one has finished will usually automatically start a new cast right away)."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Electric Eel - Level 3; Autocast on target when attacking"
+    ],
+    [
+      "li",
+      "Electric Guitar - Level 1; Usable"
+    ],
+    [
+      "li",
+      "Staff of Destruction - Level 5; Autocast on target when attacked"
+    ],
+    [
+      "li",
+      "Wind Ghost Card - Level 3; Autocast on target when attacking"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Hill Wind Card - Increases damage by 5%"
+    ],
+    [
+      "li",
+      "Wizard Shadow Armor:"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every upgrade level, increases damage by an additional 5%."
+    ],
+    [
+      "li",
+      "Survivor's Orb & Survivor's Rod Set:"
+    ],
+    [
+      "li",
+      "Increases damage by 70% if Survivor's Rod upgrade level is +10 or higher."
+    ],
+    [
+      "li",
+      "Increases damage by an additional 140%, if the users base level is 100 or higher."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Fixed casting time changed."
+    ],
+    [
+      "li",
+      "Old: [0.32 + (Skill Level × 0.08)] seconds"
+    ],
+    [
+      "li",
+      "New: 0.5 seconds at all skill levels."
+    ],
+    [
+      "li",
+      "Variable casting time changed."
+    ],
+    [
+      "li",
+      "Old: [1.28 + (Skill Level × 0.32)] seconds"
+    ],
+    [
+      "li",
+      "New: [1.8 + (Skill Level × 0.2)] seconds"
+    ]
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "url": "https://irowiki.org/wiki/NPC_DAMAGE_HEAL",
+  "revision": 72463,
+  "history": "https://irowiki.org/wiki/NPC_DAMAGE_HEAL?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Damage Heal"
+    ],
+    [
+      "tr",
+      "Type | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels | 3"
+    ],
+    [
+      "tr",
+      "Duration | 30 seconds"
+    ],
+    [
+      "tr",
+      "Target | Self"
+    ],
+    [
+      "p",
+      "Damage Heal (Alt: Recovery Conversion) is a supportive buff skill exclusive to monsters."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "For 30 seconds, a specific type of damage dealt to the monster will be converted to heal it instead."
+    ],
+    [
+      "tr",
+      "Level | Attack Type Conversion"
+    ],
+    [
+      "tr",
+      "1 | Physical"
+    ],
+    [
+      "tr",
+      "2 | Magical"
+    ],
+    [
+      "tr",
+      "3 | Special"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Your attacks will miss and the monster will be healed."
+    ],
+    [
+      "h2",
+      "Tips"
+    ],
+    [
+      "li",
+      "Clearance will remove this effect, but Dispell does not."
+    ],
+    [
+      "li",
+      "Once it shows the monster is healing, stop attacking and wait 30 seconds for effect to stop."
+    ],
+    [
+      "li",
+      "Use a different type of attack to damage it if available."
+    ]
+  ]
+}

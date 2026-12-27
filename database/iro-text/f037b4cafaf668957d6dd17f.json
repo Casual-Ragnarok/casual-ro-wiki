@@ -1,0 +1,1225 @@
+{
+  "url": "https://irowiki.org/wiki/Severe_Rainstorm",
+  "revision": 86166,
+  "history": "https://irowiki.org/wiki/Severe_Rainstorm?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Severe Rainstorm"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5 (Selectable)"
+    ],
+    [
+      "tr",
+      "SP Cost: | 70 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 + (Skill Level × 0.5) seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 4.5 + (Skill Level × 0.5) seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 3.3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 11x11"
+    ],
+    [
+      "tr",
+      "Ammunition | 10 Arrows"
+    ],
+    [
+      "tr",
+      "Weapon : | Bow or Instrument or Whip"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Bard Melody Strike Lv. 5 Dancer Slinging Arrow Lv. 5"
+    ],
+    [
+      "p",
+      "Severe Rainstorm (Alt: Severe Rainstorm) is a 3rd class offensive skill available as Maestro and Wanderer."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Shoots a volley of arrows into the air and rain down on a targeted location, inflicting ranged physical damage every 0.3 seconds to all enemies within its area of effect doing total of 12 hits."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (Bow) | Base Damage(Instrument) | Cast Time (Fix + Var) | Cooldown | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 100% | 120% | (0.5 + 1.5)s | 5.0s | 80"
+    ],
+    [
+      "tr",
+      "2 | 200% | 240% | (0.5 + 2.0)s | 5.5s | 90"
+    ],
+    [
+      "tr",
+      "3 | 300% | 360% | (0.5 + 2.5)s | 6.0s | 100"
+    ],
+    [
+      "tr",
+      "4 | 400% | 480% | (0.5 + 3.0)s | 6.5s | 110"
+    ],
+    [
+      "tr",
+      "5 | 500% | 600% | (0.5 + 3.5)s | 7.0s | 120"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [{Base Damage + (DEX + AGI) ÷ 2} × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Skill's element is based on arrow's element."
+    ],
+    [
+      "li",
+      "The user cannot switch any equipment while this skill is ongoing."
+    ],
+    [
+      "li",
+      "Because of the short delay, other skills can be used while this skill is still ongoing."
+    ],
+    [
+      "li",
+      "If this skill is active when the user teleports, the temporary invulnerability normally granted after teleporting will be canceled."
+    ],
+    [
+      "h3",
+      "Known Bugs & Glitches"
+    ],
+    [
+      "li",
+      "This skill causes position bug to both the user and the enemies. It was virtually impossible to move when hitting something with this skill."
+    ],
+    [
+      "li",
+      "Fixed at 10/07/2013 in kRO and 08/25/2016 in iRO"
+    ],
+    [
+      "li",
+      "This skill's element was based on the weapon's element, if an instrument or whip was equipped."
+    ],
+    [
+      "li",
+      "Fixed at 09/10/2024 in iRO"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed by"
+    ],
+    [
+      "h4",
+      "Shadow Chaser Only"
+    ],
+    [
+      "li",
+      "470272.png Zodiac Boots(Thief) [1] + 400120.png Biolab Capricorn Crown [1] and weapon is enchanted with 29603.png Gertie's Memory [1]"
+    ],
+    [
+      "li",
+      "Severe RainstormLv. 5; Enables use, if sum of refine rates of headgear, weapon and shoes is +33 or more."
+    ],
+    [
+      "li",
+      "19479.png Circlet of Time(ShadowChaser) [1] + 490258.png Time Thief Earring [1]"
+    ],
+    [
+      "li",
+      "Enables use of Severe RainstormLv. 3."
+    ],
+    [
+      "li",
+      "If refine level is +12 or more, enables use of Severe RainstormLv. 5."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "h5",
+      "Bard"
+    ],
+    [
+      "li",
+      "5905.png Lyrica Hat [1]"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 10."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "18976.png Old Maestro Song's Hat [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 490400.png Record of Archer [2] -"
+    ],
+    [
+      "li",
+      "Increases damage by 30%"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1.5 seconds"
+    ],
+    [
+      "h5",
+      "Dancer"
+    ],
+    [
+      "li",
+      "18795.png Night Sparrow Hat [1]"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 10."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "18981.png Old Dying Swan [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 490400.png Record of Archer [2] -"
+    ],
+    [
+      "li",
+      "Increases damage by 30%"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1.5 seconds"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "h5",
+      "Bow"
+    ],
+    [
+      "li",
+      "18103.png Mystic Bow [2]"
+    ],
+    [
+      "li",
+      "Decreases SP cost by 10."
+    ],
+    [
+      "li",
+      "18170.png Narcissus Bow [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "18123.png Bow Of Storm [1]"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "Increases SP cost by 15."
+    ],
+    [
+      "li",
+      "18179.png MH-P89-OS [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "700013.png Awakened Narcis Bow [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "18188.png Wind Gale [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "700055.png MH-P89-OSAD [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 40%."
+    ],
+    [
+      "li",
+      "700049.png Narcis Bow-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher -"
+    ],
+    [
+      "li",
+      "Increases damage by 25%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "700009.png Pigritia Rhythm [2]"
+    ],
+    [
+      "li",
+      "increases damage by 10%"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2.5 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "700025.png Poenitentia Vatia [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine level, increases damage by 3%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "When equipped with 400469.png Poenetentia Purity Crown [1], increases damage by 10% for every 2 refine level of weapon."
+    ],
+    [
+      "h5",
+      "Instrument"
+    ],
+    [
+      "li",
+      "570008.png Illusion Electric Guitar [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, reduces SP Cost by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increase damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "When equipped with 20838.png Illusion Muffler [1] -"
+    ],
+    [
+      "li",
+      "And total refine level is +18 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "And total refine level is +22 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "32108.png Antique Cello [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces SP Cost by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 400117.png Biolab Libra Crown [1], increases damage by 10% for every refine level of weapon."
+    ],
+    [
+      "li",
+      "32110.png Safety Lute [2]"
+    ],
+    [
+      "li",
+      "Increase damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increase damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "570017.png Adulter Fides Violin [2]"
+    ],
+    [
+      "li",
+      "Increase damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increase damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2.5 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increase damage by 25%."
+    ],
+    [
+      "li",
+      "570019.png Vivatus Fides Violin [2]"
+    ],
+    [
+      "li",
+      "Increase damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increase damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2.5 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increase damage by 25%."
+    ],
+    [
+      "li",
+      "If Grade is C or higher, increase damage by 15%."
+    ],
+    [
+      "li",
+      "570016.png Thanatos Violin-AD [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine level, increase damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by additional 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "When enchanted with 400142.png Gray Spell (Shooter) Lv 1, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When enchanted with 311371.png Gray Spell (Shooter) Lv 2, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When enchanted with 311372.png Gray Spell (Shooter) Lv 3, increases damage by 25%."
+    ],
+    [
+      "li",
+      "When equipped with 400141.png Thanatos Shooter Helmet [1], increases damage by 10% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "When equipped with 400142.png Thanos Shooter Helmet-LT [1], increases damage by 12% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "570028.png Precision Lute [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311062.png Severe Rainstorm Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 10%."
+    ],
+    [
+      "h5",
+      "Whip"
+    ],
+    [
+      "li",
+      "580008.png Illusion Electric Eel [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, reduces SP cost by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "When equipped with 20838.png Illusion Muffler [1] -"
+    ],
+    [
+      "li",
+      "And total refine level is +18 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "And total refine level is +22 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "26213.png Scarlet Ribbon [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces SP cost by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 400117.png Biolab Libra Crown [1], increases damage by 10% for every refine level of weapon."
+    ],
+    [
+      "li",
+      "26215.png Safety Whip [2]"
+    ],
+    [
+      "li",
+      "Increase damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "580017.png Adulter Fides Chain Rope [2]"
+    ],
+    [
+      "li",
+      "Increase damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2.5 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "580019.png Vivatus Fides Chain Rope [2]"
+    ],
+    [
+      "li",
+      "Increase damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2.5 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If Grade is C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "580016.png Thanatos Whipsword-AD [2]:"
+    ],
+    [
+      "li",
+      "For every 3 refine level, increase damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by additional 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "When enchanted with 400142.png Gray Spell (Shooter) Lv 1, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When enchanted with 311371.png Gray Spell (Shooter) Lv 2, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When enchanted with 311372.png Gray Spell (Shooter) Lv 3, increases damage by 25%."
+    ],
+    [
+      "li",
+      "When equipped with 400141.png Thanatos Shooter Helmet [1], increases damage by 10% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "When equipped with 400142.png Thanos Shooter Helmet-LT [1], increases damage by 12% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "580028.png Precision Whip [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311062.png Severe Rainstorm Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "20799.png Elemental Towel [1]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, reduces SP cost by 60."
+    ],
+    [
+      "li",
+      "When equipped with 1730.png Burning Bow [1] and 1752.png Fire Arrow"
+    ],
+    [
+      "li",
+      "When equipped with 1731.png Frozen Bow [1] and 1754.png Crystal Arrow"
+    ],
+    [
+      "li",
+      "When equipped with 1732.png Earth Bow [1] and 1756.png Stone Arrow"
+    ],
+    [
+      "li",
+      "When equipped with 1733.png Gust Bow [1] and 1755.png Arrow of Wind"
+    ],
+    [
+      "li",
+      "For every refine level, increases damage by 5%."
+    ],
+    [
+      "li",
+      "480465.png Melody Wing [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, reduces SP consumption by 20."
+    ],
+    [
+      "li",
+      "480064.png Storm Muffler"
+    ],
+    [
+      "li",
+      "Increases damage by 2% per level of Frigg's Song known."
+    ],
+    [
+      "li",
+      "When learned Gloomy ShynessLv. 5, reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "480504.png Royal Payon Cape [1]"
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "If grade A and refine level is +14 or higher, increases damage by 70%."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "h5",
+      "Shadow Chaser Only"
+    ],
+    [
+      "li",
+      "470272.png Zodiac Boots(Thief) [1]"
+    ],
+    [
+      "li",
+      "For every 4 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400120.png Biolab Capricorn Crown [1] and the enchant 29603.png Gertie's Memory [1] -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 6 seconds."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "28573.png Emerald Ring [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "490193.png Traveler Ring [1]"
+    ],
+    [
+      "li",
+      "For every 3 base levels, increases damage by 1%"
+    ],
+    [
+      "li",
+      "490427.png Ring of Storm [1]"
+    ],
+    [
+      "li",
+      "For every 2 base levels, increases damage by 1%, up to level 240."
+    ],
+    [
+      "li",
+      "490430.png Record of Archer vol.2 [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped with 490400.png Record of Archer [1] -"
+    ],
+    [
+      "li",
+      "Reduces SP consumption by 60."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "When further equipped with, 18976.png Old Maestro Song's Hat [1] or 18981.png Old Dying Swan [1], for every 3 refine levels of the helmet, increases damage by 10%."
+    ],
+    [
+      "li",
+      "490609.png Document Archer [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped by Maestro / Wanderer / Troubadour / Trouvere class, reduces cooldown by 4 seconds."
+    ],
+    [
+      "li",
+      "When equipped with 18976.png Old Maestro Song's Hat [1] or 18981.png Old Dying Swan [1] -"
+    ],
+    [
+      "li",
+      "Reduces SP consumption by 60."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of helmet, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "4695.png True Trentini Card"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "When compounded to a level 4 weapon, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "300113.png Unleashed Magic Card"
+    ],
+    [
+      "li",
+      "Increases damage by +10%"
+    ],
+    [
+      "li",
+      "If equipped with 300095.png Papila Cae Card and 300096.png Greater Papila Cae Card,"
+    ],
+    [
+      "li",
+      "Increases damage by +20%"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increases damage by +5%"
+    ],
+    [
+      "h4",
+      "Enchant"
+    ],
+    [
+      "li",
+      "310162.png Automatic Orb (Vulcan Severe)"
+    ],
+    [
+      "li",
+      "Increases damage by 5%"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%"
+    ],
+    [
+      "li",
+      "310551.png Wolf Orb (Vulcan Rainstorm)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%"
+    ],
+    [
+      "h4",
+      "Shadows"
+    ],
+    [
+      "li",
+      "24500.png Rainstorm Shadow Armor"
+    ],
+    [
+      "li",
+      "Increases damage by 5%"
+    ],
+    [
+      "li",
+      "For every 2 refine level, increases damage by 2%"
+    ],
+    [
+      "li",
+      "24502.png Rainstorm Shadow Shoes"
+    ],
+    [
+      "li",
+      "Reduces SP consumption by 2%"
+    ],
+    [
+      "li",
+      "For every 2 refine level, reduces SP consumption by 1%"
+    ],
+    [
+      "li",
+      "24500.png Rainstorm Shadow Armor, 24501.png Rainstorm Shadow Shield and 24502.png Rainstorm Shadow Shoes"
+    ],
+    [
+      "li",
+      "For every 2 collective refine level, increases damage by 1%"
+    ],
+    [
+      "h4",
+      "Costume"
+    ],
+    [
+      "li",
+      "29488.png Maestro/Wanderer Stone(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%"
+    ],
+    [
+      "li",
+      "When equipped with -"
+    ],
+    [
+      "li",
+      "29485.png Minstrel/Gypsy Stone(Upper), increases damage by 15%"
+    ],
+    [
+      "li",
+      "29486.png Minstrel/Gypsy Stone(Middle), reduces cooldown by 1s"
+    ],
+    [
+      "li",
+      "311007.png Wanderer Maestro Stone (Lower), increases damage by 15%"
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "Fancy Feather Hat & Leather of Tendrillion Set"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of garment, increases damage by 7%."
+    ],
+    [
+      "li",
+      "Stripe Hat & MH-P89-OS Set"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "450024.png Noblesse Severe Armor [1] + 480012.png Noblesse Attack Manteau [1] + 470016.png Noblesse Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490014.png Noblesse Attack Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450058.png Imperial Severe Armor [1] + 480016.png Imperial Attack Manteau [1] + 470018.png Imperial Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490017.png Imperial Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450092.png Grace Severe Armor [1] + 480018.png Grace Attack Manteau [1] + 470020.png Grace Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When further equipped with 490019.png Grace Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450092.png Grace Severe Suit [1] + 490206.png Noblesse Oblige [1]"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "22174.png +7 Scaraba High Heels [1] + 1746.png Elven Bow [1]"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "22174.png +7 Scaraba High Heels [1] + 1746.png +8 Elven Bow [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 8%."
+    ],
+    [
+      "li",
+      "22174.png +7 Scaraba High Heels [1] + 1746.png +10 Elven Bow [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 12%."
+    ],
+    [
+      "li",
+      "19479.png Circlet of Time(ShadowChaser) [1] + 490258.png Time Thief Earring [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 10%."
+    ],
+    [
+      "li",
+      "19479.png Circlet of Time(ShadowChaser) [1] + 490258.png Time Thief Earring [1] + ( 29685.png Temporal Jewel(Dex) lv.2 OR 29686.png Temporal Jewel(Dex) lv.3)"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1.5 seconds."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "December 15th, 2021"
+    ],
+    [
+      "li",
+      "Skill now can be used with Instruments or Whip class weapon, where the skill will deal 50% more damage."
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Old Bow: [{(DEX + AGI) × (SkillLv ÷ 5)} × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "New Bow: [{100 × Skill_Lvl + (DEX + AGI) ÷ 2} × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "Old Instrument: [{(DEX + AGI) × (SkillLv ÷ 5)} × 1.5 × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "New Instrument: [{120 × Skill_Lvl + (DEX + AGI) ÷ 2} × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "Reduced Arrow Usage to 10."
+    ]
+  ]
+}

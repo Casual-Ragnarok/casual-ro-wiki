@@ -1,0 +1,109 @@
+{
+  "url": "https://irowiki.org/wiki/Summon_Legion",
+  "revision": 79035,
+  "history": "https://irowiki.org/wiki/Summon_Legion?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Summon Legion"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 40 + (Skill Level x 20)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | [0.2 + (Skill Level × 0.2)] seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [1.8 − (Skill Level × 0.2)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | ?"
+    ],
+    [
+      "tr",
+      "Cooldown | ?"
+    ],
+    [
+      "tr",
+      "Duration: | [10 + (Skill Level × 10)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Sera ) Level 132"
+    ],
+    [
+      "p",
+      "Summon Legion (Alt: Summon Legion) is a Homunculus S exclusive offensive skill available to Sera."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Sera summons a group of insects to attack a single target. The skill ends if the summoned monsters' HP reaches 0 or after a preset duration, whichever happens first. If the target dies or teleports, the summoned monsters will attack other targets that the Geneticist is attacking."
+    ],
+    [
+      "tr",
+      "Level | Cast Time (Fix + Var) | Summoned Monsters | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | (0.4 + 1.6)s | 3 Hornets | 20s | 60"
+    ],
+    [
+      "tr",
+      "2 | (0.6 + 1.4)s | 3 Giant Hornets | 30s | 80"
+    ],
+    [
+      "tr",
+      "3 | (0.8 + 1.2)s | 4 Giant Hornets | 40s | 100"
+    ],
+    [
+      "tr",
+      "4 | (1.0 + 1.0)s | 4 Luciola Vespas | 50s | 120"
+    ],
+    [
+      "tr",
+      "5 | (1.2 + 0.8)s | 5 Luciola Vespas | 60s | 140"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "If there isn't a valid target for Sera to switch to, more often than not, the summoned monsters will stop all actions and freeze in place. The skill must then be cast again."
+    ],
+    [
+      "li",
+      "Monsters can attack the summoned monsters via normal attacks but magical skills have no effect of them. The summoned monsters have their own HP (not visible for players) and they can die."
+    ]
+  ]
+}

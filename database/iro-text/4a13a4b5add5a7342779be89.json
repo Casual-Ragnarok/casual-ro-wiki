@@ -1,0 +1,201 @@
+{
+  "url": "https://irowiki.org/wiki/Rock_Down",
+  "revision": 82788,
+  "history": "https://irowiki.org/wiki/Rock_Down?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Rock Down"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 55 + (10 × Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 4 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5~7x7"
+    ],
+    [
+      "tr",
+      "Property | Earth"
+    ],
+    [
+      "tr",
+      "AP Generated: | 1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Arch Mage Stratum Tremor Lv. 1"
+    ],
+    [
+      "p",
+      "Rock Down (Alt: Rock Down) is a 4th class active skill available as Arch Mage."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Drops a large rock on the target and inflicts Earth elemental magic damage to the target and nearby enemies around the target."
+    ],
+    [
+      "li",
+      "Damage is increased during Climax, regardless of the Climax level used."
+    ],
+    [
+      "tr",
+      "Level | Damage | Area of Effect"
+    ],
+    [
+      "tr",
+      "MATK | Climax"
+    ],
+    [
+      "tr",
+      "1 | 600% | 850% | 5x5"
+    ],
+    [
+      "tr",
+      "2 | 1,200% | 1,700%"
+    ],
+    [
+      "tr",
+      "3 | 1,800% | 2,550%"
+    ],
+    [
+      "tr",
+      "4 | 2,400% | 3,400% | 7x7"
+    ],
+    [
+      "tr",
+      "5 | 3,000% | 4,250%"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [(Base_Damage + 5 × SPL) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400408.png Clockwise [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450401.png Speculation [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "640015.png Poenitentia Virga [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 12%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490396.png Establish [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "640027.png Iron Staff-LT [2] + 490152.png Heroic Token (Arch Mage) [1]"
+    ],
+    [
+      "li",
+      "If refine level of weapon is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 10%."
+    ]
+  ]
+}

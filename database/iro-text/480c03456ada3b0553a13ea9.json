@@ -1,0 +1,257 @@
+{
+  "url": "https://irowiki.org/wiki/Storm_Slash",
+  "revision": 83194,
+  "history": "https://irowiki.org/wiki/Storm_Slash?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Storm Slash"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 35 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.35 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Single"
+    ],
+    [
+      "tr",
+      "Weapon : | Two-Handed Sword or Two-Handed Axe"
+    ],
+    [
+      "tr",
+      "AP Generated: | 1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Dragon Knight Hack and Slash Lv. 5"
+    ],
+    [
+      "p",
+      "Storm Slash (Alt: Storm Slash) is a 4th class offensive skill available as Dragon Knight."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Cut target enemy with a flurry of slashes, hitting them up to 5 times."
+    ],
+    [
+      "li",
+      "This skill will crit based on caster's full crit stat but crit damage is halved."
+    ],
+    [
+      "li",
+      "This skill has 60% chance to inflict double damage when under the effect of Giant Growth."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Number of Hits"
+    ],
+    [
+      "tr",
+      "1 | 120% | 1"
+    ],
+    [
+      "tr",
+      "2 | 240% | 2"
+    ],
+    [
+      "tr",
+      "3 | 360% | 3"
+    ],
+    [
+      "tr",
+      "4 | 480% | 4"
+    ],
+    [
+      "tr",
+      "5 | 600% | 5"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = [(Base_Damage + 5 × POW) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450442.png Saint Knight Armor [1]"
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher, increases damage by 1% for every 3 base levels."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "600013.png Fortified Claymore [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "600041.png Execution Great Sword [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400374.png Crown of Good and Evil (Dragon Knight) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When enchanted with 312021.png Evil Spell, increases damage by 20%."
+    ],
+    [
+      "li",
+      "21063.png Solid Claymore [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 6%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311029.png Storm Slash Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 6%."
+    ],
+    [
+      "li",
+      "600014.png Poenitentia Ensis [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 12%."
+    ],
+    [
+      "li",
+      "When equipped with 400447.png Poenetentia Courage Crown [1], increases damage by 8% for every 2 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "24918.png Storm Servant Shadow Earring"
+    ],
+    [
+      "li",
+      "Increases damage by 8%."
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 2%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "313059.png Dragon Knight Stone (Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 310883.png Rune Knight Stone (Lower), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "600018.png Vivatus Fides Two-handed Sword [2] + 400226.png Helm of Faith(Rune Knight) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 15%."
+    ]
+  ]
+}

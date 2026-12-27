@@ -1,0 +1,141 @@
+{
+  "url": "https://irowiki.org/wiki/Hip_Shaker",
+  "revision": 66113,
+  "history": "https://irowiki.org/wiki/Hip_Shaker?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Hip Shaker"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5 (Selectable)"
+    ],
+    [
+      "tr",
+      "SP Cost: | 32 + (Skill Level × 3)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 9x9"
+    ],
+    [
+      "tr",
+      "Weapon : | Whip"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Dancer ) Dance Lessons Lv. 1, Amp Lv. 1"
+    ],
+    [
+      "p",
+      "Hip Shaker (Alt: Ugly Dance) is a 2nd class active skill available as Dancer and Gypsy."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Performs a dance that has a chance to drain SP of the enemies within 9x9 cells around the user. This skill can only be used in PvP environment."
+    ],
+    [
+      "tr",
+      "Level | SP Drain | Chance of Effect | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 12% | 25% | 35"
+    ],
+    [
+      "tr",
+      "2 | 14% | 30% | 38"
+    ],
+    [
+      "tr",
+      "3 | 16% | 35% | 41"
+    ],
+    [
+      "tr",
+      "4 | 18% | 40% | 44"
+    ],
+    [
+      "tr",
+      "5 | 20% | 45% | 47"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Effect changed."
+    ],
+    [
+      "li",
+      "Old: Performs a dance that will drain SP every 3 seconds of all enemies around the performer."
+    ],
+    [
+      "li",
+      "New: Performs a dance that has a chance to drain SP of the enemies within 9x9 cells around the user."
+    ],
+    [
+      "li",
+      "SP cost increased."
+    ],
+    [
+      "li",
+      "Old: 20 + (Skill Level × 3)"
+    ],
+    [
+      "li",
+      "New: 32 + (Skill Level × 3)"
+    ],
+    [
+      "li",
+      "0.3 seconds global delay of skills added."
+    ],
+    [
+      "li",
+      "5 seconds cooldown added."
+    ],
+    [
+      "li",
+      "Area of effect increased from 7x7 to 9x9."
+    ]
+  ]
+}

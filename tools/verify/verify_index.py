@@ -19,6 +19,23 @@ assert lookup('ra:map:普隆德拉')['npc_and_portal_count']>100
 assert lookup('map:普隆德拉')['shops']==lookup('map:prontera')['shops']
 assert find_npc('卡普拉','普隆德拉')==find_npc('卡普拉','prontera')
 assert item_sources(501,'普隆德拉')==item_sources(501,'prontera')
+wood=item_sources(6008,'int_land')['quest_drops']
+assert len(wood)==1 and wood[0]['requires_active_quest']==21008
+assert wood[0]['mob']=='2401' and wood[0]['rate']==10000
+assert not item_sources(6008,'prontera').get('quest_drops')
+assert wood[0] in lookup('ra:item:6008')['quest_drops']
+assert wood[0] in lookup('ra:monster:2401')['quest_drops']
+assert all(r['mob']!='2401' for r in lookup('ra:item:6008')['drops'])
+for stone in range(994,998):
+    offers=item_sources(stone,'einbech')['optional_shops']
+    assert [(r['x'],r['y'],r['unit_price'],r['requires_loaded']) for r in offers]==[(86,101,3000,True)]
+for arrow in (1754,1755,1756):
+    assert item_sources(arrow,'izlude')['optional_shops'][0]['unit_price']==1
+    page=item_sources(arrow,'yuno_in01')
+    assert any(r['op']=='dialogue_sale' and r['value']=='5' and r['dialogue']['menu']=='购买箭矢' for r in page['rows'])
+    assert all(r['map'] for r in item_sources(arrow)['shop_callers']['rows'])
+    sellers=page['shop_callers']['rows']
+    assert [(s['shop'],s['x'],s['y'],s['unit_price']) for s in sellers]==[('Arrow_Archer',99,26,5)]
 assert transfers('普隆德拉','普隆德拉南门')==transfers('prontera','prt_fild08')
 try:lookup('ra:map:吉芬旷野')
 except ValueError as e:assert 'gef_fild' in str(e)

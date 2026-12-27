@@ -1,0 +1,221 @@
+{
+  "url": "https://irowiki.org/wiki/Red_Flame_Cannon",
+  "revision": 82645,
+  "history": "https://irowiki.org/wiki/Red_Flame_Cannon?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Red Flame Cannon"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 42 + (2 × Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | None"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.7 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5~7x7"
+    ],
+    [
+      "tr",
+      "Property | Fire"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 1000566.png Haze of Prominence"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "None"
+    ],
+    [
+      "p",
+      "Red Flame Cannon (Alt: Red Flame Cannon) is a 3rd expanded class active skill available as Shinkiro and Shiranui."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Uses a 1000566.png Haze of Prominence to emit powerful flames from the target which inflicts Fire elemental magical damage to the target and its surroundings."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the Darkening Cannon level, the caster's Base Level and SPL."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Bonus Damage (Darkening Cannon Lvl) Multiplier | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 1,250 | 50 | 5x5"
+    ],
+    [
+      "tr",
+      "2 | 1,800 | 100"
+    ],
+    [
+      "tr",
+      "3 | 2,350 | 150"
+    ],
+    [
+      "tr",
+      "4 | 2,900 | 200"
+    ],
+    [
+      "tr",
+      "5 | 3,450 | 250"
+    ],
+    [
+      "tr",
+      "6 | 4,000 | 300 | 7x7"
+    ],
+    [
+      "tr",
+      "7 | 4,550 | 350"
+    ],
+    [
+      "tr",
+      "8 | 5,100 | 400"
+    ],
+    [
+      "tr",
+      "9 | 5,650 | 450"
+    ],
+    [
+      "tr",
+      "10 | 6,200 | 500"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [((Base_Damage + ((Darkening Cannon Lvl) x Bonus Damage Multiplier)) + 5 x SPL) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "510053.png Fortified Dagger [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 4%."
+    ],
+    [
+      "li",
+      "510050.png Solid Dagger [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "650033.png Devil Claw [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400386.png Crown of Good and Evil (Shinkiro & Shiranui) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When headgear is enchanted with 312021.png Evil Spell, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Costume"
+    ],
+    [
+      "li",
+      "312399.png Shiranui Stone (Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 311915.png Oboro Stone (Upper), increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "450389.png Mercury Suit-LT [1] + 4248.png Ancient Mummy Card"
+    ],
+    [
+      "li",
+      "Increases damage by 25%."
+    ],
+    [
+      "li",
+      "510057.png Poenitentia Jana [2] + 400603.png Poenetentia Spirit Crown [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increases damage by 10%."
+    ]
+  ]
+}

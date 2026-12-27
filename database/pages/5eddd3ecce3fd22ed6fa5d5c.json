@@ -1,0 +1,142 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Applications",
+      "anchor": "Applications"
+    },
+    {
+      "title": "PvM",
+      "anchor": "PvM"
+    },
+    {
+      "title": "PvP",
+      "anchor": "PvP"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "ASPD",
+    "Status_Icons",
+    "Swordman",
+    "Super_Novice",
+    "Mercenary_System",
+    "DEF",
+    "ATK",
+    "Def",
+    "Undead",
+    "Boss_Protocol",
+    "Monster",
+    "Storm_Gust",
+    "Status_Effects",
+    "Fiber_Lock",
+    "Ice_Wall",
+    "Teleport",
+    "Autocast",
+    "PvP",
+    "War_of_Emperium",
+    "Accessories",
+    "Sacrifice",
+    "Levels",
+    "Holy",
+    "Fire"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/6/6b/Provoke.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Provoke.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/60/Provoke_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Provoke_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2c/I_Provoke.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Provoke.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Provoke",
+  "revision": 50376,
+  "fetched": "2026-12-26T19:03:47+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "(Skill Level + 3)"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "ASPD"
+      ],
+      [
+        "",
+        "Duration",
+        "30 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Range",
+        "9 cells"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1230": "Ice Pick",
+      "13414": "Elemental Sword",
+      "4077": "Phen carded",
+      "4141": "Evil Druid",
+      "606": "Aloevera",
+      "5116": "Banana Hat",
+      "5737": "Potted Muka Hat"
+    }
+  }
+}

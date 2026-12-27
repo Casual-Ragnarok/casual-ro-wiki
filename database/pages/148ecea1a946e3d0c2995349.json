@@ -1,0 +1,156 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Acolyte",
+    "Angelus",
+    "Priest",
+    "Increase_SP_Recovery",
+    "Impositio_Manus",
+    "Transcendent",
+    "High_Priest",
+    "DEF",
+    "Kyrie_Eleison",
+    "Kaite",
+    "War_of_Emperium",
+    "Tarot_Card_of_Fate",
+    "MDEF",
+    "Lighthalzen",
+    "Equipment_Sets",
+    "Masquerade-Groomy"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/e/e1/Assumptio.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Assumptio.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2f/Assumptio_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Assumptio_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/97/I_Assumptio.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Assumptio.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/1/1b/Assumptiodefense.png/200px-Assumptiodefense.png",
+      "alt": "Effects of Assumptio on physical defense",
+      "section": "Notes",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Assumptiodefense.png",
+      "variants": "/w/images/thumb/1/1b/Assumptiodefense.png/400px-Assumptiodefense.png 2x",
+      "original": "https://irowiki.org/w/images/1/1b/Assumptiodefense.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/7/7a/Assumptiomdef.png/200px-Assumptiomdef.png",
+      "alt": "Effects of Assumptio on magic defense",
+      "section": "Notes",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Assumptiomdef.png",
+      "variants": "/w/images/thumb/7/7a/Assumptiomdef.png/400px-Assumptiomdef.png 2x",
+      "original": "https://irowiki.org/w/images/7/7a/Assumptiomdef.png"
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Assumptio",
+  "revision": 68801,
+  "fetched": "2026-12-26T18:56:47+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "10 + (Skill Level × 10)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "[0.1 + (Skill Level × 0.1)] seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "[0.4 + (Skill Level × 0.4)] seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "(Skill Level × 20) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Player or Caster"
+      ],
+      [
+        "",
+        "Range",
+        "9 cells"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "5225": "Parade Hat",
+      "28900": "Royal Guard Shield",
+      "4363": "High Priest Card",
+      "28492": "Thieves' Guide Vol. 1"
+    }
+  }
+}

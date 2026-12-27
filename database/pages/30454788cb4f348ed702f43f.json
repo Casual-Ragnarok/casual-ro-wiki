@@ -1,0 +1,74 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Known by",
+      "anchor": "Known_by"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Status_Effects",
+    "Monster"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/7/7f/NPC_Skill_Icon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:NPC_Skill_Icon.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/NPC_WIDEFREEZE",
+  "revision": 47885,
+  "fetched": "2026-12-26T18:30:08+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Area",
+        "5x5 ~ 29x29"
+      ],
+      [
+        "",
+        "Status",
+        "Frozen"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "monster": {
+      "1251": "Stormy Knight",
+      "1252": "Hatii",
+      "1779": "Ktullanux",
+      "1956": "Naght Sieger"
+    }
+  }
+}

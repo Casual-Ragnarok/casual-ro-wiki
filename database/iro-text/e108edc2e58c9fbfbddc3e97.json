@@ -1,0 +1,117 @@
+{
+  "url": "https://irowiki.org/wiki/Fire_Expansion",
+  "revision": 78635,
+  "history": "https://irowiki.org/wiki/Fire_Expansion?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "tr",
+      "Fire Expansion"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 25 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | See Table"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Catalyst: | See Table"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Geneticist ) Demonic Fire Lv. 3"
+    ],
+    [
+      "p",
+      "Fire Expansion (Alt: Fire Expansion) is a 3rd class offensive skill available as Geneticist."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Throws an object on an active sea of Demonic Fire. It causes various effects depending on the thrown object."
+    ],
+    [
+      "tr",
+      "Level | Catalyst | Effects on Demonic Fire | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 6216.png 1 Oil Bottle | Increases magic damage additively by [INT + Job_Lv]% | Extends by 10 seconds | 30"
+    ],
+    [
+      "tr",
+      "2 | 6213.png 1 Explosive Powder | Inflicts Fire elemental magic damage by [INT × 10]% | Skill ends | 35"
+    ],
+    [
+      "tr",
+      "3 | 6214.png 1 Smoke Powder | Becomes Purple Gas: Reduces ranged damage by 50% and melee damage by 15% Increases flee rate by 20%. | Lasts [(Demonic_Fire_Lv + 1) × 4] seconds | 40"
+    ],
+    [
+      "tr",
+      "4 | 6215.png 1 Tear Gas | Becomes Gray Smoke: Reduces flee and hit rates by 50%. Drains 5% of Max HP every 2 seconds. Forces the use of /cry emote every 3 seconds. | Lasts [(Demonic_Fire_Lv + 1) × 5] seconds | 45"
+    ],
+    [
+      "tr",
+      "5 | 7136.png 1 Acid Bottle | Becomes Acid Bomb : Uses Level 5 if not learned by the caster, otherwise uses highest Level learned. | Skill ends | 50"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The expanded Acid Bomb ignores PvP reduction, and Target DEF of Acid Bomb. Latest update makes ranged reduction applicable."
+    ],
+    [
+      "li",
+      "When used in this way, Acid Bomb becomes a Magic skill. Therefore it can be reflected with a Maya carded shield or nullified with a Golden Thiefbug carded shield."
+    ],
+    [
+      "li",
+      "08/26/2024 Level 5 is currently broken and deals insignificant damage."
+    ]
+  ]
+}

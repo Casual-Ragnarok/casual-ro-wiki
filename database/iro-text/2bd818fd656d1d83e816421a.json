@@ -1,0 +1,281 @@
+{
+  "url": "https://irowiki.org/wiki/Noon_Blast",
+  "revision": 86941,
+  "history": "https://irowiki.org/wiki/Noon_Blast?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Noon Blast"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20 + (4 × Skill Level)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.7 seconds"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3~7x7"
+    ],
+    [
+      "tr",
+      "AP Generated: | 2"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Rising Sun Lv. 1"
+    ],
+    [
+      "p",
+      "Noon Blast (Alt: Noon Blast) is a 4th Expanded class active skill available as Sky Emperor."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflict physical damage to the target and all enemies around it. Damage is additionally increased according to the Sky Mastery level, the caster's Base Level and POW."
+    ],
+    [
+      "li",
+      "Can only be used during the Sunrise or Noon effect."
+    ],
+    [
+      "li",
+      "If the Noon effect is active, it applies half of the total Critical Damage based on the caster's Critical chance."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Sky Mastery Multiplier | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 2,400% | 5 | 3x3"
+    ],
+    [
+      "tr",
+      "2 | 3,300% | 10"
+    ],
+    [
+      "tr",
+      "3 | 4,200% | 15 | 5x5"
+    ],
+    [
+      "tr",
+      "4 | 5,100% | 20"
+    ],
+    [
+      "tr",
+      "5 | 6,000% | 25 | 7x7"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + (Sky Mastery Lvl × Multiplier) + 5 × POW) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "540055.png Furious Crown (Sky Emperor) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 4%."
+    ],
+    [
+      "li",
+      "When equipped with 540087.png Furious Sun Book [2], increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "540043.png Relapse Book [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "540087.png Furious Sun Book [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If user's base level is 220 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "540055.png Origin of Life [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400387.png Crown of Good and Evil (Sky Emperor) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When helmet is enchanted with 312014.png Good Spell, increases damage by 15%."
+    ],
+    [
+      "li",
+      "540042.png Wicked Book [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 6%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311051.png Noon Blast Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If Grade D or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If Grade B or higher, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If Grade A or higher, increases damage by 6%."
+    ],
+    [
+      "li",
+      "540124.png Polluted Grimoire [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduce cooldown by 0.7 seconds."
+    ],
+    [
+      "h4",
+      "Costumes"
+    ],
+    [
+      "li",
+      "312476.png Sky Emperor Stone (Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 311461.png Star Emperor Stone (Middle), increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "540048.png One Sky One Sun-LT [2] + 490187.png Heroic Token (Sky Emperor) [1]"
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

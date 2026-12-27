@@ -1,0 +1,441 @@
+{
+  "url": "https://irowiki.org/wiki/Bowling_Bash",
+  "revision": 78816,
+  "history": "https://irowiki.org/wiki/Bowling_Bash?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Bowling Bash"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10 (Selectable)"
+    ],
+    [
+      "tr",
+      "SP Cost: | (Skill Level + 12)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.35 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 second"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Knock Back: | 5 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Swordman Bash Lv. 10 Magnum Break Lv. 3 Two-Handed Sword Mastery Lv. 5 Knight Twohand Quicken Lv. 10 Counter Attack Lv. 5"
+    ],
+    [
+      "p",
+      "Bowling Bash (Alt: Bowling Bash) is a 2nd class offensive skill available as Knight, Lord Knight and some Mercenaries."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Strikes a single target with a smashing blow, where each strike will inflict physical damage individually to all enemies within the area of effect and push them backwards."
+    ],
+    [
+      "tr",
+      "Level | Damage (ATK) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 140% | 13"
+    ],
+    [
+      "tr",
+      "2 | 180% | 14"
+    ],
+    [
+      "tr",
+      "3 | 220% | 15"
+    ],
+    [
+      "tr",
+      "4 | 260% | 16"
+    ],
+    [
+      "tr",
+      "5 | 300% | 17"
+    ],
+    [
+      "tr",
+      "6 | 340% | 18"
+    ],
+    [
+      "tr",
+      "7 | 380% | 19"
+    ],
+    [
+      "tr",
+      "8 | 420% | 20"
+    ],
+    [
+      "tr",
+      "9 | 460% | 21"
+    ],
+    [
+      "tr",
+      "10 | 500% | 22"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The cast time cannot be interrupted."
+    ],
+    [
+      "li",
+      "Even when used with a bow on a Rogue class, the skill is still considered Melee. Hence it is not blocked by Pneuma, does not consume arrows and some effects such as the bonus for equipping a Fire Arrow with Burning Bow will not apply."
+    ],
+    [
+      "li",
+      "The knockback effect will move the target into the direction the user has last moved or faced toward. When turning away from a target and then performing the skill, it results in the opposite effect where the target becomes drawn to the user."
+    ],
+    [
+      "li",
+      "The knockback effect is applied before inflicting damage. Due to this, Safety Wall does not block the skill."
+    ],
+    [
+      "li",
+      "Number of hit will change depends on weapon used."
+    ],
+    [
+      "li",
+      "Two-handed sword: number of hit will depends on number of targets."
+    ],
+    [
+      "li",
+      "1 target: 2 hits"
+    ],
+    [
+      "li",
+      "2 ~ 3 targets: 3 hits"
+    ],
+    [
+      "li",
+      ">4 targets: 4 hits"
+    ],
+    [
+      "li",
+      "Any weapon beside two-handed sword: skill will always deal 2 hits."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "This is one of two area skills a Knight can learn, the other being Brandish Spear. Unlike Brandish Spear however, this skill does not have weapon restriction. When used with two-handed swords, it inflicts more damage than Brandish Spear, although with a smaller area of effect. On a Knights with high STR stats, this skill will be outdamaged by Brandish Spear which scale off STR."
+    ],
+    [
+      "li",
+      "In PvP environments, Knights may be requested to tank and spread status effects instead of inflict damage. For this purpose, this skill has a small area of effect, making it less efficient for spreading status effects. This skill is still able to deal damage, and is useful for knocking back and scattering opponents."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "18930.png Gorilla Model Hat [1]"
+    ],
+    [
+      "li",
+      "Bowling BashLv. 1; 2% chance to autocast on target when physically attacking."
+    ],
+    [
+      "li",
+      "2678.png Ring of Flame Lord"
+    ],
+    [
+      "li",
+      "Bowling BashLv. 5; 2% chance to autocast on target when physically attacking."
+    ],
+    [
+      "li",
+      "4163.png Gryphon Card"
+    ],
+    [
+      "li",
+      "Bowling BashLv. 5; 1% chance to autocast on target when physically attacking."
+    ],
+    [
+      "li",
+      "480369.png Scarlet Hero Manteau [1]"
+    ],
+    [
+      "li",
+      "Bowling BashLv. 10; Usable."
+    ],
+    [
+      "h4",
+      "Super Novice Only"
+    ],
+    [
+      "li",
+      "500007.png Hypocrisy Machine [3]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, enables usage of Bowling Bash with same skill level as that of Sword Mastery."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "13421.png Ruber [1]"
+    ],
+    [
+      "li",
+      "Has 0.5% chance to increase damage by 20% for 15 seconds when physically attacking a target."
+    ],
+    [
+      "li",
+      "1188.png Veteran Sword [1]"
+    ],
+    [
+      "li",
+      "When learnt Bowling BashLv. 10, increases damage by 50%."
+    ],
+    [
+      "li",
+      "21051.png Volar [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "480369.png Scarlet Hero Manteau [1]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher and worn by character with base level 99 or lower -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "Increases damage by 50%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "28596.png Toy Ring [1]"
+    ],
+    [
+      "li",
+      "For every 5 base levels, increases damage by 3%."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "4427.png Sword Guardian Card"
+    ],
+    [
+      "li",
+      "If compounded to a Sword or Two Handed Sword, increases damage by 25%."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "24269.png Knight Shadow Armor"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 20%."
+    ],
+    [
+      "li",
+      "For every refine level, reduces SP cost by 3%."
+    ],
+    [
+      "li",
+      "When equipped with 24256.png Knight Shadow Shoes, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "310259.png Lord Knight Stone II (Middle)"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "???"
+    ],
+    [
+      "li",
+      "0.8 seconds cooldown added. (iRO custom change, skill have no cooldown in kRO)"
+    ],
+    [
+      "li",
+      "December 9th, 2010"
+    ],
+    [
+      "li",
+      "Cooldown reduced from 0.8 seconds to 0.5 seconds. (iRO custom change, skill have no cooldown in kRO)"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Number of hits changed."
+    ],
+    [
+      "li",
+      "Old: 2 hits"
+    ],
+    [
+      "li",
+      "New: Depends on weapon used."
+    ],
+    [
+      "li",
+      "Two-handed sword: number of hit will depends on number of targets."
+    ],
+    [
+      "li",
+      "1 target: 2 hits"
+    ],
+    [
+      "li",
+      "2 ~ 3 targets: 3 hits"
+    ],
+    [
+      "li",
+      ">4 targets: 4 hits"
+    ],
+    [
+      "li",
+      "Any weapon beside two-handed sword: skill will always deal 2 hits."
+    ],
+    [
+      "li",
+      "0.35 seconds variable casting time removed."
+    ],
+    [
+      "li",
+      "Area of effects increased from 3x3 to 5x5."
+    ],
+    [
+      "li",
+      "Knockback increased from 1 cells to 5 cells."
+    ],
+    [
+      "li",
+      "Cooldown increased."
+    ],
+    [
+      "li",
+      "kRO (changed on November 28th, 2018):"
+    ],
+    [
+      "li",
+      "Old: 0 seconds."
+    ],
+    [
+      "li",
+      "New: 1 second."
+    ],
+    [
+      "li",
+      "iRO:"
+    ],
+    [
+      "li",
+      "Old: 0.5 seconds."
+    ],
+    [
+      "li",
+      "New: 1 second."
+    ],
+    [
+      "li",
+      "Gutterline feature removed."
+    ]
+  ]
+}

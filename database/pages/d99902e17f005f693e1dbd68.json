@@ -1,0 +1,121 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Summoner",
+    "Fresh_Shrimp",
+    "Doram",
+    "Tasty_Shrimp_Party"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/2/28/Bunch_of_Shrimp.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Bunch_of_Shrimp.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Bunch_of_Shrimp_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3a/I_Bunch_of_Shrimp.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Bunch_of_Shrimp.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Bunch_of_Shrimp",
+  "revision": 64334,
+  "fetched": "2026-12-26T18:42:07+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, fixed"
+      ],
+      [
+        "",
+        "SP Cost",
+        "40 + (Skill Level x 4)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "[6 - (Skill Level)] seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Cooldown",
+        "10 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "[30 + (Skill Level x 30)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Shrimp"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "567": "Shrimp",
+      "22210": "Fluffy Fish Shoes"
+    }
+  }
+}

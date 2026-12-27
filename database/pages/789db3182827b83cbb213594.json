@@ -1,0 +1,418 @@
+{
+  "sections": [
+    {
+      "title": "Overview",
+      "anchor": "Overview"
+    },
+    {
+      "title": "Instance Info",
+      "anchor": "Instance_Info"
+    },
+    {
+      "title": "Monsters",
+      "anchor": "Monsters"
+    },
+    {
+      "title": "Walkthrough",
+      "anchor": "Walkthrough"
+    },
+    {
+      "title": "Boss' Abilties and Stage Mechanics",
+      "anchor": "Boss'_Abilties_and_Stage_Mechanics"
+    },
+    {
+      "title": "Vending Machine",
+      "anchor": "Vending_Machine"
+    },
+    {
+      "title": "Circlet of Time",
+      "anchor": "Circlet_of_Time"
+    },
+    {
+      "title": "Circlet of Time Enchantment",
+      "anchor": "Circlet_of_Time_Enchantment"
+    },
+    {
+      "title": "Card Trade",
+      "anchor": "Card_Trade"
+    },
+    {
+      "title": "Cards",
+      "anchor": "Cards"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Instance",
+    "HIT",
+    "Flee"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/b/b4/Clockimportant.png/30px-Clockimportant.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Clockimportant.png",
+      "variants": "/w/images/thumb/b/b4/Clockimportant.png/60px-Clockimportant.png 2x",
+      "original": "https://irowiki.org/w/images/b/b4/Clockimportant.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/25864.png",
+      "alt": "25864.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/25865.png",
+      "alt": "25865.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/25866.png",
+      "alt": "25866.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/glast_01.png",
+      "alt": "glast_01.png",
+      "section": "Overview",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20574.png",
+      "alt": "20574.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20576.png",
+      "alt": "20576.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20577.png",
+      "alt": "20577.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20578.png",
+      "alt": "20578.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20575.png",
+      "alt": "20575.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20573.png",
+      "alt": "20573.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/monster/20572.png",
+      "alt": "20572.png",
+      "section": "Monsters",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/27384.png",
+      "alt": "27384.png",
+      "section": "Card Trade",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/25866.png",
+      "alt": "25866.png",
+      "section": "Card Trade",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/27385.png",
+      "alt": "27385.png",
+      "section": "Card Trade",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/25866.png",
+      "alt": "25866.png",
+      "section": "Card Trade",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27384.png",
+      "alt": "27384.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27385.png",
+      "alt": "27385.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27386.png",
+      "alt": "27386.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27387.png",
+      "alt": "27387.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27382.png",
+      "alt": "27382.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4604.png",
+      "alt": "4604.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27383.png",
+      "alt": "27383.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4601.png",
+      "alt": "4601.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/4602.png",
+      "alt": "4602.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/59/Card.png",
+      "alt": "Card",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/card/27381.png",
+      "alt": "27381.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "25864": "Sealed Circlet of Time",
+        "25865": "Temporal Gemstone",
+        "25866": "Temporal Spell"
+      },
+      "condition": "Varied amounts of: Sealed Circlet of Time Temporal Gemstone Temporal Spell"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Old_Glast_Heim:_Challenge_Mode",
+  "revision": 85510,
+  "fetched": "2026-12-26T18:17:05+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "170"
+      ],
+      [
+        "Requirements",
+        "Party",
+        "1+ Members"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "MVPs Phantom Amdarais Phantom Himmelmez"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Varied amounts of: Sealed Circlet of Time Temporal Gemstone Temporal Spell"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "glast_01",
+      139,
+      285
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "20573": "Phantom Amdarais",
+      "20572": "Phantom Himmelmez"
+    },
+    "item": {
+      "25864": "Sealed Circlet of Time",
+      "25865": "Temporal Gemstone",
+      "25866": "Temporal Spell",
+      "27384": "Mutating White Knight Card",
+      "27385": "Mutating Khalitzburg Card",
+      "27386": "Cursed Raydric Card",
+      "27387": "Cursed Raydric Archer Card",
+      "27382": "Prime Corruption Root Card",
+      "4604": "Corruption Root H Card",
+      "27383": "Phantom of Amdarais Card",
+      "4601": "Amdarais Card",
+      "4602": "Amdarais H Card",
+      "27381": "Phantom of Himmelmez Card"
+    }
+  }
+}

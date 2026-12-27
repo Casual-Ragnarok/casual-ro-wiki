@@ -12,6 +12,7 @@ EXTRA = 'Rebirth_Walkthrough Snowysnow_Quest Rebirth Super_Novice_Expansion_Ques
 
 
 def extract(html, url):
+    source_url=url
     doc = BeautifulSoup(html, 'html.parser')
     notice = doc.select_one('#footer-info-copyright')
     if not notice or 'GNU Free Documentation License 1.3 or later' not in notice.get_text():
@@ -51,9 +52,16 @@ def extract(html, url):
                 buf.append(t.get_text())
         flush()
     walk(body)
+    # MediaWiki redirects can land on a category with an empty article body.
+    members=doc.select('#mw-pages .mw-category-group li a[href^="/wiki/"]')
+    if not blocks and members:
+        if doc.select_one('#mw-pages a[href*="pagefrom="]'):
+            raise ValueError('paginated category requires review')
+        blocks=[['li',clean(a.get_text())] for a in members]
+        url=doc.select_one('link[rel="canonical"]')['href']
     if not blocks:
         raise ValueError('empty')
-    return dict(url=url, revision=int(rev[1]), history=url+'?action=history',
+    return dict(url=source_url, revision=int(rev[1]), history=url+'?action=history',
                 license='GFDL-1.3-or-later', author='iRO Wiki contributors', blocks=blocks)
 
 

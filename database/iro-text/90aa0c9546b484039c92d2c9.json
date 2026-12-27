@@ -1,0 +1,205 @@
+{
+  "url": "https://irowiki.org/wiki/Hasty_Fire_in_the_Hole",
+  "revision": 87213,
+  "history": "https://irowiki.org/wiki/Hasty_Fire_in_the_Hole?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Hasty Fire in the Hole"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 47 + (3 × Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5~9x9"
+    ],
+    [
+      "tr",
+      "Ammunition | 3 1000564.png Throwing Grenade"
+    ],
+    [
+      "tr",
+      "AP Generated: | 3"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Night Watch Basic Grenade Lv. 3"
+    ],
+    [
+      "p",
+      "Hasty Fire in the Hole (Alt: Hasty Fire in the Hole) is a 3rd Expanded class active skill available as Night Watch."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Throws 3 grenades towards the ground in a row, inflicting ranged physical damage to targets within the range."
+    ],
+    [
+      "li",
+      "The thrown grenade explodes 3 times with an interval of 0.3 seconds."
+    ],
+    [
+      "li",
+      "Element of the Grenade changes based on Grenade Fragment."
+    ],
+    [
+      "h3",
+      "Area of Effect"
+    ],
+    [
+      "tr",
+      "Grenade Order | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 5x5"
+    ],
+    [
+      "tr",
+      "2 | 7x7"
+    ],
+    [
+      "tr",
+      "3 | 9x9"
+    ],
+    [
+      "h3",
+      "Damage"
+    ],
+    [
+      "tr",
+      "Level | Base Damage per hit ( ATK ) | Grenade Mastery Multiplier | Hits"
+    ],
+    [
+      "tr",
+      "1 | 3,000% | 20 | 3"
+    ],
+    [
+      "tr",
+      "2 | 4,500%"
+    ],
+    [
+      "tr",
+      "3 | 6,000%"
+    ],
+    [
+      "tr",
+      "4 | 7,500%"
+    ],
+    [
+      "tr",
+      "5 | 9,000%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + (Grenade Mastery x Multiplier) + 5 × CON) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "810026.png Screaming Rifle [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400395.png Crown of Good and Evil (Night Watch - Rifle) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 312021.png Evil Spell, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "810009.png Master Soul Rifle-LT [2] + 490185.png Heroic Token (Night Watch) [1]"
+    ],
+    [
+      "li",
+      "If refine level of weapon is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 10%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

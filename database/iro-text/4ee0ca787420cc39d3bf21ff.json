@@ -1,0 +1,177 @@
+{
+  "url": "https://irowiki.org/wiki/Tarot_Card_of_Fate",
+  "revision": 68321,
+  "history": "https://irowiki.org/wiki/Tarot_Card_of_Fate?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Tarot Card of Fate"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 40"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Archer ) Improve Concentration Lv. 10, ( Bard ) Unchained Serenade Lv. 3, ( Dancer ) Hip Shaker Lv. 3"
+    ],
+    [
+      "p",
+      "Tarot Card of Fate (Alt: Tarot Card of Fate) is a Transcendent 2nd class active skill available as Minstrel and Gypsy."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Draws a tarot card over a single target, which has a chance of triggering a special effect depending on the card drawn."
+    ],
+    [
+      "tr",
+      "Level | Chance of Effect"
+    ],
+    [
+      "tr",
+      "1 | 8%"
+    ],
+    [
+      "tr",
+      "2 | 16%"
+    ],
+    [
+      "tr",
+      "3 | 24%"
+    ],
+    [
+      "tr",
+      "4 | 32%"
+    ],
+    [
+      "tr",
+      "5 | 40%"
+    ],
+    [
+      "h2",
+      "List of Cards"
+    ],
+    [
+      "tr",
+      "Depiction | Card Name | Effect"
+    ],
+    [
+      "tr",
+      " | The Fool | Reduces target's SP to 0."
+    ],
+    [
+      "tr",
+      " | The Magician | Halves target's magic attack for 30 seconds."
+    ],
+    [
+      "tr",
+      " | The High Priestess | Removes all benefits of the target."
+    ],
+    [
+      "tr",
+      " | The Chariot | Inflicts 1,000 fixed damage and randomly breaks one of target's armors."
+    ],
+    [
+      "tr",
+      " | Strength | Halves target's attack for 30 seconds."
+    ],
+    [
+      "tr",
+      " | The Lovers | Teleports the target to a random location on the same map and heal the user by 2,000 HP."
+    ],
+    [
+      "tr",
+      " | Wheel of Fortune | Randomly causes the effects of two other tarot cards."
+    ],
+    [
+      "tr",
+      " | The Hanged Man | Leaves the target frozen , petrified or stopped ."
+    ],
+    [
+      "tr",
+      " | Temperance | Leaves the target confused for 30 seconds."
+    ],
+    [
+      "tr",
+      " | The Devil | Inflicts 6,666 fixed damage, halves attack and magic attack for 30 seconds and leaves the target cursed ."
+    ],
+    [
+      "tr",
+      " | Death | Leaves the target cursed , in coma , and poisoned ."
+    ],
+    [
+      "tr",
+      " | The Tower | Inflicts 4,444 fixed damage to the target."
+    ],
+    [
+      "tr",
+      " | The Star | Leaves the target stunned for 5 seconds."
+    ],
+    [
+      "tr",
+      " | The Sun | Drops target's attack , magic attack , defense , Hit rate and Flee rate by 20% for 30 seconds."
+    ],
+    [
+      "h2",
+      "Notes"
+    ],
+    [
+      "li",
+      "The target cannot reduce the chance of effect of this skill, but its resistance to Status Effects (e.g. Curse, Poison, Stone, etc.) is taken into account."
+    ],
+    [
+      "li",
+      "Should this skill fail, the SP Cost is not applied but Cast Delay is."
+    ],
+    [
+      "li",
+      "Since the damage of some tarot cards is fixed, it bypasses Pneuma and is not reduced in the War of Emperium."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

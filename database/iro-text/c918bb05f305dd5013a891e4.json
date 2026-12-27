@@ -1,0 +1,301 @@
+{
+  "url": "https://irowiki.org/wiki/Lava_Slide",
+  "revision": 63743,
+  "history": "https://irowiki.org/wiki/Lava_Slide?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Lava Slide"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 35 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 5.0 ~ 3.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Duration: | [6 + (Skill Level × 2)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 7 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3 ~ 9x9"
+    ],
+    [
+      "tr",
+      "Property | Fire"
+    ],
+    [
+      "tr",
+      "Status | Burning"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Dieter ) Level 109"
+    ],
+    [
+      "p",
+      "Lava Slide (Alt: Lava Slide) is a Homunculus S exclusive offensive skill available to Dieter."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Commands Dieter to place a lava slide in a set area around the targeted location that will inflict Fire property Physical Damage every 2 seconds. Each hit has a chance of leaving enemies burning."
+    ],
+    [
+      "tr",
+      "Level | Chance of Effect | Cast Time | Area of Effect | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "Fixed | Variable"
+    ],
+    [
+      "tr",
+      "1 | 5% | 1s | 5.0s | 3x3 | 8s | 40"
+    ],
+    [
+      "tr",
+      "2 | 10% | 10s | 45"
+    ],
+    [
+      "tr",
+      "3 | 20% | 12s | 50"
+    ],
+    [
+      "tr",
+      "4 | 25% | 4.5s | 5x5 | 14s | 55"
+    ],
+    [
+      "tr",
+      "5 | 30% | 16s | 60"
+    ],
+    [
+      "tr",
+      "6 | 30% | 18s | 65"
+    ],
+    [
+      "tr",
+      "7 | 25% | 4.0s | 7x7 | 20s | 70"
+    ],
+    [
+      "tr",
+      "8 | 30% | 22s | 75"
+    ],
+    [
+      "tr",
+      "9 | 30% | 24s | 80"
+    ],
+    [
+      "tr",
+      "10 | 30% | 3.5s | 9x9 | 26s | 85"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Only one instance of this skill can be active at a time."
+    ],
+    [
+      "li",
+      "The skill ends when 5 separate hit attempts have been dealt."
+    ],
+    [
+      "li",
+      "The moment an enemy enters the Area of Effect of this skill, it is considered for a hit attempt."
+    ],
+    [
+      "li",
+      "Attempts that miss, or fail due to being blocked or the target being out of line of sight, still count toward the skill's five-attempt limit."
+    ],
+    [
+      "li",
+      "This skill inflicts Ranged Damage if the target is more than 4 cells away from Dieter, so it can be blocked by Pneuma. Otherwise it inflicts Melee Damage which can be blocked by Safety Wall instead."
+    ],
+    [
+      "li",
+      "The damage is part Fire property and part Null property."
+    ],
+    [
+      "li",
+      "Only targets in Dieter's line of sight can be successfully hit."
+    ],
+    [
+      "li",
+      "Every hit attempt on an enemy makes them ineligible for further attempts for two seconds. Therefore, it is not possible for a target to be hit by more than one instance of this skill at the same time. In other words, multiple instances of this skill do not stack."
+    ],
+    [
+      "li",
+      "If an enemy is in the Area of Effect of multiple instances of this skill, the instance with the lowest ID number has priority. Even if the instance with the highest priority misses, the target is nonetheless granted the two-second immunity and cannot be hit by any other instance of this skill during this time."
+    ],
+    [
+      "li",
+      "After an instance of this skill has made five hit attempts, it will expire at the end of the current \"frame\"; however, it will continue to process all remaining eligible and in-range targets in the current frame. Thus, one instance of this skill can hit more than five enemies before it disappears."
+    ],
+    [
+      "li",
+      "If even one cell of the Area of Effect is swept (for example by Ganbantein or Crazy Vines), the entire instance disappears."
+    ],
+    [
+      "li",
+      "Magnetic Earth does not remove this skill unless it covers the cell on which the skill was cast. While this skill cannot be cast over Magnetic Earth, it can be centered on a nearby unprotected cell to splash targets near the edge."
+    ],
+    [
+      "h2",
+      "Known Bugs"
+    ],
+    [
+      "li",
+      "A homunculus can have more than one instance of this skill active at once. If those instances then disappear before another one can be cast, the homunculus may become bugged and unable to cast any more instances of this skill until it is vaporized and resummoned."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "February 3rd, 2020"
+    ],
+    [
+      "li",
+      "Level increased from 5 to 10."
+    ],
+    [
+      "li",
+      "Chance to burning changed."
+    ],
+    [
+      "li",
+      "Old: (Skill Level x 10)%"
+    ],
+    [
+      "li",
+      "New: (Skill Level x 5)%"
+    ],
+    [
+      "li",
+      "Variable casting time changed."
+    ],
+    [
+      "li",
+      "Old: [5.5 − (Skill Level × 0.5)] seconds"
+    ],
+    [
+      "li",
+      "New: 5.0 ~ 3.5 seconds"
+    ],
+    [
+      "li",
+      "SP cost changed."
+    ],
+    [
+      "li",
+      "Old: 25 + (Skill Level × 5)"
+    ],
+    [
+      "li",
+      "New: 35 + (Skill Level × 5)"
+    ],
+    [
+      "li",
+      "Duration changed."
+    ],
+    [
+      "li",
+      "Old: [10 + (Skill Level × 2)] seconds"
+    ],
+    [
+      "li",
+      "New: [6 + (Skill Level × 2)] seconds"
+    ],
+    [
+      "li",
+      "Area of effect changed."
+    ],
+    [
+      "li",
+      "Old:"
+    ],
+    [
+      "li",
+      "1 ~ 2: 3x3"
+    ],
+    [
+      "li",
+      "3 ~ 4: 5x5"
+    ],
+    [
+      "li",
+      "5: 7x7"
+    ],
+    [
+      "li",
+      "New:"
+    ],
+    [
+      "li",
+      "1 ~ 3: 3x3"
+    ],
+    [
+      "li",
+      "4 ~ 6: 5x5"
+    ],
+    [
+      "li",
+      "7 ~ 9: 7x7"
+    ],
+    [
+      "li",
+      "10: 9x9"
+    ]
+  ]
+}

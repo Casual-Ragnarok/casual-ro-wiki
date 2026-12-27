@@ -1,0 +1,121 @@
+{
+  "url": "https://irowiki.org/wiki/Stealth_Field",
+  "revision": 79095,
+  "history": "https://irowiki.org/wiki/Stealth_Field?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "This article or section is in need of attention from an expert on the subject . / Please help recruit one or improve this article yourself. See the talk page for details. /"
+    ],
+    [
+      "tr",
+      "Stealth Field"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 3, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50 + (Skill Level × 50)"
+    ],
+    [
+      "tr",
+      "Cast Time | (Skill Level × 0.5) seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | None"
+    ],
+    [
+      "tr",
+      "Cooldown | [25 − (Skill Level × 5)] seconds"
+    ],
+    [
+      "tr",
+      "Duration: | [10 + (Skill Level × 5)] seconds; / Until recast or SP reaches 0"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Catalyst: | 2 Magic Gear Fuel"
+    ],
+    [
+      "tr",
+      "Item: | Camouflage Generator"
+    ],
+    [
+      "tr",
+      "Mount: | Madogear"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mechanic ) Analyze Lv. 3, Neutral Barrier Lv. 2"
+    ],
+    [
+      "p",
+      "Stealth Field (Alt: Stealth Field) is a 3rd class Madogear supportive skill available as Mechanic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Places a 5x5 area around the user that turns players translucent, leaving them immune to target skills. Maintaining this skill active will drain 3% of Max SP every 3 seconds and reduce Movement Speed by 30%. Requires to have a Camouflage Generator in the inventory and each cast consumes 2 Magic Gear Fuels."
+    ],
+    [
+      "tr",
+      "Level | Duration | Cast Time | Cooldown | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 15s | 0.5s | 20s | 100"
+    ],
+    [
+      "tr",
+      "2 | 20s | 1.0s | 15s | 150"
+    ],
+    [
+      "tr",
+      "3 | 25s | 1.5s | 10s | 200"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "If two instances of this skill overlap, they will be canceled."
+    ],
+    [
+      "li",
+      "This skill can be canceled manually by casting a second time (this feature currently does not work in iRO)."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

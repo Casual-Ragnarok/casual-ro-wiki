@@ -1,0 +1,111 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Fistful_of_Zeny",
+    "Rock_Ridge_Culvert",
+    "Base_EXP",
+    "Job_EXP"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/25250.png",
+      "alt": "25250.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/harboro2.png",
+      "alt": "harboro2.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/d/d8/Preparing_for_the_Firework_Festival-Start_Location.jpg/250px-Preparing_for_the_Firework_Festival-Start_Location.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Preparing_for_the_Firework_Festival-Start_Location.jpg",
+      "variants": "/w/images/thumb/d/d8/Preparing_for_the_Firework_Festival-Start_Location.jpg/500px-Preparing_for_the_Firework_Festival-Start_Location.jpg 2x",
+      "original": "https://irowiki.org/w/images/d/d8/Preparing_for_the_Firework_Festival-Start_Location.jpg"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "25250": "Rock Ridge Coin"
+      },
+      "condition": "3 Rock Ridge Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Preparing_for_the_Firework_Festival",
+  "revision": 67694,
+  "fetched": "2026-12-26T18:19:57+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "??"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Deadly Poison Powder , 1 Explosive Powder"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "15 Gaster"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Fistful of Zeny"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "76,200"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "70,740"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "3 Rock Ridge Coin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "harboro2",
+      164,
+      80
+    ]
+  ],
+  "entities": {
+    "item": {
+      "25250": "Rock Ridge Coin"
+    }
+  }
+}

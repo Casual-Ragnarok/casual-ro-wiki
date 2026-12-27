@@ -1,0 +1,185 @@
+{
+  "url": "https://irowiki.org/wiki/Heilige_Stange",
+  "revision": 63833,
+  "history": "https://irowiki.org/wiki/Heilige_Stange?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Heilige Stange"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 42 + (Skill Level x 6)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | [2.2 - (0.2 × Skill Level)] seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | (0.2 × Skill Level) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3 ~ 7x7"
+    ],
+    [
+      "tr",
+      "Property | Holy"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Bayeri ) Level 138"
+    ],
+    [
+      "p",
+      "Heilige Stange is a Homunculus S exclusive offensive skill available to Bayeri."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Deals Holy property Magic Damage to all enemies around the target."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( MATK ) | Cast Time (Fixed + Variable) | Area of Effect | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 750% | (2.0 + 0.2) seconds | 3x3 | 48"
+    ],
+    [
+      "tr",
+      "2 | 1,000% | (1.8 + 0.4) seconds | 54"
+    ],
+    [
+      "tr",
+      "3 | 1,250% | (1.6 + 0.6) seconds | 60"
+    ],
+    [
+      "tr",
+      "4 | 1,500% | (1.4 + 0.8) seconds | 66"
+    ],
+    [
+      "tr",
+      "5 | 1,750% | (1.2 + 1.0) seconds | 5x5 | 72"
+    ],
+    [
+      "tr",
+      "6 | 2,050% | (1.0 + 1.2) seconds | 78"
+    ],
+    [
+      "tr",
+      "7 | 2,250% | (0.8 + 1.4) seconds | 84"
+    ],
+    [
+      "tr",
+      "8 | 2,500% | (0.6 + 1.6) seconds | 90"
+    ],
+    [
+      "tr",
+      "9 | 2,750% | (0.4 + 1.8) seconds | 7x7 | 96"
+    ],
+    [
+      "tr",
+      "10 | 3,000% | (0.2 + 2.0) seconds | 104"
+    ],
+    [
+      "pre",
+      "Damage (MATK)% = (Base_Damage × Homun_Lv ÷ 150)"
+    ],
+    [
+      "h2",
+      "Etymology"
+    ],
+    [
+      "li",
+      "Heilige Stange is German for \"Holy Rod\"."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "February 3rd, 2020"
+    ],
+    [
+      "li",
+      "Level increased from 5 to 10."
+    ],
+    [
+      "li",
+      "Fixed casting time changed."
+    ],
+    [
+      "li",
+      "Old: [2.0 - (0.2 × Skill Level)] seconds"
+    ],
+    [
+      "li",
+      "New: [2.2 - (0.2 × Skill Level)] seconds"
+    ],
+    [
+      "li",
+      "5 seconds global delay of skills removed."
+    ],
+    [
+      "li",
+      "SP cost changed."
+    ],
+    [
+      "li",
+      "Old: 60 ~ 100"
+    ],
+    [
+      "li",
+      "New: 42 + (Skill Level x 6)"
+    ],
+    [
+      "li",
+      "Area of effect for new skill levels."
+    ],
+    [
+      "li",
+      "6 ~ 8: 5x5"
+    ],
+    [
+      "li",
+      "9 ~ 10: 7x7"
+    ]
+  ]
+}

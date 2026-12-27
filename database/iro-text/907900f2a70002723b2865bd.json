@@ -1,0 +1,85 @@
+{
+  "url": "https://irowiki.org/wiki/Chorus_Skill",
+  "revision": 35801,
+  "history": "https://irowiki.org/wiki/Chorus_Skill?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "Description"
+    ],
+    [
+      "p",
+      "Chorus skills are 3rd class Maestro and Wanderer skills that can only be used with multiple Performers are in the same party and on the screen at the same time. This is an advantage over 2nd class Ensemble Skills where the requirement was that the two performers had to be of opposite gender and standing in adjacent cells. In addition, you can combine chorus skills with 2nd class ensembles and solo skills"
+    ],
+    [
+      "h2",
+      "Notes"
+    ],
+    [
+      "li",
+      "Chorus skills require at least two performers (Maestro or Wanderer, in any combination) in the same party, with an instrument and whip equipped and both players on the caster's screen."
+    ],
+    [
+      "li",
+      "Unlike Ensemble Skills, Chorus Skills do not require both performers to know the skill, and the skill level cast will affect the outcome of the skill, even if another performer on the screen has learned a different level of the skill."
+    ],
+    [
+      "li",
+      "If the caster has learned level 5 of Voice Lessons or higher, they will be able to cast Chorus Skills even while performing 2nd class solo songs or ensembles."
+    ],
+    [
+      "li",
+      "The SP cost for all chorus skills is split among all performers in the party and applied to each performer as: SkillSPcost - ((skillSPcost / 10) * NumPerformers)."
+    ],
+    [
+      "li",
+      "The skill cannot be cast, however, if other performers don't have enough SP."
+    ],
+    [
+      "li",
+      "After the balance patch, bonuses from additional performers are capped at 7 performers max."
+    ],
+    [
+      "p",
+      "/ The following skills are Chorus Skills:"
+    ],
+    [
+      "li",
+      "Great Echo"
+    ],
+    [
+      "li",
+      "Dances with Wargs"
+    ],
+    [
+      "li",
+      "Song of Mana"
+    ],
+    [
+      "li",
+      "Lerad's Dew"
+    ],
+    [
+      "li",
+      "Saturday Night Fever"
+    ],
+    [
+      "li",
+      "Warcry from Beyond"
+    ],
+    [
+      "li",
+      "Sinking Melody"
+    ],
+    [
+      "li",
+      "Destruction Song"
+    ],
+    [
+      "li",
+      "Infinite Humming"
+    ]
+  ]
+}

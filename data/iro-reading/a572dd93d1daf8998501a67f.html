@@ -11,18 +11,18 @@
 <p><span class="zh" lang="zh-CN">技能使用通过下列阶段进行:</span><small>The skill usage is performed through the following phases:</small></p>
 <p><span class="zh" lang="zh-CN">启动</span><small>Initiation</small></p>
 <p><span class="zh" lang="zh-CN">Skill 名称出现在角色头部上方.</span><small>Skill name appears above the character&#x27;s head.</small></p>
-<p><span class="zh" lang="zh-CN">播放时间</span><small>Cast Time</small></p>
+<p><span class="zh" lang="zh-CN">咏唱时间</span><small>Cast Time</small></p>
 <p><span class="zh" lang="zh-CN">显示在角色头部之上的测量。 如果没有卡斯特时间, 则立即执行 。</span><small>A gauge appears above the character&#x27;s head. If there is no Cast Time it is then executed instantaneously.</small></p>
 <p><span class="zh" lang="zh-CN">执行</span><small>Execution</small></p>
 <p><span class="zh" lang="zh-CN">Skill 名称再次出现在角色头部之上,其效果被触发.</span><small>Skill name appears above the character&#x27;s head again and its effect is triggered.</small></p>
-<p><span class="zh" lang="zh-CN">铸造延迟</span><small>Cast Delay</small></p>
+<p><span class="zh" lang="zh-CN">技能后延迟</span><small>Cast Delay</small></p>
 <p><span class="zh" lang="zh-CN">技能 全部执行后暂时灰化, 阻止其使用。 大多数 技能 都有此值 。</span><small>All skills are temporarily grayed out after execution, blocking their use. Most skills have this value.</small></p>
 <p><span class="zh" lang="zh-CN">冷却时间</span><small>Cooldown</small></p>
 <p><span class="zh" lang="zh-CN">只有所使用的技能在执行后暂时灰化,从而阻止其使用。并非所有 技能 都有此值 。</span><small>Only the skill used is temporarily grayed out after its execution, blocking their use. Not all skills have this value.</small></p>
 <p><span class="zh" lang="zh-CN">Cast Daily和冷却时间同时开始. 如果仍然有铸币延时,则不能使用技能,如果只有冷却时间残存,可以使用任何其他技能.</span><small>Cast Delay and Cooldown start at the same time. No skill can be used if there is still Cast Delay, and any other skill can be used if only Cooldown remains.</small></p>
 <h3><span class="zh" lang="zh-CN">启动</span><small>Initiation</small></h3>
 <p><span class="zh" lang="zh-CN">这个阶段发生在角色使用技能时. SP成本和其他条件被检查,但并不生效. 如果字符不能满足SP Cost或其他条件,技能将无法激活.</span><small>This phase occurs when the character uses the skill. SP Cost and other requirements are checked, but do not take effect. If the character cannot fulfill the SP Cost or the other requirements, the skill will not activate.</small></p>
-<h3><span class="zh" lang="zh-CN">播放时间</span><small>Cast Time</small></h3>
+<h3><span class="zh" lang="zh-CN">咏唱时间</span><small>Cast Time</small></h3>
 <p><span class="zh" lang="zh-CN">在&quot;铸币时代&quot;(Cast Time),角色不能移动,攻击,或使用其他技能. 如果角色在&quot;铸币时段&quot;中受损,技能被取消(例外:佩戴剑鱼卡片 #4077或血蝴蝶卡片 #4327,被十字军/圣殿十字军/皇家禁卫队牺牲,或者在铸造某些技能时). 如果某技能没有底盘 Cast Time 或修饰器,将有效的 Cast Time 降低到 0 或 更少,则没有显示铸模表,这一阶段完全跳过.</span><small>During Cast Time, the character cannot move, attack, or use other skills. If the character takes damage during Cast Time, the skill is canceled (exceptions: wearing a Phen Card or Bloody Butterfly Card, being Sacrificed by a Crusader/Paladin/Royal Guard, or while casting certain skills). If a skill has no base Cast Time or modifiers reduce the effective Cast Time to 0 or less, no cast gauge appears and this phase is skipped entirely.</small></p>
 <p><span class="zh" lang="zh-CN">铸币时间用人物头部上方的&quot;进度测量表&quot;表示,有时被称为&quot;铸币吧&quot;. 计数器从黑色开始,随着&quot;铸币时代&quot;的进行,充满了绿色. 当铸币棒完全绿化时,&quot;铸币时代&quot;就结束了. 有些技能没有铸币棒,尽管它们有铸币时间,例如保灵巴什和白兰地斯卫矛.</span><small>Cast Time is indicated by a &quot;progress gauge&quot; above the character&#x27;s head, sometimes called &quot;Cast Bar&quot;. The gauge starts out black and is filled with green as Cast Time proceeds. When the cast bar is completely green, Cast Time ends. Some skills do not have a cast bar, even though they have a casting time, such as Bowling Bash and Brandish Spear.</small></p>
 <p><span class="zh" lang="zh-CN">Cast Time由&quot;可变的Cast Time&quot;(VCT)和&quot;Fixed Cast Time&quot;(FCT)组成. 名字可能暗示,VCT取决于铸币师的统计和齿轮,而FCT对于给定的技能是恒定的. 少量效果可以降低FCT. 将FCT减少百分比的效果不堆叠;将FCT减少一套数量的作用堆叠,并在百分比修饰器之前应用。 对于大多数技能,FCT为总的Cast时间的20%,其余为VCT.</span><small>Cast Time is composed of &quot;Variable Cast Time&quot; (VCT) and &quot;Fixed Cast Time&quot; (FCT). As the names may imply, VCT depends on the stats and gear of the caster, while FCT is constant for a given skill. A small number of effects can reduce FCT. Effects which reduce FCT by a percentage do not stack; effects which reduce FCT by a set amount do stack, and are applied before percentage modifiers. For most skills, FCT is 20% of the total Cast Time, with the remainder being VCT.</small></p>
@@ -49,10 +49,10 @@
 <p><span class="zh" lang="zh-CN">铸币时间只计算一次. 它忽略了铸造时修饰器的改变. 这意味着在之后开始铸造并装备一个Phen卡片附属物,在没有VCT增量的情况下,可以获得大部分铸造的抗干扰效果.</span><small>Cast Time is only calculated once. It ignores changes to the modifiers during casting. This means it is possible to start casting and equip a Phen carded accessory afterwards to get the anti-interruption effect for most of the casting without the VCT increase.</small></p>
 <section><table>
 <tr><td><span class="zh" lang="zh-CN">道具/技能</span><small>Item/Skill</small></td><td><span class="zh" lang="zh-CN">最大修饰器</span><small>Max Modifier</small></td><td><span class="zh" lang="zh-CN">额外 备注</span><small>Additional Notes</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">16号夜</span><small>16th Night</small></td><td>-50%</td><td></td></tr>
-<tr><td><span class="zh" lang="zh-CN">魔法字符串</span><small>Magic Strings</small></td><td><span class="zh" lang="zh-CN">瓦尔</span><small>Var</small></td><td><span class="zh" lang="zh-CN">见技能描述.</span><small>See skill description.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">苏法拉西姆</span><small>Suffragium</small></td><td><span class="zh" lang="zh-CN">瓦尔</span><small>Var</small></td><td><span class="zh" lang="zh-CN">见技能说明</span><small>See skill description</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">展望</span><small>Foresight</small></td><td>-50%</td><td></td></tr>
+<tr><td><span class="zh" lang="zh-CN">十六夜</span><small>16th Night</small></td><td>-50%</td><td></td></tr>
+<tr><td><span class="zh" lang="zh-CN">布莱奇之诗</span><small>Magic Strings</small></td><td><span class="zh" lang="zh-CN">瓦尔</span><small>Var</small></td><td><span class="zh" lang="zh-CN">见技能描述.</span><small>See skill description.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">牺牲祈福</span><small>Suffragium</small></td><td><span class="zh" lang="zh-CN">瓦尔</span><small>Var</small></td><td><span class="zh" lang="zh-CN">见技能说明</span><small>See skill description</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">速读术</span><small>Foresight</small></td><td>-50%</td><td></td></tr>
 <tr><td><span class="zh" lang="zh-CN">血蝴蝶卡片 #4327</span><small>Bloody Butterfly Card</small></td><td>+30%</td><td><span class="zh" lang="zh-CN">随从者. 防止中断。</span><small>Accessory. Prevents interruption.</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">剑鱼卡片 #4077</span><small>Phen Card</small></td><td>+25%</td><td><span class="zh" lang="zh-CN">随从者. 防止中断。</span><small>Accessory. Prevents interruption.</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">贝雷杰卡片 #4145</span><small>Beelzebub Card</small></td><td>-30%</td><td><span class="zh" lang="zh-CN">随从者.</span><small>Accessory.</small></td></tr>
@@ -150,7 +150,7 @@
 <p>• <span class="zh" lang="zh-CN">斯库巴面具 [1],氧气罐 [1]</span><small>Scuba Mask [1], Oxygen Tank [1]</small></p>
 <h3><span class="zh" lang="zh-CN">执行</span><small>Execution</small></h3>
 <p><span class="zh" lang="zh-CN">SP成本和其他条件再次检查. 如果字符可以实现所有条件,它们被应用,技能被触发. 否则,一切都会好起来的。 如果角色在聊天室内,费用会照常使用,但技能不会触发.</span><small>SP Cost and other requirements are checked again. If the character can fulfill all requirements, they are applied and the skill is triggered. Otherwise nothing happens. If the character is inside a Chat Room, the costs are applied as usual, but the skill is not triggered.</small></p>
-<h3><span class="zh" lang="zh-CN">铸造延迟</span><small>Cast Delay</small></h3>
+<h3><span class="zh" lang="zh-CN">技能后延迟</span><small>Cast Delay</small></h3>
 <p><span class="zh" lang="zh-CN">在Cast Draw(或Global Skill Dlay或After-cast Day或Global Cast Day或Global Day或Group Play或Global 冷却时间)期间,角色可以自由移动和攻击,但不能使用技能. 除了Hotkey栏所有技能的灰色淘汰技能图标外,没有明显的Cast Delay的表示.</span><small>During Cast Delay (or Global Skill Delay or After-cast Delay or Global Cast Delay or Global Delay or Post-skill Delay or Global Cooldown), the character can move and attack freely, but cannot use skills. There is no visible indication of Cast Delay except the grayed out skill icons of all skills in the Hotkey bar.</small></p>
 <h4><span class="zh" lang="zh-CN">计算</span><small>Calculation</small></h4>
 <p>Cast Delay (seconds) = BaseDelay × (1 − Sum_DelReduc ÷ 100)</p>

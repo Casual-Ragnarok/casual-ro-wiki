@@ -1,0 +1,177 @@
+{
+  "url": "https://irowiki.org/wiki/Lauda_Ramus",
+  "revision": 67516,
+  "history": "https://irowiki.org/wiki/Lauda_Ramus?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Lauda Ramus"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 4, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 40 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 3 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 1 minute"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 31x31"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Arch Bishop ) Lauda Agnus Lv. 2"
+    ],
+    [
+      "p",
+      "Lauda Ramus (Alt: Lauda Ramus) is a 3rd class supportive skill available as Arch Bishop."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Attempts to purge a few status effects from all party members. Party members in normal condition will instead gain a 60 second buff that increases Critical Damage."
+    ],
+    [
+      "tr",
+      "Level | Success Rate | Critical Damage Bonus | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 70% | 5% | 50"
+    ],
+    [
+      "tr",
+      "2 | 80% | 10% | 60"
+    ],
+    [
+      "tr",
+      "3 | 90% | 15% | 70"
+    ],
+    [
+      "tr",
+      "4 | 100% | 20% | 80"
+    ],
+    [
+      "h3",
+      "List of purgeable status effects"
+    ],
+    [
+      "li",
+      "Deep Sleep"
+    ],
+    [
+      "li",
+      "Howling"
+    ],
+    [
+      "li",
+      "Silence"
+    ],
+    [
+      "li",
+      "Sleep"
+    ],
+    [
+      "li",
+      "Stun"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Bellum Bible:"
+    ],
+    [
+      "li",
+      "If upgrade level is +6 or higher,"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 3 seconds."
+    ],
+    [
+      "li",
+      "Increases SP cost by 60."
+    ],
+    [
+      "li",
+      "Affection Set - Reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "Affection (Empowered) Set - Reduces cooldown by 3 seconds."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2021 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "December 15th, 2021"
+    ],
+    [
+      "li",
+      "Success rate increased."
+    ],
+    [
+      "li",
+      "Old: [40 + (Skill Level x 10)]%"
+    ],
+    [
+      "li",
+      "New: [60 + (Skill Level x 10)]%"
+    ],
+    [
+      "li",
+      "Skill now gives critical damage bonus instead of LUK bonus."
+    ]
+  ]
+}

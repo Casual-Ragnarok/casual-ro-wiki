@@ -1,0 +1,205 @@
+{
+  "url": "https://irowiki.org/wiki/Enchant_Deadly_Poison",
+  "revision": 75646,
+  "history": "https://irowiki.org/wiki/Enchant_Deadly_Poison?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Enchant Deadly Poison"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "Cooldown | 2 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | [20 + (Skill Level × 20)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Status | Deadly Poison"
+    ],
+    [
+      "tr",
+      "Catalyst: | Poison Bottle"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Assassin Cross ) Create Deadly Poison Lv. 1"
+    ],
+    [
+      "p",
+      "Enchant Deadly Poison (Alt: Enchant Deadly Poison) is a transcendent 2nd class active skill available as Assassin Cross."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Coats the equipped weapon with deadly poison to increase its attack power temporarily. It has a chance of leaving the target deadly poisoned, which is more severe than normal poison. Each cast consumes a Poison Bottle and this skill cannot be dispelled."
+    ],
+    [
+      "tr",
+      "Level | Bonus WeaponATK Multiplier | Group B Multiplier | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | ? | 2.8 | 40s | 60"
+    ],
+    [
+      "tr",
+      "2 | 3.1 | 60s | 70"
+    ],
+    [
+      "tr",
+      "3 | 3.4 | 80s | 80"
+    ],
+    [
+      "tr",
+      "4 | 3.7 | 100s | 90"
+    ],
+    [
+      "tr",
+      "5 | 25% | 4 | 120s | 100"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The Bonus Weapon ATK multiplier works similarly to Magnum Break's 20% multiplier, this bonus affect Weapon and Ammunition ATK."
+    ],
+    [
+      "li",
+      "The Bonus Weapon ATK does not stack with Magnum Break, the bonus from Magnum Break will take priority until it expires."
+    ],
+    [
+      "li",
+      "Only the Bonus Weapon ATK portion is Poison element, bonus from Magnum Break also take priority over this."
+    ],
+    [
+      "li",
+      "The rest of the ATK will not have its element changed to poison."
+    ],
+    [
+      "li",
+      "Group B multiplier works similarly to Size, Race or other multiplier."
+    ],
+    [
+      "li",
+      "It does not affect the damage of Grimtooth, Venom Knife, and Meteor Assault."
+    ],
+    [
+      "li",
+      "Switching to a different weapon will cancel this effect."
+    ],
+    [
+      "li",
+      "When New Poison Research is learned, duration is increased by 30 + (15 × New Poison Research Level) seconds."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "The following skill no longer have their skill modifier halved with Enchant Deadly Poison active."
+    ],
+    [
+      "li",
+      "Cross Impact"
+    ],
+    [
+      "li",
+      "Counter Slash"
+    ],
+    [
+      "li",
+      "Soul Destroyer"
+    ],
+    [
+      "li",
+      "Sonic Blow"
+    ],
+    [
+      "li",
+      "2 seconds global delay of skills removed."
+    ],
+    [
+      "li",
+      "2 seconds cooldown added."
+    ],
+    [
+      "li",
+      "Duration increased."
+    ],
+    [
+      "li",
+      "Old: [35 + (Skill Level × 5)] seconds"
+    ],
+    [
+      "li",
+      "New: [20 + (Skill Level × 20)] seconds"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Buff will no longer be removed when traveling through different map servers."
+    ],
+    [
+      "li",
+      "Duration bonus from New Poison Research increased."
+    ],
+    [
+      "li",
+      "Old: (Skill Level × 3) seconds"
+    ],
+    [
+      "li",
+      "New: [30 + (Skill Level × 15)] seconds"
+    ]
+  ]
+}

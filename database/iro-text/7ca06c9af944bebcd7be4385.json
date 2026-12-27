@@ -1,0 +1,197 @@
+{
+  "url": "https://irowiki.org/wiki/Occult_Impaction",
+  "revision": 75107,
+  "history": "https://irowiki.org/wiki/Occult_Impaction?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Occult Impaction"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5 (Selectable)"
+    ],
+    [
+      "tr",
+      "SP Cost: | (10 + (Skill Level x 11) - (Skill Level) ^2 ) ÷ 2"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Spirit Spheres: | 1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Monk ) Summon Spirit Sphere Lv. 5"
+    ],
+    [
+      "p",
+      "Occult Impaction (Alt: Investigate) is a 2nd class offensive skill available as Monk and Champion."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Strikes inside a single target with a psychic impact to inflict piercing physical damage in proportion with the target's defense. This skill ignores the accuracy check and each cast uses a Spirit Sphere. Damage is increased by 50% when used against target that user caught with Root."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 100% | 10"
+    ],
+    [
+      "tr",
+      "2 | 200% | 14"
+    ],
+    [
+      "tr",
+      "3 | 300% | 17"
+    ],
+    [
+      "tr",
+      "4 | 400% | 19"
+    ],
+    [
+      "tr",
+      "5 | 500% | 20"
+    ],
+    [
+      "pre",
+      "Damage = [ATK + (Target_Hard_DEF ÷ 2)] × Base_Damage"
+    ],
+    [
+      "dd",
+      "Half of the target's hard defense is added to the user's ATK before it is multiplied by this skill."
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The damage is Pseudo-elemental."
+    ],
+    [
+      "li",
+      "The Cast Time cannot be interrupted."
+    ],
+    [
+      "li",
+      "The damage is still affected by cards and other relative modifiers."
+    ],
+    [
+      "li",
+      "If the enemy's total defense is 0 or less, this skill will miss."
+    ],
+    [
+      "li",
+      "The special effect of Ice Pick does not work with this skill for Rogue classes who copied this skill via Intimidate."
+    ],
+    [
+      "li",
+      "Mastery ATK is excluded from skill damage calculation."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "Using Summon Spirit Sphere or performing any other action immediately after using this skill will cancel the animation delay. Doing this before using this skill again is actually faster than repeatedly using this skill (and not bypassing the delay) when the user's DEX is above 115 and no Magic Strings are present."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Champion Card - Level 5; Autocast on enemy when physically attacked"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Monk Shadow Armor:"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every upgrade level, increases damage by an additional 5%."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [200 + (Skill Level x 150)]%"
+    ],
+    [
+      "li",
+      "New: (Skill Level x 100)%"
+    ],
+    [
+      "li",
+      "Skill will deal 50% more damage on target caught with Root."
+    ]
+  ]
+}

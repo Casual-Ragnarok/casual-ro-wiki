@@ -1,0 +1,445 @@
+{
+  "url": "https://irowiki.org/wiki/Knuckle_Arrow",
+  "revision": 82976,
+  "history": "https://irowiki.org/wiki/Knuckle_Arrow?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Knuckle Arrow"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, fixed"
+    ],
+    [
+      "tr",
+      "SP Cost: | 10 + (Skill Level x 2)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 8 ~ 12 cells"
+    ],
+    [
+      "tr",
+      "Knock Back: | 2 ~ 6 cells"
+    ],
+    [
+      "tr",
+      "Spirit Spheres: | 1 (Lv. 1 ~ 5) / 0 (Lv. 6 ~ 10)"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Sura Lightning Walk Lv. 1"
+    ],
+    [
+      "p",
+      "Knuckle Arrow (Alt: Knuckle Arrow) is a 3rd class offensive skill available as Sura."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Instantly brings you and the target next to each other, inflicting Ranged Physical Damage on the target while knocking the target back."
+    ],
+    [
+      "li",
+      "Deals additional damage if the target hits a wall or an obstacle during the knockback."
+    ],
+    [
+      "li",
+      "Damage additionally increases according to the caster's Base Level and is increased against Boss monsters which can't be knocked back."
+    ],
+    [
+      "li",
+      "Consumes 1 Spirit Sphere till Level 5, at Level 6 and above no Spirit Sphere will be consumed."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Knock Back | Range"
+    ],
+    [
+      "tr",
+      "against Normal | against Bosses | Additional Damage ( ATK ) | Cells"
+    ],
+    [
+      "tr",
+      "1 | 600% | 700% | 150% | 2 | 8"
+    ],
+    [
+      "tr",
+      "2 | 700% | 900% | 300%"
+    ],
+    [
+      "tr",
+      "3 | 800% | 1,100% | 450% | 3 | 9"
+    ],
+    [
+      "tr",
+      "4 | 900% | 1,300% | 600%"
+    ],
+    [
+      "tr",
+      "5 | 1,000% | 1,500% | 750% | 4 | 10"
+    ],
+    [
+      "tr",
+      "6 | 1,100% | 1,700% | 900%"
+    ],
+    [
+      "tr",
+      "7 | 1,200% | 1,900% | 1,050% | 5 | 11"
+    ],
+    [
+      "tr",
+      "8 | 1,300% | 2,100% | 1,200%"
+    ],
+    [
+      "tr",
+      "9 | 1,400% | 2,300% | 1,350% | 6 | 12"
+    ],
+    [
+      "tr",
+      "10 | 1,500% | 2,500% | 1,500%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "pre",
+      "Added Damage (ATK) = [Base_Added_Dmg + (1000 × Target_CurrWeight ÷ Target_WeightLimit) + (Target_BaseLv × 5) × (BaseLv ÷ 150)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Due to the circumstances of the sieges, the user will not be moved to the target's position and the Added Damage is always applied."
+    ],
+    [
+      "li",
+      "Boss monsters will always take Added Damage."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "PvP builds may consider this skill for inflicting moderate damage and knocking back players. However, Gates of Hell inflicts more damage."
+    ],
+    [
+      "li",
+      "Siege builds can benefit from the readily available Added Damage, allowing this skill to inflict high damage over time. Due to having no Cast Time and the possibility of using Magic Strings to reduce the Cast Delay, this skill can be cast rapidly from a long distance."
+    ],
+    [
+      "h2",
+      "Known Bugs"
+    ],
+    [
+      "li",
+      "In PvM, this skill does not show full damage from Added Damage regardless if the target has collided with an obstacle. This also applies to Boss monsters."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "5901.png Focus Beret [1]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "19481.png Circlet of Time(Sura) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450297.png Venus Feather Armor-LT [1]"
+    ],
+    [
+      "li",
+      "If grade A and refine level is + 13 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "1866.png Asura Bandage [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 40%."
+    ],
+    [
+      "li",
+      "When enchanted with 29605.png Chen's Memory, increases damage by 7% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "When equipped with 400119.png Biolab Lion Crown [1], increases damage by 10% for every refine level of weapon."
+    ],
+    [
+      "li",
+      "1867.png Safety Knuckle [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470270.png Zodiac Boots(Acolyte) [1]"
+    ],
+    [
+      "li",
+      "For every 4 refine levels, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "28386.png Fallen Monk Rosary [1]"
+    ],
+    [
+      "li",
+      "For every 20 base levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "490013.png Devil Ring [1]"
+    ],
+    [
+      "li",
+      "When Rampage BlastLv. 5 is learnt, reduces SP consumption by 4."
+    ],
+    [
+      "li",
+      "When Earth ShakerLv. 5 is learnt, increases damage by 100%."
+    ],
+    [
+      "h4",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310155.png Automatic Orb (Rampage Arrow)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310545.png Wolf Orb (Hell Arrow)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29427.png Sura Stone II(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 311427.png Sura Stone (Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 311429.png Sura Stone (Lower), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "450050.png Noblesse Knuckle Suit [1] + 480012.png Noblesse Attack Manteau [1] + 470016.png Noblesse Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490014.png Noblesse Attack Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450062.png Imperial Knuckle Suit [1] + 480016.png Imperial Attack Manteau [1] + 470018.png Imperial Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490017.png Imperial Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450096.png Grace Knuckle Suit [1] + 480018.png Grace Attack Manteau [1] + 470020.png Grace Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When further equipped with 490019.png Grace Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "16029.png Noble Cross + 2978.png Kind Heart [1] + 20955.png Christmas Guardian Tree [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 40%."
+    ],
+    [
+      "li",
+      "If refine level of weapon is +10 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "490615.png Memory Records of Reminiscences [1] + 29605.png Chen's Memory"
+    ],
+    [
+      "li",
+      "When equipped by Sura / Inquisitor class, increases damage by 70%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "June 10th, 2021"
+    ],
+    [
+      "li",
+      "Skill will deal more damage against boss monsters."
+    ],
+    [
+      "li",
+      "Prerequisites changed."
+    ],
+    [
+      "li",
+      "Old: Lightning WalkLv. 3, Rampage BlastLv. 3."
+    ],
+    [
+      "li",
+      "New: Lightning WalkLv. 1."
+    ],
+    [
+      "li",
+      "December 15th, 2021"
+    ],
+    [
+      "li",
+      "Maximum Levels increased"
+    ],
+    [
+      "li",
+      "Old: 5"
+    ],
+    [
+      "li",
+      "New: 10"
+    ],
+    [
+      "li",
+      "Sphere Cost Reduced from levels 6 to 10"
+    ],
+    [
+      "li",
+      "Old: 1"
+    ],
+    [
+      "li",
+      "New: 0"
+    ]
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "url": "https://irowiki.org/wiki/Bionic_Pharmacy",
+  "revision": 82861,
+  "history": "https://irowiki.org/wiki/Bionic_Pharmacy?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Information in this article has not been verified and may not be reliable. You can help iRO Wiki by editing it ."
+    ],
+    [
+      "tr",
+      "Reason: Item Production Formula in general."
+    ],
+    [
+      "tr",
+      "Bionic Pharmacy"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Catalyst: | See table"
+    ],
+    [
+      "tr",
+      "Item: | See table"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Geneticist Special Pharmacy Lv. 5"
+    ],
+    [
+      "p",
+      "Bionic Pharmacy is a 4rd class active skill available as Biolo."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Create medicines and catalysts used for 4th job skills. Each cast consumes a Beaker."
+    ],
+    [
+      "tr",
+      "Level | Maximum Item Created"
+    ],
+    [
+      "tr",
+      "1 | 11"
+    ],
+    [
+      "tr",
+      "2 | 12"
+    ],
+    [
+      "tr",
+      "3 | 13"
+    ],
+    [
+      "tr",
+      "4 | 14"
+    ],
+    [
+      "tr",
+      "5 | 15"
+    ],
+    [
+      "p",
+      "Notes"
+    ],
+    [
+      "li",
+      "If you use Bionic Pharmacy, one beaker will be consumed regardless of whether you have all the ingredients or not."
+    ],
+    [
+      "li",
+      "Bionic Pharmacy will display an error if you have multiple of the same item and one of them doesn't meet the prerequisite to make the potion, for example, 3 \"Name's Plant Bottle\" and 50 \"Plant Bottle\". Remove one type from your inventory for it to work properly."
+    ],
+    [
+      "h2",
+      "Success Rate"
+    ],
+    [
+      "p",
+      "Success Rate is influenced by caster's BaseLv, Int, Luk, CRT and Potion Research Lv."
+    ],
+    [
+      "pre",
+      "Creation = (Base_Lv − 200) × 4 + INT + LUK + CRT × 2 + Random[x, y] + (Potion_Research_Lv × 10) Difficulty = Specific_Value + Item_Rate"
+    ],
+    [
+      "p",
+      "x and y is proposed to be around 300 and 400 respectively."
+    ],
+    [
+      "p",
+      "Creation rate is proposed by: a twRO Forum post"
+    ],
+    [
+      "p",
+      "Output is determined by comparing two values: Creation and Difficulty."
+    ],
+    [
+      "p",
+      "/ For High Level:"
+    ],
+    [
+      "li",
+      "If Creation > Difficulty by at least 400, creates the maximum number of potions allowed."
+    ],
+    [
+      "li",
+      "If Creation > Difficulty by at least 300, creates 3 potions below the maximum allowed."
+    ],
+    [
+      "li",
+      "If Creation > Difficulty by at least 1, creates 5 potions below the maximum allowed."
+    ],
+    [
+      "li",
+      "If Creation < Difficulty, creates 6 potions below the maximum allowed."
+    ],
+    [
+      "p",
+      "Item Rates are unknown."
+    ],
+    [
+      "h2",
+      "Item Creation"
+    ],
+    [
+      "tr",
+      "Item Set | Materials"
+    ],
+    [
+      "tr",
+      "1000276.png Flame Acid Bottle | 1000275.png Beaker | 7135.png 5 Bottle Grenade | 7136.png 5 Acid Bottle | 990.png 2 Red Blood"
+    ],
+    [
+      "tr",
+      "1000277.png Earth Acid Bottle | 7135.png 5 Bottle Grenade | 7136.png 5 Acid Bottle | 993.png 2 Green Live"
+    ],
+    [
+      "tr",
+      "1000278.png Gale Acid Bottle | 7135.png 5 Bottle Grenade | 7136.png 5 Acid Bottle | 992.png 2 Wind of Verdure"
+    ],
+    [
+      "tr",
+      "1000279.png Icicle Acid Bottle | 7135.png 5 Bottle Grenade | 7136.png 5 Acid Bottle | 991.png 2 Crystal Blue"
+    ],
+    [
+      "tr",
+      "1000280.png Advanced Glistening Coat | 7139.png 10 Glistening Coat | 713.png 5 Empty Bottle"
+    ],
+    [
+      "tr",
+      "1000281.png Advanced Plant Bottle | 7137.png 10 Plant Bottle | 6217.png 5 Mandragora Flowerpot | 6210.png 2 Thorn Plant Seed | 6211.png 2 Blood Sucker Plant Seed"
+    ],
+    [
+      "tr",
+      "100516.png Eye Cleaner | 713.png 10 Empty Bottle | 523.png 5 Holy Water | 509.png 3 White Herb | 511.png 3 Green Herb"
+    ],
+    [
+      "tr",
+      "100517.png Ear Cleaner | 713.png 10 Empty Bottle | 523.png 5 Holy Water | 510.png 2 Blue Herb | 511.png 3 Green Herb"
+    ],
+    [
+      "tr",
+      "100518.png Refreshing Tonic | 713.png 10 Empty Bottle | 523.png 5 Holy Water | 607.png 2 Yggdrasil Berry | 526.png 3 Royal Jelly"
+    ],
+    [
+      "tr",
+      "100519.png Compressed Fire Extinguisher | 713.png 10 Empty Bottle | 523.png 5 Holy Water | 991.png 5 Crystal Blue | 998.png 3 Iron"
+    ],
+    [
+      "tr",
+      "100520.png Lucky Water | 713.png 10 Empty Bottle | 523.png 5 Holy Water | 705.png 10 Clover | 511.png 3 Green Herb"
+    ],
+    [
+      "tr",
+      "100521.png Strong Antidote | 713.png 10 Empty Bottle | 523.png 5 Holy Water | 678.png 2 Poison Bottle | 511.png 10 Green Herb"
+    ],
+    [
+      "tr",
+      "100522.png High Calorie Chocolate | 713.png 10 Empty Bottle | 7182.png 3 Cacao | 608.png 5 Yggdrasil Seed | 526.png 3 Royal Jelly"
+    ],
+    [
+      "tr",
+      "100523.png Refined Holy Water | 713.png 10 Empty Bottle | 523.png 10 Holy Water | 526.png 3 Royal Jelly"
+    ],
+    [
+      "h2",
+      "Future Changelog"
+    ],
+    [
+      "li",
+      "???"
+    ],
+    [
+      "li",
+      "Materials to make Flame/Earth/Gale/Icicle Acid Bottle changed."
+    ],
+    [
+      "li",
+      "Old:"
+    ],
+    [
+      "li",
+      "7135.png 5 Bottle Grenade"
+    ],
+    [
+      "li",
+      "7136.png 5 Acid Bottle"
+    ],
+    [
+      "li",
+      "990.png 2 Red Blood / 993.png 2 Green Live / 992.png 2 Wind of Verdure / 991.png 2 Crystal Blue"
+    ],
+    [
+      "li",
+      "New:"
+    ],
+    [
+      "li",
+      "7135.png 1 Bottle Grenade"
+    ],
+    [
+      "li",
+      "7136.png 1 Acid Bottle"
+    ],
+    [
+      "li",
+      "6360.png 2 Scarlet Point / 6363.png 2 Lime Green Point / 6362.png 2 Yellow Wish Point / 6361.png 2 Indigo Point"
+    ]
+  ]
+}

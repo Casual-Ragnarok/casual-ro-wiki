@@ -1,0 +1,181 @@
+{
+  "url": "https://irowiki.org/wiki/Rush_Quake",
+  "revision": 86462,
+  "history": "https://irowiki.org/wiki/Rush_Quake?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Rush Quake"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 150"
+    ],
+    [
+      "tr",
+      "AP Cost: | 150"
+    ],
+    [
+      "tr",
+      "Cooldown | 60 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3 ~ 7x7"
+    ],
+    [
+      "tr",
+      "Status | Quake"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Meister Axe Stomp Lv. 5"
+    ],
+    [
+      "p",
+      "Rush Quake (Alt: Rush Quake) is a 4th class active skill available as Meister."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Instantly dashes to the target and inflicts Melee Physical Damage to it and surrounding enemies. Enemies hit will be inflicted with the Quake effect for 30 seconds, which causes them to take 50% more Melee/Ranged Physical Damage for the duration."
+    ],
+    [
+      "li",
+      "Deals additional damage against Formless and Insect race monsters."
+    ],
+    [
+      "li",
+      "Grants the user Rush effect for (30 x skill level) seconds."
+    ],
+    [
+      "li",
+      "Increases Melee and Ranged Physical Damage by (5 x skill level)% when under the Rush status."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Area of Effect | Rush Effect"
+    ],
+    [
+      "tr",
+      "Against Others | Against Formless / Insect | Damage Amplification | Duration"
+    ],
+    [
+      "tr",
+      "1 | 3600% | 3750% | 3x3 | 5% | 30s"
+    ],
+    [
+      "tr",
+      "2 | 7200% | 7500% | 10% | 60s"
+    ],
+    [
+      "tr",
+      "3 | 10,800% | 11,250% | 15% | 90s"
+    ],
+    [
+      "tr",
+      "4 | 14,400% | 15,000% | 20% | 120s"
+    ],
+    [
+      "tr",
+      "5 | 18,000% | 18,750% | 5x5 | 25% | 150s"
+    ],
+    [
+      "tr",
+      "6 | 21,600% | 22,500% | 30% | 180s"
+    ],
+    [
+      "tr",
+      "7 | 25,200% | 26,250% | 35% | 210s"
+    ],
+    [
+      "tr",
+      "8 | 28,800% | 30,000% | 40% | 240s"
+    ],
+    [
+      "tr",
+      "9 | 32,400% | 33,750% | 7x7 | 45% | 270s"
+    ],
+    [
+      "tr",
+      "10 | 36,000% | 37,500% | 50% | 300s"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + 10 × POW) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490602.png Power Machine Arm [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "July 8th, 2025 (Mass Skill Rebalance)"
+    ],
+    [
+      "li",
+      "Increase damage from 7500% (11000% Formless and Insect race) ATK to 36000% (37500% Formless and Insect race) ATK based on level 10."
+    ],
+    [
+      "li",
+      "0.5 second After Cast Delay removed."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "url": "https://irowiki.org/wiki/Storm_Gust",
+  "revision": 85400,
+  "history": "https://irowiki.org/wiki/Storm_Gust?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Storm Gust"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 78"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [4.3 + (Skill Level × 0.2)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 6 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 4.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Knock Back: | 2 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 11x11"
+    ],
+    [
+      "tr",
+      "Property | Water"
+    ],
+    [
+      "tr",
+      "Status | Frozen"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mage ) Frost Diver Lv. 1, ( Wizard ) Jupitel Thunder Lv. 3"
+    ],
+    [
+      "p",
+      "Storm Gust (Alt: Storm Gust) is a 2nd class offensive skill available as Wizard and High Wizard."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Summons a vicious blizzard upon a targeted location that lasts for 4.5 seconds, inflicting Water property magic damage every 0.5 seconds to all enemies within its area of effect and push them 2 cells in random directions. It has a chance of leaving enemies frozen."
+    ],
+    [
+      "tr",
+      "Level | Damage (MATK) | Cast Time | Chance of Effect"
+    ],
+    [
+      "tr",
+      "Fixed | Variable"
+    ],
+    [
+      "tr",
+      "1 | 120% | 1.5s | 4.5s | 60%"
+    ],
+    [
+      "tr",
+      "2 | 170% | 4.7s | 55%"
+    ],
+    [
+      "tr",
+      "3 | 220% | 4.9s | 50%"
+    ],
+    [
+      "tr",
+      "4 | 270% | 5.1s | 45%"
+    ],
+    [
+      "tr",
+      "5 | 320% | 5.3s | 40%"
+    ],
+    [
+      "tr",
+      "6 | 370% | 5.5s | 35%"
+    ],
+    [
+      "tr",
+      "7 | 420% | 5.7s | 30%"
+    ],
+    [
+      "tr",
+      "8 | 470% | 5.9s | 25%"
+    ],
+    [
+      "tr",
+      "9 | 520% | 6.1s | 20%"
+    ],
+    [
+      "tr",
+      "10 | 570% | 6.3s | 15%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Frozen enemies will not take further damage from this skill."
+    ],
+    [
+      "li",
+      "This skill cannot freeze Boss and Undead property enemies."
+    ],
+    [
+      "li",
+      "This skill does not stack with other instances of this skill; two simultaneous instances in one location have no more effect than just one. This is important in WoE precasts. The reason for this is that anything hit by this skill is temporarily immune to the skill for half a second. In this way it is similar to Lord of Vermilion and Priest's Magnus Exorcismus."
+    ],
+    [
+      "li",
+      "Each cell affected by this skill unconditionally splashes a surrounding 3x3 area. This means that the actual area of effect of the skill is effectively 11x11. Anything right outside the \"Casting Ring\" will be hit."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "Since MVPs can not be frozen, this skill can inflict reliable damage."
+    ],
+    [
+      "li",
+      "Since frozen targets take more damage from Wind property, they become more susceptible to Jupitel Thunder and Lord of Vermilion. Due to the defense reduction, frozen targets can also be dealt with by heavy melee burst damage."
+    ],
+    [
+      "li",
+      "Since Level 10 has lower chances to freeze, targets have a better chance to take more damage. Wizards who wants to freeze their victims should use a lower level of this skill."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Elephant Model Hat - Level 5; Autocast under target when physically attacked"
+    ],
+    [
+      "li",
+      "Hero Plate - Level 10; Autocast under target when physically attacking, chance increases according to the Upgrade level."
+    ],
+    [
+      "li",
+      "Stormy Knight Card - Level 2; Autocast under target when physically attacking"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "La'cryma Stick [2]:"
+    ],
+    [
+      "li",
+      "For every upgrade level of the item, increases damage by 1%."
+    ],
+    [
+      "li",
+      "If upgrade level is +10 or higher, reduces variable casting time by 8%."
+    ],
+    [
+      "li",
+      "La'cryma Stick & Geffenia Water Book Set - Reduces variable casting time by 4% per upgrade level of Geffenia Water Book [1]."
+    ],
+    [
+      "li",
+      "Laurell Weinder Card - Increases damage by 5%"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Fixed casting time changed."
+    ],
+    [
+      "li",
+      "Old: [0.8 + (Skill Level × 0.16)] seconds."
+    ],
+    [
+      "li",
+      "New: 1.5 seconds at all skill levels."
+    ],
+    [
+      "li",
+      "Variable casting time changed."
+    ],
+    [
+      "li",
+      "Old: [3.2 + (Skill Level × 0.64)] seconds."
+    ],
+    [
+      "li",
+      "New: [4.3 + (Skill Level × 0.2)] seconds"
+    ],
+    [
+      "li",
+      "Global delay of skills reduced."
+    ],
+    [
+      "li",
+      "Old: 5 seconds at all skill levels."
+    ],
+    [
+      "li",
+      "New: 1 second at all skill levels."
+    ],
+    [
+      "li",
+      "6 seconds cooldown added."
+    ]
+  ]
+}

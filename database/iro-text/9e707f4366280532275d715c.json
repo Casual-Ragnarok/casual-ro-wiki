@@ -1,0 +1,145 @@
+{
+  "url": "https://irowiki.org/wiki/Raging_Palm_Strike",
+  "revision": 66189,
+  "history": "https://irowiki.org/wiki/Raging_Palm_Strike?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Raging Palm Strike"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | (Skill Level × 2)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Knock Back: | 3 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Monk ) Iron Fists Lv. 7, Summon Spirit Sphere Lv. 5"
+    ],
+    [
+      "p",
+      "Raging Palm Strike (Alt: Palm Push Strike) is a transcendent 2nd class offensive skill available as Champion."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Slams a single target with a palm strike that will push it 3 cells backwards 1 second later. Requires the user to be in Fury status."
+    ],
+    [
+      "tr",
+      "Level | Damage ( ATK )"
+    ],
+    [
+      "tr",
+      "1 | 300%"
+    ],
+    [
+      "tr",
+      "2 | 400%"
+    ],
+    [
+      "tr",
+      "3 | 500%"
+    ],
+    [
+      "tr",
+      "4 | 600%"
+    ],
+    [
+      "tr",
+      "5 | 700%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage + (STR x 5)] x (BaseLv ÷ 100)%"
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "Although damage can be prevented by Safety Wall, Hiding, and other means, the knockback effect of this skill will still take place. Therefore, this skill can be used to knock an enemy out of Safety Wall and then use Guillotine Fist on it, but any skill used afterward must go off after the knockback takes place, or the target will still be protected by Safety Wall. Consequently, because the knockback is predictable, Safety Wall can also be casted on the targeted location before the knockback occurs, ensuring that player does not leave the protection of Safety Wall."
+    ],
+    [
+      "li",
+      "The direction of knockback is determined by the relative player position after the 1 second delay. If the user walks past the target after using this skill, the direction of knockback can be controlled by the user, thus making the effects less predictable and more difficult to counter (such as with a preemptive Safety Wall)."
+    ],
+    [
+      "h2",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill has an animation delay of about 0.5 seconds, though it might be based on ASPD. In War of Emperium or at any opportunity where the knockback effect can be prevented (such as the enemy is against a wall), this means the skill can be used roughly every 0.8 seconds. Because of it and the delay for knockback is 1 second, this skill can be used twice before the knockback effect of the first attack trips, causing the enemy to be pushed back twice in succession."
+    ],
+    [
+      "li",
+      "A line of sight must be available when this skill activates, otherwise it will inflict no damage."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [200 + (Skill Level x 100)]%"
+    ],
+    [
+      "li",
+      "New: [200 + (Skill Level x 100) + (STR x 5)] x (BaseLv ÷ 100)%"
+    ],
+    [
+      "li",
+      "Base level damage scaling added."
+    ]
+  ]
+}

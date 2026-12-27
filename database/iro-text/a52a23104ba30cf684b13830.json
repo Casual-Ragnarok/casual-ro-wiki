@@ -1,0 +1,353 @@
+{
+  "url": "https://irowiki.org/wiki/Special_Pharmacy",
+  "revision": 84887,
+  "history": "https://irowiki.org/wiki/Special_Pharmacy?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Information in this article has not been verified and may not be reliable. You can help iRO Wiki by editing it ."
+    ],
+    [
+      "tr",
+      "Reason: Item rates for Red Herb Activator, Blue Herb Activator, Golden X Potion, Concentrated Red Syrup Potion, Concentrated Blue Syrup Potion, Concentrated Golden Syrup Potion Reason: Only based on reverse calculations."
+    ],
+    [
+      "tr",
+      "Special Pharmacy"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 12"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Catalyst: | See table"
+    ],
+    [
+      "tr",
+      "Item: | See table"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "None"
+    ],
+    [
+      "p",
+      "Special Pharmacy (Alt: Special Pharmacy) is a 3rd class active skill available as Geneticist."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Brews a set of potions and drinks among a wide variety. Higher skill level increases the number of items that can be brewed in one set. Requires to have the proper manual to make specific items."
+    ],
+    [
+      "tr",
+      "Level | Specific Value | Maximum Potion Possible"
+    ],
+    [
+      "tr",
+      "1 | 600 | 7"
+    ],
+    [
+      "tr",
+      "2 | 580 | 8"
+    ],
+    [
+      "tr",
+      "3 | 560 | 8"
+    ],
+    [
+      "tr",
+      "4 | 540 | 9"
+    ],
+    [
+      "tr",
+      "5 | 520 | 9"
+    ],
+    [
+      "tr",
+      "6 | 500 | 10"
+    ],
+    [
+      "tr",
+      "7 | 480 | 10"
+    ],
+    [
+      "tr",
+      "8 | 460 | 11"
+    ],
+    [
+      "tr",
+      "9 | 440 | 11"
+    ],
+    [
+      "tr",
+      "10 | 420 | 12"
+    ],
+    [
+      "dd",
+      "Level 10 produces 12, 9, 8, 7 or 6 items depending on the brewer's stats."
+    ],
+    [
+      "h2",
+      "Success Rate"
+    ],
+    [
+      "p",
+      "Success Rate compares two values: Creation and Difficulty."
+    ],
+    [
+      "pre",
+      "Creation = INT + (DEX ÷ 2) + LUK + Job_Lv + Random[30, 150] + (Base_Lv − 100) + (Potion_Research_Lv × 5) + (Full_Chemical_Protection_Lv × Random[4, 10]) Difficulty = Specific_Value + Item_Rate"
+    ],
+    [
+      "p",
+      "For High Level:"
+    ],
+    [
+      "li",
+      "If Creation > Difficulty by at least 400, creates the maximum number of potions allowed."
+    ],
+    [
+      "li",
+      "If Creation > Difficulty by at least 300, creates 3 potions below the maximum allowed."
+    ],
+    [
+      "li",
+      "If Creation > Difficulty by at least 100, creates 4 potions below the maximum allowed."
+    ],
+    [
+      "li",
+      "If Creation > Difficulty by at least 1, creates 5 potions below the maximum allowed."
+    ],
+    [
+      "li",
+      "If Creation < Difficulty, creates 6 potions below the maximum allowed."
+    ],
+    [
+      "h2",
+      "Item Creation"
+    ],
+    [
+      "tr",
+      "Item Set | Book Needed | Materials | Item Rates"
+    ],
+    [
+      "tr",
+      "6210.png Thorn Plant Seed | 6284.png How To Grow Plant Genes | 576.png 10 Prickly Fruit | 30"
+    ],
+    [
+      "tr",
+      "6211.png Blood Sucker Plant Seed | 1033.png 10 Maneater Root | 30"
+    ],
+    [
+      "tr",
+      "6212.png Bomb Mushroom Spore | 921.png 10 Mushroom Spore | 7033.png 5 Poison Spore | 6244.png 2 Gun Powder | 15"
+    ],
+    [
+      "tr",
+      "12428.png Enriched White PotionZ | 6285.png How To Make High Quality Potion | 1092.png 10 Empty Test Tube | 504.png 20 White Potion | 509.png 10 White Herb | 970.png 1 Alcohol | 10"
+    ],
+    [
+      "tr",
+      "12436.png Vitata500 | 1092.png 10 Empty Test Tube | 514.png 10 Grape | 518.png 10 Honey | 510.png 10 Blue Herb | 20"
+    ],
+    [
+      "tr",
+      "12437.png Enrich Celermine Juice | 1092.png 10 Empty Test Tube | 645.png 5 Concentration Potion | 656.png 5 Awakening Potion | 7455.png 5 Spicy Sauce | 30"
+    ],
+    [
+      "tr",
+      "12475.png Cure Free | 1092.png 10 Empty Test Tube | 525.png 5 Panacea | 511.png 20 Green Herb | 522.png 1 Mastela Fruit | 610.png 1 Yggdrasil Leaf | 40"
+    ],
+    [
+      "tr",
+      "1100003.png Concentrated Red Syrup Potion | 1093.png 5 Empty Potion Bottle | 713.png 10 Empty Bottle | 11621.png 15 Red Syrup | 100"
+    ],
+    [
+      "tr",
+      "1100004.png Concentrated Blue Syrup Potion | 1093.png 5 Empty Potion Bottle | 713.png 10 Empty Bottle | 11624.png 15 Blue Syrup | 130"
+    ],
+    [
+      "tr",
+      "1100005.png Concentrated Golden Syrup Potion | 1093.png 5 Empty Potion Bottle | 713.png 10 Empty Bottle | 11623.png 10 White Syrup | 11622.png 10 Yellow Syrup | 150"
+    ],
+    [
+      "tr",
+      "100232.png Red Herb Activator | 1092.png 10 Empty Test Tube | 507.png 45 Red Herb | 608.png 5 Yggdrasil Seed | 100"
+    ],
+    [
+      "tr",
+      "100233.png Blue Herb Activator | 1092.png 10 Empty Test Tube | 510.png 15 Blue Herb | 608.png 5 Yggdrasil Seed | 100"
+    ],
+    [
+      "tr",
+      "100231.png Golden X Potion | 1092.png 10 Empty Test Tube | 607.png 10 Yggdrasil Berry | 969.png 5 Gold | 145"
+    ],
+    [
+      "tr",
+      "12422.png Increase HP Potion (Small) | 11023.png How To Increase Stamina | 713.png 10 Empty Bottle | 528.png 5 Monster Feed | 509.png 10 White Herb | 7455.png 1 Spicy Sauce | 10"
+    ],
+    [
+      "tr",
+      "12423.png Increase HP Potion (Medium) | 713.png 10 Empty Bottle | 509.png 10 White Herb | 508.png 10 Yellow Herb | 7455.png 1 Spicy Sauce | 20"
+    ],
+    [
+      "tr",
+      "12424.png Increase HP Potion (Large) | 713.png 10 Empty Bottle | 509.png 15 White Herb | 522.png 3 Mastela Fruit | 523.png 1 Holy Water | 7455.png 1 Spicy Sauce | 40"
+    ],
+    [
+      "tr",
+      "12425.png Increase SP Potion (Small) | 11024.png How To Increase Vitality | 713.png 10 Empty Bottle | 568.png 10 Lemon | 514.png 10 Grape | 7453.png 1 Sweet Sauce | 10"
+    ],
+    [
+      "tr",
+      "12426.png Increase SP Potion (Medium) | 713.png 10 Empty Bottle | 518.png 10 Honey | 510.png 10 Blue Herb | 7453.png 1 Sweet Sauce | 15"
+    ],
+    [
+      "tr",
+      "12427.png Increase SP Potion (Large) | 713.png 10 Empty Bottle | 526.png 10 Royal Jelly | 510.png 15 Blue Herb | 7453.png 1 Sweet Sauce | 20"
+    ],
+    [
+      "h2",
+      "Hunting Guide for Materials"
+    ],
+    [
+      "h3",
+      "Monster Drops"
+    ],
+    [
+      "li",
+      "Prickly Fruit: Best from Beholder (Rachel Sanctuary) or Watcher (Prontera Underground Prison)."
+    ],
+    [
+      "li",
+      "Maneater Root: Geographer (Juno Fields) or Rafflesia (Lighthalzen Field)."
+    ],
+    [
+      "li",
+      "Mushroom Spore: Black Mushroom, Red Mushroom (Both found throughout Rune-Midgard) or Spores in Payon Forest pay_fild08.png ."
+    ],
+    [
+      "li",
+      "Poison Spore: Poison Spore Geffen Dungeon gef_dun00.png ."
+    ],
+    [
+      "li",
+      "Gun Powder: Pitman in Einbech Mine Dungeon Floor 1 ein_dun01.png or Heater in Turtle Dungeon 3 and 4 tur_dun03.png ."
+    ],
+    [
+      "li",
+      "White Herb: Best from Ghoul (Glast Heim ST. Abbey gl_church.png & Churchyard chyard.png ), White Plant, Blazer and Lava Golem in Magma Dungeon."
+    ],
+    [
+      "li",
+      "Grape: Poporing (most found in Payon Field 04 pay_fild04.png ) or Pitaya (in Farm Lost Valley ba_lost.png )."
+    ],
+    [
+      "li",
+      "Honey: Generally found from Bigfoot and Turtles."
+    ],
+    [
+      "li",
+      "Blue Herb: Found throughout Rune-Midgard, mainly through Blue Plant, Goat or Nightmare."
+    ],
+    [
+      "h3",
+      "Buyable"
+    ],
+    [
+      "li",
+      "Empty Test Tube: Found in the Mage Guild in Northwest Geffen."
+    ],
+    [
+      "li",
+      "Empty Potion Bottles: Found in the Mage Guild in Northwest Geffen."
+    ],
+    [
+      "li",
+      "White Potion: Found in any Tool Shop in any town map."
+    ],
+    [
+      "li",
+      "Concentration Potion: Found in any Tool Shop in any town map."
+    ],
+    [
+      "li",
+      "Awakening Potion: Found in any Tool Shop in any town map."
+    ],
+    [
+      "li",
+      "Spicy Sauce (On Euro Hot Sauce): Northwest from Morroc in Morocc Ruins moc_ruins.png ."
+    ],
+    [
+      "h3",
+      "Crafted or Otherwise"
+    ],
+    [
+      "li",
+      "Alcohol: Can be either crafted with Potion Creation, farmed with 2976.png Red Lantern [1] or found by killing Black Mushroom and Red Mushroom."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "3 buff potions and 3 recovery potions added to the creation list."
+    ],
+    [
+      "li",
+      "Red Herb Activator"
+    ],
+    [
+      "li",
+      "Blue Herb Activator"
+    ],
+    [
+      "li",
+      "Golden X Potion"
+    ],
+    [
+      "li",
+      "Concentrated Red Syrup Potion"
+    ],
+    [
+      "li",
+      "Concentrated Blue Syrup Potion"
+    ],
+    [
+      "li",
+      "Concentrated Golden Syrup Potion"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "About Traps",
+      "anchor": "About_Traps"
+    },
+    {
+      "title": "Related Skills",
+      "anchor": "Related_Skills"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Element",
+    "Earth",
+    "Status_Effects",
+    "Hunter",
+    "Sniper",
+    "Mercenary_System",
+    "PvP",
+    "Guard",
+    "Parry",
+    "Weapon_Blocking",
+    "Boss_Protocol",
+    "Ranger",
+    "Trap_Research",
+    "Remove_Trap",
+    "Keen_Nose",
+    "War_of_Emperium",
+    "Manhole",
+    "Maestro",
+    "Wanderer",
+    "Siren%27s_Voice",
+    "Ganbantein",
+    "Earth_Drive",
+    "Crazy_Vines",
+    "Melee",
+    "Spring_Trap",
+    "Detonator",
+    "Hover",
+    "Trample"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/3/37/Land_Mine.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Land_Mine.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6b/Land_Mine_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Land_Mine_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/c_tower3.png",
+      "alt": "c_tower3.png",
+      "section": "About Traps",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Land_Mine",
+  "revision": 64406,
+  "fetched": "2026-12-26T18:38:37+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "10"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "0.3 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "[240 − (Skill Level × 40)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "3 cells"
+      ],
+      [
+        "",
+        "Property",
+        "Earth"
+      ],
+      [
+        "",
+        "Status",
+        "Stun"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Trap or Special Alloy Trap"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1065": "Trap",
+      "7940": "Special Alloy Trap",
+      "4058": "Thara Frog",
+      "4442": "Tatacho",
+      "4254": "Ogretooth",
+      "4177": "Dryad",
+      "24279": "Hunter Shadow Armor"
+    }
+  }
+}

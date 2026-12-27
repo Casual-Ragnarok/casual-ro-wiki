@@ -1,0 +1,341 @@
+{
+  "url": "https://irowiki.org/wiki/Bomb_Cluster",
+  "revision": 86626,
+  "history": "https://irowiki.org/wiki/Bomb_Cluster?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Bomb Cluster"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5 (Fixed)"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20"
+    ],
+    [
+      "tr",
+      "Animation: | ASPD Based"
+    ],
+    [
+      "tr",
+      "Duration: | 15 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 3 cells + Trap Research Bonus cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Special Alloy Trap"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Ranger ) Trap Research Lv.3"
+    ],
+    [
+      "p",
+      "Bomb Cluster (Alt: Cluster Bomb) is a 3rd class active skill available as Ranger."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Place a cluster of bombs as a trap for your foes that can be activated remotely via Detonator."
+    ],
+    [
+      "li",
+      "A maximum of 3 traps can be placed at once."
+    ],
+    [
+      "li",
+      "The trap deals damage in an 7x7 area."
+    ],
+    [
+      "li",
+      "Bomb Cluster cannot be removed by the Hunter and Rogue skill: Remove Trap or the Hunter skill: Spring Trap."
+    ],
+    [
+      "li",
+      "Placing a cluster bomb consumes 1 Special Alloy Trap."
+    ],
+    [
+      "tr",
+      "Level | Damage"
+    ],
+    [
+      "tr",
+      "1 | 300%"
+    ],
+    [
+      "tr",
+      "2 | 400%"
+    ],
+    [
+      "tr",
+      "3 | 500%"
+    ],
+    [
+      "tr",
+      "4 | 600%"
+    ],
+    [
+      "tr",
+      "5 | 700%"
+    ],
+    [
+      "pre",
+      "Damage Formula = Skill Modifier + [ { (Skill Level x Caster’s DEX) + (INT x 5) } x (1.5 + (Caster’s Base Level / 100)) } ] x { (Trap Research Skill Level x 20) / 50 }"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This will do full damage to plants."
+    ],
+    [
+      "li",
+      "This trap can only be placed up to 2 cells next to players and monsters."
+    ],
+    [
+      "li",
+      "Unlike other traps however, this trap's placement is also blocked by homunculi, pets, and visible AND invisible NPC's."
+    ],
+    [
+      "li",
+      "This trap will yield 1 Special Alloy Trap when affected by Keen Nose."
+    ],
+    [
+      "li",
+      "This trap has a 1x1 activation area and can only activate 0.5s after it has been placed."
+    ],
+    [
+      "li",
+      "This trap's activation cannot be avoided with Hover."
+    ],
+    [
+      "li",
+      "This trap takes 1s to disappear once activated."
+    ],
+    [
+      "li",
+      "This trap can be knocked back by AoE skills like Arrow Shower and Magnum Break."
+    ],
+    [
+      "li",
+      "This trap can be activated by Detonator."
+    ],
+    [
+      "li",
+      "This trap can be destroyed by Trample."
+    ],
+    [
+      "li",
+      "This trap will bypass Guard, Parry and Weapon Blocking."
+    ],
+    [
+      "li",
+      "This trap can not activate effects of Hunter Fly Card and Rideword Hat."
+    ],
+    [
+      "li",
+      "The Damage is split into 2 portions, ATK portion and everything else will be called that stat portion."
+    ],
+    [
+      "li",
+      "Stat portion will bypass DEF and Flee."
+    ],
+    [
+      "li",
+      "Stat portion bypass Race, Element and Size damage effects like Thara Frog, Tatacho and Ogretooth Card in PvP and WoE."
+    ],
+    [
+      "li",
+      "Stat portion bypass Element resistance effects like Hode Card in PvP and WoE."
+    ],
+    [
+      "li",
+      "ATK portion is affected by DEF and Flee."
+    ],
+    [
+      "li",
+      "ATK portion is affected by Race, Element and Size damage effects like Thara Frog, Tatacho and Ogretooth Card in PvP and WoE."
+    ],
+    [
+      "li",
+      "ATK portion is affected by Element resistance effects like Hode Card in PvP and WoE."
+    ],
+    [
+      "li",
+      "ATK portion is affected by Element which can be used to do bonus damage but is still considered Neutral when used against Ghost-type targets."
+    ],
+    [
+      "h2",
+      "General Trap information"
+    ],
+    [
+      "li",
+      "Trap Duration lasts 4 times as long in WoE."
+    ],
+    [
+      "li",
+      "Traps occupy 1 cell."
+    ],
+    [
+      "li",
+      "Traps can only be placed up to 2 cells next to another Trap."
+    ],
+    [
+      "li",
+      "Traps can be activated by and will affect both allies and enemies in PVP and WoE."
+    ],
+    [
+      "li",
+      "Traps will not activate if the caster is under the effect of Manhole."
+    ],
+    [
+      "li",
+      "Traps cannot be activated by the Maestro or Wanderer that charmed the caster with Siren's Voice."
+    ],
+    [
+      "li",
+      "Siren's Voice protects the Maestro or Wanderer from traps of charmed trappers."
+    ],
+    [
+      "li",
+      "Traps can be removed by Ganbantein, Earth Drive and Crazy Vines."
+    ],
+    [
+      "li",
+      "Trap damage is considered Melee and will be blocked by Safety Wall."
+    ],
+    [
+      "li",
+      "Trap damage is reflected back to the caster by Shield Reflect and Valkyrian Manteau."
+    ],
+    [
+      "li",
+      "Damage traps gains \"Killed by a melee attack\" effects like Earth Deleter Card."
+    ],
+    [
+      "li",
+      "Damage traps gains \"Each attack has chance of\" effects like Vanberk Card."
+    ],
+    [
+      "li",
+      "Damage traps gains SP Drain/Gain effects like Moonlight Dagger or Zipper Bear Card."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "Old Camouflage Bunny Hood [1] - Increases damage by 15% per 2 upgrade level."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "Rotten Garden Knife [1] - Increase damage by 4% per Base Level."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "Gray Wing Boots & Black Wing Suit Set:"
+    ],
+    [
+      "li",
+      "Increases damage by 30% for every 20 base Int."
+    ],
+    [
+      "li",
+      "Increases damage by an additional 400% if Black Wing Suit upgrade level is +7 or higher."
+    ],
+    [
+      "li",
+      "Increases damage by an additional 200% if Black Wing Suit upgrade level is +9 or higher."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "True Cecil Damon Card:"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "Increases damage by an additional 20% when compounded to a level 4 weapon."
+    ],
+    [
+      "li",
+      "If upgrade level is +10 or higher, increases damage by an additional 20%."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "Ranger Shadow Weapon:"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every upgrade level, increases damage by an additional 5%."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

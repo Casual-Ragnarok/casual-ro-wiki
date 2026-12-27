@@ -1,0 +1,217 @@
+{
+  "url": "https://irowiki.org/wiki/Chain_Lightning",
+  "revision": 81639,
+  "history": "https://irowiki.org/wiki/Chain_Lightning?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Chain Lightning"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 70 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [3 + (Skill Level × 0.5)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5 ~ 7x7"
+    ],
+    [
+      "tr",
+      "Property | Wind"
+    ],
+    [
+      "tr",
+      "Spell Book: | Yes"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Warlock ) Summon Lightning Ball Lv. 1"
+    ],
+    [
+      "p",
+      "Chain Lightning (Alt: Chain Lightning) is a 3rd class offensive skill available as Warlock."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Wind property Magic Damage to a single target and chains the damage to all enemies in a 5x5 area around it."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Chain Limit | Cast Time (Fix + Var) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 600% | 5 | (1.0 + 3.5)s | 80"
+    ],
+    [
+      "tr",
+      "2 | 700% | 6 | (1.0 + 4.0)s | 90"
+    ],
+    [
+      "tr",
+      "3 | 800% | 7 | (1.0 + 4.5)s | 100"
+    ],
+    [
+      "tr",
+      "4 | 900% | 8 | (1.0 + 5.0)s | 110"
+    ],
+    [
+      "tr",
+      "5 | 1,000% | 9 | (1.0 + 5.5)s | 120"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [Base_Damage × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "pre",
+      "Chain Damage Bonus (MATK) = [100 × (9 − Chains)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "After the second chain, the area of effect becomes 7x7."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Ordinary Black Magician Hat - If upgrade level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "Ring of Pazuzu [1]:"
+    ],
+    [
+      "li",
+      "Increases damage by 1% for every 3 base levels."
+    ],
+    [
+      "li",
+      "If Chain Lightning is level 5, reduces SP cost by 35."
+    ],
+    [
+      "li",
+      "Survivor's Orb & Survivor's Rod Set:"
+    ],
+    [
+      "li",
+      "Increases damage by 15% if Survivor's Rod upgrade level is +10 or higher."
+    ],
+    [
+      "li",
+      "Increases damage by an additional 30%, if the users base level is 100 or higher."
+    ],
+    [
+      "li",
+      "Survivor's Shoes & Survivor's Rod Set - Increases damage by 100% for 5 seconds when physically and magically attaked."
+    ],
+    [
+      "li",
+      "490603.png Ice Crystal Circle [1]"
+    ],
+    [
+      "li",
+      "Reduce After Cast Delay by 5%."
+    ],
+    [
+      "li",
+      "490603.png Ice Crystal Circle [1] + 19482.png Circlet of Time(Warlock) [1]"
+    ],
+    [
+      "li",
+      "Reduce After Cast Delay by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 10%."
+    ],
+    [
+      "li",
+      "For every 3 refine level of Helmet, increase magic damage against all size enemies by 4%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher -"
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 30%."
+    ],
+    [
+      "li",
+      "If helmet is enchanted with 29677.png Temporal Jewel (Agi) lv.3 -"
+    ],
+    [
+      "li",
+      "Reduce After Cast Delay by 10%."
+    ],
+    [
+      "li",
+      "ASPD + 10%."
+    ],
+    [
+      "li",
+      "Increases damage by 10% for every 2 refine levels."
+    ],
+    [
+      "li",
+      "410313.png Eye of the Storm"
+    ],
+    [
+      "li",
+      "For every 2 base level, Increases damage of Chain Lightning, Varetyr Spear, Lightning Ride skills by 1% (Up to 250 levels)."
+    ],
+    [
+      "li",
+      "Enable to use the skill Water Insignia Lv. 1 (Wind property damage will increase by 50%)."
+    ]
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "About Traps",
+      "anchor": "About_Traps"
+    },
+    {
+      "title": "Related Skills",
+      "anchor": "Related_Skills"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "ASPD",
+    "Status_Effects",
+    "Status_Icons",
+    "Hunter",
+    "Super_Novice_Expansion_Quest",
+    "Super_Novice",
+    "Flasher",
+    "Sniper",
+    "Mercenary_System",
+    "Boss_Protocol",
+    "Detonator",
+    "Ranger",
+    "Trap_Research",
+    "Remove_Trap",
+    "Keen_Nose",
+    "War_of_Emperium",
+    "PvP",
+    "Manhole",
+    "Ganbantein",
+    "Earth_Drive",
+    "Crazy_Vines",
+    "Spring_Trap",
+    "Hover",
+    "Trample"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d1/Sandman.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Sandman.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/1f/Sandman_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Sandman_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/90/I_Sleep.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Sleep.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/c_tower3.png",
+      "alt": "c_tower3.png",
+      "section": "About Traps",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Sandman",
+  "revision": 59606,
+  "fetched": "2026-12-26T18:44:11+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "12"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "ASPD"
+      ],
+      [
+        "",
+        "Duration",
+        "[180 − (Skill Level × 30)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "3 cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "3x3"
+      ],
+      [
+        "",
+        "Status",
+        "Sleep"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Trap or Special Alloy Trap"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1065": "Trap",
+      "7940": "Special Alloy Trap"
+    }
+  }
+}

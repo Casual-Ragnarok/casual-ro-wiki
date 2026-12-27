@@ -1,0 +1,217 @@
+{
+  "url": "https://irowiki.org/wiki/Duple_Light",
+  "revision": 87051,
+  "history": "https://irowiki.org/wiki/Duple_Light?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Duple Light"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Duration: | [60 + (Skill Level × 30)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Priest ) Aspersio Lv. 1"
+    ],
+    [
+      "p",
+      "Duple Light (Alt: Duple Light) is a 3rd class active skill available as Arch Bishop."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Calls forth two sacred lights, Violet Granium (Duple Strike) and Yellow Merriam (Duple Magic), that will assist the user's normal attacks periodically."
+    ],
+    [
+      "tr",
+      "Level | Duple Strike (ATK) | Duple Magic (MATK) | Chance of Effect | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 165% | 440% | 12% | 90s | 55"
+    ],
+    [
+      "tr",
+      "2 | 180% | 480% | 14% | 120s | 60"
+    ],
+    [
+      "tr",
+      "3 | 195% | 520% | 16% | 150s | 65"
+    ],
+    [
+      "tr",
+      "4 | 210% | 560% | 18% | 180s | 70"
+    ],
+    [
+      "tr",
+      "5 | 225% | 600% | 20% | 210s | 75"
+    ],
+    [
+      "tr",
+      "6 | 240% | 640% | 22% | 240s | 80"
+    ],
+    [
+      "tr",
+      "7 | 255% | 680% | 24% | 270s | 85"
+    ],
+    [
+      "tr",
+      "8 | 270% | 720% | 26% | 300s | 90"
+    ],
+    [
+      "tr",
+      "9 | 285% | 760% | 28% | 330s | 95"
+    ],
+    [
+      "tr",
+      "10 | 300% | 800% | 30% | 360s | 100"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill does not activate:"
+    ],
+    [
+      "li",
+      "With Ranged attacks or Skills."
+    ],
+    [
+      "li",
+      "On missed attacks or an attack that kills the target."
+    ],
+    [
+      "li",
+      "Duple Strike uses weapon property, is Ranged (blocked by Pneuma) and is affected by cards that increase Physical Attack."
+    ],
+    [
+      "li",
+      "Duple Magic is Neutral forced and is affected by cards that increase Magic Attack."
+    ],
+    [
+      "li",
+      "When Reproduced by a Shadow Chaser, carries status effects of the equipped arrow."
+    ],
+    [
+      "li",
+      "Autocast from Duple Strike, Duple Magic, and other Autocast equipments (such as Ring of Flame Lord and CD in Mouth) are independent. So it's possible to trigger either one or all of those in one single strike."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Exorcist's Bible [2]:"
+    ],
+    [
+      "li",
+      "For every 3 upgrade levels, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If upgrade level is +11 or higher, increases damage by an additional 30%."
+    ],
+    [
+      "li",
+      "Illusion Iron Driver [2] - For every upgrade level, increases damage by 3%."
+    ],
+    [
+      "li",
+      "Illusion Muffler & Illusion Iron Driver Set - If Illusion Muffler and Illusion Iron Driver upgrade level is +7 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "Arch Bishop Shadow Weapon:"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every upgrade level, increases damage by an additional 5%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "December 15th, 2021"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old:"
+    ],
+    [
+      "li",
+      "ATK: [100 + (Skill Level x 10)]%"
+    ],
+    [
+      "li",
+      "MATK: [200 + (Skill Level x 20)]%"
+    ],
+    [
+      "li",
+      "New:"
+    ],
+    [
+      "li",
+      "ATK: [150 + (Skill Level x 15)]%"
+    ],
+    [
+      "li",
+      "MATK: [400 + (Skill Level x 40)]%"
+    ]
+  ]
+}

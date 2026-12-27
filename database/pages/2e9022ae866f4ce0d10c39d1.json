@@ -1,0 +1,179 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Poison Effects on User",
+      "anchor": "Poison_Effects_on_User"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "New_Poison_Research",
+    "Status_Icons",
+    "Guillotine_Cross",
+    "Create_New_Poison",
+    "Poisonous_Smoke",
+    "Venom_Pressure",
+    "Boss_Protocol",
+    "Monster"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/2/26/Poisonous_Weapon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Poisonous_Weapon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/38/Poisonous_Weapon_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Poisonous_Weapon_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/58/I_Poisonous_Weapon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Poisonous_Weapon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12717.png",
+      "alt": "12717.png",
+      "section": "Poison Effects on User",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12722.png",
+      "alt": "12722.png",
+      "section": "Poison Effects on User",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12720.png",
+      "alt": "12720.png",
+      "section": "Poison Effects on User",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12718.png",
+      "alt": "12718.png",
+      "section": "Poison Effects on User",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12724.png",
+      "alt": "12724.png",
+      "section": "Poison Effects on User",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12723.png",
+      "alt": "12723.png",
+      "section": "Poison Effects on User",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12721.png",
+      "alt": "12721.png",
+      "section": "Poison Effects on User",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12719.png",
+      "alt": "12719.png",
+      "section": "Poison Effects on User",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Poisonous_Weapon",
+  "revision": 75461,
+  "fetched": "2026-12-26T18:43:11+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "16 + (Skill Level × 4)"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "(Skill Level) minutes"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Catalyst",
+        "New Poisons"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "12717": "Paralysis",
+      "12722": "Pyrexia",
+      "12720": "Death Hurt",
+      "12718": "Leech End",
+      "12724": "Venom Bleed",
+      "12723": "Magic Mushroom",
+      "12721": "Toxin",
+      "12719": "Oblivion Curse"
+    }
+  }
+}

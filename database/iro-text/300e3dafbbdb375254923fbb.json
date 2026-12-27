@@ -1,0 +1,173 @@
+{
+  "url": "https://irowiki.org/wiki/Lunatic_Carrot_Beat",
+  "revision": 86290,
+  "history": "https://irowiki.org/wiki/Lunatic_Carrot_Beat?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Lunatic Carrot Beat"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 10 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 6 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3 ~ 7x7"
+    ],
+    [
+      "tr",
+      "Status | Stun"
+    ],
+    [
+      "tr",
+      "Catalyst: | 515.png Carrot (Optional)"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Summoner / Scar of Tarou Lv. 3"
+    ],
+    [
+      "p",
+      "Lunatic Carrot Beat (Alt: Lunatic Carrot Beat) is a Doram animal-based offensive skill available as Summoner."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "The wrath of a Lunatic Spirit rains carrots down on enemies."
+    ],
+    [
+      "p",
+      "Inflict Ranged Physical Damage to the target and all enemies in the surrounding area."
+    ],
+    [
+      "li",
+      "If the caster has a 515.png Carrot in their inventory, there is a chance this skill will Stun enemies that are hit."
+    ],
+    [
+      "li",
+      "When the caster becomes an Advanced Summoner (above Base Level 100), the damage is further increased by Base Level and STR."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "tr",
+      "Level | Damage (ATK) | Area of Effect | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 300% | 3x3 | 15"
+    ],
+    [
+      "tr",
+      "2 | 400% | 20"
+    ],
+    [
+      "tr",
+      "3 | 500% | 5x5 | 25"
+    ],
+    [
+      "tr",
+      "4 | 600% | 30"
+    ],
+    [
+      "tr",
+      "5 | 700% | 7x7 | 35"
+    ],
+    [
+      "pre",
+      "Formula when above Level 100: Damage (ATK) = [(Base_Damage + STR × 5) × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of 3 hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "Meowmeow Foxtail [2] - If upgrade level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchant"
+    ],
+    [
+      "li",
+      "Doram Stone(Middle) - Increases damage by 20%."
+    ],
+    [
+      "li",
+      "Doram Stone(Upper) & Doram Stone(Garment) - Increases damage by 20%."
+    ],
+    [
+      "li",
+      "Summoner Stone(Upper) - Increases damage by 5% for every level of Picky Peck."
+    ],
+    [
+      "li",
+      "Summoner Stone(Lower) & Doram Stone(Garment) - Increases damage by 25%."
+    ]
+  ]
+}

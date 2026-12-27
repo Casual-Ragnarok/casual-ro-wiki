@@ -1,0 +1,113 @@
+{
+  "url": "https://irowiki.org/wiki/Marionette_Control",
+  "revision": 48448,
+  "history": "https://irowiki.org/wiki/Marionette_Control?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Marionette Control"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 1"
+    ],
+    [
+      "tr",
+      "SP Cost: | 100"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Duration: | Until recast"
+    ],
+    [
+      "tr",
+      "Target: | Party Member"
+    ],
+    [
+      "tr",
+      "Range: | 8 cells"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Archer ) Improve Concentration Lv. 10, ( Bard ) Music Lessons Lv. 5, ( Dancer ) Dance Lessons Lv. 5"
+    ],
+    [
+      "p",
+      "Marionette Control (Alt: Marionette Control) is a Transcendent 2nd class supportive skill available as Minstrel and Gypsy."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Takes control of the soul of a single target and bestows the half of the user's base stats to it. However, each of the target's stats cannot exceed 99."
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Despite what the skill name may imply, both the user and the target are still able to move."
+    ],
+    [
+      "li",
+      "To cancel the skill, press and hold Shift and use this skill on any target, and the skill will be canceled."
+    ],
+    [
+      "li",
+      "The user's Max HP will be decreased by 1,000 until this skill is canceled."
+    ],
+    [
+      "li",
+      "Both the user and the target must be within 8 cells of each other, or this skill will wear off."
+    ],
+    [
+      "li",
+      "Bard and Dancer classes cannot be targeted by this skill."
+    ],
+    [
+      "li",
+      "While this skill is active, the user cannot use any other skills."
+    ],
+    [
+      "li",
+      "If the target logs out, the effects of this skill stay on the user, but does not affect the target."
+    ],
+    [
+      "h2",
+      "Known Bugs & Glitches"
+    ],
+    [
+      "li",
+      "Casting this skill and then leaving the party is possible. The effects will stay on both the target and the user."
+    ],
+    [
+      "li",
+      "Any supportive skills or equipment that boost stats (Blessing, Apple of Archer) will not be counted if worn while this skill is cast. However, if worn after this skill is casted, the stats are added in."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

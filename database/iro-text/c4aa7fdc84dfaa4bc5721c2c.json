@@ -1,0 +1,269 @@
+{
+  "url": "https://irowiki.org/wiki/Acid_Bomb",
+  "revision": 85077,
+  "history": "https://irowiki.org/wiki/Acid_Bomb?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "tr",
+      "Acid Bomb"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10 (fixed)"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.15 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Acid Bottle , 1 Bottle Grenade"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Alchemist ) Acid Terror Lv. 5, Bomb Lv. 5"
+    ],
+    [
+      "p",
+      "Acid Bomb (Alt: Acid Demonstration) is a Transcendent 2nd class offensive skill available as Biochemist."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Consume 1 Bottle Grenade and 1 Acid Bottle to hurl the contents of both items at a targeted enemy to inflict ranged physical damage. The damage is affected by the caster's INT and the target's VIT. In PvP, Acid Bomb has a (Skill Level)% chance to break the targeted character's weapon or armor."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Chance to Break / Weapon / Armor"
+    ],
+    [
+      "tr",
+      "1 | 200% | 1%"
+    ],
+    [
+      "tr",
+      "2 | 400% | 2%"
+    ],
+    [
+      "tr",
+      "3 | 600% | 3%"
+    ],
+    [
+      "tr",
+      "4 | 800% | 4%"
+    ],
+    [
+      "tr",
+      "5 | 1,000% | 5%"
+    ],
+    [
+      "tr",
+      "6 | 1,200% | 6%"
+    ],
+    [
+      "tr",
+      "7 | 1,400% | 7%"
+    ],
+    [
+      "tr",
+      "8 | 1,600% | 8%"
+    ],
+    [
+      "tr",
+      "9 | 1,800% | 9%"
+    ],
+    [
+      "tr",
+      "10 | 2,000% | 10%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "Acid Bomb is an excellent skill for MVP scenarios due to its high damage and, in some cases, the value of MVP rewards in contrast to the cost of the skill's consumed items."
+    ],
+    [
+      "li",
+      "Acid Bomb's cast time is entirely fixed, so Sacrament can be used to cast in half the time."
+    ],
+    [
+      "li",
+      "Magic Strings can significantly reduce Acid Bomb's cast delay, increasing damage over time. This allows for very high rates of damage against any non-Ghost monster, particularly those with high VIT."
+    ],
+    [
+      "h2",
+      "Notes"
+    ],
+    [
+      "li",
+      "Defense values are not applied to this skill in the same way as they are applied to other skills. It appears that Hard Defense is subtracted off the final damage value instead of reducing damage by a percent, basically treating it as Soft Defense."
+    ],
+    [
+      "li",
+      "Using Fire Expansion at level 5 gives off an Acid Bomb effect on 5x5 area which ignores PvP reduction and target DEF of Acid Bomb, but will be considered as magic skill when Acid Bomb is used this way."
+    ],
+    [
+      "dd",
+      "for more details on this part, refer to Fire Expansion"
+    ],
+    [
+      "li",
+      "Bypasses:"
+    ],
+    [
+      "li",
+      "Guard"
+    ],
+    [
+      "li",
+      "Cicada Skin Shed & Mirror Image"
+    ],
+    [
+      "li",
+      "Flee & DEF"
+    ],
+    [
+      "li",
+      "Blocked by:"
+    ],
+    [
+      "li",
+      "Kaupe"
+    ],
+    [
+      "li",
+      "Pneuma (missed hits consume bombs)"
+    ],
+    [
+      "li",
+      "Blinding Mist (75% chance for the skill to fail to connect. Bombs are not consumed when the skill does not connect)"
+    ],
+    [
+      "li",
+      "Flip Tatami"
+    ],
+    [
+      "li",
+      "Additionally, misses on characters with 0 VIT."
+    ],
+    [
+      "li",
+      "Methods of reducing damage:"
+    ],
+    [
+      "li",
+      "Lowering VIT"
+    ],
+    [
+      "li",
+      "Skills: Kyrie Eleison, Skin Tempering (5% neutral reduction)"
+    ],
+    [
+      "li",
+      "Anti-Demi Human gear (i.e. Thara Frog Card, Poo Poo Hat)"
+    ],
+    [
+      "li",
+      "Anti-Ranged gear (i.e. Long Mace)"
+    ],
+    [
+      "li",
+      "Anti-Neutral gear (i.e Ghostring Card, Deviling Card)"
+    ],
+    [
+      "li",
+      "See discussion page for more info."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Awakened Red Lotus Sword [2]:"
+    ],
+    [
+      "li",
+      "If upgrade level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "Jejecap Type J:"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If upgrade level is +9 or higher, increases damage by an additional 15%."
+    ],
+    [
+      "li",
+      "If upgrade level is +11 or higher, increases damage by an additional 25%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Skill Reworked, Damage Type Change From Hybrid to Ranged Physical."
+    ],
+    [
+      "li",
+      "Changed From Forced Neutral to Use Weapon Element"
+    ]
+  ]
+}

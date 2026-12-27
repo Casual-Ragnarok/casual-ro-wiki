@@ -1,0 +1,117 @@
+{
+  "url": "https://irowiki.org/wiki/Auto_Firing_Launcher",
+  "revision": 87073,
+  "history": "https://irowiki.org/wiki/Auto_Firing_Launcher?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Auto Firing Launcher"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 80 + (Skill Level x 10)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 3 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 30 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Night Watch Grenades Dropping Lv. 3"
+    ],
+    [
+      "p",
+      "Auto Firing Launcher (Alt: Auto Firing Launcher) is a 3rd Expanded class supportive skill available as Night Watch."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Activates the Automatic Grenade Launcher."
+    ],
+    [
+      "li",
+      "Has a chance to auto-cast Basic Grenade, Hasty Fire in the Hole and Grenades Dropping when inflicting normal physical damage."
+    ],
+    [
+      "li",
+      "The maximum skill level that the caster learned will be auto-cast and they won't recover any AP from auto-casting."
+    ],
+    [
+      "tr",
+      "Level | Basic Grenade Autocast % | Hasty Fire in the Hole Autocast % | Grenades Dropping Autocast % | Duration (in seconds)"
+    ],
+    [
+      "tr",
+      "1 | 6 | - | - | 120"
+    ],
+    [
+      "tr",
+      "2 | 7 | - | - | 150"
+    ],
+    [
+      "tr",
+      "3 | 8 | 3 | - | 180"
+    ],
+    [
+      "tr",
+      "4 | 9 | 5 | - | 210"
+    ],
+    [
+      "tr",
+      "5 | 10 | 7 | 3 | 240"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "1000564.png Throwing Grenade is not consumed when auto-casting nor is needed in order to trigger skills."
+    ],
+    [
+      "li",
+      "Works even if the auto-attack misses."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "September 16th, 2025"
+    ],
+    [
+      "li",
+      "No longer consumes 1000564.png Throwing Grenade when autocasting."
+    ]
+  ]
+}

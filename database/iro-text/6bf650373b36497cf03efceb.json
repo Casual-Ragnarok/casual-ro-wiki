@@ -1,0 +1,197 @@
+{
+  "url": "https://irowiki.org/wiki/Lauda_Agnus",
+  "revision": 67517,
+  "history": "https://irowiki.org/wiki/Lauda_Agnus?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Lauda Agnus"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 4, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 40 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 3 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 1 minute"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 31x31"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Priest ) Status Recovery Lv. 1"
+    ],
+    [
+      "p",
+      "Lauda Agnus (Alt: Lauda Agnus) is a 3rd class supportive skill available as Arch Bishop."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Attempts to purge a few status effects from all party members. Party members in normal condition will instead gain a 60 second buff that increases Max HP."
+    ],
+    [
+      "tr",
+      "Level | Success Rate | Max HP Bonus | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 70% | 4% | 50"
+    ],
+    [
+      "tr",
+      "2 | 80% | 6% | 60"
+    ],
+    [
+      "tr",
+      "3 | 90% | 8% | 70"
+    ],
+    [
+      "tr",
+      "4 | 100% | 10% | 80"
+    ],
+    [
+      "h3",
+      "List of purgeable status effects"
+    ],
+    [
+      "li",
+      "Blind"
+    ],
+    [
+      "li",
+      "Burning"
+    ],
+    [
+      "li",
+      "Crystallization"
+    ],
+    [
+      "li",
+      "Freezing"
+    ],
+    [
+      "li",
+      "Frozen"
+    ],
+    [
+      "li",
+      "Stone"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Due to the nature of the Frozen, Stone and Crystallization statuses, this skill is only effective in purging Blind, Freezing and Burning of the caster."
+    ],
+    [
+      "h2",
+      "Etymology"
+    ],
+    [
+      "li",
+      "Lauda Agnus roughly translates to \"Oh, Lamb of God.\""
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Bellum Bible:"
+    ],
+    [
+      "li",
+      "If upgrade level is +6 or higher,"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 3 seconds."
+    ],
+    [
+      "li",
+      "Increases SP cost by 60."
+    ],
+    [
+      "li",
+      "Affection Set - Reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "Affection (Empowered) Set - Reduces cooldown by 3 seconds."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2021 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "December 15th, 2021"
+    ],
+    [
+      "li",
+      "Success rate increased."
+    ],
+    [
+      "li",
+      "Old: [40 + (Skill Level x 10)]%"
+    ],
+    [
+      "li",
+      "New: [60 + (Skill Level x 10)]%"
+    ],
+    [
+      "li",
+      "Skill now gives max HP bonus instead of VIT bonus."
+    ]
+  ]
+}

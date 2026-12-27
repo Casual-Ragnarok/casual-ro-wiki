@@ -1,0 +1,95 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Eira",
+    "Homunculus_S",
+    "Stats",
+    "ASPD",
+    "DEF",
+    "Max_SP"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/5/5a/Overed_Boost.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Overed_Boost.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Overed_Boost_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3d/I_OveredBoost.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_OveredBoost.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Overed_Boost",
+  "revision": 49003,
+  "fetched": "2026-12-26T18:58:44+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "50 + (Skill Level × 20)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "[0.1 + (Skill level × 0.1)] seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "[0.9 − (Skill level × 0.1)] seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "[15 + (Skill Level × 15)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {}
+}

@@ -1,0 +1,117 @@
+{
+  "url": "https://irowiki.org/wiki/Increase_HP_Recovery",
+  "revision": 56644,
+  "history": "https://irowiki.org/wiki/Increase_HP_Recovery?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Increase HP Recovery"
+    ],
+    [
+      "tr",
+      "Type: | Passive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "None"
+    ],
+    [
+      "p",
+      "Increase HP Recovery (Alt: Increase Recuperative Power) is a 1st class passive skill available as Swordman and Super Novice."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Enables the natural recovery of additional HP every 10 seconds while the user is not moving. This skill also increases the effectiveness of Healing Items (HP)."
+    ],
+    [
+      "tr",
+      "Level | HP Recovery | H. Item Bonus / (HP)"
+    ],
+    [
+      "tr",
+      "Base Regen | Rec. Bonus"
+    ],
+    [
+      "tr",
+      "1 | 5 | 0.2% | 10%"
+    ],
+    [
+      "tr",
+      "2 | 10 | 0.4% | 20%"
+    ],
+    [
+      "tr",
+      "3 | 15 | 0.6% | 30%"
+    ],
+    [
+      "tr",
+      "4 | 20 | 0.8% | 40%"
+    ],
+    [
+      "tr",
+      "5 | 25 | 1.0% | 50%"
+    ],
+    [
+      "tr",
+      "6 | 30 | 1.2% | 60%"
+    ],
+    [
+      "tr",
+      "7 | 35 | 1.4% | 70%"
+    ],
+    [
+      "tr",
+      "8 | 40 | 1.6% | 80%"
+    ],
+    [
+      "tr",
+      "9 | 45 | 1.8% | 90%"
+    ],
+    [
+      "tr",
+      "10 | 50 | 2.0% | 100%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The increased effectiveness of Healing Items is cumulative with the increase gained from VIT."
+    ],
+    [
+      "li",
+      "No HP is restored if normal HP regeneration is not permitted (i.e. the user is overweight)."
+    ],
+    [
+      "li",
+      "HP will be replenished as long as the user does not move itself from whatever cell it is located at. This means if they attack a monster for twenty seconds while staying on the same cell, some of their HP will be restored twice."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "This skill contributes to the survivability of Swordman classes; it gives them the ability to restore large amounts of HP from consuming potions to outlive many other classes, or to further prevail in tanking difficult monsters."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

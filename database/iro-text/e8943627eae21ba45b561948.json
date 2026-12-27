@@ -1,0 +1,125 @@
+{
+  "url": "https://irowiki.org/wiki/Banding",
+  "revision": 69675,
+  "history": "https://irowiki.org/wiki/Banding?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Banding"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 24 + (Skill Level × 6)"
+    ],
+    [
+      "tr",
+      "Cast Time | None"
+    ],
+    [
+      "tr",
+      "Cast Delay | None"
+    ],
+    [
+      "tr",
+      "Cooldown | None"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 11x11"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Royal Guard ) Pinpoint Attack Lv. 3, Burst Attack Lv. 1"
+    ],
+    [
+      "p",
+      "Banding (Alt: Banding) is a 3nd class supportive skill available as Royal Guard."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Places a buff on the user. User will gain DEF based on the amount of party members within 11x11 area around user."
+    ],
+    [
+      "tr",
+      "Level | DEF Increase | SP Cost | SP Drain | Duration"
+    ],
+    [
+      "tr",
+      "1 | 18 | 30 | 6 / 5 sec | 60 sec"
+    ],
+    [
+      "tr",
+      "2 | 21 | 36 | 5 / 5 sec | 90 sec"
+    ],
+    [
+      "tr",
+      "3 | 24 | 42 | 4 / 5 sec | 120 sec"
+    ],
+    [
+      "tr",
+      "4 | 27 | 48 | 3 / 5 sec | 150 sec"
+    ],
+    [
+      "tr",
+      "5 | 30 | 54 | 2 / 5 sec | 180 sec"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Can only be used while in party"
+    ],
+    [
+      "h3",
+      "List of effects"
+    ],
+    [
+      "li",
+      "Maximum DEF to be gained from this skill is 360."
+    ],
+    [
+      "li",
+      "Cannot be used with Prestige"
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Skill changed to only provide DEF."
+    ]
+  ]
+}

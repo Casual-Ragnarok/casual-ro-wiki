@@ -21,6 +21,12 @@ Bot 可以按任务脚本与 NPC 坐标查询。例如调用 `guide_search(keywo
 - MCP 工具 `guide_search` 用 `keywords` 指定转职或技能名称，`step` 从 1 开始，每次最多返回 3 步。按 `nextStep` 续读。0301 可用 `guide:吟游诗人转职@6`。同页有多个技能时指定技能名。
 - 道具说明保存在 `sources/item-descriptions.json`，网页按编号读取 `data/item-details`。SQLite 索引保存从固定版本 rAthena 脚本提取的条件和数值。通过 `wiki.py import_equipment <服务器仓库路径>` 刷新提取数据，再运行 build。MCP 的 `item_lookup` 可传 `query=ra:item:480001`、`view=gear` 和 `refine=9`，套装用 `view=sets`。0301 支持 `gear:480001@9` 和 `sets:2518`。卡片使用宿主精炼值。复杂或未解析脚本标注 unresolved，不能据此推断没有效果。
 
+### 本服步骤复核
+
+构建后运行 `python -X utf8 wiki.py verify_routes ../casualro-server`，核对本服及复兴版任务技能的来源文件、NPC 坐标和传送落点。脚本里有位置记录只能证明坐标有出处，仍需结合任务阶段验证 NPC 是否可用。国际服原文与本服流程分开保留。
+
+`sources/iro-references.json` 记录缺图时采用的底图、位置示意及对应依据。离线可用数包含这些替代图。原始链接仍保存在采集数据中。`sources/coverage.json` 分开统计术语规则调整的段落和逐段校对记录，两者可能重叠。
+
 ### 转职图文与国际服正文
 
 攻略按一转、二转、转生与进阶、三转、四转排列。打开职业条目中的「社区图文」可按页对照简体文本和原页截图。ro-docs 资料单独标注，遇到版本差异时以本服已核实的流程为准。图注可在 `sources/job-page-notes.json` 按 PDF 内容哈希前 16 位和原页序号维护。
@@ -32,6 +38,16 @@ Bot 可以按任务脚本与 NPC 坐标查询。例如调用 `guide_search(keywo
 - 重新提取用 `python -X utf8 wiki.py import_job_pdfs "D:\99_workspace\github\ro-docs\docs\03-players\副本攻略\RO各职业转职任务"`，需 PyMuPDF、Pillow 和 opencc-python-reimplemented。简体文本在 `database/job-pdfs.json`，原页渲染图在 `assets/job-pages`。
 - 用 `python -X utf8 wiki.py sync_iro_text 20` 续传目录中缺失的正文，随后运行 `python -X utf8 wiki.py translate_iro`。离线翻译使用 ctranslate2、sentencepiece 和解压到 `.deps/translate-en_zh-1_9` 的 Argos 英译中模型。下载和翻译分别写入 `database/iro-text` 和 `database/iro-zh`。
 - 更新以上资料后运行 `python -X utf8 wiki.py build`，生成 `data/job-reading`、`data/iro-reading` 并更新 SQLite。若社区修订号变化，先复核 `content/community/iro/zh-CN/walkthroughs.json` 对应流程。
+
+### 扩充 iRO 目录
+
+1. 执行 `python -X utf8 wiki.py sync_articles --scan --categories 50 --limit 0` 读取任务、职业、技能和副本目录。后续批次省略 `--scan`。待收录页面和来源分类保存在 `sources/iro-frontier.json`，未抓取的链接不计入攻略。
+2. 执行 `python -X utf8 wiki.py sync_offline --publish-first --batch 128` 处理队列。每批下载后在本地翻译、重建网页和 SQLite，再检查网页与 MCP。命令中的 publish 仅指更新本地文件。一次运行只处理启动时队列中的数量，失败的链接保留到下一轮。创建空文件 `.pause-sync` 可以暂停抓取。移除标记后用原命令继续。
+3. 执行 `python -X utf8 wiki.py sync_reference_images --all` 增量保存插图。创建 `.pause-iro-images` 可暂停。图片按内容去重，独立保存来源链接。不要同时运行两个写入同一图片清单的任务。若抓图晚于最后一次构建，重跑 `python -X utf8 wiki.py build` 和验证。遇到访问限制停止该批下载。
+4. `sources/iro-expanded.json` 记录已取回的原页和修订号。只有中英数据齐全的新增正文才进入成品。相同修订且正文相同的新增链接并入已有页面的检索别名。正文和修订号均来自 iRO，技能异名在 `sources/zh-CN/iro-skill-ids.json` 对应技能编号，其余译名在 `sources/zh-CN/iro-guides.json` 维护。正文校对在 `content/community/iro/zh-CN/reviewed.json` 按修订号及段落编号记录。
+5. 查看 `sources/coverage.json`。pages 是可读页面数，unique_revisions 是去重修订数，image_only 是纯图片页，zh_routes 是单独校对过的国际服分步流程数。images.unresolved_urls 仅计没有本地文件且没有同编号本地图标的外链。可在 `sources/missing-images.json` 按原图网址反查受影响的页面编号。
+
+通过 `item_lookup(query="ra:item:6008")` 或 `item_sources(item_id=6008,map_name="int_land")` 查询新手岛木材。普通掉落在 drops，任务限定掉落在 quest_drops。只有任务 requires_active_quest 进行中，击杀相应魔物才会触发该记录。rate 是数据库万分比，maps 是同编号魔物的静态分布。
 
 ## 语言与离线加载
 

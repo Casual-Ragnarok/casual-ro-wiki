@@ -1,0 +1,141 @@
+{
+  "url": "https://irowiki.org/wiki/Astral_Strike",
+  "revision": 82382,
+  "history": "https://irowiki.org/wiki/Astral_Strike?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Astral Strike"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 150"
+    ],
+    [
+      "tr",
+      "AP Cost: | 150"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 4 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 60 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 6 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5 ~ 11x11"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Arch Mage Two-handed Staff Mastery Lv. 3 Soul Vulcan Strike Lv. 3 Mystery Illusion Lv. 3 Deadly Projection Lv. 3"
+    ],
+    [
+      "p",
+      "Astral Strike (Alt: Astral Strike) is a 4th class active skill available as Arch Mage."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Drops a powerful meteorite on the ground to inflict Neutral elemental magic damage over time for 6 seconds."
+    ],
+    [
+      "li",
+      "The skill inflicts more damage increases against Undead and Dragon race monsters."
+    ],
+    [
+      "tr",
+      "Level | Base Damage | Area of Effect"
+    ],
+    [
+      "tr",
+      "MATK | Undead / Dragon"
+    ],
+    [
+      "tr",
+      "1 | 500% | 1,100% | 5x5"
+    ],
+    [
+      "tr",
+      "2 | 1,000% | 2,200%"
+    ],
+    [
+      "tr",
+      "3 | 1,500% | 3,300%"
+    ],
+    [
+      "tr",
+      "4 | 2,000% | 4,400% | 7x7"
+    ],
+    [
+      "tr",
+      "5 | 2,500% | 5,500%"
+    ],
+    [
+      "tr",
+      "6 | 3,000% | 6,600%"
+    ],
+    [
+      "tr",
+      "7 | 3,500% | 7,700% | 9x9"
+    ],
+    [
+      "tr",
+      "8 | 4,000% | 8,800%"
+    ],
+    [
+      "tr",
+      "9 | 4,500% | 9,900%"
+    ],
+    [
+      "tr",
+      "10 | 5,000% | 11,000% | 11x11"
+    ],
+    [
+      "pre",
+      "Damage (Initial/Additional) = [(Base_Damage + 10 × SPL) × Base_Lv ÷ 100]%"
+    ]
+  ]
+}

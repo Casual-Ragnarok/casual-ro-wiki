@@ -1,0 +1,125 @@
+{
+  "url": "https://irowiki.org/wiki/Fear_Breeze",
+  "revision": 57162,
+  "history": "https://irowiki.org/wiki/Fear_Breeze?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "This article or section is in need of attention from an expert on the subject . / Please help recruit one or improve this article yourself. See the talk page for details. /"
+    ],
+    [
+      "tr",
+      "Fear Breeze"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 32 + (Skill Level × 4)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 30 + (Skill Level × 30) seconds"
+    ],
+    [
+      "tr",
+      "Ammunition | (1 + Extra Hit) Arrow"
+    ],
+    [
+      "tr",
+      "Weapon : | Bow"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Ranger ) Camouflage Lv. 1, Arrow Storm Lv. 5"
+    ],
+    [
+      "p",
+      "Fear Breeze (Alt: Fear Breeze) is a 3rd class active skill available as Ranger."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Allows the user to shoot additional hits during a regular ranged attack, each consuming more arrows for that attack."
+    ],
+    [
+      "tr",
+      "Level | Activation Chance | Max Hits Inflicted | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "Total Overall | Individual"
+    ],
+    [
+      "tr",
+      "1 | 12% | 12% for 2 hits | 2 | 60s | 36"
+    ],
+    [
+      "tr",
+      "2 | 90s | 40"
+    ],
+    [
+      "tr",
+      "3 | 21% | 12% for 2 hits 9% for 3 hits | 3 | 120s | 44"
+    ],
+    [
+      "tr",
+      "4 | 27% | 12% for 2 hits 9% for 3 hits 6% for 4 hits | 4 | 150s | 48"
+    ],
+    [
+      "tr",
+      "5 | 30% | 12% for 2 hits 9% for 3 hits 6% for 4 hits 3% for 5 hits | 5 | 180s | 52"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The maximum number of hits depend on the remaining arrows of the user, arrows remaining -1. As long as there are 6 remaining arrows after the attack, the maximum of 5 hits can be inflicted. Requires 7 arrows before attacking since each attack uses an arrow."
+    ],
+    [
+      "li",
+      "Being a Multi-hit skill means it will affect the Emperium and no extra chance of Autocast or Status Effects."
+    ],
+    [
+      "li",
+      "While it can activate off critical hits, it does not apply any critical hit damage bonuses."
+    ],
+    [
+      "li",
+      "Regular melee attacks will not activate this skill."
+    ],
+    [
+      "li",
+      "Unequipping or changing weapon will cause this skill to wear off."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

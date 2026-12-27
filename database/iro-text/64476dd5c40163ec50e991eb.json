@@ -1,0 +1,201 @@
+{
+  "url": "https://irowiki.org/wiki/Root",
+  "revision": 62898,
+  "history": "https://irowiki.org/wiki/Root?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Root"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, fixed"
+    ],
+    [
+      "tr",
+      "SP Cost: | 10"
+    ],
+    [
+      "tr",
+      "Cast Time | 0.3 + (Skill Level × 0.2) seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 3 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 10 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Spirit Spheres: | 1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Monk ) Flee (Skill) Lv. 5"
+    ],
+    [
+      "p",
+      "Root (Alt: Blade Stop) is a 2nd class active skill available as Monk and Champion."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Performs a stance that allows the user to \"catch\" an enemy when they use a normal attack against the user during the Time Frame, starting the \"Root\" status for both. During this status, only the user can attack, by using a skill that is determined by the level of this skill (unless the enemy is also a Monk class, see Notes). This skill only works on regular attacks and each cast uses a Spirit Sphere whether or not the enemy is caught. Occult Impaction and Throw Spirit Sphere damage is increased by 50% when used against target that user caught with Root."
+    ],
+    [
+      "tr",
+      "Level | Skill Unlocked | Time Frame"
+    ],
+    [
+      "tr",
+      "1 | - | 0.5s"
+    ],
+    [
+      "tr",
+      "2 |  | 0.7s"
+    ],
+    [
+      "tr",
+      "3 |  | 0.9s"
+    ],
+    [
+      "tr",
+      "4 |  | 1.1s"
+    ],
+    [
+      "tr",
+      "5 |  | 1.3s"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Since this skill is of the Monk discipline, if the user Roots a Monk class enemy, then the enemy can also use skills while in Root; which skills are available is determined by each player's level of Root."
+    ],
+    [
+      "li",
+      "During the Root status, players/monsters will retain all of their original characteristics, except the inability to move or attack. They can be damaged, attacked, use items or even change gears."
+    ],
+    [
+      "li",
+      "Rooted players/monsters are also susceptible to effects like knockback (and it will not affect the Root status)."
+    ],
+    [
+      "li",
+      "Root only works from Melee range. It can be used against Ranged attackers, but the user of Root must be within Melee range."
+    ],
+    [
+      "li",
+      "Can be used on boss monsters but duration is reduced to 2 seconds."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "Guillotine Fist only requires 1 Spirit Sphere to be cast in the Root status but still requires the Fury status."
+    ],
+    [
+      "li",
+      "It is possible to continue the Raging Quadruple Blow to Raging Thrust if the enemy is selected right after Quadruple. This way, it is possible use the folowing combos:"
+    ],
+    [
+      "li",
+      "Root -> Raging Quadruple Blow -> Raging Thrust"
+    ],
+    [
+      "li",
+      "Root -> Raging Quadruple Blow -> Raging Thrust -> Glacier Fist"
+    ],
+    [
+      "li",
+      "Root -> Raging Quadruple Blow -> Raging Thrust -> Chain Crush Combo"
+    ],
+    [
+      "li",
+      "Root -> Raging Quadruple Blow -> Raging Thrust -> Glacier Fist -> Chain Crush Combo"
+    ],
+    [
+      "li",
+      "Root -> Raging Quadruple Blow -> Raging Thrust -> Chain Crush Combo -> Guillotine Fist (Needs to have 1 Spirit Sphere after Chain Crush Combo and be in Fury status)"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "3 seconds cooldown added."
+    ],
+    [
+      "li",
+      "Duration decreased."
+    ],
+    [
+      "li",
+      "Old: 10 + (Skill Level × 10) seconds"
+    ],
+    [
+      "li",
+      "New: 10 seconds (2 seconds on boss monsters) at all skill levels"
+    ],
+    [
+      "li",
+      "Skills can now be used on boss monsters."
+    ],
+    [
+      "li",
+      "The following skills will deal 50% more damage on target caught with Root."
+    ],
+    [
+      "li",
+      "Occult Impaction"
+    ],
+    [
+      "li",
+      "Throw Spirit Sphere"
+    ]
+  ]
+}

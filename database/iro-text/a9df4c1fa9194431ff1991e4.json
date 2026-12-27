@@ -1,0 +1,201 @@
+{
+  "url": "https://irowiki.org/wiki/Dragon_Combo",
+  "revision": 82935,
+  "history": "https://irowiki.org/wiki/Dragon_Combo?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Dragon Combo"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | (Skill Level + 2)"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Status | Stun"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Monk Raging Trifecta Blow Lv. 5"
+    ],
+    [
+      "p",
+      "Dragon Combo (Alt: Dragon Combo) is a 3rd class offensive skill available as Sura. This is the first skill of the \"new combo skills\" group."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Rapidly hits a single target with two blows with a chance to Stun the target."
+    ],
+    [
+      "li",
+      "This skill can also be used after Raging Trifecta Blow and can be followed up with Fallen Empire or Sky Blow."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Chance of Effect"
+    ],
+    [
+      "tr",
+      "1 | 180% | 2%"
+    ],
+    [
+      "tr",
+      "2 | 260% | 3%"
+    ],
+    [
+      "tr",
+      "3 | 340% | 4%"
+    ],
+    [
+      "tr",
+      "4 | 420% | 5%"
+    ],
+    [
+      "tr",
+      "5 | 500% | 6%"
+    ],
+    [
+      "tr",
+      "6 | 580% | 7%"
+    ],
+    [
+      "tr",
+      "7 | 660% | 8%"
+    ],
+    [
+      "tr",
+      "8 | 740% | 9%"
+    ],
+    [
+      "tr",
+      "9 | 820% | 10%"
+    ],
+    [
+      "tr",
+      "10 | 900% | 11%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "pre",
+      "Delay(for combo) = 1300 - [AGI * 4 + DEX * 2] ms"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of 2 hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "15095.png Hero Judgement Shawl [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 32222.png Brooch of Hero [1], increases damage by 5% for every refine level of armor."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "1846.png Illusion Combo Battle Glove [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 420310.png Plastic Blue Rose, increases damage by 5% for every 2 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "28386.png Fallen Monk Rosary [1]"
+    ],
+    [
+      "li",
+      "For every 15 base levels, increases damage by 2%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Old: (100 + 40 × Skill_Lvl)%"
+    ],
+    [
+      "li",
+      "New: (100 + 80 × Skill_Lvl)%"
+    ],
+    [
+      "li",
+      "Increased Range to 2 cells"
+    ]
+  ]
+}

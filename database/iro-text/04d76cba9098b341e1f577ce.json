@@ -1,0 +1,121 @@
+{
+  "url": "https://irowiki.org/wiki/Marsh_Of_Abyss",
+  "revision": 83022,
+  "history": "https://irowiki.org/wiki/Marsh_Of_Abyss?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Marsh Of Abyss"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 38 + (Skill Level × 2)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Duration: | 5~30 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 11 cells"
+    ],
+    [
+      "tr",
+      "Status | Abyss Curse"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Wizard ) Quagmire Lv. 1"
+    ],
+    [
+      "p",
+      "Marsh Of Abyss (Alt: Marsh Of Abyss) is a 3rd class active skill available as Warlock."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Places an unique debuff on a single target that decreases Movement Speed, AGI and DEX, and knocks off the effects of Increase AGI, Wind Walker and ASPD Potions."
+    ],
+    [
+      "tr",
+      "Level | MSPD Decrease | AGI and DEX Decrease | SP Cost"
+    ],
+    [
+      "tr",
+      "Vs. Monsters | Vs. Players"
+    ],
+    [
+      "tr",
+      "1 | 10% | 6% | 3% | 40"
+    ],
+    [
+      "tr",
+      "2 | 20% | 12% | 6% | 42"
+    ],
+    [
+      "tr",
+      "3 | 30% | 18% | 9% | 44"
+    ],
+    [
+      "tr",
+      "4 | 40% | 24% | 12% | 46"
+    ],
+    [
+      "tr",
+      "5 | 50% | 30% | 15% | 48"
+    ],
+    [
+      "pre",
+      "Duration = [5 + 25 − {(Target_INT + Target_LUK) ÷ 20}]s"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The Movement Speed decrease can stack with other slowing effects such as Quagmire. However, a player's Movement Speed cannot be brought below 50%."
+    ],
+    [
+      "li",
+      "This skill does not affect Boss monsters."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Spotty_and_Her_Ring",
+    "Base_EXP",
+    "Job_EXP"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/25250.png",
+      "alt": "25250.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/harboro1.png",
+      "alt": "harboro1.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "25250": "Rock Ridge Coin"
+      },
+      "condition": "2 Rock Ridge Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Avenging_Spotty",
+  "revision": 67698,
+  "fetched": "2026-12-26T18:19:18+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "100"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "3 Buffalo Bandit Sharpshooter , 3 Buffalo Bandit Duelist , 3 Bowie Buffalo Bandit"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Spotty and Her Ring"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "14,498"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "13,862"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "2 Rock Ridge Coin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "harboro1",
+      344,
+      61
+    ]
+  ],
+  "entities": {
+    "item": {
+      "25250": "Rock Ridge Coin"
+    }
+  }
+}

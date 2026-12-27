@@ -1,0 +1,581 @@
+{
+  "url": "https://irowiki.org/wiki/Crimson_Rock",
+  "revision": 79434,
+  "history": "https://irowiki.org/wiki/Crimson_Rock?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Crimson Rock"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Knock Back: | 3 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7 x 7"
+    ],
+    [
+      "tr",
+      "Property | Fire"
+    ],
+    [
+      "tr",
+      "Spell Book: | Yes"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Warlock Summon Fire Ball Lv. 1"
+    ],
+    [
+      "p",
+      "Crimson Rock (Alt: Crimson Rock) is a 3rd class offensive skill available as Warlock."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Fire property Magic Damage to all enemies in a 7x7 area around the target and pushes them 3 cells backwards."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 1,300% | 60"
+    ],
+    [
+      "tr",
+      "2 | 1,900% | 70"
+    ],
+    [
+      "tr",
+      "3 | 2,500% | 80"
+    ],
+    [
+      "tr",
+      "4 | 3,100% | 90"
+    ],
+    [
+      "tr",
+      "5 | 3,700% | 100"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [(Base_Damage) × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of 7 hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "h4",
+      "Middle"
+    ],
+    [
+      "h5",
+      "Ninja Only"
+    ],
+    [
+      "li",
+      "410362.png Exiled Ninja's Eyes [1]"
+    ],
+    [
+      "li",
+      "Crimson RockLv. 5; can be used if base INT is 120 or higher and equipped by Ninja class."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "5866.png Red Cherry Blossom"
+    ],
+    [
+      "li",
+      "Increases damage by 3%."
+    ],
+    [
+      "li",
+      "Increases SP consumption by 5%."
+    ],
+    [
+      "li",
+      "18794.png Ordinary Black Magician Hat [1]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "18978.png Old Magic Stone Hat [1]"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "For every refine level, reduces cooldown by 0.1 second."
+    ],
+    [
+      "li",
+      "When equipped with 32242.png Old Detachments Ring, reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "15094.png Hero Magic Coat [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "h5",
+      "Dagger"
+    ],
+    [
+      "li",
+      "28762.png Illusion Bazerald [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 30%."
+    ],
+    [
+      "h5",
+      "Staves"
+    ],
+    [
+      "li",
+      "26158.png Crimson Rose Stick [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "When enchanted with 29598.png Kathryne's Memory, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "When enchanted with 400094.png Biolab Aquarius Crown [1] -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 3%."
+    ],
+    [
+      "li",
+      "26166.png Royal Magician Wand [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "640027.png Iron Staff-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "640017.png Thanatos Two-handed Staff-AD [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When enchanted with 311373.png Gray Spell (Magic) Lv 1, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When enchanted with 311374.png Gray Spell (Magic) Lv 2, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When enchanted with 311375.png Gray Spell (Magic) Lv 3, increases damage by 25%."
+    ],
+    [
+      "li",
+      "When equipped with 400146.png Thanatos Magic Helmet [1], increases damage by 10% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "When equipped with 400145.png Thanatos Magic Helmet-LT [1], increases damage by 12% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "640014.png Poenitentia Termes [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470258.png Zodiac Boots(Mage) [1]"
+    ],
+    [
+      "li",
+      "For every 4 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When weapon is enchanted with 29598.png Kathryne's Memory, reduces cooldown by 3 seconds."
+    ],
+    [
+      "li",
+      "470095.png Destroyer Boots [1]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490098.png Ring of Pazuzu [1]"
+    ],
+    [
+      "li",
+      "For every 3 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "490396.png Establish [1]"
+    ],
+    [
+      "li",
+      "Reduces fixed casting time by 100%."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "4686.png True Kathryne Keyron Card"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "When compounded to a level 4 weapon, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "300105.png Roaming Spellbook Card"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 300106.png Red Pitaya Card and 300081.png Research Assistant Bot Card -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "24518.png Crimson Shadow Armor"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every refine level, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24520.png Crimson Shadow Shoes"
+    ],
+    [
+      "li",
+      "Reduces SP consumption by 4%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, reduces SP consumption by 1%."
+    ],
+    [
+      "li",
+      "24518.png Crimson Shadow Armor + 24519.png Crimson Shadow Shield + 24520.png Crimson Shadow Shoes"
+    ],
+    [
+      "li",
+      "For every refine level in sum of refine levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310145.png Automatic Orb (Crimson Strain)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310534.png Wolf Orb (Crimson Strain)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29471.png Warlock Stone(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 29468.png High Wizard Stone(Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 310885.png Warlock Stone (Middle), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "450040.png Noblesse Crimson Robe [1] + 480014.png Noblesse Magic Manteau [1] + 470017.png Noblesse Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490015.png Noblesse Magic Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450076.png Imperial Crimson Robe [1] + 480017.png Imperial Magic Manteau [1] + 470019.png Imperial Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490018.png Imperial Magic Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450110.png Grace Crimson Robe [1] + 480019.png Grace Magic Manteau [1] + 470021.png Grace Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When further equipped with 490020.png Grace Magic Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "Yin Yang Talisman & Sealed Magic Sword Set"
+    ],
+    [
+      "li",
+      "For every refine level of weapon, increases damage by 2%."
+    ],
+    [
+      "li",
+      "2027.png Sunflower Boy [2] + 32204.png Immortal Dog Tag [1]"
+    ],
+    [
+      "li",
+      "For every refine level of weapon, increases damage by 1%."
+    ],
+    [
+      "li",
+      "490288.png Record of Mage [1] + 490418.png Record of Mage vol.2 [1]"
+    ],
+    [
+      "li",
+      "When equipped by Warlock below base level 170, reduces cooldown by 4 seconds."
+    ],
+    [
+      "li",
+      "When equipped by Warlock above base level 170 -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 seconds."
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Removed Stun infliction."
+    ],
+    [
+      "li",
+      "Reduced Delay"
+    ]
+  ]
+}

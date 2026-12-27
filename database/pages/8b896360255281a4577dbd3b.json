@@ -1,0 +1,147 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Element",
+    "Holy",
+    "Crusader",
+    "Faith",
+    "Holy_Cross",
+    "Paladin",
+    "ATK",
+    "MATK",
+    "Neutral",
+    "Stats",
+    "DEF",
+    "Priest",
+    "Equipment_Sets",
+    "Base_Level"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/9/92/Grand_Cross.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Grand_Cross.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/8f/Grand_Cross_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Grand_Cross_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Grand_Cross",
+  "revision": 78681,
+  "fetched": "2026-12-26T18:34:57+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "30 + (Skill Level × 7)"
+      ],
+      [
+        "",
+        "HP Cost",
+        "20% of current HP"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "0.9 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "Cross-shaped"
+      ],
+      [
+        "",
+        "Property",
+        "Holy"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "4128": "Golden Thiefbug Card",
+      "1016": "Archer Skeleton Card",
+      "4394": "Lady Solace Card",
+      "4565": "Paladin Card",
+      "24270": "Crusader Shadow Armor"
+    }
+  }
+}

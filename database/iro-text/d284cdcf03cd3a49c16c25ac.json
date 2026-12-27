@@ -1,0 +1,597 @@
+{
+  "url": "https://irowiki.org/wiki/Reverberation",
+  "revision": 78764,
+  "history": "https://irowiki.org/wiki/Reverberation?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Reverberation"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50 + (Skill Level × 6)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [1 + (Skill Level × 0.1)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 second"
+    ],
+    [
+      "tr",
+      "Duration: | (Skill Level + 8) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemies"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Catalyst: | 5 Arrows"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Bard Unchained Serenade Lv. 5 Dancer Hip Shaker Lv. 5"
+    ],
+    [
+      "p",
+      "Reverberation (Alt: Reverberation) is a 3rd class offensive skill available as Maestro and Wanderer."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Emits a high frequency sound wave on an enemy, inflicting magic damage, respectively to the target and all enemies within its area of effect. Each cast consumes 5 arrows, the skill's element will be determined by the element of the arrow."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Cast Time (Var) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 1,000% | 1.1s | 56"
+    ],
+    [
+      "tr",
+      "2 | 1,300% | 1.2s | 62"
+    ],
+    [
+      "tr",
+      "3 | 1,600% | 1.3s | 68"
+    ],
+    [
+      "tr",
+      "4 | 1,900% | 1.4s | 74"
+    ],
+    [
+      "tr",
+      "5 | 2,200% | 1.5s | 80"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [Base_Damage × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The property equals the property of the equipped arrow."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "5963.png Wing Headphone [1]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher -"
+    ],
+    [
+      "li",
+      "Increases damage by 30%"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 18"
+    ],
+    [
+      "li",
+      "19485.png Circlet of Time(WandererMaestro) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 20%"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "h5",
+      "Whip"
+    ],
+    [
+      "li",
+      "580002.png Barbed Wire Whip [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces Fixed Cast Time by 0.5 seconds"
+    ],
+    [
+      "li",
+      "580008.png Illusion Electric Eel [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%"
+    ],
+    [
+      "li",
+      "When equipped with 22133.png Illusion Shoes [1] -"
+    ],
+    [
+      "li",
+      "And total refine level is +18 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "And total refine level is +22 or higher, reduces Fixed Cast Time by 0.5 seconds"
+    ],
+    [
+      "li",
+      "580005.png Pigritia Spark [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces SP consumption by 20%"
+    ],
+    [
+      "li",
+      "580009.png Awakened Barbed Wire Whip [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 10%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces Fixed Cast Time by 0.5 seconds"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%"
+    ],
+    [
+      "li",
+      "26216.png Royal Whip [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "580027.png Barbed Wire Whip-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces Fixed Cast Time by 0.5 seconds"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "580013.png Poenitentia Flagellum [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine level, increases damage by 3%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces Fixed Cast Time by 0.5 seconds"
+    ],
+    [
+      "h5",
+      "Instrument"
+    ],
+    [
+      "li",
+      "570002.png Trumpet Shell [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces Fixed Cast Time by 0.5 seconds"
+    ],
+    [
+      "li",
+      "570008.png Illusion Electric Guitar [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%"
+    ],
+    [
+      "li",
+      "When equipped with 22133.png Illusion Shoes [1] -"
+    ],
+    [
+      "li",
+      "And total refine level is +18 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "And total refine level is +22 or higher, reduces Fixed Cast Time by 0.5 seconds"
+    ],
+    [
+      "li",
+      "570005.png Pigritia Wave [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces SP consumption by 20%"
+    ],
+    [
+      "li",
+      "570009.png Awakened Trumpet Shell [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 10%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces Fixed Cast Time by 0.5 seconds"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%"
+    ],
+    [
+      "li",
+      "570027.png Trumpet Shell-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces Fixed Cast Time by 0.5 seconds"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "570013.png Poenitentia Chorda [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine level, increases damage by 3%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces Fixed Cast Time by 0.5 seconds"
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490553.png Divine Bell [1]"
+    ],
+    [
+      "li",
+      "For every level of Metallic Sound learnt, increases damage by 4%."
+    ],
+    [
+      "li",
+      "When learnt Dances with WargsLv. 5, reduces Variable Casting Time by 50%."
+    ],
+    [
+      "h4",
+      "Cards"
+    ],
+    [
+      "li",
+      "300113.png Unleashed Magic Card"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 300095.png Papila Cae Card and 300096.png Greater Papila Cae Card -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of shoes, increases damage by +5%"
+    ],
+    [
+      "li",
+      "27108.png Singing Ferre Card"
+    ],
+    [
+      "li",
+      "When equipped with 27107.png Playing Ferre Card, increases damage by 50%."
+    ],
+    [
+      "li",
+      "4696.png True Alphoccio Basil Card"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "When compounded to a level 4 weapon, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Enchants"
+    ],
+    [
+      "li",
+      "310161.png Automatic Orb (Reverberation)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310550.png Wolf Orb (Reverb)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Shadows"
+    ],
+    [
+      "li",
+      "24510.png Reverberation Shadow Pendant"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24511.png Reverberation Shadow Earring"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 2%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, reduces SP cost by 1%."
+    ],
+    [
+      "li",
+      "24510.png Reverberation Shadow Pendant, 24511.png Reverberation Shadow Earring and 24509.png Reverberation Shadow Weapon"
+    ],
+    [
+      "li",
+      "For every 2 collective refine levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Costumes"
+    ],
+    [
+      "li",
+      "29488.png Wanderer Maestro Stone II (Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%"
+    ],
+    [
+      "li",
+      "When equipped with -"
+    ],
+    [
+      "li",
+      "310266.png Minstrel Gypsy Stone II (Upper), increases damage by 10%"
+    ],
+    [
+      "li",
+      "310267.png Minstrel Gypsy Stone II (Middle), reduces SP cost by 20%"
+    ],
+    [
+      "li",
+      "311005.png Wanderer Maestro Stone (Upper), increases damage by 15%"
+    ],
+    [
+      "li",
+      "311007.png Wanderer Maestro Stone (Lower), increases damage by 15%"
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "450025.png Noblesse Reverberation Robe [1] + 480014.png Noblesse Magic Manteau [1] + 470017.png Noblesse Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490015.png Noblesse Magic Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450059.png Imperial Reverberation Robe [1] + 480017.png Imperial Magic Manteau [1] + 470019.png Imperial Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490018.png Imperial Magic Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450093.png Grace Reverberation Robe [1] + 480019.png Grace Magic Manteau [1] + 470021.png Grace Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When further equipped with 490020.png Grace Magic Ring [1], increases damage by 10%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Physical Portion of Damage Removed."
+    ],
+    [
+      "li",
+      "New Formula: (700 + 300 × Skill_Lvl)% MATK"
+    ],
+    [
+      "li",
+      "Changed to Target Enemy from Ground."
+    ],
+    [
+      "li",
+      "Changed Catalyst to Arrow, and Element Will Change According to Arrow Element"
+    ]
+  ]
+}

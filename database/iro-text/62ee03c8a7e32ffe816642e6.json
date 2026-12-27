@@ -1,0 +1,133 @@
+{
+  "url": "https://irowiki.org/wiki/Drain_Life",
+  "revision": 64447,
+  "history": "https://irowiki.org/wiki/Drain_Life?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Drain Life"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 16 + (Skill Level × 4)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 4 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 2 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "Spell Book: | Yes"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Warlock ) Radius Lv. 1"
+    ],
+    [
+      "p",
+      "Drain Life is a 3rd class offensive skill available as Warlock."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Neutral property Magic Damage to a single target and may absorb a portion of the damage to restore HP."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Chance of Effect | Base HP Absorb | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 200% | 75% | 8% | 20"
+    ],
+    [
+      "tr",
+      "2 | 400% | 80% | 16% | 24"
+    ],
+    [
+      "tr",
+      "3 | 600% | 85% | 24% | 28"
+    ],
+    [
+      "tr",
+      "4 | 800% | 90% | 32% | 32"
+    ],
+    [
+      "tr",
+      "5 | 1,000% | 95% | 40% | 36"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [{Base_Damage + INT} × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "pre",
+      "HP Absorb = [Base_HP_Absorb × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Armor of Gray Set - Level 3; Autocast on self when physically attacked."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Warlock Shadow Weapon:"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every upgrade level, increases damage by an additional 5%."
+    ]
+  ]
+}

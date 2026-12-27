@@ -1,0 +1,76 @@
+{
+  "sections": [
+    {
+      "title": "Description",
+      "anchor": "Description"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Neutral",
+    "Max_HP",
+    "Safety_Wall"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/7/7f/NPC_Skill_Icon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:NPC_Skill_Icon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1186.png",
+      "alt": "1186.png",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/NPC_VAMPIRE_GIFT",
+  "revision": 71487,
+  "fetched": "2026-12-26T18:40:46+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10"
+      ],
+      [
+        "",
+        "Target",
+        "Player"
+      ],
+      [
+        "",
+        "Area",
+        "11x11 ~ 27~27"
+      ],
+      [
+        "",
+        "Property",
+        "Neutral"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1186": "Death Guidance [2]"
+    }
+  }
+}

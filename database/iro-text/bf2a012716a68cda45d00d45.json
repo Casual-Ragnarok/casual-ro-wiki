@@ -1,0 +1,165 @@
+{
+  "url": "https://irowiki.org/wiki/Epiclesis",
+  "revision": 79084,
+  "history": "https://irowiki.org/wiki/Epiclesis?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Epiclesis"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 300"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [1.5 + (Skill Level x 0.5)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 minute"
+    ],
+    [
+      "tr",
+      "Duration: | [15 + (Skill Level × 3)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 11 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Holy Water and 1 Ancilla"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Arch Bishop ) Ancilla Lv. 1, High Heal Lv. 1"
+    ],
+    [
+      "p",
+      "Epiclesis (Alt: Epiclesis) is a 3rd class supportive skill available as Arch Bishop."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Places a 5x5 area around the targeted location that resurrects dead players, increases Max HP, and regenerates HP and SP every 3 seconds. This also reveals all concealed entities every 5 seconds. Each cast consumes 1 Holy Water, 1 Ancilla, and 300 SP regardless of the skill level."
+    ],
+    [
+      "tr",
+      "Level | Max HP Increase | HP Regen | SP Regen | Duration | Cast Time (Fix + Var)"
+    ],
+    [
+      "tr",
+      "1 | 5% | 3% | 2% | 18s | (2.0 + 2.0)s"
+    ],
+    [
+      "tr",
+      "2 | 10% | 21s | (2.0 + 2.5)s"
+    ],
+    [
+      "tr",
+      "3 | 15% | 4% | 3% | 24s | (2.0 + 3.0)s"
+    ],
+    [
+      "tr",
+      "4 | 20% | 27s | (2.0 + 3.5)s"
+    ],
+    [
+      "tr",
+      "5 | 25% | 5% | 4% | 30s | (2.0 + 4.0)s"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Resurrection only occurs once, when the skill is cast and affects all allies within the area of effect. This means that only players within the area will be resurrected."
+    ],
+    [
+      "li",
+      "Enemies in PvP environment will not be resurrected."
+    ],
+    [
+      "li",
+      "Undead property players receive no benefits from this skill."
+    ],
+    [
+      "li",
+      "The revealing effect affects all players, including the caster and allies, and doesn't cancel Invisibility or Stealth."
+    ],
+    [
+      "li",
+      "This skill bypasses the healing restriction from Frenzy and overweight statuses."
+    ],
+    [
+      "li",
+      "This skill stacks with Sanctuary, which means players can recover HP faster by combining both skills."
+    ],
+    [
+      "li",
+      "The effects of this skill do not remain once leaving the area of effect."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Arch Bishop Ring & Cure Lv1 Set:"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 10 seconds."
+    ],
+    [
+      "li",
+      "Reduces SP cost by 100."
+    ],
+    [
+      "h2",
+      "Etymology"
+    ],
+    [
+      "li",
+      "Epiclesis is when the priest asks the Holy Spirit during the Eucharistic Prayer to transform the bread and wine into the Body and Blood of Christ."
+    ]
+  ]
+}

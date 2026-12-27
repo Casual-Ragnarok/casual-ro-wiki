@@ -1,0 +1,125 @@
+{
+  "url": "https://irowiki.org/wiki/Kisul_Rampage",
+  "revision": 81855,
+  "history": "https://irowiki.org/wiki/Kisul_Rampage?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Kisul Rampage"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 7, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 80 + (Skill Level x 10)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 3 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 60 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | (3 + Skill Level) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Party Members except Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7 11x11 (with Commune with Kisul )"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Spirit Handler Mystical Creature Mastery Lv. 3 Kisul Water Spraying Lv. 3"
+    ],
+    [
+      "p",
+      "Kisul Rampage (Alt: Kisul Rampage) is a 4th Expanded class supportive skill available as Spirit Handler."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Use the powerful recovery effect of Kisul."
+    ],
+    [
+      "li",
+      "Recovers 2 AP per second of all party members, excluding yourself, within 7x7 cells."
+    ],
+    [
+      "li",
+      "The caster can't use other skills while this skill is active."
+    ],
+    [
+      "li",
+      "If the caster leaves the standing cell due to certain effects such as Knockback, the skill is canceled."
+    ],
+    [
+      "li",
+      "If Commune with Kisul has been learned, it increases AoE and the recovery is doubled."
+    ],
+    [
+      "tr",
+      "Level | AP Increased | AP Increased ( Commune with Kisul ) | Area of Effect | Area of Effect ( Commune with Kisul ) | Duration (in seconds)"
+    ],
+    [
+      "tr",
+      "1 | 3 | 6 | 7x7 | 11x11 | 4"
+    ],
+    [
+      "tr",
+      "2 | 5"
+    ],
+    [
+      "tr",
+      "3 | 6"
+    ],
+    [
+      "tr",
+      "4 | 7"
+    ],
+    [
+      "tr",
+      "5 | 8"
+    ],
+    [
+      "tr",
+      "6 | 9"
+    ],
+    [
+      "tr",
+      "7 | 10"
+    ]
+  ]
+}

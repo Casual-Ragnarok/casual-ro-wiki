@@ -1,0 +1,112 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Element",
+    "Wind",
+    "Ninja",
+    "Wind_Blade",
+    "MATK"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/f/f5/Lightning_Jolt.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Lightning_Jolt.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a8/Lightning_Jolt_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Lightning_Jolt_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Lightning_Jolt",
+  "revision": 65841,
+  "fetched": "2026-12-26T18:38:41+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "12 + (Skill Level × 4)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "0.3 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "1.7 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "Magic"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "3x3 ~ 7x7"
+      ],
+      [
+        "",
+        "Property",
+        "Wind"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Wind Stone"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7523": "Wind Stone"
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Novice"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/12324.png",
+      "alt": "12324.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12323.png",
+      "alt": "12323.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/569.png",
+      "alt": "569.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12324.png",
+      "alt": "12324.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12323.png",
+      "alt": "12323.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/569.png",
+      "alt": "569.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "12324": "Novice Butterfly Wings",
+        "12323": "Novice Fly Wings",
+        "569": "Novice Potions"
+      },
+      "condition": "20 Novice Butterfly Wings 20 Novice Fly Wings 20 Novice Potions"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Gift_From_a_Guide_Staff",
+  "revision": 43926,
+  "fetched": "2026-12-26T18:16:56+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Novice"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "450"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "30"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "20 Novice Butterfly Wings 20 Novice Fly Wings 20 Novice Potions"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "12324": "Novice Butterfly Wings",
+      "12323": "Novice Fly Wings",
+      "569": "Novice Potions"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Shadow_Chaser",
+    "Chaos_Panic",
+    "Masquerade-Unlucky",
+    "Magnetic_Earth"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/b/b4/Clockimportant.png/30px-Clockimportant.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Clockimportant.png",
+      "variants": "/w/images/thumb/b/b4/Clockimportant.png/60px-Clockimportant.png 2x",
+      "original": "https://irowiki.org/w/images/b/b4/Clockimportant.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/14/Maelstrom.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Maelstrom.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7c/Maelstrom_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Maelstrom_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Maelstrom",
+  "revision": 56028,
+  "fetched": "2026-12-26T18:42:39+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "3"
+      ],
+      [
+        "",
+        "Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "(Skil Level * 7) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "7 cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "5x5"
+      ],
+      [
+        "",
+        "Catalyst",
+        "2 Surface Paint 1 Paint Brush"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "6123": "Surface Paint",
+      "6122": "Paint Brush"
+    }
+  }
+}

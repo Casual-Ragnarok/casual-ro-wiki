@@ -1,0 +1,372 @@
+{
+  "sections": [
+    {
+      "title": "Arm Guard [1] Quest",
+      "anchor": "Arm_Guard_[1]_Quest"
+    },
+    {
+      "title": "Advanced Arm Guard [0] Quest",
+      "anchor": "Advanced_Arm_Guard_[0]_Quest"
+    },
+    {
+      "title": "Advanced Arm Guard [1] Quest",
+      "anchor": "Advanced_Arm_Guard_[1]_Quest"
+    },
+    {
+      "title": "Master Armor Craftsman",
+      "anchor": "Master_Armor_Craftsman"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Ninja",
+    "Amatsu"
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Arm Guard [1] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Advanced Arm Guard [0] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Advanced Arm Guard [1] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Master Armor Craftsman",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2172.png",
+      "alt": "2172.png",
+      "section": "Master Armor Craftsman",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2171.png",
+      "alt": "2171.png",
+      "section": "Master Armor Craftsman",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6252.png",
+      "alt": "6252.png",
+      "section": "Master Armor Craftsman",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2173.png",
+      "alt": "2173.png",
+      "section": "Master Armor Craftsman",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2171.png",
+      "alt": "2171.png",
+      "section": "Master Armor Craftsman",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7321.png",
+      "alt": "7321.png",
+      "section": "Master Armor Craftsman",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15054.png",
+      "alt": "15054.png",
+      "section": "Master Armor Craftsman",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7451.png",
+      "alt": "7451.png",
+      "section": "Master Armor Craftsman",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7562.png",
+      "alt": "7562.png",
+      "section": "Master Armor Craftsman",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6091.png",
+      "alt": "6091.png",
+      "section": "Master Armor Craftsman",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15055.png",
+      "alt": "15055.png",
+      "section": "Master Armor Craftsman",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15056.png",
+      "alt": "15056.png",
+      "section": "Master Armor Craftsman",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6089.png",
+      "alt": "6089.png",
+      "section": "Master Armor Craftsman",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "2102": "Guard[1",
+        "2117": "Arm Guard"
+      },
+      "condition": "1 Guard[1 ] , 1 Arm Guard"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "2117": "Arm Guard"
+      },
+      "condition": "Arm Guard"
+    },
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "2107": "Mirror Shield",
+        "2117": "Arm Guard"
+      },
+      "condition": "1 Mirror Shield , 1 Arm Guard"
+    },
+    {
+      "table": 2,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "2119": "Advanced Arm Guard"
+      },
+      "condition": "Advanced Arm Guard"
+    },
+    {
+      "table": 3,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "2104": "Buckler[1",
+        "2119": "Advanced Arm Guard"
+      },
+      "condition": "1 Buckler[1 ] , 1 Advanced Arm Guard"
+    },
+    {
+      "table": 3,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "2120": "Advanced Arm Guard",
+        "12043": "Bomber Steak"
+      },
+      "condition": "Advanced Arm Guard -OR- 1 Bomber Steak"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Ninja_Equipment_Quests",
+  "revision": 61244,
+  "fetched": "2026-12-26T18:24:24+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "20"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Guard[1 ] , 1 Arm Guard"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "10,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Arm Guard"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "50"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Mirror Shield , 1 Arm Guard"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "20,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Advanced Arm Guard"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "Unknown"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Buckler[1 ] , 1 Advanced Arm Guard"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "40,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Advanced Arm Guard -OR- 1 Bomber Steak"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Ninja"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Varies"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Varies"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "que_ng",
+      28,
+      50
+    ],
+    [
+      "que_ng",
+      28,
+      45
+    ],
+    [
+      "que_ng",
+      28,
+      18
+    ],
+    [
+      "que_ng",
+      21,
+      72
+    ]
+  ],
+  "entities": {
+    "item": {
+      "2102": "Guard[1",
+      "2117": "Arm Guard",
+      "2107": "Mirror Shield",
+      "2119": "Advanced Arm Guard",
+      "2104": "Buckler[1",
+      "2120": "Advanced Arm Guard",
+      "12043": "Bomber Steak",
+      "2172": "Wolf Armguard [1",
+      "2171": "Fox Armguard[1",
+      "6252": "Blood of Wolf",
+      "2173": "Crescent Armguard [1",
+      "7321": "Crystal Fragment",
+      "15054": "Ninja Scale Armor [1",
+      "7451": "Fire Dragon Scale",
+      "7562": "Ice Scale",
+      "6091": "Darkred Scale Piece",
+      "15055": "Tenebris Latitantes [1",
+      "15056": "Special Ninja Suit [1",
+      "6089": "Dark Piece"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "revision": 48397,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "本条规定的资料未经核实,可能不可靠。 您可以通过编辑帮助iRO Wiki 。",
+    "理由: SP 从余额补丁中回收.",
+    "语音经验教训",
+    "类型 : | 被动技能",
+    "级别 : | 10",
+    "先决条件",
+    "无",
+    "Voice Lessons (Alt: Lesson) is a 3rd class passive skill available as Maestro and 冷艳舞者.",
+    "效果",
+    "增强Max SP,并在字符不移动时,每10秒可以自然恢复额外的SP. 在等级 5及以上时,允许在进行2级表演和综艺的同时使用3级技能. 这种技能也影响了这个班里大多数的技能.",
+    "等级 | 最大 SP 奖金 | SP 恢复",
+    "基质Regen | 推荐书。 奖金",
+    "1 | 30 | 3 | 0.2%",
+    "2 | 60 | 6 | 0.4%",
+    "3 | 90 | 9 | 0.6%",
+    "4 | 120 | 12 | 0.8%",
+    "5 | 150 | 15 | 1.0%",
+    "6 | 180 | 18 | 1.2%",
+    "7 | 210 | 21 | 1.4%",
+    "8 | 240 | 24 | 1.6%",
+    "9 | 270 | 27 | 1.8%",
+    "10 | 300 | 30 | 2.0%",
+    "备注",
+    "Severe Rainstorm cannot be cast during 2nd skill songs, dances, and ensembles because switching to a bow will cancel them.",
+    "如果不允许正常的SP再生(即字符超重),则不恢复SP.",
+    "SP 将补充, 只要字符不从它所在的任意单元格中移动。 This means if they use 技能 against a 魔物 for at least ten seconds while staying on the same cell, some of their SP will be restored.",
+    "/"
+  ]
+}

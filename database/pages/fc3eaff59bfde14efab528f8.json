@@ -1,0 +1,153 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Base_EXP",
+    "Job_EXP"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/25250.png",
+      "alt": "25250.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/harboro1.png",
+      "alt": "harboro1.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/6/67/New_Continent%27s_Food_Supplier-Start_Location.jpg/250px-New_Continent%27s_Food_Supplier-Start_Location.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:New_Continent%27s_Food_Supplier-Start_Location.jpg",
+      "variants": "/w/images/thumb/6/67/New_Continent%27s_Food_Supplier-Start_Location.jpg/500px-New_Continent%27s_Food_Supplier-Start_Location.jpg 2x",
+      "original": "https://irowiki.org/w/images/6/67/New_Continent%27s_Food_Supplier-Start_Location.jpg"
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/516.png",
+      "alt": "516.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/515.png",
+      "alt": "515.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/513.png",
+      "alt": "513.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/535.png",
+      "alt": "535.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/581.png",
+      "alt": "581.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/517.png",
+      "alt": "517.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "25250": "Rock Ridge Coin"
+      },
+      "condition": "1 Rock Ridge Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/New_Continent%27s_Food_Supplier",
+  "revision": 67669,
+  "fetched": "2026-12-26T18:19:50+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "??"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "Random Food Ingredients"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "16,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "12,800"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Rock Ridge Coin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "harboro1",
+      357,
+      163
+    ]
+  ],
+  "entities": {
+    "item": {
+      "25250": "Rock Ridge Coin",
+      "516": "Potato",
+      "515": "Carrot",
+      "513": "Banana",
+      "535": "Pumpkin",
+      "581": "Edible Mushroom",
+      "517": "Meat"
+    }
+  }
+}

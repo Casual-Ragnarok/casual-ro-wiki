@@ -1,0 +1,113 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Effects",
+    "Status_Icons",
+    "Ninja",
+    "Throw_Zeny",
+    "Kagerou",
+    "Oboro"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/b/b4/Clockimportant.png/30px-Clockimportant.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Clockimportant.png",
+      "variants": "/w/images/thumb/b/b4/Clockimportant.png/60px-Clockimportant.png 2x",
+      "original": "https://irowiki.org/w/images/b/b4/Clockimportant.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a9/Makibishi.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Makibishi.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Makibishi_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/fd/I_Stun.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Stun.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Makibishi",
+  "revision": 77330,
+  "fetched": "2026-12-26T18:42:44+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "SP Cost",
+        "6 + (Skill Level x 3)"
+      ],
+      [
+        "",
+        "Cooldown",
+        "10 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "10 + (Skill Level x 2) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "3x3"
+      ],
+      [
+        "",
+        "Status",
+        "Stun"
+      ],
+      [
+        "",
+        "Catalyst",
+        "(2 + Skill Level) Makibishi"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "13078": "Makibishi"
+    }
+  }
+}

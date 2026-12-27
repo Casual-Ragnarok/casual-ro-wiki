@@ -1,0 +1,31 @@
+{
+  "revision": 65465,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "黑暗幻觉",
+    "类型 : | 攻击性技能",
+    "级别 : | 5, 可选择",
+    "SP 费用: | 15 + (技能 等级×5)",
+    "铸造延迟 | 1.5秒 :",
+    "目标: | 敌人",
+    "范围 : | (技能等级+4)单元格",
+    "先决条件",
+    "( 十字斩首者 ) Cross Impact Lv. 3",
+    "暗幻(英語:Dark Illusion)是一种3级攻势技能,作为十字斩首者可用.",
+    "效果",
+    "Rushes and strikes at a single target to inflict 100% physical damage. It has a chance of activating Cross Impact upon inflicting damage.",
+    "等级 | 范围 | 自动播报的可能性 | SP 费用",
+    "1 | 5 | 4% | 20",
+    "2 | 6 | 8% | 25",
+    "3 | 7 | 12% | 30",
+    "4 | 8 | 16% | 35",
+    "5 | 9 | 20% | 40",
+    "错误",
+    "虽然游戏SP Cost总在热键栏中显示40个所有技能级别,但实际上却有15+(Skill 等级×5).",
+    "外部",
+    "由",
+    "影子十字斩首者手套 #24294:",
+    "将SP成本降低20%.",
+    "对于每一次升级等级,将SP成本再降低3%."
+  ]
+}

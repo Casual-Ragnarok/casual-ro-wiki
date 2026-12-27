@@ -1,0 +1,165 @@
+{
+  "url": "https://irowiki.org/wiki/Rapid_Smiting",
+  "revision": 86211,
+  "history": "https://irowiki.org/wiki/Rapid_Smiting?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "tr",
+      "Rapid Smiting"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5 (Selectable)"
+    ],
+    [
+      "tr",
+      "SP Cost: | 25 + (Skill Level × 3)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.2 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.8 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | varies cells"
+    ],
+    [
+      "tr",
+      "Equipment | Shield"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Crusader ) Shield Boomerang Lv. 5"
+    ],
+    [
+      "p",
+      "Rapid Smiting (Alt: Shield Chain) is a Transcendent 2nd class offensive skill available as Paladin."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Smashes a single target with the equipped shield five times, where each hit will inflict ranged physical damage. The damage is affected by the equipped shield's weight and upgrade level."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Range (cells) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 500% | 7 | 28"
+    ],
+    [
+      "tr",
+      "2 | 700% | 7 | 31"
+    ],
+    [
+      "tr",
+      "3 | 900% | 9 | 34"
+    ],
+    [
+      "tr",
+      "4 | 1,100% | 9 | 37"
+    ],
+    [
+      "tr",
+      "5 | 1,300% | 11 | 40"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage + (Shield Upgrade x 4) + Shield Weight] x (BaseLv ÷ 100)%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "in iRO (not confirmed if it's the same in other region), the skill damage modification from gear is applied twice. For example 30% increase from 2130.png Cross Shield [1] would result in 1.3x1.3, a total of 1.69x"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Cross Shield - Increases damage by 30%."
+    ],
+    [
+      "li",
+      "Crusader Card Set - Increases damage by 10%."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [500 + (Skill Level x 150)]%"
+    ],
+    [
+      "li",
+      "New: [300 + (Skill Level x 200) + (Shield Upgrade x 4) + Shield Weight] x (BaseLv ÷ 100)%"
+    ],
+    [
+      "li",
+      "Range increased from 4 cells to 11 cells."
+    ],
+    [
+      "li",
+      "Base level damage scaling added."
+    ],
+    [
+      "li",
+      "Damage is no longer Pseudo-elemental."
+    ]
+  ]
+}

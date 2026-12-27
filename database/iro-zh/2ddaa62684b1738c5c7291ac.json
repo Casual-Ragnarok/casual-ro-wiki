@@ -1,0 +1,24 @@
+{
+  "revision": 81704,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "攻击斯坦斯",
+    "类型 : | 辅助技能",
+    "级别 : | 5",
+    "SP 费用: | 50",
+    "固定铸造时间 | 0.5 seconds",
+    "目标: | 自己",
+    "状态图标 | ",
+    "先决条件",
+    "皇家禁卫军 Spear Sword Mastery Lv. 3",
+    "Attack Stance is a 4th class active supportive skill available as 皇家禁卫军.",
+    "效果",
+    "输入攻击姿势,以DEF的代价增加你的P.ATK和S.MATK.",
+    "等级 | 减少防御(DEF) | 奖金(P.ATK和S.MATK)",
+    "1 | -40 | 3",
+    "2 | -80 | 6",
+    "3 | -120 | 9",
+    "4 | -160 | 12",
+    "5 | -200 | 15"
+  ]
+}

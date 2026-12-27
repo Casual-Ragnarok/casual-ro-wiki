@@ -1,0 +1,119 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Base_EXP",
+    "Job_EXP"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dewata.png",
+      "alt": "dewata.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dew_fild01.png",
+      "alt": "dew_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/dew_fild01.png",
+      "alt": "dew_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "6402": "Palm Oil Fruits"
+      },
+      "condition": "60 Palm Oil Fruits"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "617": "Old Purple Box"
+      },
+      "condition": "1 Old Purple Box"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Help_Out_the_Old_Man",
+  "revision": 83851,
+  "fetched": "2026-12-26T18:16:38+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "60"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "60 Palm Oil Fruits"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "50,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "10,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Old Purple Box"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "dewata",
+      109,
+      262
+    ],
+    [
+      "dew_fild01",
+      114,
+      275
+    ],
+    [
+      "dew_fild01",
+      0,
+      259
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6402": "Palm Oil Fruits",
+      "617": "Old Purple Box",
+      "6401": "Palm Oils"
+    }
+  }
+}

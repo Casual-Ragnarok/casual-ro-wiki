@@ -1,0 +1,133 @@
+{
+  "url": "https://irowiki.org/wiki/Gentle_Touch-Convert",
+  "revision": 87337,
+  "history": "https://irowiki.org/wiki/Gentle_Touch-Convert?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Gentle Touch-Convert"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "HP Cost: | (Skill Level)%"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 second"
+    ],
+    [
+      "tr",
+      "Duration: | 4 minutes"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Spirit Spheres: | 1"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Sura Gentle Touch-Energy Gain Lv. 3"
+    ],
+    [
+      "p",
+      "Gentle Touch-Convert (Alt: Pressure Point: Change) is a 3rd class supportive skill available as Sura."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Using the knowledge of pressure point techniques, increasing your Physical Attack, Attack Speed."
+    ],
+    [
+      "li",
+      "Increases skill damage of Rampage Blast and Knuckle Arrow while the skill is active."
+    ],
+    [
+      "tr",
+      "Level | ATK | ATK % | Damage Increase"
+    ],
+    [
+      "tr",
+      "1 | 8 | 1% | 30%"
+    ],
+    [
+      "tr",
+      "2 | 16 | 2% | 30%"
+    ],
+    [
+      "tr",
+      "3 | 24 | 3% | 30%"
+    ],
+    [
+      "tr",
+      "4 | 32 | 4% | 30%"
+    ],
+    [
+      "tr",
+      "5 | 40 | 5% | 30%"
+    ],
+    [
+      "pre",
+      "ASPD Increase = [(Target_AGI × SkillLv) ÷ 60]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Both Physical Attack and Attack Speed increases take into account total stats. It is best to use buffs like Blessing and Increase AGI before using this skill."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "June 10th, 2021"
+    ],
+    [
+      "li",
+      "Now the Skill can be used in conjunction with Gentle Touch-Energy Gain or Gentle Touch-Revitalize"
+    ]
+  ]
+}

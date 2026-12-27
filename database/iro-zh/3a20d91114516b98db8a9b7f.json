@@ -1,0 +1,31 @@
+{
+  "revision": 56663,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "增加 SP 回收量",
+    "类型 : | 被动技能",
+    "级别 : | 10",
+    "先决条件",
+    "无",
+    "Increase SP Recovery (Alt: Increase Spiritual Power) is a 1st class passive skill available as Mage, 祭司, 神官 and 超级初学者.",
+    "效果",
+    "启用在字符不移动时每10秒对附加的 SP 进行自然恢复. 这种技能也提高了\"疗效物品(SP)\"的效能.",
+    "等级 | SP 恢复 | 治愈值",
+    "基质Regen | 推荐书。 奖金",
+    "1 | 3 | 0.2% | 110%",
+    "2 | 6 | 0.4% | 120%",
+    "3 | 9 | 0.6% | 130%",
+    "4 | 12 | 0.8% | 140%",
+    "5 | 15 | 1.0% | 150%",
+    "6 | 18 | 1.2% | 160%",
+    "7 | 21 | 1.4% | 170%",
+    "8 | 24 | 1.6% | 180%",
+    "9 | 27 | 1.8% | 190%",
+    "10 | 30 | 2.0% | 200%",
+    "备注",
+    "项目效力的提高与INT的增加相加。",
+    "如果不允许正常的SP再生(即字符超重),则不恢复SP.",
+    "SP 将补充, 只要字符不从它所在的任意单元格中移动。 This means if they use 技能 against a 魔物 for at least ten seconds while staying on the same cell, some of their SP will be restored.",
+    "/"
+  ]
+}

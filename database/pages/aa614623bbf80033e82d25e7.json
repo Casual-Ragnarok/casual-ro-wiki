@@ -1,0 +1,978 @@
+{
+  "sections": [
+    {
+      "title": "Formula",
+      "anchor": "Formula"
+    },
+    {
+      "title": "Potion Materials",
+      "anchor": "Potion_Materials"
+    },
+    {
+      "title": "Hunting Guide for Materials",
+      "anchor": "Hunting_Guide_for_Materials"
+    },
+    {
+      "title": "Monster Drops",
+      "anchor": "Monster_Drops"
+    },
+    {
+      "title": "Buyable Materials",
+      "anchor": "Buyable_Materials"
+    },
+    {
+      "title": "Fame System",
+      "anchor": "Fame_System"
+    },
+    {
+      "title": "Item Look & Feel",
+      "anchor": "Item_Look_&_Feel"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Alchemist",
+    "Prepare_Potion",
+    "Potion_Research",
+    "Instruction_Change",
+    "Al_de_Baran",
+    "Bioethics_Quest",
+    "Bioethics",
+    "Magma_Dungeon",
+    "Change_Material",
+    "Geffen",
+    "Comodo",
+    "Prontera",
+    "Coal_Mine",
+    "Clock_Tower",
+    "Glast_Heim",
+    "Juno",
+    "Al_De_Baran",
+    "Spiritual_Potion_Creation_(variant_2)",
+    "Aid_Potion",
+    "Aid_Condensed_Potion"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/5/53/Prepare_Potion.png",
+      "alt": "",
+      "section": "Formula",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/92/Potion_Research.png",
+      "alt": "",
+      "section": "Formula",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e4/Instruction_Change.png",
+      "alt": "",
+      "section": "Formula",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/501.png",
+      "alt": "501.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7144.png",
+      "alt": "7144.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7134.png",
+      "alt": "7134.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1093.png",
+      "alt": "1093.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/507.png",
+      "alt": "507.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/503.png",
+      "alt": "503.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/508.png",
+      "alt": "508.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/504.png",
+      "alt": "504.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/509.png",
+      "alt": "509.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/505.png",
+      "alt": "505.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/510.png",
+      "alt": "510.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/911.png",
+      "alt": "911.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/605.png",
+      "alt": "605.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/970.png",
+      "alt": "970.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/708.png",
+      "alt": "708.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/606.png",
+      "alt": "606.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/518.png",
+      "alt": "518.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/704.png",
+      "alt": "704.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7142.png",
+      "alt": "7142.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7141.png",
+      "alt": "7141.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7140.png",
+      "alt": "7140.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7143.png",
+      "alt": "7143.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/100371.png",
+      "alt": "100371.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/508.png",
+      "alt": "508.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7140.png",
+      "alt": "7140.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/545.png",
+      "alt": "545.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7133.png",
+      "alt": "7133.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7134.png",
+      "alt": "7134.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1092.png",
+      "alt": "1092.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/501.png",
+      "alt": "501.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/952.png",
+      "alt": "952.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/546.png",
+      "alt": "546.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/503.png",
+      "alt": "503.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1017.png",
+      "alt": "1017.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/547.png",
+      "alt": "547.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/504.png",
+      "alt": "504.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1061.png",
+      "alt": "1061.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/970.png",
+      "alt": "970.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7127.png",
+      "alt": "7127.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7134.png",
+      "alt": "7134.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1092.png",
+      "alt": "1092.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/905.png",
+      "alt": "905.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7033.png",
+      "alt": "7033.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7135.png",
+      "alt": "7135.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7128.png",
+      "alt": "7128.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7134.png",
+      "alt": "7134.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1059.png",
+      "alt": "1059.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/970.png",
+      "alt": "970.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7136.png",
+      "alt": "7136.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7129.png",
+      "alt": "7129.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7134.png",
+      "alt": "7134.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/929.png",
+      "alt": "929.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7139.png",
+      "alt": "7139.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7132.png",
+      "alt": "7132.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7134.png",
+      "alt": "7134.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/950.png",
+      "alt": "950.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1044.png",
+      "alt": "1044.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/970.png",
+      "alt": "970.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7138.png",
+      "alt": "7138.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7131.png",
+      "alt": "7131.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7134.png",
+      "alt": "7134.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1050.png",
+      "alt": "1050.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1051.png",
+      "alt": "1051.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7137.png",
+      "alt": "7137.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7130.png",
+      "alt": "7130.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7134.png",
+      "alt": "7134.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/713.png",
+      "alt": "713.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1032.png",
+      "alt": "1032.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12119.png",
+      "alt": "12119.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7434.png",
+      "alt": "7434.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7134.png",
+      "alt": "7134.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1093.png",
+      "alt": "1093.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/717.png",
+      "alt": "717.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/950.png",
+      "alt": "950.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12121.png",
+      "alt": "12121.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/717.png",
+      "alt": "717.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1057.png",
+      "alt": "1057.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12120.png",
+      "alt": "12120.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/715.png",
+      "alt": "715.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7126.png",
+      "alt": "7126.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12118.png",
+      "alt": "12118.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/716.png",
+      "alt": "716.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1012.png",
+      "alt": "1012.png",
+      "section": "Potion Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_church.png",
+      "alt": "gl_church.png",
+      "section": "Monster Drops",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/gl_chyard.png",
+      "alt": "gl_chyard.png",
+      "section": "Monster Drops",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/alde_dun04.png",
+      "alt": "alde_dun04.png",
+      "section": "Monster Drops",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/treasure01.png",
+      "alt": "treasure01.png",
+      "section": "Monster Drops",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/iz_dun03.png",
+      "alt": "iz_dun03.png",
+      "section": "Monster Drops",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/iz_dun04.png",
+      "alt": "iz_dun04.png",
+      "section": "Monster Drops",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/orcsdun02.png",
+      "alt": "orcsdun02.png",
+      "section": "Monster Drops",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/501.png",
+      "alt": "501.png",
+      "section": "Item Look & Feel",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/501.png",
+      "alt": "501.png",
+      "section": "Item Look & Feel",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Potion_Creation",
+  "revision": 87262,
+  "fetched": "2026-12-26T18:24:08+00:00",
+  "fields": [],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7434": "Elemental Potion Creation Guide",
+      "7134": "Medicine Bowl",
+      "501": "Red Potion",
+      "7144": "Potion Creation Guide",
+      "1093": "Empty Potion Bottle",
+      "507": "Red Herb",
+      "503": "Yellow Potion",
+      "508": "Yellow Herb",
+      "504": "White Potion",
+      "509": "White Herb",
+      "505": "Blue Potion",
+      "510": "Blue Herb",
+      "911": "Scell",
+      "605": "Anodyne",
+      "713": "Empty Bottle",
+      "970": "Alcohol",
+      "708": "Ment",
+      "606": "Aloevera",
+      "518": "Honey",
+      "704": "Aloe",
+      "7142": "Embryo *",
+      "7141": "Morning Dew of Yggdrasil",
+      "7140": "Seed of Life",
+      "7143": "Glass Tube",
+      "100371": "Homunculus Tablet *",
+      "545": "Condensed Red Potion",
+      "7133": "Condensed Potion Creation Guide",
+      "1092": "Empty Test Tube",
+      "952": "Cactus Needle",
+      "546": "Condensed Yellow Potion",
+      "1017": "Mole Whiskers",
+      "547": "Condensed White Potion",
+      "1061": "Witch Starsand",
+      "7127": "Alcohol Creation Guide",
+      "905": "Stem",
+      "7033": "Poison Spore",
+      "7135": "Bottle Grenade",
+      "7128": "Bottle Grenade Creation Guide",
+      "1059": "Fabric",
+      "7136": "Acid Bottle",
+      "7129": "Acid Bottle Creation Guide",
+      "929": "Immortal Heart",
+      "7139": "Glistening Coat",
+      "7132": "Glistening Coat Creation Guide",
+      "950": "Mermaid's Heart",
+      "1044": "Zenorc's Fang",
+      "7138": "Marine Sphere",
+      "7131": "Marine Sphere Creation Guide",
+      "1050": "Tendon",
+      "1051": "Detonator",
+      "7137": "Plant Bottle",
+      "7130": "Plant Bottle Creation Guide",
+      "1032": "Maneater Blossom",
+      "12119": "Coldproof Potion",
+      "717": "Blue Gemstone",
+      "12121": "Thunderproof Potion",
+      "1057": "Moth Dust",
+      "12120": "Earthproof Potion",
+      "715": "Yellow Gemstone",
+      "7126": "Large Jellopy",
+      "12118": "Fireproof Potion",
+      "716": "Red Gemstone",
+      "1012": "Frill",
+      "2976": "Red Lantern",
+      "15044": "Green Operation Coat",
+      "13027": "Scalpel"
+    },
+    "monster": {
+      "1005": "Familiar",
+      "1078": "Red Plant",
+      "1188": "Bongun",
+      "1081": "Yellow Plant",
+      "1036": "Ghoul",
+      "1082": "White Plant",
+      "1367": "Blazer",
+      "1366": "Lava Golem",
+      "1079": "Blue Plant",
+      "1372": "Goat",
+      "1061": "Nightmare",
+      "1020": "Mandragora",
+      "1118": "Flora",
+      "1077": "Poison Spore",
+      "1055": "Muka",
+      "1145": "Martin",
+      "1102": "Bathory",
+      "1179": "Whisper",
+      "1368": "Geographer",
+      "1142": "Marine Sphere",
+      "1032": "Verit",
+      "1177": "Zenorc",
+      "1044": "Obeaune",
+      "2069": "Iara",
+      "1060": "Bigfoot",
+      "1080": "Green Plant"
+    }
+  }
+}

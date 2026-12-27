@@ -1,0 +1,106 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Effects",
+    "Status_Icons",
+    "Rogue",
+    "Divest_Armor",
+    "Stalker",
+    "Monster",
+    "ATK",
+    "Boss_Protocol"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/c/c3/Divest_Weapon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Divest_Weapon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/1c/Divest_Weapon_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Divest_Weapon_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ee/I_DivestWeapon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_DivestWeapon.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Divest_Weapon",
+  "revision": 51727,
+  "fetched": "2026-12-26T18:28:57+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "15 + (Skill Level × 2)"
+      ],
+      [
+        "",
+        "Cast Time",
+        "0.5 + (Skill Level × 0.2) second"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "60 + (Skill Level × 15) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Range",
+        "Melee"
+      ],
+      [
+        "",
+        "Status",
+        "Divest (Weapon)"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {}
+}

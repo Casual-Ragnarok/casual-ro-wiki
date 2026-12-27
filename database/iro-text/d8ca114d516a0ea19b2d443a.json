@@ -1,0 +1,137 @@
+{
+  "url": "https://irowiki.org/wiki/Lava_Flow",
+  "revision": 52239,
+  "history": "https://irowiki.org/wiki/Lava_Flow?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "This article or section is in need of attention from an expert on the subject . / Please help recruit one or improve this article yourself. See the talk page for details. /"
+    ],
+    [
+      "tr",
+      "Lava Flow"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | (11 − Skill Level) seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7"
+    ],
+    [
+      "tr",
+      "Status | Stun Burning"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mechanic ) Fire Earth Research Lv. 1"
+    ],
+    [
+      "p",
+      "Lava Flow (Alt: Magma Eruption) is a 3rd class offensive skill available as Mechanic. This skill was implemented among other skills with the Lv175/60 expansion."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Physical Damage to all enemies in a 7x7 area around the targeted location, and places a volcanic eruption in the same place and area that will inflict Neutral property piercing damage every half a second. The main strike has a 90% chance of leaving them stunned, while the volcanic damage ignores the accuracy check, and each hit has a chance of leaving them burning."
+    ],
+    [
+      "tr",
+      "Level | Damage (ATK) | For each wave | Cooldown | SP Cost"
+    ],
+    [
+      "tr",
+      "Lava Damage | Target Limit | Chance of Effect"
+    ],
+    [
+      "tr",
+      "1 | 500% | 800 | ? | 10% | 10s | 60"
+    ],
+    [
+      "tr",
+      "2 | 550% | 1,000 | ? | 20% | 9s | 70"
+    ],
+    [
+      "tr",
+      "3 | 600% | 1,200 | ? | 30% | 8s | 80"
+    ],
+    [
+      "tr",
+      "4 | 650% | 1,400 | ? | 40% | 7s | 90"
+    ],
+    [
+      "tr",
+      "5 | 700% | 1,800 | ? | 50% | 6s | 100"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The volcanic damage seems reducible in PvP and sieges although it isn't clear for now. Racial cards are not affected but Valkyrja's Shield does reduce the fixed damage."
+    ],
+    [
+      "li",
+      "The volcanic damage is unreducable except by Ghost property."
+    ],
+    [
+      "li",
+      "Eruption may end earlier depending on the number of enemies inside the Area of Effect. Similar to how Sanctuary damages Undead property and Demon race monsters."
+    ],
+    [
+      "li",
+      "All damage parts carry effects that activate when physically attacking, such as the Moonlight Dagger."
+    ],
+    [
+      "h2",
+      "Errors"
+    ],
+    [
+      "li",
+      "Although it is stated that maximum of 3 instances of this skill can be placed before the first one expires, it is actually impossible to have more than 1 instance at the same time, as each instance lasts 5 seconds and their cooldown has a minimum of 6 seconds."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

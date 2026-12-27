@@ -1,0 +1,112 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Oboro",
+    "Distorted_Crescent",
+    "Acolyte",
+    "Heal",
+    "Priest",
+    "Sanctuary",
+    "Arch_Bishop",
+    "High_Heal",
+    "Renovatio",
+    "Bard",
+    "Song_of_Lutie",
+    "Sorcerer",
+    "Warmer"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/a/a9/Ominous_Moonlight.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Ominous_Moonlight.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3d/Ominous_Moonlight_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Ominous_Moonlight_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7d/I_Ominous_Moonlight.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Ominous_Moonlight.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Ominous_Moonlight",
+  "revision": 77925,
+  "fetched": "2026-12-26T18:53:34+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "SP Cost",
+        "10 + (Skill Level x 10)"
+      ],
+      [
+        "",
+        "Cast Time",
+        "2 seconds (fixed) + [0.5+ (0.5 x Skill Lv.)] seconds (var)"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Cooldown",
+        "30 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "5 + (Skill Level x 5) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Range",
+        "7 cells cells"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {}
+}

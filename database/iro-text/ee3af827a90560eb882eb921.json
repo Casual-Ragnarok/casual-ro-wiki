@@ -1,0 +1,177 @@
+{
+  "url": "https://irowiki.org/wiki/Adrenaline_Rush",
+  "revision": 75316,
+  "history": "https://irowiki.org/wiki/Adrenaline_Rush?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Adrenaline Rush"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 17 + (Skill Level × 3)"
+    ],
+    [
+      "tr",
+      "Cast Time | None"
+    ],
+    [
+      "tr",
+      "Cast Delay | None"
+    ],
+    [
+      "tr",
+      "Cooldown | None"
+    ],
+    [
+      "tr",
+      "Duration: | (Skill Level × 30) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Weapon : | Axe or Mace"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Blacksmith ) Hammer Fall Lv. 2"
+    ],
+    [
+      "p",
+      "Adrenaline Rush (Alt: Adrenaline Rush) is a 2nd class supportive skill available as Blacksmith and Mastersmith."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Places a temporary buff on the user and all party members that increases Attack Speed and hit rate with Axe and Mace class weapons."
+    ],
+    [
+      "tr",
+      "Level | ASPD Boost | HIT Boost | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 30% + 10% | 8 | 30s | 20"
+    ],
+    [
+      "tr",
+      "2 | 11 | 60s | 23"
+    ],
+    [
+      "tr",
+      "3 | 14 | 90s | 26"
+    ],
+    [
+      "tr",
+      "4 | 17 | 120s | 29"
+    ],
+    [
+      "tr",
+      "5 | 20 | 150s | 32"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The attack speed of Blacksmiths is increased by 30% while the attack speed of other job classes is increased by 25%."
+    ],
+    [
+      "li",
+      "When used via Scroll, the user's attack speed will increase by 30% regardless of their Job Class. However, it is increased by 25% if another party member uses the scroll or the actual skill."
+    ],
+    [
+      "li",
+      "Some monsters have a more powerful variation of this skill, which lasts about 5 minutes."
+    ],
+    [
+      "li",
+      "This effect is removed by Decrease AGI and Quagmire."
+    ],
+    [
+      "li",
+      "There are two portion of bonus from this skills:"
+    ],
+    [
+      "li",
+      "30% is counted as Skill ASPD Modifiers in the ASPD formula."
+    ],
+    [
+      "li",
+      "10% is counted as Equipment ASPD Modifiers in the ASPD formula."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Adrenaline Rush Scroll - Level 5; Usable. The user should be able to wield either axe or mace weapons, else it will do nothing."
+    ],
+    [
+      "li",
+      "Musketeer Hat - Level 1; Autocast when physically attacked (No weapon restriction)"
+    ],
+    [
+      "li",
+      "Alchemist Shadow Armor + Alchemist Shadow Shoes - Level 3; Usable (Alchemist class Only)"
+    ],
+    [
+      "li",
+      "Alchemist Card Set - Level 1; Autocast when physically attacked (Alchemist class Only)"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Added 10% delay after attack reduction effects (counted as Equipment ASPD Modifiers in the ASPD formula)."
+    ],
+    [
+      "li",
+      "Also increases Hit by (5 + (3 x Skill Level))."
+    ]
+  ]
+}

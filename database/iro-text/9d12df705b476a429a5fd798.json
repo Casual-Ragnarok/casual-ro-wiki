@@ -1,0 +1,109 @@
+{
+  "url": "https://irowiki.org/wiki/Hesperus_Lit",
+  "revision": 69658,
+  "history": "https://irowiki.org/wiki/Hesperus_Lit?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Hesperus Lit"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20+(17×SkillLevel)"
+    ],
+    [
+      "tr",
+      "Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.2 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Royal Guard ) Banding Lv. 3, Prestige Lv. 3"
+    ],
+    [
+      "p",
+      "Hesperus Lit (Alt: Hesperus Lit) is a 3rd class offensive skill available as Royal Guard."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Melee Physical Damage to a single target. The damage of the skill is increased if using under Inspiration."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Base Damage(w/ Inspiration)"
+    ],
+    [
+      "tr",
+      "1 | 300% | 450%"
+    ],
+    [
+      "tr",
+      "2 | 600% | 900%"
+    ],
+    [
+      "tr",
+      "3 | 900% | 1,350%"
+    ],
+    [
+      "tr",
+      "4 | 1,200% | 1,800%"
+    ],
+    [
+      "tr",
+      "5 | 1,500% | 2,250%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + VIT) × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "VIT influence need testing"
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Removed condition to use. Increased Damage, reduced cooldown and delay."
+    ]
+  ]
+}

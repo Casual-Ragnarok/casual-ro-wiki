@@ -1,0 +1,97 @@
+{
+  "url": "https://irowiki.org/wiki/Windmill",
+  "revision": 82930,
+  "history": "https://irowiki.org/wiki/Windmill?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Windmill"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 1"
+    ],
+    [
+      "tr",
+      "SP Cost: | 45"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Status | Stun *"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Sura Cursed Circle Lv. 1"
+    ],
+    [
+      "p",
+      "Windmill (Alt: Windmill) is a 3rd class offensive skill available as Sura."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "A low to the ground round kick that damages targets in a 5x5 area around you"
+    ],
+    [
+      "li",
+      "Players in the area might be forced to sit (/sit)."
+    ],
+    [
+      "li",
+      "Monsters in the area might be Stunned for between 1 and 4 seconds."
+    ],
+    [
+      "li",
+      "Does not work on Mini-Boss or Boss monsters."
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(BaseLv + DEX) × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Players casting skills will not be forced to sit down, but their casting can be broken."
+    ]
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "revision": 46669,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "忍者 //Ninja 精通软件",
+    "类型 : | 被动技能",
+    "级别 : | 10",
+    "先决条件",
+    "无",
+    "忍者 //Ninja Mastery(英語:Ninpou Training)是扩展班级被动技能,可用作忍者 //Ninja.",
+    "效果",
+    "通过忍者 //Ninja Arts,在角色不动时,每10秒允许额外SP的自然恢复.",
+    "等级 | SP 恢复",
+    "基质Regen | 推荐书。 奖金",
+    "1 | 3 | 0.2%",
+    "2 | 6 | 0.4%",
+    "3 | 9 | 0.6%",
+    "4 | 12 | 0.8%",
+    "5 | 15 | 1.0%",
+    "6 | 18 | 1.2%",
+    "7 | 21 | 1.4%",
+    "8 | 24 | 1.6%",
+    "9 | 27 | 1.8%",
+    "10 | 30 | 2.0%",
+    "备注",
+    "如果不允许正常的SP再生,则不恢复SP(即用户超重).",
+    "SP 将会被补充, 只要用户不从它所在的任意单元格中移动。 This means if they attack or use 技能 against a 魔物 for twenty seconds while staying on the same cell, some of their SP will be restored twice.",
+    "/"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "url": "https://irowiki.org/wiki/New_Poison_Research",
+  "revision": 75117,
+  "history": "https://irowiki.org/wiki/New_Poison_Research?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "New Poison Research"
+    ],
+    [
+      "tr",
+      "Type: | Passive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "None"
+    ],
+    [
+      "p",
+      "New Poison Research (Alt: Research New Poison) is a 3rd class passive skill available as Guillotine Cross."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Enable to create new poisons which are used for Poisonous Weapon. This skill also extends the duration of the Enchant Deadly Poison skill."
+    ],
+    [
+      "tr",
+      "Level | Brewable Poison | Base Brewing Rate | Number of Poison Created | Poison Resist | Skill Duration"
+    ],
+    [
+      "tr",
+      "1 | 12717.png Paralysis | 35% | 2~4 | 5% | +45s"
+    ],
+    [
+      "tr",
+      "2 | 12722.png Pyrexia | 40% | 2~5 | 10% | +60s"
+    ],
+    [
+      "tr",
+      "3 | 12720.png Death Hurt | 45% | 3~5 | 15% | +75s"
+    ],
+    [
+      "tr",
+      "4 | 12718.png Leech End | 50% | 3~6 | 20% | +90s"
+    ],
+    [
+      "tr",
+      "5 | 6128.png Antidote | 55% | 4~6 | 25% | +105s"
+    ],
+    [
+      "tr",
+      "6 | 12724.png Venom Bleed | 60% | 4~7 | 30% | +120s"
+    ],
+    [
+      "tr",
+      "7 | 12723.png Magic Mushroom | 65% | 5~7 | 35% | +135s"
+    ],
+    [
+      "tr",
+      "8 | 12721.png Toxin | 70% | 5~8 | 40% | +150s"
+    ],
+    [
+      "tr",
+      "9 | 12719.png Oblivion Curse | 75% | 6~8 | 45% | +165s"
+    ],
+    [
+      "tr",
+      "10 | - | 80% | 6~9 | 50% | +180s"
+    ],
+    [
+      "pre",
+      "Success Rate = [Base_Rate + (DEX + Job_Lvl + LUK × 2) ÷ 20 ± 5]%"
+    ],
+    [
+      "h2",
+      "Poison Materials"
+    ],
+    [
+      "p",
+      "All of these poisons additionally require a Medicine Bowl and a Poison Kit."
+    ],
+    [
+      "li",
+      "NOTE: You can purchase Poison Kit by speaking to Poison Herb Merchant (lhz_in02 16/205) lhz_in02.png located at (lighthalzen 198/163) lighthalzen.png Tool Shop."
+    ],
+    [
+      "tr",
+      "Poison | Ingredients"
+    ],
+    [
+      "tr",
+      "12717.png Paralysis | 7155.png 20 Poisonous Toad Skin | 7937.png 1 Poison Herb Amoena"
+    ],
+    [
+      "tr",
+      "12722.png Pyrexia | 7003.png 20 Anolian Skin | 7933.png 1 Poison Herb Rantana"
+    ],
+    [
+      "tr",
+      "12720.png Death Hurt | 957.png 25 Decayed Nail | 7935.png 1 Poison Herb Seratum"
+    ],
+    [
+      "tr",
+      "12718.png Leech End | 7936.png 1 Poison Herb Scopolia | 7932.png 1 Poison Herb Nerium"
+    ],
+    [
+      "tr",
+      "6128.png Antidote | 511.png 2 Green Herb | 510.png 1 Blue Herb | 509.png 1 White Herb"
+    ],
+    [
+      "tr",
+      "12724.png Venom Bleed | 7565.png 10 Sticky Poison | 709.png 1 Izidor"
+    ],
+    [
+      "tr",
+      "12723.png Magic Mushroom | 7033.png 10 Poison Spore | 7934.png 1 Poison Herb Makulata"
+    ],
+    [
+      "tr",
+      "12721.png Toxin | 7565.png 10 Sticky Poison | 7932.png 1 Poison Herb Nerium"
+    ],
+    [
+      "tr",
+      "12719.png Oblivion Curse | 950.png 10 Mermaid's Heart | 709.png 1 Izidor"
+    ],
+    [
+      "h2",
+      "Poison Effects"
+    ],
+    [
+      "p",
+      "All of the effects of these poisons last five minutes."
+    ],
+    [
+      "tr",
+      "Poison | Icon | Effects"
+    ],
+    [
+      "tr",
+      "12717.png Paralysis |  | Decrease both ASPD and Flee Rate by 10% and halve Movement Speed , which does not stack with Decrease AGI , Quagmire , Marsh Of Abyss or Freezing status."
+    ],
+    [
+      "tr",
+      "12722.png Pyrexia |  | Cause Blind and Hallucination statuses. If the affected entity takes damage while under the effects of this poison, it will remain in flinching motion, which will interrupt the skill casting."
+    ],
+    [
+      "tr",
+      "12720.png Death Hurt |  | Drop the healing effectiveness by 20%. This effect stacks with Critical Wounds ."
+    ],
+    [
+      "tr",
+      "12718.png Leech End |  | Drain HP each second."
+    ],
+    [
+      "tr",
+      "12724.png Venom Bleed |  | Decrease Max HP by 15%."
+    ],
+    [
+      "tr",
+      "12723.png Magic Mushroom |  | Force the affected entity to use /heh emote , to randomly use skills and drain 3% of Max HP every 4 seconds."
+    ],
+    [
+      "tr",
+      "12721.png Toxin |  | Inflict damage, which causes the affected entity to flinch every 10 seconds. This will interrupt the skill casting, even if protected against it. ( Phen and Bloody Butterfly cards, Orleans' Gown , Huuma Calm Mind )"
+    ],
+    [
+      "tr",
+      "12719.png Oblivion Curse |  | Force the affected entity to use /? emote , block SP Recovery and cause Oblivion status. There is a chance of being inflicted, with a minimum of 5%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Enchant Deadly Poison duration bonus increased."
+    ],
+    [
+      "li",
+      "Old: (3 x Skill Level) seconds."
+    ],
+    [
+      "li",
+      "New: 30 + (15 x Skill Level) seconds."
+    ]
+  ]
+}

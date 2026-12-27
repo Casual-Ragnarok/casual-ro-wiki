@@ -1,0 +1,257 @@
+{
+  "url": "https://irowiki.org/wiki/Arrow_Shower",
+  "revision": 78868,
+  "history": "https://irowiki.org/wiki/Arrow_Shower?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Arrow Shower"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, fixed"
+    ],
+    [
+      "tr",
+      "SP Cost: | 15"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.1 seconds"
+    ],
+    [
+      "tr",
+      "Animation: | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | (10 + Vulture's Eye Level) cells"
+    ],
+    [
+      "tr",
+      "Knock Back: | 2 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3 ~ 5x5"
+    ],
+    [
+      "tr",
+      "Ammunition | 1 Arrow"
+    ],
+    [
+      "tr",
+      "Weapon : | Bow"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Archer Double Strafe Lv. 5"
+    ],
+    [
+      "p",
+      "Arrow Shower (Alt: Arrow Shower) is a 1st class offensive skill available as Archer and some Mercenaries."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Shoots an arrow that spreads over a targeted location to inflict ranged physical damage to all enemies and push them 2 cells backward within the area of effect. Each cast uses one arrow, of which property depends on the property of this skill."
+    ],
+    [
+      "tr",
+      "Level | Damage (ATK) | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 160% | 3x3"
+    ],
+    [
+      "tr",
+      "2 | 170%"
+    ],
+    [
+      "tr",
+      "3 | 180%"
+    ],
+    [
+      "tr",
+      "4 | 190%"
+    ],
+    [
+      "tr",
+      "5 | 200%"
+    ],
+    [
+      "tr",
+      "6 | 210% | 5x5"
+    ],
+    [
+      "tr",
+      "7 | 220%"
+    ],
+    [
+      "tr",
+      "8 | 230%"
+    ],
+    [
+      "tr",
+      "9 | 240%"
+    ],
+    [
+      "tr",
+      "10 | 250%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "tr",
+      "Level 1~5 ↖ ↑ ↗ ← T → ↙ ↓ ↘ | Level 6~10 ↖ ↖ ↑ ↗ ↗ ↖ ↖ ↑ ↗ ↗ ← ← T → → ↙ ↙ ↓ ↘ ↘ ↙ ↙ ↓ ↘ ↘"
+    ],
+    [
+      "li",
+      "The Knock Back of this skill depends on where the enemies are relative to where the skill is used as shown above. If any monster is in the same cell as the targeted location, it will be knocked back westward."
+    ],
+    [
+      "li",
+      "This skill can hit cloaked entities."
+    ],
+    [
+      "li",
+      "Animation Delay cannot be bypassed by movement or being hit."
+    ],
+    [
+      "li",
+      "Traps can be moved around using this skill, much like how monsters/players are affected by usual knock back skills. Using this method, it is possible to push traps beneath monsters, which is not directly possible."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "18189.png Bloody Bow [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "28573.png Emerald Ring [1]"
+    ],
+    [
+      "li",
+      "For every base level, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Cards"
+    ],
+    [
+      "li",
+      "4428.png Bow Guardian Card"
+    ],
+    [
+      "li",
+      "If compounded on a Bow, increases damage by 50%."
+    ],
+    [
+      "li",
+      "4178.png Dragon Tail Card"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "300095.png Papila Cae Card"
+    ],
+    [
+      "li",
+      "Increases damage by 25%."
+    ],
+    [
+      "h4",
+      "Shadow Equipment"
+    ],
+    [
+      "li",
+      "24255.png Archer Shadow Pendant"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every refine level, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29430.png Sniper Stone (Lower)"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "???"
+    ],
+    [
+      "li",
+      "0.8 seconds cooldown added. (iRO custom change, skill have no cooldown in kRO)"
+    ],
+    [
+      "li",
+      "December 9th, 2010"
+    ],
+    [
+      "li",
+      "Cooldown reduced from 0.8 seconds to 0.3 seconds. (iRO custom change, skill have no cooldown in kRO)"
+    ]
+  ]
+}

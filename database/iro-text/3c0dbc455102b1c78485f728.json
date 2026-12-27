@@ -1,0 +1,149 @@
+{
+  "url": "https://irowiki.org/wiki/Grenades_Dropping",
+  "revision": 87216,
+  "history": "https://irowiki.org/wiki/Grenades_Dropping?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Grenades Dropping"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 54 + (6 × Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 4.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3~5x5"
+    ],
+    [
+      "tr",
+      "Ammunition | 15 1000564.png Throwing Grenade"
+    ],
+    [
+      "tr",
+      "AP Generated: | 5"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Night Watch Hasty Fire in the Hole Lv. 3"
+    ],
+    [
+      "p",
+      "Grenades Dropping (Alt: Grenades Dropping) is a 3rd Expanded class active skill available as Night Watch."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Throws a bundle of grenades towards the sky and drops them at random locations around the ground, inflicting ranged physical damage to targets within range 3 times."
+    ],
+    [
+      "li",
+      "The thrown grenades explode with an interval of 0.25 seconds for 4 seconds."
+    ],
+    [
+      "tr",
+      "Level | Base Damage per hit ( ATK ) | Grenade Mastery Multiplier | Fall Area | Explosion Area | Hits"
+    ],
+    [
+      "tr",
+      "1 | 1,400% | 30 | 11x11 | 3x3 | 3"
+    ],
+    [
+      "tr",
+      "2 | 2,250%"
+    ],
+    [
+      "tr",
+      "3 | 3,100%"
+    ],
+    [
+      "tr",
+      "4 | 3,950% | 9x9 | 5x5"
+    ],
+    [
+      "tr",
+      "5 | 4,800%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + (Grenade Mastery x Multiplier) + 5 × CON) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "p",
+      "This skill cannot be overlapped by manual cast, regardless of after-cast delay reduction and skill cooldown reduction"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "810026.png Screaming Rifle [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400395.png Crown of Good and Evil (Night Watch - Rifle) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When enchanted with 312021.png Evil Spell, increases damage by 20%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

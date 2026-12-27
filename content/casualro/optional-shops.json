@@ -1,0 +1,79 @@
+[
+  {
+    "name": "武器商店2",
+    "map": "prt_in",
+    "x": 41,
+    "y": 102,
+    "file": "_cro/dlc/0205-merchants/npc/merchants/city_merchant_inventory.txt",
+    "line": 37,
+    "stock_file": "_cro/dlc/0205-merchants/npc/merchants/city_merchant_inventory.txt",
+    "stock_line": 37,
+    "zeny": {
+      "1754": 1,
+      "1755": 1,
+      "1756": 1
+    }
+  },
+  {
+    "name": "弓屋",
+    "map": "payon",
+    "x": 128,
+    "y": 221,
+    "file": "_cro/dlc/0205-merchants/npc/merchants/prontera_item_card_street.txt",
+    "line": 51,
+    "stock_file": "_cro/dlc/0205-merchants/npc/merchants/city_merchant_inventory.txt",
+    "stock_line": 46,
+    "zeny": {
+      "1754": 1,
+      "1755": 1,
+      "1756": 1
+    }
+  },
+  {
+    "name": "弓屋",
+    "map": "izlude",
+    "x": 95,
+    "y": 160,
+    "file": "_cro/dlc/0205-merchants/npc/merchants/special_equipment_shop.txt",
+    "line": 41,
+    "stock_file": "_cro/dlc/0205-merchants/npc/merchants/city_merchant_inventory.txt",
+    "stock_line": 46,
+    "zeny": {
+      "1754": 1,
+      "1755": 1,
+      "1756": 1
+    }
+  },
+  {
+    "name": "锻冶屋専门店",
+    "map": "einbech",
+    "x": 86,
+    "y": 101,
+    "file": "_cro/dlc/0205-merchants/npc/merchants/prontera_item_card_street.txt",
+    "line": 48,
+    "stock_file": "_cro/dlc/0205-merchants/npc/merchants/city_merchant_inventory.txt",
+    "stock_line": 45,
+    "zeny": {
+      "994": 3000,
+      "995": 3000,
+      "996": 3000,
+      "997": 3000
+    }
+  },
+  {
+    "name": "锻冶屋専门店",
+    "map": "veins",
+    "x": 226,
+    "y": 120,
+    "file": "_cro/dlc/0205-merchants/npc/merchants/special_equipment_shop.txt",
+    "line": 39,
+    "stock_file": "_cro/dlc/0205-merchants/npc/merchants/city_merchant_inventory.txt",
+    "stock_line": 45,
+    "zeny": {
+      "994": 3000,
+      "995": 3000,
+      "996": 3000,
+      "997": 3000
+    }
+  }
+]

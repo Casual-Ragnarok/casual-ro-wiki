@@ -1,0 +1,22 @@
+{
+  "revision": 47998,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "精神伤痛",
+    "类型 : | 被动技能",
+    "级别 : | 5",
+    "先决条件",
+    "( 武道家 ) Root Lv. 2",
+    "Spiritual Cadence (Alt: Spirits Recovery) is a 2nd class passive skill available as 武道家 and 武术宗师.",
+    "效果",
+    "启用在用户坐着时每10秒自然恢复额外的HP和SP,即使用户处于Fury状态或使用Guillotine Fist后. 当超重时,HP和SP每隔20秒恢复一次. 如果用户在 重量 的 90% 以上, 此技能将无法工作 。",
+    "等级 | HP 恢复 | SP 恢复",
+    "基质Regen | 回收奖金 | 基质Regen | 回收奖金",
+    "1 | 4 | 0.2% | 2 | 0.2%",
+    "2 | 8 | 0.4% | 4 | 0.4%",
+    "3 | 12 | 0.6% | 6 | 0.6%",
+    "4 | 16 | 0.8% | 8 | 0.8%",
+    "5 | 20 | 1.0% | 10 | 1.0%",
+    "/"
+  ]
+}

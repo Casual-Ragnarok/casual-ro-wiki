@@ -1,0 +1,209 @@
+{
+  "url": "https://irowiki.org/wiki/Third_Flame_Bomb",
+  "revision": 82673,
+  "history": "https://irowiki.org/wiki/Third_Flame_Bomb?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Third Flame Bomb"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 70 + (4 × Skill Level)"
+    ],
+    [
+      "tr",
+      "Cooldown | 2 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3~7x7"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Inquisitor Second Flame Lv. 2"
+    ],
+    [
+      "p",
+      "Third Flame Bomb (Alt: Third Flame Bomb) is a 4th class active skill available as Inquisitor."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts melee physical damage to the target marked with Second Brand and surrounding enemies."
+    ],
+    [
+      "li",
+      "Second Brand will be removed from all targets after getting hit."
+    ],
+    [
+      "li",
+      "Can only be used during Third Exorcism Flame."
+    ],
+    [
+      "li",
+      "Increases number of hits up to 3 times depending on remaining Spirit Spheres -"
+    ],
+    [
+      "li",
+      "1~5 spheres: 1 hit"
+    ],
+    [
+      "li",
+      "6~10 spheres: 2 hit"
+    ],
+    [
+      "li",
+      "11~15 spheres: 3 hit"
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 650% | 3x3"
+    ],
+    [
+      "tr",
+      "2 | 1,300%"
+    ],
+    [
+      "tr",
+      "3 | 1,950% | 5x5"
+    ],
+    [
+      "tr",
+      "4 | 2,600%"
+    ],
+    [
+      "tr",
+      "5 | 3,250% | 7x7"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = {[Base_Damage + 5 × POW + floor(MaxHP × 0.2)] × Base_Lv ÷ 100}%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "560017.png Thanatos Knuckle-AD [2]"
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with -"
+    ],
+    [
+      "li",
+      "311376.png Gray Spell (Fighter) Lv 1, increases damage by 15%."
+    ],
+    [
+      "li",
+      "311377.png Gray Spell (Fighter) Lv 2, increases damage by 20%."
+    ],
+    [
+      "li",
+      "311378.png Gray Spell (Fighter) Lv 3, increases damage by 25%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "560027.png Ray Knuckle-LT [2] + 490181.png Heroic Token (Inquisitor) [1]"
+    ],
+    [
+      "li",
+      "If refine level of weapon is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "560020.png Vivatus Fides Knuckle [2] + 400180.png Helm of Faith (Sura) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "560068.png Furious Extermination [2] + 400695.png Furious Crown (Inquisitor) [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 25%."
+    ],
+    [
+      "li",
+      "560068.png Furious Extermination [2] + 470265.png Furious Boots [1]"
+    ],
+    [
+      "li",
+      "For every refine level in sum of refine levels, Increases damage by 1%."
+    ],
+    [
+      "li",
+      "480454.png Battle Aura Manteau-LT [1] + 18979.png Old Blazing Soul [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 10%."
+    ]
+  ]
+}

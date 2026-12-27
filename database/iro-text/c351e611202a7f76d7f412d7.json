@@ -1,0 +1,333 @@
+{
+  "url": "https://irowiki.org/wiki/Crimson_Arrow",
+  "revision": 82683,
+  "history": "https://irowiki.org/wiki/Crimson_Arrow?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Crimson Arrow"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 55 + (10 x Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 4 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5 ~ 7x7"
+    ],
+    [
+      "tr",
+      "Property | Fire"
+    ],
+    [
+      "tr",
+      "AP Generated: | 1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Arch Mage Floral Flare Road Lv. 1"
+    ],
+    [
+      "p",
+      "Crimson Arrow (Alt: Crimson Arrow) is a 4th class active skill available as Arch Mage."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Shoots a fire arrow to the target dealing Fire magical damage to the target and all enemies in a straight line."
+    ],
+    [
+      "li",
+      "The fire arrow then explodes inflicting Fire magical damage to the target and surrounding enemies."
+    ],
+    [
+      "li",
+      "During Climax, the explosion damage is doubled regardless of the Climax level used."
+    ],
+    [
+      "tr",
+      "Level | Damage (Line) | Damage (Explosion) | Explosion AoE"
+    ],
+    [
+      "tr",
+      "1 | 300% | 600% | 5x5"
+    ],
+    [
+      "tr",
+      "2 | 600% | 1,200%"
+    ],
+    [
+      "tr",
+      "3 | 900% | 1,800%"
+    ],
+    [
+      "tr",
+      "4 | 1,200% | 2,400% | 7x7"
+    ],
+    [
+      "tr",
+      "5 | 1,500% | 3,000%"
+    ],
+    [
+      "pre",
+      "Damage (Line) = [(Base_Damage + 3 x SPL) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "pre",
+      "Damage (Explosion) = [(Base_Damage + 5 x SPL) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400408.png Clockwise [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "400694.png Furious Crown (Arch Mage) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 4%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450401.png Speculation [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces fixed casting time by 100%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "640053.png Furious Flame Staff [2]"
+    ],
+    [
+      "li",
+      "If user's base level is 220 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "640031.png Solid Staff [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 6%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311037.png Frozen Crimson Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If weapon is grade D or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade A, increases damage by 6%."
+    ],
+    [
+      "li",
+      "640014.png Poenitentia Termes [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 12%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490396.png Establish [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "640027.png Iron Staff-LT [2] + 490152.png Heroic Token (Arch Mage) [1]"
+    ],
+    [
+      "li",
+      "If weapon refine level is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 10%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "Nov 05th, 2024"
+    ],
+    [
+      "li",
+      "Cooldown reduced."
+    ],
+    [
+      "li",
+      "Old: 4 seconds"
+    ],
+    [
+      "li",
+      "New: 0.3 seconds"
+    ],
+    [
+      "li",
+      "After-cast delay reduced"
+    ],
+    [
+      "li",
+      "Old: 1 second"
+    ],
+    [
+      "li",
+      "New: 0.5 seconds"
+    ],
+    [
+      "li",
+      "AP Recovery reduced."
+    ],
+    [
+      "li",
+      "Old: 4"
+    ],
+    [
+      "li",
+      "New: 1"
+    ],
+    [
+      "li",
+      "Secondary Atk damage increased"
+    ],
+    [
+      "li",
+      "Old: 2000%"
+    ],
+    [
+      "li",
+      "New: 3000%"
+    ],
+    [
+      "li",
+      "Secondary Atk Damage under climax buff doubled."
+    ]
+  ]
+}

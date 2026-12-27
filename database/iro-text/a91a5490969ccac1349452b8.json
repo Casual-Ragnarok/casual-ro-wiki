@@ -1,0 +1,73 @@
+{
+  "url": "https://irowiki.org/wiki/Lunar_Wrath",
+  "revision": 85402,
+  "history": "https://irowiki.org/wiki/Lunar_Wrath?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Lunar Wrath"
+    ],
+    [
+      "tr",
+      "Type: | Passive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 3"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( TaeKwon Master ) Solar, Lunar and Stellar Opposition Lv. 2"
+    ],
+    [
+      "p",
+      "Lunar Wrath (Alt: Anger of the Moon) is an Expanded class passive skill available as TaeKwon Master."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Enhances attack when fighting a Lunar Target."
+    ],
+    [
+      "tr",
+      "Level | ATK Bonus"
+    ],
+    [
+      "tr",
+      "1 | [Base Bonus ÷ 9]%"
+    ],
+    [
+      "tr",
+      "2 | [Base Bonus ÷ 6]%"
+    ],
+    [
+      "tr",
+      "3 | [Base Bonus ÷ 3]%"
+    ],
+    [
+      "pre",
+      "Base Bonus = Base_Lv + LUK + DEX"
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "p",
+      "July 8th 2025"
+    ],
+    [
+      "li",
+      "Adds maximum damage bonus limit by (skill level x 25)%."
+    ]
+  ]
+}

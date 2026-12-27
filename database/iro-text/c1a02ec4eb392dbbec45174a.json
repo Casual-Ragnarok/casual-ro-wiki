@@ -1,0 +1,301 @@
+{
+  "url": "https://irowiki.org/wiki/Hyunrok_Breeze",
+  "revision": 82635,
+  "history": "https://irowiki.org/wiki/Hyunrok_Breeze?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Hyunrok Breeze"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 7, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50 + (Skill Level × 6)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 3 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 4.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5 ~ 11x11"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "AP Generated: | 3"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Spirit Handler Mystical Creature Mastery Lv. 3 Colors of Hyunrok Lv. 3"
+    ],
+    [
+      "p",
+      "Hyunrok Breeze (Alt: Hyunrok Breeze) is a 4th Expanded class offensive skill available as Spirit Handler."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Using the mysterious magical power of Hyunrok to create wind on the ground, inflicting Neutral elemental magic damage every 0.3 seconds for 4.5 seconds to all targets within range."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the Mystical Creature Mastery level, the caster's Base Level and SPL."
+    ],
+    [
+      "li",
+      "If Commune with Hyunrok has been learned, it increases the skill's damage."
+    ],
+    [
+      "li",
+      "The element of the damage can be changed according to Colors of Hyunrok."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Base Damage (MATK) ( Commune with Hyunrok ) | Mastery Lvl Multiplier | Mastery Lvl Multiplier ( Commune with Hyunrok ) | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 750% | 1,000% | 20 | 40 | 5x5"
+    ],
+    [
+      "tr",
+      "2 | 1,000% | 1,500%"
+    ],
+    [
+      "tr",
+      "3 | 1,250% | 2,000% | 7x7"
+    ],
+    [
+      "tr",
+      "4 | 1,500% | 2,500%"
+    ],
+    [
+      "tr",
+      "5 | 1,750% | 3,000% | 9x9"
+    ],
+    [
+      "tr",
+      "6 | 2,000% | 3,500%"
+    ],
+    [
+      "tr",
+      "7 | 2,250% | 4,000% | 11x11"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [((Base_Damage + ((Mystical Creature Mastery Lvl) x Bonus Damage Multiplier)) + 5 × SPL) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "550058.png Relapse Plant [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "550115.png Darkness Foxtail Model [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400390.png Crown of Good and Evil (Spirit Handler) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When helmet is enchanted with 312021.png Evil Spell, increases damage by 20%."
+    ],
+    [
+      "li",
+      "550056.png Wicked Plant [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 6%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311064.png Hyunrok Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 7%."
+    ],
+    [
+      "li",
+      "If Grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If Grade B or higher, increases damage by 6%."
+    ],
+    [
+      "li",
+      "If Grade A or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "550060.png Poenitentia Planta [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If Grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If Grade C or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If Grade B or higher, increases damage by 12%."
+    ],
+    [
+      "li",
+      "When equipped with 400603.png Poenetentia Spirit Crown [1], increases damage by 12% for every 2 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450387.png Diana Suit-LT [1]"
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "When equipped with 490617.png Dictator Bracelet [1] -"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If armor is grade A, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "550067.png Meow Meow Foxtail-LT [2] + 490188.png Heroic Token (Spirit Handler) [1]"
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "550065.png Vivatus Fides Foxtail Wand [2] + 400244.png Helm of Faith II (Summoner) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "550144.png Furious Foxtail Model [2] + 400630.png Furious Crown (Spirit Handler) [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "550144.png Furious Foxtail Model [2] + 470265.png Furious Boots [1]"
+    ],
+    [
+      "li",
+      "For every refine level of weapon, increases damage by 1%."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

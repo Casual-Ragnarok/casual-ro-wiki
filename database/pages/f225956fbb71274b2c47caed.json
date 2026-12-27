@@ -1,0 +1,103 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Arrows",
+    "Weapons",
+    "Bow",
+    "Status_Icons",
+    "Ranger",
+    "Camouflage",
+    "Arrow_Storm",
+    "Autocast",
+    "Status_Effects",
+    "Stats",
+    "Melee"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/9/9b/Fear_Breeze.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Fear_Breeze.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Fear_Breeze_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/cf/I_FearBreeze.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_FearBreeze.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Fear_Breeze",
+  "revision": 57162,
+  "fetched": "2026-12-26T18:29:47+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "32 + (Skill Level × 4)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "30 + (Skill Level × 30) seconds"
+      ],
+      [
+        "",
+        "Ammunition",
+        "(1 + Extra Hit) Arrow"
+      ],
+      [
+        "",
+        "Weapon ",
+        "Bow"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "monster": {
+      "1288": "Emperium"
+    }
+  }
+}

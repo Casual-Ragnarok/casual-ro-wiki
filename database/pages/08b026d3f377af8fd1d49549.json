@@ -1,0 +1,561 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Poison Materials",
+      "anchor": "Poison_Materials"
+    },
+    {
+      "title": "Poison Effects",
+      "anchor": "Poison_Effects"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Guillotine_Cross",
+    "Poisonous_Weapon",
+    "Enchant_Deadly_Poison",
+    "ASPD",
+    "FLEE",
+    "Movement_Speed",
+    "Decrease_AGI",
+    "Quagmire",
+    "Marsh_Of_Abyss",
+    "Status_Effects",
+    "NPC_CRITICALWOUND",
+    "Max_HP",
+    "Emotes",
+    "SP_Recovery"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/9/9c/New_Poison_Research.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:New_Poison_Research.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/8d/Passive_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=New_Poison_Research_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12717.png",
+      "alt": "12717.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12722.png",
+      "alt": "12722.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12720.png",
+      "alt": "12720.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12718.png",
+      "alt": "12718.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6128.png",
+      "alt": "6128.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12724.png",
+      "alt": "12724.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12723.png",
+      "alt": "12723.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12721.png",
+      "alt": "12721.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12719.png",
+      "alt": "12719.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lhz_in02.png",
+      "alt": "lhz_in02.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/lighthalzen.png",
+      "alt": "lighthalzen.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12717.png",
+      "alt": "12717.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7155.png",
+      "alt": "7155.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7937.png",
+      "alt": "7937.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12722.png",
+      "alt": "12722.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7003.png",
+      "alt": "7003.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7933.png",
+      "alt": "7933.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12720.png",
+      "alt": "12720.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/957.png",
+      "alt": "957.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7935.png",
+      "alt": "7935.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12718.png",
+      "alt": "12718.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7936.png",
+      "alt": "7936.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7932.png",
+      "alt": "7932.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/6128.png",
+      "alt": "6128.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/511.png",
+      "alt": "511.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/510.png",
+      "alt": "510.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/509.png",
+      "alt": "509.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12724.png",
+      "alt": "12724.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7565.png",
+      "alt": "7565.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/709.png",
+      "alt": "709.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12723.png",
+      "alt": "12723.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7033.png",
+      "alt": "7033.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7934.png",
+      "alt": "7934.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12721.png",
+      "alt": "12721.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7565.png",
+      "alt": "7565.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7932.png",
+      "alt": "7932.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12719.png",
+      "alt": "12719.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/950.png",
+      "alt": "950.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/709.png",
+      "alt": "709.png",
+      "section": "Poison Materials",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12717.png",
+      "alt": "12717.png",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/95/I_Paralysis.png",
+      "alt": "",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Paralysis.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12722.png",
+      "alt": "12722.png",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a9/I_Pyrexia.png",
+      "alt": "",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Pyrexia.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12720.png",
+      "alt": "12720.png",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/49/I_DeathHurt.png",
+      "alt": "",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_DeathHurt.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12718.png",
+      "alt": "12718.png",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/76/I_LeechEnd.png",
+      "alt": "",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_LeechEnd.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12724.png",
+      "alt": "12724.png",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/db/I_VenomBleed.png",
+      "alt": "",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_VenomBleed.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12723.png",
+      "alt": "12723.png",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c0/I_MagicMushroom.png",
+      "alt": "",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_MagicMushroom.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12721.png",
+      "alt": "12721.png",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/ab/I_Toxin.png",
+      "alt": "",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Toxin.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12719.png",
+      "alt": "12719.png",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/77/I_OblivionCurse.png",
+      "alt": "",
+      "section": "Poison Effects",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_OblivionCurse.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/New_Poison_Research",
+  "revision": 75117,
+  "fetched": "2026-12-26T18:51:36+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Passive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "lhz_in02",
+      16,
+      205
+    ],
+    [
+      "lighthalzen",
+      198,
+      163
+    ]
+  ],
+  "entities": {
+    "item": {
+      "12717": "Paralysis",
+      "12722": "Pyrexia",
+      "12720": "Death Hurt",
+      "12718": "Leech End",
+      "6128": "Antidote",
+      "12724": "Venom Bleed",
+      "12723": "Magic Mushroom",
+      "12721": "Toxin",
+      "12719": "Oblivion Curse",
+      "7134": "Medicine Bowl",
+      "7931": "Poison Kit",
+      "7155": "Poisonous Toad Skin",
+      "7937": "Poison Herb Amoena",
+      "7003": "Anolian Skin",
+      "7933": "Poison Herb Rantana",
+      "957": "Decayed Nail",
+      "7935": "Poison Herb Seratum",
+      "7936": "Poison Herb Scopolia",
+      "7932": "Poison Herb Nerium",
+      "511": "Green Herb",
+      "510": "Blue Herb",
+      "509": "White Herb",
+      "7565": "Sticky Poison",
+      "709": "Izidor",
+      "7033": "Poison Spore",
+      "7934": "Poison Herb Makulata",
+      "950": "Mermaid's Heart",
+      "4077": "Phen",
+      "4327": "Bloody Butterfly",
+      "2365": "Orleans' Gown",
+      "13304": "Huuma Calm Mind"
+    }
+  }
+}

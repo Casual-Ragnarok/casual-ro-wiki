@@ -1,0 +1,241 @@
+{
+  "url": "https://irowiki.org/wiki/Chulho_Sonic_Claw",
+  "revision": 82637,
+  "history": "https://irowiki.org/wiki/Chulho_Sonic_Claw?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Chulho Sonic Claw"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 7, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 21 + (Skill Level x 3)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.25 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "AP Generated: | 1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Spirit Handler Mystical Creature Mastery Lv. 1"
+    ],
+    [
+      "p",
+      "Chulho Sonic Claw (Alt: Chulho Sonic Claw) is a 4th Expanded class offensive skill available as Spirit Handler."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Using Chulho's sharp claws, it inflicts ranged physical damage by scratching the air towards the target."
+    ],
+    [
+      "li",
+      "Damage is additionally increased according to the Mystical Creature Mastery level, the caster's Base Level and POW."
+    ],
+    [
+      "li",
+      "If Commune with Chulho has been learned, it increases the skill's damage and inflicts half of the total Critical Damage according the caster's Critical chance."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Base Damage (ATK) ( Commune with Chulho ) | Mastery Lvl Multiplier | Mastery Lvl Multiplier ( Commune with Chulho )"
+    ],
+    [
+      "tr",
+      "1 | 400% | 450% | 30 | 50"
+    ],
+    [
+      "tr",
+      "2 | 800% | 900%"
+    ],
+    [
+      "tr",
+      "3 | 1,200% | 1,350%"
+    ],
+    [
+      "tr",
+      "4 | 1,600% | 1,800%"
+    ],
+    [
+      "tr",
+      "5 | 2,000% | 2,250%"
+    ],
+    [
+      "tr",
+      "6 | 2,400% | 2,700%"
+    ],
+    [
+      "tr",
+      "7 | 2,800% | 3,150%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [((Base_Damage + ((Mystical Creature Mastery Lvl) x Bonus Damage Multiplier)) + 5 x POW) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400630.png Furious Crown (Spirit Handler) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 4%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450368.png Howling Tiger Pajama [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "550143.png Furious Foxtail [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If user's base level is 220 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If Grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "550116.png Lightforce Foxtail Wand [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400390.png Crown of Good and Evil (Spirit Handler) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When helmet is enchanted with 312021.png Evil Spell, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume"
+    ],
+    [
+      "li",
+      "313326.png Spirit Handler Stone (Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 311918.png Summoner Stone (Upper), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "550065.png Vivatus Fides Foxtail Model [2] + 400243.png Helm of Faith (Summoner) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 15%."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

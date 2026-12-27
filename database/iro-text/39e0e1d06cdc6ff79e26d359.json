@@ -1,0 +1,205 @@
+{
+  "url": "https://irowiki.org/wiki/Spell_Fist",
+  "revision": 86780,
+  "history": "https://irowiki.org/wiki/Spell_Fist?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Spell Fist"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5 (Selectable)"
+    ],
+    [
+      "tr",
+      "SP Cost: | 36 + (Skill Level × 4)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Duration: | 30 + (Skill Level × 15) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Sage ) Hindsight Lv. 4"
+    ],
+    [
+      "p",
+      "Spell Fist (Alt: Spell Fist) is a 3rd class offensive skill available as Sorcerer."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Interrupts the ongoing cast of the current Bolt skill and converges its magic power on the caster's hands, allowing to inflict magic damage with regular attacks temporarily. This skill can only be used while casting either Fire Bolt, Cold Bolt or Lightning Bolt, the property of which depends the property of this skill."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 20% | 45s | 40"
+    ],
+    [
+      "tr",
+      "2 | 40% | 60s | 44"
+    ],
+    [
+      "tr",
+      "3 | 60% | 75s | 48"
+    ],
+    [
+      "tr",
+      "4 | 80% | 90s | 52"
+    ],
+    [
+      "tr",
+      "5 | 100% | 10s | 56"
+    ],
+    [
+      "tr",
+      "6 | 120% | 120s | 60"
+    ],
+    [
+      "tr",
+      "7 | 140% | 135s | 64"
+    ],
+    [
+      "tr",
+      "8 | 160% | 150s | 68"
+    ],
+    [
+      "tr",
+      "9 | 180% | 165s | 72"
+    ],
+    [
+      "tr",
+      "10 | 200% | 180s | 76"
+    ],
+    [
+      "pre",
+      "Damage (MATK)% = Base_Damage + Bolt_Lv × 100%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Each attack consumes 20sp and this skill is cancelled if user reaches 0 sp."
+    ],
+    [
+      "li",
+      "This skill is considered Melee magic damage. Due to this:"
+    ],
+    [
+      "li",
+      "It is blocked by Safety Wall and Guard."
+    ],
+    [
+      "li",
+      "It is affected by Shield Reflect."
+    ],
+    [
+      "li",
+      "It is affected by Double Attack."
+    ],
+    [
+      "li",
+      "It is affected by Melee damage increase such as Dark Claw"
+    ],
+    [
+      "li",
+      "Its damage is reduced by Stone Skin."
+    ],
+    [
+      "li",
+      "It can trigger Autocasts that are based on regular attacks, including those spells triggered via Hindsight. However, the Cast Delay of the spells might make it more difficult to reload this skill quickly."
+    ],
+    [
+      "li",
+      "The level of Free Cast directly affects the reaction time of this skill after casting a Bolt skill, as it is based on the attack speed."
+    ],
+    [
+      "li",
+      "Any damage modifier that affects the Bolt skills will also affect this skill. Such as Siroma Card (Cold Bolt) and Imp Card (Fire Bolt)."
+    ],
+    [
+      "li",
+      "Since the way the damage of this skill is calculated is same way as how the Bolt skills are calculated, the magic defense of the enemy will greatly reduce the overall damage (the magic defense reduces base magic attack and then is multiplied by the Bolt / Spell Fist multiplier)."
+    ],
+    [
+      "li",
+      "The weapon equipped when converging a Bolt skill does not affect damage. Only the weapon equipped when hitting an enemy after having activated the skill does. For example, casting with a rod and then hitting with a dagger will result in lower damage, while casting with a dagger and then hitting with a rod will result in higher damage."
+    ],
+    [
+      "li",
+      "This skill does not benefit physical damage cards like Hydra, Desert Wolf, etc."
+    ],
+    [
+      "li",
+      "Despite description stating that damage is increased by base level, it does not (correct description is damage increased by Skill level)"
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "The damage is connected in one single hit. For example, if a Level 10 Bolt skill is converged with this skill at Level 5 and each bolt would inflict 500 damage, the enemy would receive 6,250 damage in one single attack. This is particularly helpful if using a card, such as Hunter Fly, that relies on higher damage output at once as opposed to several smaller hits."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Lowered."
+    ],
+    [
+      "li",
+      "Old: Skill_Lv × 50 + Bolt_Lv × 100"
+    ],
+    [
+      "li",
+      "New: Skill_Lv × 20 + Bolt_Lv × 100"
+    ],
+    [
+      "li",
+      "Removed Hit Limit."
+    ],
+    [
+      "li",
+      "Added 20 sp Cost per Attack."
+    ],
+    [
+      "li",
+      "Added debuff."
+    ]
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "url": "https://irowiki.org/wiki/Perfect_Tablature",
+  "revision": 79261,
+  "history": "https://irowiki.org/wiki/Perfect_Tablature?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Perfect Tablature"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10 (Selectable)"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20 + (Skill Level × 2)"
+    ],
+    [
+      "tr",
+      "Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 20 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 180 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 31x31"
+    ],
+    [
+      "tr",
+      "Weapon : | Instrument or Whip"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Bard ) Unchained Serenade Lv. 3"
+    ],
+    [
+      "p",
+      "Perfect Tablature (Alt: A Whistle) is a 2nd class supportive skill available as Bard and Minstrel."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Performs a song that will boost Flee rate and Perfect Dodge of the user and party members around the performer."
+    ],
+    [
+      "tr",
+      "Level | FLEE Boost | Perfect Dodge Boost | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 20 | 1 | 22"
+    ],
+    [
+      "tr",
+      "2 | 22 | 24"
+    ],
+    [
+      "tr",
+      "3 | 24 | 2 | 26"
+    ],
+    [
+      "tr",
+      "4 | 26 | 28"
+    ],
+    [
+      "tr",
+      "5 | 28 | 3 | 30"
+    ],
+    [
+      "tr",
+      "6 | 30 | 32"
+    ],
+    [
+      "tr",
+      "7 | 32 | 4 | 34"
+    ],
+    [
+      "tr",
+      "8 | 34 | 36"
+    ],
+    [
+      "tr",
+      "9 | 36 | 5 | 38"
+    ],
+    [
+      "tr",
+      "10 | 40 | 40"
+    ],
+    [
+      "h2",
+      "Known Bugs"
+    ],
+    [
+      "li",
+      "Fixed at 15/10/2016 in IRO: This skill is currently bugged and gives players well over 100% Perfect Dodge, and it has been disabled in War of Emperium castles due to it."
+    ],
+    [
+      "h2",
+      "Soul Link"
+    ],
+    [
+      "li",
+      "The effects of Bard and Dancer Spirits allow a Dancer class to use this skill at level 10 if she has mastered Focus Ballet."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Effect formula changed (Agi, Luk, and Music Lessons skill level influence are removed)."
+    ],
+    [
+      "li",
+      "Old:"
+    ],
+    [
+      "li",
+      "Flee Boost = (Skill Level) + Floor(AGI ÷ 10) + Music_Lessons_Lv"
+    ],
+    [
+      "li",
+      "Perfect Dodge Boost = Base_P._D._Boost + Floor(LUK ÷ 10) + Ceil(Music_Lessons_Lv ÷ 2)"
+    ],
+    [
+      "li",
+      "New:"
+    ],
+    [
+      "li",
+      "Flee Boost = 18 + (Skill Level x 2) + ((Floor(Skill Level ÷ 10)) x 2)"
+    ],
+    [
+      "li",
+      "Perfect Dodge Boost = Ceiling(Skill Level ÷ 2)"
+    ],
+    [
+      "li",
+      "SP cost changed."
+    ],
+    [
+      "li",
+      "Old: 20 + (Skill Level × 4)"
+    ],
+    [
+      "li",
+      "New: 20 + (Skill Level × 2)"
+    ],
+    [
+      "li",
+      "1 second casting time added."
+    ],
+    [
+      "li",
+      "0.5 seconds global delay of skills added."
+    ],
+    [
+      "li",
+      "20 seconds cooldown added."
+    ],
+    [
+      "li",
+      "Area of effect increased from 7x7 to 31x31."
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Duration Increased to 180 seconds."
+    ]
+  ]
+}

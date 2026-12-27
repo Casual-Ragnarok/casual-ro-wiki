@@ -1,0 +1,105 @@
+{
+  "url": "https://irowiki.org/wiki/Infiltrate",
+  "revision": 82205,
+  "history": "https://irowiki.org/wiki/Infiltrate?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Infiltrate"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 40"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Shinkiro / Shiranui Mirage Lv. 1"
+    ],
+    [
+      "p",
+      "Infiltrate (Alt: Infiltrate) is a 3rd expanded class active skill available as Shinkiro and Shiranui."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Instantly seeps into the target's shadow, inflicting melee physical damage to it."
+    ],
+    [
+      "li",
+      "Additionally, the user moves to the other side of the target and enters Shadow Cloaking state for 2 seconds."
+    ],
+    [
+      "li",
+      "If there are mirage clones of oneself within the 31x31 cell range around the target, the clones are brought to the area around the caster."
+    ],
+    [
+      "li",
+      "If the location across from the target is not moveable, the skill cannot be used."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK )"
+    ],
+    [
+      "tr",
+      "1 | 700%"
+    ],
+    [
+      "tr",
+      "2 | 1,400%"
+    ],
+    [
+      "tr",
+      "3 | 2,100%"
+    ],
+    [
+      "tr",
+      "4 | 2,800%"
+    ],
+    [
+      "tr",
+      "5 | 3,500%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + 5 × CON) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

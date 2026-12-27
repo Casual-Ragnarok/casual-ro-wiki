@@ -1,0 +1,112 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Shadow_Chaser",
+    "Manhole",
+    "Teleport",
+    "Magnetic_Earth"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/b/b4/Clockimportant.png/30px-Clockimportant.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Clockimportant.png",
+      "variants": "/w/images/thumb/b/b4/Clockimportant.png/60px-Clockimportant.png 2x",
+      "original": "https://irowiki.org/w/images/b/b4/Clockimportant.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/31/Dimensional_Door.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Dimensional_Door.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2b/Dimensional_Door_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Dimensional_Door_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Dimensional_Door",
+  "revision": 62865,
+  "fetched": "2026-12-26T18:28:43+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "3, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "24 + (Skill Level x 6) seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "(Skill Level x 4) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "7 cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "1x1"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Surface Paint"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "6123": "Surface Paint"
+    }
+  }
+}

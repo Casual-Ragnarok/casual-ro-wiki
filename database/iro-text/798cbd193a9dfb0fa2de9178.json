@@ -1,0 +1,205 @@
+{
+  "url": "https://irowiki.org/wiki/Abyss_Dagger",
+  "revision": 83689,
+  "history": "https://irowiki.org/wiki/Abyss_Dagger?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Abyss Dagger"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 35 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.4 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7"
+    ],
+    [
+      "tr",
+      "Weapon : | Dagger or One Handed Sword"
+    ],
+    [
+      "tr",
+      "AP Generated: | 0"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Shadow Chaser Fatal Menace Lv. 5 Abyss Chaser Dagger & Bow Mastery Lv. 3"
+    ],
+    [
+      "p",
+      "Abyss Dagger (Alt: Abyss Dagger) is a 4th class offensive skill available as Abyss Chaser."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "li",
+      "Inflicts physical damage in a 7x7 area around you."
+    ],
+    [
+      "li",
+      "Increases Fatal Menace base damage bonus in Skill damage formula to 1500% at level 10."
+    ],
+    [
+      "li",
+      "Skill will deal damage twice."
+    ],
+    [
+      "li",
+      "Additional damage increases based on Base Level and POW."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 350% / Instance | 40"
+    ],
+    [
+      "tr",
+      "2 | 700% / Instance | 45"
+    ],
+    [
+      "tr",
+      "3 | 1,050% / Instance | 50"
+    ],
+    [
+      "tr",
+      "4 | 1,400% / Instance | 55"
+    ],
+    [
+      "tr",
+      "5 | 1,750% / Instance | 60"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + 5 × POW) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400438.png Wildcat Knit Cap (White) [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "510033.png Vivatus Fides Dagger [2] + 400191.png Helm of Faith (Shadow Chaser) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 15%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "Nov 05th, 2024"
+    ],
+    [
+      "li",
+      "Damage reduced"
+    ],
+    [
+      "li",
+      "Old: 2,200%"
+    ],
+    [
+      "li",
+      "New: 1,750%"
+    ],
+    [
+      "li",
+      "Number of Hits changed."
+    ],
+    [
+      "li",
+      "Old: 1"
+    ],
+    [
+      "li",
+      "New: 2"
+    ],
+    [
+      "li",
+      "AoE increased"
+    ],
+    [
+      "li",
+      "Old: 5x5"
+    ],
+    [
+      "li",
+      "New: 7x7"
+    ],
+    [
+      "li",
+      "Cooldown reduced"
+    ],
+    [
+      "li",
+      "Old: 3 seconds"
+    ],
+    [
+      "li",
+      "New: 0.3 seconds"
+    ],
+    [
+      "li",
+      "No longer increases Fatal Menace damage by 35%, but instead increases base damage in skill damage formula."
+    ]
+  ]
+}

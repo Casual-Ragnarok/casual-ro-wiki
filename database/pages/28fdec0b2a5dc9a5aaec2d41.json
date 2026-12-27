@@ -1,0 +1,246 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed by",
+      "anchor": "Bestowed_by"
+    },
+    {
+      "title": "Super Novice",
+      "anchor": "Super_Novice"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    },
+    {
+      "title": "Headgear",
+      "anchor": "Headgear"
+    },
+    {
+      "title": "Armor",
+      "anchor": "Armor"
+    },
+    {
+      "title": "Shoes",
+      "anchor": "Shoes"
+    },
+    {
+      "title": "Accessory",
+      "anchor": "Accessory"
+    },
+    {
+      "title": "Card",
+      "anchor": "Card"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Element",
+    "Wind",
+    "Status_Effects",
+    "Sage",
+    "Endow_Quake",
+    "Whirlwind",
+    "Sorcerer",
+    "MATK",
+    "Striking",
+    "Endow_Tornado",
+    "Magnetic_Earth",
+    "Equipment_Sets",
+    "Super_Novice",
+    "Warmer",
+    "ATK",
+    "DEF",
+    "MDEF"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/3/3a/Varetyr_Spear.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Varetyr_Spear.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f4/Varetyr_Spear_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Varetyr_Spear_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/fd/I_Stun.png",
+      "alt": "Stun",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Stun.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3a/Varetyr_Spear.png",
+      "alt": "",
+      "section": "Bestowed by",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450391.png",
+      "alt": "450391.png",
+      "section": "Super Novice",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3a/Varetyr_Spear.png",
+      "alt": "",
+      "section": "Super Novice",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19426.png",
+      "alt": "19426.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18980.png",
+      "alt": "18980.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450391.png",
+      "alt": "450391.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22243.png",
+      "alt": "22243.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28394.png",
+      "alt": "28394.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4692.png",
+      "alt": "4692.png",
+      "section": "Card",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Varetyr_Spear",
+  "revision": 82528,
+  "fetched": "2026-12-26T18:40:48+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "SP Cost",
+        "60 + (Skill Level × 5)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "[2 − (Skill Level × 0.2)] seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "[3 + (Skill Level × 0.1)] seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Cooldown",
+        "5 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Range",
+        "Magic"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "3x3 ~ 9x9"
+      ],
+      [
+        "",
+        "Property",
+        "Wind"
+      ],
+      [
+        "",
+        "Status",
+        "Stun"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {}
+}

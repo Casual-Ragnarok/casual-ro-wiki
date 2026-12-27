@@ -1,0 +1,138 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Veins",
+    "Base_EXP"
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ve_fild02.png",
+      "alt": "ve_fild02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ve_fild02.png",
+      "alt": "ve_fild02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ve_in.png",
+      "alt": "ve_in.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/veins.png",
+      "alt": "veins.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ve_in02.png",
+      "alt": "ve_in02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/ve_in02.png",
+      "alt": "ve_in02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "999": "Steel",
+        "1033": "Maneater Root",
+        "7561": "Glacial Heart"
+      },
+      "condition": "5 Steel , 5 Maneater Root , 2 Glacial Heart"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "985": "Elunium"
+      },
+      "condition": "3 Elunium"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Help_Mr._Zabaroo_Quest",
+  "revision": 73362,
+  "fetched": "2026-12-26T18:16:32+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "5 Steel , 5 Maneater Root , 2 Glacial Heart"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "30,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "3 Elunium"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "ve_fild02",
+      337,
+      314
+    ],
+    [
+      "ve_in",
+      169,
+      310
+    ],
+    [
+      "veins",
+      269,
+      226
+    ],
+    [
+      "ve_in02",
+      37,
+      28
+    ],
+    [
+      "ve_in02",
+      54,
+      49
+    ]
+  ],
+  "entities": {
+    "item": {
+      "999": "Steel",
+      "1033": "Maneater Root",
+      "7561": "Glacial Heart",
+      "985": "Elunium"
+    }
+  }
+}

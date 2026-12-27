@@ -1,0 +1,132 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "About Traps",
+      "anchor": "About_Traps"
+    },
+    {
+      "title": "Related Skills",
+      "anchor": "Related_Skills"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "ASPD",
+    "Hunter",
+    "Skid_Trap",
+    "Sniper",
+    "Mercenary_System",
+    "Remove_Trap",
+    "War_of_Emperium",
+    "Boss_Protocol",
+    "Ranger",
+    "Trap_Research",
+    "Keen_Nose",
+    "PvP",
+    "Manhole",
+    "Ganbantein",
+    "Earth_Drive",
+    "Crazy_Vines",
+    "Spring_Trap",
+    "Detonator",
+    "Hover",
+    "Trample"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/6/60/Ankle_Snare.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Ankle_Snare.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9b/Ankle_Snare_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Ankle_Snare_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/c_tower3.png",
+      "alt": "c_tower3.png",
+      "section": "About Traps",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Ankle_Snare",
+  "revision": 48915,
+  "fetched": "2026-12-26T18:24:47+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "12"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "ASPD"
+      ],
+      [
+        "",
+        "Duration",
+        "[300 − (Skill Level × 50)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "3 cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "3x3"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Trap or Special Alloy Trap"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1065": "Trap",
+      "7940": "Special Alloy Trap",
+      "2125": "Strong Shield"
+    }
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "url": "https://irowiki.org/wiki/Frozen_Slash",
+  "revision": 82392,
+  "history": "https://irowiki.org/wiki/Frozen_Slash?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Frozen Slash"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 35 + (10 x Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 4 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 9x9 ~ 13x13"
+    ],
+    [
+      "tr",
+      "Property | Water"
+    ],
+    [
+      "tr",
+      "AP Generated: | 1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Arch Mage Rain of Crystal Lv. 3"
+    ],
+    [
+      "p",
+      "Frozen Slash (Alt: Frozen Slash) is a 4th class active skill available as Arch Mage."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflict Water magical damage to all enemies around the caster. Damage is increased during Climax."
+    ],
+    [
+      "tr",
+      "Level | Damage | Area of Effect"
+    ],
+    [
+      "tr",
+      "MATK | Climax"
+    ],
+    [
+      "tr",
+      "1 | 600% | 850% | 9x9"
+    ],
+    [
+      "tr",
+      "2 | 1,200% | 1,700%"
+    ],
+    [
+      "tr",
+      "3 | 1,800% | 2,550% | 11x11"
+    ],
+    [
+      "tr",
+      "4 | 2,400% | 3,400%"
+    ],
+    [
+      "tr",
+      "5 | 3,000% | 4,250% | 13x13"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [(Base_Damage + 5 x SPL) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "Enhanced By"
+    ],
+    [
+      "h3",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400408.png Clockwise [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h3",
+      "Armor"
+    ],
+    [
+      "li",
+      "450401.png Speculation [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces fixed casting time by 100%."
+    ],
+    [
+      "h3",
+      "Weapon"
+    ],
+    [
+      "li",
+      "640013.png Fortified Staff [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "640037.png Destiny Staff [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400376.png Crown of Good and Evil (Arch Mage) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When headgear is enchanted with 312014.png Good Spell, increases damage by 15%."
+    ],
+    [
+      "li",
+      "640031.png Solid Staff [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 6%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311037.png Frozen Crimson Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If weapon is grade D or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade A, increases damage by 6%."
+    ],
+    [
+      "li",
+      "640014.png Poenitentia Termes [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 12%."
+    ],
+    [
+      "h3",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490396.png Establish [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h3",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "640028.png Blue Crystal Staff-LT [2] + 490152.png Heroic Token (Arch Mage) [1]"
+    ],
+    [
+      "li",
+      "If weapon refine level is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 10%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "Nov 05th, 2024"
+    ],
+    [
+      "li",
+      "Cooldown reduced."
+    ],
+    [
+      "li",
+      "Old: 4 seconds"
+    ],
+    [
+      "li",
+      "New: 0.3 seconds"
+    ],
+    [
+      "li",
+      "After-cast delay reduced"
+    ],
+    [
+      "li",
+      "Old: 1 second"
+    ],
+    [
+      "li",
+      "New: 0.5 seconds"
+    ],
+    [
+      "li",
+      "AP Recovery reduced."
+    ],
+    [
+      "li",
+      "Old: 4"
+    ],
+    [
+      "li",
+      "New: 1"
+    ],
+    [
+      "li",
+      "AoE Increased"
+    ],
+    [
+      "li",
+      "Old: 9x9"
+    ],
+    [
+      "li",
+      "New: 13x13"
+    ],
+    [
+      "li",
+      "Damage reduced"
+    ],
+    [
+      "li",
+      "Old: 3750%"
+    ],
+    [
+      "li",
+      "New: 3000%"
+    ],
+    [
+      "li",
+      "Damage under climax buff increased to 4250%."
+    ]
+  ]
+}

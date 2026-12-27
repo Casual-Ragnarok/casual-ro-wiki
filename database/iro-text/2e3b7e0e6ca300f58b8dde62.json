@@ -1,0 +1,117 @@
+{
+  "url": "https://irowiki.org/wiki/Solar,_Lunar_and_Stellar_Union",
+  "revision": 69961,
+  "history": "https://irowiki.org/wiki/Solar,_Lunar_and_Stellar_Union?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Solar, Lunar and Stellar Union"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 1"
+    ],
+    [
+      "tr",
+      "SP Cost: | 100"
+    ],
+    [
+      "tr",
+      "Duration: | 10 minutes; / Until recast"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( TaeKwon Master ) Solar, Lunar and Stellar Courier Lv. 9"
+    ],
+    [
+      "p",
+      "Solar, Lunar and Stellar Union (Alt: Union of the Sun, Moon and Stars) is an Expanded class active skill available as TaeKwon Master. This skill can only be used when the player is linked to the Taekwon Master Spirit."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Unifies the user's spirit with the cosmic alignments to awaken their hidden potential temporarily, wearing the soul link off and bestowing the player with several effects. Using this skill again will cancel its effects."
+    ],
+    [
+      "h3",
+      "Positive effects"
+    ],
+    [
+      "li",
+      "Increases Movement Speed greatly by flying off the ground."
+    ],
+    [
+      "li",
+      "Attacks (including skills) will ignore the accuracy check, apply half of user's critical damage bonus and will pierce defense."
+    ],
+    [
+      "h3",
+      "Negative effects"
+    ],
+    [
+      "li",
+      "Drains HP for every attack. 2% against monsters, 8% against players."
+    ],
+    [
+      "li",
+      "Attacking at 20% of Max HP or less will instantly kill the player."
+    ],
+    [
+      "li",
+      "Vision decreases further."
+    ],
+    [
+      "li",
+      "Natural HP/SP recovery is disabled"
+    ],
+    [
+      "li",
+      "Healing effect is reduced by 75%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Despite the skill saying that attacks will ignore defense, it is currently not working."
+    ],
+    [
+      "li",
+      "If several attacks are processed simultaneously while the user is at 20% of their Max HP or less, the player will die several times simultaneously, losing further experience for each death. As such, be careful when using skills with splash damage (such as Magnum Break)."
+    ],
+    [
+      "li",
+      "If used while a Ledger of Death is equipped, the HP drain portion of the skill triggers the condition of \"when attacking Demi-human/player race targets\" and activates Coma autocast on the user."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Reduced Critical Damage Bonus to Half."
+    ]
+  ]
+}

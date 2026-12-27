@@ -1,0 +1,83 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Alchemist",
+    "Call_Homunculus",
+    "Biochemist"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/c/c4/Homunculus_Resurrection.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Homunculus_Resurrection.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/be/Homunculus_Resurrection_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Homunculus_Resurrection_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Homunculus_Resurrection",
+  "revision": 70250,
+  "fetched": "2026-12-26T18:57:30+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "80 - (SkillLevel x 6)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "170 - (SkillLevel x 30) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {}
+}

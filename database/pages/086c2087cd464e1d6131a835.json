@@ -1,0 +1,126 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Status_Icons",
+    "Acolyte",
+    "Super_Novice",
+    "Divine_Protection",
+    "Stats",
+    "HIT",
+    "Status_Effects",
+    "Undead",
+    "Demon",
+    "Monster",
+    "SP_Recovery"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/c/cb/Blessing.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Blessing.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/88/Blessing_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Blessing_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f5/I_Blessing.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Blessing.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12290.png",
+      "alt": "12290.png",
+      "section": "Bestowed from",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Blessing",
+  "revision": 80054,
+  "fetched": "2026-12-26T18:56:54+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "24 + (Skill Level × 4)"
+      ],
+      [
+        "",
+        "Duration",
+        "40 + (Skill Level × 20) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Any entity"
+      ],
+      [
+        "",
+        "Range",
+        "9 cells"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "12290": "Mysterious Can",
+      "2821": "Acolyte Manual",
+      "1562": "Battlefield Textbook",
+      "550021": "Deus Ex Machina [1]",
+      "32258": "Ring of Jupiter [1]",
+      "4280": "Geographer Card"
+    }
+  }
+}

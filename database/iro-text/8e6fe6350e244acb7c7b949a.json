@@ -1,0 +1,337 @@
+{
+  "url": "https://irowiki.org/wiki/Savage_Impact",
+  "revision": 82661,
+  "history": "https://irowiki.org/wiki/Savage_Impact?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Savage Impact"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 25 + (Skill Level x 3)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 second"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3"
+    ],
+    [
+      "tr",
+      "Weapon : | Katar"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Guillotine Cross Cross Impact Lv. 5 Shadow Cross Shadow Sense Lv. 3"
+    ],
+    [
+      "p",
+      "Savage Impact is a 4th class offensive skill available as Shadow Cross."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Instantly dashes to the target and inflicts 3 melee physical damage hits to the target and surrounding enemies."
+    ],
+    [
+      "li",
+      "If cast when Cloaking Exceed is active, deals melee physical damage 5 times instead."
+    ],
+    [
+      "li",
+      "Can inflict half of the total Critical Damage based on half the caster's Critical chance."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) Per Hit"
+    ],
+    [
+      "tr",
+      "Normal | Shadow Exceed"
+    ],
+    [
+      "tr",
+      "1 | 60% | 100%"
+    ],
+    [
+      "tr",
+      "2 | 120% | 200%"
+    ],
+    [
+      "tr",
+      "3 | 180% | 300%"
+    ],
+    [
+      "tr",
+      "4 | 240% | 400%"
+    ],
+    [
+      "tr",
+      "5 | 300% | 500%"
+    ],
+    [
+      "tr",
+      "6 | 360% | 600%"
+    ],
+    [
+      "tr",
+      "7 | 420% | 700%"
+    ],
+    [
+      "tr",
+      "8 | 480% | 800%"
+    ],
+    [
+      "tr",
+      "9 | 540% | 900%"
+    ],
+    [
+      "tr",
+      "10 | 600% | 1,000%"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = [Base_Damage + (POW x 5)] x Base_Lv ÷ 100]% Damage (ATK)% (Shadow Exceed) = [Base_Damage + (POW x 7)] x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400711.png Many Flowers Love [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "400651.png Furious Crown (Shadow Cross) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 4%."
+    ],
+    [
+      "li",
+      "When equipped with 610071.png Furious Impact [2], reduces cooldown by 0.12 seconds."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450427.png Cursed Diabolical Armor [1]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 50%."
+    ],
+    [
+      "li",
+      "450296.png Mars Armor-LT [1]"
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 8% for every 3 refine levels."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "610071.png Furious Impact [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If user's base level is 220 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "610045.png Shining Light Katar [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 400382.png Crown of Good and Evil (Shadow Cross) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When headgear is enchanted with 312014.png Good Spell, increases damage by 20%."
+    ],
+    [
+      "li",
+      "610035.png Wicked Katar [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 7%."
+    ],
+    [
+      "li",
+      "When enchanted with 311036.png Savage Impact Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "610033.png Shiver Katar-LT [2] + 490164.png Heroic Token (Shadow Cross) [1]"
+    ],
+    [
+      "li",
+      "If refine level of weapon is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 10%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "November 5th, 2024"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old:"
+    ],
+    [
+      "li",
+      "Normal: Skill Level x 350%"
+    ],
+    [
+      "li",
+      "Shadow Exceed: Skill Level x 500%"
+    ],
+    [
+      "li",
+      "New:"
+    ],
+    [
+      "li",
+      "Normal: [(Skill Level x 60%) + (POW x 5)] x (BaseLv ÷ 100)%"
+    ],
+    [
+      "li",
+      "Shadow Exceed: [(Skill Level x 100%) + (POW x 7)] x (BaseLv ÷ 100)%"
+    ],
+    [
+      "li",
+      "Cloaking / Cloaking Exceed requirement removed."
+    ],
+    [
+      "li",
+      "Cooldown reduced from 3 seconds to 1 second."
+    ],
+    [
+      "li",
+      "0.3 seconds global delay added."
+    ],
+    [
+      "li",
+      "Number of hits increased from 1 to 3 (5 if used during Cloaking Exceed)."
+    ]
+  ]
+}

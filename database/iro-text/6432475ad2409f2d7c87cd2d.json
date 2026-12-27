@@ -1,0 +1,133 @@
+{
+  "url": "https://irowiki.org/wiki/Great_Echo",
+  "revision": 69940,
+  "history": "https://irowiki.org/wiki/Great_Echo?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Great Echo"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 120 − (Performers × 12)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [1.8 + (Skill Level × 0.2)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 10 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5 ~ 9x9"
+    ],
+    [
+      "tr",
+      "Catalyst: | 11513.png 2 Throat Lozenge"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Maestro & Wanderer ) Metallic Sound Lv. 1"
+    ],
+    [
+      "p",
+      "Great Echo (Alt: Great Echo) is a 3rd class offensive chorus skill available as Maestro and Wanderer."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Performs an incredible chorus that will emit echoing sound waves on a targeted location, inflicting ranged physical damage to all enemies within its area of effect. Each cast consumes 2 Throat Lozenge."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Area of Effect | Cast Time (Fix + Var)"
+    ],
+    [
+      "tr",
+      "1 | 750% | 5x5 | (0.5 + 2.0)s"
+    ],
+    [
+      "tr",
+      "2 | 1,250% | 7x7 | (0.5 + 2.2)s"
+    ],
+    [
+      "tr",
+      "3 | 1,700% | (0.5 + 2.4)s"
+    ],
+    [
+      "tr",
+      "4 | 2,250% | 9x9 | (0.5 + 2.6)s"
+    ],
+    [
+      "tr",
+      "5 | 2,750% | (0.5 + 2.8)s"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h2",
+      "Note"
+    ],
+    [
+      "li",
+      "Damage is doubled when there are other Performers in party."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "New: (250 + 500 × Skill_Lvl)%"
+    ],
+    [
+      "li",
+      "Changed Partner Bonus Damage to Double."
+    ]
+  ]
+}

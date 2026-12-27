@@ -47,7 +47,9 @@ function card(r){
    const link=add(a,'a',(locale.en?'Offline text & tables':r.reading.brief?'离线短条目':r.reading.zhBlocks?'离线中英对照 · 机译参考':'离线英文正文与题表')+' · r'+r.reading.revision)
    link.href=r.reading.path
  }
- if(!r.iroRoute&&!r.relatedRoute&&!r.walkthroughs?.length&&!r.inputs){
+ if(r.id==='iro.link.Episode_Ragnarok'){
+   add(a,'small',locale.en?'The source contains only an illustration.':'原页只有一张插图，展开下方配图查看。')
+ }else if(!r.iroRoute&&!r.relatedRoute&&!r.walkthroughs?.length&&!r.inputs&&r.category!=='技能资料'){
    add(a,'small',locale.en?'No verified step-by-step walkthrough yet.':'尚未核对分步流程，以下为参考资料。')
  }
  if(r.relatedRoute){

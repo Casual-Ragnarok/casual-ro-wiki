@@ -1,0 +1,85 @@
+{
+  "url": "https://irowiki.org/wiki/Burst_Attack",
+  "revision": 51276,
+  "history": "https://irowiki.org/wiki/Burst_Attack?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Burst Attack"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 1"
+    ],
+    [
+      "tr",
+      "SP Cost: | 150"
+    ],
+    [
+      "tr",
+      "Cast Time | None"
+    ],
+    [
+      "tr",
+      "Cast Delay | 3 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | None"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Rage Counters: | All"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Royal Guard ) Vanguard Force Lv. 1"
+    ],
+    [
+      "p",
+      "Burst Attack (Alt: Rage Burst) is a 3rd class offensive skill available as Royal Guard."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Physical Damage by using all Rage Counters. The more Rage Counters and the less remaining HP the user has, the more damage is inflicted."
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [{(Rage_Counters × 200) + (MaxHP − CurrHP) ÷ 100} × (BaseLv × 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Weapons that ignore defense work with this skill, as does the Ice Pick effect."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

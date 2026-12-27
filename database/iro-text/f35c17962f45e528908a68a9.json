@@ -1,0 +1,205 @@
+{
+  "url": "https://irowiki.org/wiki/Crazy_Vines",
+  "revision": 77443,
+  "history": "https://irowiki.org/wiki/Crazy_Vines?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Crazy Vines"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20 + (Skill Level × 4)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [2.5 + (Skill Level × 0.5)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Area of Effect | 9x9 cells"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Thorn Plant Seed"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Geneticist ) Thorn Wall Lv. 3"
+    ],
+    [
+      "p",
+      "Crazy Vines (Alt: Crazy Weed) is a 3rd class offensive skill available as Geneticist."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Produces a huge mass of plants to inflict ranged physical damage to all targets around the user and sweeps any ground skill in the area. Each cast consumes a Thorn Plant Seed."
+    ],
+    [
+      "tr",
+      "Level | Damage (ATK) | Vine Limit | Cast Time (Var) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 800% | 5 | 3.0s | 24"
+    ],
+    [
+      "tr",
+      "2 | 900% | 6 | 3.5s | 28"
+    ],
+    [
+      "tr",
+      "3 | 1,000% | 4.0s | 32"
+    ],
+    [
+      "tr",
+      "4 | 1,100% | 7 | 4.5s | 36"
+    ],
+    [
+      "tr",
+      "5 | 1,200% | 5.0s | 40"
+    ],
+    [
+      "tr",
+      "6 | 1,300% | 8 | 5.5s | 44"
+    ],
+    [
+      "tr",
+      "7 | 1,400% | 6.0s | 48"
+    ],
+    [
+      "tr",
+      "8 | 1,500% | 9 | 6.5s | 52"
+    ],
+    [
+      "tr",
+      "9 | 1,600% | 7.0s | 56"
+    ],
+    [
+      "tr",
+      "10 | 1,700% | 10 | 7.5s | 60"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base Damage × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Damage will hit twice."
+    ],
+    [
+      "li",
+      "When the skill is cast, a set number of 5x5 vines are placed randomly, fully contained within the main area of effect."
+    ],
+    [
+      "li",
+      "Each vine inflicts the set amount of damage to all targets standing in it. A single target can be hit by more than one vine."
+    ],
+    [
+      "li",
+      "This is a near-instantaneous effect. The vines do not stay around after the skill is used."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Jejecap Type J:"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 50%."
+    ],
+    [
+      "li",
+      "If Mandragora Howling is level 5, reduces cooldown by 0.45 seconds."
+    ],
+    [
+      "li",
+      "If upgrade level is +9 or higher, increases damage by an additional 15%."
+    ],
+    [
+      "li",
+      "If upgrade level is +11 or higher, increases damage by an additional 25%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "16094.png Gene Rod [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is 9 or higher, increases damage by additional 30%."
+    ],
+    [
+      "li",
+      "If refine level is 11 or higher, reduces cooldown by 2 seconds."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Increased Vine Limit"
+    ]
+  ]
+}

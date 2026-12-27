@@ -1,0 +1,109 @@
+{
+  "url": "https://irowiki.org/wiki/Warg_Bite",
+  "revision": 65229,
+  "history": "https://irowiki.org/wiki/Warg_Bite?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Warg Bite"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "Cast Delay | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | [2 + (Skill Level x 2)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | ? cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Warg Strike Lv. 1"
+    ],
+    [
+      "p",
+      "Warg Bite (Alt: Wug Bite) is a 3rd class offensive skill available as Ranger."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Make your warg leap at a target, dealing damage and temporarily causing immobile status. Damage increase if Warg Teeth level is increased. Can't be used while mounted on a warg."
+    ],
+    [
+      "tr",
+      "Level | Damage ( ATK ) | Cooldown"
+    ],
+    [
+      "tr",
+      "1 | 600% | 4s"
+    ],
+    [
+      "tr",
+      "2 | 800% | 6s"
+    ],
+    [
+      "tr",
+      "3 | 1,000% | 8s"
+    ],
+    [
+      "tr",
+      "4 | 1,200% | 10s"
+    ],
+    [
+      "tr",
+      "5 | 1,500% | 12s"
+    ],
+    [
+      "pre",
+      "Base Success chance : (50 + 10 * Skill Level) %"
+    ],
+    [
+      "pre",
+      "Chance of Immobilizing : [{(Base Success chance) - (Target’s AGI / 4)} + (Tooth of Warg skill level x 2)] %"
+    ],
+    [
+      "pre",
+      "Duration : (Skill Level x 1) + (Tooth of Warg x 0.5) second"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Success chance cannot go below 50%."
+    ],
+    [
+      "li",
+      "Can only be used if the cells between the user and the enemy are walkable."
+    ],
+    [
+      "li",
+      "Carry status effect from equipped arrows."
+    ]
+  ]
+}

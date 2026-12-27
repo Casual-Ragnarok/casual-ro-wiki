@@ -1,0 +1,373 @@
+{
+  "url": "https://irowiki.org/wiki/Wind_Cutter",
+  "revision": 83195,
+  "history": "https://irowiki.org/wiki/Wind_Cutter?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Wind Cutter"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20 + (Skill Level × 3)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.55 - (Skill Level × 0.05) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3 ~ 7x7"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Rune Knight Enchant Blade Lv. 5"
+    ],
+    [
+      "p",
+      "Wind Cutter (Alt: Wind Cutter) is a 3rd class offensive skill available as Rune Knight."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Wields a powerful weapon and damages the surrounding enemies using a wind pressure."
+    ],
+    [
+      "li",
+      "When Spear is equipped the damage becomes Ranged, otherwise its considered Melee."
+    ],
+    [
+      "li",
+      "The skill hits twice when used with a Two-Handed Sword."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (2H Sword) | Base Damage (Spear) | Base Damage (All Other Weapons) | Area of Effect | Cooldown"
+    ],
+    [
+      "tr",
+      "1 | 250% | 400% | 300% | 3x3 | 0.50s"
+    ],
+    [
+      "tr",
+      "2 | 500% | 800% | 600% | 0.45s"
+    ],
+    [
+      "tr",
+      "3 | 750% | 1,200% | 900% | 5x5 | 0.40s"
+    ],
+    [
+      "tr",
+      "4 | 1,000% | 1,600% | 1,200% | 0.35s"
+    ],
+    [
+      "tr",
+      "5 | 1,250% | 2,000% | 1,500% | 7x7 | 0.30s"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = (Base_Damage × BaseLv ÷ 100)%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "600016.png Thanatos Great Sword-AD [2]"
+    ],
+    [
+      "li",
+      "Wind CutterLv. 2; Autocast on target when physically attacking, if level learned is higher then it will be cast instead."
+    ],
+    [
+      "h4",
+      "Super Novice"
+    ],
+    [
+      "li",
+      "450390.png Janus Armor [1]"
+    ],
+    [
+      "li",
+      "Wind CutterLv. 5; Enable to use."
+    ],
+    [
+      "li",
+      "450391.png Janus Armor-LT [1]"
+    ],
+    [
+      "li",
+      "Wind CutterLv. 5; Enable to use."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "5899.png Black Ribbon [1]"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1.8 seconds."
+    ],
+    [
+      "li",
+      "Reduces SP consumption by 16."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "400226.png Helm of Faith(Rune Knight) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 600017.png Adulter Fides Two-handed Sword [2] OR 600018.png Vivatus Fides Two-handed Sword [2], increases damage by 5% for every 3 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "600008.png Hypocrisy Edge [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "600017.png Adulter Fides Two-handed Sword [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "600016.png Thanatos Great Sword-AD [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 400134.png Thanatos Warrior Helmet [1], increases damage by 10% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "When equipped with 400135.png Thanatos Warrior Helmet-LT [1], increases damage by 12% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "When enchanted with 311367.png Gray Spell (Warrior) Lv 1, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When enchanted with 311368.png Gray Spell (Warrior) Lv 2, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When enchanted with 311369.png Gray Spell (Warrior) Lv 3, increases damage by 25%."
+    ],
+    [
+      "li",
+      "600018.png Vivatus Fides Two-handed Sword [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470340.png Ancient Knight Shoes [1]"
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher -"
+    ],
+    [
+      "li",
+      "Increases damage by 100%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +14 or higher, increases damage by 5% for every base level."
+    ],
+    [
+      "li",
+      "When equipped with 4140.png Abysmal Knight Card, increases damage by 60%."
+    ],
+    [
+      "h5",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310517.png Wolf Orb (Cutter Break)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "310883.png Rune Knight Stone (Lower)"
+    ],
+    [
+      "li",
+      "For every level of Enchant Blade learned, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "Gelerdria & Storm Stone Set:"
+    ],
+    [
+      "li",
+      "If Gelerdria upgrade level is +7 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If Gelerdria upgrade level is +9 or higher, increases damage by an additional 20%."
+    ],
+    [
+      "li",
+      "Peuz's Set"
+    ],
+    [
+      "li",
+      "Increases damage by 100%."
+    ],
+    [
+      "li",
+      "Peuz's Manteau & Storm Stone Set"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 18."
+    ],
+    [
+      "li",
+      "18971.png Old Rune Circlet [1] + 480024.png Great Fallen Manteau [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of garment, increases damage by 20%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved, Status Alignment Removed, Forced Wind Element Removed, Changed Damaged Type, Added Delay"
+    ]
+  ]
+}

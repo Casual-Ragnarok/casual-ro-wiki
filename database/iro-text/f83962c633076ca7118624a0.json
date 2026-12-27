@@ -1,0 +1,117 @@
+{
+  "url": "https://irowiki.org/wiki/Talisman_of_Protection",
+  "revision": 81074,
+  "history": "https://irowiki.org/wiki/Talisman_of_Protection?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Talisman of Protection"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 45 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 150 + (30 × Skill Level) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self or Party Member"
+    ],
+    [
+      "tr",
+      "Ammunition | 1 1000563.png Soul Talisman"
+    ],
+    [
+      "tr",
+      "AP Generated: | 2"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Soul Ascetic Talisman Mastery Lv. 1"
+    ],
+    [
+      "p",
+      "Talisman of Protection (Alt: Talisman of Protection) is a 4th expanded class active skill available as Soul Ascetic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Attaches a protective amulet to either yourself or one party member to recover the target's HP every 3 seconds."
+    ],
+    [
+      "p",
+      "HP/SP Recovery is increased according to the Talisman Mastery level, the caster's CRT and Base Level."
+    ],
+    [
+      "tr",
+      "Level | Base Recovery (HP) | Bonus HP Recovery (Talisman Mastery) | Duration (seconds)"
+    ],
+    [
+      "tr",
+      "1 | 500 | Talisman Mastery Lvl x 50 | 180"
+    ],
+    [
+      "tr",
+      "2 | 1000 | Talisman Mastery Lvl x 100 | 210"
+    ],
+    [
+      "tr",
+      "3 | 1500 | Talisman Mastery Lvl x 150 | 240"
+    ],
+    [
+      "tr",
+      "4 | 2000 | Talisman Mastery Lvl x 200 | 270"
+    ],
+    [
+      "tr",
+      "5 | 2500 | Talisman Mastery Lvl x 250 | 300"
+    ],
+    [
+      "pre",
+      "Recovery (HP) = [(Base_Recovery + 5 × CRT) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

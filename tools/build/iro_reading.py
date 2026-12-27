@@ -1,7 +1,9 @@
 """Local iRO reading copies and independent, revision-pinned Chinese walkthroughs."""
 from pathlib import Path
 from html import escape
+from urllib.parse import quote
 from acquisition import read_atlas
+from iro_terms import TERMS,normalize
 import hashlib
 import json
 import re
@@ -22,7 +24,7 @@ def render(row, article, path, zh):
     out = ['<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">',
            '<title>'+title+' · iRO Wiki</title>',
            '<style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>',
-           '<header><a href="../../guides.html?id='+e(row['id'])+'">返回离线攻略 / Guide</a><h1>'+title+'</h1>',
+           '<header><a href="../../guides.html?id='+e(quote(row['id'],safe="()/':"))+'">返回离线攻略 / Guide</a><h1>'+title+'</h1>',
            '<p>iRO Wiki contributors · <a href="'+e(article['url'])+'">Source</a> · Revision '+str(article['revision'])+
            ' · <a href="'+e(article['history'])+'">History &amp; authors</a> · <a href="../../'+LICENSE+'">GFDL 1.3 or later</a> unless otherwise noted.</p>',
            '<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>']
@@ -63,7 +65,11 @@ def render(row, article, path, zh):
                 caption=pair(img['caption'],img['captionZh'])
                 figures.append('<figure style="margin:1em 0"><a href="'+url+'"><img loading="lazy" style="margin:0" src="'+url+'" alt="'+e(img['caption'])+'"></a><figcaption>'+caption+'</figcaption></figure>')
         if text:
-            out.append('<'+tag+'>'+('• ' if kind=='li' else '')+pair(text,cn)+'</'+tag+'>')
+            label=pair(text,cn)
+            if row['id']=='iro.link.Performance_Skills' and kind=='li' and text!='Performance Skills':
+                target=quote('iro.link.'+text.replace(' ','_'),safe="()'")
+                label='<a href="../../guides.html?id='+e(target)+'">'+label+'</a>'
+            out.append('<'+tag+'>'+('• ' if kind=='li' else '')+label+'</'+tag+'>')
         out.extend(figures)
     if table:
         out.append('</table></section>')
@@ -106,6 +112,8 @@ def attach(c, rows):
         return re.sub(r'@(\d+)',lambda m:names[m[1]]+' #'+m[1],text)
     labels=load('sources/zh-CN/instances.json') | load('sources/zh-CN/jobs.json')
     c.execute('CREATE TABLE iro_reading(id TEXT PRIMARY KEY, revision INTEGER, blocks TEXT,zh TEXT)')
+    terms={r['title']:r['zhTitle'] for r in rows if r.get('zhTitle') and r['category']=='技能资料'} | TERMS
+    normalized=0
     done=set()
     for r in rows:
         if r['source']!='iRO Wiki':
@@ -127,13 +135,17 @@ def attach(c, rows):
         ref='data/iro-reading/'+key+'.html'
         zhpath=ROOT/'database/iro-zh'/src.name
         zh=[]
+        edited=0
         if zhpath.exists():
             z=load(zhpath)
             if z['revision']!=a['revision'] or len(z['blocks'])!=len(a['blocks']):
                 raise ValueError('Stale translation '+str(zhpath))
             for (_,en),cn in zip(a['blocks'],z['blocks']):
                 reject=not re.search('[一-龥]',cn) or re.search(r'中文[（(]简体|<unk>|[\ue000-\uf8ff]|(\S)\1{7}',cn)
-                zh.append(en if reject else cn)
+                new_en,new_cn=normalize(a['blocks'][len(zh)][0],en,en if reject else cn,terms)
+                edited+=int(new_cn!=cn)
+                a['blocks'][len(zh)][1]=new_en
+                zh.append(new_cn)
         slug=r['id'][9:]
         changes=reviewed.pop(slug,None)
         if changes:
@@ -160,6 +172,8 @@ def attach(c, rows):
         translated=chunks(zh)
         c.execute('INSERT INTO iro_reading VALUES(?,?,?,?)',(r['id'],a['revision'],json.dumps(blocks,ensure_ascii=False),json.dumps(translated,ensure_ascii=False)))
         r['reading']=dict(path=ref,revision=a['revision'],blocks=len(blocks),zhBlocks=len(translated))
+        normalized+=edited
+        if edited:r['reading']['normalizedBlocks']=edited
         if len(blocks)<=3:r['reading']['brief']=True
         if changes:r['reading']['reviewedBlocks']=len(changes['blocks'])
         if slug not in routes:
@@ -189,6 +203,7 @@ def attach(c, rows):
             for w in base.get('walkthroughs',[]):
                 for alias in (w['title'],'国际服'+w['title']):
                     if alias not in entry['aliases']:entry['aliases'].append(alias)
+    print('iRO normalized blocks',normalized)
     if reviewed:raise ValueError('Missing reviewed pages '+repr(sorted(reviewed)))
     if done!=set(routes):
         raise ValueError('Missing offline text '+repr(set(routes)-done))

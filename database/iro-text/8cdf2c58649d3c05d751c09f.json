@@ -1,0 +1,81 @@
+{
+  "url": "https://irowiki.org/wiki/NPC_SUMMONSLAVE",
+  "revision": 8014,
+  "history": "https://irowiki.org/wiki/NPC_SUMMONSLAVE?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "h2",
+      "Description"
+    ],
+    [
+      "figure",
+      "File:Npc summonslave.gif"
+    ],
+    [
+      "figcaption",
+      "Summon Slave"
+    ],
+    [
+      "li",
+      "Supportive skill"
+    ],
+    [
+      "li",
+      "Levels: 1"
+    ],
+    [
+      "p",
+      "Creates monsters that are bound to the skill's caster. Slave monsters have the following characteristics:"
+    ],
+    [
+      "li",
+      "The slaves do not move by themselves. They generally follow their master around when it moves. If their master is out of range, the slaves will stand still."
+    ],
+    [
+      "li",
+      "The slaves will attack whoever their master is targetting; however, if the master changes targets, the slaves will still continue to attack the original target. If that target dies or leaves their sight range, they will then change targets to whoever their master is attacking."
+    ],
+    [
+      "li",
+      "If the master is not attacking anybody, or if their master is out of range, they will stand around doing nothing. However, if attacked, they will attack back."
+    ],
+    [
+      "li",
+      "If the master uses Teleport, the slaves will teleport along with it."
+    ],
+    [
+      "li",
+      "When the master dies, the slaves will also die. The slaves will yield no experience or drops from dying this way."
+    ],
+    [
+      "li",
+      "The slaves will respond to Call Slave."
+    ],
+    [
+      "li",
+      "The slaves' movement speed is equivalent to the master's movement speed at the time of summoning."
+    ],
+    [
+      "p",
+      "Note that points 1, 2, and 3 do not seem to apply to all monsters; some have seemingly independent slaves that move around and attack on their own free will. However, they still die or teleport when their master does."
+    ],
+    [
+      "p",
+      "Some monsters spawn with slaves with them already."
+    ],
+    [
+      "h2",
+      "See also"
+    ],
+    [
+      "li",
+      "NPC CALLSLAVE"
+    ],
+    [
+      "li",
+      "NPC SUMMONMONSTER"
+    ]
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "url": "https://irowiki.org/wiki/Eshwoo",
+  "revision": 81048,
+  "history": "https://irowiki.org/wiki/Eshwoo?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Eshwoo"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 62 + (4 x Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 2 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Soul: | 2~1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Soul Reaper Soul Collection Lv. 1 Soul Harvest Lv. 3 Esha Lv. 1 Espa Lv. 3"
+    ],
+    [
+      "p",
+      "Eshwoo (Alt: Eshwoo) is a 3rd class support skill available as Soul Reaper."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts magic damage on the target and nearby enemies. Enables Esma for 5 seconds after use"
+    ],
+    [
+      "tr",
+      "Level | Damage ( MATK ) | SP Cost | Area of Effect | Soul Cost"
+    ],
+    [
+      "tr",
+      "1 | 1300% | 66 | 3x3 | 2"
+    ],
+    [
+      "tr",
+      "2 | 1500% | 70"
+    ],
+    [
+      "tr",
+      "3 | 1700% | 74"
+    ],
+    [
+      "tr",
+      "4 | 1900% | 78 | 5x5"
+    ],
+    [
+      "tr",
+      "5 | 2100% | 82"
+    ],
+    [
+      "tr",
+      "6 | 2300% | 86"
+    ],
+    [
+      "tr",
+      "7 | 2500% | 90 | 7x7"
+    ],
+    [
+      "tr",
+      "8 | 2700% | 94"
+    ],
+    [
+      "tr",
+      "9 | 2900% | 98"
+    ],
+    [
+      "tr",
+      "10 | 3100% | 102 | 9x9 | 1"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [Base_Damage] x (BaseLv ÷ 100)%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "410096.png Red Pope Ribbon / 410097.png Red Pope Ribbon [1]"
+    ],
+    [
+      "li",
+      "When learned EshwooLv. 10, reduces fixed casting by 100%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450387.png Neptune Uniform-LT [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "550008.png Greed Wand [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "300112.png Magic-poisoned Dolor Card"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 300114.png Magic-poisoned Plaga Card and 300085.png Special Alnoldi Card -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310166.png Automatic Orb (Eswoo)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29654.png Soul Reaper Stone(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 29651.png Soul Linker Stone(Upper), increases damage 20%."
+    ],
+    [
+      "li",
+      "When equipped with 311467.png Soul Reaper Stone (Middle), increases damage 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "450048.png Noblesse Eswoo Robe [1] + 480014.png Noblesse Magic Manteau [1] + 470017.png Noblesse Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490015.png Noblesse Magic Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450084.png Imperial Eswoo Robe [1] + 480017.png Imperial Magic Manteau [1] + 470019.png Imperial Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490018.png Imperial Magic Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450118.png Grace Eswoo Robe [1] + 480019.png Grace Magic Manteau [1] + 470021.png Grace Magic Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When further equipped with 490020.png Grace Magic Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "400044.png Phantom of Masquerade [1] + 26151.png Rutilus Stick-OS [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of headgear?, increases damage by 4%."
+    ],
+    [
+      "li",
+      "15433.png Neptune Uniform [1] + 4609.png Khalitzburg Knight Card"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "15433.png Neptune Uniform [1] + 4146.png Maya Card"
+    ],
+    [
+      "li",
+      "Increases damage by 40%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Spotty,_No!",
+    "Avenging_Spotty"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/25250.png",
+      "alt": "25250.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/harboro1.png",
+      "alt": "harboro1.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/rockrdg1.png",
+      "alt": "rockrdg1.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/7/71/Spotty_and_Her_Ring-Hole_Location.jpg/350px-Spotty_and_Her_Ring-Hole_Location.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Spotty_and_Her_Ring-Hole_Location.jpg",
+      "variants": "/w/images/7/71/Spotty_and_Her_Ring-Hole_Location.jpg 2x",
+      "original": "https://irowiki.org/w/images/7/71/Spotty_and_Her_Ring-Hole_Location.jpg"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "25250": "Rock Ridge Coin"
+      },
+      "condition": "1 Rock Ridge Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Spotty_and_Her_Ring",
+  "revision": 67688,
+  "fetched": "2026-12-26T18:20:00+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "100"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "0"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "0"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "1 Rock Ridge Coin"
+      ],
+      [
+        "Rewards",
+        "Quest Reward(s)",
+        "Spotty, No! , Avenging Spotty"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "harboro1",
+      347,
+      65
+    ],
+    [
+      "rockrdg1",
+      43,
+      145
+    ]
+  ],
+  "entities": {
+    "item": {
+      "25250": "Rock Ridge Coin"
+    }
+  }
+}

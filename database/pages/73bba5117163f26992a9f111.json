@@ -1,0 +1,614 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    },
+    {
+      "title": "Headgear",
+      "anchor": "Headgear"
+    },
+    {
+      "title": "Armor",
+      "anchor": "Armor"
+    },
+    {
+      "title": "Weapon",
+      "anchor": "Weapon"
+    },
+    {
+      "title": "Garment",
+      "anchor": "Garment"
+    },
+    {
+      "title": "Shoes",
+      "anchor": "Shoes"
+    },
+    {
+      "title": "Accessory",
+      "anchor": "Accessory"
+    },
+    {
+      "title": "Cards",
+      "anchor": "Cards"
+    },
+    {
+      "title": "Enchants",
+      "anchor": "Enchants"
+    },
+    {
+      "title": "Shadows",
+      "anchor": "Shadows"
+    },
+    {
+      "title": "Costumes",
+      "anchor": "Costumes"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Element",
+    "Neutral",
+    "Maestro",
+    "Wanderer",
+    "Reverberation",
+    "MATK",
+    "Status_Effects",
+    "Voice_Lessons",
+    "Lex_Aeterna",
+    "Frigg%27s_Song",
+    "Gloomy_Shyness",
+    "Great_Echo",
+    "Dances_with_Wargs",
+    "Circle_of_Nature"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/9/96/Metallic_Sound.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Metallic_Sound.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/98/Metallic_Sound_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Metallic_Sound_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a4/Reverberation.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/ef/Voice_Lessons.png",
+      "alt": "",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/35/Lex_Aeterna.png",
+      "alt": "",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5963.png",
+      "alt": "5963.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19485.png",
+      "alt": "19485.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400228.png",
+      "alt": "400228.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/570018.png",
+      "alt": "570018.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/570020.png",
+      "alt": "570020.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/580018.png",
+      "alt": "580018.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/580020.png",
+      "alt": "580020.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480455.png",
+      "alt": "480455.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15364.png",
+      "alt": "15364.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/580002.png",
+      "alt": "580002.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/580009.png",
+      "alt": "580009.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/580005.png",
+      "alt": "580005.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/26212.png",
+      "alt": "26212.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/26216.png",
+      "alt": "26216.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/580018.png",
+      "alt": "580018.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/580027.png",
+      "alt": "580027.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/580020.png",
+      "alt": "580020.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/570002.png",
+      "alt": "570002.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/570009.png",
+      "alt": "570009.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/570005.png",
+      "alt": "570005.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32107.png",
+      "alt": "32107.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32111.png",
+      "alt": "32111.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/570018.png",
+      "alt": "570018.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/570027.png",
+      "alt": "570027.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/570020.png",
+      "alt": "570020.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450258.png",
+      "alt": "450258.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a4/Reverberation.png",
+      "alt": "",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/20969.png",
+      "alt": "20969.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/82/Frigg%27s_Song.png",
+      "alt": "",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bb/Gloomy_Shyness.png",
+      "alt": "",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/22198.png",
+      "alt": "22198.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/82/Frigg%27s_Song.png",
+      "alt": "",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bb/Gloomy_Shyness.png",
+      "alt": "",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2899.png",
+      "alt": "2899.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28411.png",
+      "alt": "28411.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490141.png",
+      "alt": "490141.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490553.png",
+      "alt": "490553.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/ba/Great_Echo.png",
+      "alt": "",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a3/Dances_with_Wargs.png",
+      "alt": "",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/27108.png",
+      "alt": "27108.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/27107.png",
+      "alt": "27107.png",
+      "section": "Cards",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310160.png",
+      "alt": "310160.png",
+      "section": "Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310549.png",
+      "alt": "310549.png",
+      "section": "Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24506.png",
+      "alt": "24506.png",
+      "section": "Shadows",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24508.png",
+      "alt": "24508.png",
+      "section": "Shadows",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24506.png",
+      "alt": "24506.png",
+      "section": "Shadows",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24507.png",
+      "alt": "24507.png",
+      "section": "Shadows",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24508.png",
+      "alt": "24508.png",
+      "section": "Shadows",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311006.png",
+      "alt": "311006.png",
+      "section": "Costumes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c7/Circle_of_Nature.png",
+      "alt": "",
+      "section": "Costumes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310265.png",
+      "alt": "310265.png",
+      "section": "Costumes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311005.png",
+      "alt": "311005.png",
+      "section": "Costumes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310268.png",
+      "alt": "310268.png",
+      "section": "Costumes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Metallic_Sound",
+  "revision": 81415,
+  "fetched": "2026-12-26T18:38:51+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10"
+      ],
+      [
+        "",
+        "SP Cost",
+        "60 + (Skill Level × 2)"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "[0.5 + (Skill Level × 0.5)] seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "0.5 second"
+      ],
+      [
+        "",
+        "Cooldown",
+        "2.5 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Range",
+        "9 cells"
+      ],
+      [
+        "",
+        "Property",
+        "Neutral"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "5963": "Wing Headphone [1]",
+      "20969": "Rainbow Muffler",
+      "22198": "Traveler Shoes",
+      "2899": "Sound Amplifier [1]",
+      "28411": "Emerald Earrings [1]",
+      "27108": "Singing Ferre Card",
+      "27107": "Playing Ferre Card"
+    }
+  }
+}

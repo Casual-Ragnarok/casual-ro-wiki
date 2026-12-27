@@ -1,0 +1,76 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Gift_From_a_Guide_Staff",
+    "Hold_Your_Breath"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/531.png",
+      "alt": "531.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/569.png",
+      "alt": "569.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "531": "Apple Juice"
+      },
+      "condition": "1 Apple Juice"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "569": "Novice Potion"
+      },
+      "condition": "30 Novice Potion"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Cool_Drink",
+  "revision": 43988,
+  "fetched": "2026-12-26T18:16:52+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Apple Juice"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "300"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "30 Novice Potion"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "531": "Apple Juice",
+      "569": "Novice Potion"
+    }
+  }
+}

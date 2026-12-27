@@ -1,0 +1,125 @@
+{
+  "url": "https://irowiki.org/wiki/Kisul_Water_Spraying",
+  "revision": 83668,
+  "history": "https://irowiki.org/wiki/Kisul_Water_Spraying?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Kisul Water Spraying"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 7, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 57 + (Skill Level x 4)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1.7 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7 ~ 13x13 11x11 ~ 17x17 (with Commune with Kisul )"
+    ],
+    [
+      "tr",
+      "AP Generated: | 1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Spirit Handler Mystical Creature Mastery Lv. 1"
+    ],
+    [
+      "p",
+      "Kisul Water Spraying (Alt: Kisul Water Spraying) is a 4th Expanded class supportive skill available as Spirit Handler."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Fires the water cannon containing healing power of Kisul, recovering HP of yourself and nearby party member around the caster."
+    ],
+    [
+      "li",
+      "HP Recovery is increased according to the Mystical Creature Mastery level, the caster's Base Level and CRT."
+    ],
+    [
+      "li",
+      "If Commune with Kisul is known, that increases the AoE spray range and amount of HP Recovery."
+    ],
+    [
+      "tr",
+      "Level | HP Recovery | HP Recovery ( Commune with Kisul ) | Mastery Lvl Multiplier | Mastery Lvl Multiplier ( Commune with Kisul ) | Area of Effect | Area of Effect ( Commune with Kisul )"
+    ],
+    [
+      "tr",
+      "1 | 500 | 750 | 100 | 150 | 7x7 | 11x11"
+    ],
+    [
+      "tr",
+      "2 | 1,000 | 1,500"
+    ],
+    [
+      "tr",
+      "3 | 1,500 | 2,250 | 9x9 | 13x13"
+    ],
+    [
+      "tr",
+      "4 | 2,000 | 3,000"
+    ],
+    [
+      "tr",
+      "5 | 2,500 | 3,750 | 11x11 | 15x15"
+    ],
+    [
+      "tr",
+      "6 | 3,000 | 4,500"
+    ],
+    [
+      "tr",
+      "7 | 3,500 | 5,250 | 13x13 | 17x17"
+    ],
+    [
+      "pre",
+      "HP Recovery (HP) = [((Base HP Healed + ((Mystical Creature Mastery Lvl) x Bonus Multiplier)) + 5 x CRT) × Base_Lv ÷ 100]"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

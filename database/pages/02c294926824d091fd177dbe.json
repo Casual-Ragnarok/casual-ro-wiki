@@ -1,0 +1,122 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Effects",
+    "Status_Icons",
+    "Assassin_Cross",
+    "Create_Deadly_Poison",
+    "Transcendent",
+    "Dispell",
+    "ATK",
+    "Magnum_Break",
+    "Poison",
+    "Grimtooth",
+    "Venom_Knife",
+    "Meteor_Assault",
+    "New_Poison_Research",
+    "Cross_Impact",
+    "Counter_Slash",
+    "Soul_Destroyer",
+    "Sonic_Blow"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/a/ae/Enchant_Deadly_Poison.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Enchant_Deadly_Poison.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3c/Enchant_Deadly_Poison_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Enchant_Deadly_Poison_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b5/I_EDP.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_EDP.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Enchant_Deadly_Poison",
+  "revision": 75646,
+  "fetched": "2026-12-26T18:29:21+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "50 + (Skill Level × 10)"
+      ],
+      [
+        "",
+        "Cooldown",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "[20 + (Skill Level × 20)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Status",
+        "Deadly Poison"
+      ],
+      [
+        "",
+        "Catalyst",
+        "Poison Bottle"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "678": "Poison Bottle"
+    }
+  }
+}

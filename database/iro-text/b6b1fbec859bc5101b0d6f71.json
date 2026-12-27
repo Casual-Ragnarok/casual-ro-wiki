@@ -1,0 +1,173 @@
+{
+  "url": "https://irowiki.org/wiki/Moonlight_Fantasy",
+  "revision": 77926,
+  "history": "https://irowiki.org/wiki/Moonlight_Fantasy?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "tr",
+      "Moonlight Fantasy"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50 + (Skill Level x 5)"
+    ],
+    [
+      "tr",
+      "Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 15 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 5 + (Skill Level x 5) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Any Entity"
+    ],
+    [
+      "tr",
+      "Range: | 7 cells cells"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Oboro ) Ominous Moonlight Lv. 3"
+    ],
+    [
+      "p",
+      "Moonlight Fantasy (Alt: Oboro Gensou) is an Expanded 2nd class active skill available as Oboro"
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Target with this effect receives random decrease or increase in HP and SP. Also, when the target is hit by MATK, the damages are divided with targets around it."
+    ],
+    [
+      "tr",
+      "Level | 1 | 2 | 3 | 4 | 5"
+    ],
+    [
+      "tr",
+      "Duration | 10 sec | 15 sec | 20 sec | 25 sec | 30 sec"
+    ],
+    [
+      "tr",
+      "SP Cost | 55 | 60 | 65 | 70 | 75"
+    ],
+    [
+      "tr",
+      "Reflect Damage | 30% | 35% | 40% | 45% | 50%"
+    ],
+    [
+      "p",
+      "Skill DescriptionTarget with this effect receives random HP and SP changes. Success rate and change range increases with skill level."
+    ],
+    [
+      "tr",
+      "Target's HP | HP is EVEN, increase by | HP is ODD, decrease by"
+    ],
+    [
+      "tr",
+      "Below 15% | Skill LV + 20% | Skill LV + 4%"
+    ],
+    [
+      "tr",
+      "Below 16 ~ 30% | Skill LV + 16% | Skill LV + 8%"
+    ],
+    [
+      "tr",
+      "Below 31 ~ 50% | Skill LV + 12% | Skill LV + 12%"
+    ],
+    [
+      "tr",
+      "Below 51 ~ 75% | Skill LV + 8% | Skill LV + 16%"
+    ],
+    [
+      "tr",
+      "Above 76% | Skill LV + 4% | Skill LV + 20%"
+    ],
+    [
+      "tr",
+      "Target's SP | SP is EVEN, increase by | SP is ODD, decrease by"
+    ],
+    [
+      "tr",
+      "Below 15% | Skill LV + 15% | Skill LV + 3%"
+    ],
+    [
+      "tr",
+      "Below 16 ~ 30% | Skill LV + 12% | Skill LV + 6%"
+    ],
+    [
+      "tr",
+      "Below 31 ~ 50% | Skill LV + 9% | Skill LV + 9%"
+    ],
+    [
+      "tr",
+      "Below 51 ~ 75% | Skill LV + 6% | Skill LV + 12%"
+    ],
+    [
+      "tr",
+      "Above 76% | Skill LV + 3% | Skill LV + 15%"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "When the HP, SP values change, change 1 or 2 is decided by the values being odd number or even number."
+    ],
+    [
+      "li",
+      "Also, damaged received gets divided over a 7 x 7 Cell area around the target by (Skill LV x 10) %."
+    ],
+    [
+      "li",
+      "If there are no targets to divide the damage, nothing happens. If there are multipletargets within the boundary, it inflicts the same amount of damage to all targets."
+    ],
+    [
+      "li",
+      "This skill cannot be used on monsters."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

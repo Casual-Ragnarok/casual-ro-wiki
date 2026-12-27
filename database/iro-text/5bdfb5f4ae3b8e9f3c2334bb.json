@@ -1,0 +1,805 @@
+{
+  "url": "https://irowiki.org/wiki/Arrow_Storm",
+  "revision": 83433,
+  "history": "https://irowiki.org/wiki/Arrow_Storm?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Arrow Storm"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20 + (Skill Level × 4)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Animation: | ASPD"
+    ],
+    [
+      "tr",
+      "Cooldown | 3.2 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | (10 + Vulture's Eye Level) cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5 ~ 9x9"
+    ],
+    [
+      "tr",
+      "Ammunition | 5 Arrows"
+    ],
+    [
+      "tr",
+      "Weapon : | Bow"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Ranger Aimed Bolt Lv. 5"
+    ],
+    [
+      "p",
+      "Arrow Storm (Alt: Arrow Storm) is a 3rd class offensive skill available as Ranger."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Shoots a storm of arrows at a single target for ranged physical damage to all enemies around the target. Uses 5 arrows. The skill deals additional damage while Fear Breeze is active."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | w/ Fear Breeze | Area of Effect | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 380% | 450% | 5x5 | 24"
+    ],
+    [
+      "tr",
+      "2 | 560% | 700% | 28"
+    ],
+    [
+      "tr",
+      "3 | 740% | 950% | 32"
+    ],
+    [
+      "tr",
+      "4 | 920% | 1,200% | 36"
+    ],
+    [
+      "tr",
+      "5 | 1,100% | 1,450% | 40"
+    ],
+    [
+      "tr",
+      "6 | 1,280% | 1,700% | 7x7 | 44"
+    ],
+    [
+      "tr",
+      "7 | 1,460% | 1,950% | 48"
+    ],
+    [
+      "tr",
+      "8 | 1,640% | 2,200% | 52"
+    ],
+    [
+      "tr",
+      "9 | 1,820% | 2,450% | 56"
+    ],
+    [
+      "tr",
+      "10 | 2,000% | 2,700% | 9x9 | 60"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = Base_Damage × (BaseLv ÷ 100)%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of 3 hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "li",
+      "This skill inflicts damage even against hidden enemies."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "5898.png Autumn Headband [1]"
+    ],
+    [
+      "li",
+      "Reduces Variable Casting Time by 100%."
+    ],
+    [
+      "li",
+      "For every 5 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "400203.png Wolf Officer Hat [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When CamouflageLv. 5 is learnt, reduces cooldown by 0.2 seconds."
+    ],
+    [
+      "li",
+      "19484.png Circlet of Time(Ranger) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "When equipped with 490586.png Black Eagle Ring [1] and refine level is +11 or higher, reduces Variable Casting Time by 100%."
+    ],
+    [
+      "li",
+      "When enchanted with 29686.png Temporal Jewel(Dex) lv.3 and 490586.png Black Eagle Ring [1] is equipped -"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 20%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 0.3 seconds."
+    ],
+    [
+      "li",
+      "400198.png Helm of Faith(Ranger) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 700031.png Adulter Fides Ballista [2] OR 700034.png Vivatus Fides Ballista [2], increases damage by 5% per 3 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "18164.png Royal Bow [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 12%."
+    ],
+    [
+      "li",
+      "18110.png Big Crossbow [2]"
+    ],
+    [
+      "li",
+      "For every refine level -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "Reduces SP cost by 5."
+    ],
+    [
+      "li",
+      "18178.png Virtual Bow-OS [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 400022.png Ignis Cap Type K [1], reduces cooldown by 2.5 seconds."
+    ],
+    [
+      "li",
+      "700007.png Superbia String [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "700018.png Awakened Royal Bow [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 12%."
+    ],
+    [
+      "li",
+      "18187.png Falken Shooter [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 0.7 seconds."
+    ],
+    [
+      "li",
+      "When enchanted with 29600.png Cecil's Memory, reduces SP cost by 2% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "When equipped with 400116.png Biolab Virgo Diadem [1] -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1.8 seconds."
+    ],
+    [
+      "li",
+      "For every refine level of weapon, increases damage by 10%."
+    ],
+    [
+      "li",
+      "700054.png Virtual Bow-OSAD [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 40%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped with 400266.png Ignis Cap-LT [1], reduces cooldown by 2.5 seconds."
+    ],
+    [
+      "li",
+      "700031.png Adulter Fides Ballista [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1.2 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "700045.png Royal Bow-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "700034.png Vivatus Fides Ballista [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1.2 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "700050.png Precision Bow [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311044.png Arrow Storm Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1.2 seconds."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 10%."
+    ],
+    [
+      "li",
+      "700024.png Poenitentia Attendo [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 0.7 seconds."
+    ],
+    [
+      "li",
+      "When equipped with 400469.png Poenetentia Purity Crown [1], increases damage by 8% for every 2 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "480417.png Bear Aimed Bag [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "If refine level is +12 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "20799.png Elemental Towel [1]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, reduces SP cost by 20."
+    ],
+    [
+      "li",
+      "480094.png Erymanthian Skin [1]"
+    ],
+    [
+      "li",
+      "When No LimitsLv. 5 is learnt, reduces cooldown by 0.3 seconds."
+    ],
+    [
+      "li",
+      "20931.png Prism Rangers Scarf"
+    ],
+    [
+      "li",
+      "When CamouflageLv. 5 is learnt, reduces cooldown by 0.2 seconds."
+    ],
+    [
+      "li",
+      "For every level of Aimed Bolt, increases damage by 1%."
+    ],
+    [
+      "li",
+      "480504.png Royal Payon Cape [1]"
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "If grade A and refine level is +14 or higher, increases damage by 70%."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470329.png Ancient Ranger Shoes [1]"
+    ],
+    [
+      "li",
+      "If refine level is +14 or higher, increases damage by 100%."
+    ],
+    [
+      "li",
+      "If equipped with 4292.png Kobold Archer Card, increases damage by 40%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 100%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490145.png Ring of Ceyneian [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Cards"
+    ],
+    [
+      "li",
+      "300117.png Sharp Magic Card"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 4633.png Powerful Archer Skeleton Card and 300095.png Papila Cae Card -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "4550.png Upd Bow Guardian Card"
+    ],
+    [
+      "li",
+      "If equipped on a Bow, increases damage by 50%."
+    ],
+    [
+      "h4",
+      "Shadows"
+    ],
+    [
+      "li",
+      "24458.png Arrow Shadow Armor"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24460.png Arrow Shadow Shoes"
+    ],
+    [
+      "li",
+      "Reduces SP consumption by 2%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, reduces SP consumption by 1%."
+    ],
+    [
+      "li",
+      "24458.png Arrow Shadow Armor + 24459.png Arrow Shadow Shield + 24460.png Arrow Shadow Shoes"
+    ],
+    [
+      "li",
+      "For every refine level in sum of refine levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310159.png Automatic Orb (Aimed Storm)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310548.png Wolf Orb (Aimed Storm)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29431.png Ranger Stone (Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 29428.png Sniper Stone (Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 311360.png Ranger Stone (Middle), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "19210.png Illusion Apple of Archer [1] + 18149.png Illusion Ballista [1]"
+    ],
+    [
+      "li",
+      "If refine levels of both are +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If combined refine level is +22 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "480024.png Great Fallen Manteau [1] + 18984.png Old Camouflage Bunny Hood [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine level of garment, increase damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level of garment is +12 or higher, reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "li",
+      "470263.png Zodiac Boots (Archer) [1] + 29600.png Cecil's Memory"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 0.7 seconds."
+    ],
+    [
+      "li",
+      "For every 4 refine level of weapon, reduce variable casting time by 35%."
+    ],
+    [
+      "li",
+      "Burning Bow, Fire Arrow & Elemental Towel Set"
+    ],
+    [
+      "li",
+      "For every refine level of garment, increases damage by 5%."
+    ],
+    [
+      "li",
+      "Earth Bow, Stone Arrow & Elemental Towel Set"
+    ],
+    [
+      "li",
+      "For every refine level of garment, increases damage by 5%."
+    ],
+    [
+      "li",
+      "Frozen Bow, Crystal Arrow & Elemental Towel Set"
+    ],
+    [
+      "li",
+      "For every refine level of garment, increases damage by 5%."
+    ],
+    [
+      "li",
+      "Gust Bow, Arrow of Wind & Elemental Towel Set"
+    ],
+    [
+      "li",
+      "For every refine level of garment, increases damage by 5%."
+    ],
+    [
+      "li",
+      "Fancy Feather Hat & Nidhoggur's Shadow Garb Set"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of garment, increases damage by 12%."
+    ],
+    [
+      "li",
+      "Ignis Cap Type K & Virtual Bow-OS Set"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2.5 seconds."
+    ],
+    [
+      "li",
+      "White Wing Set"
+    ],
+    [
+      "li",
+      "Increases damage by 50%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: (1,000 + 80 × Skill_Level)%"
+    ],
+    [
+      "li",
+      "New:"
+    ],
+    [
+      "li",
+      "Normal: (200 + 180 × Skill_Level)%"
+    ],
+    [
+      "li",
+      "Fear Breeze active: (200 + 250 × Skill_Level)%"
+    ],
+    [
+      "li",
+      "Fear Breeze now adds bonus damage when activated."
+    ],
+    [
+      "li",
+      "0.3 seconds fixed cast time added."
+    ]
+  ]
+}

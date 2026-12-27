@@ -1,0 +1,134 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    },
+    {
+      "title": "Etymology",
+      "anchor": "Etymology"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Arch_Bishop",
+    "Ancilla",
+    "High_Heal",
+    "Max_HP",
+    "PvP",
+    "Undead",
+    "Invisibility",
+    "Stealth",
+    "Frenzy",
+    "Weight_Limit",
+    "Sanctuary",
+    "Equipment_Sets"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/dc/Epiclesis.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Epiclesis.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/02/Epiclesis_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Epiclesis_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Epiclesis",
+  "revision": 79084,
+  "fetched": "2026-12-26T18:34:13+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "300"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "[1.5 + (Skill Level x 0.5)] seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "1 minute"
+      ],
+      [
+        "",
+        "Duration",
+        "[15 + (Skill Level × 3)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "11 cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "5x5"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Holy Water and 1 Ancilla"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "523": "Holy Water",
+      "12333": "Ancilla"
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Deprived by",
+      "anchor": "Deprived_by"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Sura",
+    "Gentle_Touch-Silence",
+    "Status_Effects",
+    "HP",
+    "War_of_Emperium_2",
+    "Boss_Protocol",
+    "Monster",
+    "Undead",
+    "Frenzy",
+    "Madogear",
+    "Power_Absorb"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/5/5b/Gentle_Touch-Cure.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Gentle_Touch-Cure.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Gentle_Touch-Cure_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/dd/Gentle_Touch-Silence.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/48/I_Blind.png",
+      "alt": "Blind",
+      "section": "Effect",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Blind.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/a5/I_Frozen.png",
+      "alt": "Frozen",
+      "section": "Effect",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Frozen.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f8/I_Hallucination.png",
+      "alt": "Hallucination",
+      "section": "Effect",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Hallucination.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/60/I_Poison.png",
+      "alt": "Poison",
+      "section": "Effect",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Poison.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/53/I_Silence.png",
+      "alt": "Silence",
+      "section": "Effect",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Silence.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/05/I_Stone.png",
+      "alt": "Stone",
+      "section": "Effect",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Stone.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/fd/I_Stun.png",
+      "alt": "Stun",
+      "section": "Effect",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Stun.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5901.png",
+      "alt": "5901.png",
+      "section": "Deprived by",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/aa/Power_Absorb.png",
+      "alt": "",
+      "section": "Changelog",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/dd/Gentle_Touch-Silence.png",
+      "alt": "",
+      "section": "Changelog",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Gentle_Touch-Cure",
+  "revision": 82965,
+  "fetched": "2026-12-26T18:55:58+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "SP Cost",
+        "30 + (Skill Level × 10)"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Cooldown",
+        "[0.5 + (Skill Level × 0.5)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Player or Caster"
+      ],
+      [
+        "",
+        "Range",
+        "2 cells"
+      ],
+      [
+        "",
+        "Spirit Spheres",
+        "1"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "4128": "Golden Thiefbug Card"
+    }
+  }
+}

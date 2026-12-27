@@ -1,0 +1,30 @@
+{
+  "revision": 82380,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "致命的投影",
+    "类型 : | 活动技能",
+    "级别 : | 5",
+    "SP 费用: | 70+(10×技能等级)",
+    "固定铸造时间 | 1.5秒 :",
+    "可变的铸造时间 | 3 seconds",
+    "铸造延迟 | 0.5 seconds",
+    "冷却时间 | 2秒( 秒)",
+    "目标: | 敌人",
+    "范围 : | 魔术",
+    "财产 | Undead",
+    "状态 | 致命的败坏",
+    "先决条件",
+    "禁咒魔导士 Mystery Illusion Lv. 3",
+    "Deadly Projection (Alt: Deadly Projection) is a 4th class active skill available as 禁咒魔导士.",
+    "效果",
+    "腐蚀目标体细胞造成不死元素魔法损伤和致命缺陷状态,否定了目标在技能持续期间的魔法免疫力.",
+    "等级 | 损坏(MATK) | 豁免的免除期限",
+    "1 | 600% | 4s",
+    "2 | 1,200% | 5s",
+    "3 | 1,800% | 6s",
+    "4 | 2,400% | 7s",
+    "5 | 3,000% | 8s",
+    "Damage (MATK) = [(Base_Damage + 5 × SPL) × Base_Lv ÷ 100]%"
+  ]
+}

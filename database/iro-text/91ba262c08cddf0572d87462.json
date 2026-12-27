@@ -1,0 +1,465 @@
+{
+  "url": "https://irowiki.org/wiki/Hundred_Spears",
+  "revision": 83196,
+  "history": "https://irowiki.org/wiki/Hundred_Spears?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Hundred Spears"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 60"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [1.1 − (Skill Level x 0.1)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 7 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3 ~ 7x7"
+    ],
+    [
+      "tr",
+      "Weapon : | Spear"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Rune Knight Phantom Thrust Lv. 3"
+    ],
+    [
+      "p",
+      "Hundred Spears (Alt: Hundred Spear) is a 3rd class offensive skill available as Rune Knight."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Perform a flurry of five pierces at a target and damages nearby enemies. Requires the user to wield a Spear class weapon."
+    ],
+    [
+      "h3",
+      "Main damage"
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Area of Effect | Variable Cast Time"
+    ],
+    [
+      "tr",
+      "1 | 600% | 3x3 | 1.0s"
+    ],
+    [
+      "tr",
+      "2 | 800% | 0.9s"
+    ],
+    [
+      "tr",
+      "3 | 1,000% | 0.8s"
+    ],
+    [
+      "tr",
+      "4 | 1,200% | 0.7s"
+    ],
+    [
+      "tr",
+      "5 | 1,400% | 5x5 | 0.6s"
+    ],
+    [
+      "tr",
+      "6 | 1,600% | 0.5s"
+    ],
+    [
+      "tr",
+      "7 | 1,800% | 0.4s"
+    ],
+    [
+      "tr",
+      "8 | 2,000% | 0.3s"
+    ],
+    [
+      "tr",
+      "9 | 2,200% | 7x7 | 0.2s"
+    ],
+    [
+      "tr",
+      "10 | 2,400% | 0.1s"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = (Base_Damage × BaseLv ÷ 100)"
+    ],
+    [
+      "h3",
+      "Bonus damage"
+    ],
+    [
+      "pre",
+      "Value: +(ClashingSpiral_Lv × 50)%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of five hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed by"
+    ],
+    [
+      "li",
+      "450442.png Saint Knight Armor [1]"
+    ],
+    [
+      "li",
+      "If equipped by Royal Guard / Imperial Guard class, Hundred SpearsLv. 10; Usable."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "18971.png Old Rune Circlet [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "400227.png Helm of Faith II (Rune Knight) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 630012.png Adulter Fides Lance [2] -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 0.2 seconds."
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 630013.png Vivatus Fides Lance [2] -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "1436.png Bellum Spear"
+    ],
+    [
+      "li",
+      "If refine level is +6 or higher, increases damage by 80%."
+    ],
+    [
+      "li",
+      "630003.png Luxuria Pierce [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1.5 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "32023.png Argen Blanco [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1.5 seconds."
+    ],
+    [
+      "li",
+      "When equipped with 400078.png Biolab Aries Crown [1] -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "li",
+      "For every refine level of weapon, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 29594.png Seyren's Memory, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "630012.png Adulter Fides Lance [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1.5 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "630013.png Vivatus Fides Lance [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1.5 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "630009.png Poenitentia Katapulta [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "When equipped with 400447.png Poenetentia Courage Crown [1], increases damage by 10% for every 2 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470084.png Rune Greave"
+    ],
+    [
+      "li",
+      "When Dragon TrainingLv. 5, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "For every level of Dragon Howling learnt, increases damage by 40%."
+    ],
+    [
+      "li",
+      "470340.png Ancient Knight Shoes [1]"
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher -"
+    ],
+    [
+      "li",
+      "Increases damage by 100%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +14 or higher, increases damage by 2% for every base level."
+    ],
+    [
+      "li",
+      "When equipped with 4608.png White Knight Card, increases damage by 60%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490319.png Y.S.F.Ring [1]"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "For every 2 base levels, increases damage by 3%."
+    ],
+    [
+      "li",
+      "490690.png Dragon Eye Ring [1]"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "For every 1 base level, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310129.png Automatic Orb (Hundred Spiral)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 0.25 seconds."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "310257.png Rune Knight Stone II (Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 310881.png Rune Knight Stone (Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 310260.png Lord Knight Stone II (Lower), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "Illusion Shoes & Illusion Pole Axe Set"
+    ],
+    [
+      "li",
+      "If refine levels of both Pole Axe and Shoes is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If combined refine levels is +22 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "Ur's Set"
+    ],
+    [
+      "li",
+      "Increases damage by 50%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved, Removed Weapon Weight Influence, Removed Spear Boomerang autocast, Increased Skill Range, Added AoE."
+    ]
+  ]
+}

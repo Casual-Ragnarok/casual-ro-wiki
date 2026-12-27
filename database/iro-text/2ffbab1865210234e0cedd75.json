@@ -1,0 +1,265 @@
+{
+  "url": "https://irowiki.org/wiki/Call_Aqua",
+  "revision": 47705,
+  "history": "https://irowiki.org/wiki/Call_Aqua?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Call Aqua"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 3 (Selectable)"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50 + (Skill Level × 50)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | (Skill Level) seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 minute"
+    ],
+    [
+      "tr",
+      "Duration: | 5 + (Skill Level × 5) minutes"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Catalyst: | 3, 6 Crystal Blue or 1 Mystic Frozen"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Sorcerer ) Spirit Control Lv. 1, Diamond Dust Lv. 3"
+    ],
+    [
+      "p",
+      "Call Aqua (Alt: Summon Aqua) is a 3rd class active skill available as Sorcerer and part of the Elemental Spirit System."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Summon the Spirit of Water, Aqua, to assist the player. As long as the Elemental Spirit is active, it will drain SP every 10 seconds."
+    ],
+    [
+      "tr",
+      "Level | Catalyst | Cast Time (Fix + Var) | Duration | SP Drain | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 991.png 3 Crystal Blue | (2 + 1)s | 10m | 5 | 100"
+    ],
+    [
+      "tr",
+      "2 | 991.png 6 Crystal Blue | (2 + 2)s | 15m | 8 | 150"
+    ],
+    [
+      "tr",
+      "3 | 995.png 1 Mystic Frozen | (2 + 3)s | 20m | 11 | 200"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "If there is already an Elemental Spirit out, it will be destroyed in place of the newly summoned one."
+    ],
+    [
+      "li",
+      "If an Elemental Spirit has more than one Offensive Skill, one will be chosen randomly."
+    ],
+    [
+      "h2",
+      "Level 1 Aqua"
+    ],
+    [
+      "h3",
+      "Bonus Stats for Aqua"
+    ],
+    [
+      "li",
+      "MATK +20"
+    ],
+    [
+      "li",
+      "MDEF +10"
+    ],
+    [
+      "h3",
+      "Aquaplay"
+    ],
+    [
+      "li",
+      "Boosts magic attack (Equip) by 40."
+    ],
+    [
+      "li",
+      "Boosts the damage output of Cold Bolt and Frost Diver."
+    ],
+    [
+      "h3",
+      "Water Screen"
+    ],
+    [
+      "li",
+      "Enables the summoner to regain 1,000 HP every ten seconds."
+    ],
+    [
+      "li",
+      "Protects the summoner by taking all of the damage inflicted on them."
+    ],
+    [
+      "h3",
+      "Ice Needle"
+    ],
+    [
+      "li",
+      "Sends forth a bolt of ice to inflict low Water property damage to a single target."
+    ],
+    [
+      "h2",
+      "Level 2 Aqua"
+    ],
+    [
+      "h3",
+      "Bonus Stats for Aqua"
+    ],
+    [
+      "li",
+      "MATK +40"
+    ],
+    [
+      "li",
+      "MDEF +20"
+    ],
+    [
+      "h3",
+      "Cooler"
+    ],
+    [
+      "li",
+      "Boosts magic attack (Equip) by 80."
+    ],
+    [
+      "li",
+      "Boosts the damage output of Diamond Dust by (JobLv × 5)% and its chance of effect (Crystallization) by (JobLv ÷ 5)%."
+    ],
+    [
+      "li",
+      "Endows Psychic Wave with the Water property and increases its SP Cost by 50%."
+    ],
+    [
+      "h3",
+      "Water Drop"
+    ],
+    [
+      "li",
+      "Boosts resistance to Water property damage by 100%."
+    ],
+    [
+      "li",
+      "Drops resistance to Wind property damage by 100%."
+    ],
+    [
+      "h3",
+      "Water Screw"
+    ],
+    [
+      "li",
+      "Releases a stream of bubbles to inflict four hits of Water property damage to all enemies in a 3x3 area around the target."
+    ],
+    [
+      "h3",
+      "Water Screw Attack"
+    ],
+    [
+      "li",
+      "Releases a stream of bubbles to inflict two hits of Water property damage to a single target."
+    ],
+    [
+      "h2",
+      "Level 3 Aqua"
+    ],
+    [
+      "h3",
+      "Bonus Stats for Aqua"
+    ],
+    [
+      "li",
+      "MATK +60"
+    ],
+    [
+      "li",
+      "MDEF +30"
+    ],
+    [
+      "h3",
+      "Chilly Air"
+    ],
+    [
+      "li",
+      "Boosts magic attack (Equip) by 120."
+    ],
+    [
+      "li",
+      "Enables to autocast Cold Bolt Lv. Floor(JobLv ÷ 10) at (JobLv ÷ 2)% chance when physically attacking."
+    ],
+    [
+      "li",
+      "Grants a 50% chance of not consuming a Crystal Blue or Yellow Gemstone when using Endow Tsunami or Deluge."
+    ],
+    [
+      "h3",
+      "Water Barrier"
+    ],
+    [
+      "li",
+      "Creates a 3x3 Water property barrier around the summoner that reduces incoming damage by 20%."
+    ],
+    [
+      "li",
+      "Drops attack and Flee rate by 30 each inside the barrier."
+    ],
+    [
+      "h3",
+      "Tidal Weapon"
+    ],
+    [
+      "li",
+      "Strikes with a water coated weapon to inflict very high Water property damage to a single target."
+    ],
+    [
+      "li",
+      "Endows the summoner's weapon and Aqua's arms with the Water property briefly."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

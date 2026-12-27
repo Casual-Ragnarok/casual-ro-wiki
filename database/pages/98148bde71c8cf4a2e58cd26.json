@@ -1,0 +1,96 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Weapons",
+    "Instrument",
+    "Whip",
+    "Maestro",
+    "Wanderer",
+    "Circle_of_Nature",
+    "Voice_Lessons"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d1/Death_Valley.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Death_Valley.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e5/Death_Valley_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Death_Valley_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Death_Valley",
+  "revision": 48461,
+  "fetched": "2026-12-26T18:41:22+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5 (Selectable)"
+      ],
+      [
+        "",
+        "SP Cost",
+        "47 + (Skill Level × 3)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "[3.5 − (Skill Level × 0.5)] seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Regrettable Tears"
+      ],
+      [
+        "",
+        "Weapon ",
+        "Instrument or Whip"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "6144": "Regrettable Tears"
+    }
+  }
+}

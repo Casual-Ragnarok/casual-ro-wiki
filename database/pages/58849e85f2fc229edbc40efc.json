@@ -1,0 +1,198 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "Items",
+      "anchor": "Items"
+    },
+    {
+      "title": "Headgear",
+      "anchor": "Headgear"
+    },
+    {
+      "title": "Weapon",
+      "anchor": "Weapon"
+    },
+    {
+      "title": "Garment",
+      "anchor": "Garment"
+    },
+    {
+      "title": "Shoes",
+      "anchor": "Shoes"
+    },
+    {
+      "title": "Accessory",
+      "anchor": "Accessory"
+    },
+    {
+      "title": "Card",
+      "anchor": "Card"
+    },
+    {
+      "title": "Costume",
+      "anchor": "Costume"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    },
+    {
+      "title": "Headgear",
+      "anchor": "Headgear_2"
+    },
+    {
+      "title": "Weapon",
+      "anchor": "Weapon_2"
+    },
+    {
+      "title": "Shield",
+      "anchor": "Shield"
+    },
+    {
+      "title": "Accessory",
+      "anchor": "Accessory_2"
+    },
+    {
+      "title": "Card",
+      "anchor": "Card_2"
+    },
+    {
+      "title": "Shadow Equipment",
+      "anchor": "Shadow_Equipment"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Acolyte",
+    "Super_Novice",
+    "Crusader",
+    "Faith",
+    "Demon_Bane",
+    "Undead",
+    "Holy",
+    "Weapons",
+    "MATK",
+    "Divine_Protection"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/6/6e/Heal.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Heal.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/93/Heal_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Heal_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Heal",
+  "revision": 76543,
+  "fetched": "2026-12-26T18:57:25+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "10 + (Skill Level × 3)"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Target",
+        "Any Entity"
+      ],
+      [
+        "",
+        "Range",
+        "9 cells"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "12001": "Level 3 Heal",
+      "12002": "Level 5 Heal",
+      "18708": "Candy Hat",
+      "5555": "Leaf Cat Hat",
+      "18791": "Shrine Maiden Hat",
+      "5256": "Valkyrie Feather Band",
+      "1470": "Brionac",
+      "13014": "Hakujin",
+      "13015": "slotted",
+      "1366": "Light Epsilon",
+      "1720": "Rudra Bow",
+      "1672": "Safety Rod",
+      "20803": "Heal Amistr Bag",
+      "22101": "Angel Poring Shoes",
+      "2821": "Acolyte Manual",
+      "28437": "Hibram's Gloves",
+      "28381": "Cute Grass Necklace",
+      "4284": "Chepet Card",
+      "4217": "Enchanted Peach Tree Card",
+      "4191": "Loli Ruri Card",
+      "4420": "Muscipular Card",
+      "4053": "Vitata Card",
+      "300238": "Diligent Vitata Card",
+      "25227": "Heal Stone (Lower)",
+      "5968": "Clergy Nurse Cap [1]",
+      "1647": "Croce Staff [1]",
+      "400048": "Gift of Panagia [1]",
+      "15166": "Rosary's Necklace",
+      "1625": "Healing Staff",
+      "26107": "Elder Staff [3]",
+      "1548": "Veteran Hammer [2]",
+      "2192": "Rose of Eden [1]",
+      "2162": "Bible of Promise Vol 2. [1]",
+      "2743": "Angelic Ring",
+      "35174": "Arch Bishop Ring [1]",
+      "2864": "Light of Cure",
+      "2866": "Ring of Archbishop",
+      "2865": "Seal of Cathedral",
+      "4512": "Parus Card",
+      "4372": "White Lady Card",
+      "24248": "Acolyte Shadow Earring",
+      "24033": "Healing Shadow Weapon"
+    }
+  }
+}

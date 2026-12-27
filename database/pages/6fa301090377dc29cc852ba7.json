@@ -1,0 +1,471 @@
+{
+  "sections": [
+    {
+      "title": "Butcher [0] Quest",
+      "anchor": "Butcher_[0]_Quest"
+    },
+    {
+      "title": "Butcher [1] Quest",
+      "anchor": "Butcher_[1]_Quest"
+    },
+    {
+      "title": "Destroyer [0] Quest",
+      "anchor": "Destroyer_[0]_Quest"
+    },
+    {
+      "title": "Destroyer [1] Quest",
+      "anchor": "Destroyer_[1]_Quest"
+    },
+    {
+      "title": "Drifter [1] Quest",
+      "anchor": "Drifter_[1]_Quest"
+    },
+    {
+      "title": "Garrison [1] Quest",
+      "anchor": "Garrison_[1]_Quest"
+    },
+    {
+      "title": "Garrison [2] Quest",
+      "anchor": "Garrison_[2]_Quest"
+    },
+    {
+      "title": "Inferno [1] Quest",
+      "anchor": "Inferno_[1]_Quest"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Gunslinger",
+    "Einbroch",
+    "Lighthalzen"
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Destroyer [0] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbroch.png",
+      "alt": "einbroch.png",
+      "section": "Destroyer [0] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Drifter [1] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbroch.png",
+      "alt": "einbroch.png",
+      "section": "Drifter [1] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/que_ng.png",
+      "alt": "que_ng.png",
+      "section": "Inferno [1] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/einbroch.png",
+      "alt": "einbroch.png",
+      "section": "Inferno [1] Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1043": "Orc Claw",
+        "932": "Skel-Bone"
+      },
+      "condition": "1000 Orc Claw , 1000 Skel-Bone"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13158": "Butcher"
+      },
+      "condition": "Butcher"
+    },
+    {
+      "table": 2,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "13158": "Butcher",
+        "1003": "Coal",
+        "984": "Oridecon",
+        "999": "Steel",
+        "985": "Elunium",
+        "13206": "Blind Sphere",
+        "13203": "Flare Sphere",
+        "13207": "Freezing Sphere",
+        "13204": "Lightning Sphere",
+        "13205": "Poison Sphere"
+      },
+      "condition": "1 Butcher , 20 Coal , 1 Oridecon , 10 Steel , 2 Elunium , 30 of one of the following: Blind Sphere , Flare Sphere , Freezing Sphere , Lightning Sphere , Poison Sphere"
+    },
+    {
+      "table": 2,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13159": "Butcher"
+      },
+      "condition": "Butcher"
+    },
+    {
+      "table": 3,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7317": "Rusty Screw",
+        "7319": "Used Iron Plate",
+        "984": "Oridecon"
+      },
+      "condition": "70 Rusty Screw , 50 Used Iron Plate , 5 Oridecon"
+    },
+    {
+      "table": 3,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13160": "Destroyer"
+      },
+      "condition": "Destroyer"
+    },
+    {
+      "table": 4,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1003": "Coal",
+        "999": "Steel",
+        "984": "Oridecon",
+        "7317": "Rusty Screw",
+        "985": "Elunium"
+      },
+      "condition": "70 Coal , 70 Steel , 3 Oridecon , 50 Rusty Screw , 5 Elunium"
+    },
+    {
+      "table": 4,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13157": "Drifter"
+      },
+      "condition": "Drifter"
+    },
+    {
+      "table": 5,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1003": "Coal",
+        "999": "Steel",
+        "984": "Oridecon",
+        "7317": "Rusty Screw",
+        "985": "Elunium"
+      },
+      "condition": "50 Coal , 50 Steel , 1 Oridecon , 20 Rusty Screw , 3 Elunium"
+    },
+    {
+      "table": 5,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13104": "Garrison"
+      },
+      "condition": "Garrison"
+    },
+    {
+      "table": 6,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "1003": "Coal",
+        "999": "Steel",
+        "7317": "Rusty Screw",
+        "1011": "Emveretarcon",
+        "985": "Elunium"
+      },
+      "condition": "30 Coal , 10 Steel , 10 Rusty Screw , 10 Emveretarcon , 1 Elunium"
+    },
+    {
+      "table": 6,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13105": "Garrison"
+      },
+      "condition": "Garrison"
+    },
+    {
+      "table": 7,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "7317": "Rusty Screw",
+        "7097": "Burning Heart",
+        "7319": "Used Iron Plate",
+        "984": "Oridecon"
+      },
+      "condition": "50 Rusty Screw , 100 Burning Heart , 100 Used Iron Plate , 10 Oridecon"
+    },
+    {
+      "table": 7,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "13162": "Inferno"
+      },
+      "condition": "Inferno"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Gunslinger_Weapon_Quests",
+  "revision": 61154,
+  "fetched": "2026-12-26T18:16:37+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "68"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Gunslinger"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1000 Orc Claw , 1000 Skel-Bone"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "100,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Butcher"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "68"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Gunslinger"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "1 Butcher , 20 Coal , 1 Oridecon , 10 Steel , 2 Elunium , 30 of one of the following: Blind Sphere , Flare Sphere , Freezing Sphere , Lightning Sphere , Poison Sphere"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Butcher"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Gunslinger"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "70 Rusty Screw , 50 Used Iron Plate , 5 Oridecon"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "100,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Destroyer"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "56"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Gunslinger"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "70 Coal , 70 Steel , 3 Oridecon , 50 Rusty Screw , 5 Elunium"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "50,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Drifter"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Gunslinger"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "50 Coal , 50 Steel , 1 Oridecon , 20 Rusty Screw , 3 Elunium"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "30,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Garrison"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "55"
+      ],
+      [
+        "Requirements",
+        "Job Class",
+        "Gunslinger"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "30 Coal , 10 Steel , 10 Rusty Screw , 10 Emveretarcon , 1 Elunium"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Have a Garrison in inventory"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Garrison"
+      ]
+    ],
+    [
+      [
+        "Requirements",
+        "Job Class",
+        "Gunslinger"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "50 Rusty Screw , 100 Burning Heart , 100 Used Iron Plate , 10 Oridecon"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "200,000 Zeny"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Inferno"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "que_ng",
+      185,
+      180
+    ],
+    [
+      "einbroch",
+      136,
+      199
+    ],
+    [
+      "que_ng",
+      149,
+      178
+    ],
+    [
+      "que_ng",
+      187,
+      163
+    ]
+  ],
+  "entities": {
+    "item": {
+      "1043": "Orc Claw",
+      "932": "Skel-Bone",
+      "13158": "Butcher",
+      "1003": "Coal",
+      "984": "Oridecon",
+      "999": "Steel",
+      "985": "Elunium",
+      "13206": "Blind Sphere",
+      "13203": "Flare Sphere",
+      "13207": "Freezing Sphere",
+      "13204": "Lightning Sphere",
+      "13205": "Poison Sphere",
+      "13159": "Butcher",
+      "13102": "Crimson Bolt",
+      "7317": "Rusty Screw",
+      "7319": "Used Iron Plate",
+      "13160": "Destroyer",
+      "13157": "Drifter",
+      "13104": "Garrison",
+      "1011": "Emveretarcon",
+      "13105": "Garrison",
+      "7097": "Burning Heart",
+      "13162": "Inferno"
+    }
+  }
+}

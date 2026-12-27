@@ -1,0 +1,232 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Level 1 Ventus",
+      "anchor": "Level_1_Ventus"
+    },
+    {
+      "title": "Bonus Stats for Ventus",
+      "anchor": "Bonus_Stats_for_Ventus"
+    },
+    {
+      "title": "Gust",
+      "anchor": "Gust"
+    },
+    {
+      "title": "Wind Step",
+      "anchor": "Wind_Step"
+    },
+    {
+      "title": "Wind Slash",
+      "anchor": "Wind_Slash"
+    },
+    {
+      "title": "Level 2 Ventus",
+      "anchor": "Level_2_Ventus"
+    },
+    {
+      "title": "Bonus Stats for Ventus",
+      "anchor": "Bonus_Stats_for_Ventus_2"
+    },
+    {
+      "title": "Blast Mine",
+      "anchor": "Blast_Mine"
+    },
+    {
+      "title": "Wind Curtain",
+      "anchor": "Wind_Curtain"
+    },
+    {
+      "title": "Hurricane",
+      "anchor": "Hurricane"
+    },
+    {
+      "title": "Hurricane Attack",
+      "anchor": "Hurricane_Attack"
+    },
+    {
+      "title": "Level 3 Ventus",
+      "anchor": "Level_3_Ventus"
+    },
+    {
+      "title": "Bonus Stats for Ventus",
+      "anchor": "Bonus_Stats_for_Ventus_3"
+    },
+    {
+      "title": "Wild Storm",
+      "anchor": "Wild_Storm"
+    },
+    {
+      "title": "Zephyr",
+      "anchor": "Zephyr"
+    },
+    {
+      "title": "Typhoon Mist",
+      "anchor": "Typhoon_Mist"
+    },
+    {
+      "title": "Typhoon Mist Attack",
+      "anchor": "Typhoon_Mist_Attack"
+    },
+    {
+      "title": "Etymology",
+      "anchor": "Etymology"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Sorcerer",
+    "Spirit_Control",
+    "Varetyr_Spear",
+    "Elemental_Spirit_System",
+    "Wind",
+    "MATK",
+    "FLEE",
+    "ASPD",
+    "Movement_Speed",
+    "Electric_Walk",
+    "Psychic_Wave",
+    "Earth",
+    "Lightning_Bolt",
+    "Endow_Tornado",
+    "Whirlwind",
+    "Status_Effects"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/a/a0/Call_Ventus.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Call_Ventus.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/af/Call_Ventus_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Call_Ventus_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/992.png",
+      "alt": "992.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/992.png",
+      "alt": "992.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/996.png",
+      "alt": "996.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/43/El_Ventus_S.gif",
+      "alt": "",
+      "section": "Level 1 Ventus",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:El_Ventus_S.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/8d/El_Ventus_M.gif",
+      "alt": "",
+      "section": "Level 2 Ventus",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:El_Ventus_M.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/06/El_Ventus_L.gif",
+      "alt": "",
+      "section": "Level 3 Ventus",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:El_Ventus_L.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Call_Ventus",
+  "revision": 79082,
+  "fetched": "2026-12-26T18:26:30+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "3 (Selectable)"
+      ],
+      [
+        "",
+        "SP Cost",
+        "50 + (Skill Level × 50)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "(Skill Level) seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "1 minute"
+      ],
+      [
+        "",
+        "Duration",
+        "5 + (Skill Level × 5) minutes"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Catalyst",
+        "3, 6 Wind of Verdure or 1 Rough Wind"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "992": "Wind of Verdure",
+      "996": "Rough Wind",
+      "715": "Yellow Gemstone"
+    }
+  }
+}

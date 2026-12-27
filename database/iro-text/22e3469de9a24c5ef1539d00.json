@@ -1,0 +1,185 @@
+{
+  "url": "https://irowiki.org/wiki/Crystal_Impact",
+  "revision": 82406,
+  "history": "https://irowiki.org/wiki/Crystal_Impact?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Crystal Impact"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 70 + (10 × Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 4 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 6 seconds"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7~15x15"
+    ],
+    [
+      "tr",
+      "Property | Water"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Arch Mage Crystal Rain Lv. 3"
+    ],
+    [
+      "p",
+      "Crystal Impact (Alt: Crystal Impact) is a 4th class active skill available as Arch Mage."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Creates the powerful water wave from the ground under the caster feet to inflict Water elemental magical damage to all targets within the skill range."
+    ],
+    [
+      "li",
+      "Targets attacked by the water wave will take additional Water elemental magical damage after a while."
+    ],
+    [
+      "li",
+      "If you have Climax status active, the effect will change according to the Climax skill level."
+    ],
+    [
+      "tr",
+      "Level | Damage ( MATK ) | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 800% | 7x7"
+    ],
+    [
+      "tr",
+      "2 | 1,600% | 9x9"
+    ],
+    [
+      "tr",
+      "3 | 2,400% | 11x11"
+    ],
+    [
+      "tr",
+      "4 | 3,200% | 13x13"
+    ],
+    [
+      "tr",
+      "5 | 4,000% | 15x15"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [(Base_Damage + 5 × SPL) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h3",
+      "Climax Effect"
+    ],
+    [
+      "tr",
+      "Climax Level | Effect"
+    ],
+    [
+      "tr",
+      "1 | Apply a Crystal Impact buff to caster and surrounding party member / For 15 minutes, DEF+ 300, MDEF+ 100, increase Water magic damage and resistance to Water by 30%"
+    ],
+    [
+      "tr",
+      "2 | The initial hit now hit twice"
+    ],
+    [
+      "tr",
+      "3 | Increase initial damage by 50%"
+    ],
+    [
+      "tr",
+      "4 | Half initial damage but increase delayed damage by 150%"
+    ],
+    [
+      "tr",
+      "5 | Increase AoE to the whole screen, delayed damage now deal damage to 5x5 area surrounding the target"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "640031.png Solid Staff [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When enchanted with 311038.png Crystal Impact Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 10%."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

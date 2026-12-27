@@ -1,0 +1,109 @@
+{
+  "url": "https://irowiki.org/wiki/Mental_Charge",
+  "revision": 49042,
+  "history": "https://irowiki.org/wiki/Mental_Charge?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "For a pre-Renewal version of this article, click here."
+    ],
+    [
+      "tr",
+      "Mental Charge"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 3, fixed"
+    ],
+    [
+      "tr",
+      "SP Cost: | 100"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 + (Skill level × 5) minutes"
+    ],
+    [
+      "tr",
+      "Duration: | 1 + [(Skill level − 1) × 2] minutes"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Lif ) Evolved and Loyal"
+    ],
+    [
+      "p",
+      "Mental Charge (Alt: Mental Change) is a Homunculus exclusive active skill available to Lif."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Commands Lif to temporarily swap her mental power, causing her attacks use MATK instead ATK. This skill also increases Lif's VIT by 30 and INT by 20 per skill level. Upon skill effect end, Lif's HP and SP are reduced to 10."
+    ],
+    [
+      "tr",
+      "Level | VIT Boost | INT Boost | Duration | Cooldown"
+    ],
+    [
+      "tr",
+      "1 | 30 | 20 | 1m | 10m"
+    ],
+    [
+      "tr",
+      "2 | 60 | 40 | 3m | 15m"
+    ],
+    [
+      "tr",
+      "3 | 90 | 60 | 5m | 20m"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Despite the official description, this skill does not swap Lif's Max SP to Max HP, and her HP and SP aren't fully restored upon activating it."
+    ],
+    [
+      "li",
+      "Vaporizing Lif removes the effects of this skill, but it doesn't cause her HP and SP to be reduced to 10, effectively preventing it."
+    ],
+    [
+      "li",
+      "The VIT and INT bonuses do not affect Lif's Max HP, Max SP or Aid Potion's healing value, hence, the added VIT affects soft defense only. However, it does affect Healing Hands' healing value."
+    ],
+    [
+      "li",
+      "Due to the Homunculi's stat formula, the effect on Lif's MATK has been severely diminished (increases MATK by up to 80 as result). However, the effect on Lif's soft defense was improved (increases Soft DEF by up to 180 as result)."
+    ],
+    [
+      "h2",
+      "Known Bugs"
+    ],
+    [
+      "li",
+      "Lif's standard attacks are not using MATK."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

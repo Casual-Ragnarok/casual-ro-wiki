@@ -70,6 +70,7 @@ def populate(c,guides=None):
     c.execute('INSERT INTO metadata VALUES(?,?)',('rathena',pack(read(RA/'source.json'))))
     names=read('sources/item-zh.json')
     ids={}
+    mobs={}
     for table,kind in [('item_db_etc','item'),('item_db_equip','item'),('item_db_usable','item'),('mob_db','monster'),('skill_db','skill')]:
         for row in source(table):
             key=str(row['Id']);title=row.get('Description') or row.get('Name') or key
@@ -78,10 +79,18 @@ def populate(c,guides=None):
                 ids[row['AegisName']]=key
                 aliases+=names.get(key,[])
             if kind=='monster':
+                mobs[row['AegisName']]=key
                 for col in ['Drops','MvpDrops']:
                     for d in row.get(col,[]):
                         c.execute('INSERT INTO drops VALUES(?,?,?,?,?)',('ra',ids[d['Item']],key,str(d.get('Rate',0)),col))
             add('ra',kind,key,title,aliases,row)
+    c.execute('CREATE TABLE quest_drop(quest INTEGER, title TEXT, item TEXT, mob TEXT, rate INTEGER)')
+    for q in source('quest_db'):
+        for drop in q.get('Drops',[]):
+            c.execute('INSERT INTO quest_drop VALUES(?,?,?,?,?)',
+                      (q['Id'],q['Title'],ids[drop['Item']],mobs[drop['Mob']],drop['Rate']))
+    c.execute('CREATE INDEX by_quest_drop_item ON quest_drop(item)')
+    c.execute('CREATE INDEX by_quest_drop_mob ON quest_drop(mob)')
     for row in source('spawns'):
         c.execute('INSERT INTO spawns VALUES(?,?,?,?)',('ra',row['Map'],row['Monster'],pack(row)))
     for row in source('recipes'):
@@ -115,7 +124,7 @@ def populate(c,guides=None):
         aliases=r['aliases']+[r['title'].removesuffix('转职')]
         for route in r.get('walkthroughs',[]):
             if route['source'].startswith('本服流程'):
-                aliases.extend([route['file'],*route.get('relatedFiles',[])])
+                aliases.extend(['本服'+route['title'],route['file'],*route.get('relatedFiles',[])])
         if 'reading' in r:
             for variant in c.execute('SELECT blocks,zh FROM iro_reading WHERE id=?',(r['id'],)).fetchone():
                 terms+=' '+' '.join(json.loads(variant))

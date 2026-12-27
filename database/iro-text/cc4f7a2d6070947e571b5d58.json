@@ -1,0 +1,353 @@
+{
+  "url": "https://irowiki.org/wiki/Sonic_Wave",
+  "revision": 83364,
+  "history": "https://irowiki.org/wiki/Sonic_Wave?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Sonic Wave"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30 + (Skill Level × 3)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 1.75 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 7~11 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Rune Knight ) Enchant Blade Lv. 3"
+    ],
+    [
+      "p",
+      "Sonic Wave (Alt: Sonic Wave) is a 3rd class offensive skill available as Rune Knight."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Slams the equipped weapon into the ground to unleash a shockwave toward the single target for ranged physical damage. The skill can trigger critical damage based on user's crit status, but only half of the critical damage bonus is applied."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Range | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 1,200% | 7 | 33"
+    ],
+    [
+      "tr",
+      "2 | 1,350% | 7 | 36"
+    ],
+    [
+      "tr",
+      "3 | 1,500% | 8 | 39"
+    ],
+    [
+      "tr",
+      "4 | 1,650% | 8 | 42"
+    ],
+    [
+      "tr",
+      "5 | 1,800% | 9 | 45"
+    ],
+    [
+      "tr",
+      "6 | 1,950% | 9 | 48"
+    ],
+    [
+      "tr",
+      "7 | 2,100% | 10 | 51"
+    ],
+    [
+      "tr",
+      "8 | 2,250% | 10 | 54"
+    ],
+    [
+      "tr",
+      "9 | 2,400% | 11 | 57"
+    ],
+    [
+      "tr",
+      "10 | 2,550% | 11 | 60"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = (Base_Damage × BaseLv ÷ 100)"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h5",
+      "Equipment"
+    ],
+    [
+      "li",
+      "5899.png Black Ribbon [1]"
+    ],
+    [
+      "li",
+      "If upgrade level is +9 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "21038.png Oriental Sword [2]"
+    ],
+    [
+      "li",
+      "For every 3 upgrade levels, increases damage by 10%."
+    ],
+    [
+      "li",
+      "600023.png Oriental Sword LT [2]"
+    ],
+    [
+      "li",
+      "When refine level 7 or more, increases Sonic Wave and Storm Blast damage by 20%"
+    ],
+    [
+      "li",
+      "When refine level 11 or more higher increases Sonic Wave and Storm Blast damage by an additional 20%."
+    ],
+    [
+      "li",
+      "600009.png Awakened Onimaru [2]"
+    ],
+    [
+      "li",
+      "increase damage of Sonic Wave by 10% per 3 refine rates."
+    ],
+    [
+      "li",
+      "21052.png Vernan [2]"
+    ],
+    [
+      "li",
+      "+11 Effect: Sonic Wave cooldown -1.5 sec."
+    ],
+    [
+      "li",
+      "490113.png Jasper Ring [1]"
+    ],
+    [
+      "li",
+      "Increase damage by 1% per 3 base level."
+    ],
+    [
+      "li",
+      "28595.png Blue Dragon Ring [1]"
+    ],
+    [
+      "li",
+      "When equipped by Swordsman class, MHP + 7% and Sonic Wave skill damage by 50%."
+    ],
+    [
+      "h5",
+      "Shadow Armor"
+    ],
+    [
+      "li",
+      "24288.png Rune Knight Shadow Weapon"
+    ],
+    [
+      "li",
+      "Increases Sonic Wave damage by 20%."
+    ],
+    [
+      "li",
+      "For every upgrade level, increases Sonic Wave damage by an additional 5%."
+    ],
+    [
+      "li",
+      "24440.png Sonic Shadow Armor"
+    ],
+    [
+      "li",
+      "Increase damage of Sonic Wave by 5%."
+    ],
+    [
+      "li",
+      "Increase damage of Sonic Wave by 2% per 2 refine rates."
+    ],
+    [
+      "li",
+      "24442.png Sonic Shadow Shoes"
+    ],
+    [
+      "li",
+      "Decrease SP consumption of Sonic Wave by 2%."
+    ],
+    [
+      "li",
+      "Decrease SP consumption of Sonic Wave by 1% per 2 refine rates."
+    ],
+    [
+      "li",
+      "24441.png Sonic Shadow Shield"
+    ],
+    [
+      "li",
+      "When equipped with Sonic Shadow Armor and Shoes, increase Sonic Wave's damage equivalent to the sum of refine rates."
+    ],
+    [
+      "h5",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "21052.png Vernan [2] + 400078.png Biolab Aries Crown [1]"
+    ],
+    [
+      "li",
+      "increases Sonic Wave damage by 12% per refine rate of Vernan."
+    ],
+    [
+      "li",
+      "470255.png Zodiac Boots (Swordman) [1] + 29594.png Seyren's Memory"
+    ],
+    [
+      "li",
+      "Reduce Sonic Wave cooldown by 0.5 seconds."
+    ],
+    [
+      "li",
+      "21052.png Vernan [2] + 29594.png Seyren's Memory"
+    ],
+    [
+      "li",
+      "Sonic Wave damage +5% for every 3 Vernan upgrade levels"
+    ],
+    [
+      "li",
+      "450086.png Grace Breath Armor [1] + 490206.png Noblesse Oblige [1]"
+    ],
+    [
+      "li",
+      "For every 2 base level, increase Ignition Break and Sonic Wave damage by 1% up to level 240."
+    ],
+    [
+      "li",
+      "Peuz's Set - Increases damage by 100%"
+    ],
+    [
+      "h5",
+      "Enchantment"
+    ],
+    [
+      "li",
+      "310518.png Wolf Orb (Hundred Wave)"
+    ],
+    [
+      "li",
+      "Increase Sonic Wave by 15%."
+    ],
+    [
+      "li",
+      "When refine level is 7 or higher, increase Sonic Wave and by additional 15%."
+    ],
+    [
+      "li",
+      "When refine level is 9 or higher, increase Sonic Wave damage by additional 15%."
+    ],
+    [
+      "li",
+      "When refine level is 11 or higher, increase Sonic Wave damage by additional 15%"
+    ],
+    [
+      "li",
+      "310128.png Automatic Orb (Wave Break)"
+    ],
+    [
+      "li",
+      "Sonic Wave damage +15%"
+    ],
+    [
+      "li",
+      "When refined to +7 or higher, additional Sonic Wave damage +3%"
+    ],
+    [
+      "li",
+      "When refined to +11 or higher, Sonic Wave damage +7%"
+    ],
+    [
+      "h3",
+      "Bestowed From"
+    ],
+    [
+      "li",
+      "600009.png Awakened Onimaru [2], 21038.png Oriental Sword [2], 600023.png Oriental Sword LT [2]"
+    ],
+    [
+      "li",
+      "When refined to +9 or higher, when melee physical attack, adds a chance to autocast Sonic Wave lv 2. (If you have learned a higher level, activate it according to the level you have learned)"
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved, Cooldown Lowered, Delay Lowered."
+    ],
+    [
+      "li",
+      "New Damage: (1050 + (150 x SkillLevel))%"
+    ],
+    [
+      "li",
+      "Old Cooldown: 2 seconds"
+    ],
+    [
+      "li",
+      "New Cooldown: 1.75 seconds"
+    ],
+    [
+      "li",
+      "Old Delay: 1 second"
+    ],
+    [
+      "li",
+      "New Delay 0.5 second"
+    ]
+  ]
+}

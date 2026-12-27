@@ -1,0 +1,745 @@
+{
+  "url": "https://irowiki.org/wiki/Metallic_Sound",
+  "revision": 81415,
+  "history": "https://irowiki.org/wiki/Metallic_Sound?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Metallic Sound"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 60 + (Skill Level × 2)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [0.5 + (Skill Level × 0.5)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 2.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Maestro / Wanderer Reverberation Lv. 5"
+    ],
+    [
+      "p",
+      "Metallic Sound (Alt: Metallic Sound) is a 3rd class offensive skill available as Maestro and Wanderer."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Emits a loud, high pitched sound to a single target to inflict Neutral property magic damage. Sleeping and deeply sleeping targets will take 150% of the damage. The damage of this skill is greatly affected by Voice Lessons."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Hits Inflicted | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 120% | 2 | 62"
+    ],
+    [
+      "tr",
+      "2 | 240% | 64"
+    ],
+    [
+      "tr",
+      "3 | 360% | 76"
+    ],
+    [
+      "tr",
+      "4 | 480% | 68"
+    ],
+    [
+      "tr",
+      "5 | 600% | 70"
+    ],
+    [
+      "tr",
+      "6 | 720% | 72"
+    ],
+    [
+      "tr",
+      "7 | 840% | 74"
+    ],
+    [
+      "tr",
+      "8 | 960% | 76"
+    ],
+    [
+      "tr",
+      "9 | 1,080% | 78"
+    ],
+    [
+      "tr",
+      "10 | 1,200% | 80"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [{Base_Damage + (Voice_Lessons_Lv x 60)} × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The hits inflicted by this skill do not affect total damage. They only affect its divisibility, which is rounded down."
+    ],
+    [
+      "li",
+      "Enemies that are sleeping deeply already take 150% of the damage normally. With this skill, they would take 225% of the damage. As this skill inflicts damage in one bundle, Lex Aeterna affects the entire result."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "5963.png Wing Headphone [1]"
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "19485.png Circlet of Time(WandererMaestro) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 20%"
+    ],
+    [
+      "li",
+      "400228.png Helm of Faith(Minstrel&Wanderer) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with -"
+    ],
+    [
+      "li",
+      "Bard"
+    ],
+    [
+      "li",
+      "570018.png Adulter Fides Harp [2]"
+    ],
+    [
+      "li",
+      "570020.png Vivatus Fides Harp [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of the weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "Dancer"
+    ],
+    [
+      "li",
+      "580018.png Adulter Fides Ribbon [2]"
+    ],
+    [
+      "li",
+      "580020.png Vivatus Fides Ribbon [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of the weapon, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "480455.png Loud Park [1]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 50%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 50%"
+    ],
+    [
+      "li",
+      "15364.png Ceres Leather Armor [1]"
+    ],
+    [
+      "li",
+      "If refine level is +12 or higher, increases damage by 30%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "h5",
+      "Whip"
+    ],
+    [
+      "li",
+      "580002.png Barbed Wire Whip [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%"
+    ],
+    [
+      "li",
+      "580009.png Awakened Barbed Wire Whip [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 10%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%"
+    ],
+    [
+      "li",
+      "580005.png Pigritia Spark [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 2 seconds"
+    ],
+    [
+      "li",
+      "26212.png Heart Whip [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 2 second"
+    ],
+    [
+      "li",
+      "26216.png Royal Whip [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second"
+    ],
+    [
+      "li",
+      "580018.png Adulter Fides Ribbon [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2 seconds"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%"
+    ],
+    [
+      "li",
+      "580027.png Barbed Wire Whip-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2 seconds"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "580020.png Vivatus Fides Ribbon [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2 seconds"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%"
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%"
+    ],
+    [
+      "h5",
+      "Instrument"
+    ],
+    [
+      "li",
+      "570002.png Trumpet Shell [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%"
+    ],
+    [
+      "li",
+      "570009.png Awakened Trumpet Shell [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 10%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%"
+    ],
+    [
+      "li",
+      "570005.png Pigritia Wave [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 2 seconds"
+    ],
+    [
+      "li",
+      "32107.png Black Circle [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 2 seconds"
+    ],
+    [
+      "li",
+      "32111.png Royal Cello [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second"
+    ],
+    [
+      "li",
+      "570018.png Adulter Fides Harp [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2 seconds"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%"
+    ],
+    [
+      "li",
+      "570027.png Trumpet Shell-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2 seconds"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "570020.png Vivatus Fides Harp [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2 seconds"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%"
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%"
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "450258.png Legendary Performer Manteau [1]"
+    ],
+    [
+      "li",
+      "When learned ReverberationLv. 5, increases damage by 25%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%"
+    ],
+    [
+      "li",
+      "If refine level is +12 or higher, increases damage by 75%"
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher and grade A, increases damage by 60%"
+    ],
+    [
+      "li",
+      "20969.png Rainbow Muffler"
+    ],
+    [
+      "li",
+      "When learned Frigg's SongLv. 5 or higher, reduces cooldown by 0.2 seconds"
+    ],
+    [
+      "li",
+      "For every level of Gloomy Shyness learned, increases damage by 4%"
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "22198.png Traveler Shoes"
+    ],
+    [
+      "li",
+      "When learned Frigg's SongLv. 5 or higher, reduces cooldown by 0.2 seconds"
+    ],
+    [
+      "li",
+      "For every level of Gloomy Shyness learned -"
+    ],
+    [
+      "li",
+      "Increases damage by 10%"
+    ],
+    [
+      "li",
+      "Reduces variable cast time by 10%"
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "2899.png Sound Amplifier [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 150%"
+    ],
+    [
+      "li",
+      "Increases SP cost by 60"
+    ],
+    [
+      "li",
+      "28411.png Emerald Earrings [1]"
+    ],
+    [
+      "li",
+      "For every 5 base levels -"
+    ],
+    [
+      "li",
+      "Increases damage by 2%"
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 1%"
+    ],
+    [
+      "li",
+      "490141.png Metal Pick [1]"
+    ],
+    [
+      "li",
+      "For every 3 base levels, increases damage by 1%"
+    ],
+    [
+      "li",
+      "Increases SP cost by 60"
+    ],
+    [
+      "li",
+      "490553.png Divine Bell [1]"
+    ],
+    [
+      "li",
+      "For every level of Great Echo learned, increases damage by 30%."
+    ],
+    [
+      "li",
+      "When learned Dances with WargsLv. 5, reduce Variable Casting Time by 50%."
+    ],
+    [
+      "h4",
+      "Cards"
+    ],
+    [
+      "li",
+      "27108.png Singing Ferre Card"
+    ],
+    [
+      "li",
+      "When equipped with 27107.png Playing Ferre Card, increases damage by 50%."
+    ],
+    [
+      "h4",
+      "Enchants"
+    ],
+    [
+      "li",
+      "310160.png Automatic Orb (Metallic Echo)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310549.png Wolf Orb (Sound Metal)"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Shadows"
+    ],
+    [
+      "li",
+      "24506.png Metallic Shadow Armor"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24508.png Metallic Shadow Shoes"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 2%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, reduces SP cost by 1%."
+    ],
+    [
+      "li",
+      "24506.png Metallic Shadow Armor, 24507.png Metallic Shadow Shield and 24508.png Metallic Shadow Shoes"
+    ],
+    [
+      "li",
+      "For every collective refine levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Costumes"
+    ],
+    [
+      "li",
+      "311006.png Wanderer Maestro Stone (Middle)"
+    ],
+    [
+      "li",
+      "For every level of Circle of Nature learned, reduces cooldown by 0.1 seconds."
+    ],
+    [
+      "li",
+      "310265.png Wanderer Maestro Stone II (Garment)"
+    ],
+    [
+      "li",
+      "When equipped with -"
+    ],
+    [
+      "li",
+      "311005.png Wanderer Maestro Stone (Upper), increases damage by 10%"
+    ],
+    [
+      "li",
+      "310268.png Minstrel Gypsy Stone II (Lower), increases damage by 20%"
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Changed Skill Preq to Reverberation Lv5."
+    ]
+  ]
+}

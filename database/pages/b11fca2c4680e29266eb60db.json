@@ -1,0 +1,182 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "Items",
+      "anchor": "Items"
+    },
+    {
+      "title": "Headgear",
+      "anchor": "Headgear"
+    },
+    {
+      "title": "Weapon",
+      "anchor": "Weapon"
+    },
+    {
+      "title": "Garment",
+      "anchor": "Garment"
+    },
+    {
+      "title": "Shoes",
+      "anchor": "Shoes"
+    },
+    {
+      "title": "Accessory",
+      "anchor": "Accessory"
+    },
+    {
+      "title": "Card",
+      "anchor": "Card"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Acolyte",
+    "Super_Novice",
+    "Heal",
+    "Mercenary_System",
+    "Stats",
+    "Aspd",
+    "Movement_Speed",
+    "Novice"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/5/50/Increase_AGI.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Increase_AGI.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/14/Increase_AGI_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Increase_AGI_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/62/I_IncreaseAgility.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_IncreaseAgility.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/12291.png",
+      "alt": "12291.png",
+      "section": "Items",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Increase_AGI",
+  "revision": 80055,
+  "fetched": "2026-12-26T18:41:07+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "15 + (Skill Level × 3)"
+      ],
+      [
+        "",
+        "HP Cost",
+        "15"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "0.2 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "0.8 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "40 + (Skill Level × 20) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Any entity"
+      ],
+      [
+        "",
+        "Range",
+        "9 cells"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "22899": "City Map",
+      "12414": "Guarana Candy",
+      "12291": "Mysterious PET Bottle",
+      "5378": "Bunny Top Hat",
+      "5778": "Turkey On Your Head [1]",
+      "1974": "Carrot Whip",
+      "20805": "Increase AGI Amistr Bag",
+      "2444": "Glorious Shoes",
+      "22207": "Imperial Boots",
+      "2821": "Acolyte Manual",
+      "28354": "City Map [1]",
+      "28501": "Kirin Horn [1]",
+      "4420": "Muscipular Card",
+      "4294": "Quve Card",
+      "4532": "Wild Rider Card"
+    }
+  }
+}

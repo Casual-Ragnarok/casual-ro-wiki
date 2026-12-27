@@ -36,7 +36,14 @@ def add_walkthroughs(c, rows):
     # Keep source tables intact and point both regional pages at a single local route.
     for code,name in enumerate(('Swordman','Mage','Archer','Acolyte','Merchant','Thief'),1):
         by_id['iro.link.'+name+'_Job_Change_Guide']['relatedRoute']='kr.job.'+str(code)
-    for code,name in {11:'Hunter',12:'Assassin',14:'Crusader',18:'Alchemist',19:'Bard',4047:'TaeKwon_Master'}.items():
+    for code,name in {11:'Hunter',12:'Assassin',14:'Crusader',16:'Sage',18:'Alchemist',19:'Bard',4047:'TaeKwon_Master'}.items():
+        by_id['iro.link.'+name+'_Job_Change_Guide']['relatedRoute']='kr.job.'+str(code)
+    for code, name in {
+        23:'Super_Novice',7:'Knight',8:'Priest',9:'Wizard',10:'Blacksmith',15:'Monk',17:'Rogue',
+        20:'Dancer',4049:'Soul_Linker',4054:'Rune_Knight',4055:'Warlock',4056:'Ranger',4057:'Arch_Bishop',
+        4058:'Mechanic',4059:'Guillotine_Cross',4066:'Royal_Guard',4067:'Sorcerer',4068:'Maestro',
+        4069:'Wanderer',4070:'Sura',4071:'Geneticist',4072:'Shadow_Chaser',4215:'Rebel'
+    }.items():
         by_id['iro.link.'+name+'_Job_Change_Guide']['relatedRoute']='kr.job.'+str(code)
     by_id['iro.link.Rebirth']['relatedRoute']='iro.link.Rebirth_Walkthrough'
     for row in rows:

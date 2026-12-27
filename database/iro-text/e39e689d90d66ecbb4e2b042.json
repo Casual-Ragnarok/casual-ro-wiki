@@ -1,0 +1,225 @@
+{
+  "url": "https://irowiki.org/wiki/Hawk_Boomerang",
+  "revision": 86259,
+  "history": "https://irowiki.org/wiki/Hawk_Boomerang?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Hawk Boomerang"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 80"
+    ],
+    [
+      "tr",
+      "AP Cost: | 12"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 3 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.15 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 15 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Windhawk ) Hawk Rush Lv. 5"
+    ],
+    [
+      "p",
+      "Hawk Boomerang is a 4th class offensive skill available to Windhawks."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Instructs your Hawk to strike an enemy once from afar like the piercing blow from a sword before returning to you."
+    ],
+    [
+      "p",
+      "Inflicts Ranged Physical damage on a target enemy that hits once at the cost of 12 AP per cast."
+    ],
+    [
+      "li",
+      "This skill has a chance to inflict Critical damage, which applies half of the player's total Critical Damage bonus."
+    ],
+    [
+      "li",
+      "This skills deals +50% more damage against Brute and Fish monsters."
+    ],
+    [
+      "li",
+      "Damage increases additionally depending on the player's Base Level and CON, as well as your level of Nature's Friend."
+    ],
+    [
+      "li",
+      "This skill can only be activated and used when equipped with a Bow and your Hawk has been summoned."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Base Damage vs. Brute/Fish (ATK)"
+    ],
+    [
+      "tr",
+      "1 | 600% | 900%"
+    ],
+    [
+      "tr",
+      "2 | 1200% | 1800%"
+    ],
+    [
+      "tr",
+      "3 | 1800% | 2700%"
+    ],
+    [
+      "tr",
+      "4 | 2400% | 3600%"
+    ],
+    [
+      "tr",
+      "5 | 3000% | 4500%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + (CON × 10)) × (1 + Nature's Friend Level × 0.1) × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h2",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill is forced neutral."
+    ],
+    [
+      "li",
+      "Even though not stated in the skill description, this skill can be improved further by leveling up Nature's Friend. Each level of this passive skill increases the overall damage of Hawk Boomerang by 10%."
+    ],
+    [
+      "li",
+      "This skill is affected by ATK multipliers such as size, race, ranged, etc."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400506.png Altair Hat [1] - For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450360.png Alpha Beast Armor [1] - Grade B: Increases damage by 200%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 11th, 2024"
+    ],
+    [
+      "li",
+      "AP Cost reduced:"
+    ],
+    [
+      "li",
+      "Old: 50 AP"
+    ],
+    [
+      "li",
+      "New: 15 AP"
+    ],
+    [
+      "li",
+      "30 seconds Cooldown removed."
+    ],
+    [
+      "li",
+      "July 8th, 2025 (Mass Skill Rebalance)"
+    ],
+    [
+      "li",
+      "Increase base damage from 2500% ATK to 3000% ATK based on Level 5."
+    ],
+    [
+      "li",
+      "SP Cost reduced:"
+    ],
+    [
+      "li",
+      "Old: 120"
+    ],
+    [
+      "li",
+      "New: 80"
+    ],
+    [
+      "li",
+      "AP Cost reduced:"
+    ],
+    [
+      "li",
+      "Old: 15 AP"
+    ],
+    [
+      "li",
+      "New: 12 AP"
+    ],
+    [
+      "li",
+      "0.15 seconds Cooldown added."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Bullets",
+    "Coin_Flip",
+    "Rebel",
+    "Rich%27s_Coin",
+    "ATK",
+    "Kyrie_Eleison",
+    "Max_HP",
+    "Holy_Light",
+    "Perfect_Dodge"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/9/99/Platinum_Altar.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Platinum_Altar.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Platinum_Altar_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Platinum_Altar",
+  "revision": 67029,
+  "fetched": "2026-12-26T18:31:26+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "16 + (Skill Level × 4)"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "[15 + (Skill Level × 15)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Ammunition",
+        "1 Silver Bullet or Purifying Bullet"
+      ],
+      [
+        "",
+        "Coins ",
+        "All"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "13222": "Silver Bullet",
+      "13221": "Purifying Bullet"
+    }
+  }
+}

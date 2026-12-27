@@ -1,0 +1,197 @@
+{
+  "url": "https://irowiki.org/wiki/Dragonic_Breath",
+  "revision": 83892,
+  "history": "https://irowiki.org/wiki/Dragonic_Breath?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Dragonic Breath"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 58 + (Skill Level × 3)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.15 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7×7~9×9"
+    ],
+    [
+      "tr",
+      "AP Generated: | 2"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Rune Knight Dragon Breath Lv. 10 Dragon Water Breath Lv. 10"
+    ],
+    [
+      "p",
+      "Dragonic Breath is a 4th class offensive skill available as Dragon Knight."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Command your dragon to breath extremely hot fire onto target enemy, dealing 2 hits of damage to them and all enemies in the area around them."
+    ],
+    [
+      "li",
+      "This skill bypasses Hard DEF and Soft DEF"
+    ],
+    [
+      "li",
+      "Inflicts Ranged Physical Damage to the target and surrounding enemies."
+    ],
+    [
+      "li",
+      "Damage is increased by Max HP and Max SP."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 400% | 7x7"
+    ],
+    [
+      "tr",
+      "2 | 700%"
+    ],
+    [
+      "tr",
+      "3 | 1,100%"
+    ],
+    [
+      "tr",
+      "4 | 1,450%"
+    ],
+    [
+      "tr",
+      "5 | 1,800%"
+    ],
+    [
+      "tr",
+      "6 | 2,150% | 9x9"
+    ],
+    [
+      "tr",
+      "7 | 2,500%"
+    ],
+    [
+      "tr",
+      "8 | 2,850%"
+    ],
+    [
+      "tr",
+      "9 | 3,200%"
+    ],
+    [
+      "tr",
+      "10 | 3,550%"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = [(Base_Damage + (MaxHP × 0.00625 + MaxSP × 0.0125) × Skill_Level + 7 × POW) × BaseLv ÷ 100]%"
+    ],
+    [
+      "p",
+      "During Dragonic Aura:"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = [(Base_Damage + (MaxHP × 0.00875 + MaxSP × 0.0175) × Skill_Level + 7 × POW) × BaseLv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "630027.png Jupiter Spear [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400374.png Crown of Good and Evil (Dragon Knight) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 312014.png Good Spell, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When enchanted with 312449.png Good Vigor (Dragon Knight), increases damage by 20%."
+    ]
+  ]
+}

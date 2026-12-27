@@ -1,0 +1,32 @@
+{
+  "revision": 82328,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "灵流",
+    "类型 : | 攻击性技能",
+    "级别 : | 5",
+    "AP成本 : | 5",
+    "可变的铸造时间 | 3 seconds",
+    "冷却时间 | 1秒钟",
+    "目标: | 敌人",
+    "范围 : | 魔术",
+    "影响领域 | 5x5~7x7",
+    "财产 | 中立",
+    "先决条件",
+    "元素支配者 Magic Book Mastery Lv. 5 Diamond Storm Lv. 3 Conflagration Lv. 3 Lightning Land Lv. 3 Terra Drive Lv. 3 Venom Swamp Lv. 3",
+    "Psychic Stream (Alt: Psychic Stream) is a 4th class active skill available as 元素支配者.",
+    "效果",
+    "混合到玛娜的流中,立即向目标传送,处理中立元素魔法对目标及附近敌人的破坏.",
+    "如果铸造者处于能量合煤效应下,则技能不能使用.",
+    "等级 | 基地损坏(MATK) | 影响领域",
+    "1 | 4,500% | 5x5",
+    "2 | 8,000%",
+    "3 | 11,500%",
+    "4 | 15,000% | 7x7",
+    "5 | 18,500%",
+    "损坏(MATK)=[(Base_Damage+5 x SPL)×Base_Lv ×××100]%",
+    "外部",
+    "由",
+    "TBA 传统协会"
+  ]
+}

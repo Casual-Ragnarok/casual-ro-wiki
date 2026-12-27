@@ -1,0 +1,230 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Level 1 Agni",
+      "anchor": "Level_1_Agni"
+    },
+    {
+      "title": "Bonus Stats for Agni",
+      "anchor": "Bonus_Stats_for_Agni"
+    },
+    {
+      "title": "Pyrotechnic",
+      "anchor": "Pyrotechnic"
+    },
+    {
+      "title": "Circle of Fire",
+      "anchor": "Circle_of_Fire"
+    },
+    {
+      "title": "Fire Arrow",
+      "anchor": "Fire_Arrow"
+    },
+    {
+      "title": "Level 2 Agni",
+      "anchor": "Level_2_Agni"
+    },
+    {
+      "title": "Bonus Stats for Agni",
+      "anchor": "Bonus_Stats_for_Agni_2"
+    },
+    {
+      "title": "Heater",
+      "anchor": "Heater"
+    },
+    {
+      "title": "Fire Cloak",
+      "anchor": "Fire_Cloak"
+    },
+    {
+      "title": "Fire Bomb",
+      "anchor": "Fire_Bomb"
+    },
+    {
+      "title": "Fire Bomb Attack",
+      "anchor": "Fire_Bomb_Attack"
+    },
+    {
+      "title": "Level 3 Agni",
+      "anchor": "Level_3_Agni"
+    },
+    {
+      "title": "Bonus Stats for Agni",
+      "anchor": "Bonus_Stats_for_Agni_3"
+    },
+    {
+      "title": "Tropic",
+      "anchor": "Tropic"
+    },
+    {
+      "title": "Fire Mantle",
+      "anchor": "Fire_Mantle"
+    },
+    {
+      "title": "Fire Wave",
+      "anchor": "Fire_Wave"
+    },
+    {
+      "title": "Fire Wave Attack",
+      "anchor": "Fire_Wave_Attack"
+    },
+    {
+      "title": "Etymology",
+      "anchor": "Etymology"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Sorcerer",
+    "Spirit_Control",
+    "Warmer",
+    "Elemental_Spirit_System",
+    "Fire",
+    "ATK",
+    "Stats",
+    "Fire_Bolt",
+    "Fire_Wall",
+    "Fire_Walk",
+    "Psychic_Wave",
+    "Water",
+    "Endow_Blaze",
+    "Volcano"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/5/56/Call_Agni.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Call_Agni.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/f3/Call_Agni_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Call_Agni_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/990.png",
+      "alt": "990.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/990.png",
+      "alt": "990.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/994.png",
+      "alt": "994.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9e/El_Agni_S.gif",
+      "alt": "",
+      "section": "Level 1 Agni",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:El_Agni_S.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/63/El_Agni_M.gif",
+      "alt": "",
+      "section": "Level 2 Agni",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:El_Agni_M.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6a/El_Agni_L.gif",
+      "alt": "",
+      "section": "Level 3 Agni",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:El_Agni_L.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Call_Agni",
+  "revision": 79081,
+  "fetched": "2026-12-26T18:26:23+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "3 (Selectable)"
+      ],
+      [
+        "",
+        "SP Cost",
+        "50 + (Skill Level × 50)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "(Skill Level) seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "1 minute"
+      ],
+      [
+        "",
+        "Duration",
+        "5 + (Skill Level × 5) minutes"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Catalyst",
+        "3, 6 Red Blood or 1 Flame Heart"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "990": "Red Blood",
+      "994": "Flame Heart",
+      "715": "Yellow Gemstone"
+    }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "url": "https://irowiki.org/wiki/Earth_Grave",
+  "revision": 69884,
+  "history": "https://irowiki.org/wiki/Earth_Grave?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Earth Grave"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 28 + (Skill Level × 4)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 2 − (Skill Level × 0.2) seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2 + (Skill Level × 0.2) seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7 ~ 9x9"
+    ],
+    [
+      "tr",
+      "Property | Earth"
+    ],
+    [
+      "tr",
+      "Status | Bleeding"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Sage ) Earth Spike Lv. 5"
+    ],
+    [
+      "p",
+      "Earth Grave (Alt: Earth Grave) is a 3rd class offensive skill available as Sorcerer."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Summons spears of solid earth from underneath a targeted location that will inflict Earth property magic damage to all enemies within the Area of Effect and knock off their hiding/cloaking status. It has a chance of leaving enemies bleeding. The damage is greatly affected by Endow Quake."
+    ],
+    [
+      "tr",
+      "Level | Area of Effect | Bleeding | Cast Time (Fix + Var) | SP Cost"
+    ],
+    [
+      "tr",
+      "Chance | Duration"
+    ],
+    [
+      "tr",
+      "1 | 7x7 | 5% | 8s | (1.8 + 2.2)s | 32"
+    ],
+    [
+      "tr",
+      "2 | 10% | 11s | (1.6 + 2.4)s | 36"
+    ],
+    [
+      "tr",
+      "3 | 15% | 14s | (1.4 + 2.6)s | 40"
+    ],
+    [
+      "tr",
+      "4 | 9x9 | 20% | 17s | (1.2 + 2.8)s | 44"
+    ],
+    [
+      "tr",
+      "5 | 25% | 20s | (1.0 + 3.0)s | 48"
+    ],
+    [
+      "pre",
+      "Damage (MATK)% = [{(SkillLv + 2) × INT + EndowQuake_Lv × 300} × ( BaseLv ÷ 100 )]"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of 3 hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Celine's Brooch & Evil Spirit Glove Set: Level 1; 2% chance to autocast on target when performing a physical attack."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "King of Spirit Circlet:"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If Warmer is level 5, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "If upgrade level is +7 or higher, increases damage by an additional 15%."
+    ],
+    [
+      "li",
+      "If upgrade level is +9 or higher, increases damage by an additional 25%."
+    ],
+    [
+      "li",
+      "Shadow Staff [2] - For every 3 upgrade levels, increase damage by 12%."
+    ],
+    [
+      "li",
+      "Spirit King's Ring [1]:"
+    ],
+    [
+      "li",
+      "Increases damage by 1% every 8 Base Levels."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "Illusion Muffler & Illusion Staff of Bordeaux Set - If Illusion Muffler and Illusion Staff of Bordeaux upgrade level is +7 or higher, increases damage﻿ by 40%."
+    ],
+    [
+      "li",
+      "Level 2 Tera on Passive Mode."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Old: [{(Skill_Lv × INT) + (EndowQuake_Lv × 200)} × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "New: [{(Skill_Lv + 2) × INT + EndowQuake_Lv × 300} × (BaseLv ÷ 100)]%"
+    ]
+  ]
+}

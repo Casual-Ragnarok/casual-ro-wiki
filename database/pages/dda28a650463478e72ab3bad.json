@@ -1,0 +1,106 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Effects",
+    "Status_Icons",
+    "Rogue",
+    "Divest_Shield",
+    "Stalker",
+    "Monster",
+    "Stats",
+    "Boss_Protocol"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/b/b9/Divest_Armor.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Divest_Armor.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c7/Divest_Armor_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Divest_Armor_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/dd/I_DivestArmor.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_DivestArmor.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Divest_Armor",
+  "revision": 51724,
+  "fetched": "2026-12-26T18:28:50+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "15 + (Skill Level × 2)"
+      ],
+      [
+        "",
+        "Cast Time",
+        "0.5 + (Skill Level × 0.2) second"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "60 + (Skill Level × 15) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Range",
+        "Melee"
+      ],
+      [
+        "",
+        "Status",
+        "Divest (Armor)"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {}
+}

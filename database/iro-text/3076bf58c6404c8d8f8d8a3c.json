@@ -1,0 +1,153 @@
+{
+  "url": "https://irowiki.org/wiki/Song_of_Destruction",
+  "revision": 66114,
+  "history": "https://irowiki.org/wiki/Song_of_Destruction?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "tr",
+      "Song of Destruction"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | ?"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [(Skill Level × 0.5) − 0.5] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | (Skill Level + 5) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 10 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 9x9 ~ 15x15"
+    ],
+    [
+      "tr",
+      "Weapon : | Instrument or Whip"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Maestro & Wanderer ) Saturday Night Fever Lv. 3, Sinking Melody Lv. 3"
+    ],
+    [
+      "p",
+      "Song of Destruction (Alt: Sound of Destruction) is a 3rd class offensive chorus skill available as Maestro and Wanderer."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Performs a nullifying chorus on a targeted location that may silence the performance of all other performers within its area of effect, inflicting piercing damage and stunning them. The more performers are in the party, the higher effects this skill will have. Requires the performers to wield an instrument or whip. This skill can only be used in PvP environment."
+    ],
+    [
+      "tr",
+      "Level | Base Chance of Effect | Base Damage | Area of Effect | Cast Time (Fix + Var) | Cooldown"
+    ],
+    [
+      "tr",
+      "1 | 4% | 1,000 | 9x9 | (0.5 + 0.0)s | 6s"
+    ],
+    [
+      "tr",
+      "2 | 8% | 2,000 | (0.5 + 0.5)s | 7s"
+    ],
+    [
+      "tr",
+      "3 | 12% | 3,000 | 11x11 | (0.5 + 1.0)s | 8s"
+    ],
+    [
+      "tr",
+      "4 | 16% | 4,000 | 13x13 | (0.5 + 1.5)s | 9s"
+    ],
+    [
+      "tr",
+      "5 | 20% | 5,000 | 15x15 | (0.5 + 2.0)s | 10s"
+    ],
+    [
+      "pre",
+      "Chance of Effect = [Base_Chance_of_Effect + (Voice_Lessons_Lv × 2)]% Damage = Base_Damage + (Voice_Lessons_Lv × INT)"
+    ],
+    [
+      "table",
+      "Effect from performers"
+    ],
+    [
+      "tr",
+      "Performers | Bonus Chance & Damage"
+    ],
+    [
+      "tr",
+      "3 | 10%"
+    ],
+    [
+      "tr",
+      "4 | 20%"
+    ],
+    [
+      "tr",
+      "5 | 30%"
+    ],
+    [
+      "tr",
+      "6 | 40%"
+    ],
+    [
+      "tr",
+      "7 | 50%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill will only inflict damage to performers whose performances have been silenced."
+    ],
+    [
+      "li",
+      "The silenced performances not only include the 3rd class performances, but also 2nd class performances."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

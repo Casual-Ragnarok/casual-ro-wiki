@@ -1,0 +1,197 @@
+{
+  "url": "https://irowiki.org/wiki/Throw_Spirit_Sphere",
+  "revision": 86962,
+  "history": "https://irowiki.org/wiki/Throw_Spirit_Sphere?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Throw Spirit Sphere"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 8 + (Skill Level x 4)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Spirit Spheres: | 1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Monk ) Occult Impaction Lv. 3"
+    ],
+    [
+      "p",
+      "Throw Spirit Sphere (Alt: Finger Offensive) is a 2nd class offensive skill available as Monk and Champion."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Throws 1 Spirit Sphere at a single target that will inflict ranged physical damage. Damage is increased by 50% when used against target that user caught with Root."
+    ],
+    [
+      "tr",
+      "Level | Damage (ATK) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 800% | 12"
+    ],
+    [
+      "tr",
+      "2 | 1,000% | 16"
+    ],
+    [
+      "tr",
+      "3 | 1,200% | 20"
+    ],
+    [
+      "tr",
+      "4 | 1,400% | 24"
+    ],
+    [
+      "tr",
+      "5 | 1,600% | 28"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Ignores physical immunity"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Monk Shadow Armor:"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every upgrade level, increases damage by an additional 5%."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: (Spirit Spheres x 350)%"
+    ],
+    [
+      "li",
+      "New: [600 + (Skill Level x 200)]%"
+    ],
+    [
+      "li",
+      "Casting time changed."
+    ],
+    [
+      "li",
+      "Old: (Spirit Spheres + 1) seconds"
+    ],
+    [
+      "li",
+      "New: 0.5 seconds fixed casting time + 0.5 seconds variable casting time"
+    ],
+    [
+      "li",
+      "1 second cooldown added."
+    ],
+    [
+      "li",
+      "SP cost increased."
+    ],
+    [
+      "li",
+      "Old: 10 at all skill levels"
+    ],
+    [
+      "li",
+      "New: 8 + (Skill Level x 4)"
+    ],
+    [
+      "li",
+      "Spirit sphere usage changed."
+    ],
+    [
+      "li",
+      "Old: (Skill Level) sphere"
+    ],
+    [
+      "li",
+      "New: 1 sphere at all skill levels"
+    ],
+    [
+      "li",
+      "Skill will deal 50% more damage on target caught with Root."
+    ]
+  ]
+}

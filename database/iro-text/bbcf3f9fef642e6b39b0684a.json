@@ -1,0 +1,113 @@
+{
+  "url": "https://irowiki.org/wiki/Deadly_Infection",
+  "revision": 51740,
+  "history": "https://irowiki.org/wiki/Deadly_Infection?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Deadly Infection"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 36 + (Skill Level * 4)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 2 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 5 + (Skill Level * 5) seconds"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Shadow Chaser ) Shadow Formation Lv. 3, Shadow Spell Lv. 5"
+    ],
+    [
+      "p",
+      "Deadly Infection (Alt: Deadly Infect) is a 3rd class active skill available as Shadow Chaser."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Spreads any status ailments the character is suffering from to any target that the character attacks by a certain chance. This skill does not cure any status ailments."
+    ],
+    [
+      "tr",
+      "Level | Duration | Infect Chance | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 10s | 40% | 40"
+    ],
+    [
+      "tr",
+      "2 | 15s | 50% | 44"
+    ],
+    [
+      "tr",
+      "3 | 20s | 60% | 48"
+    ],
+    [
+      "tr",
+      "4 | 25s | 70% | 52"
+    ],
+    [
+      "tr",
+      "5 | 30s | 80% | 56"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Duration of spread status equals to duration on user."
+    ],
+    [
+      "li",
+      "Able to spread statuses through both skills and melee."
+    ],
+    [
+      "li",
+      "Able to spread statuses when receiving damage."
+    ],
+    [
+      "li",
+      "The following status isn't spreadable due to nature of effect: Frozen, Deep Sleep, Snare, Coma, Stone Curse, Oblivion Curse, Stun"
+    ],
+    [
+      "li",
+      "Can only spread Guillotine Cross Poison through Attacker."
+    ],
+    [
+      "li",
+      "Can no longer spread statuses via ranged attacks or skills."
+    ]
+  ]
+}

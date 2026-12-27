@@ -1,0 +1,225 @@
+{
+  "url": "https://irowiki.org/wiki/Frenzy",
+  "revision": 69061,
+  "history": "https://irowiki.org/wiki/Frenzy?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Frenzy"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 1"
+    ],
+    [
+      "tr",
+      "SP Cost: | 200"
+    ],
+    [
+      "tr",
+      "Duration: | Until HP < 100"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Lord Knight ) Job Level 50"
+    ],
+    [
+      "p",
+      "Frenzy (Alt: Berserk) is a Transcendent 2nd class active skill available as Lord Knight and some Mercenaries."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Unleashes the power of rage to greatly strengthen the user temporarily at cost of leaving him/her extremely vulnerable."
+    ],
+    [
+      "h3",
+      "List of positive effects"
+    ],
+    [
+      "li",
+      "Increases ASPD by 30%."
+    ],
+    [
+      "li",
+      "Increases ATK by 100%."
+    ],
+    [
+      "li",
+      "Increases Max HP to 300% and replenishes it fully."
+    ],
+    [
+      "li",
+      "Improves Movement Speed."
+    ],
+    [
+      "li",
+      "Resists flinching from enemy attacks."
+    ],
+    [
+      "h3",
+      "List of negative effects"
+    ],
+    [
+      "li",
+      "Sets SP to 0."
+    ],
+    [
+      "li",
+      "Disables SP Recovery and will remain disabled for 5 minutes after this skill runs out."
+    ],
+    [
+      "li",
+      "Drains 5% of Max HP every 15 seconds."
+    ],
+    [
+      "li",
+      "Sets all defense (both physical and magic) to 0."
+    ],
+    [
+      "li",
+      "Halves Flee rate."
+    ],
+    [
+      "li",
+      "Does not allow:"
+    ],
+    [
+      "li",
+      "Use of skills. However, most skills triggered via Autocast still work."
+    ],
+    [
+      "li",
+      "Changing equipment."
+    ],
+    [
+      "li",
+      "Chatting."
+    ],
+    [
+      "li",
+      "Use of items."
+    ],
+    [
+      "li",
+      "Forfeits healing, except from Geographers created via Summon Flora and Tuna Belly."
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Some cards and equipment that replenish HP implicitly (no green number shown) will still heal the user. For example: Sky Deleter card works; Solar Sword or Hunter Fly cards do not work."
+    ],
+    [
+      "li",
+      "After this skill runs out, SP Recovery can still be restored by relogging, like the similar effect after casting Guillotine Fist."
+    ],
+    [
+      "li",
+      "While chatting in public or guild channels is not permitted, it is still possible to set up chat rooms to communicate with nearby players."
+    ],
+    [
+      "li",
+      "This skill runs out when 100 HP or less is calculated to be reached: the player will be left with exactly 100 HP, and their HP will never actually drop below 100."
+    ],
+    [
+      "li",
+      "Relogging will cancel this skill and leave its user with 100 HP."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "h3",
+      "PvM"
+    ],
+    [
+      "li",
+      "Leveling with this skill is possible, even with its massive restrictions. The only difficulty is having enough SP to continually recast this skill, as it consumes 200 SP, prevents SP Recovery, and sets SP to 0. Other skills, such as Aura Blade and Spear Dynamo should also be used every time this skill runs out, requiring even more SP."
+    ],
+    [
+      "li",
+      "Some methods of quickly restoring SP:"
+    ],
+    [
+      "li",
+      "SP Items: These items will have to be used every time this skill runs out which can be regularly. HP may deplete very quickly in leveling areas with high level monsters (due to this skill's 0 defense penalty in combination with its 5% HP drain every 15 seconds), thus bringing the player to 100 HP often and canceling this skill sooner."
+    ],
+    [
+      "li",
+      "SP Cards: There are race-specific cards that replenish SP when the respective race is killed, and are compounded to weapons. Earth Deleter card and Undead Knight F card are the most ideal as they can be compounded to armor and garment instead of weapon, work on all races of monsters, and won't take the place of a card that increases damage. The goal with these cards is to kill enough monsters to replenish enough SP to be able to reuse this skill before the HP drains to 100."
+    ],
+    [
+      "li",
+      "Scholar or Sorcerer: Not only can these players cancel out unneeded Frenzy with Dispell, they can use Soul Exhale to recover the player's SP."
+    ],
+    [
+      "h3",
+      "PvP"
+    ],
+    [
+      "li",
+      "The Max HP bonus from this skill can be used to survive nearly anything. This skill can be used before an opponent uses Guillotine Fist, hopefully giving the player enough HP to survive. The long term usefulness of this is debatable, however, because it leaves the player in a very vulnerable state."
+    ],
+    [
+      "li",
+      "While this skill is useful for breaking emperiums, the Movement Speed bonus from this skill is helpful for rushing through forts to reach the Emperium long before opponents."
+    ],
+    [
+      "li",
+      "Evil Druid carded armor is a wise choice when breaking Emperiums while under the effects of this skill. Otherwise, Priests can cast Aspersio on frenzied players (rendering them unable to inflict any damage to the Emperium), and this skill prevents them from switching weapons or using items to counteract it."
+    ],
+    [
+      "h2",
+      "Tips"
+    ],
+    [
+      "li",
+      "When this skill is Dispelled, the player's Max HP will be back to normal. This skill can be immediately reused if the player has at least 200 SP."
+    ],
+    [
+      "li",
+      "Remember to use all items (such as ASPD Potions) and equip all gear desired before using this skill."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Lord Knight Card - Level 1; Usable"
+    ],
+    [
+      "li",
+      "Thieves's Guide Vol. 1 [1] - Level 1; Usable, if Masquerade-Unlucky is at maximum level"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

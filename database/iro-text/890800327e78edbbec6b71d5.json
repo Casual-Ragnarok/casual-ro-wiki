@@ -1,0 +1,121 @@
+{
+  "url": "https://irowiki.org/wiki/Cicada_Skin_Shed",
+  "revision": 56305,
+  "history": "https://irowiki.org/wiki/Cicada_Skin_Shed?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Cicada Skin Shed"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 9 + (Skill Level × 3)"
+    ],
+    [
+      "tr",
+      "Duration: | (Skill Level × 10) seconds / Until dodging all hits"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Ninja ) Shadow Leap Lv. 5"
+    ],
+    [
+      "p",
+      "Cicada Skin Shed (Alt: Cast-off Ciceda Shell) is an Expanded class active skill available as Ninja."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Allows the user to dodge temporarily any physical damage by disappearing, moving 7 cells backwards in the process. This skill cannot be dispelled."
+    ],
+    [
+      "tr",
+      "Level | Hits Blocked | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 1 | 10s | 12"
+    ],
+    [
+      "tr",
+      "2 | 20s | 15"
+    ],
+    [
+      "tr",
+      "3 | 2 | 30s | 18"
+    ],
+    [
+      "tr",
+      "4 | 40s | 21"
+    ],
+    [
+      "tr",
+      "5 | 3 | 50s | 24"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Regarding dodging offensive skills, this skill only affects skills which physical damage are affected by percentage-wise cards. Therefore, magic skills are not affected. Property attacks from monsters aren't affected either."
+    ],
+    [
+      "li",
+      "Flee rate, Perfect Dodge, Safety Wall, and Kyrie Eleison take priority over this skill; if one causes the attack to miss, this skill does not activate."
+    ],
+    [
+      "li",
+      "If Mirror Image is active at the same time as this skill, both skills are triggered."
+    ],
+    [
+      "li",
+      "In War of Emperium, the dodge effect applies but there is no backslide effect."
+    ],
+    [
+      "li",
+      "Any Status Effect given by the attack will still apply, despite no damage being taken. For example, the user can be frozen (while simultaneously being thrown back) if attacked with a weapon that can freeze."
+    ],
+    [
+      "li",
+      "Effects of cards that trigger when the user is being hit (ie. Pest Card) are still applied, with the ninja taking no damage due to this skill."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Salvage Cape - Level 1; Autocast on self when physically attacked"
+    ]
+  ]
+}

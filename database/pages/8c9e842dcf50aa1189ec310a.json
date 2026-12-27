@@ -1,0 +1,118 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Priest",
+    "Aspersio",
+    "Arch_Bishop",
+    "ATK",
+    "MATK",
+    "Element",
+    "Pneuma",
+    "Neutral",
+    "Reproduce",
+    "Shadow_Chaser",
+    "Status_Effects",
+    "Arrows",
+    "Equipment_Sets"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/c/c5/Duple_Light.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Duple_Light.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2d/Duple_Light_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Duple_Light_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Duple_Light",
+  "revision": 87051,
+  "fetched": "2026-12-26T18:29:07+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "50 + (Skill Level × 5)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "[60 + (Skill Level × 30)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "2678": "Ring of Flame Lord",
+      "18666": "CD in Mouth",
+      "28630": "Exorcist's Bible [2]",
+      "16065": "Illusion Iron Driver [2]",
+      "24292": "Arch Bishop Shadow Weapon"
+    }
+  }
+}

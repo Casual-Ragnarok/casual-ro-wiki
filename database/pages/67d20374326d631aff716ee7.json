@@ -1,0 +1,136 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Element",
+    "Holy",
+    "Priest",
+    "Super_Novice_Expansion_Quest",
+    "Super_Novice",
+    "Heal",
+    "High_Priest",
+    "Undead",
+    "Demon",
+    "Madogear",
+    "Mechanic",
+    "Homunculus_System"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/e/ed/Sanctuary.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Sanctuary.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/e/e4/Sanctuary_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Sanctuary_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Sanctuary",
+  "revision": 67115,
+  "fetched": "2026-12-26T18:39:19+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "12 + (Skill Level × 3)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "4 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "[1 + (Skill Level × 3)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "Magic"
+      ],
+      [
+        "",
+        "Knock Back",
+        "2 cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "5x5"
+      ],
+      [
+        "",
+        "Property",
+        "Holy"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Blue Gemstone"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "717": "Blue Gemstone",
+      "400048": "Gift of Panagia [1]",
+      "1625": "Healing Staff",
+      "2677": "Spiritual Ring",
+      "2607": "Clip",
+      "2608": "Rosary",
+      "2626": "slotted",
+      "4512": "White Lady Card"
+    }
+  }
+}

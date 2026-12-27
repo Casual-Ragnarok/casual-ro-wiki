@@ -1,0 +1,141 @@
+{
+  "url": "https://irowiki.org/wiki/Binding_Trap",
+  "revision": 65066,
+  "history": "https://irowiki.org/wiki/Binding_Trap?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "tr",
+      "Binding Trap"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 28 + (Skill Level × 2)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [2.4 − (Skill Level × 0.4)] seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 10 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 10 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3 ~ 7x7"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Special Alloy Trap"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Rebel ) Flicker Lv. 1"
+    ],
+    [
+      "p",
+      "Binding Trap (Alt: Bind Trap) is an Expanded 2nd class active skill available as Rebel."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Lay down a powerful movement impairing trap on the ground. All targets that enter the trap's area of effect will have their movement speed slowed significantly. Movement debuff duration is affected by the target's STR."
+    ],
+    [
+      "tr",
+      "Level | Flicker Damage | Area of Effect | Cast Time (Var) | Cast Delay | Base Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 3% of current HP + DEX*10 | 3x3 | 2.0s | 2.5s | 10s | 30"
+    ],
+    [
+      "tr",
+      "2 | 6% of current HP + DEX*10 | 5x5 | 1.6s | 2.0s | 11s | 32"
+    ],
+    [
+      "tr",
+      "3 | 9% of current HP + DEX*10 | 1.2s | 1.5s | 12s | 34"
+    ],
+    [
+      "tr",
+      "4 | 12% of current HP + DEX*10 | 7x7 | 0.8s | 1.0s | 13s | 36"
+    ],
+    [
+      "tr",
+      "5 | 15% of current HP + DEX*10 | 0.4s | 0.5s | 14s | 38"
+    ],
+    [
+      "pre",
+      "Effect Duration = [Base_Duration − (Target_STR ÷ 10 × 0.5)] seconds"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Using Flicker on targets affected by Bind Trap will remove the trap and deal additional damage to the targets."
+    ],
+    [
+      "li",
+      "The damage can be doubled by Priest's Lex Aeterna skill."
+    ],
+    [
+      "li",
+      "A maximum of 1 trap can be active at a time."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2017 Rebel Awakening updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "November 30th, 2017"
+    ],
+    [
+      "li",
+      "10 seconds cooldown added."
+    ],
+    [
+      "li",
+      "1 coin catalyst removed."
+    ]
+  ]
+}

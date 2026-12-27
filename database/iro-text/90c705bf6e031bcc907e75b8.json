@@ -1,0 +1,453 @@
+{
+  "url": "https://irowiki.org/wiki/Swirling_Petal",
+  "revision": 80176,
+  "history": "https://irowiki.org/wiki/Swirling_Petal?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Swirling Petal"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20 + (Skill Level x 4)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 11 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7"
+    ],
+    [
+      "tr",
+      "Weapon : | Huuma Shuriken"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Ninja Throw Huuma Shuriken Lv. 5"
+    ],
+    [
+      "p",
+      "Swirling Petal (Alt: Huuma Shuriken Ranka) is an Expanded 2nd class offensive skill available as Kagerou and Oboro."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Throw your Huuma Shuriken to cause ranged physical damage in a 7x7 area. Damage is increased by skill level, caster's STR stat and base level. Every level of Throw Huuma Shuriken learned increases the final damage modifier of the skill by 100%."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 150% | 24"
+    ],
+    [
+      "tr",
+      "2 | 300% | 28"
+    ],
+    [
+      "tr",
+      "3 | 450% | 32"
+    ],
+    [
+      "tr",
+      "4 | 600% | 36"
+    ],
+    [
+      "tr",
+      "5 | 750% | 40"
+    ],
+    [
+      "tr",
+      "6 | 900% | 44"
+    ],
+    [
+      "tr",
+      "7 | 1050% | 48"
+    ],
+    [
+      "tr",
+      "8 | 1200% | 52"
+    ],
+    [
+      "tr",
+      "9 | 1350% | 56"
+    ],
+    [
+      "tr",
+      "10 | 1500% | 60"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage + (Throw_Huuma_Shuriken_Lv x 100) + STR]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Requires a Huuma Shuriken to be equipped."
+    ],
+    [
+      "li",
+      "Takes on element of the equipped Huuma Shuriken or any temporary elemental enchantment used."
+    ],
+    [
+      "li",
+      "Accuracy of skill is based on DEX, per normal."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "13345.png Huuma Shuriken Clear [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "13332.png Huuma Shuriken of Dancing Petals [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 15178.png Golden Ninja Suit [1] and 20821.png Golden Scarf, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "13313.png Huuma Swirling Petal [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "650004.png Awakened Humma Clear [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "650003.png Wrath Wheel [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2 second."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "13346.png Grinder Huuma Shuriken [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "650008.png Adulter Fides Huuma Shuriken [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2 second."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "650024.png Humma Shuriken Clearness-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2 second."
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "650022.png Vivatus Fides Huuma Shuriken [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 2 second."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "[Grade C] - Increases Swirling Petal damage by additional 15%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "32262.png Rasen Fuma's Orb [1]"
+    ],
+    [
+      "li",
+      "When learnt Illusion-ShadowLv. 5, for every 4 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "When learnt Illusion-ShockLv. 5 -"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 10."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 0.1 second."
+    ],
+    [
+      "li",
+      "When learnt Soul CutterLv. 5, reduces Variable Casting Time by 50%."
+    ],
+    [
+      "h4",
+      "Shadow Equipments"
+    ],
+    [
+      "li",
+      "24626.png Cross Shuriken Shadow Pendant"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "When equipped with 24625.png Cross Shuriken Shadow Earring and 24627.png Cross Shuriken Shadow Shoes, increases damage by 1% for every 2 refine levels in sum of refine levels."
+    ],
+    [
+      "li",
+      "24403.png Kagerou Shadow Armor"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every refine level, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310562.png Wolf Orb (Cross Petal)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29662.png Kagerou Stone(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 311912.png Kagerou Stone (Upper), increases damage by 25%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "13337.png Illusion Huuma Fluttering Snow [2] + 420310.png Plastic Blue Rose"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1 second."
+    ],
+    [
+      "li",
+      "13337.png Illusion Huuma Fluttering Snow [2] + 19210.png Illusion Apple of Archer [1]"
+    ],
+    [
+      "li",
+      "If combined refine levels is +7 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If combined refine levels is +22 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "Oct 13, 2022"
+    ],
+    [
+      "li",
+      "Increases max level from 5 to 10. Reduces delay after skill from 1 second to 0.5 seconds."
+    ],
+    [
+      "li",
+      "Adjusts variable casting time to 1.5 seconds regardless of skill level."
+    ],
+    [
+      "li",
+      "Cast range is 11 cells regardless of skill level."
+    ],
+    [
+      "li",
+      "Changes from ground skill to target skill."
+    ],
+    [
+      "li",
+      "Changes damage formula. Adjusts bonus damage from user's Agi and Dex to Str. Damage will be increased depends on user's base level."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "url": "https://irowiki.org/wiki/Dancing_Knife",
+  "revision": 86778,
+  "history": "https://irowiki.org/wiki/Dancing_Knife?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Dancing Knife"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 35 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 30 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 20 + (Skill Level x 20) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Weapon : | Dagger"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Shadow Cross Shadow Sense Lv. 3"
+    ],
+    [
+      "p",
+      "Dancing Knife (Alt: Dancing Knife) is a 4th class active skill available as Shadow Cross."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Swirls small blades around you, inflicting damage to surrounding enemies within 5x5 cells around the caster."
+    ],
+    [
+      "li",
+      "When swapping to any other weapon than a Dagger, the skill effect will be canceled immediately."
+    ],
+    [
+      "li",
+      "Still deals damage when riding a halter mount, but not with Warg Ride"
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK )"
+    ],
+    [
+      "tr",
+      "1 | 200%"
+    ],
+    [
+      "tr",
+      "2 | 400%"
+    ],
+    [
+      "tr",
+      "3 | 600%"
+    ],
+    [
+      "tr",
+      "4 | 800%"
+    ],
+    [
+      "tr",
+      "5 | 1,000%"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage + (POW × 5)] × Base_Lv ÷ 100]%"
+    ]
+  ]
+}

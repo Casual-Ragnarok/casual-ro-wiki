@@ -1,0 +1,117 @@
+{
+  "url": "https://irowiki.org/wiki/Illusion-Shadow",
+  "revision": 64609,
+  "history": "https://irowiki.org/wiki/Illusion-Shadow?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Illusion-Shadow"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 36 + (Skill Level x 4)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | [33 - (Skill Level x 3)] seconds"
+    ],
+    [
+      "tr",
+      "Duration: | [30 - (Skill Level x 3)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Ninja ) Cicada Skin Shed Lv. 1"
+    ],
+    [
+      "p",
+      "Illusion-Shadow (Alt: Zanzou) is an Expanded 2nd class active skill available as Kagerou and Oboro."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Creates a \"clone\" of yourself. The clone has the same sprite of a Shinobi monster. The user will cast that clone on the same tile he/she is standing at and immediately will jump back a few cells. Any monsters targeting the player will target that clone instead. In PvM, players cannot attack the clone."
+    ],
+    [
+      "tr",
+      "Level | Clone HP | Cells jump | Duration | Cooldown | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 6,000 + Max SP | 3 | 27s | 30s | 40"
+    ],
+    [
+      "tr",
+      "2 | 9,000 + Max SP | 4 | 24s | 27s | 44"
+    ],
+    [
+      "tr",
+      "3 | 12,000 + Max SP | 5 | 21s | 24s | 48"
+    ],
+    [
+      "tr",
+      "4 | 15,000 + Max SP | 6 | 18s | 21s | 52"
+    ],
+    [
+      "tr",
+      "5 | 18,000 + Max SP | 7 | 15s | 18s | 56"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Tenebris Latitantes - Level 1; Autocast on self when physically attacked."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Oboro Shadow Shoes:"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "For every 2 upgrade levels, reduces cooldown by an additional 1 second."
+    ],
+    [
+      "li",
+      "Oboro Shadow Set - Reduces cooldown by 3 seconds."
+    ]
+  ]
+}

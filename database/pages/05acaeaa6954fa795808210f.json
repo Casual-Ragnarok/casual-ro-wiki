@@ -1,0 +1,110 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Tips",
+      "anchor": "Tips"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Undead",
+    "Status_Effects",
+    "Monster",
+    "Heal",
+    "Sanctuary",
+    "Holy",
+    "Fire",
+    "Shadow",
+    "Poison",
+    "Increase_AGI",
+    "Blessing",
+    "Rogue",
+    "Intimidate",
+    "Gloria"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/7/7f/NPC_Skill_Icon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:NPC_Skill_Icon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/04/I_Gloria.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Gloria.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6f/NPC_changeundead.png",
+      "alt": "",
+      "section": "",
+      "caption": "Change to Undead Property",
+      "link": "https://irowiki.org/wiki/File:NPC_changeundead.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/NPC_CHANGEUNDEAD",
+  "revision": 67913,
+  "fetched": "2026-12-26T18:26:39+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "Duration",
+        "?"
+      ],
+      [
+        "",
+        "Target",
+        "Player"
+      ],
+      [
+        "",
+        "Range",
+        "? cells"
+      ],
+      [
+        "",
+        "Property",
+        "Undead"
+      ],
+      [
+        "",
+        "Status",
+        "Undead"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "12475": "Cure Free",
+      "4141": "Undead"
+    }
+  }
+}

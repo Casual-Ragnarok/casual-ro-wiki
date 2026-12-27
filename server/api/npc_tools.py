@@ -13,6 +13,13 @@ def index_npcs(c):
     CREATE INDEX by_action ON actions(op,target);
     CREATE INDEX by_npc ON actions(npc);
     """)
+    c.execute('CREATE TABLE optional_vendor(item INTEGER,map TEXT,offer TEXT)')
+    for branch in read('content/casualro/optional-shops.json'):
+        prices=branch.pop('zeny')
+        for item,price in prices.items():
+            if int(item)<=0 or price<=0 or not branch['map']:raise ValueError(branch)
+            offer=dict(branch,source='CasualRO 0205',requires_loaded=True,currency='Zeny',unit_price=price)
+            c.execute('INSERT INTO optional_vendor VALUES(?,?,?)',(int(item),branch['map'],json.dumps(offer,ensure_ascii=False)))
     names=read('sources/zh-CN/npcs.json')
     with (RA/'npc.jsonl').open(encoding='utf8') as f:
         for line in f:
@@ -32,6 +39,24 @@ def index_npcs(c):
             if min(item,price,cap,line)<=0:raise ValueError(shop['npc'])
             c.execute('INSERT INTO actions VALUES(?,?,?,?,?,?,?)',(matches[0][0],'dialogue_sale',str(item),str(price),shop['file'],line,
                 json.dumps(dict(menu=shop['menu'],maximum=cap),ensure_ascii=False)))
+    # Only confirmed retail branches. Exchanges and sell-only windows are
+    # not Zeny offers. The original stock records keep their source lines.
+    retail={'Arrow_Archer':'购买箭矢','Ammunition_Gunslinger':'购买弹药',
+            'Weapons_Ninja':'购买忍术道具','Ammunition_Mechanic':'消耗品与冷却装置'}
+    offers=c.execute("""SELECT d.id,s.target,
+            CASE WHEN s.value='-1' THEN json_extract(r.body,'$.Buy') ELSE CAST(s.value AS INTEGER) END,
+            t.file,t.line,t.target
+        FROM actions t JOIN npc caller ON caller.id=t.npc
+        JOIN npc d ON d.kind='duplicate('||caller.name||')' AND d.file=caller.file AND d.map<>''
+        JOIN npc base ON base.name=t.target AND base.file=caller.file AND base.kind='marketshop'
+        JOIN actions s ON s.npc=base.id AND s.op='stock' AND s.extra='-1'
+        JOIN records r ON r.src='ra' AND r.kind='item' AND r.id=s.target
+        WHERE t.file='npc/re/merchants/Extended_Ammunition.txt' AND t.op='callshop' AND t.value='1'""").fetchall()
+    for npc,item,price,file,line,shop in offers:
+        if shop in retail and price and price>0:
+            meta=dict(menu=retail[shop],maximum=None,shop=shop)
+            c.execute('INSERT INTO actions VALUES(?,?,?,?,?,?,?)',
+                      (npc,'dialogue_sale',item,str(price),file,line,json.dumps(meta,ensure_ascii=False)))
 def select(sql,args,limit,offset):
     with closing(connect()) as c:
         c.row_factory=sqlite3.Row
@@ -53,15 +78,27 @@ def npc_actions(npc_id:int,limit:int=20,offset:int=0):
 JOIN="""SELECT n.id,n.name,n.map,n.x,n.y,n.kind,a.op,a.target,a.value,a.extra,a.file,a.line
         FROM actions a JOIN npc n ON n.id=a.npc """
 def item_sources(item_id:int,map_name:str='',limit:int=15,offset:int=0):
-    """道具出售和脚本给予线索。stock 的 -1 表示使用数据库价格，其他币种看 kind。dialogue_sale 是核实过的对话商品，value 为 Zeny 单价，dialogue 提供 0101 菜单和每次上限。getitem 仅代表可能获得。"""
+    """道具出售和脚本给予线索。optional_shops 是本服可选商店，须确认柜台和库存脚本都已加载。stock 的 -1 表示使用数据库价格，其他币种看 kind。shop_callers 列出可前往的柜台及其基价，包含继承菜单的分店。dialogue_sale 是核实过的对话商品，value 为 Zeny 单价，dialogue 提供 0101 菜单和每次上限，null 表示未设对话数量上限。getitem 仅代表可能获得。quest_drops 要先接对应任务，rate 为万分比。"""
     map_name=map_code(map_name)
     out=select(JOIN+"""WHERE a.op IN ('stock','dialogue_sale','getitem','getitem2') AND a.target=? AND (?='' OR n.map=?)
         ORDER BY n.map='',a.op NOT IN ('stock','dialogue_sale'),n.id,a.line""",(str(item_id),map_name,map_name),limit,offset)
-    out['shop_callers']=select("""SELECT DISTINCT n.id,n.name,n.map,n.x,n.y,c.target AS shop,c.file,c.line
+    out['shop_callers']=select("""SELECT DISTINCT n.id,n.name,n.name_zh,n.map,n.x,n.y,c.target AS shop,c.file,c.line,
+            caller.name AS script,s.value AS price_setting,
+            CASE WHEN s.value='-1' THEN json_extract(r.body,'$.Buy') ELSE CAST(s.value AS INTEGER) END AS unit_price
         FROM actions s JOIN npc base ON base.id=s.npc JOIN actions c ON c.target=base.name
-        JOIN npc n ON n.id=c.npc WHERE s.op='stock' AND s.target=? AND c.op IN ('callshop','openshop')
-        AND (?='' OR n.map=?) ORDER BY n.id""",(str(item_id),map_name,map_name),limit,offset)
+        JOIN npc caller ON caller.id=c.npc
+        JOIN npc n ON (n.id=caller.id OR n.kind='duplicate('||caller.name||')')
+        LEFT JOIN records r ON r.src='ra' AND r.kind='item' AND r.id=s.target
+        WHERE s.op='stock' AND s.target=? AND c.op IN ('callshop','openshop')
+        AND c.value<>'2' AND n.map<>'' AND (?='' OR n.map=?) ORDER BY n.id""",(str(item_id),map_name,map_name),limit,offset)
     with closing(connect()) as db:
+        from indexed_lookup import quest_drops
+        conditional=quest_drops(db,'item',item_id,map_name)
+        if conditional:out['quest_drops']=conditional[max(0,offset):max(0,offset)+max(1,min(50,limit))]
+        if offset==0:
+            out['optional_shops']=[json.loads(r[0]) for r in db.execute(
+                "SELECT offer FROM optional_vendor WHERE item=? AND (?='' OR map=?) ORDER BY rowid",
+                (item_id,map_name,map_name))]
         for row in out['rows']:
             if row['op']=='dialogue_sale':
                 row['dialogue']=dict(json.loads(row.pop('extra')),locale='CasualRO 0101',currency='Zeny')
@@ -187,7 +224,7 @@ def guide_search(keywords:str,limit:int=5,step:int=1):
         results.append(out)
     return results
 def item_lookup(query:str,offset:int=0,view:str="sources",refine:int=-1):
-    """按编号或别名查询资料，如 ra:map:普隆德拉、ra:item:929、ra:monster:1032、ra:skill:228、item:523。ra 为上游基础表，掉率万分比。无前缀走国际服社区索引。ra:item:编号 可选 view=gear 查装备、卡片或附魔，refine 指定精炼值（卡片填宿主精炼），省略时 per 为每 N 级，refine 为生效条件。view=sets 查询完整套装编号和额外效果。unresolved 表示未知，禁止当作无加成。blocked 仅为原版道具限制，实际以本服为准。"""
+    """按编号或别名查询资料，如 ra:map:普隆德拉、ra:item:929、ra:monster:1032、ra:skill:228、item:523。ra 为上游基础表，掉率万分比。quest_drops 只在对应任务进行中生效，不能作为普通掉落。无前缀走国际服社区索引。ra:item:编号 可选 view=gear 查装备、卡片或附魔，refine 指定精炼值（卡片填宿主精炼），省略时 per 为每 N 级，refine 为生效条件。view=sets 查询完整套装编号和额外效果。unresolved 表示未知，禁止当作无加成。blocked 仅为原版道具限制，实际以本服为准。"""
     if view!='sources':
         from equipment import lookup_equipment
         return lookup_equipment(query,view,refine,offset)

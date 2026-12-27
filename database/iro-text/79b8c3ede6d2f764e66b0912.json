@@ -1,0 +1,649 @@
+{
+  "url": "https://irowiki.org/wiki/Fatal_Menace",
+  "revision": 87251,
+  "history": "https://irowiki.org/wiki/Fatal_Menace?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Fatal Menace"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 6 + (Skill Level x 4)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Melee"
+    ],
+    [
+      "tr",
+      "Range: | 2 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3 ~ 5x5"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Rogue Snatch Lv. 5"
+    ],
+    [
+      "p",
+      "Fatal Menace (Alt: Fatal Menace) is a 3rd class offensive skill available as Shadow Chaser."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Strike a target and all foes around the target. This skill affects HIT when used against a target: on lower levels it penalizes HIT, and on higher levels it provides HIT."
+    ],
+    [
+      "p",
+      "You can use this skill with any weapon. And don't need arrows equipped if with a bow, but its range is still 2."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Hit Penalty | Area of Effect | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 120% | -30 | 3x3 | 10"
+    ],
+    [
+      "tr",
+      "2 | 240% | -25 | 14"
+    ],
+    [
+      "tr",
+      "3 | 360% | -20 | 18"
+    ],
+    [
+      "tr",
+      "4 | 480% | -15 | 22"
+    ],
+    [
+      "tr",
+      "5 | 600% | -10 | 26"
+    ],
+    [
+      "tr",
+      "6 | 720% | 0 | 5x5 | 30"
+    ],
+    [
+      "tr",
+      "7 | 840% | 5 | 34"
+    ],
+    [
+      "tr",
+      "8 | 960% | 10 | 38"
+    ],
+    [
+      "tr",
+      "9 | 1,080% | 15 | 42"
+    ],
+    [
+      "tr",
+      "10 | 1,200% | 20 | 46"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = [(Base_Damage + AGI × 2) × BaseLv ÷ 100]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Due to negative hit of lower levels, one tends to not hit everything within AoE."
+    ],
+    [
+      "li",
+      "If used with a Dagger class weapon, skill will deal 2 hits."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed by"
+    ],
+    [
+      "h4",
+      "Super Novice Only"
+    ],
+    [
+      "li",
+      "510070.png Blessed Knife [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, can use Fatal MenaceLv. 7."
+    ],
+    [
+      "li",
+      "510071.png Awakened Blessed Knife [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, can use Fatal MenaceLv. 10."
+    ],
+    [
+      "li",
+      "510072.png Blessed Knife-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, can use Fatal MenaceLv. 10."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "19479.png Circlet of Time(ShadowChaser) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 30%."
+    ],
+    [
+      "li",
+      "400191.png Helm of Faith (Shadow Chaser) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 510032.png Adulter Fides Dagger [2] OR 510033.png Vivatus Fides Dagger [2], increases damage by 5% per 3 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "15097.png Hero Hidden Cloth [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "510006.png Fatalist [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "13061.png Black Wing [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, for every refine level past 5, increases damage by 2%."
+    ],
+    [
+      "li",
+      "510009.png Gula Teeth [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "510020.png Awakened Fatalist [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces SP consumption by 15%."
+    ],
+    [
+      "li",
+      "28767.png Jack the Knife [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduce SP cost by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 400120.png Biolab Capricorn Crown [1], increases damage by 10% per refine level of weapon."
+    ],
+    [
+      "li",
+      "When enchanted with 29603.png Gertie's Memory, increases damage by 5% per 3 refine levels."
+    ],
+    [
+      "li",
+      "510032.png Adulter Fides Dagger [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "510041.png Fatalist-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "510033.png Vivatus Fides Dagger [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "510028.png Poenitentia Dilacero [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increase damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped with 400457.png Poenitentia Ambition Crown [1], increases damage by 10% for every 2 refine levels of weapon."
+    ],
+    [
+      "h5",
+      "Super Novice Only"
+    ],
+    [
+      "li",
+      "510071.png Awakened Blessed Knife [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "510072.png Blessed Knife-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "480557.png Black Cat Backpack [1]"
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher, increases damage by 40%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 50% for every 3 refine levels."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470057.png Chaser Shoes [1]"
+    ],
+    [
+      "li",
+      "Reduces SP consumption by 18."
+    ],
+    [
+      "li",
+      "For every level of Sword Mastery, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490096.png Ring of Hunter [1]"
+    ],
+    [
+      "li",
+      "For every 3 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Cards"
+    ],
+    [
+      "li",
+      "300108.png Sewage Venenum Card"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 27172.png Cowraiders Class 3 Card and 300097.png Aries Card -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of shoes, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Shadows"
+    ],
+    [
+      "li",
+      "24530.png Menace Shadow Armor"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24532.png Menace Shadow Shoes"
+    ],
+    [
+      "li",
+      "Reduces SP consumption by 2%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, reduces SP consumption by 1%."
+    ],
+    [
+      "h4",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310142.png Automatic Orb (Fatal Raid)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310531.png Wolf Orb (Fatal Mind)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29618.png Shadow Chaser Stone II(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 29621.png Stalker Stone II(Upper), increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 29620.png Stalker Stone II(Middle), reduces SP consumption by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 311363.png Shadow Chaser Stone (Middle), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "450034.png Noblesse Fatal Suit [1] + 480012.png Noblesse Attack Manteau [1] + 470016.png Noblesse Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490014.png Noblesse Attack Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450070.png Imperial Fatal Suit [1] + 480016.png Imperial Attack Manteau [1] + 470018.png Imperial Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490017.png Imperial Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450104.png Grace Fatal Suit [1] + 480018.png Grace Attack Manteau [1] + 470020.png Grace Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When further equipped with 490019.png Grace Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "Dec 21st, 2021"
+    ],
+    [
+      "li",
+      "Skill Levels increased from 5 to 10."
+    ],
+    [
+      "li",
+      "The teleportation effect is removed (now available for boss-type monsters)."
+    ],
+    [
+      "li",
+      "From Skill Levels 7 increases Hit rate."
+    ],
+    [
+      "li",
+      "From Skill Levels 6 increases area of effect to 5x5."
+    ],
+    [
+      "li",
+      "Number of hits changed."
+    ],
+    [
+      "li",
+      "Old: 1 hit"
+    ],
+    [
+      "li",
+      "New: Depends on weapon used."
+    ],
+    [
+      "li",
+      "Dagger: 2 hits"
+    ],
+    [
+      "li",
+      "Any weapon beside Dagger: 1 hit"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Old: (100 + 100 × Skill_Level)%"
+    ],
+    [
+      "li",
+      "New: (120 × Skill_Level + 2 × AGI)%"
+    ],
+    [
+      "li",
+      "Nov 05th, 2024"
+    ],
+    [
+      "li",
+      "Damage is no longer increased by 35% under the effect of Abyss Dagger, but the base damage in formula is increased."
+    ],
+    [
+      "li",
+      "Old: 1200%"
+    ],
+    [
+      "li",
+      "New: 1500%"
+    ],
+    [
+      "li",
+      "Range changed."
+    ],
+    [
+      "li",
+      "Old: 1 block"
+    ],
+    [
+      "li",
+      "New: 2 blocks"
+    ]
+  ]
+}

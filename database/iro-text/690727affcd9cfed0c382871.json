@@ -1,0 +1,165 @@
+{
+  "url": "https://irowiki.org/wiki/Deep_Sleep_Lullaby",
+  "revision": 55934,
+  "history": "https://irowiki.org/wiki/Deep_Sleep_Lullaby?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Deep Sleep Lullaby"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 70 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 10 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | [10 + (Skill Level × 2)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 11x11 ~ 19x19"
+    ],
+    [
+      "tr",
+      "Status | Deep Sleep"
+    ],
+    [
+      "tr",
+      "Weapon : | Instrument or Whip"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Maestro & Wanderer ) Voice Lessons Lv. 1"
+    ],
+    [
+      "p",
+      "Deep Sleep Lullaby (Alt: Deep Sleep Lullaby) is a 3rd class active skill available as Maestro and Wanderer. This performance belongs to the Group B."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Chants a soothing lullaby that may leave all enemies around the user sleeping deeply. This skill can only be used in PvP environment and requires the user to wield an instrument or whip."
+    ],
+    [
+      "tr",
+      "Level | Base Chance of Effect | Area of Effect | Base Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 4% | 11x11 | 12s | 80"
+    ],
+    [
+      "tr",
+      "2 | 8% | 13x13 | 14s | 90"
+    ],
+    [
+      "tr",
+      "3 | 12% | 15x15 | 16s | 100"
+    ],
+    [
+      "tr",
+      "4 | 16% | 17x17 | 18s | 110"
+    ],
+    [
+      "tr",
+      "5 | 20% | 19x19 | 20s | 120"
+    ],
+    [
+      "pre",
+      "Chance of Effect = [Base_Chance_of_Effect + (Voice_Lessons_Lv × 2) + (BaseLv ÷ 15) + (JobLv ÷ 5)]% Duration = [Base_Duration − {(Target_BaseLv ÷ 20) + (Target_BaseINT ÷ 20)}]s"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The maximum chance of effect is 63.6% and the minimum duration is 5 seconds."
+    ],
+    [
+      "li",
+      "The status is cancelled after being attacked, or by Group B Songs, Song of Destruction, Lauda Ramus, Lion's Howl, Inspiration, and the Nosiege Rune."
+    ],
+    [
+      "li",
+      "The status is blocked by Inspiration and the Nosiege Rune."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Miming Card - Autocast under target when physically attacking."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Green Whistle - Reduces Variable Cast Time by 2 seconds;"
+    ],
+    [
+      "li",
+      "Reduces SP Cost by (4 × Upgrade Level) (If refined to +7 or higher)"
+    ],
+    [
+      "li",
+      "Stem Whip - Reduces Variable Cast Time by 2 seconds;"
+    ],
+    [
+      "li",
+      "Reduces SP Cost by (4 × Upgrade Level) (If refined to +7 or higher)"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

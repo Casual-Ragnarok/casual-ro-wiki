@@ -1,0 +1,153 @@
+{
+  "url": "https://irowiki.org/wiki/Bomb_Creation",
+  "revision": 75618,
+  "history": "https://irowiki.org/wiki/Bomb_Creation?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      " | This skill was removed from the game."
+    ],
+    [
+      "tr",
+      "Bomb Creation"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 2, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 5/40"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Catalyst: | See table"
+    ],
+    [
+      "tr",
+      "Item: | How to Make Bombs series"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Geneticist ) Special Pharmacy Lv. 1"
+    ],
+    [
+      "p",
+      "Bomb Creation (Alt: Create Bomb) is a 3rd class active skill available as Geneticist."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Creates explosives out of various kinds of fruit. Requires the user to have at least one volume from the How To Make Bombs series, depending on the fruit bomb the user wants to create. They can be purchased from the Craft Book Salesman (alde_alche 31/186) alde_alche.png on the first floor of the Alchemist job change building."
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Level 1 requires one set of ingredients, while Level 2 requires 10 sets of ingredients."
+    ],
+    [
+      "li",
+      "Success Rate for created items are applied separately. For example: 10 sets for a Bomb would have created 4 Bombs and 6 Black Lumps, instead of 10 Black Lumps despite having failed in the process."
+    ],
+    [
+      "h2",
+      "Success Rate"
+    ],
+    [
+      "p",
+      "Success Rate compares two values: Creation and Difficulty. If Creation results higher than Difficulty, bombs are successfully created, otherwise the creation fails."
+    ],
+    [
+      "pre",
+      "Creation = (Job_Lv ÷ 4) + (DEX ÷ 3) + (LUK ÷ 2) Difficulty = Random(30, 150) + Item_Rate"
+    ],
+    [
+      "p",
+      "For Level 2:"
+    ],
+    [
+      "li",
+      "If Creation > Difficulty by at least 30, 10~12 bombs are created."
+    ],
+    [
+      "li",
+      "If Creation > Difficulty by at least 10, 10 bombs are created."
+    ],
+    [
+      "li",
+      "If Creation < Difficulty by exactly 10, 8 bombs are created."
+    ],
+    [
+      "li",
+      "If Creation < Difficulty by at least 30, 5 bombs are created."
+    ],
+    [
+      "li",
+      "If Creation < Difficulty by at least 50, the creation fails."
+    ],
+    [
+      "h2",
+      "Recipes"
+    ],
+    [
+      "tr",
+      "Item | Materials | Item Rates"
+    ],
+    [
+      "tr",
+      "13260.png Apple Bomb | 6244.png 1 Gun Powder | 1051.png 1 Detonator | 512.png 1 Apple | 911.png 1 Scell | 5"
+    ],
+    [
+      "tr",
+      "13261.png Coconut Bomb | 6244.png 2 Gun Powder | 1051.png 1 Detonator | 6263.png 1 Coconut Fruit | 10"
+    ],
+    [
+      "tr",
+      "13262.png Melon Bomb | 6244.png 2 Gun Powder | 1051.png 1 Detonator | 6264.png 1 Melon | 938.png 1 Sticky Mucus | 10"
+    ],
+    [
+      "tr",
+      "13263.png Pineapple Bomb | 6244.png 3 Gun Powder | 1051.png 1 Detonator | 6265.png 1 Pineapple | 952.png 1 Cactus Needle | 15"
+    ],
+    [
+      "tr",
+      "13264.png Banana Bomb | 6244.png 4 Gun Powder | 1051.png 1 Detonator | 513.png 1 Banana | 7001.png 1 Mould Powder | 20"
+    ],
+    [
+      "tr",
+      "13265.png Black Lump | Bomb Creation failure."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Skill removed from the game."
+    ]
+  ]
+}

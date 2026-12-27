@@ -1,0 +1,113 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Effects",
+    "Endure",
+    "Status_Icons",
+    "Sera",
+    "Homunculus_S",
+    "SP",
+    "Mental_Strength"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/6/62/Pain_Killer.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Pain_Killer.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Pain_Killer_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/fc/I_PainKiller.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_PainKiller.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Pain_Killer",
+  "revision": 86786,
+  "fetched": "2026-12-26T18:53:36+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "44 + (Skill Level x 4)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "[1.1 - (Skilll Level x 0.1)] seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "[0.9 + (Skilll Level x 0.1)] seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "[20 + (Skill Level x 10)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Owner and Ally"
+      ],
+      [
+        "",
+        "Range",
+        "5 cells"
+      ],
+      [
+        "",
+        "Status",
+        "Pain Killer and Endure"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {}
+}

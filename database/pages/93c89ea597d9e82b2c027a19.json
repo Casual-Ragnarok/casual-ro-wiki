@@ -1,0 +1,121 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Applications",
+      "anchor": "Applications"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Arch_Bishop",
+    "Praefatio",
+    "Holy",
+    "Monster",
+    "Boss_Protocol",
+    "Hiding",
+    "Cloaking",
+    "Hide",
+    "War_of_Emperium",
+    "Equipment_Sets",
+    "Rolling_Cutter"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/e/e8/Oratio.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Oratio.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/f/fa/Oratio_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Oratio_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Oratio",
+  "revision": 74402,
+  "fetched": "2026-12-26T19:00:03+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, fixed"
+      ],
+      [
+        "",
+        "SP Cost",
+        "32 + (Skill Level × 3)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "4 seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "~30 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "31x31"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "28564": "Valkyrie Drop"
+    }
+  }
+}

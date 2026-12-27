@@ -1,0 +1,131 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Element",
+    "Neutral",
+    "Madogear",
+    "Mechanic",
+    "Remodel_Mainframe",
+    "Homunculus_System",
+    "Self-Destruction",
+    "Reflect_Damage",
+    "Shadow_Formation",
+    "Demi_Human",
+    "Size",
+    "DEF"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/4/40/Suicidal_Destruction.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Suicidal_Destruction.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Suicidal_Destruction_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Suicidal_Destruction",
+  "revision": 55779,
+  "fetched": "2026-12-26T18:40:25+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "3, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "5"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "[2.5 − (Skill Level × 0.5)] seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "5 minutes"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "5x5 ~ 9x9"
+      ],
+      [
+        "",
+        "Property",
+        "Neutral"
+      ],
+      [
+        "",
+        "Catalyst",
+        "5 Magic Gear Fuel"
+      ],
+      [
+        "",
+        "Item",
+        "Suicidal Device"
+      ],
+      [
+        "",
+        "Mount",
+        "Madogear"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "6146": "Magic Gear Fuel",
+      "2802": "Suicidal Device",
+      "18974": "Old Driver Band (Yellow)"
+    }
+  }
+}

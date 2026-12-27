@@ -1,0 +1,585 @@
+{
+  "url": "https://irowiki.org/wiki/Cannon_Spear",
+  "revision": 80712,
+  "history": "https://irowiki.org/wiki/Cannon_Spear?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Cannon Spear"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 25 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Cooldown | 1.7 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 7 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3~7x7"
+    ],
+    [
+      "tr",
+      "Weapon : | Spear"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Royal Guard Pinpoint Attack Lv. 1"
+    ],
+    [
+      "p",
+      "Cannon Spear (Alt: Cannon Spear) is a 3rd class offensive skill available as Royal Guard."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Ranged Physical Damage to a target and enemies around. Requires to have a Spear class weapon equipped. The skill can trigger critical damage based on user's full crit, but only half of the critical damage bonus is applied. Damage increases based on Base Level and STR"
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | SP Cost | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 120% | 30 | 3x3"
+    ],
+    [
+      "tr",
+      "2 | 240% | 35"
+    ],
+    [
+      "tr",
+      "3 | 360% | 40 | 5x5"
+    ],
+    [
+      "tr",
+      "4 | 480% | 45"
+    ],
+    [
+      "tr",
+      "5 | 600% | 50 | 7x7"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + STR × SkillLv) × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "18983.png Old Casket of Protection [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 32242.png Old Detachments Ring, increases damage by 70%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher and when equipped with 480365.png Fallen Protect Manteau [1], reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "li",
+      "19475.png Circlet of Time(Royal Guard) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "32018.png Aquatic Spear [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "1435.png Cannon Spear [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "For every refine level, increases damage by 3%."
+    ],
+    [
+      "li",
+      "530015.png Illusion Gelerdria [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "When equipped with 19344.png Illusion Passion Hairband [1] -"
+    ],
+    [
+      "li",
+      "When casting Shield Spell, increases damage by 25% for 60 seconds."
+    ],
+    [
+      "li",
+      "If total refine level is +22 or higher, for every refine level in sum of refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "1433.png Imperial Spear [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 3%."
+    ],
+    [
+      "li",
+      "When equipped with 28372.png Imperial Ring [1], increases damage by 7% for every 2 refine levels."
+    ],
+    [
+      "li",
+      "When equipped with 18823.png Imperial Feather and 2153.png Imperial Guard [1], increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 18823.png Imperial Feather, 2153.png Imperial Guard [1] and 28372.png Imperial Ring [1], reduces SP cost by 10."
+    ],
+    [
+      "li",
+      "530006.png Awakened Aquatic Spear [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "32025.png Fortridge [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When enchanted with 29601.png Randel's Memory, increases damage by 5% for every 3 refine levels of weapon."
+    ],
+    [
+      "li",
+      "When equipped with 400079.png Biolab Libra Diadem [1] -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 12%."
+    ],
+    [
+      "li",
+      "530031.png Boost Lance-OSAD [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "530019.png Aquatic Spear-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 35%."
+    ],
+    [
+      "h4",
+      "Shield"
+    ],
+    [
+      "li",
+      "460081.png Guardian's Shield [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduces cooldown by 1 second."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "480365.png Fallen Protect Manteau [1]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 2% for every 2 base levels, up to Level 240."
+    ],
+    [
+      "li",
+      "480479.png Royal Prontera Cape [1]"
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "If grade A and refine level is +14 or higher, increases damage by 70%."
+    ],
+    [
+      "h4",
+      "Cards"
+    ],
+    [
+      "li",
+      "300076.png Broken Security Beta Card"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 300082.png Greater Research Assistant Bot Card and 300089.png Verporta Card -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Shadow Equipments"
+    ],
+    [
+      "li",
+      "24578.png Vanishing Cannon Shadow Armor"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24580.png Vanishing Cannon Shadow Shoes"
+    ],
+    [
+      "li",
+      "Reduces delay after skill by 0.2 seconds."
+    ],
+    [
+      "li",
+      "For every 3 refine levels, educes delay after skill by 0.1 seconds."
+    ],
+    [
+      "li",
+      "24289.png Royal Guard Shadow Weapon"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every refine level, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 24302.png Royal Guard Shadow Shield, reduces SP consumption by 20%."
+    ],
+    [
+      "li",
+      "24578.png Vanishing Cannon Shadow Armor + 24579.png Vanishing Cannon Shadow Shield + 24580.png Vanishing Cannon Shadow Shoes"
+    ],
+    [
+      "li",
+      "For every 2 refine levels in sum of refine levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310131.png Automatic Orb (Vanishing Cannon)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310520.png Wolf Orb (Vanishing Cannon)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29520.png Royal Guard Stone(Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 310887.png Royal Guard Stone (Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 29518.png Paladin Stone(Middle), reduces cooldown by 0.5 seconds."
+    ],
+    [
+      "li",
+      "When equipped with 310889.png Royal Guard Stone (Lower), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "450020.png Noblesse Spear Armor [1] + 480012.png Noblesse Attack Manteau [1] + 470016.png Noblesse Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490014.png Noblesse Attack Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450054.png Imperial Spear Armor [1] + 480016.png Imperial Attack Manteau [1] + 470018.png Imperial Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490017.png Imperial Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450088.png Grace Spear Armor [1] + 480018.png Grace Attack Manteau [1] + 470020.png Grace Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When further equipped with 490019.png Grace Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450257.png Platinum Arbitrator [1] + 420246.png Arbitrator Shawl"
+    ],
+    [
+      "li",
+      "If armor's refine level is +10 or higher -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1.5 seconds."
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "If armor's refine level is +11 or higher, increases damage by 1% for every 2 base levels."
+    ],
+    [
+      "li",
+      "Imperial Set"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 10."
+    ],
+    [
+      "li",
+      "Imperial Spear & Imperial Guard Set"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "Imperial Feather & Imperial Glove Set"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "Imperial Ring & Imperial Spear Set"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increases damage by 7%."
+    ],
+    [
+      "li",
+      "Stripe Hat & Boost Lance-OS Set"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "Nov 05th, 2024"
+    ],
+    [
+      "li",
+      "Cooldown reduced"
+    ],
+    [
+      "li",
+      "Old: 2 seconds"
+    ],
+    [
+      "li",
+      "New: 1.7 seconds"
+    ],
+    [
+      "li",
+      "AoE increased"
+    ],
+    [
+      "li",
+      "Old: 5x5"
+    ],
+    [
+      "li",
+      "New: 7x7"
+    ],
+    [
+      "li",
+      "Increased critical chance now works on caster's full CRI."
+    ],
+    [
+      "li",
+      "Skill damage scales off STR."
+    ],
+    [
+      "li",
+      "Skill damage is increased when under Grand Judgement Effect."
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Type of AoE changed. Added chance to trigger crit. Reduced Range to 7."
+    ]
+  ]
+}

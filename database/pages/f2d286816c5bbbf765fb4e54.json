@@ -1,0 +1,106 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Effects",
+    "Status_Icons",
+    "Rogue",
+    "Divest_Helm",
+    "Stalker",
+    "Monster",
+    "DEF",
+    "Boss_Protocol"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/8/8a/Divest_Shield.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Divest_Shield.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b4/Divest_Shield_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Divest_Shield_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7b/I_DivestShield.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_DivestShield.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Divest_Shield",
+  "revision": 84421,
+  "fetched": "2026-12-26T18:28:55+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "10 + (Skill Level × 2)"
+      ],
+      [
+        "",
+        "Cast Time",
+        "0.5 + (Skill Level × 0.2) second"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "60 + (Skill Level × 15) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Range",
+        "Melee"
+      ],
+      [
+        "",
+        "Status",
+        "Divest (Shield)"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {}
+}

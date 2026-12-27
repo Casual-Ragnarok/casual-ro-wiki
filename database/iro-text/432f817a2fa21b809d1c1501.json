@@ -1,0 +1,145 @@
+{
+  "url": "https://irowiki.org/wiki/Windmill_Rush",
+  "revision": 83271,
+  "history": "https://irowiki.org/wiki/Windmill_Rush?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Windmill Rush"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5 (Selectable)"
+    ],
+    [
+      "tr",
+      "SP Cost: | 76 + (Skill Level × 6)"
+    ],
+    [
+      "tr",
+      "Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 2 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 3 minute"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 15x15 ~ 23x23"
+    ],
+    [
+      "tr",
+      "Weapon : | Instrument"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Maestro ) Deep Sleep Lullaby Lv. 1"
+    ],
+    [
+      "p",
+      "Windmill Rush (Alt: Windmill Rush Attack) is a 3rd class supportive skill available as Maestro. This performance belongs to the Group A."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Plays an imposing melody that will boost attack power and Movement Speed of all party members around the user temporarily. Requires the user to wield an instrument."
+    ],
+    [
+      "tr",
+      "Level | Base ATK Boost | Area of Effect | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 6 | 15x15 | 82"
+    ],
+    [
+      "tr",
+      "2 | 12 | 17x17 | 88"
+    ],
+    [
+      "tr",
+      "3 | 18 | 19x19 | 94"
+    ],
+    [
+      "tr",
+      "4 | 24 | 21x21 | 100"
+    ],
+    [
+      "tr",
+      "5 | 30 | 23x23 | 106"
+    ],
+    [
+      "pre",
+      "ATK Boost = Base_ATK_Boost + Voice_Lessons_Lv + (JobLv ÷ 5)"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Green Whistle - Reduces Variable Cast Time by 2 seconds;"
+    ],
+    [
+      "li",
+      "Reduces SP Cost by (4 × Upgrade Level) (If refined to +7 or higher)"
+    ],
+    [
+      "li",
+      "Stem Whip - Reduces Variable Cast Time by 2 seconds;"
+    ],
+    [
+      "li",
+      "Reduces SP Cost by (4 × Upgrade Level) (If refined to +7 or higher)"
+    ],
+    [
+      "li",
+      "Ukulele of Newoz - Reduces SP Cost by 20."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Removed Catalyst Throat Lozenge."
+    ],
+    [
+      "li",
+      "Adds Movement Speed bonus."
+    ]
+  ]
+}

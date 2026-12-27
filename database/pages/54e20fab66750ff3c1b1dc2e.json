@@ -1,0 +1,112 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Etymology",
+      "anchor": "Etymology"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Arch_Bishop",
+    "Epiclesis",
+    "Expiatio",
+    "Lex_Aeterna"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/b/b4/Vituperatum.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Vituperatum.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Vituperatum_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Vituperatum",
+  "revision": 79078,
+  "fetched": "2026-12-26T19:00:05+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "SP Cost",
+        "158 - (14 x Skill Level)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "3.5 - (0.5 x Skill Level) seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Cooldown",
+        "5 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Range",
+        "11 cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "3x3 ~ 5x5"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Blue Gemstone"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "717": "Blue Gemstone"
+    }
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "url": "https://irowiki.org/wiki/Exorcism_of_Malicious_Soul",
+  "revision": 82698,
+  "history": "https://irowiki.org/wiki/Exorcism_of_Malicious_Soul?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Exorcism of Malicious Soul"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 45 + (Skill Level × 15)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2.2 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 1 seconds"
+    ],
+    [
+      "tr",
+      "Area of Effect | 11x11~13x13"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Soul Reaper Evil Soul Curse Lv. 5 Soul Ascetic Soul Gathering Lv. 1"
+    ],
+    [
+      "p",
+      "Exorcism of Malicious Soul (Alt: Exorcism of Malicious Soul) is a 4th expanded class active skill available as Soul Ascetic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Consumes all of your Soul Energy and inflicts Neutral elemental magic damage to all targets around the caster."
+    ],
+    [
+      "p",
+      "Inflicts more damage if the target is under the Evil Curse effect or if the caster is under the Totem of Tutelary effect. Damage is additionally increased according to the consumed Soul Energy, Soul Mastery level, the caster's Base Level and SPL."
+    ],
+    [
+      "p",
+      "The damage element is according on the used Mild Wind."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( MATK ) | Damage ( Evil Curse ) | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 150% | 250% | 11x11"
+    ],
+    [
+      "tr",
+      "2 | 300% | 500%"
+    ],
+    [
+      "tr",
+      "3 | 450% | 750%"
+    ],
+    [
+      "tr",
+      "4 | 600% | 1000% | 13x13"
+    ],
+    [
+      "tr",
+      "5 | 750% | 1250%"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [(((Base_Damage + (Soul Mastery Lvl x 2)) x Soul Energy) + 5 × SPL) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400663.png Furious Crown (Soul Ascetic) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 4%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450387.png Neptune Uniform-LT [1]"
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "When equipped with 490617.png Dictator Bracelet [1] -"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If armor is grade A, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "550145.png Furious Soul [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If user's base level is 220 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 470265.png Furious Boots [1], increases damage by 20%."
+    ],
+    [
+      "li",
+      "550093.png Soul Harvest [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400388.png Crown of Good and Evil (Soul Ascetic) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 312021.png Evil Spell, increases damage by 15%."
+    ],
+    [
+      "li",
+      "550061.png Poenitentia Ramus [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 12%."
+    ],
+    [
+      "li",
+      "When equipped with 400603.png Poenetentia Spirit Crown [1], increases damage by 8% for every 2 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "550063.png Vivatus Fides Dark Wand [2] + 400240.png Helm of Faith II (Soul Reaper) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If weapon is grade C or higher, increases damage by 15%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

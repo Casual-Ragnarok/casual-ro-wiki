@@ -1,0 +1,25 @@
+{
+  "revision": 64122,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "检测",
+    "类型 : | 活动技能",
+    "级别 : | 4",
+    "SP 费用: | 8",
+    "目标: | 地面",
+    "范围 : | 1+( 技能 等级 x 2) 单元格",
+    "影响领域 | 3x3",
+    "加号: | 猎鹰",
+    "先决条件",
+    "( 弓箭手 ) Improve Concentration Lv. 1 ( 猎人 ) Falconry Mastery Lv. 1",
+    "Detect (Alt: Detecting) is a 2nd class active skill available as 猎人 and 神射手.",
+    "效果",
+    "命令猎鹰侦察目标位置 以揭示3x3区域的所有隐藏敌人.",
+    "等级 | 范围",
+    "1 | 3c",
+    "2 | 5c",
+    "3 | 7c",
+    "4 | 9c",
+    "/"
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Warning",
+      "anchor": "Warning"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Alchemist",
+    "Prepare_Potion",
+    "Biochemist",
+    "Alchemist_Spirit"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/f/f8/Spiritual_Potion_Creation_%28variant_1%29.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Spiritual_Potion_Creation_(variant_1).png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/72/Spiritual_Potion_Creation_%28variant_1%29_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Spiritual_Potion_Creation_(variant_1)_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7134.png",
+      "alt": "7134.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/7144.png",
+      "alt": "7144.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/504.png",
+      "alt": "504.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1093.png",
+      "alt": "1093.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/509.png",
+      "alt": "509.png",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Spiritual_Potion_Creation_(variant_1)",
+  "revision": 76374,
+  "fetched": "2026-12-26T18:44:30+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "1"
+      ],
+      [
+        "",
+        "SP Cost",
+        "200"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "3 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Catalyst",
+        "200 Medicine Bowl"
+      ],
+      [
+        "",
+        "Item",
+        "Potion Creation Guide"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7134": "Medicine Bowl",
+      "7144": "Potion Creation Guide",
+      "504": "White Potions",
+      "1093": "Empty Potion Bottle",
+      "509": "White Herb"
+    }
+  }
+}

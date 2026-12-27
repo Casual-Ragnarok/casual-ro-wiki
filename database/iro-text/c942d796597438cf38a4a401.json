@@ -1,0 +1,217 @@
+{
+  "url": "https://irowiki.org/wiki/Stahl_Horn",
+  "revision": 63832,
+  "history": "https://irowiki.org/wiki/Stahl_Horn?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Stahl Horn"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 35 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 5 ~ 9 cells"
+    ],
+    [
+      "tr",
+      "Knock Back: | 1 cells"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "Status | Stun"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Bayeri ) Lv. 105"
+    ],
+    [
+      "p",
+      "Stahl Horn (Alt: Stahl Horn) is a Homunculus S exclusive offensive skill available to Bayeri."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Charges at a single target, dealing damage, pushing it 1 cells backwards and stunning it by chance. If there is an obstacle between the target and Bayeri (terrain, another player etc.), the skill will be interrupted. This skill deals Holy property damage instead of Neutral if Goldene Ferse is active."
+    ],
+    [
+      "tr",
+      "Level | Damage ( ATK ) | Range | Stun Chance | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 1,100% | 5 cells | 22% | 43"
+    ],
+    [
+      "tr",
+      "2 | 1,200% | 24% | 46"
+    ],
+    [
+      "tr",
+      "3 | 1,300% | 6 cells | 26% | 49"
+    ],
+    [
+      "tr",
+      "4 | 1,400% | 28% | 52"
+    ],
+    [
+      "tr",
+      "5 | 1,500% | 7 cells | 30% | 55"
+    ],
+    [
+      "tr",
+      "6 | 1,600% | 32% | 58"
+    ],
+    [
+      "tr",
+      "7 | 1,700% | 8 cells | 34% | 61"
+    ],
+    [
+      "tr",
+      "8 | 1,800% | 36% | 64"
+    ],
+    [
+      "tr",
+      "9 | 1,900% | 9 cells | 38% | 67"
+    ],
+    [
+      "tr",
+      "10 | 2,000% | 40% | 70"
+    ],
+    [
+      "h2",
+      "Etymology"
+    ],
+    [
+      "li",
+      "Stahl Horn is German for \"Steel Horn\"."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "February 3rd, 2020"
+    ],
+    [
+      "li",
+      "Level increased from 5 to 10."
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [500 + (Skill Level x 100)]%"
+    ],
+    [
+      "li",
+      "New: [1,000 + (Skill Level x 100)]%"
+    ],
+    [
+      "li",
+      "Chance to stun changed."
+    ],
+    [
+      "li",
+      "Old: [16 + (Skill Level x 4)]%"
+    ],
+    [
+      "li",
+      "New: [20 + (Skill Level x 2)]%"
+    ],
+    [
+      "li",
+      "Fixed casting time changed."
+    ],
+    [
+      "li",
+      "Old: (Skill Level × 0.2) seconds"
+    ],
+    [
+      "li",
+      "New: 0.5 seconds at all skill levels"
+    ],
+    [
+      "li",
+      "Variable casting time removed."
+    ],
+    [
+      "li",
+      "3 seconds global delay of skills removed."
+    ],
+    [
+      "li",
+      "SP cost changed."
+    ],
+    [
+      "li",
+      "Old: 35 + (Skill Level × 5)"
+    ],
+    [
+      "li",
+      "New: 40 + (Skill Level × 3)"
+    ],
+    [
+      "li",
+      "Knock Back reduced from 3 cells to 1 cell."
+    ],
+    [
+      "li",
+      "Range changed."
+    ],
+    [
+      "li",
+      "Old: (Skill Level + 4) cells."
+    ],
+    [
+      "li",
+      "New: [Ceil(Skill Level ÷ 2) + 4] cells."
+    ]
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "url": "https://irowiki.org/wiki/God%27s_Hammer",
+  "revision": 86911,
+  "history": "https://irowiki.org/wiki/God%27s_Hammer?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Information in this article has not been verified and may not be reliable. You can help iRO Wiki by editing it ."
+    ],
+    [
+      "tr",
+      "Reason: Actual effect when there is no Crimson Marker."
+    ],
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "tr",
+      "God's Hammer"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 30 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Cooldown | 20 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | (Skill Level + 6) cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "Status | Stun"
+    ],
+    [
+      "tr",
+      "Ammunition | 1 Bullets"
+    ],
+    [
+      "tr",
+      "Weapon : | Rifle"
+    ],
+    [
+      "tr",
+      "Coins : | All"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Rebel ) Anti-Material Blast Lv. 3, Rich's Coin Lv. 1"
+    ],
+    [
+      "p",
+      "God's Hammer (Alt: Hammer of God) is an Expanded 2nd class offensive skill available as Rebel."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Calls forth the mighty hammer of God to strike down a targeted location. Enemies affected by Crimson Marker in the targeted location will be struck by the hammer, inflicting physical damage to the affected target and all enemies around it. If there is no enemy affected by Crimson Marker in the targeted location, the hammer will drop on a random spot within the targeted location. Enemies struck by this skill will always be stunned. Each use consumes all coins."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Range | Stun Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 4,200% | 7 | 3s | 35"
+    ],
+    [
+      "tr",
+      "2 | 5,600% | 8 | 40"
+    ],
+    [
+      "tr",
+      "3 | 7,000% | 9 | 4s | 45"
+    ],
+    [
+      "tr",
+      "4 | 8,400% | 10 | 50"
+    ],
+    [
+      "tr",
+      "5 | 9,800% | 11 | 5s | 55"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage + {Ceiling[(Coins + 1) ÷ 2] × 200}]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Description states that hammer will fall in a random area without a Crimson Marker. It appears to not drop a marker at all if there is not a crimson marked target."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "HR-S55-OS [2]:"
+    ],
+    [
+      "li",
+      "If upgrade level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If upgrade level is +11 or higher, reduce cooldown by 5 seconds."
+    ],
+    [
+      "li",
+      "Probation Rifle - Increases damage by 20%."
+    ],
+    [
+      "li",
+      "Rebellion Shadow Shoes:"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every upgrade level, increases damage by an additional 5%."
+    ]
+  ]
+}

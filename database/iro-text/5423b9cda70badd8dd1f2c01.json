@@ -1,0 +1,241 @@
+{
+  "url": "https://irowiki.org/wiki/Ice_Trap",
+  "revision": 62859,
+  "history": "https://irowiki.org/wiki/Ice_Trap?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Ice Trap"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, fixed"
+    ],
+    [
+      "tr",
+      "SP Cost: | 10"
+    ],
+    [
+      "tr",
+      "Animation: | ASPD Based"
+    ],
+    [
+      "tr",
+      "Duration: | 20 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 3 cells + Trap Research Bonus cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "Status | Freezing"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Special Alloy Trap"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Ranger ) Detonator Lv.1"
+    ],
+    [
+      "p",
+      "Ice Trap (Alt: Ice Bound Trap) is a 3rd class active skill available as Ranger."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "A maximum of 2 trap can be placed at once. When the trap activates, it deals damage in a 5x5 area and causes Freezing status. Freezing will last for 20 seconds on afflicted targets, and the duration cannot be reduced by the target's stats. Increased skill level increases the chance to status. To use the skill you need 1 Special Alloy Trap. Cause water element damage."
+    ],
+    [
+      "tr",
+      "Level | Chance"
+    ],
+    [
+      "tr",
+      "1 | 60%"
+    ],
+    [
+      "tr",
+      "2 | 70%"
+    ],
+    [
+      "tr",
+      "3 | 80%"
+    ],
+    [
+      "tr",
+      "4 | 90%"
+    ],
+    [
+      "tr",
+      "5 | 100%"
+    ],
+    [
+      "pre",
+      "Damage Formula = ATK 100% + [{(Ice Trap Skill Level x Caster’s DEX) + (INT x 5)} x (1.5 + Caster’s Base Level / 100)] x {(Trap Research Skill Level x 20) / 100}"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This trap can be placed under players and monsters."
+    ],
+    [
+      "li",
+      "This trap will yield 1 Special Alloy Trap when affected by Keen Nose."
+    ],
+    [
+      "li",
+      "This trap has a 3x3 activation area and can only activate 0.5s after it has been placed."
+    ],
+    [
+      "li",
+      "This trap's activation cannot be avoided with Hover."
+    ],
+    [
+      "li",
+      "This trap takes 1s to disappear once activated."
+    ],
+    [
+      "li",
+      "This trap can be knocked back by AoE skills like Arrow Shower and Magnum Break."
+    ],
+    [
+      "li",
+      "This trap can be activated by Detonator."
+    ],
+    [
+      "li",
+      "This trap can be destroyed by Trample."
+    ],
+    [
+      "li",
+      "This trap will bypass Guard, Parry and Weapon Blocking."
+    ],
+    [
+      "li",
+      "This trap can activate effects like Hunter Fly Card, Rideword Hat and etc."
+    ],
+    [
+      "li",
+      "The Damage is split into 2 portions, ATK portion and everything else will be called that stat portion."
+    ],
+    [
+      "li",
+      "Stat portion will bypass DEF and Flee."
+    ],
+    [
+      "li",
+      "Stat portion bypass Race, Element and Size damage effects like Thara Frog, Tatacho and Ogretooth Card in PvP and WoE."
+    ],
+    [
+      "li",
+      "Stat portion bypass Element resistance effects like Hode Card in PvP and WoE."
+    ],
+    [
+      "li",
+      "ATK portion is affected by DEF and Flee."
+    ],
+    [
+      "li",
+      "ATK portion is affected by Race, Element and Size damage effects like Thara Frog, Tatacho and Ogretooth Card in PvP and WoE."
+    ],
+    [
+      "li",
+      "ATK portion is affected by Element resistance effects like Hode Card in PvP and WoE."
+    ],
+    [
+      "li",
+      "ATK portion is affected by Element which can be used to do bonus damage but is still considered Neutral when used against Ghost type targets."
+    ],
+    [
+      "h2",
+      "General Trap information"
+    ],
+    [
+      "li",
+      "Trap Duration lasts 4 times as long in WoE."
+    ],
+    [
+      "li",
+      "Traps occupy 1 cell."
+    ],
+    [
+      "li",
+      "Traps can only be placed up to 2 cells next to another Trap."
+    ],
+    [
+      "li",
+      "Traps can be activated by and will affect both allies and enemies in PVP and WoE."
+    ],
+    [
+      "li",
+      "Traps will not activate if the caster is under the effect of Manhole."
+    ],
+    [
+      "li",
+      "Traps cannot be activated by the Maestro or Wanderer that charmed the caster with Siren's Voice."
+    ],
+    [
+      "li",
+      "Siren's Voice protects the Maestro or Wanderer from traps of charmed trappers."
+    ],
+    [
+      "li",
+      "Traps can be removed by Ganbantein, Earth Drive and Crazy Vines."
+    ],
+    [
+      "li",
+      "Trap damage is considered Melee and will be blocked by Safety Wall."
+    ],
+    [
+      "li",
+      "Trap damage is reflected back to the caster by Shield Reflect and Valkyrian Manteau."
+    ],
+    [
+      "li",
+      "Damage traps gains \"Killed by a melee attack\" effects like Earth Deleter Card."
+    ],
+    [
+      "li",
+      "Damage traps gains \"Each attack has chance of\" effects like Vanberk Card."
+    ],
+    [
+      "li",
+      "Damage traps gains SP Drain/Gain effects like Moonlight Dagger or Zipper Bear Card."
+    ]
+  ]
+}

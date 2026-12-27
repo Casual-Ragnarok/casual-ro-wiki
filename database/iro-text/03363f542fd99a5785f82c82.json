@@ -1,0 +1,213 @@
+{
+  "url": "https://irowiki.org/wiki/Hindsight",
+  "revision": 67423,
+  "history": "https://irowiki.org/wiki/Hindsight?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Hindsight"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 35"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 3 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | [90 + (Skill Level × 30)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Sage ) Free Cast Lv. 4"
+    ],
+    [
+      "p",
+      "Hindsight (Alt: Auto Spell) is a 2nd class active skill available as Sage and Scholar."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Allows to autocast a spell while physically attacking enemies temporarily. Spells triggered by this skill only consume 2/3 of their SP Cost, but they cannot be cast through this skill if they have not yet learned."
+    ],
+    [
+      "tr",
+      "Level | Usable Skill | Chance of Autocast | Duration"
+    ],
+    [
+      "tr",
+      "1 | Fire Bolt Cold Bolt Lightning Bolt | 2% | 120s"
+    ],
+    [
+      "tr",
+      "2 | 4% | 150s"
+    ],
+    [
+      "tr",
+      "3 | 6% | 180s"
+    ],
+    [
+      "tr",
+      "4 | Soul Strike Fire Ball | 8% | 210s"
+    ],
+    [
+      "tr",
+      "5 | 10% | 240s"
+    ],
+    [
+      "tr",
+      "6 | 12% | 270s"
+    ],
+    [
+      "tr",
+      "7 | Earth Spike Frost Diver | 14% | 300s"
+    ],
+    [
+      "tr",
+      "8 | 16% | 330s"
+    ],
+    [
+      "tr",
+      "9 | 18% | 360s"
+    ],
+    [
+      "tr",
+      "10 | Thunderstorm Heaven's Drive | 20% | 390s"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The physical attacks do not have to hit the target to engage the selected skill."
+    ],
+    [
+      "li",
+      "When this skill is executed, a window will appear from which the user can select which skill to use when the autocast happens."
+    ],
+    [
+      "li",
+      "The skill is cast after the physical attack that activates it and is independent of the user's condition. For example, it will still activate while the user is silenced."
+    ],
+    [
+      "li",
+      "The user is able to select any of the skills obtained from the current level available and also those of lower levels."
+    ],
+    [
+      "li",
+      "Levels of autocasted spells is the half of Hindsight level. If autocasted spells has lower level than half of Hindsight levels, actual skill level will be autocasted instead."
+    ],
+    [
+      "li",
+      "When the user is linked to the Sage Spirit, the Bolts will always come down at the maximum level learned by the user."
+    ],
+    [
+      "li",
+      "Spells triggered by this skill do not have any cast time, but do have cast delay. Cast delays, however, will not prevent bolts from being triggered via this skill. As a result, it is possible to fire off bolts very quickly."
+    ],
+    [
+      "li",
+      "The skills will all retain their special effects on their targets; Frost Diver will freeze, Fire Ball will have splash damage, etc."
+    ],
+    [
+      "li",
+      "Misses anyone inside Blinding Mist."
+    ],
+    [
+      "li",
+      "Can be combined with other autocast equipment. However, unlike this skill, most autocast effects require the user not to miss attacks to trigger them."
+    ],
+    [
+      "h2",
+      "Known Bugs"
+    ],
+    [
+      "li",
+      "If the caster does not have any skill learned for the current level of this skill (This skill at level 1 can only use Napalm Beat), no popup menu will appear."
+    ],
+    [
+      "li",
+      "When the caster does not select any skill from the popup menu (even pressing cancel), no skills can be executed anymore unless the player changes map or relogs."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Autocast level changed."
+    ],
+    [
+      "li",
+      "Old: The Bolt skills will vary in level from level 1 to 3. The level 1 version will occur 50% of the time, level 2 35%, and level 3 at 15%."
+    ],
+    [
+      "li",
+      "New: Levels of autocasted spells is the half of Hindsight level. If autocasted spells has lower level than half of Hindsight levels, actual skill level will be autocasted instead."
+    ],
+    [
+      "li",
+      "Autocast chance changed."
+    ],
+    [
+      "li",
+      "Old: 7% - 25%"
+    ],
+    [
+      "li",
+      "New: (Skill Level x 2)%"
+    ],
+    [
+      "li",
+      "Usable skills changed."
+    ],
+    [
+      "li",
+      "Old: Napalm Beat, Fire Bolt, Cold Bolt, Lightning Bolt, Soul Strike, Fire Ball, Frost Diver"
+    ],
+    [
+      "li",
+      "New: Fire Bolt, Cold Bolt, Lightning Bolt, Soul Strike, Fire Ball, Earth Spike, Frost Diver, Thunderstorm, Heaven's Drive"
+    ]
+  ]
+}

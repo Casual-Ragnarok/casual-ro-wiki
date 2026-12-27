@@ -1,0 +1,149 @@
+{
+  "url": "https://irowiki.org/wiki/Shadow_Formation",
+  "revision": 78683,
+  "history": "https://irowiki.org/wiki/Shadow_Formation?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "This article or section needs to be updated."
+    ],
+    [
+      "tr",
+      "Shadow Formation"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "Cast Delay | None"
+    ],
+    [
+      "tr",
+      "Cooldown | None"
+    ],
+    [
+      "tr",
+      "Duration: | [20 + (Skill Level * 10)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Player"
+    ],
+    [
+      "tr",
+      "Range: | 5 cells"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Rogue ) Stalk Lv. 5"
+    ],
+    [
+      "p",
+      "Shadow Formation (Alt: Shadow Formation) is a 3rd class active skill available as Shadow Chaser."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Redirects any damage the caster receives to the player targeted by Shadow Form. Automatically cancels after a fixed number of hits redirected, detecting skill is used, or when targeted player moves out of range."
+    ],
+    [
+      "tr",
+      "Level | Hits | SP Drain | Duration"
+    ],
+    [
+      "tr",
+      "1 | 5 | 10/s | 30s"
+    ],
+    [
+      "tr",
+      "2 | 6 | 9/s | 40s"
+    ],
+    [
+      "tr",
+      "3 | 7 | 8/s | 50s"
+    ],
+    [
+      "tr",
+      "4 | 8 | 7/s | 60s"
+    ],
+    [
+      "tr",
+      "5 | 9 | 6/s | 70s"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill cannot be used on monsters."
+    ],
+    [
+      "li",
+      "Can be used on Players while they are in a Manhole."
+    ],
+    [
+      "li",
+      "Cannot use any skills or items while you are in Shadow Form."
+    ],
+    [
+      "li",
+      "Shadow form is canceled if the range between player and target is greater than 10 cells."
+    ],
+    [
+      "li",
+      "Cannot be dispelled, therefore can only removal methods are: target move out of range, insufficient SP upkeep, exceed the hit count, a detecting skill is used and/or duration ends."
+    ],
+    [
+      "li",
+      "If you receive damage, and pass it onto another character that has Shield Reflect or reflect gear, if you are in melee range of them, some damage will be reflected back to you."
+    ],
+    [
+      "li",
+      "If you are using Shadow Form on someone that has Defending Aura, any ranged damage used on you WILL be reduced by defending aura. Thus, the shadow formed target will receive less damage."
+    ],
+    [
+      "li",
+      "You can always divest their Shield first or Masquerade-Weakness, to avoid this situation."
+    ],
+    [
+      "li",
+      "If you are Shadow Forming a player who is protected by Sacrifice, it will bypass Sacrifice and hit them, instead of the Crusader/Paladin/Royal Guard."
+    ],
+    [
+      "li",
+      "However, they will still receive the benefits of Defending Aura / Shield Reflect and the damage you deal will be reflected back to you."
+    ],
+    [
+      "li",
+      "If you have a status ailment, ie, Burning, it will bypass your Shadow Form and continue to hit you."
+    ],
+    [
+      "li",
+      "You can be immobilized by skills like Warg Bite while in Shadow Form."
+    ],
+    [
+      "li",
+      "Avoid such scenarios as you cannot move, use skills, or items until Shadow Form ends."
+    ]
+  ]
+}

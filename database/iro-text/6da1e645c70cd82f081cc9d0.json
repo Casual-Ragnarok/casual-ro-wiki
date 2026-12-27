@@ -1,0 +1,113 @@
+{
+  "url": "https://irowiki.org/wiki/Mediale_Votum",
+  "revision": 84449,
+  "history": "https://irowiki.org/wiki/Mediale_Votum?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Mediale Votum"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20 + (10 × Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 60 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 20 + (20 × Skill Level) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self and Party Members"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 9x9"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Cardinal Dilectio Heal Lv. 3"
+    ],
+    [
+      "p",
+      "Mediale Votum (Alt: Mediale Votum) is a 4th class active skill available as Cardinal."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Prays to a targeted party member and all party members within 9x9 cells around it to recover a certain amount of HP every 2 seconds."
+    ],
+    [
+      "p",
+      "The amount healed is determined by the current HP of the holder, Healing% stat of the target and Received Healing% stat of the holder."
+    ],
+    [
+      "tr",
+      "Level | Heal Amount | Duration"
+    ],
+    [
+      "tr",
+      "1 | 2% | 40s"
+    ],
+    [
+      "tr",
+      "2 | 4% | 60s"
+    ],
+    [
+      "tr",
+      "3 | 6% | 80s"
+    ],
+    [
+      "tr",
+      "4 | 8% | 100s"
+    ],
+    [
+      "tr",
+      "5 | 10% | 120s"
+    ],
+    [
+      "h3",
+      "Note"
+    ],
+    [
+      "li",
+      "The AoE of the skill is increased for every 100 of the caster's H.Plus. 11x11 at 100 H.Plus, 13x13 at 200 H.Plus and so on."
+    ]
+  ]
+}

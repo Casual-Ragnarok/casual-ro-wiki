@@ -1,0 +1,643 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "Middle",
+      "anchor": "Middle"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    },
+    {
+      "title": "Headgear",
+      "anchor": "Headgear"
+    },
+    {
+      "title": "Armor",
+      "anchor": "Armor"
+    },
+    {
+      "title": "Weapon",
+      "anchor": "Weapon"
+    },
+    {
+      "title": "Shoes",
+      "anchor": "Shoes"
+    },
+    {
+      "title": "Accessory",
+      "anchor": "Accessory"
+    },
+    {
+      "title": "Card",
+      "anchor": "Card"
+    },
+    {
+      "title": "Shadow Equipment",
+      "anchor": "Shadow_Equipment"
+    },
+    {
+      "title": "Equipment Enchants",
+      "anchor": "Equipment_Enchants"
+    },
+    {
+      "title": "Costume Enchants",
+      "anchor": "Costume_Enchants"
+    },
+    {
+      "title": "Equipment Sets",
+      "anchor": "Equipment_Sets"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Element",
+    "Fire",
+    "Warlock",
+    "Summon_Fire_Ball",
+    "MATK",
+    "Ninja",
+    "Base_level",
+    "Fixed_Cast_Time",
+    "Equipment_Sets"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/7/74/Crimson_Rock.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Crimson_Rock.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/86/Crimson_Rock_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Crimson_Rock_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/de/Summon_Fire_Ball.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/410362.png",
+      "alt": "410362.png",
+      "section": "Middle",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/74/Crimson_Rock.png",
+      "alt": "",
+      "section": "Middle",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5866.png",
+      "alt": "5866.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18794.png",
+      "alt": "18794.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18978.png",
+      "alt": "18978.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32242.png",
+      "alt": "32242.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15094.png",
+      "alt": "15094.png",
+      "section": "Armor",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28762.png",
+      "alt": "28762.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/26158.png",
+      "alt": "26158.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/29598.png",
+      "alt": "29598.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400094.png",
+      "alt": "400094.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/26166.png",
+      "alt": "26166.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/640027.png",
+      "alt": "640027.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/640017.png",
+      "alt": "640017.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311373.png",
+      "alt": "311373.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311374.png",
+      "alt": "311374.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311375.png",
+      "alt": "311375.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400146.png",
+      "alt": "400146.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400145.png",
+      "alt": "400145.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/640014.png",
+      "alt": "640014.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470258.png",
+      "alt": "470258.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/29598.png",
+      "alt": "29598.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470095.png",
+      "alt": "470095.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490098.png",
+      "alt": "490098.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490396.png",
+      "alt": "490396.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4686.png",
+      "alt": "4686.png",
+      "section": "Card",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/300105.png",
+      "alt": "300105.png",
+      "section": "Card",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/300106.png",
+      "alt": "300106.png",
+      "section": "Card",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/300081.png",
+      "alt": "300081.png",
+      "section": "Card",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24518.png",
+      "alt": "24518.png",
+      "section": "Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24520.png",
+      "alt": "24520.png",
+      "section": "Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24518.png",
+      "alt": "24518.png",
+      "section": "Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24519.png",
+      "alt": "24519.png",
+      "section": "Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24520.png",
+      "alt": "24520.png",
+      "section": "Shadow Equipment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310145.png",
+      "alt": "310145.png",
+      "section": "Equipment Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310534.png",
+      "alt": "310534.png",
+      "section": "Equipment Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/29471.png",
+      "alt": "29471.png",
+      "section": "Costume Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/29468.png",
+      "alt": "29468.png",
+      "section": "Costume Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310885.png",
+      "alt": "310885.png",
+      "section": "Costume Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450040.png",
+      "alt": "450040.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480014.png",
+      "alt": "480014.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470017.png",
+      "alt": "470017.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490015.png",
+      "alt": "490015.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450076.png",
+      "alt": "450076.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480017.png",
+      "alt": "480017.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470019.png",
+      "alt": "470019.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490018.png",
+      "alt": "490018.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450110.png",
+      "alt": "450110.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480019.png",
+      "alt": "480019.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470021.png",
+      "alt": "470021.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490020.png",
+      "alt": "490020.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2027.png",
+      "alt": "2027.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/32204.png",
+      "alt": "32204.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490288.png",
+      "alt": "490288.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490418.png",
+      "alt": "490418.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Crimson_Rock",
+  "revision": 79434,
+  "fetched": "2026-12-26T18:33:42+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "50 + (Skill Level × 10)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "5 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "5 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Range",
+        "Magic"
+      ],
+      [
+        "",
+        "Knock Back",
+        "3 cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "7 x 7"
+      ],
+      [
+        "",
+        "Property",
+        "Fire"
+      ],
+      [
+        "",
+        "Spell Book",
+        "Yes"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "18794": "Ordinary Black Magician Hat [1]",
+      "18978": "Old Magic Stone Hat [1]",
+      "32242": "Old Detachments Ring",
+      "15094": "Hero Magic Coat [1]",
+      "400146": "Thanatos Magic Helmet [1]",
+      "400145": "Thanatos Magic Helmet-LT [1]",
+      "490098": "Ring of Pazuzu [1]",
+      "4686": "True Kathryne Keyron Card",
+      "300106": "Red Pitaya Card",
+      "300081": "Research Assistant Bot Card",
+      "490020": "Grace Magic Ring [1]",
+      "2027": "Sunflower Boy [2]",
+      "32204": "Immortal Dog Tag [1]"
+    }
+  }
+}

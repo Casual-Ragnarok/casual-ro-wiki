@@ -1,0 +1,99 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Classes",
+    "Stats",
+    "Movement_Speed",
+    "HP_Recovery",
+    "SP_Recovery",
+    "Emotes"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/3/3f/Full_Throttle.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Full_Throttle.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/64/Full_Throttle_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Full_Throttle_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b3/I_FullThrottle.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_FullThrottle.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Full_Throttle",
+  "revision": 67522,
+  "fetched": "2026-12-26T18:30:12+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "1"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "50 minutes"
+      ],
+      [
+        "",
+        "Duration",
+        "[5 + (Skill Level × 5)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {}
+}

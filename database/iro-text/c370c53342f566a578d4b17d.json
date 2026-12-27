@@ -1,0 +1,745 @@
+{
+  "url": "https://irowiki.org/wiki/Elemental_Spirit_System",
+  "revision": 76735,
+  "history": "https://irowiki.org/wiki/Elemental_Spirit_System?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "The Elemental Spirit is a mystic creature which assist Sorcerer classes temporarily in ways such as a support, a defender, an instant partymate, or a sacrifice for the player. Sorcerer classes must unlock the appropiate skills and possess the required catalysts to summon a certain Elemental Spirit."
+    ],
+    [
+      "h2",
+      "Types of Elemental Spirits"
+    ],
+    [
+      "p",
+      "There are four types of Elemental Spirits, which represent the four basic elements."
+    ],
+    [
+      "tr",
+      "Name | Property | Catalysts (depending on level) | Featured Stats"
+    ],
+    [
+      "tr",
+      "Agni | Fire | 990.png 3 Red Blood 990.png 6 Red Blood 994.png 1 Flame Heart | ATK Hit Rate"
+    ],
+    [
+      "tr",
+      "Aqua | Water | 991.png 3 Crystal Blue 991.png 6 Crystal Blue 995.png 1 Mystic Frozen | MATK MDEF"
+    ],
+    [
+      "tr",
+      "Ventus | Wind | 992.png 3 Wind of Verdure 992.png 6 Wind of Verdure 996.png 1 Rough Wind | MATK Flee Rate"
+    ],
+    [
+      "tr",
+      "Tera | Earth | 993.png 3 Green Live 993.png 6 Green Live 997.png 1 Great Nature | ATK DEF"
+    ],
+    [
+      "h2",
+      "Elemental Spirit Stats"
+    ],
+    [
+      "p",
+      "When an Elemental Spirit is summoned, it inherits all the stats of the summoner, plus additional stats based in the property of the Spirit. Because there is no window available for these creatures, none of these stats will be visible."
+    ],
+    [
+      "p",
+      "To calculate the Elemental Spirit' stats, use the following equations:"
+    ],
+    [
+      "pre",
+      "Max HP = [Floor(SummonerMaxHP ÷ 3) + (SummonerINT x 10) + (SummonerJobLv x 20)] × Floor((SummonLv + 2) ÷ 3) Max SP = Floor(SummonerMaxSP ÷ 4) ATK (Max) = Floor(SummonerMaxSP ÷ (18 ÷ SummonLv)) + (1 ~ 100) ATK (Min) = Floor(SummonerMaxSP ÷ (18 ÷ SummonLv)) MATK = SummonLv x (Floor(SummonerINT ÷ 2) + Floor(SummonerDEX ÷ 4)) ASPD = Floor(SummonerDEX ÷ 10) + (SummonLv x 3) + 150 DEF = SummonerDEF + Floor(SummonerBaseLv ÷ (5 − SummonLv)) MDEF = SummonerMDEF + Floor(SummonerINT ÷ (5 − SummonLv)) Flee Rate = SummonerFLEE + Floor(SummonerBaseLv ÷ (5 − SummonLv)) Hit Rate = SummonerHIT + SummonerBaseLv"
+    ],
+    [
+      "p",
+      "If the called Spirit is:"
+    ],
+    [
+      "li",
+      "Agni: increase its ATK and Hit Rate by (SummonLv × 20) and (SummonLv × 10), respectively."
+    ],
+    [
+      "li",
+      "Aqua: increase its MATK and MDEF by (SummonLv × 20) and (SummonLv × 10), respectively."
+    ],
+    [
+      "li",
+      "Ventus: increase its MATK and Flee Rate by (SummonLv × 10) and (SummonLv × 20), respectively."
+    ],
+    [
+      "li",
+      "Tera: increase its ATK and DEF by (SummonLv × 5) and (SummonLv × 25), respectively."
+    ],
+    [
+      "h2",
+      "Using an Elemental Spirit"
+    ],
+    [
+      "p",
+      "To call forth an Elemental Spirit, the player must cast Call Agni, Call Aqua, Call Ventus or Call Tera. The Spirit will stay beside the summoner for 10, 15 or 20 minutes, depending on the level of each Call skill."
+    ],
+    [
+      "p",
+      "Depending on the level used of the Spirit Control skill, the Elemental Summon will perform the following actions: switch to Passive mode (Level 1), Defensive mode (Level 2), or Offensive mode (Level 3). Using the same skill at the same level again will switch back to Idle mode. In any of the active modes the Spirit will be unable to recover its HP and SP naturally. Maintain the Spirit active will drain some SP of the summoner every ten seconds regardless of the current mode."
+    ],
+    [
+      "p",
+      "Also depending on the used skilllevel, the appearance of the summon changes."
+    ],
+    [
+      "h2",
+      "Modes"
+    ],
+    [
+      "h3",
+      "Idle Mode"
+    ],
+    [
+      "p",
+      "This mode has no effect on either the summoner or the Elemental Spirit. However, the Spirit will be able to regain HP and SP naturally every three seconds."
+    ],
+    [
+      "h3",
+      "Passive Mode"
+    ],
+    [
+      "p",
+      "This mode will boost some property related skills and boost one of the summoner's stats while it is active. This mode will drain the Elemental Spirit's SP every ten seconds and its effect lasts for five minutes or until its SP reaches zero."
+    ],
+    [
+      "h3",
+      "Defensive Mode"
+    ],
+    [
+      "p",
+      "This mode will make the Elemental Spirit cast a defensive skill, which will have a temporary effect. This mode will use some SP of the Elemental Spirit, will drain its SP every second and its effect lasts for one minute or until its SP reaches zero. The exception is the Level 3 Spirit, which uses a defensive skill that affects a 3x3 area around the summoner and its effect lasts for fifteen seconds, and instead staying in Defensive mode, it goes back to Idle mode once the skill is executed."
+    ],
+    [
+      "h3",
+      "Offensive Mode"
+    ],
+    [
+      "p",
+      "This mode will make the Elemental Spirit to attack enemies nearby. It may autocast its offensive skill while it is physically attacking. During this mode, the Spirit will be unable to recover its HP and SP naturally."
+    ],
+    [
+      "p",
+      "Its skill can also be used through the Elemental Action skill without affecting the Spirit's current mode, with a range of 5 cells from the summoner. If this skill has more than one effect, it will be randomly picked among them."
+    ],
+    [
+      "h2",
+      "Spirits abilities"
+    ],
+    [
+      "h3",
+      "Agni"
+    ],
+    [
+      "h4",
+      "Passive"
+    ],
+    [
+      "h5",
+      "Level 1, Pyrotechnic"
+    ],
+    [
+      "li",
+      "Boosts attack (Equip) by 60."
+    ],
+    [
+      "li",
+      "Boosts the damage output of Fire Bolt and Fire Wall."
+    ],
+    [
+      "h5",
+      "Level 2, Heater"
+    ],
+    [
+      "li",
+      "Boosts attack (Equip) by 120."
+    ],
+    [
+      "li",
+      "Boosts the damage output of Fire Walk by (JobLv ÷ 2)% and boost the effectiveness of Warmer by (WarmerLv x 1~3)%."
+    ],
+    [
+      "li",
+      "Endows Psychic Wave with the Fire property and increases its SP Cost by 50%."
+    ],
+    [
+      "h5",
+      "Level 3, Tropic"
+    ],
+    [
+      "li",
+      "Boosts attack (Equip) by 180."
+    ],
+    [
+      "li",
+      "Enables to autocast Fire Bolt Lv. Floor(JobLv ÷ 10) at (JobLv ÷ 2)% chance when physically attacking."
+    ],
+    [
+      "li",
+      "Grants a 50% chance of not consuming a Red Blood or Yellow Gemstone when using Endow Blaze or Volcano."
+    ],
+    [
+      "h4",
+      "Defensiv"
+    ],
+    [
+      "h5",
+      "Level 1, Circle of Fire"
+    ],
+    [
+      "li",
+      "Grants a chance of retaliating damage taken, which will inflict Fire property damage to all enemies in a 3x3 area around the summoner and push them 4 cells backwards."
+    ],
+    [
+      "h5",
+      "Level 2, Fire Cloak"
+    ],
+    [
+      "li",
+      "Boosts resistance to Fire property damage by 100%."
+    ],
+    [
+      "li",
+      "Drops resistance to Water property damage by 100%."
+    ],
+    [
+      "h5",
+      "Level 3, Fire Mantle"
+    ],
+    [
+      "li",
+      "Creates a 3x3 Fire property barrier around the summoner that absorbs one hit each cell."
+    ],
+    [
+      "h4",
+      "Offensiv"
+    ],
+    [
+      "h5",
+      "Level 1, Fire Arrow"
+    ],
+    [
+      "li",
+      "Sends forth a bolt of fire to inflict low Fire property damage to a single target."
+    ],
+    [
+      "h5",
+      "Level 2, Fire Bomb"
+    ],
+    [
+      "li",
+      "Delivers an explosive strike to inflict Fire property damage to all enemies in a 3x3 area around the target."
+    ],
+    [
+      "h5",
+      "Level 2, Fire Bomb Attack"
+    ],
+    [
+      "li",
+      "Delivers an explosive strike to inflict Fire property damage to a single target."
+    ],
+    [
+      "h5",
+      "Level 3, Fire Wave"
+    ],
+    [
+      "li",
+      "Sends forth a scorching wave to inflict high Fire property damage to all enemies in a 3x3 area around the target."
+    ],
+    [
+      "h5",
+      "Level 3, Fire Wave Attack"
+    ],
+    [
+      "li",
+      "Sends forth a scorching wave to inflict high Fire property damage to a single target."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Aqua"
+    ],
+    [
+      "h4",
+      "Passive"
+    ],
+    [
+      "h5",
+      "Level 1, Aquaplay"
+    ],
+    [
+      "li",
+      "Boosts magic attack (Equip) by 40."
+    ],
+    [
+      "li",
+      "Boosts the damage output of Cold Bolt and Frost Diver."
+    ],
+    [
+      "h5",
+      "Level 2, Cooler"
+    ],
+    [
+      "li",
+      "Boosts magic attack (Equip) by 80."
+    ],
+    [
+      "li",
+      "Boosts the damage output of Diamond Dust by (JobLv × 5)% and its chance of effect (Crystallization) by (JobLv ÷ 5)%."
+    ],
+    [
+      "li",
+      "Endows Psychic Wave with the Water property and increases its SP Cost by 50%."
+    ],
+    [
+      "h5",
+      "Level 3, Chilly Air"
+    ],
+    [
+      "li",
+      "Boosts magic attack (Equip) by 120."
+    ],
+    [
+      "li",
+      "Enables to autocast Cold Bolt Lv. Floor(JobLv ÷ 10) at (JobLv ÷ 2)% chance when physically attacking."
+    ],
+    [
+      "li",
+      "Grants a 50% chance of not consuming a Crystal Blue or Yellow Gemstone when using Endow Tsunami or Deluge."
+    ],
+    [
+      "h4",
+      "Defensiv"
+    ],
+    [
+      "h5",
+      "Level 1, Water Screen"
+    ],
+    [
+      "li",
+      "Enables the summoner to regain 1,000 HP every ten seconds."
+    ],
+    [
+      "li",
+      "Protects the summoner by taking all of the damage inflicted on them."
+    ],
+    [
+      "h5",
+      "Level 2, Water Drop"
+    ],
+    [
+      "li",
+      "Boosts resistance to Water property damage by 100%."
+    ],
+    [
+      "li",
+      "Drops resistance to Wind property damage by 100%."
+    ],
+    [
+      "h5",
+      "Level 3, Water Barrier"
+    ],
+    [
+      "li",
+      "Creates a 3x3 Water property barrier around the summoner that reduces incoming damage by 20%."
+    ],
+    [
+      "li",
+      "Drops attack and Flee rate by 30 each inside the barrier."
+    ],
+    [
+      "h4",
+      "Offensive"
+    ],
+    [
+      "h5",
+      "Level 1, Ice Needle"
+    ],
+    [
+      "li",
+      "Sends forth a bolt of ice to inflict low Water property damage to a single target."
+    ],
+    [
+      "h5",
+      "Level 2, Water Screw"
+    ],
+    [
+      "li",
+      "Releases a stream of bubbles to inflict four hits of Water property damage to all enemies in a 3x3 area around the target."
+    ],
+    [
+      "h5",
+      "Level 2, Water Screw Attack"
+    ],
+    [
+      "li",
+      "Releases a stream of bubbles to inflict two hits of Water property damage to a single target."
+    ],
+    [
+      "h5",
+      "Level 3, Tidal Weapon"
+    ],
+    [
+      "li",
+      "Strikes with a water coated weapon to inflict very high Water property damage to a single target."
+    ],
+    [
+      "li",
+      "Endows the summoner's weapon and Aqua's arms with the Water property briefly."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Ventus"
+    ],
+    [
+      "h4",
+      "Passiv"
+    ],
+    [
+      "h5",
+      "Level 1, Gust"
+    ],
+    [
+      "li",
+      "Boosts attack speed by 5 and shortens FCT by 1 second."
+    ],
+    [
+      "li",
+      "Boost the damage output of Lightning Bolt and Thunderstorm."
+    ],
+    [
+      "h5",
+      "Level 2, Blast Mine"
+    ],
+    [
+      "li",
+      "Boosts attack speed by 5 and shortens FCT by 1 second."
+    ],
+    [
+      "li",
+      "Boosts the damage output of Electric Walk by (JobLv ÷ 2)% and Varetyr Spear by (JobLv × 5)%."
+    ],
+    [
+      "li",
+      "Endows Psychic Wave with the Wind property and increases its SP Cost by 50%."
+    ],
+    [
+      "h5",
+      "Level 3, Wild Storm"
+    ],
+    [
+      "li",
+      "Boosts attack speed by 5 and shortens FCT by 1 second."
+    ],
+    [
+      "li",
+      "Enables to autocast Lightning Bolt Lv. Floor(JobLv ÷ 10) at (JobLv ÷ 2)% chance when physically attacking."
+    ],
+    [
+      "li",
+      "Grants a 50% chance of not consuming a Wind of Verdure or Yellow Gemstone when using Endow Tornado or Whirlwind."
+    ],
+    [
+      "h4",
+      "Defensiv"
+    ],
+    [
+      "h5",
+      "Level 1, Wind Step"
+    ],
+    [
+      "li",
+      "Warps the summoner to a random location a few cells away."
+    ],
+    [
+      "li",
+      "Boosts movement speed by 100% briefly."
+    ],
+    [
+      "h5",
+      "Level 2, Wind Curtain"
+    ],
+    [
+      "li",
+      "Boosts resistance to Wind property damage by 100%."
+    ],
+    [
+      "li",
+      "Drops resistance to Earth property damage by 100%."
+    ],
+    [
+      "h5",
+      "Level 3, Zephyr"
+    ],
+    [
+      "li",
+      "Creates a 3x3 Wind property barrier around the summoner that nullify long range damage and may nullify incoming damage."
+    ],
+    [
+      "li",
+      "Boosts Flee rate by 25 inside the barrier."
+    ],
+    [
+      "h4",
+      "Offensiv"
+    ],
+    [
+      "h5",
+      "Level 1, Wind Slash"
+    ],
+    [
+      "li",
+      "Sends forth a blade of wind to inflict low Wind property damage to a single target."
+    ],
+    [
+      "h5",
+      "Level 2, Hurricane"
+    ],
+    [
+      "li",
+      "Whips up a vicious tornado to inflict low Wind property damage to all enemies in a 3x3 area around the target."
+    ],
+    [
+      "h5",
+      "Level 2, Hurricane Attack"
+    ],
+    [
+      "li",
+      "Whips up a vicious tornado to inflict Wind property damage to a single target."
+    ],
+    [
+      "h5",
+      "Level 3, Typhoon Mist"
+    ],
+    [
+      "li",
+      "Produces a violent squall to inflict two hits of very high Wind property damage to a single target and push it two cells backwards. May leave the target silenced."
+    ],
+    [
+      "h5",
+      "Level 3, Typhoon Mist Attack"
+    ],
+    [
+      "li",
+      "Produces a violent squall to inflict three hits of high Wind property damage to a single target."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h3",
+      "Tera"
+    ],
+    [
+      "h4",
+      "Passiv"
+    ],
+    [
+      "h5",
+      "Level 1, Petrology"
+    ],
+    [
+      "li",
+      "Boosts maximum HP by 5%."
+    ],
+    [
+      "li",
+      "Boosts the damage output of Earth Spike and Heaven's Drive and the chance of effect of Stone Curse."
+    ],
+    [
+      "h5",
+      "Level 2, Cursed Soil"
+    ],
+    [
+      "li",
+      "Boosts maximum HP by 10%."
+    ],
+    [
+      "li",
+      "Boosts the damage output of Killing Cloud by JobLv%, Earth Grave and Poison Burst by (JobLv × 5)%."
+    ],
+    [
+      "li",
+      "Endows Psychic Wave with the Earth property and increases its SP Cost by 50%."
+    ],
+    [
+      "h5",
+      "Level 3, Upheaval"
+    ],
+    [
+      "li",
+      "Boosts maximum HP by 15%."
+    ],
+    [
+      "li",
+      "Enables to autocast Earth Spike Lv. Floor(JobLv ÷ 10) at (JobLv ÷ 2)% chance when physically attacking."
+    ],
+    [
+      "li",
+      "Grants a 50% chance of not consuming a Green Live when using Endow Quake."
+    ],
+    [
+      "h4",
+      "Defensiv"
+    ],
+    [
+      "h5",
+      "Level 1, Solid Skin"
+    ],
+    [
+      "li",
+      "Boosts maximum HP by 2,000."
+    ],
+    [
+      "li",
+      "Boosts defense."
+    ],
+    [
+      "h5",
+      "Level 2, Stone Shield"
+    ],
+    [
+      "li",
+      "Boosts resistance to Earth property damage by 100%."
+    ],
+    [
+      "li",
+      "Drops resistance to Fire property damage by 100%."
+    ],
+    [
+      "h5",
+      "Level 3, Power of Gaia"
+    ],
+    [
+      "li",
+      "Creates a 3x3 Earth property barrier around the summoner that grants immunity to Bleeding and Stone statuses."
+    ],
+    [
+      "li",
+      "Boosts maximum HP by 20% inside the barrier."
+    ],
+    [
+      "li",
+      "Boosts defense inside the barrier."
+    ],
+    [
+      "li",
+      "Slows down movement speed inside the barrier."
+    ],
+    [
+      "h4",
+      "Offensiv"
+    ],
+    [
+      "h5",
+      "Level 1, Stone Hammer"
+    ],
+    [
+      "li",
+      "Delivers a crushing blow to inflict low Earth property damage. May leave the target stunned."
+    ],
+    [
+      "h5",
+      "Level 2, Rock Crusher"
+    ],
+    [
+      "li",
+      "Drops down a boulder to inflict low Earth property damage to a single target and drop its Movement Speed by 25%."
+    ],
+    [
+      "h5",
+      "Level 2, Rock Crusher Attack"
+    ],
+    [
+      "li",
+      "Drops down a boulder to inflict high Earth property damage to a single target and drop its defense."
+    ],
+    [
+      "h5",
+      "Level 3, Stone Rain"
+    ],
+    [
+      "li",
+      "Drops down an avalanche of rocks to inflict very high Earth property damage to all enemies in a 3x3 area around the target. May leave the enemies stunned."
+    ],
+    [
+      "h2",
+      "Known Bugs & Glitches"
+    ],
+    [
+      "li",
+      "The Elemental Spirit has the top priority in the Z-Order of the game. If the Spirit is in about the same place as another entity (player or monster) or a dropped item, the mouse will always aim at the Elemental Spirit first. This may cause difficulties at picking up items and using skills to buff allies if the Spirit is too close to the target."
+    ],
+    [
+      "h2",
+      "Gallery"
+    ],
+    [
+      "div",
+      "Level 1 Agni"
+    ],
+    [
+      "div",
+      "Level 2 Agni"
+    ],
+    [
+      "div",
+      "Level 3 Agni"
+    ],
+    [
+      "div",
+      "Level 1 Aqua"
+    ],
+    [
+      "div",
+      "Level 2 Aqua"
+    ],
+    [
+      "div",
+      "Level 3 Aqua"
+    ],
+    [
+      "div",
+      "Level 1 Ventus"
+    ],
+    [
+      "div",
+      "Level 2 Ventus"
+    ],
+    [
+      "div",
+      "Level 3 Ventus"
+    ],
+    [
+      "div",
+      "Level 1 Tera"
+    ],
+    [
+      "div",
+      "Level 2 Tera"
+    ],
+    [
+      "div",
+      "Level 3 Tera"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

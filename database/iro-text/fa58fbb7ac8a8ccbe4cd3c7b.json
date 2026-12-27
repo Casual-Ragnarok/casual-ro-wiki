@@ -1,0 +1,165 @@
+{
+  "url": "https://irowiki.org/wiki/Ice_Wall",
+  "revision": 55289,
+  "history": "https://irowiki.org/wiki/Ice_Wall?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Ice Wall"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20"
+    ],
+    [
+      "tr",
+      "Cast Delay | ASPD"
+    ],
+    [
+      "tr",
+      "Duration: | (Durability ÷ 50) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mage ) Frost Diver Lv. 1, Stone Curse Lv. 1, ( Super Novice ) Quest"
+    ],
+    [
+      "p",
+      "Ice Wall (Alt: Ice Wall) is a 2nd class active skill available as Wizard, High Wizard and expanded Super Novice."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Creates a wall of ice in a targeted location to impede movement until its durability wears off or expires."
+    ],
+    [
+      "tr",
+      "Level | Durability (HP)"
+    ],
+    [
+      "tr",
+      "1 | 400"
+    ],
+    [
+      "tr",
+      "2 | 600"
+    ],
+    [
+      "tr",
+      "3 | 800"
+    ],
+    [
+      "tr",
+      "4 | 1,000"
+    ],
+    [
+      "tr",
+      "5 | 1,200"
+    ],
+    [
+      "tr",
+      "6 | 1,400"
+    ],
+    [
+      "tr",
+      "7 | 1,600"
+    ],
+    [
+      "tr",
+      "8 | 1,800"
+    ],
+    [
+      "tr",
+      "9 | 2,000"
+    ],
+    [
+      "tr",
+      "10 | 2,200"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The durability decreases by 50 each second and can be reduced further by attacking it."
+    ],
+    [
+      "li",
+      "A seemingly unlimited number of monsters can be trapped within the same ice wall. When multiple monsters are following the player, placing an ice wall to immobilize the first monster in line usually result in the other monsters following right into the wall and getting immobilized too."
+    ],
+    [
+      "li",
+      "When a monster is trapped by an ice wall, it is still vulnerable by targeted skills and physical attacks. A player standing in front of and 1 cell away from the ice wall will be able to attack the monster and completely avoid being hit by it, if the monster's attack range is no greater than 1 cell."
+    ],
+    [
+      "li",
+      "Because cells affected by ice wall become \"snipable wall\" type, area skills used after ice walls are in place do not directly hit those cells. Although several skills —most notably (but not limited to) Storm Gust, Meteor Storm and Lord of Vermilion— sometimes appear to hit monsters in ice wall, this is a result of splash damage to adjacent non-walled cells and not any other special property of these skills. Note that casting this skill on a cell after an area skill has already been used on it does not stop the effect of the area skill; this skill must be cast before the area akill in order to have any protective use."
+    ],
+    [
+      "li",
+      "Monsters with Teleport usually activate it a few moments after getting hit if they are trapped by an ice wall. Some monsters may not teleport if the player is standing within its casting range."
+    ],
+    [
+      "li",
+      "Players don't get immobilized by an ice wall unless they are completely surrounded by it. A player or monster surrounded by a 3x3 cell area of this skill is still vulnerable to targeted skills and ranged attacks, but is no longer vulnerable to area skills including Storm Gust, Meteor Storm and Lord of Vermilion."
+    ],
+    [
+      "li",
+      "The ice wall is Neutral property and can be damaged by regular attacks (melee or ranged), single target skills and Sightrasher. Skills and weapons with splash-damage effect (Napalm Vulcan, Hunter's Blitz Beat) will damage surrounding ice walls even when targeting trapped players or monsters within it."
+    ],
+    [
+      "li",
+      "This skill is disabled in WoE but it does work in PvP."
+    ],
+    [
+      "li",
+      "This skill can be used to release unwanted stored spells in fields, dungeons, and towns by selecting it as a target."
+    ],
+    [
+      "li",
+      "In addition to Level 1 Frost Diver and Level 1 Stone Curse, Super Novices also have a prerequisite of doing the Expansion Quest. Wizards only require the forementioned skills."
+    ],
+    [
+      "li",
+      "This skill is disabled in Lighthalzen Dungeon 5 (Nightmare Biolab)."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "This skill can be used to immobilize monsters traveling from West to East and from South to North (using the mini-map as a reference). The easiest way to pull this off is having an ice wall placed right on the ground cell the monster is currently walking on. A single ice wall is enough to immobilize a monster, but a second ice wall must be placed adjacent to and behind the first to effectively trap the monster and prevent it from escaping and attacking other players. Placing the second ice wall is also useful to cancel the knock-back feature of Jupitel Thunder and Storm Gust."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

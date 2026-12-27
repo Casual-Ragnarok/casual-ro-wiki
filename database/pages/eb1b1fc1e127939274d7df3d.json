@@ -1,0 +1,103 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Alchemist",
+    "Synthetic_Armor",
+    "Biochemist",
+    "Status_Effects"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/8/89/Alchemical_Weapon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Alchemical_Weapon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c0/Alchemical_Weapon_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Alchemical_Weapon_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/af/I_ChemWeapon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_ChemWeapon.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Alchemical_Weapon",
+  "revision": 47290,
+  "fetched": "2026-12-26T18:42:02+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "SP Cost",
+        "30"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "(Skill Level × 2) minutes"
+      ],
+      [
+        "",
+        "Target",
+        "Self or Ally"
+      ],
+      [
+        "",
+        "Range",
+        "1 cells"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Glistening Coat"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7139": "Glistening Coat"
+    }
+  }
+}

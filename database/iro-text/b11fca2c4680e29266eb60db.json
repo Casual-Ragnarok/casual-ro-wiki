@@ -1,0 +1,245 @@
+{
+  "url": "https://irowiki.org/wiki/Increase_AGI",
+  "revision": 80055,
+  "history": "https://irowiki.org/wiki/Increase_AGI?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Increase AGI"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 15 + (Skill Level × 3)"
+    ],
+    [
+      "tr",
+      "HP Cost: | 15"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.2 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.8 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Duration: | 40 + (Skill Level × 20) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Any entity"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Acolyte & Super Novice ) Heal Lv. 3"
+    ],
+    [
+      "p",
+      "Increase AGI (Alt: Increase Agility) is a 1st class supportive skill available as Acolyte, Super Novice and some Mercenaries."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Places a temporary buff on a single target that increases AGI, Aspd and Movement Speed."
+    ],
+    [
+      "tr",
+      "Level | AGI Increase | Aspd Increase | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 3 | 1% | 60s | 18"
+    ],
+    [
+      "tr",
+      "2 | 4 | 2% | 80s | 21"
+    ],
+    [
+      "tr",
+      "3 | 5 | 3% | 100s | 24"
+    ],
+    [
+      "tr",
+      "4 | 6 | 4% | 120s | 27"
+    ],
+    [
+      "tr",
+      "5 | 7 | 5% | 140s | 30"
+    ],
+    [
+      "tr",
+      "6 | 8 | 6% | 160s | 33"
+    ],
+    [
+      "tr",
+      "7 | 9 | 7% | 180s | 36"
+    ],
+    [
+      "tr",
+      "8 | 10 | 8% | 200s | 39"
+    ],
+    [
+      "tr",
+      "9 | 11 | 9% | 220s | 42"
+    ],
+    [
+      "tr",
+      "10 | 12 | 10% | 240s | 45"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "If the user has less than 16 HP when casting the skill, it will fail."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "h4",
+      "Items"
+    ],
+    [
+      "li",
+      "City Map - Level 1; Only once"
+    ],
+    [
+      "li",
+      "Guarana Candy - Level 5; Only once"
+    ],
+    [
+      "li",
+      "12291.png Mysterious PET Bottle - Level 5; Only once"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "Bunny Top Hat - Level 5; Autocast on self when physically attacked"
+    ],
+    [
+      "li",
+      "Turkey On Your Head [1] - Level (Upgrade); Autocast on self when physically attacking"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "Carrot Whip - Level (Upgrade); Autocast on self when physically attacking"
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "Increase AGI Amistr Bag - Level 1; Usable"
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "Glorious Shoes - Level 1; Autocast on self when physically attacked"
+    ],
+    [
+      "li",
+      "Imperial Boots - Level 1; Usable"
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "Acolyte Manual - Level 1; Usable"
+    ],
+    [
+      "li",
+      "City Map [1] - Level 3; Usable"
+    ],
+    [
+      "li",
+      "Kirin Horn [1] - Level 6; Usable"
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "Muscipular Card - Level 1; Autocast on self when physically attacked"
+    ],
+    [
+      "li",
+      "Quve Card - Level 1; Autocast on self when physically attacked (Only to Novice class)"
+    ],
+    [
+      "li",
+      "Wild Rider Card - Level 1; Autocast on self when physically attacking"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Also increases Aspd by 1% per skill level."
+    ]
+  ]
+}

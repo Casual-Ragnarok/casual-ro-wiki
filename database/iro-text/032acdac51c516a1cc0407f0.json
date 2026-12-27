@@ -1,0 +1,297 @@
+{
+  "url": "https://irowiki.org/wiki/Abyss_Square",
+  "revision": 86918,
+  "history": "https://irowiki.org/wiki/Abyss_Square?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Abyss Square"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 55 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7"
+    ],
+    [
+      "tr",
+      "AP Generated: | 4"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Abyss Chaser Magic Sword Mastery Lv. 3"
+    ],
+    [
+      "p",
+      "Abyss Square (Alt: Abyss Square) is a 4th class offensive skill available as Abyss Chaser."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Neutral elemental magic damage by awakening the abyss within 7x7 cells in the targeted area."
+    ],
+    [
+      "li",
+      "If the caster is within skill range, inflicts the damage twice."
+    ],
+    [
+      "li",
+      "If under the effect of From the Abyss, creates a chance of auto-casting Abyss Square with Normal Physical attacks."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( MATK ) | Mastery Level Multiplier"
+    ],
+    [
+      "tr",
+      "1 | 250% | 15"
+    ],
+    [
+      "tr",
+      "2 | 500% | 30"
+    ],
+    [
+      "tr",
+      "3 | 750% | 45"
+    ],
+    [
+      "tr",
+      "4 | 1,000% | 60"
+    ],
+    [
+      "tr",
+      "5 | 1,250% | 75"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [(Base_Damage + (Magic Sword Mastery Lvl × Multiplier) + 5 × SPL) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "470457.png Wandering Thief Shoes [1]"
+    ],
+    [
+      "li",
+      "When equipped by Shadow Cross Class and Shoes grade is D or higher."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "510026.png Relapse Dagger [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 5%."
+    ],
+    [
+      "li",
+      "510051.png Wicked Dagger [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311039.png Abyss Square Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 6%."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470457.png Wandering Thief Shoes [1]"
+    ],
+    [
+      "li",
+      "When refined to +13 or higher, increases damage by 60%"
+    ],
+    [
+      "li",
+      "When equipped with Card Geffen Thief Card 27253.png -"
+    ],
+    [
+      "li",
+      "Increases damage by 50%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 1.5s."
+    ],
+    [
+      "li",
+      "When equipped with Card Midnight Shoplifter Card 300179.png -"
+    ],
+    [
+      "li",
+      "Increases damage by 100%."
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2.3s."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490410.png Into The Abyss [1]"
+    ],
+    [
+      "li",
+      "For every 10 Base Levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "490920.png Dark Chaser Ring [1]"
+    ],
+    [
+      "li",
+      "When From the AbyssLv. 5 is learned -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2 seconds."
+    ],
+    [
+      "li",
+      "When equipped with 470349.png Dark Chaser Boots [1] -"
+    ],
+    [
+      "li",
+      "Increases damage by 7% for every 15 Base Levels."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "510040.png Madogum-LT [2] + 490165.png Heroic Token (Abyss Chaser) [1]"
+    ],
+    [
+      "li",
+      "If refine level of weapon is +10 or highear, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "Nov 05th, 2024"
+    ],
+    [
+      "li",
+      "Cooldown reduced"
+    ],
+    [
+      "li",
+      "Old: 4 seconds"
+    ],
+    [
+      "li",
+      "New: 3 seconds"
+    ],
+    [
+      "li",
+      "Delay reduced"
+    ],
+    [
+      "li",
+      "Old: 1 second"
+    ],
+    [
+      "li",
+      "New: 0.5 second"
+    ],
+    [
+      "li",
+      "Damage increased"
+    ],
+    [
+      "li",
+      "Old: 700%"
+    ],
+    [
+      "li",
+      "New: 1250%"
+    ]
+  ]
+}

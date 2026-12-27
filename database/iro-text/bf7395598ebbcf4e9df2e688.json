@@ -1,0 +1,329 @@
+{
+  "url": "https://irowiki.org/wiki/Lightning_Ride",
+  "revision": 82946,
+  "history": "https://irowiki.org/wiki/Lightning_Ride?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Lightning Ride"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20 + (Skill Level × 2)"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3 ~ 7x7"
+    ],
+    [
+      "tr",
+      "Spirit Spheres: | 2"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Monk Throw Spirit Sphere Lv. 3"
+    ],
+    [
+      "p",
+      "Lightning Ride (Alt: Ride in Lightning) is a 3rd class offensive skill available as Sura."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Fires your Spirit Spheres to create an explosion that inflicts ranged physical damage to all targets in the area."
+    ],
+    [
+      "li",
+      "Inflicts additional damage when equipped with Knuckle class weapons."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Hits | Area of Effect"
+    ],
+    [
+      "tr",
+      "without Knuckle | with Knuckle"
+    ],
+    [
+      "tr",
+      "1 | 40% | 90% | 1 | 3x3"
+    ],
+    [
+      "tr",
+      "2 | 80% | 180% | 2"
+    ],
+    [
+      "tr",
+      "3 | 120% | 270% | 3 | 5x5"
+    ],
+    [
+      "tr",
+      "4 | 160% | 360% | 4"
+    ],
+    [
+      "tr",
+      "5 | 200% | 450% | 5 | 7x7"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [Base_Damage × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill will fail if the user does not have a sufficient number of Spirit Spheres."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "h5",
+      "Upper"
+    ],
+    [
+      "li",
+      "18979.png Old Blazing Soul [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 32242.png Old Detachments Ring, increases damage by 70%."
+    ],
+    [
+      "h5",
+      "Middle"
+    ],
+    [
+      "li",
+      "410313.png Eye of the Storm"
+    ],
+    [
+      "li",
+      "For every 2 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "When equipped by Sura class, reduce variable casting time by 100%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450247.png Brilliant [1]"
+    ],
+    [
+      "li",
+      "When learnt Lightning WalkLv. 5, increases damage by 2% for every base level."
+    ],
+    [
+      "li",
+      "450297.png Venus Feather Armor-LT [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "560004.png Ira Fist [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "560008.png Awakened Iron Nail [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "560026.png Iron Nail-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "28503.png Keraunos [1]"
+    ],
+    [
+      "li",
+      "For every 15 base levels, reduces variable casting time by 5%."
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310544.png Wolf Orb (Rampage Lightning)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29426.png Sura Stone (Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 311427.png Sura Stone (Upper), increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 311428.png Sura Stone (Middle), increases damage by 20%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "June 10th, 2021"
+    ],
+    [
+      "li",
+      "The bonus damage no longer depends if the equipped weapon is Wind property, instead will be added if the weapon is Knuckle weapon type."
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Adjusted Damage."
+    ],
+    [
+      "li",
+      "Variable casting time changed."
+    ],
+    [
+      "li",
+      "Old: (Skill Level) seconds."
+    ],
+    [
+      "li",
+      "New: 1 seconds"
+    ],
+    [
+      "li",
+      "Cooldown changed."
+    ],
+    [
+      "li",
+      "Old: 1 seconds."
+    ],
+    [
+      "li",
+      "New: 0.5 seconds."
+    ],
+    [
+      "li",
+      "Spirit sphere usage changed."
+    ],
+    [
+      "li",
+      "Old: (Skill Level) sphere"
+    ],
+    [
+      "li",
+      "New: 2 sphere at all skill levels"
+    ]
+  ]
+}

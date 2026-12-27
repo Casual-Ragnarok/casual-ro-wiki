@@ -1,0 +1,585 @@
+{
+  "url": "https://irowiki.org/wiki/Judex",
+  "revision": 81759,
+  "history": "https://irowiki.org/wiki/Judex?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Judex"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20 ~ 42"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3"
+    ],
+    [
+      "tr",
+      "Property | Holy"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Priest Turn Undead Lv. 1"
+    ],
+    [
+      "p",
+      "Judex (Alt: Judex) is a 3rd class offensive skill available as Arch Bishop."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Holy property Magic Damage to all enemies in a 3x3 area around the target."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 370% | 20"
+    ],
+    [
+      "tr",
+      "2 | 440% | 23"
+    ],
+    [
+      "tr",
+      "3 | 510% | 26"
+    ],
+    [
+      "tr",
+      "4 | 580% | 29"
+    ],
+    [
+      "tr",
+      "5 | 650% | 32"
+    ],
+    [
+      "tr",
+      "6 | 720% | 34"
+    ],
+    [
+      "tr",
+      "7 | 790% | 36"
+    ],
+    [
+      "tr",
+      "8 | 860% | 38"
+    ],
+    [
+      "tr",
+      "9 | 930% | 40"
+    ],
+    [
+      "tr",
+      "10 | 1,000% | 42"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [Base_Damage × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of 3 hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "540011.png Awakened Exorcist's Bible [2]"
+    ],
+    [
+      "li",
+      "Judex Lv. 5; 4% chance to autocast when physically attacking."
+    ],
+    [
+      "li",
+      "16095.png Lucis Flail [2]"
+    ],
+    [
+      "li",
+      "Judex Lv. 2; 10% chance to autocast when physically attacking."
+    ],
+    [
+      "li",
+      "540035.png Exorcist's Bible-LT [2]"
+    ],
+    [
+      "li",
+      "JudexLv. 5; 10% chance to autocast when physically attacking."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "19469.png Sacred Crown"
+    ],
+    [
+      "li",
+      "Reduces SP cost by 15."
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "Reduces Variable Casting Time by 5% per level of Oratio known."
+    ],
+    [
+      "li",
+      "If upgrade level is +7 or higher, increases damage by an additional 30%."
+    ],
+    [
+      "li",
+      "If upgrade level is +9 or higher, increases damage by an additional 50%."
+    ],
+    [
+      "li",
+      "18972.png Old Mitra [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 490334.png Record of Acolyte [1] -"
+    ],
+    [
+      "li",
+      "When using Offertorium -"
+    ],
+    [
+      "li",
+      "Increases damage by 400% for 90 seconds."
+    ],
+    [
+      "li",
+      "Increases SP consumption by 100%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450291.png Amazing Grace [1]"
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "15095.png Hero Judgement Shawl [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 32222.png Brooch of Hero [1], increases damage by 5% for every refine level."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "550031.png Illusion Dea Staff [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "540011.png Awakened Exorcist's Bible [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "26161.png Penitentia [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "When enchanted with 29599.png Margaretha's Memory, increases damage by 5% for every 3 refine levels of weapon."
+    ],
+    [
+      "li",
+      "When equipped with 400118.png Biolab Cancer Diadem [1], increases damage by 10% for every refine level of weapon."
+    ],
+    [
+      "li",
+      "590044.png Ultio-OSAD [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "When equipped with 400262.png Scorpio Celestial Coronet-LT [1], increases damage by 5% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "540035.png Exorcist's Bible-LT [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 45%."
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "22120.png Shoes Of Punishment [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped with 1631.png Holy Stick [1], reduces Variable Casting Time by 5% per level of Oratio known."
+    ],
+    [
+      "li",
+      "470106.png Shoes Of Judex [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 1% for every base level for 15 seconds when using Offertorium."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490118.png Ring of Adoramus [1]"
+    ],
+    [
+      "li",
+      "For every 3 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "490436.png Record of Acolyte vol.2 [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped with 490334.png Record of Acolyte [1] -"
+    ],
+    [
+      "li",
+      "When equipped by Arch Bishop class, reduces variable casting time by 100%."
+    ],
+    [
+      "li",
+      "When further equipped with 18972.png Old Mitra [1], increases damage by 10% for every 3 refine levels of helmet."
+    ],
+    [
+      "li",
+      "490610.png Document Acolyte [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped by Arch Bishop / Cardinal class, reduces variable casting time by 100%."
+    ],
+    [
+      "li",
+      "When equipped with 18972.png Old Mitra [1], increases damage by 40% for every 2 refine levels of helmet."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "300115.png Magic-poisoned Sanare Card"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 27308.png Heart Hunter Sanare Card and 300093.png Papila Ruba Card -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Equipment Enchants"
+    ],
+    [
+      "li",
+      "310152.png Automatic Orb (Holy Judex)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310541.png Wolf Orb (Holy Judex)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "310011.png Arch Bishop Stone II(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 310008.png High Priest Stone II(Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 310009.png High Priest Stone II(Middle), reduces SP consumption by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 311357.png Archbishop Stone (Middle), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "Judgement (Empowered) Set"
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 50%."
+    ],
+    [
+      "li",
+      "Brooch of Hero & Hero Judgement Shawl Set"
+    ],
+    [
+      "li",
+      "Increases damage by 5% per upgrade level of the armor."
+    ],
+    [
+      "li",
+      "Holy Stick & Shoes of Punishment Set"
+    ],
+    [
+      "li",
+      "Reduces Variable Casting Time by 5% per level of Oratio known."
+    ],
+    [
+      "li",
+      "Yin Yang Talisman & Sealed Maximum Sword Set"
+    ],
+    [
+      "li",
+      "Increases damage by 10% per upgrade level of the weapon."
+    ],
+    [
+      "li",
+      "Scorpio Celestial Coronet & Ultio-OS Set"
+    ],
+    [
+      "li",
+      "Increases damage by 3% per 2 upgrade levels of the weapon."
+    ],
+    [
+      "li",
+      "490614.png Memory Records of Nostalgia [1] + 29599.png Margaretha's Memory and equipped by Arch Bishop / Cardinal class"
+    ],
+    [
+      "li",
+      "Increases damage by 70%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "December 15th, 2021"
+    ],
+    [
+      "li",
+      "Levels increased from 5 to 10."
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [(300 + (Skill Level x 20)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "New: [(300 + (Skill Level x 40)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "SP cost changed."
+    ],
+    [
+      "li",
+      "Old: 27 + (Skill Level x 3)"
+    ],
+    [
+      "li",
+      "New: 20 ~ 42"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Old: [(300 + (Skill Level x 40)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "New :[(300 + (Skill Level x 70)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "Added debuff."
+    ]
+  ]
+}

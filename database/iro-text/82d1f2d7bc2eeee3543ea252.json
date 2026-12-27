@@ -1,0 +1,193 @@
+{
+  "url": "https://irowiki.org/wiki/Vulcan_Arm",
+  "revision": 83669,
+  "history": "https://irowiki.org/wiki/Vulcan_Arm?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Vulcan Arm"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 3, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 6 + Skill Level x 3"
+    ],
+    [
+      "tr",
+      "Cast Time | 0.2 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | [0.4 − (Skill Level × 0.1)] seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.1 second"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 13 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Ammunition | 1 Vulcan Bullet"
+    ],
+    [
+      "tr",
+      "Mount: | Madogear"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mechanic ) Knuckle Boost Lv. 2"
+    ],
+    [
+      "p",
+      "Vulcan Arm (Alt: Vulcan Arm) is a 3rd class Madogear offensive skill available as Mechanic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Ranged Physical Damage to all enemies in a 3x3 area around the target. Each cast uses 1 Vulcan Bullet."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Cast Delay | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 140% | 0.3s | 9"
+    ],
+    [
+      "tr",
+      "2 | 280% | 0.2s | 12"
+    ],
+    [
+      "tr",
+      "3 | 420% | 0.1s | 15"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + DEX) × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "Mechanic Shadow Weapon:"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every upgrade level, increases damage by an additional 5%."
+    ],
+    [
+      "li",
+      "Kick And Kick Card:"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If upgrade level is +10 or higher, increases damage by an additional 20%."
+    ],
+    [
+      "li",
+      "Guardian Processor & Pile Bunker Set:"
+    ],
+    [
+      "li",
+      "If Pile Bunker upgrade level is +7 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "If Pile Bunker upgrade level is +9 or higher, increases damage by an additional 50%."
+    ],
+    [
+      "li",
+      "Meteor Striker/Big Badaboom:"
+    ],
+    [
+      "li",
+      "For every third upgrade level, increases damage by an additional 10%."
+    ],
+    [
+      "li",
+      "If upgrade level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "Awakened Meteor Striker/Revived Big Badaboom:"
+    ],
+    [
+      "li",
+      "For every third upgrade level, increases damage by an additional 10%."
+    ],
+    [
+      "li",
+      "If upgrade level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Improved AoE."
+    ],
+    [
+      "li",
+      "Increase SP Cost."
+    ],
+    [
+      "li",
+      "Improved Base Level Scaling, base damage also scales now."
+    ],
+    [
+      "li",
+      "Unified cooldown, added cast time."
+    ]
+  ]
+}

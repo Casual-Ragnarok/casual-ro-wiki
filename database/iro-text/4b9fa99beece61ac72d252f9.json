@@ -1,0 +1,361 @@
+{
+  "url": "https://irowiki.org/wiki/Cross_Ripper_Slasher",
+  "revision": 82432,
+  "history": "https://irowiki.org/wiki/Cross_Ripper_Slasher?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Cross Ripper Slasher"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 16 + (Skill Level × 4)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.3 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.2 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | (Skill Level + 8) cells"
+    ],
+    [
+      "tr",
+      "Weapon : | Katar"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Guillotine Cross Rolling Cutter Lv. 1"
+    ],
+    [
+      "p",
+      "Cross Ripper Slasher (Alt: Cross Ripper Slasher) is a 3rd class offensive skill available as Guillotine Cross."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Throws a spinning knife at a single target that severely rends it."
+    ],
+    [
+      "li",
+      "This skill can only be used if the Spin Count from Rolling Cutter is at least 1."
+    ],
+    [
+      "li",
+      "The Spin Count also increases the damage output of this skill."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | Range | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 80% | 9 | 20"
+    ],
+    [
+      "tr",
+      "2 | 160% | 10 | 24"
+    ],
+    [
+      "tr",
+      "3 | 240% | 11 | 28"
+    ],
+    [
+      "tr",
+      "4 | 320% | 12 | 32"
+    ],
+    [
+      "tr",
+      "5 | 400% | 13 | 36"
+    ],
+    [
+      "pre",
+      "Damage (ATK)% = (Base_Damage × BaseLv ÷ 100) + (SpinCount × 200) + (AGI × 3)"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The Spin Count will wear off either after 10 seconds, moving, or using another skill (except Dark Illusion or * Cross Ripper Slasher)."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "18982.png Old Bone Circlet [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "15097.png Hero Hidden Cloth [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "28038.png Meuchler-OS [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "610029.png Awakened Old King's Twin Blades [1]"
+    ],
+    [
+      "li",
+      "For every base level, increases damage by 1%, up to level 240."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, for every base level, increases damage by 1%, up to level 240."
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher, for every base level, increases damage by 1%, up to level 240."
+    ],
+    [
+      "li",
+      "610009.png Awakened Blade Katar [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "610006.png Avaritia Metal [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "28042.png Reaper Cross [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When weapon is enchanted with 29596.png Eremes's Memory, increases damage by 5% for every 3 refine levels of weapon."
+    ],
+    [
+      "li",
+      "When weapon equipped with 400121.png Biolab Gemini Crown [1], increases damage by 10% for every refine level of weapon."
+    ],
+    [
+      "li",
+      "28046.png Royal Katar [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "610039.png Meuchler-OSAD [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 45%."
+    ],
+    [
+      "li",
+      "610034.png Blade Katar-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "28517.png Abyss King Ring [1]"
+    ],
+    [
+      "li",
+      "For every 4 base levels, increases damage by 1%, upto level 200."
+    ],
+    [
+      "h4",
+      "Enchants"
+    ],
+    [
+      "li",
+      "310140.png Automatic Orb (Cutter Slasher)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%"
+    ],
+    [
+      "li",
+      "310529.png Wolf Orb (Rolling Slasher)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%"
+    ],
+    [
+      "h4",
+      "Shadows"
+    ],
+    [
+      "li",
+      "24546.png Ripperslasher Shadow Pendant"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24545.png Ripperslasher Shadow Weapon + 24546.png Ripperslasher Shadow Pendant + 24547.png Ripperslasher Shadow Earring"
+    ],
+    [
+      "li",
+      "For every refine level in the sum of refine levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Costumes"
+    ],
+    [
+      "li",
+      "29524.png Guillotine Cross Stone(Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 311433.png Guillotine Cross Stone (Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 29522.png Assassin Cross Stone(Middle), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 311435.png Guillotine Cross Stone (Lower), increases damage by 15%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [(400 + (80 × Skill Level)) × BaseLv ÷ 100 + (AGI × SpinCount)]%"
+    ],
+    [
+      "li",
+      "New: [((80 × Skill Level) × BaseLv ÷ 100) + (SpinCount × 200) + (AGI × 3)]%"
+    ],
+    [
+      "li",
+      "Global delay of skills reduced from 1 second to 0.3 seconds."
+    ],
+    [
+      "li",
+      "0.2 seconds cooldown added."
+    ],
+    [
+      "li",
+      "Cross Ripper Slasher no longer removes the spin counter."
+    ]
+  ]
+}

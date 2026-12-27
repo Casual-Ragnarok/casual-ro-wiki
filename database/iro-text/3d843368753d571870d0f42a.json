@@ -1,0 +1,141 @@
+{
+  "url": "https://irowiki.org/wiki/Indulge",
+  "revision": 61963,
+  "history": "https://irowiki.org/wiki/Indulge?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Indulge"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | (Skill Level)"
+    ],
+    [
+      "tr",
+      "HP Cost: | 10%"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mage ) Increase SP Recovery Lv. 1, ( Sage ) Magic Rod Lv. 1"
+    ],
+    [
+      "p",
+      "Indulge (Alt: Health Conversion) is a Transcendent 2nd class active skill available as Scholar."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Trades off 10% of Max HP for restoring SP, where the amount of SP restored is based on the consumed HP."
+    ],
+    [
+      "tr",
+      "Level | SP Restored | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 10% | 1"
+    ],
+    [
+      "tr",
+      "2 | 20% | 2"
+    ],
+    [
+      "tr",
+      "3 | 30% | 3"
+    ],
+    [
+      "tr",
+      "4 | 40% | 4"
+    ],
+    [
+      "tr",
+      "5 | 50% | 5"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Due to the SP Cost of this skill, players are unable to restore SP from this skill when their SP is 0."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "Players with high VIT can restore the most SP with this skill, due to their Max HP being higher."
+    ],
+    [
+      "li",
+      "With this skill and Heal from either another player or a Vitata Card, players can efficiently restore SP without the help of Increase SP Recovery outside of as the prerequisite of this skill."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Angry Dracula Card - Level 1; Usable"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Global delay of skills reduced."
+    ],
+    [
+      "li",
+      "Old: 0.8 + (Skill Level × 0.2) seconds"
+    ],
+    [
+      "li",
+      "New: 0.5 seconds at all skill levels."
+    ]
+  ]
+}

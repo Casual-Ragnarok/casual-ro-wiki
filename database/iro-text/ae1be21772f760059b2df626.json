@@ -1,0 +1,109 @@
+{
+  "url": "https://irowiki.org/wiki/Talkie_Box",
+  "revision": 59839,
+  "history": "https://irowiki.org/wiki/Talkie_Box?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Talkie Box"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 1"
+    ],
+    [
+      "tr",
+      "SP Cost: | 10"
+    ],
+    [
+      "tr",
+      "Cast Time | ASPD"
+    ],
+    [
+      "tr",
+      "Duration: | 10 minutes"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 1 cells"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Trap"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Hunter ) Remove Trap Lv. 1, Shockwave Trap Lv. 1"
+    ],
+    [
+      "p",
+      "Talkie Box (Alt: Talkie Box) is a 2nd class active skill available as Hunter and Sniper."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Sets a trap on a targeted location that displays a prerecorded text message to any player that steps on it."
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This trap will activate when stepped on by a player, but not by monsters and the trap's owner."
+    ],
+    [
+      "li",
+      "This trap can be placed under entities, even other Talkie Boxes."
+    ],
+    [
+      "li",
+      "This trap can be activated by Detonator."
+    ],
+    [
+      "li",
+      "This trap can be knocked back."
+    ],
+    [
+      "h2",
+      "Applications"
+    ],
+    [
+      "li",
+      "Useful for alerting other players when there is a MVP in the connecting map."
+    ],
+    [
+      "li",
+      "It can be used as a \"free leechable entity\" for players (as well as monsters with vampire's gift) since this trap doesn't have any determined HP, so it won't be destroyed when receiving damage. This can only be done when the user is wearing HP leeching gears and cards:"
+    ],
+    [
+      "li",
+      "Stack these traps on top of another, place Fire Trap beside this trap, detonate Fire Trap so it will damage this trap."
+    ],
+    [
+      "li",
+      "When trying to leech from this trap, make sure not to include it in Detonator's 7x7 range when you're trying to detonate the Fire Traps/Ice Traps."
+    ],
+    [
+      "li",
+      "It is also possible to use this trap to help other classes leech HP & SP (ex. Guillotine Cross classes with Rolling Cutter, etc.)"
+    ]
+  ]
+}

@@ -65,4 +65,11 @@ for row in read('data/catalog.json'):
         for img in row['images']:
             if 'local' in img:assert img['local'].split('/')[2]==row['id'].split('.')[-1]
 assert not restored,restored
+expected={}
+for page in read('data/catalog.json'):
+    for image in page.get('images',page.get('facts',{}).get('images',[])):
+        if not image.get('local') and not image.get('itemIcon'):
+            expected.setdefault(image['src'],set()).add(page['id'])
+assert expected=={url:set(ids) for url,ids in read('sources/missing-images.json').items()}
+assert len(expected)==read('sources/coverage.json')['images']['unresolved_urls']
 print('Verified',len(seen),'local images and all item, monster, quest, shop and recipe references')

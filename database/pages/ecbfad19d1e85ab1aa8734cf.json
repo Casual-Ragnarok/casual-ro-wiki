@@ -1,0 +1,117 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Note",
+      "anchor": "Note"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Amistr",
+    "Blood_Lust",
+    "Skills",
+    "Status_Effects",
+    "Frenzy",
+    "Shadow_Chaser",
+    "Dimension_Door",
+    "Magnetic_Earth"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/3/36/Bloody_Lust.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Bloody_Lust.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/13/Bloody_Lust_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Bloody_Lust_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Bloody_Lust",
+  "revision": 73707,
+  "fetched": "2026-12-26T18:26:13+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "3, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "50 + (Skill Level * 10)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "180 secconds"
+      ],
+      [
+        "",
+        "Duration",
+        "(Skill Level * 5) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "7 x 7"
+      ],
+      [
+        "",
+        "Status",
+        "Frenzy"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Pain Brush 2 Surface Paint"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "6122": "Pain Brush",
+      "6123": "Surface Paint"
+    }
+  }
+}

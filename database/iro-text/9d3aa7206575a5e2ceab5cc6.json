@@ -1,0 +1,205 @@
+{
+  "url": "https://irowiki.org/wiki/Cross_Slash",
+  "revision": 77919,
+  "history": "https://irowiki.org/wiki/Cross_Slash?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Cross Slash"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "SP Cost: | 8 + (Skill Level x 2)"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 5.5 − (Skill Level × 0.5) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 4~7 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Kagerou & Oboro ) Shadow Hiding Lv.1"
+    ],
+    [
+      "p",
+      "Cross Slash (Alt: Jyumonjikiri) is an Expanded 2nd class offensive skill available as Kagerou and Oboro."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "A combination attack. A pair of Kagerou and/or Oboro each take an attack on an enemy to deal damage. This skill does ranged damage and is affected by ranged physical damage multipliers. On the first hit, the target is inflicted with an ailment known as Cross Wound for 3 seconds. If hit again while this buff is active, the second hit will deal bonus damage."
+    ],
+    [
+      "tr",
+      "Level | Damage (ATK) | Range | Cooldown | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 200% | 4 | 4.0s | 10"
+    ],
+    [
+      "tr",
+      "2 | 400% | 4 | 3.9s | 12"
+    ],
+    [
+      "tr",
+      "3 | 600% | 4 | 3.8s | 14"
+    ],
+    [
+      "tr",
+      "4 | 800% | 5 | 3.7s | 16"
+    ],
+    [
+      "tr",
+      "5 | 1000% | 5 | 3.6s | 18"
+    ],
+    [
+      "tr",
+      "6 | 1200% | 5 | 3.5s | 20"
+    ],
+    [
+      "tr",
+      "7 | 1400% | 6 | 3.4s | 22"
+    ],
+    [
+      "tr",
+      "8 | 1600% | 6 | 3.3s | 24"
+    ],
+    [
+      "tr",
+      "9 | 1800% | 6 | 3.2s | 26"
+    ],
+    [
+      "tr",
+      "10 | 2000% | 7 | 3.1s | 28"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Bonus damage is believed to be BaseLevel*Skill Level used;"
+    ],
+    [
+      "li",
+      "The base damage is affected by base level. The proportion is believed to be [blevel/120];"
+    ],
+    [
+      "li",
+      "Similar to Killing Stroke, the caster will move close to the target after using the skill;"
+    ],
+    [
+      "li",
+      "The skill may only be used of both hands are being used. Wearing a Huuma, Twin Dagger, or Dagger + Shield will work, however, if attempting to use with either hand free of anything, the skill will fail;"
+    ],
+    [
+      "li",
+      "This skill is blocked by Pneuma."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "Awakened Kiri no Tsuyu [2] + Sharp Wind Sword [2]: Reduce Cooldown by 2s."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "Sewage Waterfall Card"
+    ],
+    [
+      "li",
+      "Increases damage by 10%"
+    ],
+    [
+      "h4",
+      "Shadow Equpment"
+    ],
+    [
+      "li",
+      "Kagerou Shadow Armor & Kagerou Shadow Shows"
+    ],
+    [
+      "li",
+      "Reduces the cooldown of Cross Slash by 1 second."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "Oct. 13, 2022"
+    ],
+    [
+      "li",
+      "Increases max level from 5 to 10."
+    ],
+    [
+      "li",
+      "Changes cooldown to 3.1 seconds on level 10."
+    ],
+    [
+      "li",
+      "Increases skill damage. New damage formula : (200 x skill level)%Atk. Damage will be increased depends on user's base level."
+    ],
+    [
+      "li",
+      "Feb. 27, 2024"
+    ],
+    [
+      "li",
+      "This skill does ranged damage and is affected by ranged physical damage multipliers."
+    ],
+    [
+      "li",
+      "On the first hit, the target is inflicted with an ailment known as Cross Wound for 3 seconds."
+    ],
+    [
+      "li",
+      "If hit again while this buff is active, the second hit will deal bonus damage."
+    ]
+  ]
+}

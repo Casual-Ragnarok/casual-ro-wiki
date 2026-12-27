@@ -1,0 +1,119 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Tips",
+      "anchor": "Tips"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "ASPD",
+    "Swordman",
+    "Magnum_Break",
+    "Two-Handed_Sword_Mastery",
+    "Transcendent",
+    "Lord_Knight",
+    "Element",
+    "Ghost",
+    "Neutral",
+    "Spear_Dynamo"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/c/c3/Aura_Blade.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Aura_Blade.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2e/Aura_Blade_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Aura_Blade_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450427.png",
+      "alt": "450427.png",
+      "section": "Bestowed from",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Aura_Blade",
+  "revision": 80656,
+  "fetched": "2026-12-26T18:24:57+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "10 + (Skill Level × 8)"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "ASPD"
+      ],
+      [
+        "",
+        "Duration",
+        "[20 + (Skill Level × 20)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "4035": "Hydra",
+      "4092": "Skel Worker",
+      "450427": "Cursed Diabolical Armor [1]"
+    }
+  }
+}

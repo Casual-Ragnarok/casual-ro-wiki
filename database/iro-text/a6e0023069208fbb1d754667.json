@@ -1,0 +1,137 @@
+{
+  "url": "https://irowiki.org/wiki/Arrullo",
+  "revision": 55333,
+  "history": "https://irowiki.org/wiki/Arrullo?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Arrullo"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 25 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | [1 − (Skill Level × 0.2)] seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [2 + (Skill Level × 0.2)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 4 + (Skill Level) seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 7 or 9 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3 ~ 7x7"
+    ],
+    [
+      "tr",
+      "Status | Deep Sleep"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Yellow Gemstone"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Sorcerer ) Warmer Lv. 2"
+    ],
+    [
+      "p",
+      "Arrullo (Alt: Arrullo) is a 3rd class active skill available as Sorcerer."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Cast a spell on a targeted location, which has a chance of leaving enemies deeply sleeping. Each cast consumes a Yellow Gemstone."
+    ],
+    [
+      "tr",
+      "Level | Effect | Area of Effect | Range | Cast Time (Fix + Var) | SP Cost"
+    ],
+    [
+      "tr",
+      "Base Chance | Base Duration"
+    ],
+    [
+      "tr",
+      "1 | 20% | 8s | 3x3 | 7 | (0.8 + 2.2)s | 30"
+    ],
+    [
+      "tr",
+      "2 | 25% | 10s | (0.6 + 2.4)s | 35"
+    ],
+    [
+      "tr",
+      "3 | 30% | 12s | 5x5 | (0.4 + 2.6)s | 40"
+    ],
+    [
+      "tr",
+      "4 | 35% | 14s | (0.2 + 2.8)s | 45"
+    ],
+    [
+      "tr",
+      "5 | 40% | 16s | 7x7 | 9 | (0.0 + 3.0)s | 50"
+    ],
+    [
+      "li",
+      "Base Chance of Effect is increased by the caster's INT and Job Level and decreased by target's INT and LUK."
+    ],
+    [
+      "li",
+      "Base Duration is decreased by target's Base Level and INT."
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill cannot be cast on friendly targets."
+    ],
+    [
+      "li",
+      "This skill is only usable on PvP and War of Emperium maps."
+    ],
+    [
+      "li",
+      "This skill is blocked on jRO, on all maps other than War of Emperium maps."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

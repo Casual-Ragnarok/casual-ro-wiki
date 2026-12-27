@@ -1,0 +1,172 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Madogear",
+    "Mechanic",
+    "Suicidal_Destruction",
+    "Status_Effects"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/9/9c/Cooldown.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Cooldown.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Cooldown_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/prontera.png",
+      "alt": "prontera.png",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_para01.png",
+      "alt": "moc_para01.png",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2804.png",
+      "alt": "2804.png",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2809.png",
+      "alt": "2809.png",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2804.png",
+      "alt": "2804.png",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2810.png",
+      "alt": "2810.png",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/2809.png",
+      "alt": "2809.png",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Cooldown",
+  "revision": 63622,
+  "fetched": "2026-12-26T18:42:11+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "1"
+      ],
+      [
+        "",
+        "SP Cost",
+        "20"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "5 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Catalyst",
+        "2 Magic Gear Fuel"
+      ],
+      [
+        "",
+        "Item",
+        "Cooling Device / High Quality Cooler / Special Cooler"
+      ],
+      [
+        "",
+        "Mount",
+        "Madogear"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "prontera",
+      163,
+      178
+    ],
+    [
+      "moc_para01",
+      16,
+      30
+    ]
+  ],
+  "entities": {
+    "item": {
+      "6146": "Magic Gear Fuel",
+      "2804": "Cooling Device",
+      "2809": "High Quality Cooler",
+      "2810": "Special Cooler"
+    }
+  }
+}

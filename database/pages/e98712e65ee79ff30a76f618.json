@@ -1,0 +1,103 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Ninja",
+    "Cicada_Skin_Shed",
+    "Kagerou",
+    "Oboro",
+    "PvM",
+    "Max_SP",
+    "Shadow_Equipment"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/3/3b/Illusion-Shadow.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Illusion-Shadow.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/bf/Illusion-Shadow_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Illusion-Shadow_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Illusion-Shadow",
+  "revision": 64609,
+  "fetched": "2026-12-26T19:01:02+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "36 + (Skill Level x 4)"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Cooldown",
+        "[33 - (Skill Level x 3)] seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "[30 - (Skill Level x 3)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "monster": {
+      "1401": "Shinobi"
+    },
+    "item": {
+      "15055": "Tenebris Latitantes",
+      "24407": "Oboro Shadow Shoes"
+    }
+  }
+}

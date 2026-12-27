@@ -1,0 +1,181 @@
+{
+  "url": "https://irowiki.org/wiki/Volcano",
+  "revision": 75605,
+  "history": "https://irowiki.org/wiki/Volcano?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "div",
+      "For a pre-Renewal version of this article, click here."
+    ],
+    [
+      "tr",
+      "Volcano"
+    ],
+    [
+      "tr",
+      "Type: | Supportive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50 − (Skill Level × 2)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 4 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | (Skill Level) minutes"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 2 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7"
+    ],
+    [
+      "tr",
+      "Catalyst: | 717.png 1 Blue Gemstone"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Sage ) Endow Blaze Lv. 2"
+    ],
+    [
+      "p",
+      "Volcano (Alt: Volcano) is a 2nd class supportive skill available as Sage and Scholar."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Casts an area on the ground that amplifies all Fire property attacks and increases the attack and magic attack of all characters within its area of effect. Each cast consumes a Blue Gemstone."
+    ],
+    [
+      "tr",
+      "Level | Fire Damage Boost | ATK / MATK Boost | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 10% | 10 | 1m | 48"
+    ],
+    [
+      "tr",
+      "2 | 14% | 15 | 2m | 46"
+    ],
+    [
+      "tr",
+      "3 | 17% | 20 | 3m | 44"
+    ],
+    [
+      "tr",
+      "4 | 19% | 25 | 4m | 42"
+    ],
+    [
+      "tr",
+      "5 | 20% | 30 | 5m | 40"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill prevents the use of Ice Wall on the affected area."
+    ],
+    [
+      "li",
+      "This skill cannot be cast on a cell currently affected by any floor skill or ground targeted skill."
+    ],
+    [
+      "li",
+      "Initial cast consumes one Blue Gemstone and grants the Elemental Floor buff for the duration. Casting this skill, Deluge or Whirlwind while the buff is active will not incur a Gemstone cost."
+    ],
+    [
+      "li",
+      "The Fire property bonus from Magnum Break will receive Fire damage boost and is able to trigger the ATK effect without converting weapon attribute to Fire."
+    ],
+    [
+      "li",
+      "Magnum Break is able to trigger the bonus MATK but the bonus MATK will not actually be applied in damage calculation unless you're using a Fire property spell."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Fafnir Breath [1] - Level 5; Usable, if Dragon Breath is level 10"
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Catalyst changed."
+    ],
+    [
+      "li",
+      "Old: Yellow Gemstone"
+    ],
+    [
+      "li",
+      "New: Blue Gemstone"
+    ],
+    [
+      "li",
+      "Damage bonus changed."
+    ],
+    [
+      "li",
+      "Old: (Skill Level x 10) ATK"
+    ],
+    [
+      "li",
+      "New: 5 + (Skill Level x 5) ATK / MATK"
+    ]
+  ]
+}

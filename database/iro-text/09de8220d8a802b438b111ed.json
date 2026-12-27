@@ -1,0 +1,149 @@
+{
+  "url": "https://irowiki.org/wiki/FAW_Silver_Sniper",
+  "revision": 51337,
+  "history": "https://irowiki.org/wiki/FAW_Silver_Sniper?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "FAW Silver Sniper"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 20 + (Skill Level × 5)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | [2 − (Skill Level × 0.2)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | None"
+    ],
+    [
+      "tr",
+      "Cooldown | None"
+    ],
+    [
+      "tr",
+      "Duration: | [10 + (Skill Level × 10)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 2 cells"
+    ],
+    [
+      "tr",
+      "Catalyst: | 2 Steel , 1 Iron"
+    ],
+    [
+      "tr",
+      "Item: | Oridecon Hammer and Mini Furnace"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mechanic ) Fire Earth Research Lv. 2"
+    ],
+    [
+      "p",
+      "FAW Silver Sniper (Alt: FAW - Silver Sniper) is a 3rd class active skill available as Mechanic."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Places a Fixed Automatic Weapon on the targeted location that executes long range physical attacks until its durability wears off or expires. Requires to have at least 1 Oridecon Hammer and 1 Mini Furnace in the inventory and each cast consumes 2 Steels and 1 Iron."
+    ],
+    [
+      "tr",
+      "Level | Base Durability (HP) | Physical Attack | Cast Time (Fix) | Duration | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 1,000 | 300 | 1.8s | 20s | 25"
+    ],
+    [
+      "tr",
+      "2 | 2,000 | 500 | 1.6s | 30s | 30"
+    ],
+    [
+      "tr",
+      "3 | 3,000 | 700 | 1.4s | 40s | 35"
+    ],
+    [
+      "tr",
+      "4 | 4,000 | 1,100 | 1.2s | 50s | 40"
+    ],
+    [
+      "tr",
+      "5 | 5,000 | 1,300 | 1.0s | 60s | 45"
+    ],
+    [
+      "h3",
+      "FAW Stats"
+    ],
+    [
+      "li",
+      "Attack Range: 9 cells"
+    ],
+    [
+      "li",
+      "STR: 10"
+    ],
+    [
+      "li",
+      "AGI: 60"
+    ],
+    [
+      "li",
+      "VIT: 10"
+    ],
+    [
+      "li",
+      "INT: 10"
+    ],
+    [
+      "li",
+      "DEX: 100"
+    ],
+    [
+      "li",
+      "LUK: 10"
+    ],
+    [
+      "li",
+      "Bonus Durability: (User_MaxHP ÷ 3) + (User_BaseLv × 12)"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "A maximum of 2 instances of this skill can be created before the first one expires."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

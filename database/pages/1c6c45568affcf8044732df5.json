@@ -1,0 +1,164 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Shadow_Chaser",
+    "Reproduce",
+    "Intimidate",
+    "MATK",
+    "Grand_Cross",
+    "Holy_Light",
+    "Acolyte",
+    "Magnus_Exorcismus",
+    "Priest",
+    "Heal"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/1/17/Shadow_Spell.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Shadow_Spell.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Shadow_Spell_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/5/58/I_Auto_Shadow_Spell.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Auto_Shadow_Spell.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2b/Reproduce.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/72/Intimidate.png",
+      "alt": "",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2b/Reproduce.png",
+      "alt": "",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/92/Grand_Cross.png",
+      "alt": "",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/9b/Holy_Light.png",
+      "alt": "",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/8f/Magnus_Exorcismus.png",
+      "alt": "",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6e/Heal.png",
+      "alt": "",
+      "section": "Notes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Shadow_Spell",
+  "revision": 82009,
+  "fetched": "2026-12-26T19:03:01+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "10, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "35 + (5 x Skill Level)"
+      ],
+      [
+        "",
+        "Cast Time",
+        "3 seconds"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "(4 / Skill Level) seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "[40 + (Skill Level * 20)] seconds ~ 300 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {}
+}

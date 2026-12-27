@@ -1,0 +1,135 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Negative side-effects",
+      "anchor": "Negative_side-effects"
+    },
+    {
+      "title": "List of status effects prevented",
+      "anchor": "List_of_status_effects_prevented"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Royal_Guard",
+    "Piety",
+    "Genesis_Ray",
+    "Shield_Spell",
+    "Neutral",
+    "Body_Painting",
+    "New_Poison_Research",
+    "Saturday_Night_Fever",
+    "Dispell",
+    "Battle_Chant",
+    "King%27s_Grace"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/df/Inspiration.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Inspiration.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/6c/Inspiration_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Inspiration_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/a/ab/I_Inspiration.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Inspiration.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Inspiration",
+  "revision": 80677,
+  "fetched": "2026-12-26T19:02:39+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "SP Cost",
+        "100"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "3 minutes"
+      ],
+      [
+        "",
+        "Duration",
+        "[30 + (Skill Level × 30)] seconds Until SP reaches 0"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "19343": "Circlet of Phoenix",
+      "1489": "Marlin"
+    }
+  }
+}

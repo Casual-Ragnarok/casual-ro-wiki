@@ -1,0 +1,107 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Effects",
+    "Blind",
+    "Shadow_Chaser",
+    "Hide",
+    "Cloaking",
+    "ASPD",
+    "Improve_Concentration",
+    "Stealth"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/1/12/Body_Painting.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Body_Painting.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/8/8d/Body_Painting_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Body_Painting_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Body_Painting",
+  "revision": 51737,
+  "fetched": "2026-12-26T18:26:16+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "5 + (Skill Level * 5)"
+      ],
+      [
+        "",
+        "Cast Time",
+        "Instant"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Cooldown",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "3 + (Skill Level * 2) seccons"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "5 x 5"
+      ],
+      [
+        "",
+        "Status",
+        "Blind"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Makeover Brush (not consume) 1 Face Paint"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "6120": "Face Paint"
+    }
+  }
+}

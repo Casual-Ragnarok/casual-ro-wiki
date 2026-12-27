@@ -1,0 +1,493 @@
+{
+  "url": "https://irowiki.org/wiki/Comet",
+  "revision": 86961,
+  "history": "https://irowiki.org/wiki/Comet?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Comet"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 50 + (Skill Level × 20)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | (5 + Skill Level) seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 20 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 13x13"
+    ],
+    [
+      "tr",
+      "Property | Neutral"
+    ],
+    [
+      "tr",
+      "Status | Magic Poison"
+    ],
+    [
+      "tr",
+      "Spell Book: | Yes"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Warlock Hell Inferno Lv. 3"
+    ],
+    [
+      "p",
+      "Comet (Alt: Comet) is a 3rd class offensive skill available as Warlock."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Neutral property Magic Damage to all enemies in a 13x13 area around the targeted location. Enemies affected by this skill will be inflicted with Magic Poison for 20 seconds."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Cast Time (Fix + Var) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 3,200% | (2 + 6)s | 70"
+    ],
+    [
+      "tr",
+      "2 | 3,900% | (2 + 7)s | 90"
+    ],
+    [
+      "tr",
+      "3 | 4,600% | (2 + 8)s | 110"
+    ],
+    [
+      "tr",
+      "4 | 5,300% | (2 + 9)s | 130"
+    ],
+    [
+      "tr",
+      "5 | 6,000% | (2 + 10)s | 150"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [(Base_Damage × Base_Level ÷ 100)]%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The total damage is inflicted in one bundle of 10 hits. This only affects the divisibility of the damage, which is rounded down."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed by"
+    ],
+    [
+      "li",
+      "470095.png Destroyer Boots [1] + 27179.png Coyote Card"
+    ],
+    [
+      "li",
+      "CometLv. 1; Autocast at 10% chance when being physically attacked."
+    ],
+    [
+      "li",
+      "470095.png Destroyer Boots [1] + ( 4168.png Dark Lord Card OR 4488.png Sealed Dark Lord Card)"
+    ],
+    [
+      "li",
+      "CometLv. 1; Autocast at 30% chance when being physically attacked."
+    ],
+    [
+      "h4",
+      "Sorcerer Only"
+    ],
+    [
+      "li",
+      "400697.png Full Faith Crown [1] + 4556.png Fenrir Card"
+    ],
+    [
+      "li",
+      "Enables use of CometLv. 3."
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400179.png Helm of Faith II (Warlock) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 640019.png Adulter Fides Two-handed Staff [2] or 640021.png Vivatus Fides Two-handed Staff [2], increases damage by 5% per 3 refine levels of weapon."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "640005.png Pride Stone [2]"
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, reduces cooldown by 10 seconds."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "640019.png Adulter Fides Two-handed Staff [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "640027.png Iron Staff-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 30%."
+    ],
+    [
+      "li",
+      "640021.png Vivatus Fides Two-handed Staff [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "480621.png Comet Cavalry [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "If refine level is +14 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "If grade A and garmet level is +14 or higher, increases damage by 150%."
+    ],
+    [
+      "p",
+      "/"
+    ],
+    [
+      "h4",
+      "Shoes"
+    ],
+    [
+      "li",
+      "470095.png Destroyer Boots [1]"
+    ],
+    [
+      "li",
+      "If refine level is +12 or higher, increases damage by 30%."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490029.png Geffenia Ice Magic Tool [1]"
+    ],
+    [
+      "li",
+      "When learned Jack FrostLv. 5 -"
+    ],
+    [
+      "li",
+      "Increases damage by 50%."
+    ],
+    [
+      "li",
+      "Reduces SP consumption by 100."
+    ],
+    [
+      "li",
+      "490418.png Record of Mage vol.2 [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When further equipped with 490288.png Record of Mage [1] and 18978.png Old Magic Stone Hat [1], increases damage by 10% for every 3 refine levels of headgear."
+    ],
+    [
+      "li",
+      "490608.png Document Mage [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped by Warlock class, reduces cooldown by 20 seconds."
+    ],
+    [
+      "li",
+      "When equipped with 18978.png Old Magic Stone Hat [1], increases damage by 12% for every 2 refine levels."
+    ],
+    [
+      "h4",
+      "Card"
+    ],
+    [
+      "li",
+      "300105.png Roaming Spellbook Card"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 300106.png Red Pitaya Card and 300081.png Research Assistant Bot Card -"
+    ],
+    [
+      "li",
+      "Increases damage by 20%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels of shoes, increases damage by 5%."
+    ],
+    [
+      "h4",
+      "Enchants"
+    ],
+    [
+      "li",
+      "310147.png Automatic Orb (Comet Vortex)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 7%."
+    ],
+    [
+      "li",
+      "310536.png Wolf Orb (Comet Vortex)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "310180.png Warlock Stone II(Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 310181.png High Wizard Stone II(Upper), increases damage by 15%."
+    ],
+    [
+      "li",
+      "When equipped with 310886.png Warlock Stone (Lower), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "5966.png Kardui Ear + 2198.png Laphine Shield [1]"
+    ],
+    [
+      "li",
+      "When refine level of 2198.png Laphine Shield [1] is +7 or higher, reduces cooldown by 20 seconds."
+    ],
+    [
+      "li",
+      "490288.png Record of Mage [1] + 18978.png Old Magic Stone Hat [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "Great Magician's Ceremonial Crown & Rutilus Stick-OS Set"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "li",
+      "400697.png Full Faith Crown [1] + 4556.png Fenrir Card"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of headgear, increases damage by 7%."
+    ],
+    [
+      "li",
+      "When equipped by Warlock class, reduces cooldown by 20 seconds."
+    ],
+    [
+      "li",
+      "400094.png Biolab Aquarius Crown [1] + 2056.png Gravitation Staff [2]"
+    ],
+    [
+      "li",
+      "For every refine level of weapon, increases damage by 3%."
+    ],
+    [
+      "li",
+      "400263.png Great Magician's Ceremonial Crown-LT [1] + 550075.png Rutilus Stick-OSAD [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels of weapon, increases damage by 5%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage Improved."
+    ],
+    [
+      "li",
+      "Added debuff."
+    ],
+    [
+      "li",
+      "Removed Gem requirement, Removed additional damage from partner Warlocks."
+    ],
+    [
+      "li",
+      "Lowered AoE."
+    ],
+    [
+      "li",
+      "Lowered cooldown, Lowered cast delay, Lowered Variable Cast Time, Unified Fixed Cast Time."
+    ]
+  ]
+}

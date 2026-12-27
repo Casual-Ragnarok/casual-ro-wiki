@@ -1,0 +1,120 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Effects",
+    "Chaos",
+    "Shadow_Chaser",
+    "Manhole",
+    "Magnetic_Earth",
+    "Boss"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/thumb/b/b4/Clockimportant.png/30px-Clockimportant.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Clockimportant.png",
+      "variants": "/w/images/thumb/b/b4/Clockimportant.png/60px-Clockimportant.png 2x",
+      "original": "https://irowiki.org/w/images/b/b4/Clockimportant.png"
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/dc/Chaos_Panic.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Chaos_Panic.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/3a/Chaos_Panic_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Chaos_Panic_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Chaos_Panic",
+  "revision": 51739,
+  "fetched": "2026-12-26T18:26:40+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "3, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "24 + (Skill Level * 6)"
+      ],
+      [
+        "",
+        "Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "(Skill Level * 5) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "7 cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "5 x 5"
+      ],
+      [
+        "",
+        "Status",
+        "Chaos"
+      ],
+      [
+        "",
+        "Catalyst",
+        "Paint Brush (not consume) 2 Surface Paint"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "6122": "Paint Brush",
+      "6123": "Surface Paint"
+    }
+  }
+}

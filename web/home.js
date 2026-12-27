@@ -79,7 +79,7 @@ for(const name of ['帝国圣卫军','圣水','毒药瓶','毕莱特','飞空艇
   add($('quick'),'button',name,'chip').onclick=()=>reset(t(name))
 }
 function related(dl,source,key,val){
-  const group=({'掉落魔物':'mobs','掉落道具':'items','栖息地图':'maps','魔物编号':'mobs','商店编号':'shops'})[key]
+  const group=({'掉落魔物':'mobs','掉落道具':'items','任务限定魔物':'mobs','任务限定掉落':'items','栖息地图':'maps','魔物编号':'mobs','商店编号':'shops'})[key]
   if(!group)return false
   const dd=add(dl,'dd','')
   for(const pair of val){
@@ -146,7 +146,7 @@ function show(row,button){
   if(key==='mapAliases'||key==='NPC 与传送点')continue
   if(key==='ingredients'&&!en||key==='材料'&&en&&fields.ingredients)continue
   if(val==null||val===''||Array.isArray(val)&&!val.length)continue
-  if(['掉落魔物','掉落道具','栖息地图','魔物编号','商店编号'].includes(key)){links.push([key,val]);continue}
+  if(['掉落魔物','掉落道具','任务限定魔物','任务限定掉落','栖息地图','魔物编号','商店编号'].includes(key)){links.push([key,val]);continue}
   const section=['基础经验','职业经验'].includes(key)?(en?'Experience':'经验奖励'):
     ['攻击','防御','生命值'].includes(key)?(en?'Combat stats':'战斗属性'):
     ['买价','卖价'].includes(key)?(en?'NPC prices · Zeny':'NPC 价格 · Zeny'):

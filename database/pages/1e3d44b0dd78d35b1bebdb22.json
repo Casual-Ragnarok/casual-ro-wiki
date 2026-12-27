@@ -1,0 +1,101 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Cooking",
+    "Clean_the_Ship",
+    "VIP"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/mal_in02.png",
+      "alt": "mal_in02.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/e/e7/ChefNyas.png/250px-ChefNyas.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:ChefNyas.png",
+      "variants": "/w/images/e/e7/ChefNyas.png 2x",
+      "original": "https://irowiki.org/w/images/e/e7/ChefNyas.png"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "577": "Bag of Grain",
+        "7454": "Savory Sauce"
+      },
+      "condition": "10 Bag of Grain , 1 Savory Sauce , random Cooked Food"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "6422": "E Class Coin"
+      },
+      "condition": "3 E Class Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Help_Chef_Nyas",
+  "revision": 49438,
+  "fetched": "2026-12-26T18:16:45+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "10 Bag of Grain , 1 Savory Sauce , random Cooked Food"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Clean the Ship"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "120,000 ( VIP )"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "3 E Class Coin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "mal_in02",
+      187,
+      58
+    ]
+  ],
+  "entities": {
+    "item": {
+      "577": "Bag of Grain",
+      "7454": "Savory Sauce",
+      "6422": "E Class Coin",
+      "12093": "Special Toast",
+      "12099": "Blood Flavored Soda"
+    }
+  }
+}

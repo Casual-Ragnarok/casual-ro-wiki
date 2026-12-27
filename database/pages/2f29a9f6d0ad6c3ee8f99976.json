@@ -1,0 +1,132 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Morocc",
+    "Prontera"
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/morocc.png",
+      "alt": "morocc.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/b/b6/ThanksgivingQuest2014_Turpeco.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:ThanksgivingQuest2014_Turpeco.jpg",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_fild01.png",
+      "alt": "moc_fild01.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/30/ThanksgivingQuest2014_Oda.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:ThanksgivingQuest2014_Oda.jpg",
+      "variants": ""
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Requirements",
+      "key": "Item(s) (Consumed)",
+      "items": {
+        "909": "Jellopy",
+        "517": "Meat",
+        "574": "Egg",
+        "1023": "Fish Tail",
+        "579": "Fresh Fish",
+        "962": "Tentacle",
+        "514": "Grape",
+        "516": "Potato",
+        "578": "Strawberry"
+      },
+      "condition": "50 Jellopy and randomly 5 Meat , 5 Egg , 5 Fish Tail , 5 Fresh Fish , 5 Tentacle , 5 Grape , 5 Potato , 5 Strawberry"
+    },
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "18660": "Indian Feather Headband [1"
+      },
+      "condition": "Indian Feather Headband [1 ]"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Thanksgiving_Event_(2014)",
+  "revision": 49873,
+  "fetched": "2026-12-26T18:20:04+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "50"
+      ],
+      [
+        "Requirements",
+        "Item(s) (Consumed)",
+        "50 Jellopy and randomly 5 Meat , 5 Egg , 5 Fish Tail , 5 Fresh Fish , 5 Tentacle , 5 Grape , 5 Potato , 5 Strawberry"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "30 Peco Peco"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "500,000"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "500,000"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "Indian Feather Headband [1 ]"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "morocc",
+      193,
+      58
+    ]
+  ],
+  "entities": {
+    "item": {
+      "909": "Jellopy",
+      "517": "Meat",
+      "574": "Egg",
+      "1023": "Fish Tail",
+      "579": "Fresh Fish",
+      "962": "Tentacle",
+      "514": "Grape",
+      "516": "Potato",
+      "578": "Strawberry",
+      "18660": "Indian Feather Headband [1"
+    },
+    "monster": {
+      "1019": "Peco Peco"
+    }
+  }
+}

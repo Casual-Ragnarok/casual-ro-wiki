@@ -1,0 +1,405 @@
+{
+  "url": "https://irowiki.org/wiki/Flamen",
+  "revision": 82663,
+  "history": "https://irowiki.org/wiki/Flamen?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Flamen"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 35 + (5 x Skill Level)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.3 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5 ~ 7x7"
+    ],
+    [
+      "tr",
+      "Property | Holy"
+    ],
+    [
+      "tr",
+      "AP Generated: | 1"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Arch Bishop Judex Lv. 10 Cardinal Fidus Animus Lv. 5"
+    ],
+    [
+      "p",
+      "Flamen (Alt: Framen) is a 4th class active skill available as Cardinal."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Calls the power of holy spirits to inflict Holy elemental magic damage to the target and surrounding enemies."
+    ],
+    [
+      "li",
+      "Deals additional damage against Demon and Undead race monsters."
+    ],
+    [
+      "tr",
+      "Level | Base Damage | Base Damage | Fidus Animus Mastery Multiplier | Area of Effect"
+    ],
+    [
+      "tr",
+      "MATK | Demon / Undead"
+    ],
+    [
+      "tr",
+      "1 | 500% | 650% | 5 | 5x5"
+    ],
+    [
+      "tr",
+      "2 | 1,000% | 1,300% | 10"
+    ],
+    [
+      "tr",
+      "3 | 1,500% | 1,950% | 15"
+    ],
+    [
+      "tr",
+      "4 | 2,000% | 2,600% | 20 | 7x7"
+    ],
+    [
+      "tr",
+      "5 | 2,500% | 3,250% | 25"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [(Base_Damage + (Fidus Animus Lv. x Mastery Multiplier) + 3 x SPL) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h3",
+      "Bestowed By"
+    ],
+    [
+      "li",
+      "490614.png Memory Records of Nostalgia [1] + 29599.png Margaretha's Memory"
+    ],
+    [
+      "li",
+      "When equipped by Arch Bishop class and using Judex, 40% chance to cast FramenLv. 1, highest known level will be autocasted."
+    ],
+    [
+      "li",
+      "540086.png +10 or more Furious Saint Book [2]"
+    ],
+    [
+      "li",
+      "FramenLv. 3; 7% chance to autocast while performing melee physical attack, highest known level will be autocasted."
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400505.png Striped Ribbon Hat [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "li",
+      "400609.png Furious Crown (Cardinal) [1]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 4%."
+    ],
+    [
+      "li",
+      "When equipped with 550141.png Furious Saint Wand [2], increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450297.png Venus Feather Armor-LT [1]"
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "550088.png Saint Bringer [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400378.png Crown of Good and Evil (Cardinal) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When headgear is enchanted with 312014.png Good Spell -"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "When headgear is further enchanted with 312422.png Good Vigor (Cardinal), increases damage by 20%."
+    ],
+    [
+      "li",
+      "590036.png Wicked Cross [2]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 7%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When enchanted with 311049.png Flamen Tuning Device -"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If weapon is grade D or higher, increases damage by 3%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade A, increases damage by 6%."
+    ],
+    [
+      "li",
+      "550020.png Poenitentia Crystallum [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade D or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 8%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 12%."
+    ],
+    [
+      "li",
+      "When equipped with 400482.png Poenetentia Glory Crown [1], increases damage by 8% for every 2 refine levels of weapon."
+    ],
+    [
+      "li",
+      "550141.png Furious Saint Wand [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If user's base level is 220 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 470265.png Furious Boots [1], increases damage by 1% for every refine level in sum of refine levels."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "480428.png Ultio Magic Cloak-LT [1]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 12%."
+    ],
+    [
+      "h4",
+      "Accessories"
+    ],
+    [
+      "li",
+      "490244.png Cardinal Ring [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "312401.png Cardinal Stone (Garment)"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 311356.png Archbishop Stone (Upper), increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "590030.png Saint Mace-LT [2] + 490156.png Heroic Token (Cardinal) [1]"
+    ],
+    [
+      "li",
+      "If refine level is +10 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 10%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "November 5, 2024"
+    ],
+    [
+      "li",
+      "Reduces cooldown from 3 seconds to 0.3 seconds."
+    ],
+    [
+      "li",
+      "Reduces delay after skill from 1 second to 0.5 seconds."
+    ],
+    [
+      "li",
+      "Reduces AP recovery rate from 3 to 1."
+    ]
+  ]
+}

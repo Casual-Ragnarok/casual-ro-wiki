@@ -1,0 +1,209 @@
+{
+  "url": "https://irowiki.org/wiki/Water_Ball",
+  "revision": 60203,
+  "history": "https://irowiki.org/wiki/Water_Ball?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Water Ball"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 15/20/25"
+    ],
+    [
+      "tr",
+      "Cast Time | (Skill Level) seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | None"
+    ],
+    [
+      "tr",
+      "Cooldown | None"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | Magic"
+    ],
+    [
+      "tr",
+      "Property | Water"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mage ) Cold Bolt Lv. 1, Lightning Bolt Lv. 1, ( Super Novice ) Quest"
+    ],
+    [
+      "p",
+      "Water Ball (Alt: Water Ball) is a 2nd class offensive skill available as Wizard, High Wizard and expanded Super Novice."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Water property Magic Damage to a single target multiple times in rapid succession. Requires to be in shallow water."
+    ],
+    [
+      "tr",
+      "Level | Damage (MATK) | Hits Inflicted | Required Area | Cast Time | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 130% | 1 | 1x1 | 1s | 15"
+    ],
+    [
+      "tr",
+      "2 | 160% | 9 | 3x3 | 2s | 20"
+    ],
+    [
+      "tr",
+      "3 | 190% | 3s"
+    ],
+    [
+      "tr",
+      "4 | 220% | 25 | 5x5 | 4s | 25"
+    ],
+    [
+      "tr",
+      "5 | 250% | 5s"
+    ],
+    [
+      "tr",
+      "6 | 280% | 6s"
+    ],
+    [
+      "tr",
+      "7 | 310% | 7s"
+    ],
+    [
+      "tr",
+      "8 | 340% | 8s"
+    ],
+    [
+      "tr",
+      "9 | 370% | 9s"
+    ],
+    [
+      "tr",
+      "10 | 400% | 100 | 9x9 | 10s"
+    ],
+    [
+      "p",
+      "Levels 6 and higher can only be bestowed from Naga, Drake or Ktullanux through Rogue's Intimidate skill. Wizards and Super Novices can only learn it up to Level 5 naturally."
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill can be cast on Sage's Deluge and Ninja's Watery Evasion, but it will use the cells and they will be removed after casting."
+    ],
+    [
+      "li",
+      "The number of water balls that can be launched depends on the amount of water the caster is standing in. Using higher levels of this skill without enough water will not produce the maximum number of hits."
+    ],
+    [
+      "li",
+      "There is a notable delay between the completion of casting and when water balls inflict damage. This can be used to escape or cast a second skill."
+    ],
+    [
+      "li",
+      "Unlike the majority of magic skills, water balls inflict individual damage for each ball on each impact instead of a bundle of full damage on cast completion. This gives the opportunity for the opponent to change armors or cast skills."
+    ],
+    [
+      "li",
+      "Also unlike most skills, the delay of this skill does not correspond directly to the balls impacting the target. It is possible to cast another skill before all balls have finished impacting."
+    ],
+    [
+      "li",
+      "Some monsters have a more powerful variation of this skill, which draws water from a 9x9 area under the user and launches 100 water balls."
+    ],
+    [
+      "li",
+      "In addition to Level 1 Cold Bolt and Level 1 Lightning Bolt, Super Novices also have a prerequisite of doing the Expansion Quest. Wizards only require the forementioned skills."
+    ],
+    [
+      "li",
+      "This skill can be prevented from casted by using Magnetic Earth below the caster of the skills. Note that the higher the level of Water Ball used, more cells have to be blanketed by Magnetic Earth to prevent it from being casted completely."
+    ],
+    [
+      "li",
+      "This skill can be stopped once it starts by using skills that occupies or removes ground cells, like Magnetic Earth, Fire Rain, or Crazy Vines. Since this skills consume cells 1 by 1 as its \"ammunition\" starting at bottom left cells and going to the right, row after row, it is better to put the cancelling skills on the top part of the Water Ball cells area, since the remaining cells is located at the top row, and the bottom row area has already been used to launch Water Ball."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Elephant Hat - Level 1; Usable"
+    ],
+    [
+      "li",
+      "Giant Octopus Card - Level 5; Usable"
+    ],
+    [
+      "li",
+      "Kannam on Head - Level 1; Autocast on target when physically attacking, if upgrade level is +3 or higher. Water Ball level increases by 1 per 3 upgrade levels of the item."
+    ],
+    [
+      "li",
+      "Kettle Hat - Level 3; Autocast on target when physically attacking"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "li",
+      "La'cryma Stick & Pororoca Shoes Set:"
+    ],
+    [
+      "li",
+      "Increases damage by 30% per level of Water Ball known."
+    ],
+    [
+      "li",
+      "Increases damage by an additional 20% per upgrade level of La'cryma Stick [2]."
+    ],
+    [
+      "h2",
+      "See also"
+    ],
+    [
+      "li",
+      "List of Maps with shallow water"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

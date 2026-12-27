@@ -1,0 +1,127 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "About Traps",
+      "anchor": "About_Traps"
+    },
+    {
+      "title": "Related Skills",
+      "anchor": "Related_Skills"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "ASPD",
+    "Hunter",
+    "Ankle_Snare",
+    "Sniper",
+    "Ranger",
+    "Trap_Research",
+    "Remove_Trap",
+    "Keen_Nose",
+    "War_of_Emperium",
+    "PvP",
+    "Manhole",
+    "Ganbantein",
+    "Earth_Drive",
+    "Crazy_Vines",
+    "Maestro",
+    "Wanderer",
+    "Siren%27s_Voice",
+    "Spring_Trap",
+    "Detonator",
+    "Hover",
+    "Trample"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/3/33/Shockwave_Trap.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Shockwave_Trap.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/c/c2/Shockwave_Trap_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Shockwave_Trap_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/c_tower3.png",
+      "alt": "c_tower3.png",
+      "section": "About Traps",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Shockwave_Trap",
+  "revision": 48923,
+  "fetched": "2026-12-26T18:44:15+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "45"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "ASPD"
+      ],
+      [
+        "",
+        "Duration",
+        "[240 − (Skill Level × 40)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "3 cells"
+      ],
+      [
+        "",
+        "Catalyst",
+        "2 Traps or Special Alloy Traps"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "1065": "Traps",
+      "7940": "Special Alloy Traps"
+    }
+  }
+}

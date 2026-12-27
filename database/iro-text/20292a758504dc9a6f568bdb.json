@@ -1,0 +1,1297 @@
+{
+  "url": "https://irowiki.org/wiki/Autocast",
+  "revision": 75111,
+  "history": "https://irowiki.org/wiki/Autocast?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "An autocast is the ability of a skill to be used without explicit activation. While some skills such as Double Attack, Hindsight and the TaeKwon Kid stances trigger skills randomly on attack, the term is generally used for cards or equipment that give a certain chance of casting skills automatically when attacking or taking damage. Autocasting does not have any cast time, nor does it require any SP or catalyst. Autocasting will still incur the cast delay of a skill. Normally, autocasting will not interrupt auto-attacks, but some autocast skills that have long animation will still stop the player's auto-attacks."
+    ],
+    [
+      "h2",
+      "List of Items that grant Autocast"
+    ],
+    [
+      "h3",
+      "Weapons"
+    ],
+    [
+      "tr",
+      "Skill Triggered | Weapon | Type | Chance | Condition | Additional Notes"
+    ],
+    [
+      "tr",
+      "Pierce Lv. 5 | 1478.png Ahlspiess | Two Handed Spear | 3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Heaven's Drive Lv. 3 | 1919.png Base Guitar | Instrument | 3% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Confusion Rule Lv. 2 | 1919.png Base Guitar | Instrument | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Blessing Lv. 3 | 1562.png Battlefield Textbook | Book | 1% | Attack | If learned, the highest level is used."
+    ],
+    [
+      "tr",
+      "Critical Wounds Lv. 1 | 1268.png Beast Claw [1] | Katar | 10% | Attack (Physical) | If Upgrade level is +9 or higher, uses Lv. 2 instead."
+    ],
+    [
+      "tr",
+      "Hell Inferno Lv. 1 | 16017.png Bloody Cross | Mace | Var | Attack (Physical) | [1.5 + 2 * Upgrade level ]%."
+    ],
+    [
+      "tr",
+      "Meteor Storm Lv. 3 | 28618.png Book of the Sun God [4] | Book | 10% | Attack (Physical) | If Upgrade level is +8 or higher, uses Lv. 4 and chance is 15% instead. / If Upgrade level is +10 or higher, uses Lv. 5 and chance is 20% instead."
+    ],
+    [
+      "tr",
+      "Soul Strike Lv. 3 | 1470.png Brionac | Two Handed Spear | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Fire Ball Lv. 1 | 13493.png Cannon Rapier-OS [2] | One Handed Sword | 10% | Attack (Physical) | Upgrade level = Skill Level (up to 10)."
+    ],
+    [
+      "tr",
+      "Hell Inferno Lv. 3 | 13493.png Cannon Rapier-OS [2] | One Handed Sword | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Decrease AGI | 1974.png Carrot Whip | Whip | 1% | Attack (Physical) | Upgrade level = Skill Level (up to 10)."
+    ],
+    [
+      "tr",
+      "Fiber Lock Lv. 1 | 18111.png Creeper Bow | Bow | 10% | Attack (Physical) | Still uses a Cobweb ."
+    ],
+    [
+      "tr",
+      "Blessing Lv. 1 | 1647.png Croce Staff [1] | Rod | 0.5% | Use Heal | If learned, the highest level is used."
+    ],
+    [
+      "tr",
+      "Bash Lv. 10 | 13038.png Dagger of Hunter | Dagger | 10% | Use Back Stab . | "
+    ],
+    [
+      "tr",
+      "Hell's Power Lv. 1 | 1186.png Death Guidance | Two Handed Sword | 1% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Vampire's Gift Lv. 1 | 1186.png Death Guidance | Two Handed Sword | 2% | Attack (Physical) | If Upgrade level is +9 or higher, uses Lv. 2 instead."
+    ],
+    [
+      "tr",
+      "Double Strafe Lv. 1 | 1736.png Double Bound | Bow | 1% | Attack (Physical) | If learned, the highest level is used."
+    ],
+    [
+      "tr",
+      "Full Divestment Lv. 1 | 1270.png Drill Katar | Katar | 15% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Jupitel Thunder Lv. 3 | 1972.png Electric Eel | Whip | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Arrow Vulcan | 1972.png Electric Eel | Whip | 5% | Attack (Physical) | Upgrade level = Skill Level (up to 10)."
+    ],
+    [
+      "tr",
+      "Endow Tornado Lv. 5 | 1820.png Electric Fist | Knuckle | 1% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Cold Bolt Lv. 3 | 13414.png Elemental Sword | One Handed Sword | 5% | Attack (Physical) | Starts the following rapid sequence: Cold Bolt, Fire Bolt , Lightning Bolt and Earth Spike ."
+    ],
+    [
+      "tr",
+      "Fire Bolt Lv. 3 | 13414.png Elemental Sword | One Handed Sword | - | Attack (Physical) | Part of the following rapid sequence: Cold Bolt , Fire Bolt, Lightning Bolt and Earth Spike ."
+    ],
+    [
+      "tr",
+      "Lightning Bolt Lv. 3 | 13414.png Elemental Sword | One Handed Sword | - | Attack (Physical) | Part of the following rapid sequence: Cold Bolt , Fire Bolt , Lightning Bolt and Earth Spike ."
+    ],
+    [
+      "tr",
+      "Earth Spike Lv. 3 | 13414.png Elemental Sword | One Handed Sword | - | Attack (Physical) | Part of the following rapid sequence: Cold Bolt , Fire Bolt , Lightning Bolt and Earth Spike."
+    ],
+    [
+      "tr",
+      "Souless Defeat Lv. 1 | 1637.png Eraser | Rod | 0.5% | Attack (Magical) | If Upgrade level is +10 or higher, uses Lv. 3 instead."
+    ],
+    [
+      "tr",
+      "Earthquake Lv. 1 | 13090.png Faceworm Queen Leg [2] | Dagger | 20~25% | Attack (Physical) | Autocast is only for Faceworm Queen mode (mode change proc rate 0.5%)."
+    ],
+    [
+      "tr",
+      "Fire Bolt Lv. 3 | 1133.png Fireblend | One Handed Sword | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Spread Shot Lv. 6 | 13156.png Gate Keeper | Shotgun | 5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Spread Shot Lv. 6 | 13167.png Gate Keeper-DD | Shotgun | 5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Aura Blade Lv. 1 | 1187.png Glorious Claymore | Two Handed Sword | 3% | Attack (Physical) | If Upgrade level is +9 or higher, uses the highest level if learned."
+    ],
+    [
+      "tr",
+      "Spear Dynamo Lv. 1 | 1187.png Glorious Claymore | Two Handed Sword | 3% | Attack (Physical) | If Upgrade level is +9 or higher, uses the highest level if learned."
+    ],
+    [
+      "tr",
+      "Critical Wounds Lv. 1 | 1310.png Glorious Cleaver | One Handed Axe | 5% | Attack (Physical) | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Critical Wounds Lv. 2 | 1310.png Glorious Cleaver | One Handed Axe | 20% | Use Mammonite | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Heal Lv. 10 | 1641.png Glorious Cure Wand | One Handed Rod | 10% | Use Heal | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Safety Wall Lv. 10 | 2002.png Glorious Destruction Staff | Two Handed Rod | 20% | Use Storm Gust , Lord of Vermilion , Meteor Storm | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Zen Lv. 1 | 1827.png Glorious Fist | Knuckle | 100% | Use Fury | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Critical Wounds Lv. 2 | 13416.png Glorious Flamberge | One Handed Sword | 20% | Use Bash | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Lex Divina Lv. 1 | 13042.png Glorious Gladius | Dagger | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Bloody Party Lv. 1 | 13042.png Glorious Gladius | Dagger | 25% | Use Sightless Mind | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Tarot Card of Fate Lv. 5 | 1927.png Glorious Guitar | Instrument | 10% | Use Arrow Vulcan | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Lex Aeterna Lv. 1 | 13418.png Glorious Holy Avenger | One Handed Sword | 100%? | Use Gloria Domini | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Critical Wounds Lv. 2 | 1486.png Glorious Lance | Two Handed Spear | 20% | Use Pierce | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Gloria Domini Lv. 5 | 1486.png Glorious Lance | Two Handed Spear | 20% | Attack (Physical) | If Upgrade level is +9 or higher. Autocast is only for Crusader class."
+    ],
+    [
+      "tr",
+      "Tarot Card of Fate Lv. 5 | 1981.png Glorious Lariat | Whip | 10% | Use Arrow Vulcan | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Coin Flip Lv. 1 | 13110.png Glorious Pistol | Pistol | 100%? | Use Trigger Happy Shot | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Critical Wounds Lv. 2 | 13307.png Glorious Shuriken | Huuma Shuriken | 20% | Use Throw Huuma Shuriken | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Heal Lv. 10 | 13307.png Glorious Shuriken | Huuma Shuriken | 100%? | Use Killing Stroke | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Critical Wounds Lv. 2 | 1426.png Glorious Spear | One Handed Spear | 20% | Use Pierce | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Gloria Domini Lv. 5 | 1426.png Glorious Spear | One Handed Spear | 10% | Attack (Physical) | If Upgrade level is +9 or higher, Autocast is only for Crusader class."
+    ],
+    [
+      "tr",
+      "Critical Wounds Lv. 1 | 1382.png Glorious Twohanded Axe | Two Handed Axe | 10% | Attack (Physical) | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Critical Wounds Lv. 2 | 1382.png Glorious Twohanded Axe | Two Handed Axe | 20% | Use Mammonite or High Speed Cart Ram | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Coin Flip | 13106.png Gold Lux | Pistol | 10% | Attack (Physical) | Uses learned Skill Level."
+    ],
+    [
+      "tr",
+      "Turn Undead Lv. 3 | 1528.png Grand Cross | Mace | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Wind Blade Lv. 5 | 1733.png Gust Bow 1755.png Arrow of Wind | Bow & Arrow | 10% | Attack (Physical) | If base INT is 40 or higher, chance is 20% instead."
+    ],
+    [
+      "tr",
+      "Heal Lv. 1 | 13014.png Hakujin | Dagger | 1% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Hammer Fall Lv. 3 | 1376.png Heart Breaker | Two Handed Axe | 3% | Attack (Physical) | Autocast is only for Merchant class."
+    ],
+    [
+      "tr",
+      "Fire Ball Lv. 5 | 1471.png Hellfire | Two Handed Spear | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Bloody Party Lv. 1 | 1271.png Hemorrhage [2] | Katar | 3% | Attack (Physical) | If Upgrade level is +9 or higher, uses Lv. 2 instead."
+    ],
+    [
+      "tr",
+      "Turn Undead Lv. 1 | 1631.png Holy Stick 2129.png Exorcism Bible | Rod & Shield | 2% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Critical Wounds Lv. 1 | 1825.png Horn of Hillslion | Knuckle | 3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Occult Impaction Lv. 1 | 1825.png Horn of Hillslion | Knuckle | 10% | Use Raging Palm Strike"
+    ],
+    [
+      "tr",
+      "Summon Spirit Sphere Lv. 5 | 1825.png Horn of Hillslion | Knuckle | 1% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Fire Ball Lv. 5 | 13303.png Huuma Blaze Shuriken | Huuma Shuriken | 3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Snow Flake Draft Lv. 1 | 13314.png Huuma Fluttering Snow | Huuma Shuriken | 3% | Attack (Physical) | If learned, the highest level is used. Still uses an Ice Stone ."
+    ],
+    [
+      "tr",
+      "Lightning Jolt Lv. 1 | 13315.png Huuma Thunderstorm | Huuma Shuriken | 3% | Attack (Physical) | If learned, the highest level is used. Still uses a Wind Stone ."
+    ],
+    [
+      "tr",
+      "Vital Strike Lv. 3 | 1422.png Hunting Spear | Spear | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Pulse Strike Lv. 5 | 1377.png Hurricane Fury [1] | Two Handed Axe | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Cold Bolt Lv. 3 | 1131.png Ice Falchion | One Handed Sword | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Endow Tsunami Lv. 5 | 1819.png Icicle Fist | Knuckle | 1% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Soul Destroyer Lv. 3 | 500005.png Infinity Blade [1] | One Handed Sword | Var | Attack (Physical) | If learned, the highest level is used. Chance = ??% + (Refine Level x 3%)"
+    ],
+    [
+      "tr",
+      "Critical Wounds Lv. 1 | 13039.png Ivory Knife | Dagger | 3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Critical Wounds Lv. 1 | 1483.png Ivory Lance | Two Handed Spear | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Sonic Blow Lv. 1 | 1284.png Krishna [2] | Katar | 0.5% | Attack (Physical) | If learned, the highest level is used."
+    ],
+    [
+      "tr",
+      "Hell's Judgement Lv. 5 | 1565.png Ledger of Death | Book | 2% | Attack (Physical) | Autocast is only for Sage class."
+    ],
+    [
+      "tr",
+      "Cursed Fate Lv. 5 | 1624.png Lich's Bone Wand | Rod | Var | Take damage (Physical) | [1 + 0.1 * Upgrade level ]%."
+    ],
+    [
+      "tr",
+      "Tracking Lv. 1 | 13163.png Long Barrel | Rifle | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Assumptio Lv. 2 | 1420.png Long Horn 2115.png Valkyrja's Shield | Spear & Shield | 0.5% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Endow Blaze Lv. 5 | 1818.png Magma Fist | Knuckle | 1% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Decrease AGI Lv. 1 | 1176.png Muscle Cutter | Two Handed Sword | 3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Stone Curse Lv. 3 | 1138.png Mysteltainn | One Handed Sword | 10% | Attack (Physical)"
+    ],
+    [
+      "tr",
+      "Signum Crucis | 1541.png Nemesis / 16022.png Nemesis [2] | Mace | 1% | Attack (Physical) | Upgrade level = Skill Level (up to 10)."
+    ],
+    [
+      "tr",
+      "Arrow Repel Lv. 1 | 1740.png Nepenthes Bow | Bow | 2% | Use Double Strafe | "
+    ],
+    [
+      "tr",
+      "Gravitational Field Lv. 3 | 13442.png Old Parasol 420003.png CD in Mouth Type K | One Handed Sword & Headgear | ?% | Melee Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Sonic Wave Lv. 2 | 21038.png Oriental Sword [2] | Two Handed Sword | ??% | Melee Attack (Physical) | If learned, the highest level is used. If upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Siren's Voice Lv. 1 | 1985.png Rosevine | Whip | ?% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Weapon Perfection Lv. 1 | 13092.png RWC Memory Knife [1] | Dagger | ?% | Attack (Physical) | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Weapon Perfection Lv. 1 | 16026.png RWC Memory Mace [1] | Mace | ?% | Attack (Physical) | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Mystical Amplification Lv. 1 | 1670.png RWC Memory Staff [1] | Rod | ?% | Attack (Magical) | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Lightning Bolt Lv. 3 | 1167.png Schweizersabel | Two Handed Sword | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Frost Nova Lv. 5 | 13461.png Sealed Evil Sword [2] | One Handed Sword | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Fire Bolt Lv. 5 | 13460.png Sealed Magic Sword [2] | One Handed Sword | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Cold Bolt Lv. 5 | 13462.png Sealed Maximum Sword [2] | One Handed Sword | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Bedlam Lv. 2 | 1973.png Sea Witch's Foot [1] | Whip | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Frost Nova Lv. 3 | 1973.png Sea Witch's Foot [1] | Whip | 5% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Endow Quake Lv. 5 | 1821.png Seismic Fist | Knuckle | 1% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Jupitel Thunder Lv. 5 | 2000.png Staff of Destruction [1] | Two Handed Rod | Var | Take damage (Physical) | [2 * Upgrade level ]%"
+    ],
+    [
+      "tr",
+      "Slow Cast Lv. 1 | 13028.png Tooth Blade | Dagger | 5% | Attack (Physical) | If Upgrade level is +9 or higher, uses Lv. 2 and chance is 7% instead."
+    ],
+    [
+      "tr",
+      "Zen Lv. 1 | 1823.png Valorous Battle Fist | Knuckle | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Meteor Storm Lv. 3 | 1185.png Violet Fear [2] | Two Handed Sword | 3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Frost Nova Lv. 5 | 1185.png Violet Fear [2] | Two Handed Sword | 5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Thunderstorm Lv. 3 | 1468.png Zephyrus | Two Handed Spear | 10% | Attack (Physical) | "
+    ],
+    [
+      "h3",
+      "Gears"
+    ],
+    [
+      "tr",
+      "Skill Triggered | Gear | Class | Chance | Condition | Additional Notes"
+    ],
+    [
+      "tr",
+      "Fire Ball Lv. 5 | 2854.png Alchemy Glove | Accessory | 3% | Attack (Physical and Magical) | "
+    ],
+    [
+      "tr",
+      "Assumptio Lv. 1 | 5125.png Angel's Kiss 2521.png Angelic Cardigan 2116.png Angelic Guard 2355.png Angelic Protection | Headgear / Garment / Shield / Armor | 3% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Provoke Lv. 3 | 5116.png Banana Hat | Headgear | 3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Increase AGI Lv. 5 | 5378.png Bunny Top Hat | Headgear | 5% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Fire Ball Lv. 5 | 5414.png Campfire Hat | Headgear | 3% | Take damage (Short-range Physical) | "
+    ],
+    [
+      "tr",
+      "Charming Wink Lv. 1 | 5307.png Carmen Miranda's Hat | Headgear | 5% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Fire Bolt | 18666.png CD In Mouth | Headgear | 6% | Attack (Physical) | Randomly between Lv. 1~5"
+    ],
+    [
+      "tr",
+      "Cold Bolt | 18666.png CD In Mouth | Headgear | 6% | Attack (Physical) | Randomly between Lv. 1~5"
+    ],
+    [
+      "tr",
+      "Lightning Bolt | 18666.png CD In Mouth | Headgear | 6% | Attack (Physical) | Randomly between Lv. 1~5"
+    ],
+    [
+      "tr",
+      "Earth Spike | 18666.png CD In Mouth | Headgear | 6% | Attack (Physical) | Randomly between Lv. 1~5"
+    ],
+    [
+      "tr",
+      "Soul Strike | 18666.png CD In Mouth | Headgear | 6% | Attack (Physical) | Randomly between Lv. 1~5"
+    ],
+    [
+      "tr",
+      "Soul Strike Lv. 10 | 420003.png CD In Mouth Type K | Headgear | ?% | Melee Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Earth Grave Lv. 1 | Celine's Brooch & Evil Spirit Glove Set | Accessory | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Varetyr Spear Lv. 1 | Celine's Brooch & Evil Spirit Glove Set | Accessory | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Recognized Spell Lv. 1 | Celine's Brooch & Evil Spirit Glove Set | Accessory | 1% | Attack (Magical) | "
+    ],
+    [
+      "tr",
+      "Quagmire Lv. 3 | Celine's Brooch & Evil Spirit Glove Set | Accessory | 5% | Take damage (Physical or Magical) | "
+    ],
+    [
+      "tr",
+      "Critical Wounds Lv. 1 | 2728.png Cursed Hand | Accessory | 3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Genesis Ray Lv. 1 | 5900.png Divine Guard Hat | Headgear | 100% | Use Holy Cross | If learned, the highest level is used."
+    ],
+    [
+      "tr",
+      "Tuna Belly Lv. 2 | 5900.png Divine Guard Hat | Headgear | 100% | Use Genesis Ray | "
+    ],
+    [
+      "tr",
+      "Storm Gust Lv. 5 | 18929.png Elephant Model Hat | Headgear | 0.5% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Frost Nova Lv. 10 | 2980.png Evil Spirit Glove [1] | Accessory | 1% | Attack (Physical or Magical) | "
+    ],
+    [
+      "tr",
+      "Mystical Amplification Lv. 1 | 2980.png Evil Spirit Glove [1] | Accessory | 0.1% | Attack (Magical) | "
+    ],
+    [
+      "tr",
+      "Psychic Wave Lv. 1 | 2980.png Evil Spirit Glove [1] | Accessory | 0.1% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Scream Lv. 1 | 2980.png Evil Spirit Glove [1] | Accessory | 0.1% | Take damage (Short-range Physical or Magical) | "
+    ],
+    [
+      "tr",
+      "Weapon Perfection Lv. 3 | 5375.png Faux Orc Boss Hat | Headgear | 1% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Endow Tsunami Lv. 1 | 5380.png Fish Head Hat | Headgear | 0.5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Blitz Beat Lv. 1 | 5967.png Flying Galapago | Headgear | ?% | Attack (Physical) | If learned, the highest level is used."
+    ],
+    [
+      "tr",
+      "Increase AGI Lv. 1 | 2444.png Glorious Shoes | Footgear | 1% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Aspersio Lv. 1 | 19264.png Golden Fish Hat [1] | Headgear | ?% | Attack (Physical) | If upgrade level is +7 or higher, adds an additional ?% chance."
+    ],
+    [
+      "tr",
+      "Quagmire Lv. 1 | 19264.png Golden Fish Hat [1] | Headgear | ?% | Take damage (Physical) | If upgrade level is +9 or higher"
+    ],
+    [
+      "tr",
+      "Bowling Bash Lv. 1 | 18930.png Gorilla Model Hat | Headgear | ?% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Endow Tornado Lv. 1 | 5660.png Gryphon Hat | Headgear | 0.5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Fire Bolt Lv. 3 | 5420.png Ifrit Mask | Headgear | 8% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Meteor Storm Lv. 3 | 5420.png Ifrit Mask | Headgear | 3% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Endow Blaze Lv. 2 | 5658.png Imp Hat | Headgear | 0.5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Critical Wounds Lv. 1 | 5671.png Incarnation Of Morroc Doll | Headgear | 3% | Attack (Physical) | If Upgrade level is +9 or higher, uses Lv. 3 instead."
+    ],
+    [
+      "tr",
+      "Bloody Party Lv. 1 | 5671.png Incarnation Of Morroc Doll | Headgear | 1% | Attack (Physical) | If Upgrade level is +9 or higher."
+    ],
+    [
+      "tr",
+      "Lex Aeterna Lv. 1 | 15095.png Hero Judgement Shawl | Armor | Var | Attack (Magical) | ? × Upgrade level %."
+    ],
+    [
+      "tr",
+      "Kyrie Eleison Lv. 10 | 15095.png Hero Judgement Shawl | Armor | Var | Attack (Physical) | ? × Upgrade level %."
+    ],
+    [
+      "tr",
+      "Heal Lv. 10 | 15093.png Hero Plate | Armor | Var | Attack (Physical) | ? × Upgrade level %."
+    ],
+    [
+      "tr",
+      "Storm Gust Lv. 10 | 15093.png Hero Plate | Armor | Var | Attack (Physical) | ? × Upgrade level %."
+    ],
+    [
+      "tr",
+      "Improve Concentration Lv. 10 | 15098.png Hero Target Suit | Armor | Var | Attack (Physical) | ? × Upgrade level %."
+    ],
+    [
+      "tr",
+      "Double Strafe Lv. 10 | 15098.png Hero Target Suit | Armor | Var | Long-ranged Attack (Physical) | ? × Upgrade level %."
+    ],
+    [
+      "tr",
+      "Frost Nova Lv. 10 | Hurt Mind & Kind Heart Set | Accessory | 1% | Attack (Physical or Magical) | "
+    ],
+    [
+      "tr",
+      "Mystical Amplification Lv. 1 | Hurt Mind & Kind Heart Set | Accessory | 0.1% | Attack (Magical) | "
+    ],
+    [
+      "tr",
+      "Psychic Wave Lv. 1 | Hurt Mind & Kind Heart Set | Accessory | 0.1% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Scream Lv. 1 | Hurt Mind & Kind Heart Set | Accessory | 0.1% | Take damage (Short-range Physical or Magical) | "
+    ],
+    [
+      "tr",
+      "Rich's Coin Lv. 1 | 470027.png Juggernaut | Shoes | 100% | Use Hammer of God | "
+    ],
+    [
+      "tr",
+      "Deluge Lv. 1 | 18882.png Kannam on Head | Headgear | ?% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Water Ball Lv. 1 | 18882.png Kannam on Head | Headgear | ?% | Take damage (Physical) | Upgrade level of +3 or higher. Skill level increases by 1 every 3 upgrade levels."
+    ],
+    [
+      "tr",
+      "Deluge Lv. 2 | 5291.png Kettle Hat | Headgear | 3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Water Ball Lv. 3 | 5291.png Kettle Hat | Headgear | 3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Find Stone Lv. 1 | 2680.png Lesser Elemental Ring | Accessory | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Greed Lv. 1 | 2680.png Lesser Elemental Ring | Accessory | 1% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Item Appraisal Lv. 1 | 2680.png Lesser Elemental Ring | Accessory | 5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Sense Lv. 1 | 2680.png Lesser Elemental Ring | Accessory | 8% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Back Slide Lv. 1 | 2680.png Lesser Elemental Ring | Accessory | 5% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "First Aid Lv. 1 | 2680.png Lesser Elemental Ring | Accessory | 10% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Leap Lv. 3 | 2680.png Lesser Elemental Ring | Accessory | 3% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Sprint Lv. 5 | 2680.png Lesser Elemental Ring | Accessory | 2% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Meteor Storm Lv. 5 | 18931.png Lion Model Hat | Headgear | ?% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Water Ball Lv. 4-10 | Lunar Rainbow & Ring of the Ancient Wise King Set | Headgear | 4-10% | Attack (Physical) | Level of the skill is increased by 1 and chance to cast is increased by 1% per upgrade level of the item past the upgrade level of 4 to a maximum upgrade level of 10."
+    ],
+    [
+      "tr",
+      "Earth Spike Lv. 4-10 / Heaven's Drive Lv. 4-10 | Lunar Rainbow & Pitman Card Set | Headgear | 4-10% | Attack (Physical) | Level of the skill is increased by 1 and chance to cast is increased by 1% per upgrade level of the item past the upgrade level of 4 to a maximum upgrade level of 10."
+    ],
+    [
+      "tr",
+      "Lightning Bolt Lv. 4-10 / Thunderstorm Lv. 4-10 | Lunar Rainbow & Hill Wind Card Set | Headgear | 4-10% | Attack (Physical) | Level of the skill is increased by 1 and chance to cast is increased by 1% per upgrade level of the item past the upgrade level of 4 to a maximum upgrade level of 10."
+    ],
+    [
+      "tr",
+      "Cold Bolt Lv. 4-10 / Frost Nova Lv. 4-10 | Lunar Rainbow & Laurell Weinder Card Set | Headgear | 4-10% | Attack (Physical) | Level of the skill is increased by 1 and chance to cast is increased by 1% per upgrade level of the item past the upgrade level of 4 to a maximum upgrade level of 10."
+    ],
+    [
+      "tr",
+      "Fire Bolt Lv. 4-10 / Fire Ball Lv. 4-10 | Lunar Rainbow & Red Ferus Card Set | Headgear | 4-10% | Attack (Physical) | Level of the skill is increased by 1 and chance to cast is increased by 1% per upgrade level of the item past the upgrade level of 4 to a maximum upgrade level of 10."
+    ],
+    [
+      "tr",
+      "Fire Bolt | 5561.png Magic Rabbit Hat | Headgear | ?% | Attack (Physical) | Randomly between Lv. 1~3"
+    ],
+    [
+      "tr",
+      "Cold Bolt | 5561.png Magic Rabbit Hat | Headgear | ?% | Attack (Physical) | Randomly between Lv. 1~3"
+    ],
+    [
+      "tr",
+      "Lightning Bolt | 5561.png Magic Rabbit Hat | Headgear | ?% | Attack (Physical) | Randomly between Lv. 1~3"
+    ],
+    [
+      "tr",
+      "Heal Lv. 1 | 5561.png Magic Rabbit Hat | Headgear | ?% | Take Damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Greed Lv. 1 | 5365.png Magnolia Hat | Headgear | ?% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Dazzler Lv. 5 | 5399.png Mandragora Cap | Headgear | 3% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Quagmire Lv. 1 | 19146.png Marin Balloon | Headgear | ?% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Aspersio Lv. 1 | 5878.png Miracle Blue Rose | Headgear | 5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Deadzone Lv. 6 | 2532.png Mithril Magic Cape | Garment | 20% | Take damage (Magical) | "
+    ],
+    [
+      "tr",
+      "Decrease AGI Lv. 1 | 5214.png Moonlight Flower Hat | Headgear | 5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Heal | 2545.png Musika | Armor | 2% | Take damage (Physical) | Uses learned Skill Level."
+    ],
+    [
+      "tr",
+      "Adrenaline Rush Lv. 1 | 5469.png Musketeer Hat | Headgear | ? | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Soul Destroyer Lv. 1 | 15039.png Nab's Cloth 2478.png Nab Shoes 2578.png Nab Hood 2887.png Nab Ring | Armor / Footgear / Garment / Accessory | 2% | Attack (Physical) | If learned, the highest level is used."
+    ],
+    [
+      "tr",
+      "Pulse Strike Lv. 3 | 5906.png Oni Horns | Headgear | 100% | Use Counter Slash | "
+    ],
+    [
+      "tr",
+      "Confusion Rule Lv. 2 | 2991.png Pendant Of Chaos | Accessory | 2~3%? | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Renovatio Lv. 1 | 2990.png Pendant Of Harmony | Accessory | 3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Sanctuary Lv. 3 | 2990.png Pendant Of Harmony | Accessory | 2~3%? | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Maelstrom Lv. 1 | 2990.png Pendant Of Harmony 2991.png Pendant Of Chaos | Accessories | ?% | Take damage (Magical) | "
+    ],
+    [
+      "tr",
+      "Maelstrom Lv. 1 | 2992.png Pendant Of Maelstorm | Accessory | ?% | Take damage (Magical) | "
+    ],
+    [
+      "tr",
+      "Spear Dynamo Lv. 1 | 15037.png Peuz's Plate 2575.png Peuz's Manteau 2476.png Peuz's Greaves 2884.png Peuz's Seal | Armor / Garment / Footgear / Accessory | ?% | Attack (Physical) | If learned, the highest level is used."
+    ],
+    [
+      "tr",
+      "Magic Mirror Lv. 7 | 2122.png Platinum Shield | Shield | 15% | Take damage (Magical) | "
+    ],
+    [
+      "tr",
+      "Lord of Vermilion Lv. 5 | 18932.png Rhino Model Hat | Headgear | ?% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Bowling Bash Lv. 5 | 2678.png Ring Of Flame Lord | Accessory | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Fire Ball Lv. 1 | 2678.png Ring Of Flame Lord | Accessory | 5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Fury Lv. 1 | 2678.png Ring Of Flame Lord | Accessory | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Gloria Domini Lv. 2 | 2678.png Ring Of Flame Lord | Accessory | 3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Zen Lv. 1 | 2678.png Ring Of Flame Lord | Accessory | 3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Guillotine Fist Lv. 1 | 2678.png Ring Of Flame Lord 2679.png Ring Of Resonance | Accessories | 0.3% | Attack (Physical) | Not present in advanced version."
+    ],
+    [
+      "tr",
+      "Lex Aeterna Lv. 1 | 2678.png Ring Of Flame Lord 2679.png Ring Of Resonance | Accessories | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Meteor Assault Lv. 2 | 2678.png Ring Of Flame Lord 2679.png Ring Of Resonance | Accessories | 5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Occult Impaction Lv. 5 | 2678.png Ring Of Flame Lord 2679.png Ring Of Resonance | Accessories | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Sonic Blow Lv. 5 | 2678.png Ring Of Flame Lord 2679.png Ring Of Resonance | Accessories | 5% | Attack (Physical) | Not present in advanced version"
+    ],
+    [
+      "tr",
+      "Assumptio Lv. 3 | 2679.png Ring Of Resonance | Accessory | 2% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Heal Lv. 10 | 2679.png Ring Of Resonance | Accessory | 3% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Quagmire Lv. 1 | 2679.png Ring Of Resonance | Accessory | 5% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Tarot Card of Fate Lv. 5 | 2679.png Ring Of Resonance | Accessory | 2% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Venom Splasher Lv. 10 | 2679.png Ring Of Resonance | Accessory | 2% | Take damage (Physical)"
+    ],
+    [
+      "tr",
+      "Increase AGI Lv. 10 | 18671.png Rudolf Hairband | Headgear | ?% | Attack or Take damage (Physical) | During the Christmas season"
+    ],
+    [
+      "tr",
+      "Meteor Assault Lv. 1 | 15038.png Sapha's Cloth | Armor | 2% | Attack (Physical) | If learned, the highest level is used."
+    ],
+    [
+      "tr",
+      "Cloaking Lv. 3 | 2426.png Shadow Walk | Footgear | 10% | Take damage (Magical) | If learned, the highest level is used."
+    ],
+    [
+      "tr",
+      "Heal Lv. 1 | 18791.png Shrine Maiden Hat | Headgear | 5% | Take damage (Physical and Magical) | If learned, the highest level is used."
+    ],
+    [
+      "tr",
+      "Endow Quake Lv. 1 | 5659.png Sleeper Hat | Headgear | 0.5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Unbarring Octave Lv. 1 | 5738.png Snowman Hat | Headgear | ?% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Increase AGI Lv. 1 | 5778.png Turkey on Your Head [1] | Headgear | ?% | Attack or Take damage (Physical) | Upgrade level = Skill Level (up to 10)."
+    ],
+    [
+      "tr",
+      "Stone Skin Lv. 6 | 2531.png Ulfhedinn | Garment | 2% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Illusion-Shadow Lv. 1 | 15055.png Tenebris Latitantes | Armor | 3~5%? | Take damage (Physical) | If learned, the highest level is used."
+    ],
+    [
+      "tr",
+      "Double Strafe Lv. 3 | 15042.png White Wing Suit 2479.png White Wing Boots 2580.png White Wing Manteau 2890.png White Wing Brooch | Armor / Footgear / Garment / Accessory | ?% | Attack (Physical) | If learned, the highest level is used."
+    ],
+    [
+      "tr",
+      "Sonic Blow Lv. 1 | 18575.png Wunderkammer | Headgear | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Smite Lv. 1 | 18575.png Wunderkammer | Headgear | 1% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Pneuma Lv. 1 | 18575.png Wunderkammer | Headgear | 1% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Summon Spirit Sphere Lv. 5 | 18575.png Wunderkammer | Headgear | 0.5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Kyrie Eleison Lv. 1 | 18575.png Wunderkammer | Headgear | 0.5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Fury Lv. 3 | 18575.png Wunderkammer | Headgear | 0.5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Meteor Assault Lv. 1 | 18575.png Wunderkammer | Headgear | 0.5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Grand Cross Lv. 1 | 18575.png Wunderkammer | Headgear | 0.5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Quagmire Lv. 1 | 18575.png Wunderkammer | Headgear | 0.3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Improve Concentration Lv. 5 | 18575.png Wunderkammer | Headgear | 0.1% | Attack (Physical) | "
+    ],
+    [
+      "h3",
+      "Cards"
+    ],
+    [
+      "tr",
+      "Skill Triggered | Card | Equipment | Chance | Condition | Additional Notes"
+    ],
+    [
+      "tr",
+      "Sight Lv. 1 | 4244.png Alarm | Footgear | 20% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Charming Wink Lv. 1 | 4400.png Aliza | Armor | 5% | Take damage (Physical) | If holder is Dancer class, adds an additional 10% chance."
+    ],
+    [
+      "tr",
+      "Tarot Card of Fate Lv. 2 | 4252.png Alligator 4234.png Anolian 4297.png Cruiser 4178.png Dragon Tail 4381.png Green Ferus | Accessory / Armor / Weapon / Garment / Footgear | 5% | Take damage (Physical) | Autocast is only for Bard and Dancer classes."
+    ],
+    [
+      "tr",
+      "Kyrie Eleison Lv. 10 | 4236.png Amon Ra | Footgear | 3% | Take damage (Physical) | If base INT is 99 or higher, chance is 10% instead."
+    ],
+    [
+      "tr",
+      "Signum Crucis Lv. 5 | 4248.png Ancient Mummy | Shield | 3% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Improve Concentration Lv. 1 | 4234.png Anolian | Armor | 3% | Take damage (Physical) | Uses Lv. 10 if mastered."
+    ],
+    [
+      "tr",
+      "Teleport Lv. 1 | 4243.png Antonio | Armor | 50% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Weapon Perfection Lv. 1 | 4246.png Assaulter 4319.png Freezer 4331.png Heater 4311.png Permeter 4220.png Solider | Weapon / Footgear / Accessory / Headgear / Armor | 0.3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Miscellaneous | 4425.png Atroce | Weapon | 1% | Attack (Physical) | Aspd + 100% for 5 seconds."
+    ],
+    [
+      "tr",
+      "Water Ball Lv. 5 | 27113.png Awakened Ktullanux | Armor | 5% | Take damage (Short-range Physical) | Awakened Ktullanux Card & Saphien's Armor of Ocean [1] Set"
+    ],
+    [
+      "tr",
+      "Adrenaline Rush Lv. 1 | 4233.png Baby Leopard 4343.png Holden 4036.png Muka 4186.png Raggler 4281.png Zipper Bear | Armor / Headgear / Accessory / Footgear / Weapon | 1% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Bloody Party Lv. 4 | 4591.png Bakonawa | Armor | ?% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Morpheus Slumber Lv. 4 | 4590.png Bangungot | Armor | ?% | Take damage (Magical) | "
+    ],
+    [
+      "tr",
+      "Meteor Storm Lv. 1 | 4320.png Bloody Knight | Weapon | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Bash Lv. 1 | 4212.png Bongun | Accessory | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Medusa's Stare Lv. 4 | 4592.png Buwaya | Armor | ?% | Take damage (Magical) | "
+    ],
+    [
+      "tr",
+      "Occult Impaction Lv. 5 | 4562.png Champion Chen | Armor | ?% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Heal Lv. 5 | 4284.png Chepet | Weapon | 5% | Attack (Physical) | This skill is casted on the target."
+    ],
+    [
+      "tr",
+      "Guard Lv. 3 | 4299.png Clock | Armor | 3% | Take damage (Physical) | Uses Lv. 10 if mastered."
+    ],
+    [
+      "tr",
+      "Signum Crucis Lv. 5 | 4293.png Cookie 4312.png Fur Seal 4185.png Rideword 4332.png Waste Stove | Accessory / Weapon / Headgear / Armor | 1% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Morpheus Slumber Lv. 1 | 4603.png Corruption Root | Weapon | 5~10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Medusa's Stare Lv. 1 | 4603.png Corruption Root | Weapon | 5~10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Cursed Fate Lv. 1 | 4603.png Corruption Root | Weapon | 5~10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Acid Terror Lv. 5 | 4563.png Creator Flamel | Armor | ?% | Take damage (Physical) | Uses 1 Acid Bottle ."
+    ],
+    [
+      "tr",
+      "Meteor Storm Lv. 5 | 4168.png Dark Lord | Footgear | 10% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Magnetic Earth Lv. 1 | 4386.png Detardeurus | Armor | 7% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Miscellaneous | 4458.png Duneyrr | Headgear | ?% | Attack (Physical) | Perfect Dodge + 10 for 4 seconds."
+    ],
+    [
+      "tr",
+      "Hell Inferno Lv. 3 | 27305.png EL-A17T | Accessory | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Pneuma Lv. 1 | 4349.png Errende Ebecee | Accessory | 5% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Cold Bolt Lv. 2 | 4418.png Gazeti | Accessory | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Blessing Lv. 2 | 4280.png Geographer | Armor | 5% | Take damage (Physical) | Uses Lv. 10 if mastered."
+    ],
+    [
+      "tr",
+      "Gloria Lv. 1 | 4161.png Grand Peco | Headgear | 15% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Summon Spirit Sphere Lv. 5 | 4283.png Greatest General | Accessory | 0.2% | Attack (Physical) | If holder is Acolyte class, chance is 2% instead."
+    ],
+    [
+      "tr",
+      "Miscellaneous | 27014.png Green Cenere | Accessory | ?% | Take Damage (Physical and Magical) | Recover 1000 hp per second for 5 seconds."
+    ],
+    [
+      "tr",
+      "Bowling Bash Lv. 5 | 4163.png Gryphon | Weapon | 1% | Attack (Physical) | Autocast is only for Swordman class."
+    ],
+    [
+      "tr",
+      "Frost Diver Lv. 3 | 4323.png Hatii Bebe | Weapon | 5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Frost Diver Lv. 3 | 4323.png Hatii Bebe 4324.png Hatii | Weapon / Armor | 30% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Assumptio Lv. 1 | 4363.png High Priest | Armor | 5% | Take damage | "
+    ],
+    [
+      "tr",
+      "Spell Breaker Lv. 1 | 4384.png Hydrolancer | Accessory | 10% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Miscellaneous | 4417.png Ice Titan | Footgear | 0.3% | Take damage (Physical and Magical) | Hard DEF + 10 for 10 seconds"
+    ],
+    [
+      "tr",
+      "Earthquake Lv. 2 | 4430.png Ifrit | Accessory | 2% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Ignition Break Lv. 5 | 31024.png Immortal Cursed Knight Card | Weapon | 5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Sonic Blow Lv. 1 | 4268.png Injustice | Weapon | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Miscellaneous | 4412.png Isilla | Headgear | 5% | Attack (Magical) | Flee + 30 and Variable Cast Time - 50% for 5 seconds."
+    ],
+    [
+      "tr",
+      "Fire Ball Lv. 5 | 4431.png Kasa | Garment | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Fire Bolt Lv. 5 | 4431.png Kasa | Garment | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Frost Nova Lv. 10 | 4419.png Ktullanux | Armor | 2% | Take damage | "
+    ],
+    [
+      "tr",
+      "Grand Cross Lv. 5 | 4394.png Lady Solace | Weapon | 1% | Attack (Physical) | Autocast is only for Priest class."
+    ],
+    [
+      "tr",
+      "Heal Lv. 3 | 4191.png Loli Ruri | Armor | 5% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Endure Lv. 1 | 4193.png Lude | Accessory | 20% | Take damage (Physical) | Autocast is only for Novice class."
+    ],
+    [
+      "tr",
+      "Decrease AGI Lv. 3 | 4395.png Maero of Thanatos | Weapon | 5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Lex Divina Lv. 5 | 4364.png Margaretha Sorin | Headgear | 15% | Take damage (Magical) | "
+    ],
+    [
+      "tr",
+      "Divest Weapon Lv. 1 | 4341.png Metaling | Weapon | 5% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Heal Lv. 1 | 4420.png Muscipular | Shield | 10% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Increase AGI Lv. 1 | 4420.png Muscipular | Shield | 10% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Fire Ball Lv. 3 | 4203.png Mutant Dragonoid | Weapon | 5% | Attack (Physical) | If learned, the highest level is used."
+    ],
+    [
+      "tr",
+      "Morpheus Slumber Lv. 2 | 4656.png Nightmare Mummy | Footgear | ?% | Take damage (Physical and Magical) | Increased chance with 4657.png Nightmare Ancient Mummy ."
+    ],
+    [
+      "tr",
+      "Lex Aeterna Lv. 1 | 4238.png Owl Baron | Accessory | 3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Lightning Bolt Lv. 5 | 4238.png Owl Baron 4237.png Owl Duke | Accesories | 2% | Attack (Physical)"
+    ],
+    [
+      "tr",
+      "Impositio Manus Lv. 3 | 4237.png Owl Duke | Accessory | 0.3% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Whirlwind Lv. 1 | 4632.png Owl Marquess | Accessory | ?% | Attack (Physical) | Casts level 5 if known."
+    ],
+    [
+      "tr",
+      "Lord of Vermilion Lv. 1 | 4632.png Owl Marquess | Accessory | ?% | Attack (Physical) | Only with 4631.png Owl Viscount"
+    ],
+    [
+      "tr",
+      "Grand Cross Lv. 10 | 4565.png Paladin Randall | Armor | ?% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Miscellaneous | 4461.png Phylla | Headgear | 0.4% | Attack (Physical) | Crit + 20 for 4 seconds."
+    ],
+    [
+      "tr",
+      "Envenom Lv. 1 | 4175.png Poisonous Toad | Accessory | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Magnetic Earth Lv. 5 | 4561.png Professor Celia | Armor | ?% | Take damage (Magical) | "
+    ],
+    [
+      "tr",
+      "Quagmire Lv. 1 | 4313.png Punk | Garment | 5% | Take damage (Physical) | Uses Lv. 5 if mastered."
+    ],
+    [
+      "tr",
+      "Increase AGI Lv. 1 | 4294.png Quve | Accessory | 10% | Take damage (Physical) | Autocast is only for Novice class."
+    ],
+    [
+      "tr",
+      "Dispell Lv. 1 | 4407.png Randgris | Weapon | ?% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Miscellaneous | 4459.png Rata | Accessory | 1% | Attack (Magical) | Fixed Cast Time - 50% for 4 seconds."
+    ],
+    [
+      "tr",
+      "Double Strafe Lv. 5 | 4294.png Resentful Soldier | Bow | 3% | Attack (Physical) | Autocast is only when using a bow."
+    ],
+    [
+      "tr",
+      "Endure Lv. 1 | 4581.png Rudo | Footgear | 1% | Take damage (Physical) | Activates level 1 Endure, increased movement speed and Agi + 44 for 3 seconds. Drains 40 sp per cast."
+    ],
+    [
+      "tr",
+      "Earthquake Lv. 2 | 4487.png Sealed Ifrit | Accessory | ?% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Cloaking Lv. 5 | 4230.png Shinobi | Accessory | 10% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Divest Armor Lv. 5 | 4230.png Shinobi 4039.png Stainer 4210.png Wanderer 4348.png Wickebine Tres 4257.png Wild Rose | Accessory / Headgear / Garment / Accessory / Footgear | 5% | Attack (Physical) | Only if mastered."
+    ],
+    [
+      "tr",
+      "Full Divestment Lv. 1 | 4564.png Stalker Gertie | Armor | ?% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Fire Walk Lv. 5 | 31026.png Stephen Jack Ernest Wolf | Shoes | 3.5% | Take damage (Physical) | "
+    ],
+    [
+      "tr",
+      "Electric Walk Lv. 5 | 31026.png Stephen Jack Ernest Wolf | Shoes | 8% | Take damage (Magical) | "
+    ],
+    [
+      "tr",
+      "Storm Gust Lv. 2 | 4318.png Stormy Knight | Weapon | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Cursed Fate Lv. 2 | 4630.png Timer Keeper | Footgear | 2% | Take damage (Physical) | Increased chance with 4629.png Arc Elder ."
+    ],
+    [
+      "tr",
+      "Magnum Break Lv. 10 | 4305.png Turtle General | Weapon | 2% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Miscellaneous | 4411.png Vanberk | Headgear | 0.5% | Attack (Physical) | Crit + 100 for 5 seconds."
+    ],
+    [
+      "tr",
+      "Unbarring Octave Lv. 1 | 4209.png Violy | Accessory | 2% | Attack (Physical) | Uses Lv. 5 if mastered."
+    ],
+    [
+      "tr",
+      "Snatch Lv. 1 | 4210.png Wanderer | Garment | 2% | Attack (Physical) | Autocast is removed if Thief Set is assembled."
+    ],
+    [
+      "tr",
+      "Divest Armor Lv. 1 | 4348.png Wickebine Tres | Accessory | 5% | Attack (Physical) | Autocast may be overriden if Thief Set is assembled."
+    ],
+    [
+      "tr",
+      "Increase AGI Lv. 1 | 4532.png Wild Rider | Accessory | ?% | Attack (Physical) | "
+    ],
+    [
+      "tr",
+      "Jupitel Thunder Lv. 3 | 4264.png Wind Ghost | Accessory | 2% | Attack (Physical) | Uses Lv. 10 if mastered."
+    ],
+    [
+      "tr",
+      "Double Attack Lv. 1 | 4117.png Sidewinder | Weapon | 5% | Attack (Physical) | Uses a higher level if that level is learned."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

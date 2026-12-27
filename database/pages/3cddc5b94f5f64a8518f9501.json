@@ -1,0 +1,105 @@
+{
+  "sections": [],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Peace_of_the_Family",
+    "Base_EXP",
+    "Job_EXP"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/images/db/item/25250.png",
+      "alt": "25250.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/d/d3/I_CounterKickStance.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_CounterKickStance.png",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/rockrdg1.png",
+      "alt": "rockrdg1.png",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/thumb/c/cd/Hunting_Coyotes_Again-Start_Location.jpg/250px-Hunting_Coyotes_Again-Start_Location.jpg",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Hunting_Coyotes_Again-Start_Location.jpg",
+      "variants": "/w/images/thumb/c/cd/Hunting_Coyotes_Again-Start_Location.jpg/500px-Hunting_Coyotes_Again-Start_Location.jpg 2x",
+      "original": "https://irowiki.org/w/images/c/cd/Hunting_Coyotes_Again-Start_Location.jpg"
+    }
+  ],
+  "relations": [
+    {
+      "table": 1,
+      "group": "Rewards",
+      "key": "Item(s)",
+      "items": {
+        "25250": "Rock Ridge Coin"
+      },
+      "condition": "2 Rock Ridge Coin"
+    }
+  ],
+  "url": "https://irowiki.org/wiki/Hunting_Coyotes_Again",
+  "revision": 67704,
+  "fetched": "2026-12-26T18:19:36+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "??"
+      ],
+      [
+        "Requirements",
+        "Hunting",
+        "30 Coyote"
+      ],
+      [
+        "Requirements",
+        "Quest Prerequisite(s)",
+        "Peace of the Family"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "55,560"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "52,710"
+      ],
+      [
+        "Rewards",
+        "Item(s)",
+        "2 Rock Ridge Coin"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "rockrdg1",
+      341,
+      133
+    ]
+  ],
+  "entities": {
+    "item": {
+      "25250": "Rock Ridge Coin"
+    }
+  }
+}

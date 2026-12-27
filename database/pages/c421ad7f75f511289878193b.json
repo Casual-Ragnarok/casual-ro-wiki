@@ -1,0 +1,88 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Bestowed from",
+      "anchor": "Bestowed_from"
+    },
+    {
+      "title": "Known by",
+      "anchor": "Known_by"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Status_Effects",
+    "Monster"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/7/7f/NPC_Skill_Icon.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:NPC_Skill_Icon.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/9/90/I_Sleep.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Sleep.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/NPC_WIDESLEEP",
+  "revision": 59094,
+  "fetched": "2026-12-26T18:48:19+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Area",
+        "5x5 ~ 29x29"
+      ],
+      [
+        "",
+        "Status",
+        "Sleep"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "4590": "Bangungot Card",
+      "4603": "Corruption Root Card",
+      "4604": "Corruption Root H Card"
+    },
+    "monster": {
+      "2996": "Celine Kimi"
+    }
+  }
+}

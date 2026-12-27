@@ -1,0 +1,647 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "External",
+      "anchor": "External"
+    },
+    {
+      "title": "Enhanced by",
+      "anchor": "Enhanced_by"
+    },
+    {
+      "title": "Headgear",
+      "anchor": "Headgear"
+    },
+    {
+      "title": "Weapon",
+      "anchor": "Weapon"
+    },
+    {
+      "title": "Garment",
+      "anchor": "Garment"
+    },
+    {
+      "title": "Shoes",
+      "anchor": "Shoes"
+    },
+    {
+      "title": "Accessory",
+      "anchor": "Accessory"
+    },
+    {
+      "title": "Card",
+      "anchor": "Card"
+    },
+    {
+      "title": "Shadows",
+      "anchor": "Shadows"
+    },
+    {
+      "title": "Enchants",
+      "anchor": "Enchants"
+    },
+    {
+      "title": "Costume Enchants",
+      "anchor": "Costume_Enchants"
+    },
+    {
+      "title": "Equipment Sets",
+      "anchor": "Equipment_Sets"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Weapons",
+    "Axe",
+    "Mechanic",
+    "Axe_Mastery_(Mechanic)",
+    "Axe_Stomp",
+    "ATK",
+    "Madogear",
+    "Axe_Boomerang",
+    "Base_level",
+    "Equipment_Sets"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/9/98/Axe_Tornado.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Axe_Tornado.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2c/Axe_Tornado_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Axe_Tornado_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/2/2b/Axe_Mastery_%28Mechanic%29.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/65/Axe_Stomp.png",
+      "alt": "",
+      "section": "Effect",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19407.png",
+      "alt": "19407.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/15891.png",
+      "alt": "15891.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4b/Axe_Boomerang.png",
+      "alt": "",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/5907.png",
+      "alt": "5907.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400230.png",
+      "alt": "400230.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/520008.png",
+      "alt": "520008.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/520009.png",
+      "alt": "520009.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18973.png",
+      "alt": "18973.png",
+      "section": "Headgear",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28101.png",
+      "alt": "28101.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/19300.png",
+      "alt": "19300.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28130.png",
+      "alt": "28130.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/1326.png",
+      "alt": "1326.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/420313.png",
+      "alt": "420313.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/520002.png",
+      "alt": "520002.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/620004.png",
+      "alt": "620004.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28141.png",
+      "alt": "28141.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28138.png",
+      "alt": "28138.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400098.png",
+      "alt": "400098.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/29595.png",
+      "alt": "29595.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/620015.png",
+      "alt": "620015.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/620009.png",
+      "alt": "620009.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400134.png",
+      "alt": "400134.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/400135.png",
+      "alt": "400135.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311367.png",
+      "alt": "311367.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311368.png",
+      "alt": "311368.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/311369.png",
+      "alt": "311369.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/620006.png",
+      "alt": "620006.png",
+      "section": "Weapon",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480077.png",
+      "alt": "480077.png",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4b/Axe_Boomerang.png",
+      "alt": "",
+      "section": "Garment",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470036.png",
+      "alt": "470036.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/4/4b/Axe_Boomerang.png",
+      "alt": "",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470289.png",
+      "alt": "470289.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4688.png",
+      "alt": "4688.png",
+      "section": "Shoes",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/28429.png",
+      "alt": "28429.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490602.png",
+      "alt": "490602.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490607.png",
+      "alt": "490607.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/18973.png",
+      "alt": "18973.png",
+      "section": "Accessory",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/4688.png",
+      "alt": "4688.png",
+      "section": "Card",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24464.png",
+      "alt": "24464.png",
+      "section": "Shadows",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/24466.png",
+      "alt": "24466.png",
+      "section": "Shadows",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310135.png",
+      "alt": "310135.png",
+      "section": "Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/310524.png",
+      "alt": "310524.png",
+      "section": "Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/29484.png",
+      "alt": "29484.png",
+      "section": "Costume Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/29483.png",
+      "alt": "29483.png",
+      "section": "Costume Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/29482.png",
+      "alt": "29482.png",
+      "section": "Costume Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/29483.png",
+      "alt": "29483.png",
+      "section": "Costume Enchants",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450028.png",
+      "alt": "450028.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480012.png",
+      "alt": "480012.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470016.png",
+      "alt": "470016.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490014.png",
+      "alt": "490014.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450064.png",
+      "alt": "450064.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480016.png",
+      "alt": "480016.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470018.png",
+      "alt": "470018.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490017.png",
+      "alt": "490017.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/450098.png",
+      "alt": "450098.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/480018.png",
+      "alt": "480018.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/470020.png",
+      "alt": "470020.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/images/db/item/490019.png",
+      "alt": "490019.png",
+      "section": "Equipment Sets",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Axe_Tornado",
+  "revision": 85995,
+  "fetched": "2026-12-26T18:33:06+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Offensive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "45"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Cooldown",
+        "[4.5 − (Skill Level × 0.5)] seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "5x5 ~ 7x7"
+      ],
+      [
+        "",
+        "Weapon ",
+        "Axe"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "19407": "Work Cap",
+      "5907": "Sea Captain Hat [1]",
+      "400230": "Helm of Faith(Mechanic) [1]",
+      "18973": "Old Driver Band (Red) [1]",
+      "28101": "Tornado Axe [1]",
+      "1326": "Illusion War Axe [2]",
+      "400134": "Thanatos Warrior Helmet [1]",
+      "400135": "Thanatos Warrior Helmet-LT [1]",
+      "4688": "True Howard Alt-Eisen Card",
+      "28429": "Arquien's Necklace [1]",
+      "480012": "Noblesse Attack Manteau [1]",
+      "470016": "Noblesse Attack Boots [1]",
+      "480016": "Imperial Attack Manteau [1]",
+      "470018": "Imperial Attack Boots [1]",
+      "480018": "Grace Attack Manteau [1]",
+      "470020": "Grace Attack Boots [1]",
+      "490019": "Grace Attack Ring [1]"
+    }
+  }
+}

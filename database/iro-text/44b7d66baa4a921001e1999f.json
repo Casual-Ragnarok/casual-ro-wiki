@@ -1,0 +1,101 @@
+{
+  "url": "https://irowiki.org/wiki/Mind_Breaker",
+  "revision": 47491,
+  "history": "https://irowiki.org/wiki/Mind_Breaker?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Mind Breaker"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5 (Selectable)"
+    ],
+    [
+      "tr",
+      "SP Cost: | 9 + (Skill Level × 3)"
+    ],
+    [
+      "tr",
+      "Cast Delay | [0.7 + (Skill Level × 0.1)] seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 30 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Mage ) Increase SP Recovery Lv. 3, ( Scholar ) Soul Siphon Lv. 2"
+    ],
+    [
+      "p",
+      "Mind Breaker (Alt: Mind Breaker) is a Transcendent 2nd class active skill available as Scholar."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Attempts to disrupt a single target's mental balance to draw its attention to the user and decrease its soft magic defense at cost of increasing its magic attack."
+    ],
+    [
+      "tr",
+      "Level | Soft MDEF Drop | MATK Boost | Chance of Effect | Cast Delay | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 12% | 20% | 60% | 0.8s | 12"
+    ],
+    [
+      "tr",
+      "2 | 24% | 40% | 65% | 0.9s | 15"
+    ],
+    [
+      "tr",
+      "3 | 36% | 60% | 70% | 1.0s | 18"
+    ],
+    [
+      "tr",
+      "4 | 48% | 80% | 75% | 1.1s | 21"
+    ],
+    [
+      "tr",
+      "5 | 60% | 100% | 80% | 1.2s | 24"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "This skill does not affect Boss and Undead property enemies."
+    ],
+    [
+      "li",
+      "Fire Pillar and Grand Cross are unaffected by the effect of this skill."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

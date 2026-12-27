@@ -1,0 +1,137 @@
+{
+  "url": "https://irowiki.org/wiki/Thorn_Trap",
+  "revision": 47338,
+  "history": "https://irowiki.org/wiki/Thorn_Trap?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Thorn Trap"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | ?"
+    ],
+    [
+      "tr",
+      "Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | [8 + (Skill Level × 2)] seconds"
+    ],
+    [
+      "tr",
+      "Target: | Ground"
+    ],
+    [
+      "tr",
+      "Range: | 9 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 3x3"
+    ],
+    [
+      "tr",
+      "Catalyst: | 1 Thorn Plant Seed"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Geneticist ) Special Pharmacy Lv. 2"
+    ],
+    [
+      "p",
+      "Thorn Trap (Alt: Thorn Trap) is a 3rd class offensive skill available as Geneticist."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Throws a thorny trap to a targeted location which binds the enemy's feet, inflicting fixed damage about every second. If the target is hit by a Fire property attack, the thorn trap will be destroyed. Each cast consumes a Thorn Plant Seed."
+    ],
+    [
+      "tr",
+      "Level | Base Damage | Duration"
+    ],
+    [
+      "tr",
+      "1 | 300 | 10s"
+    ],
+    [
+      "tr",
+      "2 | 500 | 12s"
+    ],
+    [
+      "tr",
+      "3 | 700 | 14s"
+    ],
+    [
+      "tr",
+      "4 | 900 | 16s"
+    ],
+    [
+      "tr",
+      "5 | 1,100 | 18s"
+    ],
+    [
+      "pre",
+      "Damage = Base_Damage + INT"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "A maximum of three thorn traps can be placed before the first one expires."
+    ],
+    [
+      "li",
+      "This skill cannot be used:"
+    ],
+    [
+      "li",
+      "Neither next to each other nor on top of another."
+    ],
+    [
+      "li",
+      "Under an enemy."
+    ],
+    [
+      "li",
+      "Affects boss monsters, but counts as rude attack, making them teleport."
+    ],
+    [
+      "li",
+      "Autocast skills will activate with each hit."
+    ],
+    [
+      "li",
+      "If the target teleports or snaps away after being caught, it will still receive damage."
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

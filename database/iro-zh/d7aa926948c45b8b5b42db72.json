@@ -1,0 +1,31 @@
+{
+  "revision": 79010,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "恒星 创造者 的书",
+    "类型 : | 攻击性技能",
+    "级别 : | 5, 可选择",
+    "SP 费用: | 45+(技能等级 x 5)",
+    "固定铸造时间 | 1秒钟",
+    "可变的铸造时间 | 2秒( 秒)",
+    "铸造延迟 | 0.5秒(每秒)",
+    "冷却时间 | 15秒后",
+    "持续时间 : | 5 + (技能 等级 x 1) 秒",
+    "目标: | 敌人",
+    "范围 : | 7个单元格",
+    "影响领域 | 5x5",
+    "先决条件",
+    "Star Emperor Solar, Lunar, and Stellar Record Lv. 3 Star Emperor's Descent Lv. 3",
+    "Star 创造者's Book (Alt: Star 创造者's Book) is a 3rd Expanded class offensive skill available as Star Emperor.",
+    "效果",
+    "可用于WoE和PvP.",
+    "将宇宙的力量塑造成一个被高等级引力场包围的想象中的恒星.",
+    "这个引力场将所有射程内目标MPD减少90%,并定期攻击敌人.",
+    "等级 | 点击次数/ 次数 | SP 费用",
+    "1 | 12 | 50",
+    "2 | 14 | 55",
+    "3 | 16 | 60",
+    "4 | 18 | 65",
+    "5 | 20 | 70"
+  ]
+}

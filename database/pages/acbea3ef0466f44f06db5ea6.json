@@ -1,0 +1,106 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "History",
+      "anchor": "History"
+    },
+    {
+      "title": "Changelog",
+      "anchor": "Changelog"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Arch_Bishop",
+    "Oratio",
+    "Duple_Light",
+    "DEF",
+    "MDEF"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/5/55/Expiatio.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Expiatio.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/3/34/Expiatio_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Expiatio_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/1/17/I_Expiatio.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Expiatio.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Expiatio",
+  "revision": 79356,
+  "fetched": "2026-12-26T18:57:13+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "30 + (Skill Level × 5)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "1 second"
+      ],
+      [
+        "",
+        "Duration",
+        "120 + (Skill Level × 30) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Self or Ally"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "15419": "+9 Armor of White Thread [1"
+    }
+  }
+}

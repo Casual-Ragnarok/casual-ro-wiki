@@ -1,0 +1,213 @@
+{
+  "url": "https://irowiki.org/wiki/Midnight_Kick",
+  "revision": 86942,
+  "history": "https://irowiki.org/wiki/Midnight_Kick?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Midnight Kick"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5"
+    ],
+    [
+      "tr",
+      "SP Cost: | 32 + (Skill Level × 4)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 1 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.7 seconds"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5~9x9"
+    ],
+    [
+      "tr",
+      "AP Generated: | 2"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Rising Moon Lv. 1"
+    ],
+    [
+      "p",
+      "Midnight Kick (Alt: Midnight Kick) is a 4th Expanded class active skill available as Sky Emperor."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts melee physical damage to enemies within an area around you by putting the energy of the moon on your feet. Damage is additionally increased according to the Sky Mastery level, the caster's Base Level and POW."
+    ],
+    [
+      "li",
+      "Can only be used during the Moonrise or Midnight effect."
+    ],
+    [
+      "li",
+      "Inflicts more damage if the Midnight effect is active."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (ATK) | Under Midnight Effect | Additional Damage (Sky Mastery) | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 1,500% | 2,700% | Sky Mastery Level x 5 | 5x5"
+    ],
+    [
+      "tr",
+      "2 | 2,500% | 3,900% | Sky Mastery Level x 10"
+    ],
+    [
+      "tr",
+      "3 | 3,500% | 5,100% | Sky Mastery Level x 15 | 7x7"
+    ],
+    [
+      "tr",
+      "4 | 4,500% | 6,300% | Sky Mastery Level x 20"
+    ],
+    [
+      "tr",
+      "5 | 5,500% | 7,500% | Sky Mastery Level x 25 | 9x9"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = [(Base_Damage + 5 × POW) × Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced By"
+    ],
+    [
+      "pre",
+      "Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "540054.png Darkness Tablet [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +5 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 5%."
+    ],
+    [
+      "li",
+      "When equipped with 400387.png Crown of Good and Evil (Sky Emperor) [1] -"
+    ],
+    [
+      "li",
+      "For every 3 refine levels of weapon, increases damage by 4%."
+    ],
+    [
+      "li",
+      "If weapon is grade B or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When helmet is enchanted with 312021.png Evil Spell, increases damage by 15%."
+    ],
+    [
+      "li",
+      "540124.png Polluted Grimoire [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine levels, increases damage by 30%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, reduce cooldown by 0.7 seconds."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450387.png Neptune Uniform-LT [1]"
+    ],
+    [
+      "li",
+      "If grade C or higher, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "If grade A, increases damage by 5% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "When equipped with 490617.png Dictator Bracelet [1] -"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "If armor is grade A, increases damage by 10%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "490663.png Brave Heart (Sky Emperor) [1] + 19486.png +12 or higher Circlet of Time(Star Emperor) [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 50%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "TBA"
+    ]
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "title": "Applications",
+      "anchor": "Applications"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Effects",
+    "Status_Icons",
+    "Warlock",
+    "Summon_Stone",
+    "Boss_Protocol",
+    "Undead"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/2/27/Sienna_Execrate.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Sienna_Execrate.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Sienna_Execrate_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/0/05/I_Stone.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_Stone.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Sienna_Execrate",
+  "revision": 50918,
+  "fetched": "2026-12-26T18:44:16+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "SP Cost",
+        "30 + (Skill Level × 2)"
+      ],
+      [
+        "",
+        "Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Enemy"
+      ],
+      [
+        "",
+        "Range",
+        "9 cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "3x3 ~ 7x7"
+      ],
+      [
+        "",
+        "Status",
+        "Stone"
+      ],
+      [
+        "",
+        "Catalyst",
+        "2 Red Gemstone"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "716": "Red Gemstone",
+      "4141": "Evil Druid Card"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "revision": 47450,
+  "engine": "Argos en-zh 1.9",
+  "blocks": [
+    "斯特拉保护",
+    "类型 : | 活动技能",
+    "级别 : | 4",
+    "SP 费用: | 80 — (技能 等级 × 10)",
+    "持续时间 : | (技能等级×80)秒",
+    "目标: | 自己",
+    "状态图标 | ",
+    "先决条件",
+    "( 跆拳少年/少女 Master ) Solar, Lunar and Stellar Perception Lv. 3",
+    "Stellar Protection(英語:Comfort of the Stars)是一款扩展级主动技能,可用作跆拳少年/少女 Master. This skill can only be used on a Stellar Day (multiple of five) in the Stellar Place.",
+    "效果",
+    "暂时加速攻击速度",
+    "等级 | 会期 | SP 费用",
+    "1 | 80s | 70",
+    "2 | 160s | 60",
+    "3 | 240s | 50",
+    "4 | 320s | 40",
+    "ASPD 助推 = [(Base_Lv + DEX + LUK) + 10]%",
+    "/"
+  ]
+}

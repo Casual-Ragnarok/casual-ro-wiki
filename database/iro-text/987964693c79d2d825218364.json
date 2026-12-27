@@ -1,0 +1,529 @@
+{
+  "url": "https://irowiki.org/wiki/Focused_Arrow_Strike",
+  "revision": 85889,
+  "history": "https://irowiki.org/wiki/Focused_Arrow_Strike?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Focused Arrow Strike"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 14 + (Skill Level × 2)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.15 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Range: | 11 cells"
+    ],
+    [
+      "tr",
+      "Area of Effect | 5x5"
+    ],
+    [
+      "tr",
+      "Ammunition | 1 Arrow"
+    ],
+    [
+      "tr",
+      "Weapon : | Bow"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Archer Improve Concentration Lv. 10 Double Strafe Lv. 5"
+    ],
+    [
+      "p",
+      "Focused Arrow Strike (Alt: Sharp Shooting) is a Transcendent 2nd class offensive skill available as Sniper."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Shoots a mighty, piercing arrow at a single target for Ranged Physical damage that hits both the target and any nearby enemies or enemies caught in its flight path."
+    ],
+    [
+      "li",
+      "This skill has a chance of inflicting Critical Damage, with an added innate bonus of 1.5 x Player's Current CRIT Rate, and applies half of the player's total Critical Damage bonus."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( ATK ) | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 600% | 16"
+    ],
+    [
+      "tr",
+      "2 | 900% | 18"
+    ],
+    [
+      "tr",
+      "3 | 1,200% | 20"
+    ],
+    [
+      "tr",
+      "4 | 1,500% | 22"
+    ],
+    [
+      "tr",
+      "5 | 1,800% | 24"
+    ],
+    [
+      "pre",
+      "Damage (ATK) = Base_Damage x (BaseLv ÷ 100)%"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "As noted above, this skill's chance to deal Critical Damage gets an unseen bonus of 1.5 x the Player's CRIT Rate shown in the Status Window, which is then reduced depending on the enemy's Critical Hit Shield."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by:"
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "1745.png Falken Blitz [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 10%."
+    ],
+    [
+      "li",
+      "When refine level is +10 or higher and equipped with 18541.png Little Feather Hat [1], reduces variable casting time by 50%."
+    ],
+    [
+      "li",
+      "700018.png Awakened Royal Bow [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "18185.png Sharp Star [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 400116.png Biolab Virgo Diadem [1], increases damage by 10% for every refine level of the weapon."
+    ],
+    [
+      "li",
+      "When enchanted with 29600.png Cecil's Memory, increases damage by 7% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "700029.png Thanatos Bow-AD [2]"
+    ],
+    [
+      "li",
+      "For every 3 refine level, increases damage by 5%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When equipped with 400141.png Thanatos Shooter Helmet [1], increases damage by 10% for every 2 refine levels of the weapon."
+    ],
+    [
+      "li",
+      "When equipped with 400142.png Thanos Shooter Helmet-LT [1], increases damage by 12% for every 2 refine levels of the weapon."
+    ],
+    [
+      "li",
+      "When enchanted with 311370.png Gray Spell (Shooter) Lv 1, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When enchanted with 311371.png Gray Spell (Shooter) Lv 2, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When enchanted with 311372.png Gray Spell (Shooter) Lv 3, increases damage by 25%."
+    ],
+    [
+      "li",
+      "18185.png Virtual Bow-OSAD [2]"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 20%."
+    ],
+    [
+      "li",
+      "When equipped with 400266.png Ignis Cap-LT [1], increases damage by 5% for every 2 refine levels of the weapon."
+    ],
+    [
+      "li",
+      "700045.png Royal Bow-LT [2]"
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by 35%."
+    ],
+    [
+      "h4",
+      "Garment"
+    ],
+    [
+      "li",
+      "20816.png Yoichi's Muffler [1]"
+    ],
+    [
+      "li",
+      "When learnt Focused Arrow StrikeLv. 5, increases damage by 60%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by 1% for every 3 base levels."
+    ],
+    [
+      "h4",
+      "Accessory"
+    ],
+    [
+      "li",
+      "490430.png Record of Archer vol.2 [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped with 18984.png Old Camouflage Bunny Hood [1], increases damage by 2% for every refine level of the helmet."
+    ],
+    [
+      "li",
+      "When equipped with 490400.png Record of Archer [1], reduces variable casting time time by 100%."
+    ],
+    [
+      "li",
+      "When equipped with 490400.png Record of Archer [1] and 18984.png Old Camouflage Bunny Hood [1], increases damage by 10% for every 3 refine levels."
+    ],
+    [
+      "li",
+      "490609.png Document Archer [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "When equipped by Ranger class, reduces variable casting time by 100%."
+    ],
+    [
+      "li",
+      "When equipped with 18984.png Old Camouflage Bunny Hood [1], increases damage by 15% for every 2 refine levels of the helmet."
+    ],
+    [
+      "h4",
+      "Shadows"
+    ],
+    [
+      "li",
+      "24462.png Shooting Shadow Pendant"
+    ],
+    [
+      "li",
+      "Increases damage by 5%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 2%."
+    ],
+    [
+      "li",
+      "24463.png Shooting Shadow Earrings"
+    ],
+    [
+      "li",
+      "Reduces SP consumption by 2%."
+    ],
+    [
+      "li",
+      "For every 2 refine levels, reduces SP consumption by 1%."
+    ],
+    [
+      "h4",
+      "Enchants"
+    ],
+    [
+      "li",
+      "310158.png Automatic Orb (Breeze Shooting)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by additional 3%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by additional 7%."
+    ],
+    [
+      "li",
+      "310548.png Wolf Orb (Breeze Shooting)"
+    ],
+    [
+      "li",
+      "Increases damage by 15%."
+    ],
+    [
+      "li",
+      "If refine level is +7 or higher, increases damage by additional 15%."
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by additional 15%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher, increases damage by additional 15%."
+    ],
+    [
+      "h4",
+      "Costume Enchants"
+    ],
+    [
+      "li",
+      "29429.png Sniper Stone (Middle)"
+    ],
+    [
+      "li",
+      "Reduces fixed casting time by 0.5 seconds."
+    ],
+    [
+      "li",
+      "310003.png Ranger Stone II(Garment)"
+    ],
+    [
+      "li",
+      "When equipped with 311359.png Ranger Stone (Upper), increases damage by 15%."
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "450022.png Noblesse Sharp Suit [1] + 480012.png Noblesse Attack Manteau [1] + 470016.png Noblesse Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490014.png Noblesse Attack Ring [1], increases damage by 10%."
+    ],
+    [
+      "li",
+      "450056.png Imperial Sharp Suit [1] + 480016.png Imperial Attack Manteau [1] + 470018.png Imperial Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "When further equipped with 490017.png Imperial Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "450090.png Grace Sharp Suit [1] + 480018.png Grace Attack Manteau [1] + 470020.png Grace Attack Boots [1]"
+    ],
+    [
+      "li",
+      "If combined refine level is 27 or higher, increases damage by 15%."
+    ],
+    [
+      "li",
+      "When further equipped with 490019.png Grace Attack Ring [1], increases damage by 15%."
+    ],
+    [
+      "li",
+      "22172.png Gray Wing Boots [1] and 15042.png White Wing Suit [1]"
+    ],
+    [
+      "li",
+      "If refine level of 15042.png White Wing Suit [1] is +7 or higher, increases damage by 50%."
+    ],
+    [
+      "li",
+      "If refine level of 15042.png White Wing Suit [1] is +9 or higher, increases damage by 25%."
+    ],
+    [
+      "li",
+      "420312.png Sparkling Stick and 18164.png +9 or higher Illusion Hunter Bow [2]"
+    ],
+    [
+      "li",
+      "Increases damage by 35%."
+    ],
+    [
+      "li",
+      "490400.png Record of Archer [1] and 18984.png Old Camouflage Bunny Hood [1]"
+    ],
+    [
+      "li",
+      "Increases damage by 30%."
+    ],
+    [
+      "li",
+      "19484.png +11 or higher Circlet of Time(Ranger) [1] and 490586.png Black Eagle Ring [1]"
+    ],
+    [
+      "li",
+      "Reduces Variable Casting Time by 100%."
+    ],
+    [
+      "li",
+      "19484.png Circlet of Time(Ranger) [1] enchanted with 29689.png Temporal Jewel(Luk) lv.3 and 490586.png Black Eagle Ring [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 20%."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Fixed casting time reduced from 1 second to 0.5 seconds."
+    ],
+    [
+      "li",
+      "Variable casting time reduced from 1 second to 0.5 seconds."
+    ],
+    [
+      "li",
+      "Global delay of skills reduced from 2.5 second to 0.5 seconds."
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [100 + (Skill Level x 50)]%"
+    ],
+    [
+      "li",
+      "New: [(150 + (Skill Level x 200)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "Base level damage scaling added."
+    ],
+    [
+      "li",
+      "Critical rate increased."
+    ],
+    [
+      "li",
+      "Old: 20%"
+    ],
+    [
+      "li",
+      "New: 50%"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Damage formula changed."
+    ],
+    [
+      "li",
+      "Old: [(150 + (Skill Level x 200)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "New: [(300 + (Skill Level x 300)) x (BaseLv ÷ 100)]%"
+    ],
+    [
+      "li",
+      "Area of Effect changed from 3x12 to 5x5."
+    ],
+    [
+      "li",
+      "Range increased to 9 to 11."
+    ]
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "url": "https://irowiki.org/wiki/Shadow_Spell",
+  "revision": 82009,
+  "history": "https://irowiki.org/wiki/Shadow_Spell?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Shadow Spell"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 35 + (5 x Skill Level)"
+    ],
+    [
+      "tr",
+      "Cast Time | 3 seconds"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 2 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | (4 / Skill Level) seconds"
+    ],
+    [
+      "tr",
+      "Duration: | [40 + (Skill Level * 20)] seconds ~ 300 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Shadow Chaser Reproduce Lv. 5"
+    ],
+    [
+      "p",
+      "Shadow Spell (Alt: Auto Shadow Spell) is a 3rd class active skill available as Shadow Chaser."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Magic skills learned through Intimidate and Reproduce can be auto casted** while melee or ranged attacking. Also increase MATK for the duration."
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "Not all skills can be auto cast -"
+    ],
+    [
+      "li",
+      "Both Expanded class and 3rd class magic skills cannot be auto cast."
+    ],
+    [
+      "li",
+      "Does not auto cast skills that are hybrid attack/magic. E.g. Grand Cross."
+    ],
+    [
+      "li",
+      "Holy spells eg. Holy Light (Acolyte) and Magnus Exorcismus (Priest) cannot be cast (with the exception of the skill Heal)."
+    ],
+    [
+      "li",
+      "Learned skills do not auto cast when reflecting damage."
+    ],
+    [
+      "li",
+      "Learned skills that require catalysts (or other criteria) require the catalysts be present or the skill will not auto cast."
+    ],
+    [
+      "li",
+      "Auto-casting of learned skills can occur even when a normal attack misses."
+    ],
+    [
+      "tr",
+      "Level | Bonus MATK | Chance | Skill Level Auto-Cast | Duration (in seconds)"
+    ],
+    [
+      "tr",
+      "1 | 5 | 28% | 3 | 60"
+    ],
+    [
+      "tr",
+      "2 | 10 | 26% | 80"
+    ],
+    [
+      "tr",
+      "3 | 15 | 24% | 4 | 100"
+    ],
+    [
+      "tr",
+      "4 | 20 | 22% | 120"
+    ],
+    [
+      "tr",
+      "5 | 25 | 20% | 5 | 140"
+    ],
+    [
+      "tr",
+      "6 | 30 | 18% | 160"
+    ],
+    [
+      "tr",
+      "7 | 35 | 16% | 6 | 180"
+    ],
+    [
+      "tr",
+      "8 | 40 | 14% | 200"
+    ],
+    [
+      "tr",
+      "9 | 45 | 12% | 7 | 220"
+    ],
+    [
+      "tr",
+      "10 | 50 | 15% | 300"
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "June 9th, 2022"
+    ],
+    [
+      "li",
+      "Auto-casted skill levels increased from 1-5 to 3-7."
+    ],
+    [
+      "li",
+      "Skill works with bows."
+    ],
+    [
+      "li",
+      "Auto-casting can be activated even normal attack misses."
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Bonus (5 × Skill_Level) MATK for the duration."
+    ]
+  ]
+}

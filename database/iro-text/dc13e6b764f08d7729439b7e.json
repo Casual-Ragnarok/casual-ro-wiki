@@ -1,0 +1,133 @@
+{
+  "url": "https://irowiki.org/wiki/NPC_SLOWCAST",
+  "revision": 50807,
+  "history": "https://irowiki.org/wiki/NPC_SLOWCAST?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Slow Cast"
+    ],
+    [
+      "tr",
+      "Type | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels | 5"
+    ],
+    [
+      "tr",
+      "Duration | 30 seconds"
+    ],
+    [
+      "tr",
+      "Target | Self"
+    ],
+    [
+      "tr",
+      "Area | 5x5 ~ 29x29"
+    ],
+    [
+      "tr",
+      "Status: | Slow Casting"
+    ],
+    [
+      "tr",
+      "Status Icon: | "
+    ],
+    [
+      "p",
+      "Slow Cast (Alt: Slow Cast) is an unique active skill exclusive to monsters."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Places an unique debuff on all players in a set area around the user for 30 seconds that lengthens their Variable Cast Time."
+    ],
+    [
+      "tr",
+      "Level | VCT Extension | Area of Effect"
+    ],
+    [
+      "tr",
+      "1 | 20% | 5x5"
+    ],
+    [
+      "tr",
+      "2 | 40% | 11x11"
+    ],
+    [
+      "tr",
+      "3 | 60% | 17x17"
+    ],
+    [
+      "tr",
+      "4 | 80% | 23x23"
+    ],
+    [
+      "tr",
+      "5 | 100% | 29x29"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "The effect stacks additively. So if the target has stats and equipment that let them shorten their Variable Cast Time to 20%, then this skill at Level 5 will extend it to 120%."
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Bestowed from"
+    ],
+    [
+      "li",
+      "Tooth Blade - Level 1; Autocast on target when physically attacking"
+    ],
+    [
+      "h3",
+      "Known by"
+    ],
+    [
+      "li",
+      "Necromancer"
+    ],
+    [
+      "li",
+      "Fallen Bishop"
+    ],
+    [
+      "li",
+      "Beelzebub (True Form)"
+    ],
+    [
+      "li",
+      "Incarnation of Morocc (Angel)"
+    ],
+    [
+      "li",
+      "Aqua Elemental"
+    ],
+    [
+      "li",
+      "Nidhoggur's Shadow"
+    ],
+    [
+      "li",
+      "Wandering Purple Dragon"
+    ],
+    [
+      "p",
+      "/"
+    ]
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "sections": [
+    {
+      "title": "Overview",
+      "anchor": "Overview"
+    },
+    {
+      "title": "Access Quest",
+      "anchor": "Access_Quest"
+    },
+    {
+      "title": "Pyramid Challenge Dungeon Levels",
+      "anchor": "Pyramid_Challenge_Dungeon_Levels"
+    },
+    {
+      "title": "Floor 1",
+      "anchor": "Floor_1"
+    },
+    {
+      "title": "Floor 2",
+      "anchor": "Floor_2"
+    },
+    {
+      "title": "Repeatable Quests",
+      "anchor": "Repeatable_Quests"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Pyramid"
+  ],
+  "images": [
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_pryd01.png",
+      "alt": "moc_pryd01.png",
+      "section": "Access Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    },
+    {
+      "src": "https://db.irowiki.org/image/map/normal/moc_prydb1.png",
+      "alt": "moc_prydb1.png",
+      "section": "Access Quest",
+      "caption": "",
+      "link": "",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Nightmare_Pyramids",
+  "revision": 70593,
+  "fetched": "2026-12-26T18:19:52+00:00",
+  "fields": [
+    [
+      [
+        "Requirements",
+        "Base Level",
+        "??"
+      ],
+      [
+        "Requirements",
+        "Zeny",
+        "5000z (each time you visit the challenge dungeon levels)"
+      ],
+      [
+        "Rewards",
+        "Base Experience",
+        "Varies (repeatable)"
+      ],
+      [
+        "Rewards",
+        "Job Experience",
+        "Varies (repeatable)"
+      ]
+    ]
+  ],
+  "coordinates": [
+    [
+      "moc_pryd01",
+      89,
+      106
+    ],
+    [
+      "moc_prydb1",
+      103,
+      54
+    ]
+  ],
+  "entities": {
+    "monster": {
+      "1149": "minorous",
+      "1032": "verits"
+    }
+  }
+}

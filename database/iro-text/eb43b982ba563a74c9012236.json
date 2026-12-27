@@ -1,0 +1,153 @@
+{
+  "url": "https://irowiki.org/wiki/Skill_Types",
+  "revision": 56876,
+  "history": "https://irowiki.org/wiki/Skill_Types?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "p",
+      "Skills, unlike normal attacks, have a variety of different targeting systems."
+    ],
+    [
+      "h2",
+      "By Type"
+    ],
+    [
+      "h3",
+      "Physical Attack"
+    ],
+    [
+      "p",
+      "Based on ATK and STR, physical attacks can be reduced by DEF or evaded with Flee."
+    ],
+    [
+      "h3",
+      "Magical Attack"
+    ],
+    [
+      "p",
+      "Based on MATK and INT, magical attacks can be reduced by MDEF."
+    ],
+    [
+      "h2",
+      "By Target"
+    ],
+    [
+      "h3",
+      "Self"
+    ],
+    [
+      "p",
+      "A number of monster skills are self-targeted at the monster itself and then spread as an Area of Attack skill. As such, the effects of the skill influence targets within a certain distance of the monster."
+    ],
+    [
+      "h3",
+      "Single Target"
+    ],
+    [
+      "p",
+      "Single target skills are directed at a single player or monster, although Area of Effect skills may cause damage to surrounding opponents as well."
+    ],
+    [
+      "h3",
+      "Multiple Target"
+    ],
+    [
+      "p",
+      "Multiple target skills are directed at one or more targets at once, and each may attempt to evade the skill individually; one target my successfully flee the attack, but other targets may still take damage."
+    ],
+    [
+      "h3",
+      "Ground Target"
+    ],
+    [
+      "p",
+      "Skill which target the ground are generally blocked by Magnetic Earth."
+    ],
+    [
+      "h2",
+      "By Range"
+    ],
+    [
+      "p",
+      "Most player skills have a set range, as indicated on their individual articles. Monster skills, however, may have different range conditions depending on the target's distance from the caster."
+    ],
+    [
+      "h3",
+      "Melee Range"
+    ],
+    [
+      "p",
+      "Melee skills have a range determined by the user's weapon. They are otherwise classed as Close Range."
+    ],
+    [
+      "h3",
+      "Close Range"
+    ],
+    [
+      "p",
+      "Monster skills are considered close range if the monster is less than 4 cells away from the target at the time of casting."
+    ],
+    [
+      "li",
+      "Close range physical skills can be blocked by Safety Wall."
+    ],
+    [
+      "h3",
+      "Long Range"
+    ],
+    [
+      "p",
+      "All player magic is classified as long range. Monster skills are considered long range if the monster is more than 4 cells away from the target at the time of casting."
+    ],
+    [
+      "li",
+      "Long range physical skills can be blocked by Pneuma."
+    ],
+    [
+      "li",
+      "All long range skills are reduced by cards such as Noxious and Alligator."
+    ],
+    [
+      "h2",
+      "By Use"
+    ],
+    [
+      "h3",
+      "Support"
+    ],
+    [
+      "p",
+      "Support skills are skills that do not damage, but do other effects. This may be such things as buffs, healing, or status effects"
+    ],
+    [
+      "h3",
+      "Offense"
+    ],
+    [
+      "p",
+      "Offensive skills are used in a form of direct damage. They will damage the enemy in almost all instances, unless a requirement has not been made."
+    ],
+    [
+      "h2",
+      "By User"
+    ],
+    [
+      "h3",
+      "Monster Skills"
+    ],
+    [
+      "p",
+      "Monster skills, or NPC skills, are skills that are only to be used by NPCs. They cannot be actively cast by players, nor copied by Intimidate."
+    ],
+    [
+      "h3",
+      "Player Skills"
+    ],
+    [
+      "p",
+      "Player skills are skills that can be actively used by a playable character. If player skill damages another player, then it can be copied by Intimidate, unless it is a transcendent skill."
+    ]
+  ]
+}

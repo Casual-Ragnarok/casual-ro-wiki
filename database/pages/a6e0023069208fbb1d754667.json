@@ -1,0 +1,114 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    },
+    {
+      "title": "Notes",
+      "anchor": "Notes"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Effects",
+    "Sorcerer",
+    "Warmer",
+    "PvP",
+    "War_of_Emperium"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/9/94/Arrullo.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Arrullo.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/6/67/No_Image_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/w/index.php?title=Special:Upload&wpDestFile=Arrullo_Info.gif",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Arrullo",
+  "revision": 55333,
+  "fetched": "2026-12-26T18:24:54+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Active Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5, selectable"
+      ],
+      [
+        "",
+        "SP Cost",
+        "25 + (Skill Level × 5)"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "[1 − (Skill Level × 0.2)] seconds"
+      ],
+      [
+        "",
+        "Variable Cast Time",
+        "[2 + (Skill Level × 0.2)] seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "1 second"
+      ],
+      [
+        "",
+        "Cooldown",
+        "4 + (Skill Level) seconds"
+      ],
+      [
+        "",
+        "Target",
+        "Ground"
+      ],
+      [
+        "",
+        "Range",
+        "7 or 9 cells"
+      ],
+      [
+        "",
+        "Area of Effect",
+        "3x3 ~ 7x7"
+      ],
+      [
+        "",
+        "Status",
+        "Deep Sleep"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Yellow Gemstone"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "715": "Yellow Gemstone"
+    }
+  }
+}

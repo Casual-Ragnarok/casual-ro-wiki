@@ -1,0 +1,103 @@
+{
+  "sections": [
+    {
+      "title": "Effect",
+      "anchor": "Effect"
+    }
+  ],
+  "grids": [],
+  "grid_titles": [],
+  "topics": [
+    "Skills",
+    "Status_Icons",
+    "Alchemist",
+    "Prepare_Potion",
+    "Biochemist",
+    "Status_Effects"
+  ],
+  "images": [
+    {
+      "src": "https://irowiki.org/w/images/7/7c/Biochemical_Helm.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Biochemical_Helm.png",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/7f/Biochemical_Helm_Info.gif",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:Biochemical_Helm_Info.gif",
+      "variants": ""
+    },
+    {
+      "src": "https://irowiki.org/w/images/7/76/I_ChemHelm.png",
+      "alt": "",
+      "section": "",
+      "caption": "",
+      "link": "https://irowiki.org/wiki/File:I_ChemHelm.png",
+      "variants": ""
+    }
+  ],
+  "relations": [],
+  "url": "https://irowiki.org/wiki/Biochemical_Helm",
+  "revision": 47291,
+  "fetched": "2026-12-26T18:42:05+00:00",
+  "fields": [
+    [
+      [
+        "",
+        "Type",
+        "Supportive Skill"
+      ],
+      [
+        "",
+        "Levels",
+        "5"
+      ],
+      [
+        "",
+        "SP Cost",
+        "20"
+      ],
+      [
+        "",
+        "Fixed Cast Time",
+        "2 seconds"
+      ],
+      [
+        "",
+        "Cast Delay",
+        "0.5 seconds"
+      ],
+      [
+        "",
+        "Duration",
+        "(Skill Level × 2) minutes"
+      ],
+      [
+        "",
+        "Target",
+        "Self or Ally"
+      ],
+      [
+        "",
+        "Range",
+        "1 cells"
+      ],
+      [
+        "",
+        "Catalyst",
+        "1 Glistening Coat"
+      ]
+    ]
+  ],
+  "coordinates": [],
+  "entities": {
+    "item": {
+      "7139": "Glistening Coat"
+    }
+  }
+}

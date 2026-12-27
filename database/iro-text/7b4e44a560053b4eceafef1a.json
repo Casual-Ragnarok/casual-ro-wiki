@@ -1,0 +1,157 @@
+{
+  "url": "https://irowiki.org/wiki/Judgement_Cross",
+  "revision": 84161,
+  "history": "https://irowiki.org/wiki/Judgement_Cross?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Judgement Cross"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10"
+    ],
+    [
+      "tr",
+      "AP Cost: | 10"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1.5 seconds"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | 4 seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Property | Holy"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "Imperial Guard Cross Rain Lv. 5 Holy Shield Lv. 3"
+    ],
+    [
+      "p",
+      "Judgement Cross is a 4th class offensive skill available as Imperial Guard."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Cast your judgement onto enemies dealing Holy property magic damage to them."
+    ],
+    [
+      "li",
+      "This skill deals increased damage against Plant and Insect race enemies."
+    ],
+    [
+      "li",
+      "This skill additionally increases damage, depending on your Base Level and SPL."
+    ],
+    [
+      "tr",
+      "Level | Base Damage ( MATK ) | Damage Against ( Plant / Insect )"
+    ],
+    [
+      "tr",
+      "1 | 1,950% | 2,100%"
+    ],
+    [
+      "tr",
+      "2 | 3,900% | 4,200%"
+    ],
+    [
+      "tr",
+      "3 | 5,850% | 6,300%"
+    ],
+    [
+      "tr",
+      "4 | 7,800% | 8,400%"
+    ],
+    [
+      "tr",
+      "5 | 9,750% | 10,500%"
+    ],
+    [
+      "tr",
+      "6 | 11,700% | 12,600%"
+    ],
+    [
+      "tr",
+      "7 | 13,650% | 14,700%"
+    ],
+    [
+      "tr",
+      "8 | 15,600% | 16,800%"
+    ],
+    [
+      "tr",
+      "9 | 17,550% | 18,900%"
+    ],
+    [
+      "tr",
+      "10 | 19,500% | 21,000%"
+    ],
+    [
+      "pre",
+      "Damage (MATK) = [(Base_Damage + 10 x SPL) x Base_Lv ÷ 100]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Headgear"
+    ],
+    [
+      "li",
+      "400454.png Khalitzburg Knight White Helm [1]"
+    ],
+    [
+      "li",
+      "For every 10 base levels, increases damage by 1%."
+    ],
+    [
+      "h4",
+      "Armor"
+    ],
+    [
+      "li",
+      "450442.png Saint Knight Armor [1]"
+    ],
+    [
+      "li",
+      "If refine level is +13 or higher, increases damage by 1% for every 3 base levels."
+    ]
+  ]
+}

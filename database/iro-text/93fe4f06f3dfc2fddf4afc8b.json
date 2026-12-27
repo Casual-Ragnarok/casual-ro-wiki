@@ -1,0 +1,225 @@
+{
+  "url": "https://irowiki.org/wiki/Jack_Frost",
+  "revision": 81462,
+  "history": "https://irowiki.org/wiki/Jack_Frost?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Jack Frost"
+    ],
+    [
+      "tr",
+      "Type: | Offensive Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 5, selectable"
+    ],
+    [
+      "tr",
+      "SP Cost: | 40 + (Skill Level × 10)"
+    ],
+    [
+      "tr",
+      "Fixed Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Variable Cast Time | [1.5 + (Skill Level × 0.5)] seconds"
+    ],
+    [
+      "tr",
+      "Cast Delay | 1 second"
+    ],
+    [
+      "tr",
+      "Cooldown | 4 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Enemy"
+    ],
+    [
+      "tr",
+      "Area of Effect | 7x7 ~ 11x11"
+    ],
+    [
+      "tr",
+      "Property | Water"
+    ],
+    [
+      "tr",
+      "Spell Book: | No"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Warlock ) Frost Misty Lv. 2"
+    ],
+    [
+      "p",
+      "Jack Frost (Alt: Jack Frost) is a 3rd class offensive skill available as Warlock."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Inflicts Water property Magic Damage to all enemies in a set area around the caster. If the enemy is in Frost, this skill inflicts higher damage."
+    ],
+    [
+      "tr",
+      "Level | Base Damage (MATK) | Area of Effect | Cast Time (Fix + Var) | SP Cost"
+    ],
+    [
+      "tr",
+      "No Frost | Vs. Frost"
+    ],
+    [
+      "tr",
+      "1 | 1,300% | 1,800% | 7x7 | (1.0 + 2.0)s | 50"
+    ],
+    [
+      "tr",
+      "2 | 1,600% | 2,400% | (1.0 + 2.5)s | 60"
+    ],
+    [
+      "tr",
+      "3 | 1,900% | 3,000% | 9x9 | (1.0 + 3.0)s | 70"
+    ],
+    [
+      "tr",
+      "4 | 2,200% | 3,600% | (1.0 + 3.5)s | 80"
+    ],
+    [
+      "tr",
+      "5 | 2,500% | 4,200% | 11x11 | (1.0 + 4.0)s | 90"
+    ],
+    [
+      "pre",
+      "No Frost Damage (MATK) = [Base_Damage × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "pre",
+      "Vs. Frost Damage (MATK) = [Base_Damage × (BaseLv ÷ 100)]%"
+    ],
+    [
+      "h2",
+      "External"
+    ],
+    [
+      "h3",
+      "Enhanced by"
+    ],
+    [
+      "h4",
+      "Equipment Sets"
+    ],
+    [
+      "li",
+      "La'cryma Stick & Geffenia Water Book Set"
+    ],
+    [
+      "li",
+      "Reduces variable casting time by (Geffenia Water Book Upgrade level x 4)%."
+    ],
+    [
+      "li",
+      "Ordinary Black Magician Hat"
+    ],
+    [
+      "li",
+      "If refine level is +9 or higher, increases damage by 10%."
+    ],
+    [
+      "li",
+      "410129.png Phantom Ears or 410130.png Phantom Ears [1]"
+    ],
+    [
+      "li",
+      "Reduces fixed casting time by 100% if Intensification is level 5. (Despite the item description, the current effect on iRO is reducing variable casting time by 100%)"
+    ],
+    [
+      "li",
+      "490603.png Ice Crystal Circle [1] + 19482.png Circlet of Time(Warlock) [1]"
+    ],
+    [
+      "li",
+      "For every 2 refine levels, increases damage by 10%."
+    ],
+    [
+      "li",
+      "If refine level is +11 or higher -"
+    ],
+    [
+      "li",
+      "Reduces cooldown by 2.5 seconds."
+    ],
+    [
+      "li",
+      "Reduces variable casting time by 30%."
+    ],
+    [
+      "li",
+      "If helmet is enchanted with 29683.png Temporal Jewel (Int) lv.3, increases damage by 10% for every 2 refine levels."
+    ],
+    [
+      "h4",
+      "Weapon"
+    ],
+    [
+      "li",
+      "640005.png Pride Stone [2]"
+    ],
+    [
+      "li",
+      "Neutral and Water Magic damage +15%"
+    ],
+    [
+      "li",
+      "When refined to +7 or higher, Comet and Jack Frost damage +10%."
+    ],
+    [
+      "li",
+      "When refined to +9 or higher, Comet cooldown -10 sec., Jack Frost cooldown -1.5 sec."
+    ],
+    [
+      "li",
+      "When refined to +11 or higher, Additional Comet and Jack Frost damage +20%."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "October 13th, 2022"
+    ],
+    [
+      "li",
+      "Skill reworked from Self centered to Targetted."
+    ],
+    [
+      "li",
+      "Lowered AoE."
+    ],
+    [
+      "li",
+      "No longer freezes target."
+    ],
+    [
+      "li",
+      "Improved damage."
+    ],
+    [
+      "li",
+      "Added cooldown"
+    ]
+  ]
+}

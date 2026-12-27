@@ -1,0 +1,209 @@
+{
+  "url": "https://irowiki.org/wiki/Slow_Grace",
+  "revision": 78185,
+  "history": "https://irowiki.org/wiki/Slow_Grace?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Slow Grace"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10 (Selectable)"
+    ],
+    [
+      "tr",
+      "SP Cost: | 35 + (Skill Level × 3)"
+    ],
+    [
+      "tr",
+      "Cast Time | 1 second"
+    ],
+    [
+      "tr",
+      "Cast Delay | 0.5 seconds"
+    ],
+    [
+      "tr",
+      "Cooldown | 20 seconds"
+    ],
+    [
+      "tr",
+      "Duration: | 60 seconds"
+    ],
+    [
+      "tr",
+      "Target: | Self"
+    ],
+    [
+      "tr",
+      "Area of Effect | 9x9"
+    ],
+    [
+      "tr",
+      "Weapon : | Whip or Instrument"
+    ],
+    [
+      "tr",
+      "Status Icon | "
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Dancer ) Hip Shaker Lv. 3"
+    ],
+    [
+      "p",
+      "Slow Grace (Alt: Please Don't Forget Me) is a 2nd class active skill available as Dancer and Gypsy."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Performs a dance that will drop attack and movement speed of all enemies around the performer and cancel all benefits that improve those stats. Maintaining this skill active will drain 1 SP every 10 seconds. This skill can only be used in PvP environment."
+    ],
+    [
+      "tr",
+      "Level | Base ASPD Drop | Base Move Speed Drop | SP Cost"
+    ],
+    [
+      "tr",
+      "1 | 3% | 2% | 38"
+    ],
+    [
+      "tr",
+      "2 | 6% | 4% | 41"
+    ],
+    [
+      "tr",
+      "3 | 9% | 6% | 44"
+    ],
+    [
+      "tr",
+      "4 | 12% | 8% | 47"
+    ],
+    [
+      "tr",
+      "5 | 15% | 10% | 50"
+    ],
+    [
+      "tr",
+      "6 | 18% | 12% | 53"
+    ],
+    [
+      "tr",
+      "7 | 21% | 14% | 56"
+    ],
+    [
+      "tr",
+      "8 | 24% | 16% | 59"
+    ],
+    [
+      "tr",
+      "9 | 27% | 18% | 62"
+    ],
+    [
+      "tr",
+      "10 | 30% | 20% | 65"
+    ],
+    [
+      "pre",
+      "ASPD Drop = [Base_ASPD_Drop + Floor(DEX ÷ 10)]% MSPD Drop = [Base_MSPD_Drop + Floor(AGI ÷ 10)]%"
+    ],
+    [
+      "h2",
+      "Soul Link"
+    ],
+    [
+      "li",
+      "The effects of Bard and Dancer Spirits allow a Bard class to use this skill at level 10 if he has mastered Impressive Riff."
+    ],
+    [
+      "h2",
+      "History"
+    ],
+    [
+      "p",
+      "This page has the previous version of this skill before the 2020 skill updates."
+    ],
+    [
+      "h2",
+      "Changelog"
+    ],
+    [
+      "li",
+      "May 1st, 2020"
+    ],
+    [
+      "li",
+      "Effect formula changed (Dex, Agi, and Dance Lessons skill level influence are removed)."
+    ],
+    [
+      "li",
+      "Old:"
+    ],
+    [
+      "li",
+      "ASPD Drop = [(Skill Level x 3) + Floor(DEX ÷ 10) + Dance_Lessons_Lv]%"
+    ],
+    [
+      "li",
+      "MSPD Drop = [(Skill Level x 2) + Floor(AGI ÷ 10) + Ceil(Dance_Lessons_Lv ÷ 2)]%"
+    ],
+    [
+      "li",
+      "New:"
+    ],
+    [
+      "li",
+      "ASPD Drop = [(Skill Level x 3) + Floor(DEX ÷ 10)]%"
+    ],
+    [
+      "li",
+      "MSPD Drop = [(Skill Level x 2) + Floor(AGI ÷ 10)]%"
+    ],
+    [
+      "li",
+      "SP cost changed."
+    ],
+    [
+      "li",
+      "Old: 25 + (Skill Level × 3)"
+    ],
+    [
+      "li",
+      "New: 35 + (Skill Level × 3)"
+    ],
+    [
+      "li",
+      "1 second casting time added."
+    ],
+    [
+      "li",
+      "0.5 seconds global delay of skills added."
+    ],
+    [
+      "li",
+      "20 seconds cooldown added."
+    ],
+    [
+      "li",
+      "Duration reduced from 180 seconds to 60 seconds."
+    ],
+    [
+      "li",
+      "Area of effect increased from 7x7 to 9x9."
+    ]
+  ]
+}

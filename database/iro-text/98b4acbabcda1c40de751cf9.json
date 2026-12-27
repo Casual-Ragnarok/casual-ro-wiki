@@ -1,0 +1,121 @@
+{
+  "url": "https://irowiki.org/wiki/Mug",
+  "revision": 86826,
+  "history": "https://irowiki.org/wiki/Mug?action=history",
+  "license": "GFDL-1.3-or-later",
+  "author": "iRO Wiki contributors",
+  "blocks": [
+    [
+      "tr",
+      "Mug"
+    ],
+    [
+      "tr",
+      "Type: | Active Skill"
+    ],
+    [
+      "tr",
+      "Levels: | 10, fixed"
+    ],
+    [
+      "tr",
+      "SP Cost: | 15"
+    ],
+    [
+      "tr",
+      "Target: | Monster"
+    ],
+    [
+      "tr",
+      "Range: | 1 cells"
+    ],
+    [
+      "tr",
+      "Prerequisites"
+    ],
+    [
+      "tr",
+      "( Rogue ) Gank Lv. 4"
+    ],
+    [
+      "p",
+      "Mug (Alt: Steal Coin) is a 2nd class active skill available as Rogue and Stalker."
+    ],
+    [
+      "h2",
+      "Effect"
+    ],
+    [
+      "p",
+      "Attempts to snatch a set amount of Zeny from a targeted monster. This skill can only be successfully used once for each monster. A successful cast will draw the targeted monster's aggression."
+    ],
+    [
+      "tr",
+      "Level | Base Success Rate"
+    ],
+    [
+      "tr",
+      "1 | 1%"
+    ],
+    [
+      "tr",
+      "2 | 2%"
+    ],
+    [
+      "tr",
+      "3 | 3%"
+    ],
+    [
+      "tr",
+      "4 | 4%"
+    ],
+    [
+      "tr",
+      "5 | 5%"
+    ],
+    [
+      "tr",
+      "6 | 6%"
+    ],
+    [
+      "tr",
+      "7 | 7%"
+    ],
+    [
+      "tr",
+      "8 | 8%"
+    ],
+    [
+      "tr",
+      "9 | 9%"
+    ],
+    [
+      "tr",
+      "10 | 10%"
+    ],
+    [
+      "dd",
+      "Success Rate is affected by the user's DEX, LUK, and the level difference between the user and the target."
+    ],
+    [
+      "pre",
+      "Success Rate: [Base Success Rate + 0.05 * DEX + 0.05 * LUK + 0.2 * (Base Userlevel - Base Enemy level)]% Mugged Zeny Amount: Mug Level * Base Enemy level / 10 + rand(8 * Base Enemy Level, 10 * Base Enemy Level)"
+    ],
+    [
+      "h3",
+      "Notes"
+    ],
+    [
+      "li",
+      "It is possible to use both this skill and Steal on a same monster and receive Zeny and a stolen item."
+    ],
+    [
+      "li",
+      "Cannot be used on players and Boss monsters."
+    ],
+    [
+      "li",
+      "Sucessfully Mugging a monster make it aggressive against the player."
+    ]
+  ]
+}
