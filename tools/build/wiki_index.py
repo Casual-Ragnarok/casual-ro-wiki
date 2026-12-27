@@ -177,6 +177,8 @@ def populate(c,guides=None):
     c.commit()
     if c.execute('pragma integrity_check').fetchone()[0]!='ok':raise ValueError('integrity check')
 def build(guides=None):
+    from dlc_tools import SOURCE,build_catalog
+    if SOURCE.exists():build_catalog()
     DB.parent.mkdir(exist_ok=True)
     temp=DB.with_suffix('.building')
     temp.unlink(missing_ok=True)

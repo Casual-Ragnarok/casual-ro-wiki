@@ -1,0 +1,50 @@
+.mapsPage .hero{padding:12px 16px;border-radius:16px}
+.mapsPage .hero :is(.eyebrow,h1,.links){display:none}
+.mapsPage .search{margin:0;padding:3px 8px}
+.mapsPage header{padding:15px 0}
+.mapsPage .bar{margin:16px 0 12px}
+#mapMode{padding:3px;background:#f3e7ee;border-radius:12px}
+#mapMode button{margin:0;border-radius:9px;padding:5px 13px;font-size:13px;color:#85556b}
+#mapMode button[aria-pressed=true]{color:#a12a59;background:white;box-shadow:0 1px 5px #56223c18;font-weight:bold}
+.atlasOpen .grid{grid-template-columns:minmax(340px,1.7fr) minmax(295px,1fr);gap:16px}
+.atlasOpen article{padding:18px}
+.atlasBar,.atlasFoot,.atlasFloors{display:flex;align-items:center;gap:6px;padding:10px 12px}
+.atlasBar select,.atlasFoot select,.atlasFloors select{flex:1;border:1px solid #ecdee6;border-radius:9px;font-size:14px;color:#67384e;text-overflow:ellipsis}
+.atlasBar select{font-weight:bold;margin-right:auto;flex:0 1 245px}
+.atlasBar button,.atlasLocate{background:#fcf1f6;text-align:center;border-radius:9px;color:#a33965}
+.atlasBar button{font-size:19px;width:34px;height:34px;line-height:1}
+.atlasBar button:hover,.atlasLocate:hover{background:#f5dce8}
+.atlasBar button:disabled{opacity:.45}
+.atlasBar .atlasFit{font-size:13px;width:58px}
+.atlasLocate{padding:8px 14px;margin:6px 0}
+.atlasViewport{overflow:auto;scrollbar-width:none;background:#f6edf2;user-select:none}
+.atlasViewport.zoomed{cursor:grab}
+.atlasViewport.zoomed:active{cursor:grabbing}
+.atlasSheet{position:relative}
+.atlasSheet>img{display:block;width:100%;height:100%;position:absolute;pointer-events:none}
+.atlasArea{position:absolute;padding:0;transform:translate(-50%,-50%);box-shadow:inset 0 0 0 1px #fff6cf4a;border-radius:2px}
+.atlasArea:is(:hover,:focus-visible,[aria-current]){background:#ffeff244;outline:2px solid #fff8da;box-shadow:0 0 0 4px #632b4799}
+.atlasArea[aria-current]{outline:2px solid white;box-shadow:0 0 0 5px #cc376f,inset 0 0 8px #eb236d}
+.atlasArea.entrance{z-index:1;width:15px!important;height:15px!important;background:#50233f;box-shadow:0 1px 5px #20151b8c;border-radius:50%;border:1px solid white}
+.entrance:after{content:'';display:block;width:45%;height:45%;margin:auto;transform:rotate(45deg);background:#ffe6a5}
+.entrance[aria-current]{background:#d71d65;outline:3px solid white}
+.atlasCaption,.atlasHint{color:#88697b;font-size:12px}
+.atlasCaption{max-width:47%;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+.atlasHint{padding:0 14px 11px}
+.atlasFloors{padding:0 0 12px;border-bottom:1px solid #f2e6ed;margin-bottom:12px}
+@media(max-width:720px){
+ .mapsPage .bar{gap:6px}
+ .mapsPage .bar h2{font-size:16px}
+ #mapMode button{padding:5px 8px}
+ .atlasArea.entrance{width:11px!important;height:11px!important}
+ .atlasBar,.atlasFoot{padding:8px}
+ .atlasBar select{flex:1}
+ .atlasCaption{max-width:35%}
+ .atlasHint{padding:0 9px 9px}
+}
+.atlasTip{position:absolute;color:white;background:#412337f2;box-shadow:0 2px 8px #351d3233;z-index:3;padding:4px 9px;border-radius:7px;font-size:12px;max-width:260px;pointer-events:none}
+.atlasArea.entrance{clip-path:circle(50%)}
+.atlasArea.entrance:is(:hover,:focus-visible,[aria-current]){background:#dc2a6d;border:2px solid white}
+.atlasNPC{margin:8px 0 14px;background:#fcf4f7;padding:8px 12px;border-radius:10px;color:#9e4169;font-size:13px}
+.atlasNPC summary{cursor:pointer}
+.atlasNPC select{margin-top:7px;border:1px solid #eedce5;border-radius:7px;width:100%;text-overflow:ellipsis}

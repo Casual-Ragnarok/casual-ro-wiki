@@ -297,4 +297,5 @@ def iro_table(page:str,table:int=0,row:str='',offset:int=0,limit:int=10):
     start=max(0,offset)
     end=start+min(40,max(1,limit))
     return dict(out,title=names[table-1],header=header,rows=rows[start:end],next_offset=end if end<len(rows) else None)
-TOOLS=[iro_instance,iro_table,growth_guide,iro_skill_quest,reward_details,find_npc,npc_actions,item_sources,quest_steps,transfers,recipe,guide_search,item_lookup]
+from dlc_tools import dlc_search
+TOOLS=[dlc_search,iro_instance,iro_table,growth_guide,iro_skill_quest,reward_details,find_npc,npc_actions,item_sources,quest_steps,transfers,recipe,guide_search,item_lookup]

@@ -125,13 +125,13 @@ function illustrate(parent,row,small){
  const [group,,title,id,,fields,,english]=row
  const map=fields.地图
  if(group==='npcs'){
-  const actor=globalThis.wikiArt?.actors[[map,...fields.坐标,english].join('|')]
-  if(actor)globalThis.wikiPicture?.(parent,'npc',actor,small)
+  const actor=globalThis.wikiArt?.actors?.[[map,...(fields.坐标||[]),english].join('|')]
+  globalThis.wikiPicture?.(parent,'npc',actor,small)
  }else globalThis.wikiPicture?.(parent,group,id||title,small)
 }
 function show(row,button){
  for(const el of list.children)el.className='entry'
- button.className='entry selected'
+ if(button)button.className='entry selected'
  detail.replaceChildren()
  const [group,source,title,id,hint,fields,url]=row
  const head=add(detail,'div','','profile')
@@ -201,6 +201,7 @@ function show(row,button){
       add(resources,'a','对照 iRO 同编号 →','primary').href='lookup.html#'+key+'='+id
     add(resources,'a','查关联攻略').href='guides.html?q='+({items:'item:',mobs:'monster:'})[group]+id
   }
+  if(group==='maps'&&button)globalThis.wikiAtlas?.locate(resources,id)
   detail.scrollTop=0
 }
 function page(){
@@ -245,6 +246,7 @@ async function render(){
     if(ticket!==generation)return
   }
   records=home?catalogue.featured:keys.flatMap(k=>chunks[k])
+  if(category==='maps')globalThis.wikiAtlas?.includeClientMaps(records)
   const exact=[],other=[]
   records.forEach(r=>{
     if(src.value&&src.value!==r[1])return
@@ -260,8 +262,12 @@ async function render(){
   const total=home?catalogue.total:matches.length
   $('count').textContent=en?total.toLocaleString('en')+' entries':(home?'全站 ':'共 ')+total.toLocaleString('zh-CN')+' 条'
   offset=0;page()
+  globalThis.wikiAtlas?.sync(category==='maps',term)
 }
-$('clear').onclick=()=>reset()
+$('clear').onclick=()=>{
+  if(category!=='maps')return reset()
+  q.value='';src.value='';render()
+}
 $('next').onclick=()=>{offset+=size;page()}
 $('prev').onclick=()=>{offset-=size;page()}
 q.oninput=()=>{clearTimeout(timer);timer=setTimeout(render,120)}

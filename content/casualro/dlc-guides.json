@@ -1,0 +1,116 @@
+[
+  {
+    "dlc": "0308",
+    "title": "世界隐藏任务 · 神之力",
+    "aliases": [
+      "如来神掌",
+      "世界隐藏任务",
+      "神秘的乞丐"
+    ],
+    "requirements": "初次求书需 100,000 Zeny，预留负重和背包空位。",
+    "reward": "同时穿一件修炼武器和一件防具，按秘籍要求攻击、受击或游历，获得最多九种角色绑定护符，放在背包中生效。",
+    "steps": [
+      {
+        "source": "_cro/dlc/0308-world-hidden-mission/npc/quests/mission.txt",
+        "map": "prt_fild05",
+        "x": 181,
+        "y": 286,
+        "name": "神秘的乞丐#WHM",
+        "goal": "先听乞丐说明。初次求书花费 10 万 Zeny，得到角色绑定的如来神掌，已领过遗失可免费补领。坐标是出生点，每 10 秒移动。",
+        "moving": true,
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0308-world-hidden-mission/npc/quests/mission.txt",
+        "map": "moc_fild07",
+        "x": 33,
+        "y": 352,
+        "name": "残破的远古石碑",
+        "goal": "取得秘笈后读完石碑，取得下一条线索。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0308-world-hidden-mission/npc/quests/mission.txt",
+        "map": "moc_fild07",
+        "x": 92,
+        "y": 59,
+        "name": "微微凸起的小沙堆",
+        "goal": "查看两条路线的奖励。开箱后不可换路线，重新埋起来或背包装不下可再来。领取六件通用装备和三件职业装备，初心者转职后翻开秘籍再领职业装备。",
+        "entry": true,
+        "requires": [
+          "_cro/dlc/0308-world-hidden-mission/npc/quests/training.txt"
+        ]
+      }
+    ],
+    "training": [
+      "战斗要求实际造成正数伤害，攻击和受击各每秒最多记 1 点，原地修炼先站定 3 秒。",
+      "穿被盗的凉鞋且负重达到 50%，进入指定 35 座城市中的任意 20 座，每城仅记一次。",
+      "翻开如来神掌核对每件装备的条件和进度。背包满时整理后重新翻开补领。"
+    ],
+    "reviewed": {
+      "_cro/dlc/0308-world-hidden-mission/npc/quests/mission.txt": "205f844e2b833f39d3e9a353e2f1437673fabd0f37336c2885bed8746b83572f"
+    },
+    "reviewed_dependencies": {
+      "_cro/dlc/0308-world-hidden-mission/npc/quests/training.txt": "83f79abaca04af63f48e085e8a42e699c6bc79e90fa7d43d79a9519cb599781b"
+    }
+  },
+  {
+    "dlc": "0208",
+    "title": "神器任务改版 · 三十二朔月与神之印记",
+    "aliases": [
+      "神器改版",
+      "神器调查",
+      "三十二溯月",
+      "Balmung",
+      "神器觉醒"
+    ],
+    "requirements": "已有原剑 1161 可以直接找神使。兑换、觉醒和附魔会消耗珍贵物品。",
+    "reward": "觉醒真剑 6101102 保留一个明槽，三枚暗槽印记石分别追加全属性 22、33、44。",
+    "steps": [
+      {
+        "source": "_cro/dlc/0208-quests/npc/quests/god_item_investigation.txt",
+        "map": "prontera",
+        "x": 147,
+        "y": 140,
+        "name": "神器调查者",
+        "goal": "向调查者打听罗恩和原剑的线索，本次只需了解条件。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0208-quests/npc/quests/god_item_investigation.txt",
+        "map": "alde_dun04",
+        "x": 100,
+        "y": 80,
+        "name": "罗恩的仆人",
+        "goal": "交付一件普通永久的 卡浩之角（5013） 换取原剑 1161。需已鉴定、未装备、未收藏、未绑定、无损坏、无精炼、无卡片或署名、无品级和随机词条。"
+      },
+      {
+        "source": "_cro/dlc/0208-quests/npc/quests/necromancer_quest.txt",
+        "map": "prontera",
+        "x": 155,
+        "y": 85,
+        "name": "DivineSealTrial",
+        "goal": "带已鉴定、已卸下、未收藏、完好且无署名和卡槽附加物的永久原剑 1161，以及盾牌的碎片 7108 × 32、卡利斯格卡片 4136 × 5、巴风特卡片 4147 × 1，留一空位和 100 负重。觉醒保留精炼、词条、品级和绑定。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0208-quests/npc/quests/necromancer_quest.txt",
+        "map": "prontera",
+        "x": 155,
+        "y": 85,
+        "name": "DivineSealTrial",
+        "goal": "持真剑依次完成六场个人试炼，每场 30 分钟，重复挑战提高守卫等级。各阶段需同级印记 1、2、3 枚，凑够先附魔。基础成功率依次为 80%、70%、60%，失败消耗印记并清空暗槽，保留明槽卡片。失败后该阶下次成功率提高 10 个百分点，最高 100%。",
+        "requires": [
+          "_cro/dlc/0200-npc-libs/npc/instances/solo_trial.txt"
+        ]
+      }
+    ],
+    "reviewed": {
+      "_cro/dlc/0208-quests/npc/quests/god_item_investigation.txt": "d27f716990273218e4ff38b7b55512a9e2b435ee8b122e92376be1f59ea3a26f",
+      "_cro/dlc/0208-quests/npc/quests/necromancer_quest.txt": "5edde72483914e61dd5f3807d3547145514bd4fe209873a3ecc5e413ec6a3fbc"
+    },
+    "reviewed_dependencies": {
+      "_cro/dlc/0200-npc-libs/npc/instances/solo_trial.txt": "19affd9965f535a5007e1031271d685918766ba03dd7ace03bd8af79d84583c6"
+    }
+  }
+]

@@ -9,8 +9,13 @@ async def run():
         async with ClientSession(reader,writer) as client:
             await client.initialize()
             tools=(await client.list_tools()).tools
-            assert len(tools)==13 and all(t.annotations.readOnlyHint for t in tools)
+            assert len(tools)==14 and all(t.annotations.readOnlyHint for t in tools)
             for name,args,expected in [
+                ('dlc_search',dict(query='0209-0042',view='modules'),'战神之塔'),
+                ('dlc_search',dict(query='0308'),'世界隐藏任务'),
+                ('dlc_search',dict(query='如来神掌',view='guides'),'prt_fild05'),
+                ('dlc_search',dict(query='三十二溯月',view='guides'),'DivineSealTrial'),
+                ('dlc_search',dict(query='0208',view='scripts',map_name='prontera'),'prontera'),
                 ('item_lookup',dict(query='ra:map:普隆德拉'),'prontera'),
                 ('find_npc',dict(name='卡普拉',map_name='普隆德拉'),'prontera'),
                 ('transfers',dict(map_name='普隆德拉'),'prontera'),

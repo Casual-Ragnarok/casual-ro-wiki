@@ -115,7 +115,9 @@ function render(){
  let shown=0
  function more(){
   for(const id of ids.slice(shown,shown+30)){
-   const n=add(list,'button',label(k,id));n.onclick=()=>{show(k,id);for(const el of list.children)el.className='';n.className='chosen'}
+   const n=add(list,'button',label(k,id))
+   globalThis.wikiPicture?.(n,k==='monsters'?'mobs':k,id,true)
+   n.onclick=()=>{show(k,id);for(const el of list.children)el.className='';n.className='chosen'}
   }
   shown+=30
   if(shown<ids.length){const b=add(list,'button',locale.en?'More results':'更多结果');b.onclick=()=>{b.remove();more()}}

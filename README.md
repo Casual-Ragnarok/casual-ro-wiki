@@ -96,6 +96,31 @@ node tools/verify/verify.cjs
 node tools/verify/verify_lookup.cjs
 ```
 
+### 开发服 DLC 查询
+
+本服数据与官方、社区资料分开保存。只读工具 `dlc_search` 的四种视图共用一份启动快照。
+
+| view | 用途 | 查询示例 |
+|---|---|---|
+| packages | 四位 DLC、配置开关、脚本统计和未加载原因 | `query=0208` |
+| modules | 独立编号、清单位置、核心脚本数和引用的 NPC 脚本 | `query=0202-0063` |
+| scripts | 编号、名称、文件、入口坐标与行号。每份最多展示 8 个地点，可加地图或 NPC 名缩小范围 | `query=神器&map_name=prontera` |
+| guides | 按本服脚本核对的步骤、消耗、风险和奖励 | `query=世界隐藏任务` |
+
+`status=loaded` 包括正式入口 formal 和开发走访 sweep。off 表示未加载，mixed 表示汇总中有多种状态。no_npc 表示本包无独立脚本，应另看功能说明或依赖。位置来自静态声明，重叠点标注 shared_tile，脚本加载不保证 NPC 当前可见或任务已验证。用 next_offset 分页。优先查 guides，尚无分步流程时查 scripts，按现场对白确认。不要根据配置开关或脚本标题推断通关条件。
+
+#### 更新原服快照
+
+1. 在服务端 `_cro/dlc/0301-bots/backend` 核对开发走访清单。运行中的原服使用 `node npc_sweep.mjs --inventory-only`，与清单不一致时停止导出。配置有变化时先按原服流程更新并验证服务。
+2. 在本仓库运行以下命令，将日志换成本次启动的完整日志。导入需要 PyYAML。只读走访库是可选项，仅在服务端本地报告中统计历史结果。
+
+```powershell
+python -X utf8 wiki.py import_dlc ../casualro-server --log ../casualro-server/_cro/local_records/development/map_dlc_catalog.log --coverage ../casualro-server/_cro/dlc/0301-bots/backend/data/bots.sqlite
+python -X utf8 wiki.py verify_mcp
+```
+
+快照位于 `database/casualro-dlc.json`，只读索引为 `data/dlc.sqlite`。导入命令和正常 build 都可重建索引。分步攻略在 `content/casualro/dlc-guides.json`，更新依赖脚本后需核对内容和摘要。导入不修改原服配置。报表 `dlc_coverage.md` 与 `dlc_scripts.csv` 留在原服的开发记录目录。
+
 ### 本机 HTTP 查询
 
 在仓库根目录运行 `python -X utf8 wiki.py serve`，保持进程运行。服务仅监听本机，关闭后需重新启动。网页可独立使用。
@@ -297,6 +322,19 @@ python -X utf8 tools/verify/verify_art.py
 ```
 
 构建器只读取索引匹配的资源。道具图标和大图按资源名复用，每页图集最多 100 张。魔物和 NPC 使用可解析的待机帧，复杂动作使用静态预览。NPC 通过脚本路径、地图、坐标和名称匹配。地图定位使用地图缓存尺寸，缺少尺寸时隐藏坐标标记。地图上的魔物列表表示该地图有对应刷新记录，不代表魔物实时位置。
+
+### 离线世界地图
+
+打开 [世界地图](index.html?group=maps)，选择地区后点击地图格或菱形入口。一个入口对应多层地图时，在详情顶部切换目的地。加减按钮可缩放，点击百分比还原全图。地图列表可检索没有世界坐标的地图。已知地点可从详情返回世界地图定位。小地图同时有尺寸和 NPC 记录时，可展开定位菜单标记单个 NPC 或传送点。
+
+地区图及格子坐标取自本地客户端和补丁的 `worldviewdata`，不代表开发服已开放。资料优先引用现有 rAthena 和 iRO 地图，缺少记录的地点只显示客户端名称与图档。客户端标注等级不作为准入条件。更新离线图档后执行
+
+```text
+python -X utf8 wiki.py import_world <客户端目录> <补丁目录>
+python -X utf8 wiki.py verify_art
+```
+
+`data/world.js` 保存地图代码、格子、楼层与标记。仅将用到的地区底图和缺少的小地图提取到 `assets/wiki/world/`，无需启动游戏客户端。
 
 ## 道具说明与交易限制
 

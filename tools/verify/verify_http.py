@@ -10,6 +10,7 @@ import httpx
 BASE = 'http://127.0.0.1:20812'
 cases = {
     'item_lookup':dict(query='ra:item:6008'),
+    'dlc_search':dict(query='0308',view='guides'),
     'recipe':dict(item_id=7136),
     'find_npc':dict(name='Tool Dealer',map_name='alb2trea'),
     'npc_actions':dict(npc_id=1709),
@@ -52,7 +53,7 @@ async def check():
         assert (await http.post('/api/v1/recipe')).status_code==405
         assert (await http.get('/health',headers={'Origin':'https://example.org'})).status_code==403
         assert (await http.get('/health',headers={'Host':'example.org'})).status_code==400
-        print('REST and Streamable HTTP agree on all 13 tools. Request guards passed.')
+        print(f'REST and Streamable HTTP agree on all {len(names)} tools. Request guards passed.')
 
 
 if __name__=='__main__':
