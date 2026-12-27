@@ -1,5 +1,9 @@
 # 随缘仙境 · 冒险者百科
 
+[在线浏览百科](https://casual-ragnarok.github.io/casual-ro-wiki/) · [攻略书](https://casual-ragnarok.github.io/casual-ro-wiki/guides.html) · [获取途径](https://casual-ragnarok.github.io/casual-ro-wiki/lookup.html)
+
+推送到 `main` 后，GitHub Actions 自动发布静态页面。发布时从已跟踪的网页和资源生成 `_site/`，仅将无损转换后更小的静态 PNG 替换为 WebP。离线文件保持原样。Pages 不托管本机 MCP 或数据库服务。
+
 双击 [index.html](index.html) 打开离线百科。保留同目录的 web、assets 和 data/portal 文件夹。按名称、编号、地图或 NPC 坐标搜索，用来源筛选器对照不同版本。选择「随缘仙境特色」查看本服独立说明。
 
 - [攻略书](guides.html) 支持全文检索、步骤、原文链接和离线插图。
