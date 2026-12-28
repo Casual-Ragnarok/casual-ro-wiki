@@ -15,8 +15,16 @@ def field(text,pattern,default=''):
 def extract(p,source):
     raw=read(p)
     text=re.sub(r'/\*.*?\*/',lambda m:'\n'*m[0].count('\n'),raw,flags=re.S)
+    portals=[]
     npcs=[]
     for i,line in enumerate(text.splitlines(),1):
+        # Expose only static public city links. Scripted warps can be conditional.
+        if source.startswith('_cro/dlc/0203-') and '/npc/warps/cities/' in source:
+            link=re.fullmatch(r'([\w@]+),(\d+),(\d+),\d+\t+warp\t+([^\t]+)\t+\d+,\d+,([\w@]+),(\d+),(\d+)',line.partition('//')[0].rstrip())
+            if link:
+                name=link[4].split('::')
+                portals.append(dict(map=link[1],x=int(link[2]),y=int(link[3]),name=name[-1],display=name[0].split('#')[0],
+                                    target=link[5],value=link[6]+','+link[7],line=i))
         m=re.match(r'^([\w@]+),(\d+),(\d+),\d+\t+(script|shop|cashshop|marketshop|duplicate\([^\t]*\))\t+([^\t]+)\t+([^,\s]+)',line)
         if not m or m[6] in ('-1','FAKE_NPC','HIDDEN_NPC') or not int(m[2])*int(m[3]):continue
         label=m[5].split('::')
@@ -28,7 +36,7 @@ def extract(p,source):
     if source.startswith(('_cro/dlc/0401-','_cro/dlc/9900-')):npcs=[];intro=''
     module=field(header,r'^\s*id:\s*(\d{4}-\d{4})\s*$')
     return dict(title=title[:90],intro=intro[:180],npcs=npcs,modules={module:title[:90]} if module else {},
-                sha256=hashlib.sha256(raw.encode()).hexdigest())
+                sha256=hashlib.sha256(raw.encode()).hexdigest(),**({'portals':portals} if portals else {}))
 
 # A capability summary does not assert runtime activation.
 CAPABILITIES={

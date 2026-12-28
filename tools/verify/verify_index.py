@@ -36,6 +36,11 @@ for arrow in (1754,1755,1756):
     assert all(r['map'] for r in item_sources(arrow)['shop_callers']['rows'])
     sellers=page['shop_callers']['rows']
     assert [(s['shop'],s['x'],s['y'],s['unit_price']) for s in sellers]==[('Arrow_Archer',99,26,5)]
+for row in read('database/casualro-dlc.json')['scripts']:
+    if row['dlc']=='0203' and row['status']=='formal':
+        for p in row.get('portals',[]):
+            assert any(r['file']==row['source'] and r['line']==p['line'] and r['value']==p['value']
+                       for r in transfers(p['map'],p['target'],limit=40)['rows']),p
 assert transfers('普隆德拉','普隆德拉南门')==transfers('prontera','prt_fild08')
 try:lookup('ra:map:吉芬旷野')
 except ValueError as e:assert 'gef_fild' in str(e)

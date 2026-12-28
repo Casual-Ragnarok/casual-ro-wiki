@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-29T00:51:32+08:00",
+ "snapshot": "2026-12-29T01:34:17+08:00",
  "packages": [
   {
    "dlc": "0000",
@@ -178,10 +178,10 @@
    "capability": null,
    "configured": true,
    "status": "formal",
-   "total": 110,
-   "formal": 74,
+   "total": 111,
+   "formal": 75,
    "sweep": 0,
-   "loaded": 74,
+   "loaded": 75,
    "off": 36,
    "reasons": {
     "地图或副本配套": 31,
@@ -118507,7 +118507,7 @@
      "y": 153,
      "name": "TE Potion Merchant#prt",
      "display": "TE药水商人",
-     "line": 29
+     "line": 30
     },
     {
      "map": "te_alde_gld",
@@ -118515,11 +118515,11 @@
      "y": 184,
      "name": "TE Potion Merchant#alde",
      "display": "TE药水商人",
-     "line": 30
+     "line": 31
     }
    ],
    "modules": {},
-   "sha256": "075d9def59927adb045b56834ea2fd1bc69252c157e3af84020a123ef2b07371"
+   "sha256": "370102ffd54e78a9bf2a804ca2a60481df531f09820b8ded157719714117fb6c"
   },
   {
    "dlc": "0101",
@@ -195854,7 +195854,125 @@
    "modules": {
     "0203-1092": "普隆德拉捷径传送点"
    },
-   "sha256": "798ae96f7da69d3cac54dcc590edd6c8f83c9ea462713376fd663b40d793c07c"
+   "sha256": "798ae96f7da69d3cac54dcc590edd6c8f83c9ea462713376fd663b40d793c07c",
+   "portals": [
+    {
+     "map": "prontera",
+     "x": 167,
+     "y": 99,
+     "name": "PrtShortcut#1",
+     "display": "pks1",
+     "target": "prt_in",
+     "value": "127,41",
+     "line": 36
+    },
+    {
+     "map": "prt_in",
+     "x": 128,
+     "y": 43,
+     "name": "PrtShortcut#2",
+     "display": "pks2",
+     "target": "prontera",
+     "value": "164,99",
+     "line": 37
+    },
+    {
+     "map": "prontera",
+     "x": 167,
+     "y": 82,
+     "name": "PrtShortcut#3",
+     "display": "pks3",
+     "target": "prt_in",
+     "value": "283,126",
+     "line": 40
+    },
+    {
+     "map": "prt_in",
+     "x": 283,
+     "y": 122,
+     "name": "pks4",
+     "display": "pks4",
+     "target": "prontera",
+     "value": "164,82",
+     "line": 41
+    },
+    {
+     "map": "prontera",
+     "x": 142,
+     "y": 83,
+     "name": "pks5",
+     "display": "pks5",
+     "target": "prt_in",
+     "value": "227,17",
+     "line": 45
+    },
+    {
+     "map": "prt_in",
+     "x": 227,
+     "y": 15,
+     "name": "pks6",
+     "display": "pks6",
+     "target": "prontera",
+     "value": "145,83",
+     "line": 46
+    }
+   ]
+  },
+  {
+   "dlc": "0203",
+   "package": "世界地图",
+   "source": "_cro/dlc/0203-maps/npc/warps/cities/town_links.txt",
+   "status": "formal",
+   "reason": "",
+   "title": "旧斐扬与英雄之地往返传送",
+   "intro": "斐扬（173，100）与旧斐扬（90，118）双向通行，可前往赏金猎人所在的广场。",
+   "npcs": [],
+   "modules": {
+    "0203-1101": "旧斐扬与英雄之地往返传送"
+   },
+   "sha256": "3235095836bb66ad670ef228cd7f1900d06a35fc555ce3bd6b605c2017ea39ea",
+   "portals": [
+    {
+     "map": "payon",
+     "x": 173,
+     "y": 100,
+     "name": "CroOldPayon",
+     "display": "前往旧斐扬",
+     "target": "payon_p",
+     "value": "92,118",
+     "line": 35
+    },
+    {
+     "map": "payon_p",
+     "x": 90,
+     "y": 118,
+     "name": "CroPayon",
+     "display": "返回斐扬",
+     "target": "payon",
+     "value": "175,100",
+     "line": 36
+    },
+    {
+     "map": "prontera",
+     "x": 152,
+     "y": 100,
+     "name": "CroHerosria",
+     "display": "前往英雄之地",
+     "target": "herosria",
+     "value": "151,150",
+     "line": 38
+    },
+    {
+     "map": "herosria",
+     "x": 149,
+     "y": 150,
+     "name": "CroHerosriaBack",
+     "display": "返回普隆德拉",
+     "target": "prontera",
+     "value": "154,100",
+     "line": 39
+    }
+   ]
   },
   {
    "dlc": "0203",
@@ -235580,6 +235698,18 @@
    "id": "0203-1100",
    "title": "组队限时地下城传送",
    "manifest": "_cro/dlc/0203-maps/npc/warps/warperrequest.txt",
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0203",
+   "id": "0203-1101",
+   "title": "旧斐扬与英雄之地往返传送",
+   "manifest": "_cro/dlc/0203-maps/npc/warps/cities/town_links.txt",
    "total": 1,
    "formal": 1,
    "sweep": 0,

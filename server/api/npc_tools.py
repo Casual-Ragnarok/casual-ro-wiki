@@ -57,6 +57,17 @@ def index_npcs(c):
             meta=dict(menu=retail[shop],maximum=None,shop=shop)
             c.execute('INSERT INTO actions VALUES(?,?,?,?,?,?,?)',
                       (npc,'dialogue_sale',item,str(price),file,line,json.dumps(meta,ensure_ascii=False)))
+    # Keep local entrances in their own source namespace. Never infer a route
+    # from a disabled script or a quest-controlled warp.
+    c.execute('CREATE TABLE local_portal(name TEXT,map TEXT,zh TEXT,x INTEGER,y INTEGER,target TEXT,value TEXT,file TEXT,line INTEGER)')
+    titles=read('sources/zh-CN/maps.json')
+    for script in read('database/casualro-dlc.json')['scripts']:
+        if script['status']!='formal' or script['dlc']!='0203':continue
+        for p in script.get('portals',[]):
+            src=script['source']
+            c.execute('INSERT INTO local_portal VALUES(?,?,?,?,?,?,?,?,?)',
+                (p['name'],p['map'],titles.get(p['map'],''),p['x'],p['y'],p['target'],p['value'],src,p['line']))
+
 def select(sql,args,limit,offset):
     with closing(connect()) as c:
         c.row_factory=sqlite3.Row
@@ -116,9 +127,22 @@ def quest_steps(quest_id:int,limit:int=15,offset:int=0):
     return result
 def transfers(map_name:str,destination:str='',limit:int=20,offset:int=0):
     """查地图传送点和脚本传送线索。portal 是传送点，warp 受脚本条件限制，value 为目的坐标。"""
-    map_name,destination=map_code(map_name),map_code(destination)
-    return select(JOIN+"""WHERE n.map=? AND a.op IN ('portal','warp') AND (?='' OR a.target=?)
-        ORDER BY a.op,n.id,a.line""",(map_name,destination,destination),limit,offset)
+    def code(value):
+        canonical=map_code(value)
+        if not value or canonical!=value:return canonical
+        with closing(connect()) as c:
+            hits=c.execute("SELECT DISTINCT map FROM local_portal WHERE zh=?",(value,)).fetchall()
+        return hits[0][0] if len(hits)==1 else canonical
+    src,dst=code(map_name),code(destination)
+    params=(src,dst,dst)
+    out=select("SELECT * FROM ("+JOIN+"""WHERE n.map=? AND a.op IN ('portal','warp') AND (?='' OR a.target=?)
+        UNION ALL SELECT NULL,name,map,x,y,'warp','portal',target,value,'[]',file,line FROM local_portal
+        WHERE map=? AND (?='' OR target=?)) ORDER BY op,id,line""",params+params,limit,offset)
+    for row in out['rows']:
+        row['source']='CasualRO 0203' if row['id'] is None else 'rAthena Renewal'
+    if any(r['id'] is None for r in out['rows']):out['source']='CasualRO 0203 · rAthena Renewal' if any(r['id'] is not None for r in out['rows']) else 'CasualRO 0203'
+    return out
+
 def recipe(item_id:int,offset:int=0):
     """查询原版制作配方及技能。amount 为零时只需持有，不消耗。技能额外消耗可能另计。"""
     return select("""SELECT r.recipe,r.ingredient,i.title,r.amount,json_extract(t.body,'$.Skill') skill,
