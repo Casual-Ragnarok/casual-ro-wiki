@@ -12,6 +12,7 @@ SITE = 'https://wiki.casualro.top/'
 WIKI = 'https://github.com/Casual-Ragnarok/casual-ro-wiki/wiki/'
 MARK = '<!-- casual-ro-wiki:generated -->'
 FEATURES = '随缘仙境特色'
+FIRST_GROUPS = (FEATURES, '一转', '二转', '三转', '四转', '扩展职业')
 BATCH = 80
 
 
@@ -187,8 +188,11 @@ def generate():
             label += '（国际服待核实）'
         groups[group].append((target, text(label)))
 
+    ordered_groups = [g for g in FIRST_GROUPS if g in groups]
+    ordered_groups.extend(g for g in groups if g not in FIRST_GROUPS)
     directory = []
-    for group, entries in groups.items():
+    for group in ordered_groups:
+        entries = groups[group]
         base = category(group)
         directory.append('| '+wiki(base,group)+' | '+str(len(entries))+' |')
         parts = [entries[i:i+BATCH] for i in range(0,len(entries),BATCH)]
@@ -209,7 +213,7 @@ def generate():
                  '## 分类查阅', '分步攻略和配方可在 Wiki 阅览。技能资料、原文和地图链接会打开在线百科。',
                  '\n'.join(['| 分类 | 条目数 |','| --- | ---: |',*directory])])
     add('_Sidebar', ['**'+wiki('Home','随缘仙境百科')+'**',
-                     '\n'.join('- '+wiki(category(g),g) for g in groups),
+                     '\n'.join('- '+wiki(category(g),g) for g in ordered_groups),
                      '---','\n'.join('- '+x for x in tools)])
     add('_Footer', ['随缘仙境 · '+wiki('Home','攻略目录')+' · '+link('在线查询',SITE)+
                     ' · '+link('反馈与纠错','https://github.com/Casual-Ragnarok/casual-ro-wiki/issues')])
