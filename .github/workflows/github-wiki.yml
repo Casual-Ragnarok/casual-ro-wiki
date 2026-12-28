@@ -1,0 +1,48 @@
+name: Sync GitHub Wiki
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-wiki
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main' && github.repository == 'Casual-Ragnarok/casual-ro-wiki'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /guides.html
+            /data/portal/local-*.js
+            /tools/build/github_wiki.py
+      - name: Update generated Wiki pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          wiki="$RUNNER_TEMP/wiki"
+          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.wiki.git"
+          auth=(-c credential.helper= -c 'credential.helper=!gh auth git-credential')
+          git "${auth[@]}" clone --depth 1 "$url" "$wiki"
+          python3 tools/build/github_wiki.py "$wiki"
+          cd "$wiki"
+          git add -A -- '*.md'
+          if git diff --cached --quiet; then
+            echo "Wiki already up to date" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -q -m "同步攻略 ${GITHUB_SHA:0:8}"
+          git "${auth[@]}" push origin HEAD
+          echo "Wiki commit $(git rev-parse --short HEAD)" >> "$GITHUB_STEP_SUMMARY"

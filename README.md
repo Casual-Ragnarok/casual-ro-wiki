@@ -1,6 +1,6 @@
 # 随缘仙境 · 冒险者百科
 
-[在线百科](https://casual-ragnarok.github.io/casual-ro-wiki/) · [攻略书](https://casual-ragnarok.github.io/casual-ro-wiki/guides.html) · [道具获取途径](https://casual-ragnarok.github.io/casual-ro-wiki/lookup.html) · [世界地图](https://casual-ragnarok.github.io/casual-ro-wiki/index.html?group=maps) · [发布记录](https://github.com/Casual-Ragnarok/casual-ro-wiki/actions/workflows/pages.yml)
+[GitHub Wiki](https://github.com/Casual-Ragnarok/casual-ro-wiki/wiki) · [在线百科](https://casual-ragnarok.github.io/casual-ro-wiki/) · [攻略书](https://casual-ragnarok.github.io/casual-ro-wiki/guides.html) · [道具获取途径](https://casual-ragnarok.github.io/casual-ro-wiki/lookup.html) · [世界地图](https://casual-ragnarok.github.io/casual-ro-wiki/index.html?group=maps) · [发布记录](https://github.com/Casual-Ragnarok/casual-ro-wiki/actions/workflows/pages.yml)
 
 按道具编号、魔物名称、地图代码或 NPC 坐标搜索。默认显示简体中文，右上角可切换英文。想查本服玩法时，打开「随缘仙境特色」，或在攻略书里优先看标有「本服流程」的步骤。
 
@@ -35,6 +35,12 @@
 本服以 rAthena 复兴版任务库、DLC 0101 脚本和开发服加载快照为准。[沙比塔的委托](guides.html?id=iro.link.Cavitar_Quest)交材料后实际得到神之金属锤子 #615。[格洛丽亚公会币日常](guides.html?id=iro.link.WoE_Coin_Daily_Quests)在 `te_prt_gld 112,150` 接交，Base 70 起。两项各给 1 枚攻城公会纪念币 #6615，按服务器当地时间 04:00 分别重置。Bot 可用 `guide_search(keywords="本服公会币日常")`。以上为脚本核对，未进行角色通关测试。
 
 同一页面可以同时列出本服与国际服的不同走法。中文正文仍有机译部分，可打开中英对照核实。114 篇国际服原页标注未开放，保留历史正文和道具检索，但不把这些页面列作当前任务奖励或材料需求。此标记只适用于国际服。
+
+## GitHub Wiki
+
+推送到 `main` 时，[同步工作流](https://github.com/Casual-Ragnarok/casual-ro-wiki/actions/workflows/github-wiki.yml) 从已提交的 `guides.html` 和 `data/portal/local-*.js` 生成 Markdown。攻略、配方、本服特色和分类目录在 Wiki 阅读，配图、地图、精灵蛋图鉴和中英正文链接到在线百科。同步不依赖开发服或 MCP 数据库。
+
+用 `python -X utf8 tools/build/github_wiki.py .deps/wiki-preview` 在独立目录预览。生成页首行带有 `<!-- casual-ro-wiki:generated -->` 标记，改名或下架时同步清理。请在主仓库修订攻略并重建。独立手写页不加标记，同名冲突会停止同步。手动重跑可用 `gh workflow run github-wiki.yml --ref main`。
 
 ## 离线阅读与在线发布
 
