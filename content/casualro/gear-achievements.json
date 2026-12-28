@@ -1,0 +1,95 @@
+{
+  "dlc": "0220",
+  "status": "configured",
+  "title": "赚钱攻略 · 八项强化首次成就",
+  "aliases": [
+    "装备成就",
+    "装备强化",
+    "精炼奖励",
+    "附魔奖励",
+    "插卡奖励",
+    "首次拆卡",
+    "首次成就",
+    "称号",
+    "装备首次成就",
+    "保底赚钱",
+    "锻造",
+    "属性",
+    "强悍",
+    "签名",
+    "洗炼",
+    "评级",
+    "0220",
+    "精炼学徒",
+    "精炼巧匠",
+    "精炼大师",
+    "精炼宗师",
+    "神铸名匠",
+    "附魔学徒",
+    "附魔宗师",
+    "镶嵌学徒",
+    "拆卡学徒",
+    "洗炼学徒",
+    "洗炼大师",
+    "五彩天工",
+    "评级学徒",
+    "评级宗师",
+    "元素铸匠",
+    "强悍学徒",
+    "强悍大师",
+    "初刻匠名"
+  ],
+  "requirements": "本人操作成功后自动解锁。每档奖金全账号只发一次。购买或穿戴成品、鉴定、清除附魔、强化大师直接指定数值均不计入。",
+  "reward": "精炼首次成功奖励 1 万 Zeny，+7 奖励 10 万 Zeny，+10 奖励 50 万 Zeny 和 50 P 点，+15 奖励 100 万 Zeny 和 100 P 点，+20 奖励 200 万 Zeny 和 2 C 点。附魔、插卡、拆卡、洗炼、提升评级、附加任意元素属性、署名各首次 1 万 Zeny。强悍一级 1 万，三级 50 万。附魔同件第 4 个暗槽 100 万和 1 C 点。洗炼使同一件装备的有效词条增至 3 条时奖励 50 万和 1 P 点，增至 5 条时奖励 100 万和 1 C 点。评级 A 奖励 100 万和 1 C 点。共 18 档，合计 769 万 Zeny、151 P 点、5 C 点。",
+  "steps": [
+    {
+      "map": "prt_in",
+      "x": 63,
+      "y": 60,
+      "display": "忽克连",
+      "goal": "精炼前先看装备类型、矿石、手续费和成功率。优先选有长期用途且保证成功的装备。首笔从 +9 升到 +10 可获得首次和 +10 奖励，不补发 +7。"
+    },
+    {
+      "map": "prt_in",
+      "x": 94,
+      "y": 61,
+      "display": "时装附魔师",
+      "goal": "穿上时装或影子装备后查材料、费用和失败后果。此处可能损坏装备，不能承受损失就离开。附魔计算同件装备的暗槽数量，重复洗同一槽不增加数量。"
+    },
+    {
+      "map": "grademk",
+      "x": 20,
+      "y": 184,
+      "display": "洗炼大师",
+      "goal": "选择「我要洗炼」，确认装备和词条。一级每次 10 万 Zeny。优先选有 2 条或 4 条有效词条的装备，往空位新增第 3 条或第 5 条。覆盖旧词条会失去原效果，不增加条数。"
+    },
+    {
+      "map": "prontera",
+      "x": 157,
+      "y": 121,
+      "display": "思念向导",
+      "goal": "在附近找走动的向导，选「拆卡」。每件 1 万 Zeny，成功取回明槽卡片才计首次。保留暗槽附魔，一次拆多张只算一次。"
+    }
+  ],
+  "training": [
+    "插卡和拆卡各自只奖首次，首次拆卡的奖金只能抵消综合服务的费用。附魔第 2、3 个暗槽无奖。",
+    "每件装备总共四个槽位，实际可用的明槽和暗槽数量视装备而定。Zeny、P 点和 C 点分别到账，余额空间不足的币种会在下次登录或成功强化后补发。",
+    "首次有效洗炼奖励 1 万 Zeny。第 3、5 条奖励按同件装备判定，不同装备不合并，反复覆盖同一词条不推进。第 2、4 条无奖励。每档奖金账号只领一次。",
+    "评级首次成功不限等级，之后仅 A 级有奖励。第一次评级直接升到 A 级时两档同发。强悍二级无奖，水地火风共用一份属性奖金。",
+    "亲手锻造武器并收入背包才记录属性、强悍和签名，同一次锻造可同时达成三项。"
+  ],
+  "reviewed": {
+    "_cro/dlc/0220-achievements/npc/events/gear_achievements.txt": "9d234ef274c3e1301fb98f19084e47f200ead663fdbdc7a019652ea653d21c10",
+    "_cro/dlc/0220-achievements/db/achievement_db.yml": "6f0b9e1f34841b4d389ec0836ee5acef24a5dc77cc5ea810a7e26cad96ff5157",
+    "_cro/dlc/0206-equipment/npc/merchants/costume_enchant.txt": "9e138bc67ed8242833565adc3596c51bbbcf58a95d898d6e85d819b442668160",
+    "_cro/dlc/0101-zh-cn/npc/merchants/refine.txt": "c9aa22711b72e61a66db68439b3ee173b9e26763c7b7940c8ef55436d96187d8",
+    "_cro/dlc/0206-equipment/npc/merchants/equipment_purify.txt": "561187adb84926f1382006f6bd5c010be1ec134b29b9b8d29f58e890726bf50f",
+    "src/map/skill.cpp": "7dcbdbfb630658df43403e24a920e351c295e9fe158516daa723d66964579ac3",
+    "src/map/clif.cpp": "d76d759d93a99451ddca7e4770b66b4155c5061e544b3dd0198d10778c6d339a",
+    "src/map/dlc_gear_events.hpp": "824f2ffbee8fb645166a17f5ceb96896385a2955a59afd62efb2d3ee93018688",
+    "_cro/dlc/0206-equipment/npc/merchants/equipment_services.txt": "e0ee24b1c7b0e6d6a9f1f2aad8f6ae577172203e4bd769bf1b17dd73275e1763",
+    "_cro/dlc/0217-player-svc/npc/other/service_hub.txt": "3b98cc9baecd1f64926bfb1117b093b0faf180dc12d6b53ba39749a5a5bbea04",
+    "_cro/dlc/0217-player-svc/npc/re/guides/walking_guide.txt": "21b7c9aada047857a92940675a07f2318236367574e603982ef817973e8a5458",
+    "src/map/script.cpp": "ddaadbdd5625847d5eeccdce6ebc33dd31839049129fdb260af64e593297d2b7"
+  }
+}

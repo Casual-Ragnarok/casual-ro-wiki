@@ -107,7 +107,7 @@
     ],
     "reviewed": {
       "_cro/dlc/0208-quests/npc/quests/god_item_investigation.txt": "d27f716990273218e4ff38b7b55512a9e2b435ee8b122e92376be1f59ea3a26f",
-      "_cro/dlc/0208-quests/npc/quests/necromancer_quest.txt": "5edde72483914e61dd5f3807d3547145514bd4fe209873a3ecc5e413ec6a3fbc"
+      "_cro/dlc/0208-quests/npc/quests/necromancer_quest.txt": "c8098a1f791e0ca6d3c4120c1a43bea0a8d551b836100a6adfc81b5187a539fc"
     },
     "reviewed_dependencies": {
       "_cro/dlc/0200-npc-libs/npc/instances/solo_trial.txt": "19affd9965f535a5007e1031271d685918766ba03dd7ace03bd8af79d84583c6"
@@ -133,7 +133,7 @@
       "猜数字",
       "普隆德拉",
       "思念向导",
-      "0208",
+      "0219",
       "0209",
       "Zeny",
       "income",
@@ -143,7 +143,7 @@
       "如何赚钱转生"
     ],
     "requirements": "普隆德拉城内免费参加。向导会在横坐标 154～160、纵坐标 118～124 之间走动。缺钱时可先去附近（155，118）看看还有没有未领的等级补助。",
-    "reward": "完成一轮赏金可领 100 万 Zeny 和 2 P 点，结算后可再接。每日人品和猜数字属于额外机会，可能没有现金收入。",
+    "reward": "赏金任务不限等级。按接单角色的 Base 等级每 10 级更换魔物，1～9 级奖 1 万 Zeny，每满 10 级再加 1 万，另得 2 P 点。例如 10 级 2 万、99 级 10 万、175 级 18 万、275 级 28 万。接单后升级不改变本次目标和报酬。每账号每天一次，午夜重置。每日人品和猜数字属于额外机会，可能没有现金收入。",
     "steps": [
       {
         "source": "_cro/dlc/0217-player-svc/npc/re/guides/walking_guide.txt",
@@ -151,12 +151,12 @@
         "x": 157,
         "y": 121,
         "name": "SinianGuide",
-        "goal": "选择「赏金任务」→「接受任务」，记下本次抽到的魔物。无需押金，接任务后开始计时。",
+        "goal": "在普隆德拉找走动的向导，选「赏金任务」，检查五个地区能否前往后选「接受任务」。接单后不可换人或重抽。",
         "entry": true,
         "moving": true,
         "requires": [
           "_cro/dlc/0217-player-svc/npc/other/service_hub.txt",
-          "_cro/dlc/0208-quests/npc/quests/points_hunt.txt"
+          "_cro/dlc/0219-daily-quests/npc/quests/bounty_hunter.txt"
         ]
       },
       {
@@ -165,11 +165,11 @@
         "x": 157,
         "y": 121,
         "name": "SinianGuide",
-        "goal": "查魔物分布，挑自己能安全到达的高密度地图。1 小时内亲自击杀 50 只指定魔物，先杀 1 只确认计数。组队时看自己的任务提示。",
+        "goal": "记下接单后显示的五种魔物和对应地图。在指定地图分别亲自击杀 10 只，看计数确认进度。同种魔物在其他地图不计数，未完成可找原入口查询。",
         "moving": true,
         "requires": [
           "_cro/dlc/0217-player-svc/npc/other/service_hub.txt",
-          "_cro/dlc/0208-quests/npc/quests/points_hunt.txt"
+          "_cro/dlc/0219-daily-quests/npc/quests/bounty_hunter.txt"
         ]
       },
       {
@@ -178,11 +178,11 @@
         "x": 157,
         "y": 121,
         "name": "SinianGuide",
-        "goal": "出现完成提示后回到向导处，选「赏金任务」→「领取」。到账后可再接一轮。未完成时主动放弃要付 50 万 Zeny，抽到打不过的目标可等超时免费重接。",
+        "goal": "完成后在午夜前回向导处选「赏金任务」→「领取」。也可以在斐扬 payon_p（80，117）的赏金猎人处接单，那里接的任务自动发奖。余额将超出上限时先腾出额度，再到任一入口领取。",
         "moving": true,
         "requires": [
           "_cro/dlc/0217-player-svc/npc/other/service_hub.txt",
-          "_cro/dlc/0208-quests/npc/quests/points_hunt.txt"
+          "_cro/dlc/0219-daily-quests/npc/quests/bounty_hunter.txt"
         ]
       },
       {
@@ -221,8 +221,8 @@
     },
     "reviewed_dependencies": {
       "_cro/dlc/0209-events/npc/events/activity_services.txt": "e43ed59020d3308ba4645fe83af3a3e1b0e50dc59d5c3ee842e8f31b52f63999",
-      "_cro/dlc/0208-quests/npc/quests/points_hunt.txt": "0c4dbec6bc9f41b6064a7ded238030561659a3d5e820bb851e3fae261e4d5c42",
-      "_cro/dlc/0217-player-svc/npc/other/service_hub.txt": "384debfd9b71716a584262900e4f161f363f85b00eaa1f2129e884f3b86c3aba"
+      "_cro/dlc/0217-player-svc/npc/other/service_hub.txt": "3b98cc9baecd1f64926bfb1117b093b0faf180dc12d6b53ba39749a5a5bbea04",
+      "_cro/dlc/0219-daily-quests/npc/quests/bounty_hunter.txt": "87823ca7e4236d3e1b3557d054f233ae4118ccce8400f53df20808dec715e588"
     }
   },
   {
@@ -249,7 +249,7 @@
         "x": 155,
         "y": 118,
         "name": "福利发放员",
-        "goal": "到普隆德拉找福利发放员。查看未领档位，10 级档可领 1 万 Zeny。满级不是整十级时另设满级档。",
+        "goal": "到普隆德拉找福利发放员。先看未领档位和合计金额，10 级档可领 1 万 Zeny。满级不是整十级时另设满级档。",
         "entry": true
       },
       {
@@ -266,14 +266,14 @@
         "x": 155,
         "y": 118,
         "name": "福利发放员",
-        "goal": "超重或空间不足时先整理背包，再分档领取。若已全部领过，改到附近的思念向导（157，121）接赏金。"
+        "goal": "超重或空间不足时先整理背包，再分档领取。若已全部领过，且今天还没接过赏金，可到附近的思念向导（157，121）接赏金。"
       }
     ],
     "training": [
       "只按本次未领的档位计算收入。角色当前等级不会提高低级档位的奖金。"
     ],
     "reviewed": {
-      "_cro/dlc/0212-rewards/npc/other/benefit_distributor.txt": "f283514dcaee56151e8140d3a025b308702b88dc88c07fc067b96a916921d7e7"
+      "_cro/dlc/0212-rewards/npc/other/benefit_distributor.txt": "f78bb2c0db79d93c449d9895b697cac9d49db8afc9680e21bf80711f606507f5"
     },
     "reviewed_dependencies": {}
   },
@@ -389,7 +389,7 @@
       "_cro/dlc/0217-player-svc/npc/re/guides/walking_guide.txt": "21b7c9aada047857a92940675a07f2318236367574e603982ef817973e8a5458"
     },
     "reviewed_dependencies": {
-      "_cro/dlc/0217-player-svc/npc/other/service_hub.txt": "384debfd9b71716a584262900e4f161f363f85b00eaa1f2129e884f3b86c3aba",
+      "_cro/dlc/0217-player-svc/npc/other/service_hub.txt": "3b98cc9baecd1f64926bfb1117b093b0faf180dc12d6b53ba39749a5a5bbea04",
       "_cro/dlc/0205-merchants/npc/merchants/stock_trading.txt": "4c4549e9cfc7b95a4b1e7b8a916dfd9f03b6fc9283dcee714f8de39fe675879b"
     }
   },
@@ -540,10 +540,211 @@
       }
     ],
     "training": [
-      "成功抽奖计入当天签到活跃任务。需要确定金额时，去朱诺（yuno，145，90）找老爷爷，每 1 P 点兑换 1 万 Zeny。"
+      "成功抽奖计入当天签到活跃任务。需要确定金额时，去朱诺（yuno，145，90）找老爷爷，每 1 P 点兑换 1 万 Zeny，每账号每天最多兑换 10 P 点，零点重置。"
     ],
     "reviewed": {
       "_cro/dlc/0212-rewards/npc/events/online_points_lottery.txt": "974183281a1e211cdc1f4847e19c187bddd72fdfe8c46583c1954c3ec6a7d5a7"
+    }
+  },
+  {
+    "dlc": "0219",
+    "title": "赚钱攻略 · 每日赏金",
+    "aliases": [
+      "赏金猎人",
+      "每日任务",
+      "保底赚钱",
+      "刷钱",
+      "赏金任务",
+      "0219",
+      "Zeny"
+    ],
+    "requirements": "无等级限制。每账号每天一单，同一角色完成，当日午夜清零。",
+    "reward": "起步 1 万 Zeny，每满 10 级再加 1 万，另有 2 P 点。按接单等级结算。",
+    "steps": [
+      {
+        "source": "_cro/dlc/0219-daily-quests/npc/quests/bounty_hunter.txt",
+        "map": "payon_p",
+        "x": 80,
+        "y": 117,
+        "name": "赏金猎人",
+        "entry": true,
+        "goal": "查看五处目的地和报酬，确认能到达再选「接受任务」。按面板列出的地图、魔物各亲自击杀 10 只。最后一只击杀后自动结算。"
+      }
+    ],
+    "training": [
+      "从综合服务接单要手动交付。若余额到顶，腾出空间后在午夜前回任一入口补领。两处共用当天进度。"
+    ],
+    "reviewed": {
+      "_cro/dlc/0219-daily-quests/npc/quests/bounty_hunter.txt": "87823ca7e4236d3e1b3557d054f233ae4118ccce8400f53df20808dec715e588"
+    },
+    "reviewed_dependencies": {}
+  },
+  {
+    "dlc": "0217",
+    "title": "RO 手册 · 出发前领手册与卡图脱困",
+    "aliases": [
+      "RO手册",
+      "迷路",
+      "卡地图",
+      "卡图",
+      "回城",
+      "蝴蝶翅膀",
+      "苍蝇翅膀",
+      "传送专员",
+      "超级传送"
+    ],
+    "requirements": "背包留一格。以下领取点任选一处，无需逐个拜访。",
+    "reward": "免费领取可反复使用的 RO 手册（#59999），重量为零。持有时不能重复领取，遗失可补领。",
+    "steps": [
+      {
+        "source": "_cro/dlc/0217-player-svc/npc/other/ro_book.txt",
+        "map": "prontera",
+        "x": 144,
+        "y": 125,
+        "name": "领取RO手册#00",
+        "goal": "与领取员交谈，确认背包中已有 RO 手册。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0217-player-svc/npc/other/ro_book.txt",
+        "map": "lasa_fild01",
+        "x": 38,
+        "y": 319,
+        "name": "领取RO手册#01",
+        "goal": "与领取员交谈，确认背包中已有 RO 手册。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0217-player-svc/npc/other/ro_book.txt",
+        "map": "izlude",
+        "x": 139,
+        "y": 153,
+        "name": "领取RO手册#02",
+        "goal": "与领取员交谈，确认背包中已有 RO 手册。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0217-player-svc/npc/other/ro_book.txt",
+        "map": "izlude_a",
+        "x": 139,
+        "y": 153,
+        "name": "领取RO手册#03",
+        "goal": "与领取员交谈，确认背包中已有 RO 手册。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0217-player-svc/npc/other/ro_book.txt",
+        "map": "izlude_b",
+        "x": 139,
+        "y": 153,
+        "name": "领取RO手册#04",
+        "goal": "与领取员交谈，确认背包中已有 RO 手册。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0217-player-svc/npc/other/ro_book.txt",
+        "map": "izlude_c",
+        "x": 139,
+        "y": 153,
+        "name": "领取RO手册#05",
+        "goal": "与领取员交谈，确认背包中已有 RO 手册。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0217-player-svc/npc/other/ro_book.txt",
+        "map": "izlude_d",
+        "x": 139,
+        "y": 153,
+        "name": "领取RO手册#06",
+        "goal": "与领取员交谈，确认背包中已有 RO 手册。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0217-player-svc/npc/other/ro_book.txt",
+        "map": "lasagna",
+        "x": 170,
+        "y": 160,
+        "name": "领取RO手册#07",
+        "goal": "与领取员交谈，确认背包中已有 RO 手册。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0217-player-svc/npc/other/ro_book.txt",
+        "map": "payon",
+        "x": 164,
+        "y": 110,
+        "name": "领取RO手册#08",
+        "goal": "与领取员交谈，确认背包中已有 RO 手册。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0217-player-svc/npc/other/ro_book.txt",
+        "map": "alberta",
+        "x": 33,
+        "y": 237,
+        "name": "领取RO手册#09",
+        "goal": "与领取员交谈，确认背包中已有 RO 手册。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0217-player-svc/npc/other/ro_book.txt",
+        "map": "geffen",
+        "x": 139,
+        "y": 62,
+        "name": "领取RO手册#10",
+        "goal": "与领取员交谈，确认背包中已有 RO 手册。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0217-player-svc/npc/other/ro_book.txt",
+        "map": "morocc",
+        "x": 166,
+        "y": 95,
+        "name": "领取RO手册#11",
+        "goal": "与领取员交谈，确认背包中已有 RO 手册。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0217-player-svc/npc/other/ro_book.txt",
+        "map": "yuno",
+        "x": 151,
+        "y": 189,
+        "name": "领取RO手册#12",
+        "goal": "与领取员交谈，确认背包中已有 RO 手册。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0217-player-svc/npc/other/ro_book.txt",
+        "map": "amatsu",
+        "x": 195,
+        "y": 91,
+        "name": "领取RO手册#13",
+        "goal": "与领取员交谈，确认背包中已有 RO 手册。",
+        "entry": true
+      },
+      {
+        "source": "_cro/dlc/0217-player-svc/npc/other/ro_book.txt",
+        "map": "einbroch",
+        "x": 252,
+        "y": 205,
+        "name": "领取RO手册#14",
+        "goal": "与领取员交谈，确认背包中已有 RO 手册。",
+        "entry": true
+      }
+    ],
+    "training": [
+      "在背包使用 RO 手册，选择「超级传送」→「城市」，按目的地名称选择城市，到达后再找目标 NPC。没有手册时可找当地传送专员。",
+      "被怪物包围或走进死角时，苍蝇翅膀（#601）可在当前地图随机换位。蝴蝶翅膀（#602）返回自己的存档点，使用前确认存档点适合后续行程。不要消耗任务要交的材料。",
+      "出城前查道具商人的库存和价格，留足任务费用与仓库费再补货。禁传送地图和副本使用场内出口或向接待员询问，不要尝试清空背包或自杀。",
+      "已捐款的转生角色可保留零重量手册。读完书后若只差清空负重，留一格背包和 1 点负重，可向巴琪莉（巴基力）领取一次角色绑定的随身仓库券。斐扬复兴版的弓手回程落点在 payon 162,59。"
+    ],
+    "reviewed": {
+      "_cro/dlc/0217-player-svc/npc/other/ro_book.txt": "610a837e4cc2da7d25387e5afa5e241aeaf671cdd49a036723fe8bdb444242ee"
+    },
+    "reviewed_dependencies": {
+      "_cro/dlc/0217-player-svc/npc/warps/warp_agent.txt": "571b18b990cbea8af5ffbf01fffd9d776c8a32244473e7dc5ec3ddf8c142831f",
+      "_cro/dlc/0203-maps/npc/warps/warp_cities.txt": "1a21df548eb59031dab1ea05e84bedfd036f1716b05def24f3aa3d7692fd5de8",
+      "_cro/dlc/0101-zh-cn/npc/jobs/valkyrie.txt": "c78f7293a81903cae314c3ed6e1cf518d4ec2fca7c5ed69eec4ab0b5ae071b37"
     }
   }
 ]
