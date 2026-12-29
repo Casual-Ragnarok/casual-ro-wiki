@@ -20,14 +20,14 @@ def index_npcs(c):
             if int(item)<=0 or price<=0 or not branch['map']:raise ValueError(branch)
             offer=dict(branch,source='CasualRO 0205',requires_loaded=True,currency='Zeny',unit_price=price)
             c.execute('INSERT INTO optional_vendor VALUES(?,?,?)',(int(item),branch['map'],json.dumps(offer,ensure_ascii=False)))
-    names=read('sources/zh-CN/npcs.json')
+    from localize import npc_label
     with (RA/'npc.jsonl').open(encoding='utf8') as f:
         for line in f:
             r=json.loads(line)
             # Preserve upstream line evidence in JSONL, index one endpoint per identical trace.
             if (r['map'],r['x'],r['y'],r['name'],r['kind'])==('gl_church',185,72,'Delicate trace#07','duplicate(Delicate trace#01)'):
                 continue
-            r['name_zh']=names.get("{map},{x},{y},{name}".format_map(r),'')
+            r['name_zh']=npc_label(r)
             k=c.execute('INSERT INTO npc(name,kind,map,x,y,file,line,name_zh) VALUES(:name,:kind,:map,:x,:y,:file,:line,:name_zh)',r).lastrowid
             c.executemany('INSERT INTO actions VALUES(?,?,?,?,?,?,?)',[(k,op,a,b,r.get('base',r['file']),n,','.join(extra)) for op,a,b,n,extra in r['events']])
     # A getitem statement alone does not prove a sale. Only audited menu branches
@@ -251,6 +251,7 @@ def guide_search(keywords:str,limit:int=5,step:int=1):
                 if r.get('iroCoverage')=='partial' and chosen.get('community'):
                     walk['partial']=True
                 if chosen.get('community'):walk['community']=chosen['community']
+                if chosen.get('evidence'):walk['evidence']=chosen['evidence']
                 if chosen.get('official'):walk['official']=chosen['official']
                 if chosen.get('origin'):walk['origin']=chosen['origin']
                 if r.get('iroCoverage') in ('related','redirect') and not text_mode:
@@ -266,19 +267,24 @@ def guide_search(keywords:str,limit:int=5,step:int=1):
                         # Keep original instance coordinates and server-specific references for page lookups.
                         out=dict(id=r['id'],title=r['title'],walkthrough=walk)
                     else:
-                        results.append(dict(id=r['id'],title=r['title'],walkthrough=walk))
+                        result=dict(id=r['id'],title=r['title'],walkthrough=walk)
+                        if facts.get('monsterCorrections'):result['monsterCorrections']=facts['monsterCorrections']
+                        results.append(result)
                         continue
             else:out['availableRoutes']=[w['title'] for w in walks]
         page=r['id'].removeprefix('iro.link.')
+        if r.get('iroCoverage')=='reference':
+            out['reference_note']=r['iroNote']
         if r['id'].startswith('iro.link.') and page in INSTANCES:
             out.update(instance_page=page,reference_coordinates=facts.get('coordinates',[])[:4],
                        reference_note='iRO 社区坐标，按页面顺序列出，需核实本服 NPC 和当前任务阶段。')
         from casual_instances import GUIDES
         if page in GUIDES:out['casualro_reference']=GUIDES[page]
+        if facts.get('monsterCorrections'):out['monsterCorrections']=facts['monsterCorrections']
         results.append(out)
     return results
 def item_lookup(query:str,offset:int=0,view:str="sources",refine:int=-1):
-    """按编号或别名查询资料，如 ra:map:普隆德拉、ra:item:929、ra:monster:1032、ra:skill:228、item:523。ra 为上游基础表，掉率万分比。quest_drops 只在对应任务进行中生效，不能作为普通掉落。无前缀走国际服社区索引。ra:item:编号 可选 view=gear 查装备、卡片或附魔，refine 指定精炼值（卡片填宿主精炼），省略时 per 为每 N 级，refine 为生效条件。view=sets 查询完整套装编号和额外效果。unresolved 表示未知，禁止当作无加成。blocked 仅为原版道具限制，实际以本服为准。"""
+    """按编号或别名查询资料，如 ra:map:普隆德拉、ra:item:929、ra:monster:1032、ra:skill:228、item:523。ra 为上游基础表，掉率万分比。casualRO 单列本地开发服资料，spawns 中 summon 为脚本召唤、map 为地图刷新，reserved 仅为预留编号。quest_drops 只在对应任务进行中生效，不能作为普通掉落。无前缀走国际服社区索引。ra:item:编号 可选 view=gear 查装备、卡片或附魔，refine 指定精炼值（卡片填宿主精炼），省略时 per 为每 N 级，refine 为生效条件。view=sets 查询完整套装编号和额外效果。unresolved 表示未知，禁止当作无加成。blocked 仅为原版道具限制，实际以本服为准。"""
     if view!='sources':
         from equipment import lookup_equipment
         return lookup_equipment(query,view,refine,offset)

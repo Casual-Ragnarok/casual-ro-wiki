@@ -117,6 +117,12 @@ def records():
         if path.exists():
             raw=read(path)
             if raw.get('url')!=url or not isinstance(raw['revision'],int):raise ValueError(path)
+            # The pet table links the *level* to the monster ID. Use the row
+            # caption in this revision, preserving the raw page and link text.
+            if slug=='Cute_Pet_System' and raw['revision']==86902:
+                for mob,caption in {'1879':'Eclipse','3731':'Skeleton Transfer Station',
+                                    '3971':'Roost of Skelion','20574':'Mutated White Knight Egg'}.items():
+                    raw['entities']['monster'][mob]=caption
             # Revision 59478 links both Mixture and Empty Bottle to 974. Preserve the raw source.
             if slug=='The_Tome_of_the_Dark_Lord' and raw['revision']==59478:
                 items=raw['entities']['item']
@@ -197,6 +203,8 @@ def records():
                    mode=('结构数据' if any(raw.get(k) for k in ('images','fields','coordinates','entities','grids','step_index')) else '目录索引') if facts else '外链',refs=refs,url=url,indexed=extra[slug]['indexed'] if slug in extra else '2026-12-26' if meta else '2026-12-25',**facts)
 def build():
     rows=list(records())
+    encounters=read('content/casualro/monster-encounters.json')
+    acquisition.correct_monsters(rows,encounters)
     # Only the original iRO page is affected. Local NPC routes keep their own status.
     for row in rows:
         if not row['id'].startswith('iro.link.'):continue
@@ -225,7 +233,7 @@ def build():
             if (ROOT/'database/iro-text'/(hashlib.sha256(r['url'].encode()).hexdigest()[:24]+'.json')).exists():continue
             name=hashlib.sha256(r['url'].encode()).hexdigest()[:24]+'.json'
             report['no_supported_fields' if (ROOT/'database/pages'/name).exists() else 'unavailable'].append(r['url'])
-    recipes=acquisition.build(rows,report)
+    recipes=acquisition.build(rows,report,encounters)
     wiki_index.build(rows)
     report['counts']=dict(Counter(r['mode'] for r in rows))
     report['iro_unavailable']=sorted(r['id'] for r in rows if r.get('iroUnavailable'))

@@ -53,8 +53,16 @@ CAPABILITIES={
 def subpackages(root,lookup):
     import yaml
     manifests={}
-    for f in sorted(root.glob('*/*/**/dlc.yml')):
-        doc=yaml.safe_load(read(f))
+    def entries():
+        # A shared NPC can be published from a root catalog without a second
+        # script or a duplicate product ID in the base translation header.
+        for f in sorted(root.glob('*/dlc.yml')):
+            for item in yaml.safe_load(read(f)).get('items',[]) or []:
+                if any(path in lookup for path in item.get('core') or []):
+                    yield f,item
+        for f in sorted(root.glob('*/*/**/dlc.yml')):
+            yield f,yaml.safe_load(read(f))
+    for f,doc in entries():
         key=str(doc['id'])
         if key in manifests or not re.fullmatch(r'\d{4}-\d{4}',key):raise ValueError(f)
         manifests[key]=dict(dlc=key[:4],id=key,title=doc['title'],manifest=f.relative_to(root.parents[1]).as_posix())

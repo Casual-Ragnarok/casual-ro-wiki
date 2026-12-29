@@ -76,6 +76,14 @@ function card(r){
    ref.href='guides.html?id='+encodeURIComponent(r.relatedRoute)
  }
  if(r.review)add(a,'b','⚠ '+r.review)
+ if(r.facts?.monsterCorrections){
+  add(a,'h3',locale.en?'Server monster IDs':'本服魔物编号')
+  for(const c of r.facts.monsterCorrections){
+   const line=add(a,'div','')
+   add(line,'a',(locale.en?c.sourceLabel:c.name)+' #'+c.id).href='lookup.html#monsters='+c.id
+   add(line,'small',' · iRO Wiki #'+c.sourceId+(locale.en?'':' · '+c.note))
+  }
+ }
  for(const w of r.walkthroughs||[]){
    a.className='has-route'
    const block=add(a,'div','');block.className='route'
@@ -87,6 +95,10 @@ function card(r){
      for(const [id,url] of Object.entries(w.targets))add(links,'a','#'+id+' ').href=url
    }
    if(w.official)add(block,'a',locale.en?'Official notice':'查看官方公告').href=w.official
+   if(w.evidence){
+     const links=add(block,'div','Divine Pride · iRO　')
+     for(const [name,url] of Object.entries(w.evidence))add(links,'a',name+'　').href=url
+   }
    if(w.origin)add(block,'a',locale.en?'Source guide':'查看流程出处').href='guides.html?id='+encodeURIComponent(w.origin)
    if(w.title!==r.title)add(block,'h3',w.title)
    add(block,'p',w.requires)

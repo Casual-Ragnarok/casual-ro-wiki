@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-29T03:20:28+08:00",
+ "snapshot": "2026-12-29T14:47:52+08:00",
  "packages": [
   {
    "dlc": "0000",
@@ -93,8 +93,8 @@
    "configured": true,
    "status": "mixed",
    "total": 1139,
-   "formal": 837,
-   "sweep": 29,
+   "formal": 838,
+   "sweep": 28,
    "loaded": 866,
    "off": 273,
    "reasons": {
@@ -213,13 +213,12 @@
    "capability": null,
    "configured": true,
    "status": "formal",
-   "total": 89,
+   "total": 88,
    "formal": 85,
    "sweep": 0,
    "loaded": 85,
-   "off": 4,
+   "off": 3,
    "reasons": {
-    "同一命名空间冲突 npc:Banker @ _cro/dlc/0101-zh-cn/npc/custom/etc/bank.txt": 1,
     "旧模式或显式退役": 1,
     "与已加载的 0101 商城街存在 28 处重叠，保留汉化包入口": 1,
     "需核对指令、联动或数据写入": 1
@@ -232,16 +231,15 @@
    "capability": null,
    "configured": true,
    "status": "formal",
-   "total": 109,
+   "total": 108,
    "formal": 105,
    "sweep": 0,
    "loaded": 105,
-   "off": 4,
+   "off": 3,
    "reasons": {
     "浓缩矿石精炼，已加载 _cro/dlc/0101-zh-cn/npc/merchants/advanced_refiner.txt": 1,
     "时光靴打孔，已加载 _cro/dlc/0101-zh-cn/npc/re/merchants/OldGlastHeim_merchants.txt": 1,
-    "绵绵岛武器附魔，已加载 _cro/dlc/0101-zh-cn/npc/re/merchants/enchan_mal.txt": 1,
-    "同一命名空间冲突 function:F_Mora_Enchant @ _cro/dlc/0101-zh-cn/npc/re/merchants/enchan_mora.txt": 1
+    "绵绵岛武器附魔，已加载 _cro/dlc/0101-zh-cn/npc/re/merchants/enchan_mal.txt": 1
    }
   },
   {
@@ -269,13 +267,12 @@
    "capability": null,
    "configured": true,
    "status": "formal",
-   "total": 41,
-   "formal": 36,
+   "total": 39,
+   "formal": 35,
    "sweep": 0,
-   "loaded": 36,
-   "off": 5,
+   "loaded": 35,
+   "off": 4,
    "reasons": {
-    "同一命名空间冲突 npc:Old Woman @ _cro/dlc/0101-zh-cn/npc/custom/quests/berzebub.txt": 1,
     "王冠与宝剑兑换配方一致，已加载 _cro/dlc/0101-zh-cn/npc/custom/quests/kings_items.txt": 1,
     "狮身人面像面具任务共用完成记录，已加载 _cro/dlc/0101-zh-cn/npc/custom/quests/sphinx_mask.txt": 1,
     "与伊甸园现行看板同位置且共用任务进度": 2
@@ -9227,7 +9224,7 @@
    "status": "sweep",
    "reason": "",
    "title": "普隆德拉第一银行",
-   "intro": "账号共用的Zeny存取服务。",
+   "intro": "在普隆德拉（132，217）办理账号共用的 Zeny 存取业务。每笔最多 999,999 Zeny，默认手续费 500 Zeny。",
    "npcs": [
     {
      "map": "prontera",
@@ -9235,11 +9232,11 @@
      "y": 217,
      "name": "Banker",
      "display": "银行职员",
-     "line": 30
+     "line": 31
     }
    ],
    "modules": {},
-   "sha256": "a9c9223eec4119fda69babc32cecb099a41f0cb904cfcfe5499e4eb1dc37f53a"
+   "sha256": "cd97a0225b852727343845f26ac751974ff49177e95eeb94502d7f1a023bd2ea"
   },
   {
    "dlc": "0101",
@@ -14300,10 +14297,10 @@
    "dlc": "0101",
    "package": "简体中文",
    "source": "_cro/dlc/0101-zh-cn/npc/custom/quests/berzebub.txt",
-   "status": "sweep",
+   "status": "formal",
    "reason": "",
    "title": "贝雷杰卡片兑换任务",
-   "intro": "收集材料兑换贝雷杰卡片，每个角色只能完成一次。",
+   "intro": "在普隆德拉（165，178）找老婆婆，用七种材料兑换贝雷杰卡片，每个角色限一次。",
    "npcs": [
     {
      "map": "prontera",
@@ -14311,11 +14308,21 @@
      "y": 178,
      "name": "Old Woman",
      "display": "老婆婆",
-     "line": 30
+     "line": 34
+    },
+    {
+     "map": "prontera",
+     "x": 142,
+     "y": 228,
+     "name": "戴贝雷帽的老奶奶",
+     "display": "戴贝雷帽的老奶奶",
+     "line": 117
     }
    ],
-   "modules": {},
-   "sha256": "e0428fb7b33215b275757225974e5195b684604e6afdc51ae70e8f9c9c3d9cc0"
+   "modules": {
+    "0208-1008": "贝雷杰卡片委托"
+   },
+   "sha256": "f14e2fcb11725ee8b6b47b781ae3807d93677979fe17978f39dd928c8fd5497e"
   },
   {
    "dlc": "0101",
@@ -15254,7 +15261,7 @@
    "status": "sweep",
    "reason": "",
    "title": "技能与属性重置服务",
-   "intro": "重置技能、属性，或同时重置两者。",
+   "intro": "重置助手位于 prontera（150，193）。单独重置素质或技能需 50 万 Zeny，同时重置两项需 80 万 Zeny。",
    "npcs": [
     {
      "map": "prontera",
@@ -15262,11 +15269,11 @@
      "y": 193,
      "name": "Reset Girl",
      "display": "重置助手",
-     "line": 32
+     "line": 33
     }
    ],
    "modules": {},
-   "sha256": "ff743395ac702f1c78eba8b9dff0dbd7ec89cea0d4521d1f11685c51a0efd4da"
+   "sha256": "03d29bd89af8c3bdb139272dc0361054e42f8551f85dd5e32cb83fea079e7bf4"
   },
   {
    "dlc": "0101",
@@ -115280,7 +115287,7 @@
    "status": "formal",
    "reason": "",
    "title": "穆拉古物兑换与附魔",
-   "intro": "[官方转换] 使用穆拉硬币为各类装备附魔。[Euphy]",
+   "intro": "使用穆拉硬币兑换圣物、附魔、清除附魔或升级法杖。[Euphy]",
    "npcs": [
     {
      "map": "mora",
@@ -115288,7 +115295,7 @@
      "y": 89,
      "name": "Keeper of Secrets#pa082",
      "display": "秘密守护者",
-     "line": 34
+     "line": 37
     },
     {
      "map": "mora",
@@ -115296,7 +115303,7 @@
      "y": 74,
      "name": "Master of Relics#pa0829",
      "display": "圣物大师",
-     "line": 155
+     "line": 158
     },
     {
      "map": "mora",
@@ -115304,7 +115311,7 @@
      "y": 76,
      "name": "Guardian of Artifacts#p",
      "display": "古物守护者",
-     "line": 334
+     "line": 342
     },
     {
      "map": "mora",
@@ -115312,7 +115319,7 @@
      "y": 93,
      "name": "Artifact Crafter#pa0829",
      "display": "古物工匠",
-     "line": 407
+     "line": 415
     },
     {
      "map": "mora",
@@ -115320,7 +115327,7 @@
      "y": 97,
      "name": "Guardian of Power#pa082",
      "display": "力量守护者",
-     "line": 539
+     "line": 552
     },
     {
      "map": "mora",
@@ -115328,7 +115335,7 @@
      "y": 98,
      "name": "Artifact Researcher#new",
      "display": "古物研究员",
-     "line": 610
+     "line": 636
     },
     {
      "map": "mora",
@@ -115336,7 +115343,7 @@
      "y": 82,
      "name": "Artifact Collector#blan",
      "display": "古物收藏家",
-     "line": 1182
+     "line": 1216
     },
     {
      "map": "mora",
@@ -115344,7 +115351,7 @@
      "y": 176,
      "name": "Master Tailor#pa0829",
      "display": "缝纫师傅",
-     "line": 1543
+     "line": 1582
     },
     {
      "map": "mora",
@@ -115352,7 +115359,7 @@
      "y": 177,
      "name": "Pendant Crafter#pa0829",
      "display": "首饰加工师傅",
-     "line": 1636
+     "line": 1680
     },
     {
      "map": "mora",
@@ -115360,11 +115367,11 @@
      "y": 166,
      "name": "Bulberry Westhood#pa0829",
      "display": "巴巴利亚",
-     "line": 1707
+     "line": 1756
     }
    ],
    "modules": {},
-   "sha256": "0d6dcf286cf5bf8608dbfe854b9150a5aa082fc248dafe9b30ce6bb9df84963b"
+   "sha256": "c4e1144e1fdef83285677653a53098c25d6c82713e2c6dbb40a2dff0d74c526c"
   },
   {
    "dlc": "0101",
@@ -177796,7 +177803,9 @@
      "line": 61
     }
    ],
-   "modules": {},
+   "modules": {
+    "0202-9003": "魔神殿 · 扩展接待"
+   },
    "sha256": "27870c728fcaf28d736ce2bbe742e2daa1a2bbf4c4f919eb330218e7987912ec"
   },
   {
@@ -178259,7 +178268,9 @@
      "line": 28
     }
    ],
-   "modules": {},
+   "modules": {
+    "0202-9002": "邪心猎人军事基地 · 训练看板"
+   },
    "sha256": "645e7cef89e7effbbc7fbe0b6f5beffd2159aa96c2b2f0454595270a40e273ef"
   },
   {
@@ -182148,7 +182159,9 @@
    "title": "巴库暴龙湖地图限制",
    "intro": "为 1@ma_b 设置地图规则，包含禁止冰墙。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0202-9006": "巴库暴龙湖 · 禁止冰墙规则"
+   },
    "sha256": "0ca859e9a9498c15358bda141e701861b58f4ef11aad57e2e920395a0618f94b"
   },
   {
@@ -186543,7 +186556,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0202-9004": "幽灵皇宫 · 碎片兑换"
+   },
    "sha256": "47c3a6fd8b896b48cd7511c67db0cda0bc6507d1b423f776eb0a3f443b78daf8"
   },
   {
@@ -186799,7 +186814,9 @@
      "line": 45
     }
    ],
-   "modules": {},
+   "modules": {
+    "0202-9005": "恐怖玩具工厂 · 附魔说明与讨伐"
+   },
    "sha256": "afb7200280d1513f80f29872902baf3a1c9fed84cd409712feb883d74be80fe0"
   },
   {
@@ -189572,7 +189589,9 @@
      "line": 28
     }
    ],
-   "modules": {},
+   "modules": {
+    "0202-9001": "兽人的记忆 · 普隆德拉接待"
+   },
    "sha256": "9575e69e0c94ba709725645ef9b3a722e653238d3df3179facac2705467d0582"
   },
   {
@@ -194797,7 +194816,9 @@
    "title": "钟楼魔物分布",
    "intro": "在 c_tower1、c_tower2、c_tower3 等地图设置飞行魔书、朽魔、巫婆等魔物的刷新位置、数量和间隔。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0203-1037": "钟楼魔物分布"
+   },
    "sha256": "2f35680c6f6b3ea68dc32214aa0f404cf1a96025064eb921cdc5982b6b2ec903"
   },
   {
@@ -194809,7 +194830,9 @@
    "title": "钟塔魔物刷新",
    "intro": "在 c_tower1、c_tower2、c_tower3 等地图设置飞行魔书、朽魔、巫婆等魔物的刷新位置、数量和间隔。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0203-1037": "钟楼魔物分布"
+   },
    "sha256": "f8b48971e72404ae743d2a30c0809300e0cbfc346f9f93ec488a53a9802f1259"
   },
   {
@@ -194905,7 +194928,9 @@
    "title": "幻影迷藏森林",
    "intro": "在幻影迷藏森林（prt_mz03_i）刷新 11 种普通魔物、混沌巴风特和混沌幽灵波利。普通魔物每 30 秒补充。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0203-1044": "幻影迷藏森林"
+   },
    "sha256": "845b1bc9577df1bcfe044658d0fa4fcffbfe5ee422092b354d162517309ecb2a"
   },
   {
@@ -195211,7 +195236,9 @@
    "title": "昆仑野外魔物分布",
    "intro": "在 gon_fild01 设置元宵童子、小花豹、黑蛇等魔物的刷新位置、数量和间隔。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0203-1066": "昆仑野外魔物分布"
+   },
    "sha256": "3ca39bc803d29e0813f46b750f779e16fa3774d95bb0f2d73b98a5c899672070"
   },
   {
@@ -195223,7 +195250,9 @@
    "title": "昆仑野外魔物分布",
    "intro": "在 gon_fild01 设置元宵童子、小花豹、黑蛇等魔物的刷新位置、数量和间隔。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0203-1066": "昆仑野外魔物分布"
+   },
    "sha256": "54b35d95c343c0e59ab1f553fe7f107cdec50c5d11e76a760c29fac9e8840586"
   },
   {
@@ -195235,7 +195264,9 @@
    "title": "休葛尔野外魔物分布",
    "intro": "在 hu_fild01、hu_fild02、hu_fild04 等地图设置诺博斯、黄诺博斯、邪恶向日葵等魔物的刷新位置、数量和间隔。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0203-1067": "休葛尔野外魔物分布"
+   },
    "sha256": "5ecdcc060054558af31bc274696ceeed9682a31d037b43725bb10365dc2ffe2f"
   },
   {
@@ -195247,7 +195278,9 @@
    "title": "毁葛野外 魔物分布",
    "intro": "在 hu_fild01、hu_fild02、hu_fild04 等地图设置诺博斯、黄诺博斯、邪恶向日葵等魔物的刷新位置、数量和间隔。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0203-1067": "休葛尔野外魔物分布"
+   },
    "sha256": "8afddb158435dda16a9b36c891c7719525bc024b5b2af16f2c779f70c0a0b900"
   },
   {
@@ -196041,12 +196074,12 @@
    "status": "formal",
    "reason": "",
    "title": "普隆德拉城堡北门传送",
-   "intro": "普隆德拉北门西侧（153，354）通往城堡（102，20）。城内和城堡内部的传送点由各地图脚本提供。",
+   "intro": "普隆德拉北门西侧（153，354）通往城堡（102，20）。经前厅、中厅可到王座厅与两侧房间，前厅南门通往普隆德拉。",
    "npcs": [],
    "modules": {
     "0203-1096": "普隆德拉城堡北门传送"
    },
-   "sha256": "bba91bbd2bbe661d6260417af92cf07366cff80bfd63f397a372ee0ffff2ee87"
+   "sha256": "356a539b298ff54063d51fa476ff2053eb0f2cdb5b7eaa9d5b369ff3059939bb"
   },
   {
    "dlc": "0203",
@@ -196120,7 +196153,9 @@
      "line": 39
     }
    ],
-   "modules": {},
+   "modules": {
+    "0203-1099": "节日活动事件传送"
+   },
    "sha256": "8f9536e04a929c485b47ca6a8b1e858cb31c326f88aef431512f080291ebf18d"
   },
   {
@@ -196445,7 +196480,9 @@
      "line": 172
     }
    ],
-   "modules": {},
+   "modules": {
+    "0203-1099": "节日活动事件传送"
+   },
    "sha256": "1a21df548eb59031dab1ea05e84bedfd036f1716b05def24f3aa3d7692fd5de8"
   },
   {
@@ -196466,7 +196503,9 @@
      "line": 37
     }
    ],
-   "modules": {},
+   "modules": {
+    "0203-1099": "节日活动事件传送"
+   },
    "sha256": "59dbbb3f6c931003ecfe2f84522f6b8a69efd11fe107771a92f6679d2cce308c"
   },
   {
@@ -196487,7 +196526,9 @@
      "line": 36
     }
    ],
-   "modules": {},
+   "modules": {
+    "0203-1099": "节日活动事件传送"
+   },
    "sha256": "e391bb475537b99f674f81e9918098fb343fab9694b1dc2d470ea21563311575"
   },
   {
@@ -196509,7 +196550,9 @@
      "shared_tile": true
     }
    ],
-   "modules": {},
+   "modules": {
+    "0203-1099": "节日活动事件传送"
+   },
    "sha256": "7b9dc8bfe13dab65fca5dfb70414048e886620b361dfd46374d887d78d6f5cad"
   },
   {
@@ -196530,7 +196573,9 @@
      "line": 31
     }
    ],
-   "modules": {},
+   "modules": {
+    "0203-1099": "节日活动事件传送"
+   },
    "sha256": "090b4a5a54c0a650b3711c096fdec218ce8dcae6d1a7e200f66b9df5f9a7fbda"
   },
   {
@@ -196551,7 +196596,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0203-1099": "节日活动事件传送"
+   },
    "sha256": "0bb031b26dbba98c04e48bcec531c5c2bd3301dafe70c6a981276bfce265f0f3"
   },
   {
@@ -196572,7 +196619,9 @@
      "line": 39
     }
    ],
-   "modules": {},
+   "modules": {
+    "0203-1099": "节日活动事件传送"
+   },
    "sha256": "7a9a8378d72247c9e2c04fcd1afa6793b8af35c93c895f8fe53e243266b9f717"
   },
   {
@@ -196674,7 +196723,7 @@
    "status": "formal",
    "reason": "",
    "title": "转职顾问",
-   "intro": "在 louyang 配置职业互转人员、职业辅导员、完美精炼师傅等 NPC。",
+   "intro": "洛阳的职业互转人员、职业辅导员和精炼师傅提供转职、技能与装备服务。",
    "npcs": [
     {
      "map": "louyang",
@@ -196704,7 +196753,7 @@
    "modules": {
     "0204-1005": "转职顾问"
    },
-   "sha256": "477a47658bfb4a8714cb28fba5e05935925b2b49e52fa279f9842c21239fc316"
+   "sha256": "1cc374753b656b3c94ee65d9add43acbadf00292966a9b6dfe8e114d6f948e3c"
   },
   {
    "dlc": "0204",
@@ -196713,7 +196762,7 @@
    "status": "formal",
    "reason": "",
    "title": "转职大师",
-   "intro": "在 ra_fild12（123，120）与「职业服务员」交谈，可使用转职大服务。",
+   "intro": "职业服务员位于 ra_fild12（123，120），提供转职、转生指引、租赁和技能学习。",
    "npcs": [
     {
      "map": "ra_fild12",
@@ -196727,7 +196776,7 @@
    "modules": {
     "0204-1006": "转职大师"
    },
-   "sha256": "e66c68f983b18ff7aee02434f8c1dae6ce1050013120669f7d356b179b19d065"
+   "sha256": "a4c19f327a51d89cb5c18ce1c91d2d8f4db7e7f609aa25d90f4574c528aad4d6"
   },
   {
    "dlc": "0204",
@@ -196736,7 +196785,7 @@
    "status": "formal",
    "reason": "",
    "title": "转职导师与补给商店",
-   "intro": "在 prontera（155，185）与「转职服务人员」交谈，可使用转职导师与补给商店服务。",
+   "intro": "在 prontera（155，185）找转职服务人员办理转职、咨询转生、学习技能或租赁职业道具。",
    "npcs": [
     {
      "map": "prontera",
@@ -196750,7 +196799,7 @@
    "modules": {
     "0204-1007": "转职导师与补给商店"
    },
-   "sha256": "cc26f02f4372b958b77380af26c85d09a405c176f42284e82371b82310e9f7ec"
+   "sha256": "cc34571cd744e1a3a83a6beea59ab44d248ac6bb8f5e0c657c7094b3bc7b45b1"
   },
   {
    "dlc": "0204",
@@ -196759,7 +196808,7 @@
    "status": "formal",
    "reason": "",
    "title": "技能与属性重置服务",
-   "intro": "重置技能、属性，或同时重置两者。",
+   "intro": "重置助手位于 prt_in（135，29）。单独重置素质或技能需 50 万 Zeny，同时重置两项需 80 万 Zeny。",
    "npcs": [
     {
      "map": "prt_in",
@@ -196773,7 +196822,7 @@
    "modules": {
     "0204-1008": "技能与属性重置服务"
    },
-   "sha256": "4e628f46485509c39f46421b74837e81040feaf20df29c177466d0446fa95446"
+   "sha256": "26f7bdb9fd7d3431ac9488de463f81a3ff28b5ebcfbd7df622c34a6a6e79f1e0"
   },
   {
    "dlc": "0204",
@@ -196805,7 +196854,7 @@
    "status": "formal",
    "reason": "",
    "title": "属性方案切换",
-   "intro": "玩家可以拯救和交换建筑!",
+   "intro": "在 nameless_i（182，193）可免费保存和查看四套配点方案，加载方案按重置素质收费。",
    "npcs": [
     {
      "map": "nameless_i",
@@ -196813,7 +196862,7 @@
      "y": 193,
      "name": "Stats Master#it",
      "display": "属性导师",
-     "line": 36
+     "line": 35
     },
     {
      "map": "ra_fild12",
@@ -196827,7 +196876,7 @@
    "modules": {
     "0204-1010": "属性方案切换"
    },
-   "sha256": "ada52e16ab7024c99235fb316b56d9c4851ea94a160943c46b9f9ea9c8b8df21"
+   "sha256": "1a5919e6224805c782d246976ff01795c65927b06c697e05a8c05f6f8604cfd0"
   },
   {
    "dlc": "0204",
@@ -197079,7 +197128,7 @@
    "status": "formal",
    "reason": "",
    "title": "重置助手",
-   "intro": "在 payon（100，53）与「钓鱼阿伯」交谈，可使用重置助手服务。",
+   "intro": "在 payon（100，53）找钓鱼阿伯金大福。单独重置素质或技能需 50 万 Zeny，同时重置两项需 80 万 Zeny。",
    "npcs": [
     {
      "map": "payon",
@@ -197087,13 +197136,13 @@
      "y": 53,
      "name": "钓鱼阿伯",
      "display": "钓鱼阿伯",
-     "line": 34
+     "line": 33
     }
    ],
    "modules": {
     "0204-1022": "重置助手"
    },
-   "sha256": "d311a1448ef6858ec46254f74ec3efdc06d6f90d82f78c72891a63cd10328643"
+   "sha256": "9717e78d87ae200fdf556ed02f8b440149654e97fd723c0f6210098209d6a2a5"
   },
   {
    "dlc": "0204",
@@ -197185,7 +197234,7 @@
    "status": "formal",
    "reason": "",
    "title": "超级转职服务",
-   "intro": "在 louyang（224，204）与「超级职业服务员」交谈，可使用超级转职服务。",
+   "intro": "超级职业服务员位于 louyang（224，204），提供转职、职业道具租赁及技能学习。",
    "npcs": [
     {
      "map": "louyang",
@@ -197199,7 +197248,7 @@
    "modules": {
     "0204-1027": "超级转职服务"
    },
-   "sha256": "9b8856c5ce8df952f4b05f2c118062edbdb0642b5bd4bb6616176a141ec94f03"
+   "sha256": "099f32aed8d027c9b1da626a65db7e6dfa9a571f8ec3b3d64c41c7ea3a51c4be"
   },
   {
    "dlc": "0204",
@@ -199449,29 +199498,6 @@
   {
    "dlc": "0205",
    "package": "商店交易",
-   "source": "_cro/dlc/0205-merchants/npc/kafras/bank.txt",
-   "status": "off",
-   "reason": "同一命名空间冲突 npc:Banker @ _cro/dlc/0101-zh-cn/npc/custom/etc/bank.txt",
-   "title": "普隆德拉第一银行",
-   "intro": "账号共用的Zeny存取服务。",
-   "npcs": [
-    {
-     "map": "prontera",
-     "x": 132,
-     "y": 217,
-     "name": "Banker",
-     "display": "银行家",
-     "line": 37
-    }
-   ],
-   "modules": {
-    "0205-1001": "普隆德拉第一银行"
-   },
-   "sha256": "ab2df0b63f5b939cb61106460e08b291a64a3507f5ef3d725a1ec697ca6f13d6"
-  },
-  {
-   "dlc": "0205",
-   "package": "商店交易",
    "source": "_cro/dlc/0205-merchants/npc/merchants/accessories_cashshop.txt",
    "status": "formal",
    "reason": "",
@@ -199507,7 +199533,7 @@
      "y": 152,
      "name": "宠物商人",
      "display": "宠物商人",
-     "line": 39,
+     "line": 40,
      "shared_tile": true
     },
     {
@@ -199516,7 +199542,7 @@
      "y": 177,
      "name": "shop#geffen_in_25_177",
      "display": "防御具商人",
-     "line": 40
+     "line": 41
     },
     {
      "map": "geffen_in",
@@ -199524,7 +199550,7 @@
      "y": 177,
      "name": "shop#geffen_in_29_177",
      "display": "武器商人",
-     "line": 41
+     "line": 42
     },
     {
      "map": "izlude",
@@ -199532,7 +199558,7 @@
      "y": 138,
      "name": "shop#izlude_164_138",
      "display": "宠物商人",
-     "line": 43
+     "line": 44
     },
     {
      "map": "izlude",
@@ -199540,7 +199566,7 @@
      "y": 98,
      "name": "水果商人",
      "display": "水果商人",
-     "line": 44
+     "line": 45
     },
     {
      "map": "izlude",
@@ -199548,7 +199574,7 @@
      "y": 92,
      "name": "牛奶商人",
      "display": "牛奶商人",
-     "line": 45
+     "line": 46
     },
     {
      "map": "izlude",
@@ -199556,15 +199582,15 @@
      "y": 99,
      "name": "肉品商人",
      "display": "肉品商人",
-     "line": 46
+     "line": 47
     },
     {
      "map": "izlude_in",
-     "x": 115,
-     "y": 61,
+     "x": 62,
+     "y": 108,
      "name": "itemitm#izlude_in_70",
      "display": "道具商人",
-     "line": 47
+     "line": 48
     },
     {
      "map": "morocc",
@@ -199572,7 +199598,7 @@
      "y": 69,
      "name": "shop#morocc_35_69",
      "display": "商人",
-     "line": 49
+     "line": 50
     },
     {
      "map": "morocc",
@@ -199580,7 +199606,7 @@
      "y": 92,
      "name": "shop#morocc_139_92",
      "display": "商人",
-     "line": 50
+     "line": 51
     },
     {
      "map": "morocc",
@@ -199588,7 +199614,7 @@
      "y": 44,
      "name": "宝石商人",
      "display": "宝石商人",
-     "line": 51
+     "line": 52
     },
     {
      "map": "morocc",
@@ -199596,7 +199622,7 @@
      "y": 102,
      "name": "itemitm#morocc_147_102",
      "display": "道具商人",
-     "line": 52
+     "line": 53
     },
     {
      "map": "morocc",
@@ -199604,7 +199630,7 @@
      "y": 243,
      "name": "itemitm#morocc_151_243",
      "display": "道具商人",
-     "line": 53
+     "line": 54
     },
     {
      "map": "morocc",
@@ -199612,7 +199638,7 @@
      "y": 72,
      "name": "shop#morocc_157_72",
      "display": "肉品商人",
-     "line": 54
+     "line": 55
     },
     {
      "map": "morocc",
@@ -199620,7 +199646,7 @@
      "y": 51,
      "name": "shop#morocc_166_51",
      "display": "宝石商人",
-     "line": 55
+     "line": 56
     },
     {
      "map": "morocc",
@@ -199628,7 +199654,7 @@
      "y": 101,
      "name": "shop#morocc_170_101",
      "display": "搜集品商人",
-     "line": 56
+     "line": 57
     },
     {
      "map": "morocc",
@@ -199636,7 +199662,7 @@
      "y": 250,
      "name": "shop#morocc_206_250",
      "display": "搜集品商人",
-     "line": 57
+     "line": 58
     },
     {
      "map": "morocc",
@@ -199644,7 +199670,7 @@
      "y": 134,
      "name": "shop#morocc_244_134",
      "display": "商人",
-     "line": 58
+     "line": 59
     },
     {
      "map": "morocc",
@@ -199652,7 +199678,7 @@
      "y": 193,
      "name": "shop#morocc_259_193",
      "display": "商人",
-     "line": 59
+     "line": 60
     },
     {
      "map": "morocc",
@@ -199660,7 +199686,7 @@
      "y": 193,
      "name": "shop#morocc_268_193",
      "display": "商人",
-     "line": 60
+     "line": 61
     },
     {
      "map": "morocc",
@@ -199668,7 +199694,7 @@
      "y": 167,
      "name": "shop#morocc_269_167",
      "display": "宠物商人",
-     "line": 61
+     "line": 62
     },
     {
      "map": "payon",
@@ -199676,7 +199702,7 @@
      "y": 124,
      "name": "itemitm#payon_79_124",
      "display": "道具商人",
-     "line": 63
+     "line": 64
     },
     {
      "map": "payon",
@@ -199684,7 +199710,7 @@
      "y": 104,
      "name": "shop#payon_142_104",
      "display": "宠物商人",
-     "line": 64
+     "line": 65
     },
     {
      "map": "payon_in01",
@@ -199692,7 +199718,7 @@
      "y": 51,
      "name": "shop#payon_in01_125_51",
      "display": "武器商人",
-     "line": 65
+     "line": 66
     },
     {
      "map": "payon_in01",
@@ -199700,7 +199726,7 @@
      "y": 51,
      "name": "shop#payon_in01_134_51",
      "display": "防具商人",
-     "line": 66
+     "line": 67
     },
     {
      "map": "payon",
@@ -199708,7 +199734,7 @@
      "y": 116,
      "name": "恋の梦",
      "display": "恋の梦",
-     "line": 68
+     "line": 69
     },
     {
      "map": "morocc",
@@ -199716,7 +199742,7 @@
      "y": 97,
      "name": "shop#morocc_154_97",
      "display": "恋の梦",
-     "line": 69,
+     "line": 70,
      "shared_tile": true
     },
     {
@@ -199725,7 +199751,7 @@
      "y": 169,
      "name": "shop#prontera_147_169",
      "display": "恋の梦",
-     "line": 70,
+     "line": 71,
      "shared_tile": true
     },
     {
@@ -199734,7 +199760,7 @@
      "y": 119,
      "name": "shop#aldebaran_135_119",
      "display": "恋の梦",
-     "line": 71
+     "line": 72
     },
     {
      "map": "prontera",
@@ -199742,7 +199768,7 @@
      "y": 86,
      "name": "shop#prontera_146_86",
      "display": "恋の梦",
-     "line": 72,
+     "line": 73,
      "shared_tile": true
     },
     {
@@ -199751,7 +199777,7 @@
      "y": 169,
      "name": "新职业道具专卖店",
      "display": "新职业道具专卖店",
-     "line": 73
+     "line": 74
     },
     {
      "map": "prontera",
@@ -199759,7 +199785,7 @@
      "y": 174,
      "name": "箭失商人",
      "display": "箭失商人",
-     "line": 74
+     "line": 75
     },
     {
      "map": "prontera",
@@ -199767,7 +199793,7 @@
      "y": 169,
      "name": "精练物品商人",
      "display": "精练物品商人",
-     "line": 75
+     "line": 76
     },
     {
      "map": "prontera",
@@ -199775,7 +199801,7 @@
      "y": 174,
      "name": "宠物道具商人",
      "display": "宠物道具商人",
-     "line": 76,
+     "line": 77,
      "shared_tile": true
     },
     {
@@ -199784,7 +199810,7 @@
      "y": 211,
      "name": "shop#prontera_218_211",
      "display": "宠物商人",
-     "line": 77,
+     "line": 78,
      "shared_tile": true
     },
     {
@@ -199793,7 +199819,7 @@
      "y": 171,
      "name": "单手剑屋",
      "display": "单手剑屋",
-     "line": 78
+     "line": 79
     },
     {
      "map": "prontera",
@@ -199801,7 +199827,7 @@
      "y": 169,
      "name": "短剑屋",
      "display": "短剑屋",
-     "line": 79
+     "line": 80
     },
     {
      "map": "prontera",
@@ -199809,7 +199835,7 @@
      "y": 167,
      "name": "City#prt_136_167",
      "display": "双手剑",
-     "line": 80
+     "line": 81
     },
     {
      "map": "prontera",
@@ -199817,7 +199843,7 @@
      "y": 163,
      "name": "拳套屋",
      "display": "拳套屋",
-     "line": 81
+     "line": 82
     },
     {
      "map": "prontera",
@@ -199825,7 +199851,7 @@
      "y": 165,
      "name": "City#prt_136_165",
      "display": "斧屋",
-     "line": 82
+     "line": 83
     },
     {
      "map": "prontera",
@@ -199833,7 +199859,7 @@
      "y": 163,
      "name": "枪屋",
      "display": "枪屋",
-     "line": 83
+     "line": 84
     },
     {
      "map": "prontera",
@@ -199841,7 +199867,7 @@
      "y": 165,
      "name": "钝器屋",
      "display": "钝器屋",
-     "line": 84
+     "line": 85
     },
     {
      "map": "prontera",
@@ -199849,7 +199875,7 @@
      "y": 167,
      "name": "City#prt_139_167",
      "display": "本屋",
-     "line": 85
+     "line": 86
     },
     {
      "map": "prontera",
@@ -199857,7 +199883,7 @@
      "y": 170,
      "name": "City#prt_139_170",
      "display": "杖屋",
-     "line": 86
+     "line": 87
     },
     {
      "map": "prontera",
@@ -199865,7 +199891,7 @@
      "y": 165,
      "name": "City#prt_133_165",
      "display": "弓屋",
-     "line": 87
+     "line": 88
     },
     {
      "map": "prontera",
@@ -199873,7 +199899,7 @@
      "y": 167,
      "name": "新职业武器1屋",
      "display": "新职业武器1屋",
-     "line": 88
+     "line": 89
     },
     {
      "map": "prontera",
@@ -199881,7 +199907,7 @@
      "y": 171,
      "name": "新职业武器2屋",
      "display": "新职业武器2屋",
-     "line": 89
+     "line": 90
     },
     {
      "map": "prontera",
@@ -199889,7 +199915,7 @@
      "y": 165,
      "name": "武器卡片屋",
      "display": "武器卡片屋",
-     "line": 90
+     "line": 91
     },
     {
      "map": "prontera",
@@ -199897,7 +199923,7 @@
      "y": 165,
      "name": "頭卡片屋",
      "display": "头卡片屋",
-     "line": 91
+     "line": 92
     },
     {
      "map": "prontera",
@@ -199905,7 +199931,7 @@
      "y": 163,
      "name": "鎧卡片屋",
      "display": "铠卡片屋",
-     "line": 92
+     "line": 93
     },
     {
      "map": "prontera",
@@ -199913,7 +199939,7 @@
      "y": 167,
      "name": "盾卡片屋",
      "display": "盾卡片屋",
-     "line": 93
+     "line": 94
     },
     {
      "map": "prontera",
@@ -199921,7 +199947,7 @@
      "y": 165,
      "name": "靴卡片屋",
      "display": "靴卡片屋",
-     "line": 94
+     "line": 95
     },
     {
      "map": "prontera",
@@ -199929,7 +199955,7 @@
      "y": 163,
      "name": "装饰品卡片屋",
      "display": "装饰品卡片屋",
-     "line": 95
+     "line": 96
     },
     {
      "map": "prontera",
@@ -199937,7 +199963,7 @@
      "y": 100,
      "name": "City#prt_144_100",
      "display": "结婚用品",
-     "line": 96
+     "line": 97
     },
     {
      "map": "prontera",
@@ -199945,7 +199971,7 @@
      "y": 160,
      "name": "披肩卡片屋",
      "display": "披肩卡片屋",
-     "line": 97
+     "line": 98
     },
     {
      "map": "yuno",
@@ -199953,7 +199979,7 @@
      "y": 114,
      "name": "shop#yuno_197_114",
      "display": "宠物商人",
-     "line": 101,
+     "line": 102,
      "shared_tile": true
     },
     {
@@ -199962,7 +199988,7 @@
      "y": 123,
      "name": "shop#um_in_160_123",
      "display": "武器商人",
-     "line": 103
+     "line": 104
     },
     {
      "map": "um_in",
@@ -199970,7 +199996,7 @@
      "y": 125,
      "name": "shop#um_in_158_125",
      "display": "防具商人",
-     "line": 104
+     "line": 105
     },
     {
      "map": "um_in",
@@ -199978,7 +200004,7 @@
      "y": 123,
      "name": "itemitm#um_in_103_123",
      "display": "道具商人",
-     "line": 105
+     "line": 106
     },
     {
      "map": "um_in",
@@ -199986,14 +200012,14 @@
      "y": 123,
      "name": "shop#um_in_94_123",
      "display": "水果商人",
-     "line": 106,
+     "line": 107,
      "shared_tile": true
     }
    ],
    "modules": {
     "0205-1003": "各城商人"
    },
-   "sha256": "9bbb2882b8677a2cb1c98980bb196a36ee8461ebdf7ebf0ac806c6dc484c728e"
+   "sha256": "35d54ac573e0cdddaf02e657c0b0bb1764292b43c130b5f4d44a7b87902fb310"
   },
   {
    "dlc": "0205",
@@ -201157,7 +201183,9 @@
    "title": "综合商人商品表",
    "intro": "综合商人 v2.6 的商品及价格。技术支援：熊猫、黑狐上将、Dino9021。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0205-1018": "综合商人商品表"
+   },
    "sha256": "1908a4dffb80a093a925562740aa96c9fb1e695120439b89c3e4f44bad73296a"
   },
   {
@@ -202807,7 +202835,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0205-1018": "综合商人商品表"
+   },
    "sha256": "c372d5af3433e4d1cb54d91f76132a7f58cbcd103994f0f65dc8633e4386ceac"
   },
   {
@@ -203968,7 +203998,7 @@
      "y": 162,
      "name": "告示牌#03",
      "display": "告示牌",
-     "line": 59
+     "line": 60
     },
     {
      "map": "monk_test",
@@ -203976,7 +204006,7 @@
      "y": 162,
      "name": "告示牌#04",
      "display": "告示牌",
-     "line": 60
+     "line": 61
     },
     {
      "map": "monk_test",
@@ -203984,7 +204014,7 @@
      "y": 140,
      "name": "OSC1198#1",
      "display": "OSC1198",
-     "line": 68
+     "line": 69
     },
     {
      "map": "monk_test",
@@ -203992,7 +204022,7 @@
      "y": 140,
      "name": "OSC1127#1",
      "display": "OSC1127",
-     "line": 69
+     "line": 70
     },
     {
      "map": "monk_test",
@@ -204000,7 +204030,7 @@
      "y": 148,
      "name": "神秘的考古員#1",
      "display": "神秘的考古员",
-     "line": 70
+     "line": 71
     },
     {
      "map": "monk_test",
@@ -204008,7 +204038,7 @@
      "y": 132,
      "name": "神殿裝備管理員#1",
      "display": "神殿装备管理员",
-     "line": 71
+     "line": 72
     },
     {
      "map": "monk_test",
@@ -204016,7 +204046,7 @@
      "y": 136,
      "name": "幻影裝備附魔#1",
      "display": "幻影装备附魔",
-     "line": 72
+     "line": 73
     },
     {
      "map": "monk_test",
@@ -204024,7 +204054,7 @@
      "y": 161,
      "name": "幻覺裝備改造#1",
      "display": "幻觉装备改造",
-     "line": 73
+     "line": 74
     },
     {
      "map": "monk_test",
@@ -204032,7 +204062,7 @@
      "y": 140,
      "name": "古代奧丁附魔#1",
      "display": "古代奥丁附魔",
-     "line": 74
+     "line": 75
     },
     {
      "map": "monk_test",
@@ -204040,7 +204070,7 @@
      "y": 144,
      "name": "古城諮詢考古員#1",
      "display": "古城咨询考古员",
-     "line": 75
+     "line": 76
     },
     {
      "map": "monk_test",
@@ -204048,7 +204078,7 @@
      "y": 142,
      "name": "邦茲",
      "display": "邦兹",
-     "line": 76
+     "line": 77
     },
     {
      "map": "monk_test",
@@ -204056,7 +204086,7 @@
      "y": 148,
      "name": "黑鬍鬚喬#1",
      "display": "黑胡须乔",
-     "line": 77
+     "line": 78
     },
     {
      "map": "monk_test",
@@ -204064,7 +204094,7 @@
      "y": 152,
      "name": "梅林#1",
      "display": "梅林",
-     "line": 78
+     "line": 79
     },
     {
      "map": "monk_test",
@@ -204072,7 +204102,7 @@
      "y": 131,
      "name": "墮落天使",
      "display": "堕落天使",
-     "line": 79
+     "line": 80
     },
     {
      "map": "monk_test",
@@ -204080,7 +204110,7 @@
      "y": 131,
      "name": "墮落天使#1",
      "display": "堕落天使",
-     "line": 80
+     "line": 81
     },
     {
      "map": "monk_test",
@@ -204088,7 +204118,7 @@
      "y": 156,
      "name": "文物強化師#1",
      "display": "文物强化师",
-     "line": 81
+     "line": 82
     },
     {
      "map": "monk_test",
@@ -204096,7 +204126,7 @@
      "y": 166,
      "name": "光明匠人#1",
      "display": "光明匠人",
-     "line": 82
+     "line": 83
     },
     {
      "map": "monk_test",
@@ -204104,7 +204134,7 @@
      "y": 166,
      "name": "古物匠人#1",
      "display": "古物匠人",
-     "line": 83
+     "line": 90
     },
     {
      "map": "monk_test",
@@ -204112,7 +204142,7 @@
      "y": 166,
      "name": "古物研究員#1",
      "display": "古物研究员",
-     "line": 84
+     "line": 97
     },
     {
      "map": "monk_test",
@@ -204120,7 +204150,7 @@
      "y": 146,
      "name": "巴巴利亞#1",
      "display": "巴巴利亚",
-     "line": 85
+     "line": 104
     },
     {
      "map": "monk_test",
@@ -204128,7 +204158,7 @@
      "y": 154,
      "name": "首飾加工師傅#1",
      "display": "首饰加工师傅",
-     "line": 86
+     "line": 111
     },
     {
      "map": "monk_test",
@@ -204136,7 +204166,7 @@
      "y": 150,
      "name": "縫紉師傅#1",
      "display": "缝纫师傅",
-     "line": 87
+     "line": 118
     },
     {
      "map": "monk_test",
@@ -204144,7 +204174,7 @@
      "y": 132,
      "name": "MARS_01#1",
      "display": "MARS_01",
-     "line": 88
+     "line": 125
     },
     {
      "map": "monk_test",
@@ -204152,7 +204182,7 @@
      "y": 160,
      "name": "量產型查理斯頓#1",
      "display": "量产型查理斯顿",
-     "line": 89
+     "line": 126
     },
     {
      "map": "monk_test",
@@ -204160,7 +204190,7 @@
      "y": 136,
      "name": "綿綿島附魔師",
      "display": "绵绵岛附魔师",
-     "line": 90
+     "line": 127
     },
     {
      "map": "monk_test",
@@ -204168,7 +204198,7 @@
      "y": 156,
      "name": "肯特#1",
      "display": "肯特",
-     "line": 91
+     "line": 128
     },
     {
      "map": "monk_test",
@@ -204176,7 +204206,7 @@
      "y": 154,
      "name": "迷惘的思念#1",
      "display": "迷惘的思念",
-     "line": 92
+     "line": 129
     },
     {
      "map": "monk_test",
@@ -204184,7 +204214,7 @@
      "y": 152,
      "name": "時光工匠#1",
      "display": "时光工匠",
-     "line": 93
+     "line": 130
     },
     {
      "map": "monk_test",
@@ -204192,7 +204222,7 @@
      "y": 150,
      "name": "飾品研究員",
      "display": "饰品研究员",
-     "line": 94
+     "line": 131
     },
     {
      "map": "monk_test",
@@ -204200,7 +204230,7 @@
      "y": 142,
      "name": "戰魂研究師",
      "display": "战魂研究师",
-     "line": 95
+     "line": 132
     },
     {
      "map": "monk_test",
@@ -204208,7 +204238,7 @@
      "y": 144,
      "name": "強化附魔人員",
      "display": "强化附魔人员",
-     "line": 96
+     "line": 133
     },
     {
      "map": "monk_test",
@@ -204216,7 +204246,7 @@
      "y": 146,
      "name": "RWC飾品工匠",
      "display": "RWC饰品工匠",
-     "line": 97
+     "line": 134
     },
     {
      "map": "monk_test",
@@ -204224,7 +204254,7 @@
      "y": 128,
      "name": "候軋#1",
      "display": "候轧",
-     "line": 98
+     "line": 135
     },
     {
      "map": "monk_test",
@@ -204232,7 +204262,7 @@
      "y": 128,
      "name": "古物收藏家#1",
      "display": "古物收藏家",
-     "line": 101
+     "line": 138
     },
     {
      "map": "monk_test",
@@ -204240,13 +204270,13 @@
      "y": 128,
      "name": "班尼",
      "display": "班尼",
-     "line": 102
+     "line": 145
     }
    ],
    "modules": {
     "0205-1072": "套装商店"
    },
-   "sha256": "368a8e916b1143c5017363294450f24491fd72e5d67923ac8e346af22824b4eb"
+   "sha256": "b7f05a098e2f2b1e5d0bbbfbec52519ac21b4b7c33cb6d7a5d0c55e042cb2eef"
   },
   {
    "dlc": "0205",
@@ -204520,7 +204550,9 @@
      "line": 1685
     }
    ],
-   "modules": {},
+   "modules": {
+    "0205-1076": "股票市场"
+   },
    "sha256": "d6252e4caf50bd4a3cbefded61b48eb9dab260f34a92e1338e80147b7a6e2c3c"
   },
   {
@@ -204532,7 +204564,9 @@
    "title": "股票交易",
    "intro": "提供 F_SINIAN_STOCK_PRICE、F_SINIAN_STOCK 等函数，供其他脚本调用股票交易相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0205-1076": "股票市场"
+   },
    "sha256": "4c4549e9cfc7b95a4b1e7b8a916dfd9f03b6fc9283dcee714f8de39fe675879b"
   },
   {
@@ -204994,7 +205028,9 @@
    "title": "武器自动属性",
    "intro": "在OnPCDamageEvent时触发武器自动属性。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0206-1007": "武器自动属性"
+   },
    "sha256": "92a7c7ef744ddcd148c07d3a07f7e92917419e372d8727524ed8d0f0d9e166a7"
   },
   {
@@ -205006,7 +205042,9 @@
    "title": "武器属性自动切换白名单",
    "intro": "根据道具类型和白名单判断武器能否自动切换属性。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0206-1007": "武器自动属性"
+   },
    "sha256": "28ca1987281c74fa2d55b55d68783e5dc8564aa9473dd53cdbe37e90bf0e4d97"
   },
   {
@@ -205055,7 +205093,9 @@
    "title": "卡册奖励函数",
    "intro": "道具脚本调用 F_转蛋 并传入转蛋编号，按对应奖池抽取卡魂碎片或卡片等物品。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0206-1015": "收藏家卡册"
+   },
    "sha256": "1222f6ac2055dc674bdc95e2ab829dfef3642b37680e405e6a7b74cc4ffa8313"
   },
   {
@@ -205190,7 +205230,9 @@
      "line": 40
     }
    ],
-   "modules": {},
+   "modules": {
+    "0206-1015": "收藏家卡册"
+   },
    "sha256": "733f36487ae90cf3cbebdc362a19aca19633aa38902e1d78cdecc50530c89234"
   },
   {
@@ -205322,7 +205364,9 @@
    "title": "斗志装备附魔",
    "intro": "提供 Fightingspirit 等函数，供其他脚本调用斗志装备附魔相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0206-1022": "斗志装备附魔"
+   },
    "sha256": "01b47755834d0e6a4af4d035bca420e63aad7bf462324914bfaf6e134820e2e0"
   },
   {
@@ -205357,7 +205401,9 @@
      "line": 28
     }
    ],
-   "modules": {},
+   "modules": {
+    "0206-1024": "突破附魔"
+   },
    "sha256": "da1c70f51efe74df7adc7e70187a922124ffc574bd797a9e5fe111ce55e6b7fa"
   },
   {
@@ -205369,7 +205415,9 @@
    "title": "凯撒祝福附魔",
    "intro": "提供 Kaiser 等函数，供其他脚本调用凯撒祝福附魔相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0206-1025": "凯撒祝福附魔"
+   },
    "sha256": "d49c35003a4779c905e2b3e2b69c2f8b0aef72b3b6d6f467b3f31a1e2490569a"
   },
   {
@@ -205560,7 +205608,9 @@
    "title": "幻象装备附魔",
    "intro": "提供 RS26 等函数，供其他脚本调用幻象装备附魔相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0206-1037": "幻象装备附魔"
+   },
    "sha256": "15e91cecbcbafecc1a28802f3736385f4b8637e7eb691b408557c51c3df24add"
   },
   {
@@ -205612,12 +205662,12 @@
    "status": "formal",
    "reason": "",
    "title": "穆拉村附魔",
-   "intro": "提供 moraenc、moraenc2、moraenc3 等函数，供其他脚本调用穆拉村附魔相关功能。",
+   "intro": "为力量守护者补充三个职业的十二件铠甲和饰品，为古物研究员提供原位附魔与重置。",
    "npcs": [],
    "modules": {
     "0206-1041": "穆拉村附魔"
    },
-   "sha256": "5a9849a7ccffb0b1a98c9bad1ed24144d6ad6665a8270ce8291488d03c5c075c"
+   "sha256": "d248c7cc9f6d0ecfd23d92ea587da62166d7c266c73bed4ff89c5b9c17da1a24"
   },
   {
    "dlc": "0206",
@@ -205898,7 +205948,9 @@
    "title": "装备鉴定",
    "intro": "在OnPCIdentifyFilter、OnPCIdentifyEvent时触发装备鉴定。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0206-1055": "装备鉴定"
+   },
    "sha256": "c55345c401723657a94805657ece6b2d89b87226a3aac6d4c1ed620454c75200"
   },
   {
@@ -206033,7 +206085,9 @@
      "line": 28
     }
    ],
-   "modules": {},
+   "modules": {
+    "0206-1061": "打洞脚本"
+   },
    "sha256": "ec073ebc722f9f2a0ec9e9e5f993334a2f508b72880cdce2b84e3baf4e8b0d85"
   },
   {
@@ -206054,7 +206108,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0206-1062": "装备打孔"
+   },
    "sha256": "537c7934800ef4c12f91bafe33a4260a3fa7c5957b4cc93e42e00d92ec0a2889"
   },
   {
@@ -206150,7 +206206,9 @@
    "title": "放大镜鉴定",
    "intro": "提供 recording、Ldentify、F_Npc99Max_MagnifierApply 等函数，供其他脚本调用放大镜鉴定相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0206-1067": "放大镜鉴定"
+   },
    "sha256": "fbec42e89c76b16dec79573aa688090df9404e6b5f3711fcba92d7c664b64873"
   },
   {
@@ -206665,7 +206723,9 @@
      "line": 32
     }
    ],
-   "modules": {},
+   "modules": {
+    "0206-1091": "自动防具改造模块"
+   },
    "sha256": "ee9aa00d07922c5b26e5c89300359a59406c8726098e018417a3d535621122a0"
   },
   {
@@ -206677,7 +206737,9 @@
    "title": "贤者的遗产强化魔方",
    "intro": "通过 Transform_Equip 函数处理强化魔方的装备转换，按目标装备检查改造条件。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0206-1091": "自动防具改造模块"
+   },
    "sha256": "b29a5efba8a03ec2bcde4943a003cbaadc7513cb427ed1daf45dfcac642df5e7"
   },
   {
@@ -206689,7 +206751,9 @@
    "title": "幻觉武器改造装置",
    "intro": "通过 Auto_Illusion_ 函数处理幻觉武器改造，按物理或魔法路线应用对应的改造效果。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0206-1091": "自动防具改造模块"
+   },
    "sha256": "a5223ab214809defc3e27720a1693dddfe9f4bc9695d338532a943759ee57516"
   },
   {
@@ -206733,7 +206797,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0206-1093": "特殊精炼"
+   },
    "sha256": "3b4cb4d493ab2657d4f85f9aaf2d6ea76191bd54b587c0dc3e8b699957f265b2"
   },
   {
@@ -206755,7 +206821,9 @@
      "shared_tile": true
     }
    ],
-   "modules": {},
+   "modules": {
+    "0206-1094": "时光靴附魔"
+   },
    "sha256": "8d583807628325ad00f0727826196e2bd9d469ee56d039e378e9ffe46ac77ede"
   },
   {
@@ -206776,7 +206844,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0206-1094": "时光靴附魔"
+   },
    "sha256": "f197c3e67c0f3d426ccf2fe09d78fff38b6c278487807d4a04bec7a0b2bef5b7"
   },
   {
@@ -206797,7 +206867,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0206-1095": "灰狼装备附魔"
+   },
    "sha256": "ab14b9c463cdc552a2e551ed02d8ace1a3a79b4fd20469dc262b4e45271cdb31"
   },
   {
@@ -206809,7 +206881,9 @@
    "title": "灰狼装备评级",
    "intro": "通过 Consecrate_Weapon 处理灰狼装备评级，按装备编号选择对应的评级规则。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0206-1095": "灰狼装备附魔"
+   },
    "sha256": "c4ee8c3a185655ddeb3196eb9af5e30da1f5c73294d9dd48715d68490f73c238"
   },
   {
@@ -206821,7 +206895,9 @@
    "title": "欺诈别墅武器附魔",
    "intro": "提供欺诈别墅武器附魔服务，按所选装备检查附魔条件并处理材料。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0206-1095": "灰狼装备附魔"
+   },
    "sha256": "b21657b6f1263b1ed8eb498d08075b1b0299bc21357ad2595f5d1c152b0b0a4c"
   },
   {
@@ -206920,101 +206996,6 @@
     "0206-1100": "绵绵岛武器附魔"
    },
    "sha256": "8757ab32f78f03eba4e22fab1e94c17a04587c2b3770f0a5eb6bdbeb36313e99"
-  },
-  {
-   "dlc": "0206",
-   "package": "装备强化",
-   "source": "_cro/dlc/0206-equipment/npc/re/merchants/mora.txt",
-   "status": "off",
-   "reason": "同一命名空间冲突 function:F_Mora_Enchant @ _cro/dlc/0101-zh-cn/npc/re/merchants/enchan_mora.txt",
-   "title": "穆拉古物兑换与附魔",
-   "intro": "[官方转换] 使用穆拉硬币为各类装备附魔。[Euphy]",
-   "npcs": [
-    {
-     "map": "mora",
-     "x": 88,
-     "y": 89,
-     "name": "秘密的守护者#pa082",
-     "display": "秘密的守护者",
-     "line": 42
-    },
-    {
-     "map": "mora",
-     "x": 96,
-     "y": 74,
-     "name": "遗迹大师#pa0829",
-     "display": "遗迹大师",
-     "line": 163
-    },
-    {
-     "map": "mora",
-     "x": 104,
-     "y": 76,
-     "name": "遗迹守护#p",
-     "display": "遗迹守护",
-     "line": 342
-    },
-    {
-     "map": "mora",
-     "x": 99,
-     "y": 93,
-     "name": "遗迹工匠#pa0829",
-     "display": "遗迹工匠",
-     "line": 415
-    },
-    {
-     "map": "mora",
-     "x": 152,
-     "y": 97,
-     "name": "权利监护者#pa082",
-     "display": "权利监护者",
-     "line": 547
-    },
-    {
-     "map": "mora",
-     "x": 148,
-     "y": 98,
-     "name": "遗迹研究员#new",
-     "display": "遗迹研究员",
-     "line": 618
-    },
-    {
-     "map": "mora",
-     "x": 124,
-     "y": 82,
-     "name": "遗迹收藏家#blan",
-     "display": "遗迹收藏家",
-     "line": 1190
-    },
-    {
-     "map": "mora",
-     "x": 105,
-     "y": 176,
-     "name": "裁缝大师#pa0829",
-     "display": "裁缝大师",
-     "line": 1543
-    },
-    {
-     "map": "mora",
-     "x": 123,
-     "y": 177,
-     "name": "坠饰工匠#pa0829",
-     "display": "坠饰工匠",
-     "line": 1635
-    },
-    {
-     "map": "mora",
-     "x": 134,
-     "y": 166,
-     "name": "巴宝莉 维斯特伍德#pa0829",
-     "display": "巴宝莉 维斯特伍德",
-     "line": 1705
-    }
-   ],
-   "modules": {
-    "0206-1101": "穆拉古物兑换与附魔"
-   },
-   "sha256": "ac78386a30ac85c08edcb561cd8b3ad6874b31f1ee55b364a2b7dc734518bb45"
   },
   {
    "dlc": "0206",
@@ -207209,7 +207190,9 @@
    "title": "第 8 章头饰制作",
    "intro": "通过 head_ep8 商店展示本章的时装头饰配方，按所选头饰核对材料并制作成品。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0207-1005": "章节头饰制作目录"
+   },
    "sha256": "f23fd6cb8060202186d6241811172032df96cc1e3953aca586c81a1103b2b6f5"
   },
   {
@@ -207221,7 +207204,9 @@
    "title": "第 11 章头饰制作",
    "intro": "通过 head_ep11 商店展示本章的时装头饰配方，按所选头饰核对材料并制作成品。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0207-1005": "章节头饰制作目录"
+   },
    "sha256": "8ac28e98bb1dc5c469e1dae10d1b5d617beea0ec820a497ca1ad4baeaa7b12d5"
   },
   {
@@ -207242,7 +207227,9 @@
      "line": 28
     }
    ],
-   "modules": {},
+   "modules": {
+    "0207-1005": "章节头饰制作目录"
+   },
    "sha256": "1873b6dd80dee10642ae3fa1fd26374609988d06a4e99c9e185b97441660b0b0"
   },
   {
@@ -207254,7 +207241,9 @@
    "title": "第 10 章头饰制作",
    "intro": "通过 head_ep10 商店展示本章的时装头饰配方，按所选头饰核对材料并制作成品。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0207-1005": "章节头饰制作目录"
+   },
    "sha256": "6069a14a6d0574d552c240d9f86d5896f3457c96ef6df6896bb606bbd449c7b5"
   },
   {
@@ -207266,7 +207255,9 @@
    "title": "第 13 章头饰制作",
    "intro": "通过 head_ep13 商店展示本章的时装头饰配方，按所选头饰核对材料并制作成品。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0207-1005": "章节头饰制作目录"
+   },
    "sha256": "401bfde88746551af715cc6abb6cb74935eda57e8f7423cec3ecbf96ba1f327d"
   },
   {
@@ -207278,7 +207269,9 @@
    "title": "第 12 章头饰制作",
    "intro": "通过 head_ep12 商店展示本章的时装头饰配方，按所选头饰核对材料并制作成品。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0207-1005": "章节头饰制作目录"
+   },
    "sha256": "0b51682267becc0252fcb39d9906e4d0574400f52be65f5331e905ce08fc65c6"
   },
   {
@@ -207290,7 +207283,9 @@
    "title": "装备制作",
    "intro": "提供 F_SINIAN_CRAFT、F_SINIAN_PLAIN_MATERIAL 等函数，供其他脚本调用装备制作相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0207-1006": "装备制作"
+   },
    "sha256": "e167dcbaab8ee20f5fcfbaa1968eef0109fc00dd361aa2a0abba0720f5e94c7f"
   },
   {
@@ -207302,7 +207297,9 @@
    "title": "装备制作配方",
    "intro": "通过 OnInit 事件处理装备制作配方。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0207-1006": "装备制作"
+   },
    "sha256": "68f0c2c35a190cf54bbf42d36b0e41926de48f6cc774b61bede91c399531d1e5"
   },
   {
@@ -207346,7 +207343,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0207-1009": "头饰选购"
+   },
    "sha256": "890503aa1b58a2f7bb624d41f43bf338b64e07dac84c5d95fda99675d5606eb7"
   },
   {
@@ -207367,7 +207366,9 @@
      "line": 30
     }
    ],
-   "modules": {},
+   "modules": {
+    "0207-1009": "头饰选购"
+   },
    "sha256": "2134968f0d451ec735442b21f0999ce400938733aadb05ef25e52366c5fee1c7"
   },
   {
@@ -207388,7 +207389,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0207-1009": "头饰选购"
+   },
    "sha256": "5bbeb174165995e9cae110e319c2efa045122d20bef5dd9825d510a1c9d51059"
   },
   {
@@ -207409,7 +207412,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0207-1009": "头饰选购"
+   },
    "sha256": "011cb21d8a9d775c929b6908c5b103b0197942be44fc0b1c2308418c7f9f0b45"
   },
   {
@@ -207430,7 +207435,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0207-1009": "头饰选购"
+   },
    "sha256": "eeb2883627ad372da27f75c88030d91d5f547d71980b01dff597f34e8244aba8"
   },
   {
@@ -207451,7 +207458,9 @@
      "line": 36
     }
    ],
-   "modules": {},
+   "modules": {
+    "0207-1010": "GF头饰制作脚本主函数"
+   },
    "sha256": "939ce888480c7c7e9dd565af383582b9c38869662a5d03ce9ca62f5b416ac6ac"
   },
   {
@@ -208140,7 +208149,9 @@
      "line": 34
     }
    ],
-   "modules": {},
+   "modules": {
+    "0207-1036": "头饰制作"
+   },
    "sha256": "1e116f680320ee5c9786b77a82e8e73bd116fe90737c17fcae538217cf352dd4"
   },
   {
@@ -208683,7 +208694,9 @@
      "line": 2142
     }
    ],
-   "modules": {},
+   "modules": {
+    "0208-1001": "普隆德拉镜像城镇（一）"
+   },
    "sha256": "b728eb576b6b666d5ac128e804c703c5b6a6adb089a80393596560936c20288c"
   },
   {
@@ -208744,7 +208757,9 @@
      "line": 1285
     }
    ],
-   "modules": {},
+   "modules": {
+    "0208-1001": "普隆德拉镜像城镇（一）"
+   },
    "sha256": "697ed5abc61f0d40299b1f3e951903b2ec2e41f595e3f5bf793fac8f7a8b6f6f"
   },
   {
@@ -208893,7 +208908,9 @@
      "line": 2494
     }
    ],
-   "modules": {},
+   "modules": {
+    "0208-1001": "普隆德拉镜像城镇（一）"
+   },
    "sha256": "ad666001810da1c1026ec15436b96de3cc0563583233d1c83763217acadcec0b"
   },
   {
@@ -208964,29 +208981,6 @@
     "0208-1004": "青铜圣衣发放处"
    },
    "sha256": "ac4faf2cb7c8ec4b93e654fbce41df540ca8348cbf19abf4531d5d75fc0d215a"
-  },
-  {
-   "dlc": "0208",
-   "package": "自定义任务",
-   "source": "_cro/dlc/0208-quests/npc/other/walking_granny_npc.txt",
-   "status": "off",
-   "reason": "同一命名空间冲突 npc:Old Woman @ _cro/dlc/0101-zh-cn/npc/custom/quests/berzebub.txt",
-   "title": "老奶奶的卡片委托",
-   "intro": "老奶奶只受理基本等级为 20 的角色的委托，收齐指定材料后可获得卡片。",
-   "npcs": [
-    {
-     "map": "prontera",
-     "x": 165,
-     "y": 178,
-     "name": "Old Woman",
-     "display": "老奶奶",
-     "line": 33
-    }
-   ],
-   "modules": {
-    "0208-1005": "老奶奶的卡片委托"
-   },
-   "sha256": "b40c55fde791e2b9c143cf0881d4f8d9584b73a233d39899410a54cf15ab95cd"
   },
   {
    "dlc": "0208",
@@ -209297,29 +209291,6 @@
   {
    "dlc": "0208",
    "package": "自定义任务",
-   "source": "_cro/dlc/0208-quests/npc/quests/berzebub.txt",
-   "status": "formal",
-   "reason": "",
-   "title": "贝雷杰卡片任务",
-   "intro": "向戴贝雷帽的老奶奶交付清单中的材料，换取指定卡片。",
-   "npcs": [
-    {
-     "map": "prontera",
-     "x": 142,
-     "y": 228,
-     "name": "戴贝雷帽的老奶奶",
-     "display": "戴贝雷帽的老奶奶",
-     "line": 35
-    }
-   ],
-   "modules": {
-    "0208-1008": "贝雷杰卡片任务"
-   },
-   "sha256": "74d8d119b81ba02c957dd1065d49dc494abf8f42d86cb515391d8010334297fb"
-  },
-  {
-   "dlc": "0208",
-   "package": "自定义任务",
    "source": "_cro/dlc/0208-quests/npc/quests/bloodybranchquest.txt",
    "status": "formal",
    "reason": "",
@@ -209403,7 +209374,9 @@
      "line": 33
     }
    ],
-   "modules": {},
+   "modules": {
+    "0208-1013": "任务完成券"
+   },
    "sha256": "8d03b7cb80499b31e465eaf4e646577ba17caaf864d13cafae2b706f892c3fd1"
   },
   {
@@ -209611,7 +209584,9 @@
      "line": 32
     }
    ],
-   "modules": {},
+   "modules": {
+    "0208-1019": "黄金圣衣"
+   },
    "sha256": "036c0cc8685bbf68e43641b9613b827f8dc4901f31aff547d70d9a07768918bb"
   },
   {
@@ -209746,7 +209721,9 @@
      "line": 52
     }
    ],
-   "modules": {},
+   "modules": {
+    "0208-1025": "神器觉醒与神之印记"
+   },
    "sha256": "c8098a1f791e0ca6d3c4120c1a43bea0a8d551b836100a6adfc81b5187a539fc"
   },
   {
@@ -212526,7 +212503,9 @@
      "shared_tile": true
     }
    ],
-   "modules": {},
+   "modules": {
+    "0208-1029": "为英雄的宴会"
+   },
    "sha256": "228fca68754c2c0e632a63bc8745cbc3f0b8bbada29b0302da418211c5d62300"
   },
   {
@@ -212993,7 +212972,9 @@
      "line": 31
     }
    ],
-   "modules": {},
+   "modules": {
+    "0208-1040": "伊甸园86-90级任务公告板"
+   },
    "sha256": "db4573c7b7f7379397de1a97bb7c79df660af73456446677db202d6601e3c7ba"
   },
   {
@@ -213014,7 +212995,9 @@
      "line": 31
     }
    ],
-   "modules": {},
+   "modules": {
+    "0208-1040": "伊甸园86-90级任务公告板"
+   },
    "sha256": "c47e1d321f641a17cf52dd2b1ea4706844b55df2bd89f75b57bd4356ebf50d33"
   },
   {
@@ -216285,7 +216268,7 @@
    "status": "formal",
    "reason": "",
    "title": "巧匠宝箱",
-   "intro": "通过普隆德拉的传送点进入宝箱游戏室。每局收取 100,000 金币，脚本记录最佳成绩及达成者。",
+   "intro": "普隆德拉（139，150）进入大厅，找狡猾的克雷格花 100,000 Zeny 开局。",
    "npcs": [
     {
      "map": "prt_in",
@@ -216293,13 +216276,45 @@
      "y": 29,
      "name": "Crafty Kreg",
      "display": "狡猾的克雷格",
-     "line": 40
+     "line": 38
+    },
+    {
+     "map": "prt_in",
+     "x": 124,
+     "y": 33,
+     "name": "巧匠宝箱#1",
+     "display": "巧匠宝箱",
+     "line": 160
+    },
+    {
+     "map": "prt_in",
+     "x": 127,
+     "y": 33,
+     "name": "巧匠宝箱#2",
+     "display": "巧匠宝箱",
+     "line": 165
+    },
+    {
+     "map": "prt_in",
+     "x": 130,
+     "y": 33,
+     "name": "巧匠宝箱#3",
+     "display": "巧匠宝箱",
+     "line": 166
+    },
+    {
+     "map": "prt_in",
+     "x": 130,
+     "y": 26,
+     "name": "巧匠宝箱#4",
+     "display": "巧匠宝箱",
+     "line": 167
     }
    ],
    "modules": {
     "0209-1013": "巧匠宝箱"
    },
-   "sha256": "7d0a8ca7bde40dde1c6578dbb69796583629a0798f8eecb9650e1c2bdf7c13dc"
+   "sha256": "e8b851158f1255fc73896aaef2c28829e83eecbf53548c98138665d91d96a284"
   },
   {
    "dlc": "0209",
@@ -216421,7 +216436,9 @@
    "title": "城堡投资管理",
    "intro": "提供 WoES3Pl_EditInv 等函数，供其他脚本调用城堡投资管理相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0210-1004": "城堡投资管理"
+   },
    "sha256": "642fc8f9fd18d26394a0b56662cae7d3a10a54eeae7a0fbac2ddaaf6fe704dc2"
   },
   {
@@ -216433,7 +216450,9 @@
    "title": "城堡归属管理",
    "intro": "提供 WoES3Pl_ChangeOwnership 等函数，供其他脚本调用城堡归属管理相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0210-1004": "城堡投资管理"
+   },
    "sha256": "9e73b58c959496962e30012534b38952e453d81095e02ceef273ca8a59a5fae8"
   },
   {
@@ -216445,7 +216464,9 @@
    "title": "城堡归属查询",
    "intro": "提供 WoES3Pl_CastleOwnership 等函数，供其他脚本调用城堡归属查询相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0210-1004": "城堡投资管理"
+   },
    "sha256": "d7ce334d947b315293c0ea8a527b36d6755b769c4992df0b559fc988a0a6a8ff"
   },
   {
@@ -216485,7 +216506,9 @@
    "title": "华丽金属击破排行",
    "intro": "提供 WoES3Pl_EmpBL 等函数，供其他脚本调用华丽金属击破排行相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0210-1007": "华丽金属击破排行"
+   },
    "sha256": "54f50d87c26ae78ac1a971423d5d14e6f96382389f666accd5bd378ff37bd3ec"
   },
   {
@@ -216520,7 +216543,9 @@
    "title": "公会银行",
    "intro": "提供 WoES3Pl_GBank 等函数，供其他脚本调用公会银行相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0210-1007": "华丽金属击破排行"
+   },
    "sha256": "9e97cccab1e1d0273baae9f91355817198ac84304dc7b71b42585c4ce8bf9cf3"
   },
   {
@@ -216555,7 +216580,9 @@
    "title": "公会信息",
    "intro": "提供 WoES3Pl_GuildInfo 等函数，供其他脚本调用公会信息相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0210-1007": "华丽金属击破排行"
+   },
    "sha256": "d72de1a6673ba02fb22beea8851904739b5b2e9b137ef7eb67ccf93c024b5665"
   },
   {
@@ -216567,7 +216594,9 @@
    "title": "公会信箱",
    "intro": "提供 WoES3Pl_GMail 等函数，供其他脚本调用公会信箱相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0210-1007": "华丽金属击破排行"
+   },
    "sha256": "b8710741a2846f56feacef63ee0c823efd3bcf205f472b9baf08caf479ce70f4"
   },
   {
@@ -216593,7 +216622,9 @@
    "title": "公会会长变更",
    "intro": "提供 WoES3Pl_GMaster 等函数，供其他脚本调用公会会长变更相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0210-1007": "华丽金属击破排行"
+   },
    "sha256": "66181c0589695280375b8d20d0503d2c8a0a632289d033fdd0fb0fc1ec29d14f"
   },
   {
@@ -216628,7 +216659,9 @@
    "title": "公会招募",
    "intro": "提供 WoES3Pl_GuildRecruit 等函数，供其他脚本调用公会招募相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0210-1007": "华丽金属击破排行"
+   },
    "sha256": "3237cbfd7a93c6fce1eb566ea8fee308f2af6e700e4182a83a7b1c7c83b643f5"
   },
   {
@@ -216640,7 +216673,9 @@
    "title": "公会仓库",
    "intro": "提供 WoES3Pl_GStore 等函数，供其他脚本调用公会仓库相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0210-1007": "华丽金属击破排行"
+   },
    "sha256": "9197ed679713dbf27d67bdafeab0e80f9f559819207169f3788963ebdb2f1499"
   },
   {
@@ -217079,7 +217114,9 @@
      "line": 284
     }
    ],
-   "modules": {},
+   "modules": {
+    "0210-1007": "华丽金属击破排行"
+   },
    "sha256": "c8c167abfbf38050150edadf5943f8f64e2447b139d72a0a00e3bbad7699e820"
   },
   {
@@ -217899,7 +217936,9 @@
      "line": 28
     }
    ],
-   "modules": {},
+   "modules": {
+    "0212-1007": "新手卡"
+   },
    "sha256": "ab0d78850b34291ba97e7a0443a191c99f2d9db3ed4b1c653dd5188079d034c8"
   },
   {
@@ -218051,13 +218090,13 @@
      "y": 118,
      "name": "福利发放员",
      "display": "福利发放员",
-     "line": 32
+     "line": 33
     }
    ],
    "modules": {
     "0212-0002": "等级福利发放"
    },
-   "sha256": "f78bb2c0db79d93c449d9895b697cac9d49db8afc9680e21bf80711f606507f5"
+   "sha256": "ef883f40db15682dce16633d212a09c147abdf87d36e03c74fa3bda82f035823"
   },
   {
    "dlc": "0212",
@@ -218080,7 +218119,7 @@
    "status": "formal",
    "reason": "",
    "title": "新手向导",
-   "intro": "在 prontera（95，100）与 NPC 交谈。未读守则时登录提示向导位置，按玩家选择传送到普隆德拉、依斯鲁得或记录的位置。",
+   "intro": "在 prontera（95，100）与 NPC 交谈。未读守则时登录提示向导位置，玩家自愿参加两城导览，结束后返回出发地点。",
    "npcs": [
     {
      "map": "prontera",
@@ -218088,13 +218127,13 @@
      "y": 100,
      "name": "Noobie Guide#01",
      "display": "新手向导",
-     "line": 33
+     "line": 34
     }
    ],
    "modules": {
     "0212-1012": "新手向导"
    },
-   "sha256": "85303960034f32b231fd5c7a8a30d8e3633bd7a2cb86133147f837b774ee5a98"
+   "sha256": "8de8d3af7af10636258e808b6b49c0643624c98db4cd0bbdbb7267eff3113f62"
   },
   {
    "dlc": "0212",
@@ -218466,7 +218505,9 @@
    "title": "扭蛋保底",
    "intro": "提供 eggfreelucky 等函数，供其他脚本调用扭蛋保底相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0213-1007": "扭蛋保底"
+   },
    "sha256": "dc7ea08f4f69aa3a9ed9ff94e574599a44aad0725c8236119beaac70b3c7e2eb"
   },
   {
@@ -218478,7 +218519,9 @@
    "title": "转蛋服务",
    "intro": "道具脚本调用 F_Gashapon 并传入转蛋编号，从对应奖池随机发放一项奖励。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0213-1007": "扭蛋保底"
+   },
    "sha256": "cf35565db8e77a3249e0d2d4f5eee83ada742482f6be49f2f28a85eada5269aa"
   },
   {
@@ -218490,7 +218533,9 @@
    "title": "头饰扭蛋",
    "intro": "提供九组服饰头饰和一组服饰披肩转蛋。优先发放原奖品，未导入时改用同槽位的服饰。传入转蛋编号时，检查背包后扣除一枚。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0213-1007": "扭蛋保底"
+   },
    "sha256": "0242dd23a6860e0fb5b09b06428b886c656649ce707557aa6860dd6e688408a2"
   },
   {
@@ -218688,7 +218733,9 @@
    "title": "体育彩票公告",
    "intro": "开奖后公告 30 分钟兑奖期，到期通知开奖员开始下一轮。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0213-1011": "六合彩（投注、开奖、公告与兑奖）"
+   },
    "sha256": "4abfeb8b4889f642bc3f81b67cd305d53956aa5e9a3ea7cf854d74907bb4089b"
   },
   {
@@ -218709,7 +218756,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0213-1011": "六合彩（投注、开奖、公告与兑奖）"
+   },
    "sha256": "60ac9ff1db3ab4203b4fbe9fa023d4c3336c7e82035dae85abd51925e66490d6"
   },
   {
@@ -218721,7 +218770,9 @@
    "title": "体育彩票开奖",
    "intro": "每期接受投注两小时，抽出六个普通号和一个特别号，公告后交由公布员计时。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0213-1011": "六合彩（投注、开奖、公告与兑奖）"
+   },
    "sha256": "710618f4828feb5f3ef00f3be981dfb6a63d17e72810473c396ffefe7a44a84b"
   },
   {
@@ -218742,7 +218793,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0213-1011": "六合彩（投注、开奖、公告与兑奖）"
+   },
    "sha256": "43edef837db754266b171c657201aa3941f7bee8bfc283bf2d6d85db17b8c3ec"
   },
   {
@@ -219224,7 +219277,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0214-1003": "头下装扮"
+   },
    "sha256": "a0ea1d4c27fbac1e53d9a8be65b6c5443658f2f21f67e6f887083b62cee29301"
   },
   {
@@ -219337,7 +219392,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0214-1003": "头下装扮"
+   },
    "sha256": "d33f604b3dd99e67b474e6645fa9d51f5d362446aa81c2f4c7d63af0bf85a1fa"
   },
   {
@@ -220281,7 +220338,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0216-1008": "留言板"
+   },
    "sha256": "f17f17d8cf35d7a712cbe440abd117ec3eeed6f1a6de1b101894aceb054542a2"
   },
   {
@@ -220302,7 +220361,9 @@
      "line": 29
     }
    ],
-   "modules": {},
+   "modules": {
+    "0216-1008": "留言板"
+   },
    "sha256": "e4f210c97929f23f3c92c6821008970e75bd19344dc616bc7d7a902b47640d19"
   },
   {
@@ -220314,7 +220375,9 @@
    "title": "组队服务",
    "intro": "通过 OnWhisperGlobal 事件处理组队服务。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0216-1009": "组队服务"
+   },
    "sha256": "474e6dd7990e0dc3cd7ae9fdcaf55a3b02b0eb2b6ab610da77e5afb35fee2e5f"
   },
   {
@@ -220326,7 +220389,9 @@
    "title": "组队助手",
    "intro": "通过 OnWhisperGlobal 事件处理组队助手。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0216-1009": "组队服务"
+   },
    "sha256": "d47253d419fa80a3b264ddba171ace8d4f4df7424fcfe19605052b447a725698"
   },
   {
@@ -220338,7 +220403,9 @@
    "title": "组队弹窗",
    "intro": "提供 PartyWarper 等函数，供其他脚本调用组队弹窗相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0216-1009": "组队服务"
+   },
    "sha256": "bdf22770ce8569e5392a234d8477040d3842f9c6e620668ec0d88f9116f1e4f9"
   },
   {
@@ -221915,7 +221982,9 @@
      "line": 311
     }
    ],
-   "modules": {},
+   "modules": {
+    "0217-1067": "日行一善池与布施和尚"
+   },
    "sha256": "48cd8143d7f6f46571987f624451a77699406298ad267295ca10e81b3af00ce1"
   },
   {
@@ -223916,7 +223985,9 @@
      "line": 42
     }
    ],
-   "modules": {},
+   "modules": {
+    "0217-1023": "正式公民登记"
+   },
    "sha256": "793ec3bde2bc81d2e2242123ff854858960dfee8af5c20dcef070db3a3b33d8a"
   },
   {
@@ -230785,7 +230856,9 @@
    "title": "会员等级",
    "intro": "提供 F_vipbuff、F_vipget、F_vipmenu 等函数，供其他脚本调用会员等级相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0400-1007": "会员等级"
+   },
    "sha256": "454557693f7b5076e1d4ec0f74e82eb3fae4ff209cc5ef38ef1d778374a9f221"
   },
   {
@@ -230797,7 +230870,9 @@
    "title": "一级会员开通",
    "intro": "提供 idcardV1 等函数，供其他脚本调用一级会员开通相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0400-1008": "一级会员开通"
+   },
    "sha256": "6f60815696ad72ec42eb8f26606c07c294e16c7ff2d05a44e10cbacb1a3b06f1"
   },
   {
@@ -230823,7 +230898,9 @@
    "title": "二级会员开通",
    "intro": "提供 idcardV2 等函数，供其他脚本调用二级会员开通相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0400-1010": "二级会员开通"
+   },
    "sha256": "c9b376310b4a563c72e2e0fe6f7e7ad23f49c35c969e60f6ea2caf5eea7f43f9"
   },
   {
@@ -230849,7 +230926,9 @@
    "title": "三级会员开通",
    "intro": "提供 idcardV3 等函数，供其他脚本调用三级会员开通相关功能。",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0400-1012": "三级会员开通"
+   },
    "sha256": "2a83bb4004b6ab8eb12e5106c9eb9d9506f26f9a59eefad5a57ed8469aa746f7"
   },
   {
@@ -231155,7 +231234,9 @@
    "title": "自动公告系统(Automatism Affiche System)",
    "intro": "",
    "npcs": [],
-   "modules": {},
+   "modules": {
+    "0401-1018": "自动公告系统(Automatism Affiche System)"
+   },
    "sha256": "2e60e82a6552d9c4d6baa4980fecf453fd6e260320449142fbd7ec32309e5beb"
   },
   {
@@ -232143,9 +232224,9 @@
      "goal": "到普隆德拉找福利发放员。先看未领档位和合计金额，10 级档可领 1 万 Zeny。满级不是整十级时另设满级档。",
      "entry": true,
      "status": "formal",
-     "line": 32,
+     "line": 33,
      "display": "福利发放员",
-     "sha256": "f78bb2c0db79d93c449d9895b697cac9d49db8afc9680e21bf80711f606507f5"
+     "sha256": "ef883f40db15682dce16633d212a09c147abdf87d36e03c74fa3bda82f035823"
     },
     {
      "source": "_cro/dlc/0212-rewards/npc/other/benefit_distributor.txt",
@@ -232155,9 +232236,9 @@
      "name": "福利发放员",
      "goal": "选择一个档位，或在有多档时选择「一次领取全部」。核对金额和道具，选择「确认领取」。",
      "status": "formal",
-     "line": 32,
+     "line": 33,
      "display": "福利发放员",
-     "sha256": "f78bb2c0db79d93c449d9895b697cac9d49db8afc9680e21bf80711f606507f5"
+     "sha256": "ef883f40db15682dce16633d212a09c147abdf87d36e03c74fa3bda82f035823"
     },
     {
      "source": "_cro/dlc/0212-rewards/npc/other/benefit_distributor.txt",
@@ -232167,9 +232248,9 @@
      "name": "福利发放员",
      "goal": "超重或空间不足时先整理背包，再分档领取。若已全部领过，且今天还没接过赏金，可到附近的思念向导（157，121）接赏金。",
      "status": "formal",
-     "line": 32,
+     "line": 33,
      "display": "福利发放员",
-     "sha256": "f78bb2c0db79d93c449d9895b697cac9d49db8afc9680e21bf80711f606507f5"
+     "sha256": "ef883f40db15682dce16633d212a09c147abdf87d36e03c74fa3bda82f035823"
     }
    ],
    "training": [
@@ -234566,6 +234647,130 @@
    "status": "formal"
   },
   {
+   "dlc": "0202",
+   "id": "0202-9001",
+   "title": "兽人的记忆 · 普隆德拉接待",
+   "manifest": "_cro/dlc/0202-instances/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/instances/OrcsMemory.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0202",
+   "id": "0202-9002",
+   "title": "邪心猎人军事基地 · 训练看板",
+   "manifest": "_cro/dlc/0202-instances/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/re/instances/HeartHunterWarBase.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0202",
+   "id": "0202-9003",
+   "title": "魔神殿 · 扩展接待",
+   "manifest": "_cro/dlc/0202-instances/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/other/gm_npcs.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/re/instances/TempleOfDemonGod.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/re/quests/quests_14_3_bis.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0202",
+   "id": "0202-9004",
+   "title": "幽灵皇宫 · 碎片兑换",
+   "manifest": "_cro/dlc/0202-instances/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/re/instances/GhostPalace.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0202",
+   "id": "0202-9005",
+   "title": "恐怖玩具工厂 · 附魔说明与讨伐",
+   "manifest": "_cro/dlc/0202-instances/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/other/gm_npcs.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/re/instances/HorrorToyFactory.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0202",
+   "id": "0202-9006",
+   "title": "巴库暴龙湖 · 禁止冰墙规则",
+   "manifest": "_cro/dlc/0202-instances/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/other/gm_npcs.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/re/instances/BakonawaLake.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
    "dlc": "0203",
    "id": "0203-1001",
    "title": "拉桑尼亚地下城魔物刷新",
@@ -234999,6 +235204,18 @@
   },
   {
    "dlc": "0203",
+   "id": "0203-1037",
+   "title": "钟楼魔物分布",
+   "manifest": "_cro/dlc/0203-maps/dlc.yml",
+   "total": 2,
+   "formal": 1,
+   "sweep": 0,
+   "off": 1,
+   "loaded": 1,
+   "status": "mixed"
+  },
+  {
+   "dlc": "0203",
    "id": "0203-1038",
    "title": "德瓦塔地下城魔物刷新",
    "manifest": "_cro/dlc/0203-maps/npc/re/mobs/dungeons/dew_dun.txt",
@@ -235068,6 +235285,18 @@
    "off": 1,
    "loaded": 0,
    "status": "off"
+  },
+  {
+   "dlc": "0203",
+   "id": "0203-1044",
+   "title": "幻影迷藏森林",
+   "manifest": "_cro/dlc/0203-maps/dlc.yml",
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
   },
   {
    "dlc": "0203",
@@ -235320,6 +235549,30 @@
    "off": 1,
    "loaded": 0,
    "status": "off"
+  },
+  {
+   "dlc": "0203",
+   "id": "0203-1066",
+   "title": "昆仑野外魔物分布",
+   "manifest": "_cro/dlc/0203-maps/dlc.yml",
+   "total": 2,
+   "formal": 1,
+   "sweep": 0,
+   "off": 1,
+   "loaded": 1,
+   "status": "mixed"
+  },
+  {
+   "dlc": "0203",
+   "id": "0203-1067",
+   "title": "休葛尔野外魔物分布",
+   "manifest": "_cro/dlc/0203-maps/dlc.yml",
+   "total": 2,
+   "formal": 1,
+   "sweep": 0,
+   "off": 1,
+   "loaded": 1,
+   "status": "mixed"
   },
   {
    "dlc": "0203",
@@ -235691,6 +235944,36 @@
    "sweep": 0,
    "off": 0,
    "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0203",
+   "id": "0203-1099",
+   "title": "节日活动事件传送",
+   "manifest": "_cro/dlc/0203-maps/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0100-base-libs/npc/other/npc_utils.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0200-npc-libs/npc/other/commons_utils.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0200-npc-libs/npc/other/gm_utils.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0401-admin-svc/npc/warps/warp_gm_room.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 8,
+   "formal": 8,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 8,
    "status": "formal"
   },
   {
@@ -236067,18 +236350,6 @@
   },
   {
    "dlc": "0205",
-   "id": "0205-1001",
-   "title": "普隆德拉第一银行",
-   "manifest": "_cro/dlc/0205-merchants/npc/kafras/bank.txt",
-   "total": 1,
-   "formal": 0,
-   "sweep": 0,
-   "off": 1,
-   "loaded": 0,
-   "status": "off"
-  },
-  {
-   "dlc": "0205",
    "id": "0205-1002",
    "title": "稀有饰品商人",
    "manifest": "_cro/dlc/0205-merchants/npc/merchants/accessories_cashshop.txt",
@@ -236255,6 +236526,18 @@
    "sweep": 0,
    "off": 0,
    "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0205",
+   "id": "0205-1018",
+   "title": "综合商人商品表",
+   "manifest": "_cro/dlc/0205-merchants/dlc.yml",
+   "total": 2,
+   "formal": 2,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 2,
    "status": "formal"
   },
   {
@@ -236931,6 +237214,32 @@
   },
   {
    "dlc": "0205",
+   "id": "0205-1076",
+   "title": "股票市场",
+   "manifest": "_cro/dlc/0205-merchants/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0100-base-libs/npc/other/npc_utils.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0200-npc-libs/npc/other/commons_utils.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0200-npc-libs/npc/other/gm_utils.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 2,
+   "formal": 2,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 2,
+   "status": "formal"
+  },
+  {
+   "dlc": "0205",
    "id": "0205-1077",
    "title": "超级商人",
    "manifest": "_cro/dlc/0205-merchants/npc/merchants/super_merchant.txt",
@@ -237147,6 +237456,18 @@
   },
   {
    "dlc": "0206",
+   "id": "0206-1007",
+   "title": "武器自动属性",
+   "manifest": "_cro/dlc/0206-equipment/dlc.yml",
+   "total": 2,
+   "formal": 2,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 2,
+   "status": "formal"
+  },
+  {
+   "dlc": "0206",
    "id": "0206-1008",
    "title": "祝福精炼",
    "manifest": "_cro/dlc/0206-equipment/npc/merchants/blessed_refining.txt",
@@ -237231,6 +237552,18 @@
   },
   {
    "dlc": "0206",
+   "id": "0206-1015",
+   "title": "收藏家卡册",
+   "manifest": "_cro/dlc/0206-equipment/dlc.yml",
+   "total": 2,
+   "formal": 2,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 2,
+   "status": "formal"
+  },
+  {
+   "dlc": "0206",
    "id": "0206-1016",
    "title": "战斗成长",
    "manifest": "_cro/dlc/0206-equipment/npc/merchants/combat_growth.txt",
@@ -237303,9 +237636,51 @@
   },
   {
    "dlc": "0206",
+   "id": "0206-1022",
+   "title": "斗志装备附魔",
+   "manifest": "_cro/dlc/0206-equipment/dlc.yml",
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0206",
    "id": "0206-1023",
    "title": "生体研究所附魔",
    "manifest": "_cro/dlc/0206-equipment/npc/merchants/enchant_biolab.txt",
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0206",
+   "id": "0206-1024",
+   "title": "突破附魔",
+   "manifest": "_cro/dlc/0206-equipment/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/other/Global_Functions.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0206",
+   "id": "0206-1025",
+   "title": "凯撒祝福附魔",
+   "manifest": "_cro/dlc/0206-equipment/dlc.yml",
    "total": 1,
    "formal": 1,
    "sweep": 0,
@@ -237438,6 +237813,18 @@
    "id": "0206-1036",
    "title": "幻影地下城附魔",
    "manifest": "_cro/dlc/0206-equipment/npc/merchants/enchant_illusion_dungeon.txt",
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0206",
+   "id": "0206-1037",
+   "title": "幻象装备附魔",
+   "manifest": "_cro/dlc/0206-equipment/dlc.yml",
    "total": 1,
    "formal": 1,
    "sweep": 0,
@@ -237651,6 +238038,18 @@
   },
   {
    "dlc": "0206",
+   "id": "0206-1055",
+   "title": "装备鉴定",
+   "manifest": "_cro/dlc/0206-equipment/dlc.yml",
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0206",
    "id": "0206-1056",
    "title": "装备随机属性",
    "manifest": "_cro/dlc/0206-equipment/npc/merchants/equipment_options.txt",
@@ -237711,6 +238110,30 @@
   },
   {
    "dlc": "0206",
+   "id": "0206-1061",
+   "title": "打洞脚本",
+   "manifest": "_cro/dlc/0206-equipment/dlc.yml",
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0206",
+   "id": "0206-1062",
+   "title": "装备打孔",
+   "manifest": "_cro/dlc/0206-equipment/dlc.yml",
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0206",
    "id": "0206-1063",
    "title": "道具事件",
    "manifest": "_cro/dlc/0206-equipment/npc/merchants/item_hooks.txt",
@@ -237750,6 +238173,18 @@
    "id": "0206-1066",
    "title": "幸运精炼师",
    "manifest": "_cro/dlc/0206-equipment/npc/merchants/lucky_refining_master.txt",
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0206",
+   "id": "0206-1067",
+   "title": "放大镜鉴定",
+   "manifest": "_cro/dlc/0206-equipment/dlc.yml",
    "total": 1,
    "formal": 1,
    "sweep": 0,
@@ -238035,6 +238470,24 @@
   },
   {
    "dlc": "0206",
+   "id": "0206-1091",
+   "title": "自动防具改造模块",
+   "manifest": "_cro/dlc/0206-equipment/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/other/Global_Functions.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 3,
+   "formal": 3,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 3,
+   "status": "formal"
+  },
+  {
+   "dlc": "0206",
    "id": "0206-1092",
    "title": "打孔专家",
    "manifest": "_cro/dlc/0206-equipment/npc/merchants/socket_expertchen.txt",
@@ -238043,6 +238496,54 @@
    "sweep": 0,
    "off": 0,
    "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0206",
+   "id": "0206-1093",
+   "title": "特殊精炼",
+   "manifest": "_cro/dlc/0206-equipment/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/other/Global_Functions.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0206",
+   "id": "0206-1094",
+   "title": "时光靴附魔",
+   "manifest": "_cro/dlc/0206-equipment/dlc.yml",
+   "total": 2,
+   "formal": 1,
+   "sweep": 0,
+   "off": 1,
+   "loaded": 1,
+   "status": "mixed"
+  },
+  {
+   "dlc": "0206",
+   "id": "0206-1095",
+   "title": "灰狼装备附魔",
+   "manifest": "_cro/dlc/0206-equipment/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/other/Global_Functions.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 3,
+   "formal": 3,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 3,
    "status": "formal"
   },
   {
@@ -238098,18 +238599,6 @@
    "id": "0206-1100",
    "title": "绵绵岛武器附魔",
    "manifest": "_cro/dlc/0206-equipment/npc/re/merchants/malangdo.txt",
-   "total": 1,
-   "formal": 0,
-   "sweep": 0,
-   "off": 1,
-   "loaded": 0,
-   "status": "off"
-  },
-  {
-   "dlc": "0206",
-   "id": "0206-1101",
-   "title": "穆拉古物兑换与附魔",
-   "manifest": "_cro/dlc/0206-equipment/npc/re/merchants/mora.txt",
    "total": 1,
    "formal": 0,
    "sweep": 0,
@@ -238203,6 +238692,30 @@
   },
   {
    "dlc": "0207",
+   "id": "0207-1005",
+   "title": "章节头饰制作目录",
+   "manifest": "_cro/dlc/0207-crafting/dlc.yml",
+   "total": 6,
+   "formal": 6,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 6,
+   "status": "formal"
+  },
+  {
+   "dlc": "0207",
+   "id": "0207-1006",
+   "title": "装备制作",
+   "manifest": "_cro/dlc/0207-crafting/dlc.yml",
+   "total": 2,
+   "formal": 2,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 2,
+   "status": "formal"
+  },
+  {
+   "dlc": "0207",
    "id": "0207-1007",
    "title": "神器制作材料",
    "manifest": "_cro/dlc/0207-crafting/npc/merchants/god_equipment_materials.txt",
@@ -238212,6 +238725,36 @@
    "off": 0,
    "loaded": 1,
    "status": "formal"
+  },
+  {
+   "dlc": "0207",
+   "id": "0207-1009",
+   "title": "头饰选购",
+   "manifest": "_cro/dlc/0207-crafting/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0200-npc-libs/npc/other/headgear_crafting.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 5,
+   "formal": 5,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 5,
+   "status": "formal"
+  },
+  {
+   "dlc": "0207",
+   "id": "0207-1010",
+   "title": "GF头饰制作脚本主函数",
+   "manifest": "_cro/dlc/0207-crafting/dlc.yml",
+   "total": 1,
+   "formal": 0,
+   "sweep": 0,
+   "off": 1,
+   "loaded": 0,
+   "status": "off"
   },
   {
    "dlc": "0207",
@@ -238515,6 +239058,18 @@
   },
   {
    "dlc": "0207",
+   "id": "0207-1036",
+   "title": "头饰制作",
+   "manifest": "_cro/dlc/0207-crafting/dlc.yml",
+   "total": 1,
+   "formal": 0,
+   "sweep": 0,
+   "off": 1,
+   "loaded": 0,
+   "status": "off"
+  },
+  {
+   "dlc": "0207",
    "id": "0207-1037",
    "title": "官方头饰制作二",
    "manifest": "_cro/dlc/0207-crafting/npc/merchants/official_headgear_two.txt",
@@ -238659,6 +239214,18 @@
   },
   {
    "dlc": "0208",
+   "id": "0208-1001",
+   "title": "普隆德拉镜像城镇（一）",
+   "manifest": "_cro/dlc/0208-quests/dlc.yml",
+   "total": 3,
+   "formal": 3,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 3,
+   "status": "formal"
+  },
+  {
+   "dlc": "0208",
    "id": "0208-1002",
    "title": "雅典娜圣铠",
    "manifest": "_cro/dlc/0208-quests/npc/merchants/athena_sacred_armor.txt",
@@ -238695,18 +239262,6 @@
   },
   {
    "dlc": "0208",
-   "id": "0208-1005",
-   "title": "老奶奶的卡片委托",
-   "manifest": "_cro/dlc/0208-quests/npc/other/walking_granny_npc.txt",
-   "total": 1,
-   "formal": 0,
-   "sweep": 0,
-   "off": 1,
-   "loaded": 0,
-   "status": "off"
-  },
-  {
-   "dlc": "0208",
    "id": "0208-1006",
    "title": "五波首领挑战",
    "manifest": "_cro/dlc/0208-quests/npc/quests/5_wave_mvp_instance.txt",
@@ -238732,8 +239287,8 @@
   {
    "dlc": "0208",
    "id": "0208-1008",
-   "title": "贝雷杰卡片任务",
-   "manifest": "_cro/dlc/0208-quests/npc/quests/berzebub.txt",
+   "title": "贝雷杰卡片委托",
+   "manifest": "_cro/dlc/0208-quests/dlc.yml",
    "total": 1,
    "formal": 1,
    "sweep": 0,
@@ -238770,6 +239325,18 @@
    "id": "0208-1012",
    "title": "卡片收集",
    "manifest": "_cro/dlc/0208-quests/npc/quests/card_collection.txt",
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0208",
+   "id": "0208-1013",
+   "title": "任务完成券",
+   "manifest": "_cro/dlc/0208-quests/dlc.yml",
    "total": 1,
    "formal": 1,
    "sweep": 0,
@@ -238818,6 +239385,24 @@
    "id": "0208-1018",
    "title": "神器调查",
    "manifest": "_cro/dlc/0208-quests/npc/quests/god_item_investigation.txt",
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0208",
+   "id": "0208-1019",
+   "title": "黄金圣衣",
+   "manifest": "_cro/dlc/0208-quests/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0200-npc-libs/npc/instances/solo_trial.txt",
+     "status": "formal"
+    }
+   ],
    "total": 1,
    "formal": 1,
    "sweep": 0,
@@ -238887,6 +239472,24 @@
   },
   {
    "dlc": "0208",
+   "id": "0208-1025",
+   "title": "神器觉醒与神之印记",
+   "manifest": "_cro/dlc/0208-quests/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0200-npc-libs/npc/instances/solo_trial.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0208",
    "id": "0208-1026",
    "title": "幻影月夜猫",
    "manifest": "_cro/dlc/0208-quests/npc/quests/phantom_moonlight.txt",
@@ -238914,6 +239517,18 @@
    "id": "0208-1028",
    "title": "声望任务",
    "manifest": "_cro/dlc/0208-quests/npc/quests/prestige_tasks.txt",
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0208",
+   "id": "0208-1029",
+   "title": "为英雄的宴会",
+   "manifest": "_cro/dlc/0208-quests/dlc.yml",
    "total": 1,
    "formal": 1,
    "sweep": 0,
@@ -239040,6 +239655,18 @@
    "off": 0,
    "loaded": 1,
    "status": "formal"
+  },
+  {
+   "dlc": "0208",
+   "id": "0208-1040",
+   "title": "伊甸园86-90级任务公告板",
+   "manifest": "_cro/dlc/0208-quests/dlc.yml",
+   "total": 2,
+   "formal": 0,
+   "sweep": 0,
+   "off": 2,
+   "loaded": 0,
+   "status": "off"
   },
   {
    "dlc": "0209",
@@ -239781,6 +240408,18 @@
   },
   {
    "dlc": "0210",
+   "id": "0210-1004",
+   "title": "城堡投资管理",
+   "manifest": "_cro/dlc/0210-guild/dlc.yml",
+   "total": 3,
+   "formal": 3,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 3,
+   "status": "formal"
+  },
+  {
+   "dlc": "0210",
    "id": "0210-1005",
    "title": "WoE Setter 3 宝箱重生插件",
    "manifest": "_cro/dlc/0210-guild/npc/guild/castle_treasures_woes3_plugin_unloaded.txt",
@@ -239802,6 +240441,18 @@
    "off": 1,
    "loaded": 0,
    "status": "off"
+  },
+  {
+   "dlc": "0210",
+   "id": "0210-1007",
+   "title": "华丽金属击破排行",
+   "manifest": "_cro/dlc/0210-guild/dlc.yml",
+   "total": 8,
+   "formal": 7,
+   "sweep": 0,
+   "off": 1,
+   "loaded": 7,
+   "status": "mixed"
   },
   {
    "dlc": "0210",
@@ -240249,6 +240900,18 @@
   },
   {
    "dlc": "0212",
+   "id": "0212-1007",
+   "title": "新手卡",
+   "manifest": "_cro/dlc/0212-rewards/dlc.yml",
+   "total": 1,
+   "formal": 0,
+   "sweep": 0,
+   "off": 1,
+   "loaded": 0,
+   "status": "off"
+  },
+  {
+   "dlc": "0212",
    "id": "0212-1008",
    "title": "新手奖励",
    "manifest": "_cro/dlc/0212-rewards/npc/events/novice_rewards.txt",
@@ -240609,6 +241272,28 @@
   },
   {
    "dlc": "0213",
+   "id": "0213-1007",
+   "title": "扭蛋保底",
+   "manifest": "_cro/dlc/0213-lottery/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0200-npc-libs/npc/instances/instance_cooldowns.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0213-lottery/npc/events/scratch_cards.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 3,
+   "formal": 3,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 3,
+   "status": "formal"
+  },
+  {
+   "dlc": "0213",
    "id": "0213-1008",
    "title": "比大小",
    "manifest": "_cro/dlc/0213-lottery/npc/events/high_dice_game.txt",
@@ -240641,6 +241326,18 @@
    "sweep": 0,
    "off": 0,
    "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0213",
+   "id": "0213-1011",
+   "title": "六合彩（投注、开奖、公告与兑奖）",
+   "manifest": "_cro/dlc/0213-lottery/dlc.yml",
+   "total": 4,
+   "formal": 4,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 4,
    "status": "formal"
   },
   {
@@ -240726,6 +241423,18 @@
    "off": 1,
    "loaded": 0,
    "status": "off"
+  },
+  {
+   "dlc": "0214",
+   "id": "0214-1003",
+   "title": "头下装扮",
+   "manifest": "_cro/dlc/0214-appearance/dlc.yml",
+   "total": 2,
+   "formal": 2,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 2,
+   "status": "formal"
   },
   {
    "dlc": "0214",
@@ -241017,6 +241726,30 @@
   },
   {
    "dlc": "0216",
+   "id": "0216-1008",
+   "title": "留言板",
+   "manifest": "_cro/dlc/0216-social/dlc.yml",
+   "total": 2,
+   "formal": 2,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 2,
+   "status": "formal"
+  },
+  {
+   "dlc": "0216",
+   "id": "0216-1009",
+   "title": "组队服务",
+   "manifest": "_cro/dlc/0216-social/dlc.yml",
+   "total": 3,
+   "formal": 3,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 3,
+   "status": "formal"
+  },
+  {
+   "dlc": "0216",
    "id": "0216-1010",
    "title": "玩家广播站",
    "manifest": "_cro/dlc/0216-social/npc/other/player_broadcast_station.txt",
@@ -241284,6 +242017,18 @@
    "id": "0217-1022",
    "title": "角色性别变更",
    "manifest": "_cro/dlc/0217-player-svc/npc/other/character_sex_change.txt",
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0217",
+   "id": "0217-1023",
+   "title": "正式公民登记",
+   "manifest": "_cro/dlc/0217-player-svc/dlc.yml",
    "total": 1,
    "formal": 1,
    "sweep": 0,
@@ -241809,6 +242554,18 @@
   },
   {
    "dlc": "0217",
+   "id": "0217-1067",
+   "title": "日行一善池与布施和尚",
+   "manifest": "_cro/dlc/0217-player-svc/dlc.yml",
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0217",
    "id": "0217-1068",
    "title": "祈福池",
    "manifest": "_cro/dlc/0217-player-svc/npc/kafras/blessing_fountain.txt",
@@ -241917,6 +242674,66 @@
   },
   {
    "dlc": "0400",
+   "id": "0400-1007",
+   "title": "会员等级",
+   "manifest": "_cro/dlc/0400-vip/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/other/Global_Functions.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0400-vip/npc/other/vip1_activation.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0400-vip/npc/other/vip2_activation.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0400-vip/npc/other/vip3_activation.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0400",
+   "id": "0400-1008",
+   "title": "一级会员开通",
+   "manifest": "_cro/dlc/0400-vip/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/other/Global_Functions.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0400-vip/npc/other/membership_tiers.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0400-vip/npc/other/vip2_activation.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0400-vip/npc/other/vip3_activation.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0400",
    "id": "0400-1009",
    "title": "一级会员服务",
    "manifest": "_cro/dlc/0400-vip/npc/other/vip1_services.txt",
@@ -241929,9 +242746,69 @@
   },
   {
    "dlc": "0400",
+   "id": "0400-1010",
+   "title": "二级会员开通",
+   "manifest": "_cro/dlc/0400-vip/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/other/Global_Functions.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0400-vip/npc/other/membership_tiers.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0400-vip/npc/other/vip1_activation.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0400-vip/npc/other/vip3_activation.txt",
+     "status": "formal"
+    }
+   ],
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0400",
    "id": "0400-1011",
    "title": "二级会员服务",
    "manifest": "_cro/dlc/0400-vip/npc/other/vip2_services.txt",
+   "total": 1,
+   "formal": 1,
+   "sweep": 0,
+   "off": 0,
+   "loaded": 1,
+   "status": "formal"
+  },
+  {
+   "dlc": "0400",
+   "id": "0400-1012",
+   "title": "三级会员开通",
+   "manifest": "_cro/dlc/0400-vip/dlc.yml",
+   "npc_dependencies": [
+    {
+     "source": "_cro/dlc/0101-zh-cn/npc/other/Global_Functions.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0400-vip/npc/other/membership_tiers.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0400-vip/npc/other/vip1_activation.txt",
+     "status": "formal"
+    },
+    {
+     "source": "_cro/dlc/0400-vip/npc/other/vip2_activation.txt",
+     "status": "formal"
+    }
+   ],
    "total": 1,
    "formal": 1,
    "sweep": 0,
@@ -242190,6 +243067,18 @@
    "off": 0,
    "loaded": 1,
    "status": "formal"
+  },
+  {
+   "dlc": "0401",
+   "id": "0401-1018",
+   "title": "自动公告系统(Automatism Affiche System)",
+   "manifest": "_cro/dlc/0401-admin-svc/dlc.yml",
+   "total": 1,
+   "formal": 0,
+   "sweep": 0,
+   "off": 1,
+   "loaded": 0,
+   "status": "off"
   },
   {
    "dlc": "0401",

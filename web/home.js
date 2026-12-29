@@ -173,7 +173,7 @@ function illustrate(parent,row,small){
  if(group==='npcs'){
   const actor=globalThis.wikiArt?.actors?.[[map,...(fields.坐标||[]),english].join('|')]
   globalThis.wikiPicture?.(parent,'npc',actor,small)
- }else globalThis.wikiPicture?.(parent,group,id||title,small)
+ }else if(group!=='mobs'||!fields.资料类型)globalThis.wikiPicture?.(parent,group,id||title,small)
 }
 function show(row,button){
  for(const el of list.children)el.className='entry'

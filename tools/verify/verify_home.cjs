@@ -111,7 +111,13 @@ async function test(lang){
   const status={sweep:'走访测试',formal:'正式入口'}[recycling.status]
   assert(status)
   assert(run("matches.some(r=>r[3]==='0205'&&subtitle(r).includes("+JSON.stringify(status)+"))"))
-  assert(run("matches.every(r=>r[0]==='local'&&r[1]==='CasualRO'&&r[5].步骤.length>=2)"))
+  assert(run("matches.every(r=>r[0]==='local'&&r[1]==='CasualRO')"))
+  // A bounty accepted in Payon pays on the last kill, with no second NPC visit.
+  const bounty=run("matches.find(r=>r[3]==='0219'&&r[2].includes('每日赏金'))")
+  assert(bounty)
+  assert.match(bounty[5].步骤.join(' '),/payon_p \(80, 117\)[\s\S]*接受任务[\s\S]*各亲自击杀 10 只[\s\S]*自动结算/)
+  assert(bounty[5].提示.some(t=>t.includes('综合服务接单要手动交付')))
+  assert(run('matches').every(r=>r===bounty||r[5].步骤.length>=2))
   await run('reset("512")')
   assert.equal(run("matches.filter(r=>r[0]==='items'&&r[3]==='512').length"),1)
   assert(run("matches.some(r=>r[0]==='skills'&&r[3]==='512')"))

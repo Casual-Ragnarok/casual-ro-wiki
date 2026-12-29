@@ -9,6 +9,33 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 server = Path(sys.argv[1])
 dlc = server/'_cro/dlc'
+encounters = json.loads((ROOT/'content/casualro/monster-encounters.json').read_text('utf8'))
+reviewed = {}
+for path, digest in encounters['reviewed'].items():
+    script = (server/path).read_text('utf-8-sig')
+    if hashlib.sha256(script.encode()).hexdigest() != digest:
+        raise SystemExit('请重新核对魔物召唤脚本 ' + path)
+    reviewed[path] = script.splitlines()
+base_mobs = (server/'db/re/mob_db.yml').read_text('utf-8-sig')
+for key, mob in encounters['monsters'].items():
+    if mob.get('database'):
+        records = yaml.safe_load((server/mob['database']).read_text('utf-8-sig'))['Body']
+        record, = [r for r in records if r['Id']==int(key)]
+        assert (record['AegisName'],record['Level'],record['Hp'])==(mob['code'],mob['level'],mob['hp']),key
+    else:
+        prefix = '#' if mob.get('reserved') else ''
+        assert f"{prefix}  - Id: {key}\n{prefix}    AegisName: {mob['code']}\n" in base_mobs,key
+    for spawn in mob.get('spawns',[]):
+        lines = [reviewed[spawn['file']][n-1].strip() for n in spawn['lines']]
+        if spawn['kind']=='map':
+            assert lines[-1].split('\t')[1]=='monster' and lines[-1].split('\t')[-1].split(',')[0]==key,key
+        elif key in ('20667','20668'):
+            assert f"'mode = {int(key)-20667};" in lines and "(20667+'mode)" in lines[-1],key
+        elif key in ('20386','20387'):
+            assert f'set_instance_var("schmidt",{key});' in lines and 'get_instance_var("schmidt")' in lines[1] and ',.@boss,' in lines[-1],key
+        else:
+            assert re.search(r'\b(?:area)?monster\s.*,\s*'+key+',', lines[-1]),(key,lines)
+print(len(encounters['monsters']),'monster IDs checked against development databases and scripts')
 points = json.loads((ROOT/'content/casualro/points.json').read_text('utf8'))
 for path, digest in points['reviewed'].items():
     script = (server/path).read_text('utf-8-sig')

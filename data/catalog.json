@@ -5807,9 +5807,18 @@
         },
         "monster": {
           "1206": "Anolian",
-          "4092": "Skel Worker"
+          "1169": "Skel Worker"
         }
-      }
+      },
+      "monsterCorrections": [
+        {
+          "sourceId": "4092",
+          "sourceLabel": "Skel Worker",
+          "id": "1169",
+          "name": "邪骸矿工",
+          "note": "铁匠考题所指的邪骸矿工可掉落钢铁。"
+        }
+      ]
     },
     "relatedRoute": "kr.job.10",
     "relatedTitle": "铁匠转职",
@@ -6734,7 +6743,7 @@
       "blocks": 82,
       "zhBlocks": 77,
       "checkedBlocks": 78,
-      "normalizedBlocks": 13
+      "normalizedBlocks": 14
     },
     "walkthroughs": [
       {
@@ -10658,6 +10667,7 @@
     "id": "iro.link.Rebirth_Walkthrough",
     "title": "Rebirth Walkthrough",
     "aliases": [
+      "转生流程",
       "转生",
       "伊美乐之书转生"
     ],
@@ -11397,6 +11407,7 @@
         }
       }
     },
+    "zhTitle": "转生流程",
     "walkthroughs": [
       {
         "title": "伊美乐之书转生",
@@ -11720,7 +11731,7 @@
       "blocks": 47,
       "zhBlocks": 41,
       "checkedBlocks": 42,
-      "normalizedBlocks": 1
+      "normalizedBlocks": 2
     },
     "walkthroughs": [
       {
@@ -17863,7 +17874,7 @@
       "blocks": 83,
       "zhBlocks": 69,
       "checkedBlocks": 69,
-      "normalizedBlocks": 13
+      "normalizedBlocks": 14
     },
     "walkthroughs": [
       {
@@ -27116,7 +27127,7 @@
       "blocks": 193,
       "zhBlocks": 186,
       "checkedBlocks": 186,
-      "normalizedBlocks": 57
+      "normalizedBlocks": 63
     },
     "iroRoute": "iro.link.Soul_Reaper_Job_Change_Guide",
     "walkthroughs": [
@@ -27959,7 +27970,7 @@
       "blocks": 134,
       "zhBlocks": 127,
       "checkedBlocks": 131,
-      "normalizedBlocks": 43
+      "normalizedBlocks": 45
     },
     "iroRoute": "iro.link.Star_Emperor_Job_Change_Guide",
     "walkthroughs": [
@@ -31951,11 +31962,20 @@
       ],
       "entities": {
         "monster": {
-          "490087": "Spell Addicted Dolor",
           "20690": "Released Spell",
-          "20684": "Roaming Spellbook"
+          "20684": "Roaming Spellbook",
+          "20689": "Spell Addicted Dolor"
         }
-      }
+      },
+      "monsterCorrections": [
+        {
+          "sourceId": "490087",
+          "sourceLabel": "Spell Addicted Dolor",
+          "id": "20689",
+          "name": "魔瘾朵洛尔",
+          "note": "发电厂一层的魔瘾朵洛尔。"
+        }
+      ]
     },
     "careerTitle": "元素支配者转职",
     "jobTier": 5,
@@ -32324,7 +32344,7 @@
       "blocks": 57,
       "zhBlocks": 55,
       "checkedBlocks": 56,
-      "normalizedBlocks": 33
+      "normalizedBlocks": 34
     },
     "iroRoute": "iro.link.Hyper_Novice_Job_Change_Guide",
     "documents": [
@@ -36577,7 +36597,7 @@
       "blocks": 216,
       "zhBlocks": 196,
       "checkedBlocks": 196,
-      "normalizedBlocks": 98,
+      "normalizedBlocks": 102,
       "reviewedBlocks": 1
     },
     "iroRoute": "iro.link.Night_Watch_Job_Change_Guide",
@@ -37864,7 +37884,7 @@
       "blocks": 65,
       "zhBlocks": 64,
       "checkedBlocks": 64,
-      "normalizedBlocks": 41
+      "normalizedBlocks": 42
     },
     "iroRoute": "iro.link.Shinkiro_Job_Change_Guide",
     "documents": [
@@ -38559,7 +38579,7 @@
       "blocks": 65,
       "zhBlocks": 64,
       "checkedBlocks": 64,
-      "normalizedBlocks": 41
+      "normalizedBlocks": 42
     },
     "iroRoute": "iro.link.Shinkiro_Job_Change_Guide",
     "documents": [
@@ -41281,7 +41301,7 @@
       "blocks": 243,
       "zhBlocks": 230,
       "checkedBlocks": 232,
-      "normalizedBlocks": 82
+      "normalizedBlocks": 86
     },
     "iroRoute": "iro.link.Sky_Emperor_Job_Change_Guide",
     "documents": [
@@ -44215,7 +44235,7 @@
       "blocks": 228,
       "zhBlocks": 217,
       "checkedBlocks": 217,
-      "normalizedBlocks": 69
+      "normalizedBlocks": 74
     },
     "iroRoute": "iro.link.Soul_Ascetic_Job_Change_Guide",
     "documents": [
@@ -45418,7 +45438,7 @@
       "blocks": 107,
       "zhBlocks": 97,
       "checkedBlocks": 93,
-      "normalizedBlocks": 48
+      "normalizedBlocks": 49
     },
     "iroRoute": "iro.link.Spirit_Handler_Job_Change_Guide",
     "documents": [
@@ -49095,7 +49115,7 @@
       "blocks": 90,
       "zhBlocks": 89,
       "checkedBlocks": 87,
-      "normalizedBlocks": 16,
+      "normalizedBlocks": 17,
       "reviewedBlocks": 2
     },
     "walkthroughs": [
@@ -49289,7 +49309,7 @@
       "blocks": 19,
       "zhBlocks": 19,
       "checkedBlocks": 19,
-      "normalizedBlocks": 8
+      "normalizedBlocks": 9
     },
     "walkthroughs": [
       {
@@ -49522,7 +49542,7 @@
       "blocks": 54,
       "zhBlocks": 48,
       "checkedBlocks": 48,
-      "normalizedBlocks": 7
+      "normalizedBlocks": 8
     },
     "walkthroughs": [
       {
@@ -51488,7 +51508,7 @@
       "blocks": 35,
       "zhBlocks": 34,
       "checkedBlocks": 34,
-      "normalizedBlocks": 7
+      "normalizedBlocks": 8
     },
     "walkthroughs": [
       {
@@ -52065,7 +52085,7 @@
       "blocks": 62,
       "zhBlocks": 59,
       "checkedBlocks": 59,
-      "normalizedBlocks": 8
+      "normalizedBlocks": 9
     },
     "walkthroughs": [
       {
@@ -53498,7 +53518,7 @@
       "blocks": 67,
       "zhBlocks": 66,
       "checkedBlocks": 67,
-      "normalizedBlocks": 38
+      "normalizedBlocks": 39
     },
     "walkthroughs": [
       {
@@ -53850,7 +53870,7 @@
       "blocks": 67,
       "zhBlocks": 66,
       "checkedBlocks": 67,
-      "normalizedBlocks": 8
+      "normalizedBlocks": 9
     },
     "walkthroughs": [
       {
@@ -54459,9 +54479,18 @@
           "18851": "Valentine Heart Hairband"
         },
         "monster": {
-          "345": "Lost Lamb"
+          "3453": "Lost Lamb"
         }
-      }
+      },
+      "monsterCorrections": [
+        {
+          "sourceId": "345",
+          "sourceLabel": "Lost Lamb",
+          "id": "3453",
+          "name": "走失的羔羊",
+          "note": "羊年活动的 LOST_LAMB 仅有 RA 预留编号。"
+        }
+      ]
     },
     "iroUnavailable": true,
     "iroCoverage": "guide",
@@ -55062,7 +55091,7 @@
       "blocks": 57,
       "zhBlocks": 54,
       "checkedBlocks": 54,
-      "normalizedBlocks": 8
+      "normalizedBlocks": 9
     },
     "walkthroughs": [
       {
@@ -55273,7 +55302,7 @@
       "blocks": 86,
       "zhBlocks": 82,
       "checkedBlocks": 82,
-      "normalizedBlocks": 17
+      "normalizedBlocks": 19
     },
     "walkthroughs": [
       {
@@ -56259,7 +56288,7 @@
       "blocks": 45,
       "zhBlocks": 45,
       "checkedBlocks": 46,
-      "normalizedBlocks": 8
+      "normalizedBlocks": 9
     },
     "walkthroughs": [
       {
@@ -57174,7 +57203,7 @@
       "blocks": 95,
       "zhBlocks": 93,
       "checkedBlocks": 93,
-      "normalizedBlocks": 9
+      "normalizedBlocks": 11
     },
     "walkthroughs": [
       {
@@ -57890,7 +57919,7 @@
       "blocks": 44,
       "zhBlocks": 43,
       "checkedBlocks": 41,
-      "normalizedBlocks": 4
+      "normalizedBlocks": 5
     },
     "walkthroughs": [
       {
@@ -59515,7 +59544,7 @@
       "blocks": 46,
       "zhBlocks": 45,
       "checkedBlocks": 45,
-      "normalizedBlocks": 3
+      "normalizedBlocks": 4
     },
     "walkthroughs": [
       {
@@ -61119,7 +61148,7 @@
       "blocks": 113,
       "zhBlocks": 112,
       "checkedBlocks": 119,
-      "normalizedBlocks": 14
+      "normalizedBlocks": 17
     },
     "walkthroughs": [
       {
@@ -61741,7 +61770,7 @@
       "blocks": 46,
       "zhBlocks": 45,
       "checkedBlocks": 45,
-      "normalizedBlocks": 3
+      "normalizedBlocks": 4
     },
     "walkthroughs": [
       {
@@ -62790,7 +62819,7 @@
       "blocks": 48,
       "zhBlocks": 48,
       "checkedBlocks": 48,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -63385,7 +63414,7 @@
       "blocks": 46,
       "zhBlocks": 45,
       "checkedBlocks": 45,
-      "normalizedBlocks": 3
+      "normalizedBlocks": 4
     },
     "walkthroughs": [
       {
@@ -65460,7 +65489,7 @@
       "blocks": 119,
       "zhBlocks": 118,
       "checkedBlocks": 119,
-      "normalizedBlocks": 21
+      "normalizedBlocks": 22
     },
     "walkthroughs": [
       {
@@ -65582,8 +65611,9 @@
       "revision": 66019,
       "blocks": 5,
       "zhBlocks": 5,
-      "checkedBlocks": 5,
-      "normalizedBlocks": 2
+      "checkedBlocks": 0,
+      "normalizedBlocks": 2,
+      "reviewedBlocks": 5
     },
     "walkthroughs": [
       {
@@ -66603,7 +66633,7 @@
       "blocks": 62,
       "zhBlocks": 61,
       "checkedBlocks": 63,
-      "normalizedBlocks": 3
+      "normalizedBlocks": 4
     },
     "walkthroughs": [
       {
@@ -66696,8 +66726,9 @@
       "revision": 66009,
       "blocks": 5,
       "zhBlocks": 5,
-      "checkedBlocks": 5,
-      "normalizedBlocks": 2
+      "checkedBlocks": 0,
+      "normalizedBlocks": 2,
+      "reviewedBlocks": 5
     },
     "walkthroughs": [
       {
@@ -66717,7 +66748,9 @@
   {
     "id": "iro.link.2021_Summer_Noodle_Festival",
     "title": "2021 Summer Noodle Festival",
-    "aliases": [],
+    "aliases": [
+      "2021 夏日面条节"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -69235,6 +69268,7 @@
         }
       }
     },
+    "zhTitle": "2021 夏日面条节",
     "iroCoverage": "redirect",
     "reading": {
       "path": "data/iro-reading/032c37c4fc0bf04e1f8c7c06.html",
@@ -70032,7 +70066,7 @@
       "blocks": 90,
       "zhBlocks": 89,
       "checkedBlocks": 94,
-      "normalizedBlocks": 16
+      "normalizedBlocks": 21
     },
     "walkthroughs": [
       {
@@ -71605,9 +71639,10 @@
       "revision": 69225,
       "blocks": 1,
       "zhBlocks": 1,
-      "checkedBlocks": 1,
+      "checkedBlocks": 0,
       "normalizedBlocks": 1,
-      "brief": true
+      "brief": true,
+      "reviewedBlocks": 1
     },
     "walkthroughs": [
       {
@@ -72775,7 +72810,7 @@
       "blocks": 116,
       "zhBlocks": 114,
       "checkedBlocks": 114,
-      "normalizedBlocks": 26
+      "normalizedBlocks": 27
     },
     "walkthroughs": [
       {
@@ -73361,8 +73396,9 @@
       "revision": 68471,
       "blocks": 5,
       "zhBlocks": 5,
-      "checkedBlocks": 5,
-      "normalizedBlocks": 2
+      "checkedBlocks": 0,
+      "normalizedBlocks": 2,
+      "reviewedBlocks": 5
     },
     "walkthroughs": [
       {
@@ -81216,19 +81252,28 @@
         "monster": {
           "20355": "Heart Hunter Bellare",
           "20357": "Heart Hunter Sanare",
-          "20361": "Heart Hunter Bellare",
           "20340": "EL1_A17T"
         }
-      }
+      },
+      "monsterCorrections": [
+        {
+          "sourceId": "20361",
+          "sourceLabel": "Heart Hunter Bellare",
+          "id": "20355",
+          "name": "邪心猎人贝拉雷",
+          "note": "贝拉雷对应 #20355，朵洛尔保留 #20361。"
+        }
+      ]
     },
     "iroCoverage": "manual",
     "reading": {
       "path": "data/iro-reading/4710b1fa98e042cc7d5c1082.html",
       "revision": 87143,
       "blocks": 182,
-      "zhBlocks": 174,
+      "zhBlocks": 175,
       "checkedBlocks": 188,
-      "normalizedBlocks": 42
+      "fallbackBlocks": 3,
+      "normalizedBlocks": 48
     },
     "walkthroughs": [
       {
@@ -85750,7 +85795,7 @@
       "blocks": 55,
       "zhBlocks": 55,
       "checkedBlocks": 55,
-      "normalizedBlocks": 29
+      "normalizedBlocks": 31
     }
   },
   {
@@ -90171,7 +90216,9 @@
   {
     "id": "iro.link.Access_Quests",
     "title": "Access Quests",
-    "aliases": [],
+    "aliases": [
+      "准入任务"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -90577,8 +90624,9 @@
         }
       }
     },
+    "zhTitle": "准入任务",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按目标地图或地下城找准入任务。表里分列基础等级、组队人数、取得通行权的步骤和通行道具。组队人数包含本人。",
     "reading": {
       "path": "data/iro-reading/3f80aac14c6777755b087d68.html",
       "revision": 71037,
@@ -92749,7 +92797,7 @@
       "blocks": 58,
       "zhBlocks": 58,
       "checkedBlocks": 58,
-      "normalizedBlocks": 30
+      "normalizedBlocks": 32
     }
   },
   {
@@ -93140,7 +93188,7 @@
       "blocks": 80,
       "zhBlocks": 80,
       "checkedBlocks": 80,
-      "normalizedBlocks": 47
+      "normalizedBlocks": 49
     }
   },
   {
@@ -93481,7 +93529,7 @@
       "blocks": 61,
       "zhBlocks": 61,
       "checkedBlocks": 61,
-      "normalizedBlocks": 31
+      "normalizedBlocks": 33
     }
   },
   {
@@ -93849,7 +93897,7 @@
       "blocks": 74,
       "zhBlocks": 74,
       "checkedBlocks": 74,
-      "normalizedBlocks": 43
+      "normalizedBlocks": 45
     }
   },
   {
@@ -94889,7 +94937,7 @@
       "blocks": 191,
       "zhBlocks": 171,
       "checkedBlocks": 169,
-      "normalizedBlocks": 32,
+      "normalizedBlocks": 33,
       "reviewedBlocks": 1
     }
   },
@@ -97809,7 +97857,7 @@
       "blocks": 19,
       "zhBlocks": 19,
       "checkedBlocks": 20,
-      "normalizedBlocks": 9
+      "normalizedBlocks": 10
     }
   },
   {
@@ -98811,7 +98859,7 @@
       "blocks": 84,
       "zhBlocks": 77,
       "checkedBlocks": 77,
-      "normalizedBlocks": 23
+      "normalizedBlocks": 24
     },
     "walkthroughs": [
       {
@@ -98870,7 +98918,9 @@
   {
     "id": "iro.link.Advanced_Summoner",
     "title": "Advanced Summoner",
-    "aliases": [],
+    "aliases": [
+      "进阶召唤师"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -99874,13 +99924,14 @@
         }
       }
     },
+    "zhTitle": "进阶召唤师",
     "reading": {
       "path": "data/iro-reading/77d4fafc12c49c2970354e9c.html",
       "revision": 87340,
       "blocks": 196,
       "zhBlocks": 173,
       "checkedBlocks": 167,
-      "normalizedBlocks": 42,
+      "normalizedBlocks": 43,
       "reviewedBlocks": 1
     }
   },
@@ -102462,7 +102513,7 @@
       ],
       "entities": {
         "monster": {
-          "3188": "Captain Ferlock"
+          "3181": "Captain Ferlock"
         },
         "item": {
           "22046": "Airship's Boots",
@@ -102473,7 +102524,16 @@
           "20744": "Ferlock's Cloak [1",
           "22047": "Ferlock's Boots"
         }
-      }
+      },
+      "monsterCorrections": [
+        {
+          "sourceId": "3188",
+          "sourceLabel": "Captain Ferlock",
+          "id": "3181",
+          "name": "暴走的船长裴陆",
+          "note": "本服飞空艇脚本召唤暴走船长，原编号 E2_FELOCK 仅在注释中。"
+        }
+      ]
     },
     "reading": {
       "path": "data/iro-reading/7013af6588490318075c5b17.html",
@@ -102481,7 +102541,7 @@
       "blocks": 45,
       "zhBlocks": 44,
       "checkedBlocks": 17,
-      "normalizedBlocks": 6,
+      "normalizedBlocks": 7,
       "reviewedBlocks": 29
     },
     "walkthroughs": [
@@ -102694,7 +102754,9 @@
   {
     "id": "iro.link.Airship_Raid",
     "title": "Airship Raid",
-    "aliases": [],
+    "aliases": [
+      "飞空艇袭击"
+    ],
     "category": "副本相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -102907,7 +102969,7 @@
       ],
       "entities": {
         "monster": {
-          "3188": "Captain Ferlock"
+          "3181": "Captain Ferlock"
         },
         "item": {
           "22046": "Airship's Boots",
@@ -102918,8 +102980,18 @@
           "20744": "Ferlock's Cloak [1",
           "22047": "Ferlock's Boots"
         }
-      }
+      },
+      "monsterCorrections": [
+        {
+          "sourceId": "3188",
+          "sourceLabel": "Captain Ferlock",
+          "id": "3181",
+          "name": "暴走的船长裴陆",
+          "note": "本服飞空艇脚本召唤暴走船长，原编号 E2_FELOCK 仅在注释中。"
+        }
+      ]
     },
+    "zhTitle": "飞空艇袭击",
     "relatedRoute": "iro.link.Airship_Assault",
     "relatedTitle": "国际服飞艇袭击",
     "reading": {
@@ -102928,7 +103000,7 @@
       "blocks": 45,
       "zhBlocks": 44,
       "checkedBlocks": 17,
-      "normalizedBlocks": 6,
+      "normalizedBlocks": 7,
       "reviewedBlocks": 29
     }
   },
@@ -104072,7 +104144,7 @@
       "blocks": 183,
       "zhBlocks": 169,
       "checkedBlocks": 164,
-      "normalizedBlocks": 50,
+      "normalizedBlocks": 52,
       "reviewedBlocks": 3
     }
   },
@@ -105432,7 +105504,7 @@
       "blocks": 186,
       "zhBlocks": 182,
       "checkedBlocks": 182,
-      "normalizedBlocks": 14
+      "normalizedBlocks": 15
     }
   },
   {
@@ -106011,7 +106083,7 @@
       "blocks": 45,
       "zhBlocks": 45,
       "checkedBlocks": 45,
-      "normalizedBlocks": 24
+      "normalizedBlocks": 25
     }
   },
   {
@@ -106316,14 +106388,14 @@
     },
     "zhTitle": "天津",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "天津的城市介绍、任务入口与地下城资料。找地牢入口可查 Amatsu Dungeon，城市地图代码为 amatsu。",
     "reading": {
       "path": "data/iro-reading/4f6bf9029120f6975ddbbf26.html",
       "revision": 72758,
       "blocks": 115,
       "zhBlocks": 106,
       "checkedBlocks": 103,
-      "normalizedBlocks": 10,
+      "normalizedBlocks": 11,
       "reviewedBlocks": 1
     }
   },
@@ -106956,7 +107028,7 @@
       "blocks": 46,
       "zhBlocks": 45,
       "checkedBlocks": 45,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -107010,7 +107082,9 @@
   {
     "id": "iro.link.Amatsu_Dungeon",
     "title": "Amatsu Dungeon",
-    "aliases": [],
+    "aliases": [
+      "天津地下城"
+    ],
     "category": "准入相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -107091,6 +107165,7 @@
         }
       }
     },
+    "zhTitle": "天津地下城",
     "iroCoverage": "related",
     "reading": {
       "path": "data/iro-reading/2ee3723f552bff3c4b45ab3b.html",
@@ -109017,7 +109092,7 @@
     },
     "zhTitle": "弹药",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按弹药种类查询。箭矢分为无属性、属性和异常状态等类别，搭配武器时还需核对弹药类型。",
     "reading": {
       "path": "data/iro-reading/e78f81f0b7f72e7450c7af72.html",
       "revision": 40436,
@@ -113134,7 +113209,9 @@
   {
     "id": "iro.link.April_Fool's_Quest_(2007/03/27)_~_(2007/04/03)",
     "title": "April Fool's Quest (2007/03/27) ~ (2007/04/03)",
-    "aliases": [],
+    "aliases": [
+      "愚人节任务（2007 年 3 月 27 日至 4 月 3 日）"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -113350,6 +113427,7 @@
         }
       }
     },
+    "zhTitle": "愚人节任务（2007 年 3 月 27 日至 4 月 3 日）",
     "iroUnavailable": true,
     "iroCoverage": "redirect",
     "reading": {
@@ -113519,7 +113597,7 @@
       "blocks": 27,
       "zhBlocks": 26,
       "checkedBlocks": 26,
-      "normalizedBlocks": 6
+      "normalizedBlocks": 7
     },
     "walkthroughs": [
       {
@@ -114028,7 +114106,9 @@
   {
     "id": "iro.link.Arc_Quests",
     "title": "Arc Quests",
-    "aliases": [],
+    "aliases": [
+      "系列任务"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -114059,8 +114139,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "系列任务",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按故事线查系列任务。神器、The Sign、卢恩王国等各有独立章节，同一章节内可能包含分支。",
     "reading": {
       "path": "data/iro-reading/2c505d5a043bd620c9efd0d8.html",
       "revision": 87147,
@@ -117227,7 +117308,7 @@
       "blocks": 380,
       "zhBlocks": 324,
       "checkedBlocks": 318,
-      "normalizedBlocks": 94
+      "normalizedBlocks": 96
     }
   },
   {
@@ -117563,7 +117644,7 @@
       "blocks": 57,
       "zhBlocks": 56,
       "checkedBlocks": 56,
-      "normalizedBlocks": 36
+      "normalizedBlocks": 38
     }
   },
   {
@@ -118567,7 +118648,7 @@
       "blocks": 179,
       "zhBlocks": 156,
       "checkedBlocks": 154,
-      "normalizedBlocks": 27,
+      "normalizedBlocks": 28,
       "reviewedBlocks": 1
     }
   },
@@ -126439,7 +126520,7 @@
       "blocks": 189,
       "zhBlocks": 174,
       "checkedBlocks": 175,
-      "normalizedBlocks": 45
+      "normalizedBlocks": 46
     }
   },
   {
@@ -126885,7 +126966,7 @@
       "blocks": 91,
       "zhBlocks": 79,
       "checkedBlocks": 78,
-      "normalizedBlocks": 30,
+      "normalizedBlocks": 31,
       "reviewedBlocks": 2
     }
   },
@@ -128487,7 +128568,7 @@
       "blocks": 36,
       "zhBlocks": 36,
       "checkedBlocks": 36,
-      "normalizedBlocks": 13
+      "normalizedBlocks": 14
     }
   },
   {
@@ -135735,7 +135816,7 @@
     },
     "zhTitle": "自动施放技能",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按武器、防具等部位查自动施放技能的装备。要判断能否触发，需同时查看攻击方式、触发条件和技能等级。",
     "reading": {
       "path": "data/iro-reading/20292a758504dc9a6f568bdb.html",
       "revision": 75111,
@@ -135875,7 +135956,7 @@
       "blocks": 17,
       "zhBlocks": 17,
       "checkedBlocks": 17,
-      "normalizedBlocks": 7
+      "normalizedBlocks": 8
     },
     "walkthroughs": [
       {
@@ -136348,7 +136429,7 @@
       "Two_Handed_Axe"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "单手斧和双手斧分表列出。对比攻击力、武器等级和可装备职业时，先分清是否占用副手。",
     "reading": {
       "path": "data/iro-reading/6e54433e13a71e74e8c3ce25.html",
       "revision": 85820,
@@ -137182,7 +137263,7 @@
       "blocks": 88,
       "zhBlocks": 88,
       "checkedBlocks": 89,
-      "normalizedBlocks": 47
+      "normalizedBlocks": 49
     }
   },
   {
@@ -137980,7 +138061,7 @@
       "blocks": 155,
       "zhBlocks": 155,
       "checkedBlocks": 155,
-      "normalizedBlocks": 75
+      "normalizedBlocks": 76
     }
   },
   {
@@ -138081,7 +138162,9 @@
   {
     "id": "iro.link.Ayothaya_Dungeon",
     "title": "Ayothaya Dungeon",
-    "aliases": [],
+    "aliases": [
+      "阿尤泰雅地下城"
+    ],
     "category": "准入相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -138146,6 +138229,7 @@
         }
       }
     },
+    "zhTitle": "阿尤泰雅地下城",
     "iroCoverage": "related",
     "reading": {
       "path": "data/iro-reading/644fdcd907f8ab6c142c49e9.html",
@@ -138866,7 +138950,9 @@
   {
     "id": "iro.link.Baby",
     "title": "Baby",
-    "aliases": [],
+    "aliases": [
+      "宝宝职业"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -138987,6 +139073,7 @@
       ],
       "entities": {}
     },
+    "zhTitle": "宝宝职业",
     "reading": {
       "path": "data/iro-reading/4857592877292aea4e5ece0c.html",
       "revision": 78165,
@@ -141595,7 +141682,7 @@
       "blocks": 165,
       "zhBlocks": 143,
       "checkedBlocks": 142,
-      "normalizedBlocks": 50,
+      "normalizedBlocks": 51,
       "reviewedBlocks": 1
     }
   },
@@ -142667,7 +142754,7 @@
       "blocks": 208,
       "zhBlocks": 204,
       "checkedBlocks": 213,
-      "normalizedBlocks": 34
+      "normalizedBlocks": 37
     },
     "walkthroughs": [
       {
@@ -143097,7 +143184,9 @@
   {
     "id": "iro.link.Base_EXP_Chart",
     "title": "Base EXP Chart",
-    "aliases": [],
+    "aliases": [
+      "基本经验表"
+    ],
     "category": "日常相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -147189,8 +147278,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "基本经验表",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "基础经验按 1～99 级和 99～260 级分表。升级所需经验与累计经验分列，职业经验另查 Job EXP Chart。",
     "reading": {
       "path": "data/iro-reading/1a3479dc28f74a2bd089f620.html",
       "revision": 87244,
@@ -147204,6 +147294,7 @@
     "id": "iro.link.Base_Level",
     "title": "Base Level",
     "aliases": [
+      "基本等级",
       "Job Level",
       "iro.link.Job_Level",
       "Skill Points",
@@ -147235,13 +147326,14 @@
         }
       }
     },
+    "zhTitle": "基本等级",
     "alternatePages": [
       "Job_Level",
       "Skill_Points",
       "Base_level"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "Base 等级和 Job 等级各有经验进度。正文分别说明角色成长、职业成长与转生后的等级变化。",
     "reading": {
       "path": "data/iro-reading/0e1aa682de8f77cc5cab1f32.html",
       "revision": 87154,
@@ -147616,7 +147708,9 @@
   {
     "id": "iro.link.Basic_Skill",
     "title": "Basic Skill",
-    "aliases": [],
+    "aliases": [
+      "基本技能"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -147669,6 +147763,7 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "基本技能",
     "reading": {
       "path": "data/iro-reading/317970f7914faa7b9efcc215.html",
       "revision": 62072,
@@ -151943,7 +152038,9 @@
   {
     "id": "iro.link.Biochemist",
     "title": "Biochemist",
-    "aliases": [],
+    "aliases": [
+      "创造者"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -152352,13 +152449,14 @@
         }
       }
     },
+    "zhTitle": "创造者",
     "reading": {
       "path": "data/iro-reading/12ddb64642f8d619b3366938.html",
       "revision": 87072,
       "blocks": 144,
       "zhBlocks": 131,
       "checkedBlocks": 134,
-      "normalizedBlocks": 50
+      "normalizedBlocks": 51
     }
   },
   {
@@ -158477,7 +158575,7 @@
       "blocks": 250,
       "zhBlocks": 212,
       "checkedBlocks": 204,
-      "normalizedBlocks": 75
+      "normalizedBlocks": 79
     }
   },
   {
@@ -159863,7 +159961,7 @@
       "blocks": 63,
       "zhBlocks": 62,
       "checkedBlocks": 62,
-      "normalizedBlocks": 8
+      "normalizedBlocks": 9
     }
   },
   {
@@ -161590,7 +161688,7 @@
       "blocks": 231,
       "zhBlocks": 210,
       "checkedBlocks": 216,
-      "normalizedBlocks": 100,
+      "normalizedBlocks": 102,
       "reviewedBlocks": 3
     }
   },
@@ -161981,9 +162079,18 @@
         },
         "monster": {
           "1206": "Anolian",
-          "4092": "Skel Worker"
+          "1169": "Skel Worker"
         }
-      }
+      },
+      "monsterCorrections": [
+        {
+          "sourceId": "4092",
+          "sourceLabel": "Skel Worker",
+          "id": "1169",
+          "name": "邪骸矿工",
+          "note": "铁匠考题所指的邪骸矿工可掉落钢铁。"
+        }
+      ]
     },
     "zhTitle": "铁匠转职（经典服）",
     "iroCoverage": "manual",
@@ -164525,7 +164632,7 @@
       "blocks": 82,
       "zhBlocks": 82,
       "checkedBlocks": 83,
-      "normalizedBlocks": 26
+      "normalizedBlocks": 27
     }
   },
   {
@@ -165307,7 +165414,7 @@
     },
     "zhTitle": "书籍武器",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "书本类武器清单。按英文名称查具体武器，对照装备等级、攻击力与可用职业。",
     "reading": {
       "path": "data/iro-reading/3ccc7b093c1a95e28ec14f65.html",
       "revision": 68618,
@@ -167706,7 +167813,7 @@
     },
     "zhTitle": "弓",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "弓按武器等级分组。武器等级和角色装备等级是两个条件，箭矢属性另查弹药表。",
     "reading": {
       "path": "data/iro-reading/53f478b347a7f5e3b87e0ef4.html",
       "revision": 54750,
@@ -174901,7 +175008,7 @@
       "blocks": 14,
       "zhBlocks": 14,
       "checkedBlocks": 14,
-      "normalizedBlocks": 6
+      "normalizedBlocks": 7
     },
     "walkthroughs": [
       {
@@ -176427,7 +176534,9 @@
   {
     "id": "iro.link.Card_Reference",
     "title": "Card Reference",
-    "aliases": [],
+    "aliases": [
+      "卡片资料"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -176958,8 +177067,9 @@
         }
       }
     },
+    "zhTitle": "卡片资料",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按用途找卡片，例如铠甲属性转换、盾牌减伤。减伤部分再按攻击来源的种族等条件区分。",
     "reading": {
       "path": "data/iro-reading/3d2f0eb7169b102197314443.html",
       "revision": 83326,
@@ -178337,7 +178447,7 @@
       "blocks": 58,
       "zhBlocks": 57,
       "checkedBlocks": 57,
-      "normalizedBlocks": 33
+      "normalizedBlocks": 34
     }
   },
   {
@@ -179962,7 +180072,7 @@
       "blocks": 32,
       "zhBlocks": 31,
       "checkedBlocks": 31,
-      "normalizedBlocks": 15
+      "normalizedBlocks": 16
     },
     "walkthroughs": [
       {
@@ -180733,7 +180843,7 @@
     },
     "zhTitle": "公会城堡宝箱",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "城堡宝箱掉落的资料入口。城堡宝箱与公会地下城的魔物掉落分开查询。",
     "reading": {
       "path": "data/iro-reading/6d9d628aec9b9b4d88bdec85.html",
       "revision": 66898,
@@ -183470,7 +183580,7 @@
       },
       {
         "title": "国际服沙比塔所在位置",
-        "source": "iRO 社区数据库 · RagnaPlace",
+        "source": "iRO 社区数据库 · RagnaPlace、Divine Pride（iRO）",
         "file": "content/community/iro/zh-CN/supplement.json",
         "revision": 48724,
         "requires": "国际服社区数据库仅确认 NPC 和交易记录。iRO Wiki 任务页为空，等级、任务分支和奖励仍待核实。",
@@ -183478,7 +183588,11 @@
           "在艾音贝希用 /navi einbech 97/167 找 Cavitar。",
           "国际服交易记录列出 Phracon #1010，价格 1,000 Zeny。该记录不能证明完整任务的做法。"
         ],
-        "community": "https://ragnaplace.com/en/ro/international/item/1010"
+        "community": "https://ragnaplace.com/en/ro/international/item/1010",
+        "evidence": {
+          "map/einbech": "https://www.divine-pride.net/database/map/einbech",
+          "npc/32376": "https://www.divine-pride.net/database/npc/32376"
+        }
       }
     ],
     "iroCoverage": "partial",
@@ -183487,8 +183601,9 @@
       "revision": 48724,
       "blocks": 6,
       "zhBlocks": 6,
-      "checkedBlocks": 6,
-      "normalizedBlocks": 1
+      "checkedBlocks": 0,
+      "normalizedBlocks": 1,
+      "reviewedBlocks": 6
     }
   },
   {
@@ -183777,7 +183892,7 @@
       "blocks": 71,
       "zhBlocks": 56,
       "checkedBlocks": 50,
-      "normalizedBlocks": 7
+      "normalizedBlocks": 8
     },
     "walkthroughs": [
       {
@@ -184491,7 +184606,7 @@
       "blocks": 46,
       "zhBlocks": 46,
       "checkedBlocks": 46,
-      "normalizedBlocks": 27
+      "normalizedBlocks": 28
     }
   },
   {
@@ -185352,7 +185467,7 @@
       "blocks": 79,
       "zhBlocks": 70,
       "checkedBlocks": 71,
-      "normalizedBlocks": 23
+      "normalizedBlocks": 24
     }
   },
   {
@@ -188544,7 +188659,7 @@
       "blocks": 50,
       "zhBlocks": 50,
       "checkedBlocks": 30,
-      "normalizedBlocks": 5,
+      "normalizedBlocks": 6,
       "reviewedBlocks": 20
     },
     "walkthroughs": [
@@ -188964,7 +189079,7 @@
       "blocks": 15,
       "zhBlocks": 15,
       "checkedBlocks": 15,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -190140,7 +190255,7 @@
       "blocks": 32,
       "zhBlocks": 32,
       "checkedBlocks": 31,
-      "normalizedBlocks": 2,
+      "normalizedBlocks": 3,
       "reviewedBlocks": 1
     },
     "walkthroughs": [
@@ -191336,7 +191451,7 @@
       "blocks": 41,
       "zhBlocks": 40,
       "checkedBlocks": 40,
-      "normalizedBlocks": 13
+      "normalizedBlocks": 14
     },
     "walkthroughs": [
       {
@@ -191642,7 +191757,7 @@
       "blocks": 57,
       "zhBlocks": 57,
       "checkedBlocks": 58,
-      "normalizedBlocks": 36
+      "normalizedBlocks": 38
     }
   },
   {
@@ -192438,6 +192553,7 @@
     "id": "iro.link.Classes",
     "title": "Classes",
     "aliases": [
+      "职业总览",
       "Fourth Class Job Change Quest Skip",
       "iro.link.Fourth_Class_Job_Change_Quest_Skip",
       "Class",
@@ -193186,12 +193302,13 @@
         }
       }
     },
+    "zhTitle": "职业总览",
     "alternatePages": [
       "Fourth_Class_Job_Change_Quest_Skip",
       "Class"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按职业发展路线查转职关系，另列跳过部分转职任务的国际服规则。本服流程见职业与转职目录。",
     "reading": {
       "path": "data/iro-reading/cab9380222176e47e7759e49.html",
       "revision": 86994,
@@ -193598,7 +193715,7 @@
       "blocks": 78,
       "zhBlocks": 74,
       "checkedBlocks": 74,
-      "normalizedBlocks": 27
+      "normalizedBlocks": 28
     }
   },
   {
@@ -194208,7 +194325,7 @@
       "blocks": 18,
       "zhBlocks": 18,
       "checkedBlocks": 18,
-      "normalizedBlocks": 6
+      "normalizedBlocks": 7
     },
     "walkthroughs": [
       {
@@ -195095,7 +195212,7 @@
       "blocks": 23,
       "zhBlocks": 22,
       "checkedBlocks": 23,
-      "normalizedBlocks": 7
+      "normalizedBlocks": 8
     }
   },
   {
@@ -198920,7 +199037,7 @@
       "blocks": 57,
       "zhBlocks": 57,
       "checkedBlocks": 57,
-      "normalizedBlocks": 30
+      "normalizedBlocks": 33
     }
   },
   {
@@ -200297,7 +200414,7 @@
       "blocks": 208,
       "zhBlocks": 204,
       "checkedBlocks": 213,
-      "normalizedBlocks": 34
+      "normalizedBlocks": 37
     },
     "walkthroughs": [
       {
@@ -200690,7 +200807,7 @@
       "blocks": 17,
       "zhBlocks": 16,
       "checkedBlocks": 16,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -202526,7 +202643,7 @@
       "blocks": 121,
       "zhBlocks": 118,
       "checkedBlocks": 120,
-      "normalizedBlocks": 8
+      "normalizedBlocks": 9
     }
   },
   {
@@ -202770,7 +202887,7 @@
       "blocks": 23,
       "zhBlocks": 23,
       "checkedBlocks": 24,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -203421,7 +203538,7 @@
       "blocks": 74,
       "zhBlocks": 74,
       "checkedBlocks": 74,
-      "normalizedBlocks": 48
+      "normalizedBlocks": 49
     }
   },
   {
@@ -207094,7 +207211,7 @@
       "blocks": 23,
       "zhBlocks": 23,
       "checkedBlocks": 23,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -213294,19 +213411,28 @@
         "monster": {
           "20355": "Heart Hunter Bellare",
           "20357": "Heart Hunter Sanare",
-          "20361": "Heart Hunter Bellare",
           "20340": "EL1_A17T"
         }
-      }
+      },
+      "monsterCorrections": [
+        {
+          "sourceId": "20361",
+          "sourceLabel": "Heart Hunter Bellare",
+          "id": "20355",
+          "name": "邪心猎人贝拉雷",
+          "note": "贝拉雷对应 #20355，朵洛尔保留 #20361。"
+        }
+      ]
     },
     "iroCoverage": "manual",
     "reading": {
       "path": "data/iro-reading/8122c3686bbbf61e2aaad50c.html",
       "revision": 87143,
       "blocks": 182,
-      "zhBlocks": 174,
+      "zhBlocks": 175,
       "checkedBlocks": 188,
-      "normalizedBlocks": 42
+      "fallbackBlocks": 3,
+      "normalizedBlocks": 48
     },
     "walkthroughs": [
       {
@@ -214387,7 +214513,7 @@
       "blocks": 208,
       "zhBlocks": 204,
       "checkedBlocks": 213,
-      "normalizedBlocks": 34
+      "normalizedBlocks": 37
     },
     "walkthroughs": [
       {
@@ -217981,7 +218107,7 @@
       "blocks": 138,
       "zhBlocks": 136,
       "checkedBlocks": 136,
-      "normalizedBlocks": 65
+      "normalizedBlocks": 69
     }
   },
   {
@@ -218743,7 +218869,7 @@
       "blocks": 81,
       "zhBlocks": 81,
       "checkedBlocks": 81,
-      "normalizedBlocks": 43
+      "normalizedBlocks": 45
     }
   },
   {
@@ -220433,7 +220559,7 @@
       "blocks": 75,
       "zhBlocks": 75,
       "checkedBlocks": 75,
-      "normalizedBlocks": 42
+      "normalizedBlocks": 44
     }
   },
   {
@@ -221858,7 +221984,7 @@
       "blocks": 224,
       "zhBlocks": 214,
       "checkedBlocks": 213,
-      "normalizedBlocks": 44,
+      "normalizedBlocks": 45,
       "reviewedBlocks": 1
     }
   },
@@ -230070,7 +230196,7 @@
           "1102": "Bathory",
           "1113": "2",
           "1504": "108",
-          "1879": "6",
+          "1879": "Eclipse",
           "1416": "97",
           "1122": "48",
           "1123": "44",
@@ -230097,7 +230223,7 @@
           "1404": "85",
           "1041": "55",
           "1026": "58",
-          "20574": "?",
+          "20574": "Mutated White Knight Egg",
           "1379": "107",
           "1180": "72",
           "1410": "Enchanted Peach Tree",
@@ -230116,8 +230242,8 @@
           "1782": "95",
           "1245": "25",
           "1167": "14",
-          "3731": "14",
-          "3971": "1",
+          "3731": "Skeleton Transfer Station",
+          "3971": "Roost of Skelion",
           "1401": "95",
           "1056": "29",
           "1170": "64",
@@ -232748,7 +232874,7 @@
       "Daggers"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "短剑按武器等级分组。先用英文名定位条目，再核对职业、等级与插槽。",
     "reading": {
       "path": "data/iro-reading/d92395766308da9a2ee1c2ab.html",
       "revision": 67346,
@@ -233574,7 +233700,9 @@
   {
     "id": "iro.link.Daily_Quest",
     "title": "Daily Quest",
-    "aliases": [],
+    "aliases": [
+      "每日任务"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -234050,8 +234178,9 @@
         }
       }
     },
+    "zhTitle": "每日任务",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按城市查日常任务，包含艾尔贝塔、巴西利斯、艾可拉珠等地区。跨地区比较可查 Daily Quests Table。",
     "reading": {
       "path": "data/iro-reading/7a4dcc7ffb4764c91729aa7e.html",
       "revision": 87193,
@@ -234064,7 +234193,9 @@
   {
     "id": "iro.link.Daily_Quests",
     "title": "Daily Quests",
-    "aliases": [],
+    "aliases": [
+      "日常任务汇总"
+    ],
     "category": "日常相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -234534,8 +234665,9 @@
         }
       }
     },
+    "zhTitle": "日常任务汇总",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按任务所在城镇查接取地点。找特定任务可以用英文标题检索；各任务的重置规则见对应攻略。",
     "reading": {
       "path": "data/iro-reading/254ec67fc2e00c9cad2a975b.html",
       "revision": 87193,
@@ -234548,7 +234680,9 @@
   {
     "id": "iro.link.Daily_Quests_Table",
     "title": "Daily Quests Table",
-    "aliases": [],
+    "aliases": [
+      "日常任务表"
+    ],
     "category": "日常相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -235518,8 +235652,9 @@
         }
       }
     },
+    "zhTitle": "日常任务表",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "日常任务对照表，资料来自 Daily Quest。按任务名查对应条目，具体选项与奖励以各篇攻略为准。",
     "reading": {
       "path": "data/iro-reading/a9cd2b93665db78d9d8b2b00.html",
       "revision": 87196,
@@ -235900,7 +236035,7 @@
       "blocks": 45,
       "zhBlocks": 45,
       "checkedBlocks": 46,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -236599,7 +236734,7 @@
       "blocks": 165,
       "zhBlocks": 142,
       "checkedBlocks": 141,
-      "normalizedBlocks": 49,
+      "normalizedBlocks": 50,
       "reviewedBlocks": 1
     }
   },
@@ -239029,7 +239164,7 @@
       "blocks": 61,
       "zhBlocks": 61,
       "checkedBlocks": 61,
-      "normalizedBlocks": 35
+      "normalizedBlocks": 36
     }
   },
   {
@@ -239287,7 +239422,7 @@
       "blocks": 43,
       "zhBlocks": 43,
       "checkedBlocks": 43,
-      "normalizedBlocks": 25
+      "normalizedBlocks": 26
     }
   },
   {
@@ -239861,7 +239996,7 @@
       "blocks": 31,
       "zhBlocks": 31,
       "checkedBlocks": 31,
-      "normalizedBlocks": 12
+      "normalizedBlocks": 13
     }
   },
   {
@@ -241398,7 +241533,7 @@
       "blocks": 133,
       "zhBlocks": 131,
       "checkedBlocks": 131,
-      "normalizedBlocks": 15
+      "normalizedBlocks": 22
     }
   },
   {
@@ -242856,7 +242991,7 @@
       "blocks": 39,
       "zhBlocks": 39,
       "checkedBlocks": 40,
-      "normalizedBlocks": 21
+      "normalizedBlocks": 22
     }
   },
   {
@@ -243529,7 +243664,7 @@
       "blocks": 56,
       "zhBlocks": 41,
       "checkedBlocks": 37,
-      "normalizedBlocks": 19
+      "normalizedBlocks": 20
     },
     "walkthroughs": [
       {
@@ -244564,7 +244699,7 @@
       "blocks": 70,
       "zhBlocks": 70,
       "checkedBlocks": 71,
-      "normalizedBlocks": 42
+      "normalizedBlocks": 44
     }
   },
   {
@@ -245243,7 +245378,7 @@
       "blocks": 42,
       "zhBlocks": 37,
       "checkedBlocks": 37,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -250611,7 +250746,9 @@
   {
     "id": "iro.link.Discussion",
     "title": "Discussion",
-    "aliases": [],
+    "aliases": [
+      "讨论区"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -250648,14 +250785,16 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "讨论区",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "国际服社区的讨论渠道，包含 Discord 入口信息。",
     "reading": {
       "path": "data/iro-reading/1d42a7a9c5e2c08d93a5ed48.html",
       "revision": 83780,
       "blocks": 5,
       "zhBlocks": 5,
-      "checkedBlocks": 5
+      "checkedBlocks": 0,
+      "reviewedBlocks": 5
     }
   },
   {
@@ -252513,7 +252652,9 @@
   {
     "id": "iro.link.Document_Quests",
     "title": "Document Quests",
-    "aliases": [],
+    "aliases": [
+      "文书任务"
+    ],
     "category": "日常相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -254738,8 +254879,9 @@
         }
       }
     },
+    "zhTitle": "文书任务",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "研究地点按物品、位置和地图列成表。可用材料英文名或地图代码查找记录。",
     "reading": {
       "path": "data/iro-reading/50bd2a97419c0576809c342f.html",
       "revision": 72761,
@@ -255212,7 +255354,7 @@
       "blocks": 59,
       "zhBlocks": 58,
       "checkedBlocks": 58,
-      "normalizedBlocks": 12
+      "normalizedBlocks": 13
     },
     "walkthroughs": [
       {
@@ -255932,7 +256074,7 @@
       "blocks": 100,
       "zhBlocks": 100,
       "checkedBlocks": 98,
-      "normalizedBlocks": 4
+      "normalizedBlocks": 5
     },
     "walkthroughs": [
       {
@@ -255993,7 +256135,9 @@
   {
     "id": "iro.link.Doram",
     "title": "Doram",
-    "aliases": [],
+    "aliases": [
+      "喵族"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -256062,6 +256206,7 @@
       ],
       "entities": {}
     },
+    "zhTitle": "喵族",
     "reading": {
       "path": "data/iro-reading/c987ba4414223af34806b766.html",
       "revision": 87339,
@@ -256718,7 +256863,7 @@
       "blocks": 74,
       "zhBlocks": 74,
       "checkedBlocks": 74,
-      "normalizedBlocks": 43
+      "normalizedBlocks": 45
     }
   },
   {
@@ -258263,7 +258408,7 @@
       "blocks": 48,
       "zhBlocks": 48,
       "checkedBlocks": 48,
-      "normalizedBlocks": 24
+      "normalizedBlocks": 25
     }
   },
   {
@@ -270088,7 +270233,7 @@
       "blocks": 517,
       "zhBlocks": 438,
       "checkedBlocks": 433,
-      "normalizedBlocks": 153
+      "normalizedBlocks": 161
     }
   },
   {
@@ -271535,7 +271680,7 @@
       "blocks": 47,
       "zhBlocks": 47,
       "checkedBlocks": 47,
-      "normalizedBlocks": 25
+      "normalizedBlocks": 26
     }
   },
   {
@@ -271767,7 +271912,7 @@
       "blocks": 31,
       "zhBlocks": 31,
       "checkedBlocks": 31,
-      "normalizedBlocks": 19
+      "normalizedBlocks": 20
     }
   },
   {
@@ -273114,7 +273259,7 @@
       "blocks": 52,
       "zhBlocks": 52,
       "checkedBlocks": 52,
-      "normalizedBlocks": 18
+      "normalizedBlocks": 19
     }
   },
   {
@@ -273968,9 +274113,10 @@
       "revision": 84742,
       "blocks": 3,
       "zhBlocks": 3,
-      "checkedBlocks": 3,
+      "checkedBlocks": 1,
       "normalizedBlocks": 1,
-      "brief": true
+      "brief": true,
+      "reviewedBlocks": 2
     },
     "walkthroughs": [
       {
@@ -274038,9 +274184,10 @@
       "revision": 73917,
       "blocks": 2,
       "zhBlocks": 2,
-      "checkedBlocks": 2,
+      "checkedBlocks": 0,
       "normalizedBlocks": 1,
-      "brief": true
+      "brief": true,
+      "reviewedBlocks": 2
     },
     "walkthroughs": [
       {
@@ -274379,6 +274526,7 @@
     "id": "iro.link.EXP",
     "title": "EXP",
     "aliases": [
+      "经验值",
       "Exp",
       "iro.link.Exp"
     ],
@@ -274584,11 +274732,12 @@
         }
       }
     },
+    "zhTitle": "经验值",
     "alternatePages": [
       "Exp"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "经验机制包括等级差、队伍分配等影响因素。基础等级和职业等级的升级数值分别见两张经验表。",
     "reading": {
       "path": "data/iro-reading/22da958ad49075bff0cc346d.html",
       "revision": 81182,
@@ -277374,7 +277523,7 @@
       "blocks": 34,
       "zhBlocks": 34,
       "checkedBlocks": 34,
-      "normalizedBlocks": 7
+      "normalizedBlocks": 8
     },
     "walkthroughs": [
       {
@@ -278070,7 +278219,7 @@
       "blocks": 19,
       "zhBlocks": 18,
       "checkedBlocks": 18,
-      "normalizedBlocks": 1
+      "normalizedBlocks": 2
     },
     "walkthroughs": [
       {
@@ -278252,7 +278401,9 @@
   {
     "id": "iro.link.Eclage",
     "title": "Eclage",
-    "aliases": [],
+    "aliases": [
+      "艾可拉珠"
+    ],
     "category": "准入相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -278471,6 +278622,7 @@
         }
       }
     },
+    "zhTitle": "艾可拉珠",
     "iroCoverage": "related",
     "reading": {
       "path": "data/iro-reading/5c6d46222b58b554ba448d21.html",
@@ -279861,7 +280013,7 @@
       "blocks": 116,
       "zhBlocks": 116,
       "checkedBlocks": 126,
-      "normalizedBlocks": 45
+      "normalizedBlocks": 53
     },
     "walkthroughs": [
       {
@@ -280059,6 +280211,7 @@
     "id": "iro.link.Eden_Group",
     "title": "Eden Group",
     "aliases": [
+      "伊甸园",
       "伊甸园",
       "Eden",
       "iro.link.Eden",
@@ -280735,6 +280888,7 @@
         }
       }
     },
+    "zhTitle": "伊甸园",
     "alternatePages": [
       "Eden"
     ],
@@ -281864,7 +282018,7 @@
       "blocks": 87,
       "zhBlocks": 78,
       "checkedBlocks": 76,
-      "normalizedBlocks": 3
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -283247,7 +283401,7 @@
       "blocks": 167,
       "zhBlocks": 157,
       "checkedBlocks": 152,
-      "normalizedBlocks": 20,
+      "normalizedBlocks": 21,
       "reviewedBlocks": 1
     }
   },
@@ -284484,7 +284638,7 @@
       "blocks": 278,
       "zhBlocks": 275,
       "checkedBlocks": 278,
-      "normalizedBlocks": 21
+      "normalizedBlocks": 24
     },
     "walkthroughs": [
       {
@@ -287009,7 +287163,9 @@
   {
     "id": "iro.link.El_Dicastes",
     "title": "El Dicastes",
-    "aliases": [],
+    "aliases": [
+      "艾尔迪卡斯特"
+    ],
     "category": "准入相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -287092,6 +287248,7 @@
         }
       }
     },
+    "zhTitle": "艾尔迪卡斯特",
     "iroCoverage": "related",
     "reading": {
       "path": "data/iro-reading/7fccd314dcc3a983afbbe65c.html",
@@ -287602,6 +287759,7 @@
     "id": "iro.link.Element",
     "title": "Element",
     "aliases": [
+      "属性相克",
       "Elements",
       "iro.link.Elements",
       "Elemental",
@@ -288266,12 +288424,13 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "属性相克",
     "alternatePages": [
       "Elements",
       "Elemental"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "属性相克表按攻击属性和防御属性交叉查询。注意区分防御属性等级和技能等级。",
     "reading": {
       "path": "data/iro-reading/13a41be643410d0fab978167.html",
       "revision": 87349,
@@ -289032,7 +289191,7 @@
       "blocks": 60,
       "zhBlocks": 59,
       "checkedBlocks": 60,
-      "normalizedBlocks": 35
+      "normalizedBlocks": 37
     }
   },
   {
@@ -291151,7 +291310,7 @@
       "blocks": 208,
       "zhBlocks": 204,
       "checkedBlocks": 213,
-      "normalizedBlocks": 34
+      "normalizedBlocks": 37
     },
     "walkthroughs": [
       {
@@ -292522,7 +292681,7 @@
       "blocks": 29,
       "zhBlocks": 29,
       "checkedBlocks": 30,
-      "normalizedBlocks": 10
+      "normalizedBlocks": 11
     }
   },
   {
@@ -293154,6 +293313,7 @@
     "id": "iro.link.Enchantment",
     "title": "Enchantment",
     "aliases": [
+      "装备附魔",
       "Enchant",
       "iro.link.Enchant",
       "Expert Archer",
@@ -293539,6 +293699,7 @@
         }
       }
     },
+    "zhTitle": "装备附魔",
     "alternatePages": [
       "Enchant",
       "Expert_Archer",
@@ -293550,14 +293711,14 @@
       "Spell"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "附魔资料涵盖拆卡、开槽及各类附魔系统。查具体装备时，以该系统的材料和失败规则为准。",
     "reading": {
       "path": "data/iro-reading/68f95ea9b74cb46efc4aebc5.html",
       "revision": 86371,
       "blocks": 239,
       "zhBlocks": 235,
       "checkedBlocks": 235,
-      "normalizedBlocks": 34
+      "normalizedBlocks": 35
     }
   },
   {
@@ -295109,7 +295270,9 @@
   {
     "id": "iro.link.Endless_Tower_Quest",
     "title": "Endless Tower Quest",
-    "aliases": [],
+    "aliases": [
+      "无尽之塔任务"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -295776,6 +295939,7 @@
         }
       }
     },
+    "zhTitle": "无尽之塔任务",
     "iroCoverage": "redirect",
     "reading": {
       "path": "data/iro-reading/885de409fb8a4308b166686f.html",
@@ -296879,7 +297043,7 @@
       "blocks": 25,
       "zhBlocks": 25,
       "checkedBlocks": 25,
-      "normalizedBlocks": 10
+      "normalizedBlocks": 11
     },
     "walkthroughs": [
       {
@@ -297155,7 +297319,7 @@
       "blocks": 37,
       "zhBlocks": 37,
       "checkedBlocks": 37,
-      "normalizedBlocks": 16
+      "normalizedBlocks": 17
     }
   },
   {
@@ -297326,7 +297490,9 @@
   {
     "id": "iro.link.Episode",
     "title": "Episode",
-    "aliases": [],
+    "aliases": [
+      "章节总览"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -297473,6 +297639,7 @@
       ],
       "entities": {}
     },
+    "zhTitle": "章节总览",
     "reading": {
       "path": "data/iro-reading/4e9808a7c15cdd3ea4df3737.html",
       "revision": 86574,
@@ -297518,12 +297685,13 @@
     },
     "zhTitle": "仙境传说章节图",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。"
+    "iroNote": "原页以图片呈现章节关系。可打开配图查看章节顺序，原页没有可供翻译的任务正文。"
   },
   {
     "id": "iro.link.Equipment",
     "title": "Equipment",
     "aliases": [
+      "装备",
       "Armor",
       "iro.link.Armor",
       "Garments",
@@ -298469,6 +298637,7 @@
         }
       }
     },
+    "zhTitle": "装备",
     "alternatePages": [
       "Armor",
       "Garments",
@@ -298479,7 +298648,7 @@
       "Armors"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "装备概览可查装备部位与装备授予的技能。角色习得技能和穿戴装备后可用的技能分别记录。",
     "reading": {
       "path": "data/iro-reading/92347c6b321eb21bd67276ed.html",
       "revision": 87087,
@@ -301632,7 +301801,7 @@
       "blocks": 2881,
       "zhBlocks": 2775,
       "checkedBlocks": 2746,
-      "normalizedBlocks": 905,
+      "normalizedBlocks": 921,
       "reviewedBlocks": 2
     }
   },
@@ -303944,7 +304113,7 @@
       "blocks": 47,
       "zhBlocks": 47,
       "checkedBlocks": 47,
-      "normalizedBlocks": 27
+      "normalizedBlocks": 28
     }
   },
   {
@@ -304572,7 +304741,7 @@
       "blocks": 22,
       "zhBlocks": 21,
       "checkedBlocks": 22,
-      "normalizedBlocks": 11
+      "normalizedBlocks": 12
     },
     "walkthroughs": [
       {
@@ -304912,7 +305081,7 @@
       "blocks": 66,
       "zhBlocks": 65,
       "checkedBlocks": 65,
-      "normalizedBlocks": 41
+      "normalizedBlocks": 43
     }
   },
   {
@@ -307110,7 +307279,9 @@
   {
     "id": "iro.link.Experience",
     "title": "Experience",
-    "aliases": [],
+    "aliases": [
+      "经验值系统"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -307719,8 +307890,9 @@
         }
       }
     },
+    "zhTitle": "经验值系统",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "查等级差、组队分配和经验修正。只想查某一级的经验需求，可直接看基础经验表或职业经验表。",
     "reading": {
       "path": "data/iro-reading/03accb429383c964115faf0a.html",
       "revision": 81182,
@@ -308572,7 +308744,7 @@
       "blocks": 78,
       "zhBlocks": 78,
       "checkedBlocks": 78,
-      "normalizedBlocks": 44
+      "normalizedBlocks": 47
     }
   },
   {
@@ -311329,7 +311501,7 @@
       "blocks": 172,
       "zhBlocks": 141,
       "checkedBlocks": 139,
-      "normalizedBlocks": 20
+      "normalizedBlocks": 21
     },
     "walkthroughs": [
       {
@@ -312914,7 +313086,7 @@
       "blocks": 34,
       "zhBlocks": 33,
       "checkedBlocks": 31,
-      "normalizedBlocks": 4,
+      "normalizedBlocks": 5,
       "reviewedBlocks": 3
     },
     "walkthroughs": [
@@ -313170,7 +313342,7 @@
       "blocks": 55,
       "zhBlocks": 55,
       "checkedBlocks": 55,
-      "normalizedBlocks": 24
+      "normalizedBlocks": 25
     }
   },
   {
@@ -315766,7 +315938,7 @@
       "blocks": 22,
       "zhBlocks": 22,
       "checkedBlocks": 23,
-      "normalizedBlocks": 11
+      "normalizedBlocks": 13
     },
     "walkthroughs": [
       {
@@ -319489,7 +319661,7 @@
       "blocks": 54,
       "zhBlocks": 52,
       "checkedBlocks": 53,
-      "normalizedBlocks": 20
+      "normalizedBlocks": 21
     }
   },
   {
@@ -319648,8 +319820,8 @@
     "id": "iro.link.First_Aid",
     "title": "First Aid",
     "aliases": [
-      "初心者紧急治疗",
       "紧急治疗",
+      "初心者紧急治疗",
       "急救",
       "NV_FIRSTAID",
       "学习紧急治疗"
@@ -319721,6 +319893,7 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "紧急治疗",
     "walkthroughs": [
       {
         "title": "初心者紧急治疗",
@@ -319934,7 +320107,7 @@
       "blocks": 31,
       "zhBlocks": 31,
       "checkedBlocks": 31,
-      "normalizedBlocks": 16
+      "normalizedBlocks": 17
     }
   },
   {
@@ -323695,7 +323868,7 @@
       "blocks": 38,
       "zhBlocks": 37,
       "checkedBlocks": 38,
-      "normalizedBlocks": 22
+      "normalizedBlocks": 23
     }
   },
   {
@@ -324474,7 +324647,7 @@
       "blocks": 99,
       "zhBlocks": 99,
       "checkedBlocks": 99,
-      "normalizedBlocks": 59
+      "normalizedBlocks": 61
     }
   },
   {
@@ -326546,7 +326719,7 @@
       "blocks": 43,
       "zhBlocks": 43,
       "checkedBlocks": 43,
-      "normalizedBlocks": 25
+      "normalizedBlocks": 26
     }
   },
   {
@@ -328199,7 +328372,7 @@
       "blocks": 47,
       "zhBlocks": 40,
       "checkedBlocks": 37,
-      "normalizedBlocks": 3
+      "normalizedBlocks": 4
     },
     "walkthroughs": [
       {
@@ -330080,13 +330253,15 @@
       "blocks": 59,
       "zhBlocks": 59,
       "checkedBlocks": 59,
-      "normalizedBlocks": 31
+      "normalizedBlocks": 32
     }
   },
   {
     "id": "iro.link.Frequently_Asked_Questions",
     "title": "Frequently Asked Questions",
-    "aliases": [],
+    "aliases": [
+      "常见问题"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -330129,8 +330304,9 @@
         }
       }
     },
+    "zhTitle": "常见问题",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按一般问题、游戏操作、礼仪和规则分类。账号及服务规则适用于对应国际服版本。",
     "reading": {
       "path": "data/iro-reading/926de9661fc0186d63f35a0c.html",
       "revision": 65299,
@@ -332007,7 +332183,7 @@
       "blocks": 141,
       "zhBlocks": 140,
       "checkedBlocks": 141,
-      "normalizedBlocks": 29
+      "normalizedBlocks": 30
     },
     "walkthroughs": [
       {
@@ -332736,7 +332912,7 @@
       "blocks": 64,
       "zhBlocks": 64,
       "checkedBlocks": 64,
-      "normalizedBlocks": 36
+      "normalizedBlocks": 38
     }
   },
   {
@@ -335691,7 +335867,7 @@
       "blocks": 153,
       "zhBlocks": 153,
       "checkedBlocks": 154,
-      "normalizedBlocks": 71
+      "normalizedBlocks": 74
     }
   },
   {
@@ -336069,7 +336245,7 @@
       "blocks": 14,
       "zhBlocks": 14,
       "checkedBlocks": 14,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -337623,7 +337799,7 @@
       "blocks": 145,
       "zhBlocks": 139,
       "checkedBlocks": 142,
-      "normalizedBlocks": 27
+      "normalizedBlocks": 28
     },
     "walkthroughs": [
       {
@@ -337711,9 +337887,10 @@
       "revision": 75977,
       "blocks": 2,
       "zhBlocks": 2,
-      "checkedBlocks": 2,
+      "checkedBlocks": 1,
       "normalizedBlocks": 1,
-      "brief": true
+      "brief": true,
+      "reviewedBlocks": 1
     },
     "walkthroughs": [
       {
@@ -337954,7 +338131,7 @@
       "blocks": 177,
       "zhBlocks": 172,
       "checkedBlocks": 172,
-      "normalizedBlocks": 10,
+      "normalizedBlocks": 11,
       "reviewedBlocks": 1
     },
     "iroNote": "下方为相关任务，区域介绍和其他入口请查阅原文。",
@@ -338926,7 +339103,7 @@
       "blocks": 157,
       "zhBlocks": 156,
       "checkedBlocks": 156,
-      "normalizedBlocks": 70
+      "normalizedBlocks": 71
     }
   },
   {
@@ -343582,7 +343759,7 @@
       "blocks": 463,
       "zhBlocks": 450,
       "checkedBlocks": 450,
-      "normalizedBlocks": 57
+      "normalizedBlocks": 59
     }
   },
   {
@@ -344886,7 +345063,7 @@
       "blocks": 15,
       "zhBlocks": 14,
       "checkedBlocks": 14,
-      "normalizedBlocks": 6
+      "normalizedBlocks": 7
     },
     "walkthroughs": [
       {
@@ -346162,7 +346339,7 @@
       "blocks": 163,
       "zhBlocks": 155,
       "checkedBlocks": 158,
-      "normalizedBlocks": 52
+      "normalizedBlocks": 53
     },
     "walkthroughs": [
       {
@@ -346414,7 +346591,7 @@
       "blocks": 20,
       "zhBlocks": 19,
       "checkedBlocks": 19,
-      "normalizedBlocks": 6
+      "normalizedBlocks": 7
     },
     "walkthroughs": [
       {
@@ -346877,7 +347054,7 @@
       "blocks": 16,
       "zhBlocks": 14,
       "checkedBlocks": 13,
-      "normalizedBlocks": 1
+      "normalizedBlocks": 2
     }
   },
   {
@@ -348070,7 +348247,7 @@
       "blocks": 39,
       "zhBlocks": 39,
       "checkedBlocks": 39,
-      "normalizedBlocks": 22
+      "normalizedBlocks": 23
     }
   },
   {
@@ -348259,7 +348436,9 @@
   {
     "id": "iro.link.Glossary",
     "title": "Glossary",
-    "aliases": [],
+    "aliases": [
+      "术语表"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -348378,15 +348557,16 @@
         }
       }
     },
+    "zhTitle": "术语表",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按英文字母查游戏缩写和玩家用语。可用原文缩写定位条目，再对照中文解释。",
     "reading": {
       "path": "data/iro-reading/35eab24ff12d03b6f041ca55.html",
       "revision": 78612,
       "blocks": 348,
       "zhBlocks": 347,
       "checkedBlocks": 347,
-      "normalizedBlocks": 1,
+      "normalizedBlocks": 2,
       "reviewedBlocks": 1
     }
   },
@@ -348678,7 +348858,7 @@
       "blocks": 41,
       "zhBlocks": 39,
       "checkedBlocks": 39,
-      "normalizedBlocks": 20
+      "normalizedBlocks": 22
     }
   },
   {
@@ -350558,7 +350738,7 @@
       "blocks": 48,
       "zhBlocks": 48,
       "checkedBlocks": 48,
-      "normalizedBlocks": 25
+      "normalizedBlocks": 26
     }
   },
   {
@@ -352082,7 +352262,9 @@
   {
     "id": "iro.link.Gramps_Turn-In_Monsters",
     "title": "Gramps Turn-In Monsters",
-    "aliases": [],
+    "aliases": [
+      "老爷爷讨伐任务魔物表"
+    ],
     "category": "日常相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -352346,6 +352528,7 @@
         }
       }
     },
+    "zhTitle": "老爷爷讨伐任务魔物表",
     "iroCoverage": "redirect",
     "reading": {
       "path": "data/iro-reading/b8068d760e43829ecdb41ea8.html",
@@ -352353,7 +352536,7 @@
       "blocks": 101,
       "zhBlocks": 96,
       "checkedBlocks": 98,
-      "normalizedBlocks": 20
+      "normalizedBlocks": 21
     },
     "iroNote": "此入口与下方攻略共用同一修订版正文，年份和活动名称以正文为准。",
     "relatedRoute": "iro.link.Weekly_Turn-In_Events",
@@ -352535,7 +352718,7 @@
       "blocks": 60,
       "zhBlocks": 58,
       "checkedBlocks": 58,
-      "normalizedBlocks": 24
+      "normalizedBlocks": 25
     }
   },
   {
@@ -354832,7 +355015,7 @@
       "blocks": 35,
       "zhBlocks": 35,
       "checkedBlocks": 35,
-      "normalizedBlocks": 18
+      "normalizedBlocks": 19
     }
   },
   {
@@ -354977,7 +355160,7 @@
       "blocks": 34,
       "zhBlocks": 33,
       "checkedBlocks": 34,
-      "normalizedBlocks": 16
+      "normalizedBlocks": 17
     }
   },
   {
@@ -356792,7 +356975,7 @@
       "blocks": 18,
       "zhBlocks": 18,
       "checkedBlocks": 18,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -356950,7 +357133,7 @@
       "blocks": 20,
       "zhBlocks": 20,
       "checkedBlocks": 20,
-      "normalizedBlocks": 6
+      "normalizedBlocks": 7
     },
     "walkthroughs": [
       {
@@ -357359,7 +357542,7 @@
       "blocks": 47,
       "zhBlocks": 45,
       "checkedBlocks": 18,
-      "normalizedBlocks": 7,
+      "normalizedBlocks": 8,
       "reviewedBlocks": 27
     },
     "walkthroughs": [
@@ -365733,7 +365916,7 @@
       "blocks": 676,
       "zhBlocks": 650,
       "checkedBlocks": 640,
-      "normalizedBlocks": 60,
+      "normalizedBlocks": 61,
       "reviewedBlocks": 3
     }
   },
@@ -366578,7 +366761,7 @@
       "Guns"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按手枪、步枪、霰弹枪、格林机枪和榴弹发射器等类别查武器，弹药需与枪种匹配。",
     "reading": {
       "path": "data/iro-reading/0dd73cfba6eb6d3162f3a825.html",
       "revision": 68617,
@@ -367550,7 +367733,7 @@
       "blocks": 233,
       "zhBlocks": 208,
       "checkedBlocks": 204,
-      "normalizedBlocks": 45,
+      "normalizedBlocks": 47,
       "reviewedBlocks": 2
     }
   },
@@ -369029,7 +369212,7 @@
       "blocks": 129,
       "zhBlocks": 114,
       "checkedBlocks": 115,
-      "normalizedBlocks": 61
+      "normalizedBlocks": 62
     }
   },
   {
@@ -369724,7 +369907,7 @@
       "blocks": 74,
       "zhBlocks": 73,
       "checkedBlocks": 73,
-      "normalizedBlocks": 36
+      "normalizedBlocks": 37
     }
   },
   {
@@ -371430,7 +371613,7 @@
       "blocks": 36,
       "zhBlocks": 32,
       "checkedBlocks": 33,
-      "normalizedBlocks": 10
+      "normalizedBlocks": 11
     },
     "walkthroughs": [
       {
@@ -372734,7 +372917,7 @@
       "blocks": 30,
       "zhBlocks": 29,
       "checkedBlocks": 29,
-      "normalizedBlocks": 14
+      "normalizedBlocks": 15
     }
   },
   {
@@ -375906,7 +376089,7 @@
       "blocks": 133,
       "zhBlocks": 129,
       "checkedBlocks": 136,
-      "normalizedBlocks": 10
+      "normalizedBlocks": 16
     },
     "walkthroughs": [
       {
@@ -376348,7 +376531,7 @@
       "blocks": 49,
       "zhBlocks": 49,
       "checkedBlocks": 49,
-      "normalizedBlocks": 27
+      "normalizedBlocks": 29
     }
   },
   {
@@ -377045,7 +377228,7 @@
       "blocks": 38,
       "zhBlocks": 38,
       "checkedBlocks": 38,
-      "normalizedBlocks": 14
+      "normalizedBlocks": 15
     }
   },
   {
@@ -383681,7 +383864,7 @@
     },
     "zhTitle": "头饰制作材料",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "头饰制作材料表。按成品查所需道具和制作地点，其他 NPC 制作见 Item Mixing。",
     "reading": {
       "path": "data/iro-reading/8dd2b8629b304c6a30485ad7.html",
       "revision": 71027,
@@ -384655,7 +384838,9 @@
   {
     "id": "iro.link.Healing_Items",
     "title": "Healing Items",
-    "aliases": [],
+    "aliases": [
+      "恢复道具"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -386599,8 +386784,9 @@
         }
       }
     },
+    "zhTitle": "恢复道具",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "常用恢复品按生命值、魔法值等用途分组。比较恢复效果时留意每件的重量和使用条件。",
     "reading": {
       "path": "data/iro-reading/062cee0a31897398db7f81f1.html",
       "revision": 81287,
@@ -386971,7 +387157,7 @@
       "blocks": 27,
       "zhBlocks": 25,
       "checkedBlocks": 12,
-      "normalizedBlocks": 3,
+      "normalizedBlocks": 4,
       "reviewedBlocks": 14
     },
     "walkthroughs": [
@@ -387331,7 +387517,7 @@
       "blocks": 57,
       "zhBlocks": 57,
       "checkedBlocks": 57,
-      "normalizedBlocks": 27
+      "normalizedBlocks": 28
     }
   },
   {
@@ -388418,7 +388604,7 @@
       "blocks": 12,
       "zhBlocks": 12,
       "checkedBlocks": 12,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -389337,7 +389523,7 @@
       "blocks": 25,
       "zhBlocks": 24,
       "checkedBlocks": 24,
-      "normalizedBlocks": 6
+      "normalizedBlocks": 7
     },
     "walkthroughs": [
       {
@@ -392448,7 +392634,7 @@
       "blocks": 157,
       "zhBlocks": 139,
       "checkedBlocks": 139,
-      "normalizedBlocks": 27
+      "normalizedBlocks": 28
     }
   },
   {
@@ -392610,7 +392796,7 @@
       "blocks": 45,
       "zhBlocks": 42,
       "checkedBlocks": 42,
-      "normalizedBlocks": 17
+      "normalizedBlocks": 18
     },
     "walkthroughs": [
       {
@@ -394945,7 +395131,7 @@
       "blocks": 333,
       "zhBlocks": 300,
       "checkedBlocks": 297,
-      "normalizedBlocks": 59,
+      "normalizedBlocks": 60,
       "reviewedBlocks": 1
     }
   },
@@ -396065,7 +396251,7 @@
       "blocks": 62,
       "zhBlocks": 62,
       "checkedBlocks": 62,
-      "normalizedBlocks": 36
+      "normalizedBlocks": 37
     }
   },
   {
@@ -396800,7 +396986,7 @@
       "blocks": 27,
       "zhBlocks": 27,
       "checkedBlocks": 28,
-      "normalizedBlocks": 10
+      "normalizedBlocks": 11
     }
   },
   {
@@ -396912,7 +397098,7 @@
       "blocks": 30,
       "zhBlocks": 30,
       "checkedBlocks": 30,
-      "normalizedBlocks": 16
+      "normalizedBlocks": 17
     },
     "walkthroughs": [
       {
@@ -397221,7 +397407,9 @@
   {
     "id": "iro.link.Homunculus_S",
     "title": "Homunculus S",
-    "aliases": [],
+    "aliases": [
+      "生命体 S"
+    ],
     "category": "日常相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -397705,6 +397893,7 @@
         }
       }
     },
+    "zhTitle": "生命体 S",
     "iroCoverage": "related",
     "reading": {
       "path": "data/iro-reading/909d041096e54cbdb8c2d593.html",
@@ -399410,7 +399599,7 @@
       "blocks": 86,
       "zhBlocks": 82,
       "checkedBlocks": 77,
-      "normalizedBlocks": 3,
+      "normalizedBlocks": 4,
       "reviewedBlocks": 1
     },
     "walkthroughs": [
@@ -400630,7 +400819,7 @@
       "blocks": 98,
       "zhBlocks": 95,
       "checkedBlocks": 95,
-      "normalizedBlocks": 2
+      "normalizedBlocks": 3
     },
     "walkthroughs": [
       {
@@ -403087,7 +403276,7 @@
       "blocks": 150,
       "zhBlocks": 132,
       "checkedBlocks": 131,
-      "normalizedBlocks": 43,
+      "normalizedBlocks": 44,
       "reviewedBlocks": 1
     }
   },
@@ -403813,7 +404002,7 @@
       "blocks": 14,
       "zhBlocks": 14,
       "checkedBlocks": 14,
-      "normalizedBlocks": 6
+      "normalizedBlocks": 7
     },
     "walkthroughs": [
       {
@@ -404062,7 +404251,7 @@
       "Huuma"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "风魔手里剑分一般武器和战场武器。投掷用的手里剑另见 Shuriken。",
     "reading": {
       "path": "data/iro-reading/fff64edb6ff438592a9302e4.html",
       "revision": 43184,
@@ -404287,7 +404476,7 @@
       "blocks": 48,
       "zhBlocks": 48,
       "checkedBlocks": 48,
-      "normalizedBlocks": 25
+      "normalizedBlocks": 26
     }
   },
   {
@@ -404583,7 +404772,7 @@
       "blocks": 59,
       "zhBlocks": 59,
       "checkedBlocks": 59,
-      "normalizedBlocks": 31
+      "normalizedBlocks": 33
     }
   },
   {
@@ -404968,7 +405157,7 @@
       "blocks": 72,
       "zhBlocks": 72,
       "checkedBlocks": 73,
-      "normalizedBlocks": 43
+      "normalizedBlocks": 44
     }
   },
   {
@@ -405289,7 +405478,7 @@
       "blocks": 73,
       "zhBlocks": 73,
       "checkedBlocks": 74,
-      "normalizedBlocks": 48
+      "normalizedBlocks": 49
     }
   },
   {
@@ -405829,7 +406018,7 @@
       "blocks": 67,
       "zhBlocks": 67,
       "checkedBlocks": 67,
-      "normalizedBlocks": 6
+      "normalizedBlocks": 8
     },
     "walkthroughs": [
       {
@@ -406702,7 +406891,7 @@
       "blocks": 91,
       "zhBlocks": 90,
       "checkedBlocks": 91,
-      "normalizedBlocks": 9
+      "normalizedBlocks": 11
     },
     "walkthroughs": [
       {
@@ -411719,7 +411908,9 @@
   {
     "id": "iro.link.IRO_January_2015_Raffle_Event",
     "title": "IRO January 2015 Raffle Event",
-    "aliases": [],
+    "aliases": [
+      "国际服 2015 年 1 月抽奖活动"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -413925,6 +414116,7 @@
         }
       }
     },
+    "zhTitle": "国际服 2015 年 1 月抽奖活动",
     "iroCoverage": "redirect",
     "reading": {
       "path": "data/iro-reading/95f0725969ba510eefc81c53.html",
@@ -413941,7 +414133,9 @@
   {
     "id": "iro.link.IRO_Servers_Comparison",
     "title": "IRO Servers Comparison",
-    "aliases": [],
+    "aliases": [
+      "国际服各服务器对照"
+    ],
     "category": "副本相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -414257,8 +414451,9 @@
         }
       }
     },
+    "zhTitle": "国际服各服务器对照",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "对照国际服普通账号与 VIP 服务，包含专属 NPC、服务内容和短期会员说明。",
     "reading": {
       "path": "data/iro-reading/106774f018d2cef10fd6e0f4.html",
       "revision": 86399,
@@ -420751,10 +420946,18 @@
         "monster": {
           "20355": "Heart Hunter Bellare",
           "20357": "Heart Hunter Sanare",
-          "20361": "Heart Hunter Bellare",
           "20340": "EL1_A17T"
         }
-      }
+      },
+      "monsterCorrections": [
+        {
+          "sourceId": "20361",
+          "sourceLabel": "Heart Hunter Bellare",
+          "id": "20355",
+          "name": "邪心猎人贝拉雷",
+          "note": "贝拉雷对应 #20355，朵洛尔保留 #20361。"
+        }
+      ]
     },
     "zhTitle": "EP17.1 幻影每日任务",
     "iroCoverage": "guide",
@@ -420762,9 +420965,10 @@
       "path": "data/iro-reading/49996fcf2edbe2bd4e128c5a.html",
       "revision": 87143,
       "blocks": 182,
-      "zhBlocks": 174,
+      "zhBlocks": 175,
       "checkedBlocks": 188,
-      "normalizedBlocks": 42
+      "fallbackBlocks": 3,
+      "normalizedBlocks": 48
     },
     "walkthroughs": [
       {
@@ -422993,7 +423197,7 @@
       "blocks": 158,
       "zhBlocks": 144,
       "checkedBlocks": 134,
-      "normalizedBlocks": 47
+      "normalizedBlocks": 49
     },
     "walkthroughs": [
       {
@@ -423592,7 +423796,7 @@
       "blocks": 73,
       "zhBlocks": 70,
       "checkedBlocks": 54,
-      "normalizedBlocks": 18,
+      "normalizedBlocks": 19,
       "reviewedBlocks": 2
     },
     "walkthroughs": [
@@ -424833,7 +425037,7 @@
       "blocks": 179,
       "zhBlocks": 172,
       "checkedBlocks": 183,
-      "normalizedBlocks": 77
+      "normalizedBlocks": 86
     },
     "walkthroughs": [
       {
@@ -427163,7 +427367,7 @@
       "blocks": 107,
       "zhBlocks": 99,
       "checkedBlocks": 99,
-      "normalizedBlocks": 25
+      "normalizedBlocks": 28
     },
     "walkthroughs": [
       {
@@ -433536,7 +433740,7 @@
       "blocks": 31,
       "zhBlocks": 31,
       "checkedBlocks": 31,
-      "normalizedBlocks": 17
+      "normalizedBlocks": 18
     }
   },
   {
@@ -434535,7 +434739,7 @@
       "blocks": 54,
       "zhBlocks": 53,
       "checkedBlocks": 54,
-      "normalizedBlocks": 33
+      "normalizedBlocks": 35
     }
   },
   {
@@ -434708,7 +434912,7 @@
       "blocks": 32,
       "zhBlocks": 32,
       "checkedBlocks": 32,
-      "normalizedBlocks": 18
+      "normalizedBlocks": 19
     }
   },
   {
@@ -437317,7 +437521,7 @@
       "blocks": 26,
       "zhBlocks": 23,
       "checkedBlocks": 20,
-      "normalizedBlocks": 13,
+      "normalizedBlocks": 14,
       "reviewedBlocks": 3
     },
     "walkthroughs": [
@@ -437993,7 +438197,7 @@
       "blocks": 58,
       "zhBlocks": 58,
       "checkedBlocks": 58,
-      "normalizedBlocks": 35
+      "normalizedBlocks": 36
     }
   },
   {
@@ -438097,7 +438301,7 @@
     },
     "zhTitle": "昆虫种族",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "昆虫系相关的卡片、装备、套装和技能索引。查效果时需区分对昆虫系增伤与抵抗昆虫系伤害。",
     "reading": {
       "path": "data/iro-reading/61445431a068b7a30f4feadb.html",
       "revision": 64213,
@@ -438276,6 +438480,7 @@
     "id": "iro.link.Instance",
     "title": "Instance",
     "aliases": [
+      "副本总览",
       "Instances",
       "iro.link.Instances"
     ],
@@ -438968,7 +439173,6 @@
           "2189": "Mutant",
           "2190": "Violent",
           "3810": "King Poring",
-          "3901": "Fake Orc Hero",
           "3526": "Ktullanux Illusion",
           "2564": "Fenris Fenrir",
           "2542": "Doyen Irene",
@@ -438979,7 +439183,6 @@
           "20340": "EL1_A17T",
           "2959": "Torturous Redeemer",
           "3073": "Awakened Ferre",
-          "3188": "Captain Felrock",
           "2319": "Buwaya",
           "3124": "Charleston 3",
           "2942": "Evil Fanatic",
@@ -439017,21 +439220,41 @@
           "2473": "1st Commander of Destruction",
           "2317": "Bangungot",
           "2322": "Bakonawa",
-          "3190": "Sarah Irene"
+          "3190": "Sarah Irene",
+          "3181": "Captain Felrock",
+          "1087": "Fake Orc Hero"
         }
-      }
+      },
+      "monsterCorrections": [
+        {
+          "sourceId": "3188",
+          "sourceLabel": "Captain Felrock",
+          "id": "3181",
+          "name": "暴走的船长裴陆",
+          "note": "本服飞空艇脚本召唤暴走船长，原编号 E2_FELOCK 仅在注释中。"
+        },
+        {
+          "sourceId": "3901",
+          "sourceLabel": "Fake Orc Hero",
+          "id": "1087",
+          "name": "兽人英雄",
+          "note": "本服兽人的记忆用兽人英雄扮演堕落兽人英雄，原编号 MD_ORK_HERO 仅在注释中。"
+        }
+      ]
     },
+    "zhTitle": "副本总览",
     "alternatePages": [
       "Instances"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "副本按重置周期分组，包括按小时、每日、三日和每周等。进入等级和前置要求见各副本页。",
     "reading": {
       "path": "data/iro-reading/38abead0acd42f186ca10649.html",
       "revision": 86779,
       "blocks": 86,
       "zhBlocks": 85,
       "checkedBlocks": 84,
+      "fallbackBlocks": 1,
       "normalizedBlocks": 2,
       "reviewedBlocks": 1
     }
@@ -439434,7 +439657,7 @@
     },
     "zhTitle": "乐器",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "乐器类武器表。可按英文名称核对武器属性和使用职业，舞者的鞭类武器另见 Whip。",
     "reading": {
       "path": "data/iro-reading/579b25930df8b6a87cb60dd6.html",
       "revision": 85923,
@@ -440628,7 +440851,9 @@
   {
     "id": "iro.link.Introduction_to_Ragnarok_Online",
     "title": "Introduction to Ragnarok Online",
-    "aliases": [],
+    "aliases": [
+      "仙境传说入门"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -440670,8 +440895,9 @@
         }
       }
     },
+    "zhTitle": "仙境传说入门",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "介绍仙境传说的背景、基本玩法、游戏版本与账号。不同地区的服务器规则分别适用。",
     "reading": {
       "path": "data/iro-reading/3e63a5c8cafb330cd5c72eed.html",
       "revision": 84316,
@@ -441473,7 +441699,7 @@
       "blocks": 39,
       "zhBlocks": 37,
       "checkedBlocks": 27,
-      "normalizedBlocks": 6,
+      "normalizedBlocks": 7,
       "reviewedBlocks": 8
     },
     "walkthroughs": [
@@ -453540,7 +453766,7 @@
       "path": "data/iro-reading/f4337b28b312a6f8c58fa773.html",
       "revision": 86711,
       "blocks": 509,
-      "zhBlocks": 385,
+      "zhBlocks": 383,
       "checkedBlocks": 273,
       "normalizedBlocks": 106,
       "reviewedBlocks": 68
@@ -457373,7 +457599,9 @@
   {
     "id": "iro.link.Izlude",
     "title": "Izlude",
-    "aliases": [],
+    "aliases": [
+      "依斯鲁得"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -457518,13 +457746,14 @@
         }
       }
     },
+    "zhTitle": "依斯鲁得",
     "reading": {
       "path": "data/iro-reading/a7ea39260d132b3796ff7ecf.html",
       "revision": 87207,
       "blocks": 178,
       "zhBlocks": 170,
       "checkedBlocks": 169,
-      "normalizedBlocks": 9
+      "normalizedBlocks": 10
     }
   },
   {
@@ -458977,7 +459206,7 @@
       "blocks": 16,
       "zhBlocks": 16,
       "checkedBlocks": 16,
-      "normalizedBlocks": 6
+      "normalizedBlocks": 7
     },
     "walkthroughs": [
       {
@@ -461271,6 +461500,7 @@
     "id": "iro.link.Job_EXP",
     "title": "Job EXP",
     "aliases": [
+      "职业经验",
       "Job Experience",
       "iro.link.Job_Experience"
     ],
@@ -461326,11 +461556,12 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "职业经验",
     "alternatePages": [
       "Job_Experience"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按职业类型查职业经验，包括普通职业、超级初学者、跆拳和忍者等不同成长路线。",
     "reading": {
       "path": "data/iro-reading/f6481e6af1f4f2155bc7d25d.html",
       "revision": 87247,
@@ -461343,7 +461574,9 @@
   {
     "id": "iro.link.Job_EXP_Chart",
     "title": "Job EXP Chart",
-    "aliases": [],
+    "aliases": [
+      "职业经验表"
+    ],
     "category": "日常相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -466112,8 +466345,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "职业经验表",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "职业经验按职业阶段分表。同一 Job 等级在不同路线所需的经验可能不同。",
     "reading": {
       "path": "data/iro-reading/9a0f7b51bbb860a9d30f6cad.html",
       "revision": 87247,
@@ -467818,7 +468052,7 @@
       "blocks": 195,
       "zhBlocks": 190,
       "checkedBlocks": 190,
-      "normalizedBlocks": 15,
+      "normalizedBlocks": 16,
       "reviewedBlocks": 1
     }
   },
@@ -469283,7 +469517,7 @@
       "blocks": 57,
       "zhBlocks": 57,
       "checkedBlocks": 57,
-      "normalizedBlocks": 25
+      "normalizedBlocks": 26
     }
   },
   {
@@ -484423,7 +484657,7 @@
       "blocks": 191,
       "zhBlocks": 175,
       "checkedBlocks": 181,
-      "normalizedBlocks": 58
+      "normalizedBlocks": 59
     }
   },
   {
@@ -484763,7 +484997,9 @@
   {
     "id": "iro.link.Kamidal_Tunnel",
     "title": "Kamidal Tunnel",
-    "aliases": [],
+    "aliases": [
+      "卡米达隧道"
+    ],
     "category": "准入相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -484846,6 +485082,7 @@
         }
       }
     },
+    "zhTitle": "卡米达隧道",
     "iroCoverage": "related",
     "reading": {
       "path": "data/iro-reading/d5c38db52bee7ae0e4d6788a.html",
@@ -485339,7 +485576,7 @@
     },
     "zhTitle": "拳刃",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "拳刃武器清单。按装备名称对照基础属性与使用条件，拳套另见 Knuckle。",
     "reading": {
       "path": "data/iro-reading/582d6fbf8040d4c0ddedb845.html",
       "revision": 69005,
@@ -488215,7 +488452,9 @@
   {
     "id": "iro.link.King's_Heel",
     "title": "King's Heel",
-    "aliases": [],
+    "aliases": [
+      "国王的脚跟（查理斯顿危机）"
+    ],
     "category": "副本相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -488372,6 +488611,7 @@
         }
       }
     },
+    "zhTitle": "国王的脚跟（查理斯顿危机）",
     "relatedRoute": "iro.link.Charleston_Crisis",
     "relatedTitle": "国际服查尔斯顿危机",
     "reading": {
@@ -488380,7 +488620,7 @@
       "blocks": 50,
       "zhBlocks": 50,
       "checkedBlocks": 30,
-      "normalizedBlocks": 5,
+      "normalizedBlocks": 6,
       "reviewedBlocks": 20
     }
   },
@@ -488971,7 +489211,7 @@
       "blocks": 115,
       "zhBlocks": 104,
       "checkedBlocks": 104,
-      "normalizedBlocks": 31,
+      "normalizedBlocks": 33,
       "reviewedBlocks": 1
     }
   },
@@ -489546,7 +489786,7 @@
       "blocks": 24,
       "zhBlocks": 22,
       "checkedBlocks": 26,
-      "normalizedBlocks": 9
+      "normalizedBlocks": 10
     },
     "walkthroughs": [
       {
@@ -489918,7 +490158,7 @@
       "Knuckles"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "拳套武器列表及版本记录。查刺客系拳刃可转到 Katar。",
     "reading": {
       "path": "data/iro-reading/ad8baa58a9eede28f75649ca.html",
       "revision": 65716,
@@ -490518,7 +490758,7 @@
       "blocks": 110,
       "zhBlocks": 109,
       "checkedBlocks": 109,
-      "normalizedBlocks": 50
+      "normalizedBlocks": 51
     }
   },
   {
@@ -491202,7 +491442,7 @@
       "blocks": 117,
       "zhBlocks": 109,
       "checkedBlocks": 107,
-      "normalizedBlocks": 10
+      "normalizedBlocks": 11
     },
     "walkthroughs": [
       {
@@ -492371,7 +492611,7 @@
       "blocks": 208,
       "zhBlocks": 204,
       "checkedBlocks": 213,
-      "normalizedBlocks": 34
+      "normalizedBlocks": 37
     },
     "walkthroughs": [
       {
@@ -493071,7 +493311,7 @@
       "blocks": 47,
       "zhBlocks": 47,
       "checkedBlocks": 47,
-      "normalizedBlocks": 24
+      "normalizedBlocks": 25
     }
   },
   {
@@ -493685,7 +493925,7 @@
       "blocks": 53,
       "zhBlocks": 53,
       "checkedBlocks": 54,
-      "normalizedBlocks": 29
+      "normalizedBlocks": 31
     }
   },
   {
@@ -494180,7 +494420,7 @@
       "blocks": 42,
       "zhBlocks": 42,
       "checkedBlocks": 42,
-      "normalizedBlocks": 17
+      "normalizedBlocks": 18
     }
   },
   {
@@ -494308,7 +494548,7 @@
       "blocks": 86,
       "zhBlocks": 81,
       "checkedBlocks": 77,
-      "normalizedBlocks": 10,
+      "normalizedBlocks": 11,
       "reviewedBlocks": 2
     }
   },
@@ -495013,7 +495253,7 @@
       "blocks": 75,
       "zhBlocks": 71,
       "checkedBlocks": 70,
-      "normalizedBlocks": 28
+      "normalizedBlocks": 29
     }
   },
   {
@@ -495446,7 +495686,9 @@
   {
     "id": "iro.link.Lasagna",
     "title": "Lasagna",
-    "aliases": [],
+    "aliases": [
+      "罗札纳"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -496189,6 +496431,7 @@
         }
       }
     },
+    "zhTitle": "罗札纳",
     "reading": {
       "path": "data/iro-reading/ae38bdd9bbead91ca10663d4.html",
       "revision": 87210,
@@ -497061,7 +497304,7 @@
       "blocks": 27,
       "zhBlocks": 27,
       "checkedBlocks": 28,
-      "normalizedBlocks": 9
+      "normalizedBlocks": 10
     }
   },
   {
@@ -498732,9 +498975,18 @@
         },
         "monster": {
           "20642": "Sweety",
-          "20962": "Mana Addicted Sanare"
+          "20692": "Mana Addicted Sanare"
         }
-      }
+      },
+      "monsterCorrections": [
+        {
+          "sourceId": "20962",
+          "sourceLabel": "Mana Addicted Sanare",
+          "id": "20692",
+          "name": "魔瘾萨纳雷",
+          "note": "厄尔法的洋芋晶片任务指向魔瘾萨纳雷。"
+        }
+      ]
     },
     "zhTitle": "EP17.2 贤者的遗产",
     "alternatePages": [
@@ -501966,7 +502218,9 @@
   {
     "id": "iro.link.Leveling_Spots",
     "title": "Leveling Spots",
-    "aliases": [],
+    "aliases": [
+      "练级地点"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -503277,8 +503531,9 @@
         }
       }
     },
+    "zhTitle": "练级地点",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "练级地点按等级与任务来源整理，另有经验和收益的取舍、伊甸园练级任务说明。",
     "reading": {
       "path": "data/iro-reading/c8af671cdc029e03b622b852.html",
       "revision": 86745,
@@ -504846,7 +505101,9 @@
   {
     "id": "iro.link.Levels",
     "title": "Levels",
-    "aliases": [],
+    "aliases": [
+      "等级"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -504876,8 +505133,9 @@
         }
       }
     },
+    "zhTitle": "等级",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "角色等级、职业等级和转生的关系。查具体升级经验时按 Base 或 Job 选择对应表格。",
     "reading": {
       "path": "data/iro-reading/a87b3efcef799bf495a8c0ad.html",
       "revision": 87154,
@@ -505811,8 +506069,9 @@
       "path": "data/iro-reading/da3f1e523a4bad47372e9cd7.html",
       "revision": 53640,
       "blocks": 4,
-      "zhBlocks": 4,
-      "checkedBlocks": 4
+      "zhBlocks": 3,
+      "checkedBlocks": 1,
+      "reviewedBlocks": 3
     },
     "walkthroughs": [
       {
@@ -507092,7 +507351,7 @@
       "blocks": 79,
       "zhBlocks": 79,
       "checkedBlocks": 79,
-      "normalizedBlocks": 51
+      "normalizedBlocks": 54
     }
   },
   {
@@ -508717,7 +508976,7 @@
       "blocks": 80,
       "zhBlocks": 70,
       "checkedBlocks": 71,
-      "normalizedBlocks": 26
+      "normalizedBlocks": 27
     }
   },
   {
@@ -510261,7 +510520,7 @@
       "blocks": 103,
       "zhBlocks": 89,
       "checkedBlocks": 83,
-      "normalizedBlocks": 9,
+      "normalizedBlocks": 10,
       "reviewedBlocks": 3
     }
   },
@@ -511918,7 +512177,7 @@
       "blocks": 26,
       "zhBlocks": 26,
       "checkedBlocks": 26,
-      "normalizedBlocks": 4
+      "normalizedBlocks": 5
     },
     "walkthroughs": [
       {
@@ -512010,7 +512269,7 @@
       "blocks": 18,
       "zhBlocks": 18,
       "checkedBlocks": 18,
-      "normalizedBlocks": 4
+      "normalizedBlocks": 5
     },
     "walkthroughs": [
       {
@@ -512358,7 +512617,7 @@
       "blocks": 37,
       "zhBlocks": 36,
       "checkedBlocks": 40,
-      "normalizedBlocks": 14
+      "normalizedBlocks": 15
     },
     "walkthroughs": [
       {
@@ -513063,7 +513322,7 @@
       "blocks": 90,
       "zhBlocks": 82,
       "checkedBlocks": 76,
-      "normalizedBlocks": 6,
+      "normalizedBlocks": 7,
       "reviewedBlocks": 5
     },
     "walkthroughs": [
@@ -513726,7 +513985,7 @@
       "Mdef"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "魔法防御分不同来源计算。正文区分装备魔防、固定加成与倍率加成，比较数值时要确认加成类型。",
     "reading": {
       "path": "data/iro-reading/ba77ba3049603daeb7ec7456.html",
       "revision": 72522,
@@ -515011,7 +515270,7 @@
     },
     "zhTitle": "钝器",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "钝器武器清单。按名称查基础属性、武器等级与可用职业。",
     "reading": {
       "path": "data/iro-reading/43ed19351a782306a01519bb.html",
       "revision": 85821,
@@ -515554,7 +515813,7 @@
       "blocks": 65,
       "zhBlocks": 65,
       "checkedBlocks": 65,
-      "normalizedBlocks": 40
+      "normalizedBlocks": 42
     }
   },
   {
@@ -519778,7 +520037,7 @@
       "blocks": 316,
       "zhBlocks": 303,
       "checkedBlocks": 302,
-      "normalizedBlocks": 112,
+      "normalizedBlocks": 115,
       "reviewedBlocks": 1
     }
   },
@@ -520281,7 +520540,7 @@
       "blocks": 112,
       "zhBlocks": 112,
       "checkedBlocks": 112,
-      "normalizedBlocks": 65
+      "normalizedBlocks": 66
     }
   },
   {
@@ -521232,7 +521491,7 @@
       "blocks": 167,
       "zhBlocks": 152,
       "checkedBlocks": 150,
-      "normalizedBlocks": 30
+      "normalizedBlocks": 32
     }
   },
   {
@@ -524330,7 +524589,7 @@
       "blocks": 63,
       "zhBlocks": 58,
       "checkedBlocks": 59,
-      "normalizedBlocks": 24
+      "normalizedBlocks": 25
     }
   },
   {
@@ -524917,7 +525176,9 @@
   {
     "id": "iro.link.Main_Page",
     "title": "Main Page",
-    "aliases": [],
+    "aliases": [
+      "百科首页"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -525152,8 +525413,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "百科首页",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "国际服社区百科的总入口。包含站内搜索与各主题导航。",
     "reading": {
       "path": "data/iro-reading/86c11da82840d7bcb6e6b29a.html",
       "revision": 84969,
@@ -525388,7 +525650,7 @@
       "blocks": 14,
       "zhBlocks": 14,
       "checkedBlocks": 14,
-      "normalizedBlocks": 4
+      "normalizedBlocks": 5
     },
     "walkthroughs": [
       {
@@ -526092,7 +526354,7 @@
       "blocks": 57,
       "zhBlocks": 54,
       "checkedBlocks": 48,
-      "normalizedBlocks": 6,
+      "normalizedBlocks": 7,
       "reviewedBlocks": 6
     },
     "walkthroughs": [
@@ -532400,7 +532662,7 @@
       "blocks": 340,
       "zhBlocks": 336,
       "checkedBlocks": 325,
-      "normalizedBlocks": 11,
+      "normalizedBlocks": 12,
       "reviewedBlocks": 12
     }
   },
@@ -533293,7 +533555,7 @@
       "blocks": 44,
       "zhBlocks": 44,
       "checkedBlocks": 44,
-      "normalizedBlocks": 20
+      "normalizedBlocks": 21
     }
   },
   {
@@ -533796,7 +534058,7 @@
       "blocks": 35,
       "zhBlocks": 35,
       "checkedBlocks": 35,
-      "normalizedBlocks": 9
+      "normalizedBlocks": 10
     }
   },
   {
@@ -534475,7 +534737,7 @@
       "blocks": 18,
       "zhBlocks": 18,
       "checkedBlocks": 18,
-      "normalizedBlocks": 8
+      "normalizedBlocks": 9
     },
     "walkthroughs": [
       {
@@ -536790,13 +537052,15 @@
       "blocks": 43,
       "zhBlocks": 43,
       "checkedBlocks": 43,
-      "normalizedBlocks": 20
+      "normalizedBlocks": 21
     }
   },
   {
     "id": "iro.link.Mastersmith",
     "title": "Mastersmith",
-    "aliases": [],
+    "aliases": [
+      "神工匠"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -537125,13 +537389,14 @@
         }
       }
     },
+    "zhTitle": "神工匠",
     "reading": {
       "path": "data/iro-reading/e8046b19cff493547c994b4a.html",
       "revision": 85640,
       "blocks": 82,
       "zhBlocks": 72,
       "checkedBlocks": 75,
-      "normalizedBlocks": 30
+      "normalizedBlocks": 31
     }
   },
   {
@@ -540386,7 +540651,7 @@
       "blocks": 347,
       "zhBlocks": 300,
       "checkedBlocks": 295,
-      "normalizedBlocks": 91,
+      "normalizedBlocks": 93,
       "reviewedBlocks": 1
     }
   },
@@ -541417,7 +541682,7 @@
       "blocks": 73,
       "zhBlocks": 69,
       "checkedBlocks": 70,
-      "normalizedBlocks": 34
+      "normalizedBlocks": 36
     }
   },
   {
@@ -545624,7 +545889,7 @@
       "blocks": 492,
       "zhBlocks": 478,
       "checkedBlocks": 474,
-      "normalizedBlocks": 254
+      "normalizedBlocks": 288
     },
     "walkthroughs": [
       {
@@ -546494,7 +546759,7 @@
       "blocks": 181,
       "zhBlocks": 163,
       "checkedBlocks": 161,
-      "normalizedBlocks": 32,
+      "normalizedBlocks": 34,
       "reviewedBlocks": 1
     }
   },
@@ -548081,7 +548346,7 @@
       "blocks": 89,
       "zhBlocks": 89,
       "checkedBlocks": 89,
-      "normalizedBlocks": 55
+      "normalizedBlocks": 58
     }
   },
   {
@@ -550527,7 +550792,7 @@
       "blocks": 51,
       "zhBlocks": 51,
       "checkedBlocks": 51,
-      "normalizedBlocks": 31
+      "normalizedBlocks": 32
     }
   },
   {
@@ -550785,7 +551050,7 @@
       "blocks": 60,
       "zhBlocks": 60,
       "checkedBlocks": 60,
-      "normalizedBlocks": 32
+      "normalizedBlocks": 34
     }
   },
   {
@@ -551906,7 +552171,7 @@
       "blocks": 123,
       "zhBlocks": 105,
       "checkedBlocks": 106,
-      "normalizedBlocks": 40
+      "normalizedBlocks": 41
     }
   },
   {
@@ -553723,7 +553988,7 @@
       "blocks": 181,
       "zhBlocks": 167,
       "checkedBlocks": 166,
-      "normalizedBlocks": 57,
+      "normalizedBlocks": 58,
       "reviewedBlocks": 1
     }
   },
@@ -554233,7 +554498,9 @@
   {
     "id": "iro.link.Monster",
     "title": "Monster",
-    "aliases": [],
+    "aliases": [
+      "魔物"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -554269,8 +554536,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "魔物",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "魔物特性概览，包含精英魔物与活动魔物。查询具体刷新点或掉落可用魔物编号。",
     "reading": {
       "path": "data/iro-reading/2c0ecbd55c2ee8bdab888a47.html",
       "revision": 64886,
@@ -554787,7 +555055,9 @@
   {
     "id": "iro.link.Monsters",
     "title": "Monsters",
-    "aliases": [],
+    "aliases": [
+      "魔物总览"
+    ],
     "category": "资料导航",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -554816,6 +555086,7 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "魔物总览",
     "reading": {
       "path": "data/iro-reading/2a27aff0b4b272b846bc04af.html",
       "revision": 64886,
@@ -556410,7 +556681,7 @@
       "blocks": 72,
       "zhBlocks": 72,
       "checkedBlocks": 72,
-      "normalizedBlocks": 10
+      "normalizedBlocks": 11
     },
     "walkthroughs": [
       {
@@ -558303,7 +558574,7 @@
       "blocks": 45,
       "zhBlocks": 41,
       "checkedBlocks": 26,
-      "normalizedBlocks": 7,
+      "normalizedBlocks": 8,
       "reviewedBlocks": 13
     },
     "walkthroughs": [
@@ -558329,6 +558600,7 @@
     "id": "iro.link.Moscovia_Dungeon",
     "title": "Moscovia Dungeon",
     "aliases": [
+      "莫斯科比亚地下城",
       "Moscovia",
       "iro.link.Moscovia"
     ],
@@ -558404,6 +558676,7 @@
         }
       }
     },
+    "zhTitle": "莫斯科比亚地下城",
     "alternatePages": [
       "Moscovia"
     ],
@@ -558515,7 +558788,7 @@
       "blocks": 36,
       "zhBlocks": 36,
       "checkedBlocks": 36,
-      "normalizedBlocks": 1
+      "normalizedBlocks": 2
     },
     "walkthroughs": [
       {
@@ -560260,7 +560533,7 @@
       "blocks": 48,
       "zhBlocks": 48,
       "checkedBlocks": 48,
-      "normalizedBlocks": 29
+      "normalizedBlocks": 30
     }
   },
   {
@@ -560811,7 +561084,7 @@
       "blocks": 28,
       "zhBlocks": 28,
       "checkedBlocks": 28,
-      "normalizedBlocks": 8
+      "normalizedBlocks": 9
     }
   },
   {
@@ -566925,7 +567198,8 @@
       "revision": 7988,
       "blocks": 5,
       "zhBlocks": 5,
-      "checkedBlocks": 5
+      "checkedBlocks": 0,
+      "reviewedBlocks": 5
     }
   },
   {
@@ -567429,7 +567703,8 @@
       "revision": 8011,
       "blocks": 5,
       "zhBlocks": 5,
-      "checkedBlocks": 5
+      "checkedBlocks": 0,
+      "reviewedBlocks": 5
     }
   },
   {
@@ -569249,7 +569524,9 @@
   {
     "id": "iro.link.Nameless_Island",
     "title": "Nameless Island",
-    "aliases": [],
+    "aliases": [
+      "无名岛"
+    ],
     "category": "准入相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -569308,6 +569585,7 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "无名岛",
     "iroCoverage": "related",
     "reading": {
       "path": "data/iro-reading/78d94f04288c3b3585a87fc2.html",
@@ -569325,7 +569603,9 @@
   {
     "id": "iro.link.Nameless_Island_Abbey",
     "title": "Nameless Island Abbey",
-    "aliases": [],
+    "aliases": [
+      "无名岛修道院"
+    ],
     "category": "准入相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -569384,6 +569664,7 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "无名岛修道院",
     "iroCoverage": "related",
     "reading": {
       "path": "data/iro-reading/552dccbed9e2a9b3eaaabaad.html",
@@ -570246,7 +570527,7 @@
       "blocks": 47,
       "zhBlocks": 47,
       "checkedBlocks": 47,
-      "normalizedBlocks": 26
+      "normalizedBlocks": 27
     }
   },
   {
@@ -571415,7 +571696,7 @@
       "blocks": 19,
       "zhBlocks": 19,
       "checkedBlocks": 19,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -573558,7 +573839,7 @@
       "blocks": 208,
       "zhBlocks": 204,
       "checkedBlocks": 213,
-      "normalizedBlocks": 34
+      "normalizedBlocks": 37
     },
     "walkthroughs": [
       {
@@ -575290,7 +575571,9 @@
   {
     "id": "iro.link.Nifflheim_Spotlight",
     "title": "Nifflheim Spotlight",
-    "aliases": [],
+    "aliases": [
+      "尼芙菲姆焦点活动"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -575738,6 +576021,7 @@
         }
       }
     },
+    "zhTitle": "尼芙菲姆焦点活动",
     "iroCoverage": "redirect",
     "reading": {
       "path": "data/iro-reading/b164c8b2ae46bef1e8111023.html",
@@ -575928,7 +576212,7 @@
       "blocks": 112,
       "zhBlocks": 102,
       "checkedBlocks": 100,
-      "normalizedBlocks": 12,
+      "normalizedBlocks": 13,
       "reviewedBlocks": 1
     }
   },
@@ -578978,7 +579262,7 @@
       "blocks": 65,
       "zhBlocks": 63,
       "checkedBlocks": 62,
-      "normalizedBlocks": 19
+      "normalizedBlocks": 20
     },
     "walkthroughs": [
       {
@@ -579967,7 +580251,7 @@
       "blocks": 251,
       "zhBlocks": 216,
       "checkedBlocks": 209,
-      "normalizedBlocks": 51,
+      "normalizedBlocks": 52,
       "reviewedBlocks": 3
     }
   },
@@ -582802,7 +583086,7 @@
       "blocks": 20,
       "zhBlocks": 20,
       "checkedBlocks": 20,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -583154,7 +583438,7 @@
       "blocks": 68,
       "zhBlocks": 68,
       "checkedBlocks": 68,
-      "normalizedBlocks": 43
+      "normalizedBlocks": 45
     }
   },
   {
@@ -585931,7 +586215,7 @@
       "blocks": 175,
       "zhBlocks": 163,
       "checkedBlocks": 170,
-      "normalizedBlocks": 54
+      "normalizedBlocks": 55
     }
   },
   {
@@ -586094,7 +586378,7 @@
       "blocks": 49,
       "zhBlocks": 47,
       "checkedBlocks": 47,
-      "normalizedBlocks": 25
+      "normalizedBlocks": 26
     }
   },
   {
@@ -586351,7 +586635,7 @@
       "blocks": 19,
       "zhBlocks": 18,
       "checkedBlocks": 13,
-      "normalizedBlocks": 4,
+      "normalizedBlocks": 5,
       "reviewedBlocks": 6
     },
     "walkthroughs": [
@@ -588714,7 +588998,7 @@
       "blocks": 118,
       "zhBlocks": 110,
       "checkedBlocks": 109,
-      "normalizedBlocks": 27,
+      "normalizedBlocks": 28,
       "reviewedBlocks": 2
     },
     "walkthroughs": [
@@ -589058,7 +589342,7 @@
       "blocks": 43,
       "zhBlocks": 43,
       "checkedBlocks": 43,
-      "normalizedBlocks": 25
+      "normalizedBlocks": 26
     }
   },
   {
@@ -589852,8 +590136,9 @@
       "revision": 64192,
       "blocks": 5,
       "zhBlocks": 5,
-      "checkedBlocks": 5,
-      "normalizedBlocks": 2
+      "checkedBlocks": 0,
+      "normalizedBlocks": 2,
+      "reviewedBlocks": 5
     },
     "walkthroughs": [
       {
@@ -590617,7 +590902,7 @@
       "Sword"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "单手剑按武器等级分组。双手剑单独列在 Two Handed Sword。",
     "reading": {
       "path": "data/iro-reading/eaeac5563cb72d91cfd8a30f.html",
       "revision": 70406,
@@ -591066,7 +591351,7 @@
       "blocks": 89,
       "zhBlocks": 89,
       "checkedBlocks": 89,
-      "normalizedBlocks": 57
+      "normalizedBlocks": 58
     }
   },
   {
@@ -593340,7 +593625,7 @@
       "blocks": 59,
       "zhBlocks": 58,
       "checkedBlocks": 44,
-      "normalizedBlocks": 19,
+      "normalizedBlocks": 20,
       "reviewedBlocks": 15
     },
     "walkthroughs": [
@@ -596479,7 +596764,7 @@
       "blocks": 81,
       "zhBlocks": 81,
       "checkedBlocks": 81,
-      "normalizedBlocks": 48
+      "normalizedBlocks": 50
     }
   },
   {
@@ -597143,7 +597428,7 @@
       "blocks": 68,
       "zhBlocks": 59,
       "checkedBlocks": 60,
-      "normalizedBlocks": 22
+      "normalizedBlocks": 23
     }
   },
   {
@@ -597255,7 +597540,7 @@
       "blocks": 19,
       "zhBlocks": 19,
       "checkedBlocks": 20,
-      "normalizedBlocks": 8
+      "normalizedBlocks": 9
     },
     "walkthroughs": [
       {
@@ -597919,7 +598204,7 @@
       "blocks": 59,
       "zhBlocks": 59,
       "checkedBlocks": 60,
-      "normalizedBlocks": 7
+      "normalizedBlocks": 9
     },
     "walkthroughs": [
       {
@@ -598281,7 +598566,7 @@
       "blocks": 22,
       "zhBlocks": 22,
       "checkedBlocks": 22,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -598505,7 +598790,7 @@
       "blocks": 71,
       "zhBlocks": 67,
       "checkedBlocks": 68,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -599612,7 +599897,7 @@
       "blocks": 208,
       "zhBlocks": 204,
       "checkedBlocks": 213,
-      "normalizedBlocks": 34
+      "normalizedBlocks": 37
     },
     "walkthroughs": [
       {
@@ -599897,7 +600182,7 @@
       "blocks": 144,
       "zhBlocks": 142,
       "checkedBlocks": 143,
-      "normalizedBlocks": 8
+      "normalizedBlocks": 9
     }
   },
   {
@@ -603401,7 +603686,7 @@
       "blocks": 74,
       "zhBlocks": 74,
       "checkedBlocks": 74,
-      "normalizedBlocks": 40
+      "normalizedBlocks": 43
     }
   },
   {
@@ -604696,7 +604981,7 @@
       "blocks": 41,
       "zhBlocks": 39,
       "checkedBlocks": 39,
-      "normalizedBlocks": 17
+      "normalizedBlocks": 18
     }
   },
   {
@@ -605793,7 +606078,7 @@
       "blocks": 19,
       "zhBlocks": 19,
       "checkedBlocks": 19,
-      "normalizedBlocks": 6
+      "normalizedBlocks": 7
     },
     "walkthroughs": [
       {
@@ -609425,7 +609710,7 @@
       "blocks": 208,
       "zhBlocks": 204,
       "checkedBlocks": 213,
-      "normalizedBlocks": 34
+      "normalizedBlocks": 37
     },
     "walkthroughs": [
       {
@@ -610014,7 +610299,7 @@
       "blocks": 59,
       "zhBlocks": 54,
       "checkedBlocks": 49,
-      "normalizedBlocks": 27,
+      "normalizedBlocks": 28,
       "reviewedBlocks": 5
     },
     "walkthroughs": [
@@ -610161,6 +610446,7 @@
       "blocks": 58,
       "zhBlocks": 47,
       "checkedBlocks": 0,
+      "normalizedBlocks": 1,
       "reviewedBlocks": 48
     },
     "walkthroughs": [
@@ -611332,7 +611618,7 @@
       "blocks": 83,
       "zhBlocks": 79,
       "checkedBlocks": 77,
-      "normalizedBlocks": 15,
+      "normalizedBlocks": 16,
       "reviewedBlocks": 1
     },
     "walkthroughs": [
@@ -611532,7 +611818,7 @@
       "blocks": 35,
       "zhBlocks": 35,
       "checkedBlocks": 35,
-      "normalizedBlocks": 11
+      "normalizedBlocks": 12
     }
   },
   {
@@ -612737,7 +613023,9 @@
   {
     "id": "iro.link.Potion_Ingredients",
     "title": "Potion Ingredients",
-    "aliases": [],
+    "aliases": [
+      "药水材料"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -613124,8 +613412,9 @@
         }
       }
     },
+    "zhTitle": "药水材料",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "药水制作表按药水种类组织。按目标成品查原料与数量，其他合成见 Item Mixing。",
     "reading": {
       "path": "data/iro-reading/43c9b1f301d1047ca71a94fa.html",
       "revision": 49946,
@@ -615176,7 +615465,7 @@
       "blocks": 17,
       "zhBlocks": 17,
       "checkedBlocks": 15,
-      "normalizedBlocks": 7,
+      "normalizedBlocks": 8,
       "reviewedBlocks": 2
     },
     "walkthroughs": [
@@ -616952,7 +617241,7 @@
       "blocks": 257,
       "zhBlocks": 218,
       "checkedBlocks": 216,
-      "normalizedBlocks": 53
+      "normalizedBlocks": 54
     }
   },
   {
@@ -617225,7 +617514,9 @@
   {
     "id": "iro.link.Prontera",
     "title": "Prontera",
-    "aliases": [],
+    "aliases": [
+      "普隆德拉"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -617569,21 +617860,24 @@
         }
       }
     },
+    "zhTitle": "普隆德拉",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "普隆德拉城市资料，涵盖城市背景、建筑和地点。检索地图代码 prontera 可查 NPC 与传送点。",
     "reading": {
       "path": "data/iro-reading/e6b8a5e4da83b9cdff58073b.html",
       "revision": 85963,
       "blocks": 299,
       "zhBlocks": 295,
       "checkedBlocks": 295,
-      "normalizedBlocks": 17
+      "normalizedBlocks": 18
     }
   },
   {
     "id": "iro.link.Prontera_Culvert",
     "title": "Prontera Culvert",
-    "aliases": [],
+    "aliases": [
+      "普隆德拉地下水道"
+    ],
     "category": "准入相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -617927,6 +618221,7 @@
         }
       }
     },
+    "zhTitle": "普隆德拉地下水道",
     "iroCoverage": "related",
     "reading": {
       "path": "data/iro-reading/ed5f0237edd8d1146f972d38.html",
@@ -617934,7 +618229,7 @@
       "blocks": 299,
       "zhBlocks": 295,
       "checkedBlocks": 295,
-      "normalizedBlocks": 17
+      "normalizedBlocks": 18
     },
     "iroNote": "下方为相关任务，区域介绍和其他入口请查阅原文。",
     "relatedRoute": "iro.link.Prontera_Culverts_Entrance_Quest",
@@ -618445,7 +618740,7 @@
       "blocks": 299,
       "zhBlocks": 295,
       "checkedBlocks": 295,
-      "normalizedBlocks": 17
+      "normalizedBlocks": 18
     },
     "walkthroughs": [
       {
@@ -618632,7 +618927,9 @@
   {
     "id": "iro.link.Prontera_Night_Market",
     "title": "Prontera Night Market",
-    "aliases": [],
+    "aliases": [
+      "普隆德拉夜市"
+    ],
     "category": "资料导航",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -619475,6 +619772,7 @@
         }
       }
     },
+    "zhTitle": "普隆德拉夜市",
     "reading": {
       "path": "data/iro-reading/222db64e02001d1130de7ff8.html",
       "revision": 85642,
@@ -619844,7 +620142,7 @@
       "blocks": 299,
       "zhBlocks": 295,
       "checkedBlocks": 295,
-      "normalizedBlocks": 17
+      "normalizedBlocks": 18
     },
     "walkthroughs": [
       {
@@ -621777,7 +622075,7 @@
       "blocks": 224,
       "zhBlocks": 224,
       "checkedBlocks": 224,
-      "normalizedBlocks": 92
+      "normalizedBlocks": 93
     }
   },
   {
@@ -622073,7 +622371,7 @@
       "blocks": 19,
       "zhBlocks": 18,
       "checkedBlocks": 18,
-      "normalizedBlocks": 6
+      "normalizedBlocks": 7
     },
     "walkthroughs": [
       {
@@ -623007,6 +623305,7 @@
     "id": "iro.link.PvP",
     "title": "PvP",
     "aliases": [
+      "玩家对战（PvP）",
       "PVP",
       "iro.link.PVP"
     ],
@@ -623498,11 +623797,12 @@
         }
       }
     },
+    "zhTitle": "玩家对战（PvP）",
     "alternatePages": [
       "PVP"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "玩家对战资料分竞技场、常用道具和职业搭配。公会攻城战另查 War of Emperium。",
     "reading": {
       "path": "data/iro-reading/d40b3611d07507821500d277.html",
       "revision": 84356,
@@ -623515,7 +623815,9 @@
   {
     "id": "iro.link.PvP_Overview",
     "title": "PvP Overview",
-    "aliases": [],
+    "aliases": [
+      "玩家对战概览"
+    ],
     "category": "资料导航",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -623636,6 +623938,7 @@
       ],
       "entities": {}
     },
+    "zhTitle": "玩家对战概览",
     "reading": {
       "path": "data/iro-reading/7417afd36eb002a20a2a025b.html",
       "revision": 84314,
@@ -623940,7 +624243,9 @@
   {
     "id": "iro.link.Quest",
     "title": "Quest",
-    "aliases": [],
+    "aliases": [
+      "任务说明"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -623988,8 +624293,9 @@
       ],
       "entities": {}
     },
+    "zhTitle": "任务说明",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "说明任务窗口、移除任务记录和职业专属任务。查具体流程可按任务名检索。",
     "reading": {
       "path": "data/iro-reading/9f4d98cf4396b77fcfd4bdaa.html",
       "revision": 86965,
@@ -631820,7 +632126,7 @@
     },
     "zhTitle": "任务材料一览",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "任务物品按类别和英文名称首字母分组。物品出现在哪篇任务中，与该任务是否消耗它需要分别确认。",
     "reading": {
       "path": "data/iro-reading/f601ce30f2d5d8a0d0b19ab0.html",
       "revision": 87336,
@@ -631834,7 +632140,9 @@
   {
     "id": "iro.link.Quest_Table",
     "title": "Quest Table",
-    "aliases": [],
+    "aliases": [
+      "任务一览表"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -631872,8 +632180,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "任务一览表",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "任务汇总表。原页提示内容需要更新，适合查英文任务名称，任务条件以对应版本攻略为准。",
     "reading": {
       "path": "data/iro-reading/600e9e1fc7667fa571764e62.html",
       "revision": 44908,
@@ -631886,7 +632195,9 @@
   {
     "id": "iro.link.Quest_item_reward",
     "title": "Quest item reward",
-    "aliases": [],
+    "aliases": [
+      "任务道具奖励"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -632184,8 +632495,9 @@
         }
       }
     },
+    "zhTitle": "任务道具奖励",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按任务名对照道具奖励。原页提示需要更新，旧记录不保证仍可领取。",
     "reading": {
       "path": "data/iro-reading/ebf6b51ac8d879976e034f4b.html",
       "revision": 61270,
@@ -632198,7 +632510,9 @@
   {
     "id": "iro.link.Quests",
     "title": "Quests",
-    "aliases": [],
+    "aliases": [
+      "任务总览"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -632251,8 +632565,9 @@
       ],
       "entities": {}
     },
+    "zhTitle": "任务总览",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按职业、地区和任务类型浏览任务，也可查任务窗口的使用方式。系列任务另见 Arc Quests。",
     "reading": {
       "path": "data/iro-reading/13384f9352b69fba98c52a9b.html",
       "revision": 86965,
@@ -632754,7 +633069,7 @@
       "blocks": 11,
       "zhBlocks": 11,
       "checkedBlocks": 11,
-      "normalizedBlocks": 4
+      "normalizedBlocks": 5
     },
     "walkthroughs": [
       {
@@ -633746,7 +634061,7 @@
       "blocks": 39,
       "zhBlocks": 37,
       "checkedBlocks": 37,
-      "normalizedBlocks": 16
+      "normalizedBlocks": 17
     }
   },
   {
@@ -636909,7 +637224,7 @@
       "blocks": 409,
       "zhBlocks": 361,
       "checkedBlocks": 356,
-      "normalizedBlocks": 72
+      "normalizedBlocks": 73
     }
   },
   {
@@ -638359,7 +638674,7 @@
       "blocks": 168,
       "zhBlocks": 161,
       "checkedBlocks": 162,
-      "normalizedBlocks": 47
+      "normalizedBlocks": 49
     }
   },
   {
@@ -641401,7 +641716,7 @@
       "blocks": 208,
       "zhBlocks": 204,
       "checkedBlocks": 213,
-      "normalizedBlocks": 34
+      "normalizedBlocks": 37
     },
     "walkthroughs": [
       {
@@ -641808,7 +642123,7 @@
       "blocks": 53,
       "zhBlocks": 53,
       "checkedBlocks": 53,
-      "normalizedBlocks": 27
+      "normalizedBlocks": 29
     }
   },
   {
@@ -641905,7 +642220,7 @@
       "blocks": 22,
       "zhBlocks": 20,
       "checkedBlocks": 21,
-      "normalizedBlocks": 8
+      "normalizedBlocks": 9
     },
     "walkthroughs": [
       {
@@ -643817,7 +644132,7 @@
       "blocks": 19,
       "zhBlocks": 19,
       "checkedBlocks": 19,
-      "normalizedBlocks": 1
+      "normalizedBlocks": 2
     },
     "walkthroughs": [
       {
@@ -644628,7 +644943,9 @@
   {
     "id": "iro.link.Repeatable_EXP_Quests",
     "title": "Repeatable EXP Quests",
-    "aliases": [],
+    "aliases": [
+      "可重复经验任务"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -645263,6 +645580,7 @@
         }
       }
     },
+    "zhTitle": "可重复经验任务",
     "iroCoverage": "related",
     "reading": {
       "path": "data/iro-reading/900feabd702ce25208861ae4.html",
@@ -646962,7 +647280,8 @@
       "revision": 62345,
       "blocks": 18,
       "zhBlocks": 18,
-      "checkedBlocks": 18
+      "checkedBlocks": 18,
+      "normalizedBlocks": 1
     }
   },
   {
@@ -648582,7 +648901,7 @@
       "blocks": 18,
       "zhBlocks": 18,
       "checkedBlocks": 18,
-      "normalizedBlocks": 3
+      "normalizedBlocks": 4
     },
     "walkthroughs": [
       {
@@ -649052,7 +649371,7 @@
       "blocks": 94,
       "zhBlocks": 94,
       "checkedBlocks": 94,
-      "normalizedBlocks": 55
+      "normalizedBlocks": 57
     }
   },
   {
@@ -650955,7 +651274,7 @@
       "blocks": 48,
       "zhBlocks": 48,
       "checkedBlocks": 48,
-      "normalizedBlocks": 32
+      "normalizedBlocks": 33
     }
   },
   {
@@ -652744,7 +653063,7 @@
       "blocks": 224,
       "zhBlocks": 223,
       "checkedBlocks": 235,
-      "normalizedBlocks": 70
+      "normalizedBlocks": 82
     },
     "walkthroughs": [
       {
@@ -653007,7 +653326,7 @@
       "blocks": 40,
       "zhBlocks": 40,
       "checkedBlocks": 30,
-      "normalizedBlocks": 9,
+      "normalizedBlocks": 10,
       "reviewedBlocks": 10
     }
   },
@@ -654556,7 +654875,7 @@
       "blocks": 173,
       "zhBlocks": 165,
       "checkedBlocks": 165,
-      "normalizedBlocks": 72
+      "normalizedBlocks": 74
     }
   },
   {
@@ -656171,7 +656490,7 @@
       "blocks": 39,
       "zhBlocks": 37,
       "checkedBlocks": 9,
-      "normalizedBlocks": 6,
+      "normalizedBlocks": 7,
       "reviewedBlocks": 28
     },
     "walkthroughs": [
@@ -656198,7 +656517,9 @@
   {
     "id": "iro.link.Room_of_Consciousness_Instance",
     "title": "Room of Consciousness Instance",
-    "aliases": [],
+    "aliases": [
+      "意识空间副本"
+    ],
     "category": "准入相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -656602,6 +656923,7 @@
         }
       }
     },
+    "zhTitle": "意识空间副本",
     "relatedRoute": "iro.link.Room_of_Consciousness",
     "relatedTitle": "国际服意识之房",
     "reading": {
@@ -656610,7 +656932,7 @@
       "blocks": 39,
       "zhBlocks": 37,
       "checkedBlocks": 9,
-      "normalizedBlocks": 6,
+      "normalizedBlocks": 7,
       "reviewedBlocks": 28
     }
   },
@@ -657208,7 +657530,7 @@
       "blocks": 90,
       "zhBlocks": 89,
       "checkedBlocks": 89,
-      "normalizedBlocks": 55
+      "normalizedBlocks": 58
     }
   },
   {
@@ -659405,7 +659727,7 @@
       "blocks": 197,
       "zhBlocks": 195,
       "checkedBlocks": 194,
-      "normalizedBlocks": 20
+      "normalizedBlocks": 22
     },
     "walkthroughs": [
       {
@@ -661973,7 +662295,7 @@
       "blocks": 320,
       "zhBlocks": 300,
       "checkedBlocks": 297,
-      "normalizedBlocks": 112,
+      "normalizedBlocks": 115,
       "reviewedBlocks": 2
     }
   },
@@ -672172,7 +672494,7 @@
       "blocks": 596,
       "zhBlocks": 552,
       "checkedBlocks": 547,
-      "normalizedBlocks": 254,
+      "normalizedBlocks": 260,
       "reviewedBlocks": 1
     }
   },
@@ -673415,7 +673737,7 @@
       "blocks": 20,
       "zhBlocks": 20,
       "checkedBlocks": 21,
-      "normalizedBlocks": 9
+      "normalizedBlocks": 10
     }
   },
   {
@@ -673480,7 +673802,7 @@
       "blocks": 16,
       "zhBlocks": 16,
       "checkedBlocks": 16,
-      "normalizedBlocks": 1,
+      "normalizedBlocks": 2,
       "reviewedBlocks": 1
     }
   },
@@ -674266,11 +674588,20 @@
           "1917": "Wounded Morroc",
           "1956": "Naght Sieger",
           "2087": "Queen Scaraba",
-          "2040": "Crown Alphoccio",
           "1649": "High Priest Margaretha",
-          "1648": "Master Smith Howard"
+          "1648": "Master Smith Howard",
+          "2240": "Crown Alphoccio"
         }
-      }
+      },
+      "monsterCorrections": [
+        {
+          "sourceId": "2040",
+          "sourceLabel": "Crown Alphoccio",
+          "id": "2240",
+          "name": "暗●搞笑艺人 雅欧帕奇尔",
+          "note": "按神秘之弓掉落表核对，#2040 是另一只魔物。"
+        }
+      ]
     },
     "zhTitle": "安全精炼证书",
     "alternatePages": [
@@ -674282,6 +674613,7 @@
       "blocks": 41,
       "zhBlocks": 39,
       "checkedBlocks": 40,
+      "fallbackBlocks": 1,
       "normalizedBlocks": 6
     }
   },
@@ -674947,7 +675279,7 @@
       "blocks": 181,
       "zhBlocks": 163,
       "checkedBlocks": 161,
-      "normalizedBlocks": 58,
+      "normalizedBlocks": 59,
       "reviewedBlocks": 1
     }
   },
@@ -675591,9 +675923,10 @@
       "revision": 75976,
       "blocks": 2,
       "zhBlocks": 2,
-      "checkedBlocks": 2,
+      "checkedBlocks": 1,
       "normalizedBlocks": 1,
-      "brief": true
+      "brief": true,
+      "reviewedBlocks": 1
     },
     "walkthroughs": [
       {
@@ -676873,7 +677206,7 @@
       "blocks": 46,
       "zhBlocks": 46,
       "checkedBlocks": 46,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -678489,7 +678822,7 @@
       "blocks": 82,
       "zhBlocks": 82,
       "checkedBlocks": 82,
-      "normalizedBlocks": 43
+      "normalizedBlocks": 46
     }
   },
   {
@@ -678869,6 +679202,7 @@
     "id": "iro.link.Scholar",
     "title": "Scholar",
     "aliases": [
+      "智者",
       "智者"
     ],
     "category": "职业相关",
@@ -679211,13 +679545,14 @@
         }
       }
     },
+    "zhTitle": "智者",
     "reading": {
       "path": "data/iro-reading/0d87c3197e247a48675d79a1.html",
       "revision": 84700,
       "blocks": 83,
       "zhBlocks": 75,
       "checkedBlocks": 77,
-      "normalizedBlocks": 37,
+      "normalizedBlocks": 38,
       "reviewedBlocks": 4
     }
   },
@@ -682161,7 +682496,7 @@
       "blocks": 81,
       "zhBlocks": 79,
       "checkedBlocks": 80,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -682225,7 +682560,9 @@
   {
     "id": "iro.link.Sealed_Shrine_Quest",
     "title": "Sealed Shrine Quest",
-    "aliases": [],
+    "aliases": [
+      "封印神殿任务"
+    ],
     "category": "副本相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -682552,6 +682889,7 @@
         }
       }
     },
+    "zhTitle": "封印神殿任务",
     "iroCoverage": "redirect",
     "reading": {
       "path": "data/iro-reading/d3056c719be1c04fb0b1ef79.html",
@@ -682559,7 +682897,7 @@
       "blocks": 81,
       "zhBlocks": 79,
       "checkedBlocks": 80,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "iroNote": "此入口与下方攻略共用同一修订版正文，年份和活动名称以正文为准。",
     "relatedRoute": "iro.link.Sealed_Shrine",
@@ -682873,7 +683211,7 @@
     },
     "zhTitle": "节庆道具效果",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "活动期间的道具效果按消耗品、装备及宠物区分，核对效果时应同时确认适用活动与时间。",
     "reading": {
       "path": "data/iro-reading/0f2b8246ae4892dce3facc07.html",
       "revision": 70709,
@@ -684074,7 +684412,7 @@
       "blocks": 67,
       "zhBlocks": 58,
       "checkedBlocks": 59,
-      "normalizedBlocks": 21
+      "normalizedBlocks": 22
     },
     "walkthroughs": [
       {
@@ -684255,7 +684593,7 @@
       "blocks": 26,
       "zhBlocks": 26,
       "checkedBlocks": 27,
-      "normalizedBlocks": 14
+      "normalizedBlocks": 15
     }
   },
   {
@@ -685110,7 +685448,7 @@
       "blocks": 58,
       "zhBlocks": 58,
       "checkedBlocks": 58,
-      "normalizedBlocks": 30
+      "normalizedBlocks": 33
     }
   },
   {
@@ -696006,7 +696344,7 @@
       "blocks": 664,
       "zhBlocks": 621,
       "checkedBlocks": 621,
-      "normalizedBlocks": 152,
+      "normalizedBlocks": 157,
       "reviewedBlocks": 1
     }
   },
@@ -700764,7 +701102,7 @@
       "blocks": 664,
       "zhBlocks": 640,
       "checkedBlocks": 630,
-      "normalizedBlocks": 55,
+      "normalizedBlocks": 56,
       "reviewedBlocks": 2
     }
   },
@@ -706223,7 +706561,7 @@
       "blocks": 1330,
       "zhBlocks": 1197,
       "checkedBlocks": 1195,
-      "normalizedBlocks": 165,
+      "normalizedBlocks": 167,
       "reviewedBlocks": 2
     }
   },
@@ -706618,7 +706956,7 @@
       "blocks": 43,
       "zhBlocks": 43,
       "checkedBlocks": 44,
-      "normalizedBlocks": 23
+      "normalizedBlocks": 24
     }
   },
   {
@@ -708580,7 +708918,7 @@
       "blocks": 56,
       "zhBlocks": 56,
       "checkedBlocks": 56,
-      "normalizedBlocks": 31
+      "normalizedBlocks": 33
     }
   },
   {
@@ -709677,7 +710015,7 @@
       "Shields"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "盾牌和盾牌卡片资料。查减伤卡时需核对目标种族、属性等生效条件。",
     "reading": {
       "path": "data/iro-reading/ac19abdd3f22dbb1fd7697c7.html",
       "revision": 67437,
@@ -710075,7 +710413,7 @@
       "blocks": 53,
       "zhBlocks": 53,
       "checkedBlocks": 53,
-      "normalizedBlocks": 31
+      "normalizedBlocks": 32
     }
   },
   {
@@ -710309,7 +710647,7 @@
       "blocks": 48,
       "zhBlocks": 48,
       "checkedBlocks": 48,
-      "normalizedBlocks": 19
+      "normalizedBlocks": 20
     }
   },
   {
@@ -710817,7 +711155,7 @@
       "blocks": 73,
       "zhBlocks": 73,
       "checkedBlocks": 73,
-      "normalizedBlocks": 43
+      "normalizedBlocks": 46
     }
   },
   {
@@ -711198,7 +711536,7 @@
       "blocks": 15,
       "zhBlocks": 15,
       "checkedBlocks": 15,
-      "normalizedBlocks": 7
+      "normalizedBlocks": 8
     },
     "walkthroughs": [
       {
@@ -711732,7 +712070,7 @@
     },
     "zhTitle": "手里剑",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "投掷用手里剑清单。作为武器装备的风魔手里剑另见 Huuma Shuriken。",
     "reading": {
       "path": "data/iro-reading/3505d485f04c63121c55ce59.html",
       "revision": 80159,
@@ -715819,7 +716157,7 @@
       "blocks": 25,
       "zhBlocks": 25,
       "checkedBlocks": 26,
-      "normalizedBlocks": 11
+      "normalizedBlocks": 12
     }
   },
   {
@@ -718673,6 +719011,7 @@
     "id": "iro.link.Skill",
     "title": "Skill",
     "aliases": [
+      "技能",
       "Skill Reset",
       "iro.link.Skill_Reset",
       "Cast Time",
@@ -718855,6 +719194,7 @@
         }
       }
     },
+    "zhTitle": "技能",
     "alternatePages": [
       "Skill_Reset",
       "Cast_Time",
@@ -723869,7 +724209,7 @@
     },
     "zhTitle": "赋予技能的装备",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按装备来源查可使用的技能。核对装备部位、技能等级以及是否需要满足额外条件。",
     "reading": {
       "path": "data/iro-reading/620c2096fd341825b3c19ae7.html",
       "revision": 81272,
@@ -724006,7 +724346,9 @@
   {
     "id": "iro.link.Skills",
     "title": "Skills",
-    "aliases": [],
+    "aliases": [
+      "技能总览"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -724179,8 +724521,9 @@
         }
       }
     },
+    "zhTitle": "技能总览",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "从技能发动、咏唱到延迟的机制说明。具体技能的范围、消耗与冷却见各技能页。",
     "reading": {
       "path": "data/iro-reading/a572dd93d1daf8998501a67f.html",
       "revision": 87356,
@@ -724281,7 +724624,9 @@
   {
     "id": "iro.link.Skins",
     "title": "Skins",
-    "aliases": [],
+    "aliases": [
+      "界面皮肤"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -724999,8 +725344,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "界面皮肤",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "界面皮肤按复兴版与经典版分类，另有皮肤工具和官方资源说明。",
     "reading": {
       "path": "data/iro-reading/269bd6a734588ed94a9a4566.html",
       "revision": 81577,
@@ -729586,7 +729932,7 @@
       "blocks": 34,
       "zhBlocks": 33,
       "checkedBlocks": 34,
-      "normalizedBlocks": 11
+      "normalizedBlocks": 12
     }
   },
   {
@@ -730408,7 +730754,7 @@
       "blocks": 207,
       "zhBlocks": 184,
       "checkedBlocks": 183,
-      "normalizedBlocks": 71,
+      "normalizedBlocks": 72,
       "reviewedBlocks": 1
     }
   },
@@ -731275,7 +731621,7 @@
       "blocks": 63,
       "zhBlocks": 62,
       "checkedBlocks": 63,
-      "normalizedBlocks": 4
+      "normalizedBlocks": 5
     },
     "walkthroughs": [
       {
@@ -739221,7 +739567,7 @@
       "blocks": 338,
       "zhBlocks": 304,
       "checkedBlocks": 299,
-      "normalizedBlocks": 100
+      "normalizedBlocks": 102
     }
   },
   {
@@ -741060,7 +741406,7 @@
       "blocks": 86,
       "zhBlocks": 86,
       "checkedBlocks": 86,
-      "normalizedBlocks": 43
+      "normalizedBlocks": 44
     }
   },
   {
@@ -742211,7 +742557,7 @@
       "blocks": 265,
       "zhBlocks": 235,
       "checkedBlocks": 235,
-      "normalizedBlocks": 73,
+      "normalizedBlocks": 75,
       "reviewedBlocks": 1
     }
   },
@@ -743081,7 +743427,7 @@
       "blocks": 66,
       "zhBlocks": 66,
       "checkedBlocks": 66,
-      "normalizedBlocks": 37
+      "normalizedBlocks": 39
     }
   },
   {
@@ -743576,7 +743922,7 @@
       "blocks": 46,
       "zhBlocks": 46,
       "checkedBlocks": 46,
-      "normalizedBlocks": 25
+      "normalizedBlocks": 26
     }
   },
   {
@@ -743854,7 +744200,7 @@
       "blocks": 62,
       "zhBlocks": 62,
       "checkedBlocks": 62,
-      "normalizedBlocks": 34
+      "normalizedBlocks": 36
     }
   },
   {
@@ -744398,7 +744744,7 @@
       "Two_Handed_Spear"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "单手矛与双手矛分表列出。需要同时装备盾牌时注意武器占用的部位。",
     "reading": {
       "path": "data/iro-reading/e39b425ba568dbc042eb3382.html",
       "revision": 57449,
@@ -746353,7 +746699,7 @@
       "blocks": 85,
       "zhBlocks": 85,
       "checkedBlocks": 86,
-      "normalizedBlocks": 9
+      "normalizedBlocks": 10
     }
   },
   {
@@ -746940,7 +747286,7 @@
       "blocks": 48,
       "zhBlocks": 48,
       "checkedBlocks": 48,
-      "normalizedBlocks": 23
+      "normalizedBlocks": 24
     }
   },
   {
@@ -747381,7 +747727,7 @@
       "blocks": 111,
       "zhBlocks": 111,
       "checkedBlocks": 111,
-      "normalizedBlocks": 68
+      "normalizedBlocks": 70
     }
   },
   {
@@ -747643,7 +747989,7 @@
     },
     "zhTitle": "气弹",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "介绍气弹的来源与表现。查技能具体消耗时，以对应技能说明中的气弹数量为准。",
     "reading": {
       "path": "data/iro-reading/1069615c43f7d3aab3c2a8cb.html",
       "revision": 87054,
@@ -749084,7 +749430,7 @@
       "blocks": 34,
       "zhBlocks": 32,
       "checkedBlocks": 34,
-      "normalizedBlocks": 10
+      "normalizedBlocks": 11
     }
   },
   {
@@ -749788,7 +750134,7 @@
       "blocks": 54,
       "zhBlocks": 50,
       "checkedBlocks": 49,
-      "normalizedBlocks": 7,
+      "normalizedBlocks": 8,
       "reviewedBlocks": 1
     },
     "walkthroughs": [
@@ -750014,7 +750360,9 @@
   {
     "id": "iro.link.Spotlight/Archive",
     "title": "Spotlight/Archive",
-    "aliases": [],
+    "aliases": [
+      "焦点活动档案"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -750580,9 +750928,10 @@
         }
       }
     },
+    "zhTitle": "焦点活动档案",
     "iroUnavailable": true,
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "按年份、地区查国际服历届焦点活动。历史加成仅适用于对应活动期。",
     "reading": {
       "path": "data/iro-reading/fbeb5ddd04517e0715afa317.html",
       "revision": 64781,
@@ -750769,7 +751118,7 @@
       "blocks": 17,
       "zhBlocks": 17,
       "checkedBlocks": 17,
-      "normalizedBlocks": 9
+      "normalizedBlocks": 10
     },
     "walkthroughs": [
       {
@@ -752696,7 +753045,7 @@
       "blocks": 54,
       "zhBlocks": 52,
       "checkedBlocks": 52,
-      "normalizedBlocks": 6
+      "normalizedBlocks": 7
     },
     "walkthroughs": [
       {
@@ -753606,7 +753955,7 @@
       "blocks": 99,
       "zhBlocks": 88,
       "checkedBlocks": 91,
-      "normalizedBlocks": 40
+      "normalizedBlocks": 41
     }
   },
   {
@@ -754987,7 +755336,7 @@
       "Int"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "基础素质包括 STR、AGI、VIT、INT、DEX、LUK，特性素质另列。查单项效果可按缩写定位。",
     "reading": {
       "path": "data/iro-reading/f03b23191d13eb377fe7b717.html",
       "revision": 87170,
@@ -756232,14 +756581,14 @@
       "Bleed"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "异常状态按英文名分节。可对照触发来源、效果与解除方式，留意不同版本的差异。",
     "reading": {
       "path": "data/iro-reading/34d76b9873b41a9b18d50320.html",
       "revision": 86410,
       "blocks": 1037,
       "zhBlocks": 1029,
       "checkedBlocks": 1031,
-      "normalizedBlocks": 137
+      "normalizedBlocks": 222
     }
   },
   {
@@ -758714,7 +759063,7 @@
       "blocks": 12,
       "zhBlocks": 11,
       "checkedBlocks": 11,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -759472,7 +759821,7 @@
       "blocks": 62,
       "zhBlocks": 62,
       "checkedBlocks": 61,
-      "normalizedBlocks": 37,
+      "normalizedBlocks": 38,
       "reviewedBlocks": 1
     }
   },
@@ -759718,7 +760067,7 @@
       "blocks": 11,
       "zhBlocks": 11,
       "checkedBlocks": 11,
-      "normalizedBlocks": 3
+      "normalizedBlocks": 4
     },
     "walkthroughs": [
       {
@@ -761257,7 +761606,7 @@
       "blocks": 67,
       "zhBlocks": 62,
       "checkedBlocks": 60,
-      "normalizedBlocks": 9
+      "normalizedBlocks": 12
     },
     "walkthroughs": [
       {
@@ -761792,7 +762141,7 @@
       "blocks": 79,
       "zhBlocks": 75,
       "checkedBlocks": 73,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 8
     },
     "walkthroughs": [
       {
@@ -764418,7 +764767,7 @@
       "blocks": 204,
       "zhBlocks": 185,
       "checkedBlocks": 181,
-      "normalizedBlocks": 41,
+      "normalizedBlocks": 42,
       "reviewedBlocks": 2
     }
   },
@@ -767291,7 +767640,7 @@
       "blocks": 43,
       "zhBlocks": 43,
       "checkedBlocks": 43,
-      "normalizedBlocks": 25
+      "normalizedBlocks": 27
     }
   },
   {
@@ -771758,7 +772107,7 @@
       "blocks": 286,
       "zhBlocks": 242,
       "checkedBlocks": 235,
-      "normalizedBlocks": 52
+      "normalizedBlocks": 53
     }
   },
   {
@@ -773617,7 +773966,7 @@
       "blocks": 183,
       "zhBlocks": 166,
       "checkedBlocks": 163,
-      "normalizedBlocks": 29,
+      "normalizedBlocks": 31,
       "reviewedBlocks": 1
     }
   },
@@ -775206,7 +775555,7 @@
       "blocks": 183,
       "zhBlocks": 166,
       "checkedBlocks": 163,
-      "normalizedBlocks": 29,
+      "normalizedBlocks": 31,
       "reviewedBlocks": 1
     }
   },
@@ -775479,7 +775828,9 @@
   {
     "id": "iro.link.Systems_Overview",
     "title": "Systems Overview",
-    "aliases": [],
+    "aliases": [
+      "游戏系统概览"
+    ],
     "category": "资料导航",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -775510,6 +775861,7 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "游戏系统概览",
     "reading": {
       "path": "data/iro-reading/849729c4aed785d7c3b11834.html",
       "revision": 84312,
@@ -775523,6 +775875,7 @@
     "id": "iro.link.TaeKwon_Kid",
     "title": "TaeKwon Kid",
     "aliases": [
+      "跆拳少年",
       "跆拳少年",
       "Taekwon",
       "iro.link.Taekwon"
@@ -776457,6 +776810,7 @@
         }
       }
     },
+    "zhTitle": "跆拳少年",
     "alternatePages": [
       "Taekwon"
     ],
@@ -776466,7 +776820,7 @@
       "blocks": 300,
       "zhBlocks": 259,
       "checkedBlocks": 253,
-      "normalizedBlocks": 59,
+      "normalizedBlocks": 61,
       "reviewedBlocks": 4
     }
   },
@@ -777280,13 +777634,14 @@
       "blocks": 178,
       "zhBlocks": 164,
       "checkedBlocks": 161,
-      "normalizedBlocks": 55
+      "normalizedBlocks": 57
     }
   },
   {
     "id": "iro.link.Taekwon_Kid",
     "title": "Taekwon Kid",
     "aliases": [
+      "跆拳少年",
       "跆拳少年"
     ],
     "category": "职业相关",
@@ -778218,13 +778573,14 @@
         }
       }
     },
+    "zhTitle": "跆拳少年",
     "reading": {
       "path": "data/iro-reading/f0345b03f91c456723d7f5dd.html",
       "revision": 86076,
       "blocks": 300,
       "zhBlocks": 259,
       "checkedBlocks": 253,
-      "normalizedBlocks": 59,
+      "normalizedBlocks": 61,
       "reviewedBlocks": 4
     }
   },
@@ -779037,7 +779393,7 @@
       "blocks": 178,
       "zhBlocks": 164,
       "checkedBlocks": 161,
-      "normalizedBlocks": 55
+      "normalizedBlocks": 57
     }
   },
   {
@@ -779708,7 +780064,7 @@
       "blocks": 57,
       "zhBlocks": 57,
       "checkedBlocks": 57,
-      "normalizedBlocks": 33
+      "normalizedBlocks": 35
     }
   },
   {
@@ -780004,7 +780360,7 @@
       "blocks": 47,
       "zhBlocks": 47,
       "checkedBlocks": 47,
-      "normalizedBlocks": 29
+      "normalizedBlocks": 30
     }
   },
   {
@@ -780541,7 +780897,7 @@
       "blocks": 74,
       "zhBlocks": 74,
       "checkedBlocks": 74,
-      "normalizedBlocks": 42
+      "normalizedBlocks": 43
     }
   },
   {
@@ -781235,7 +781591,7 @@
       "blocks": 61,
       "zhBlocks": 61,
       "checkedBlocks": 61,
-      "normalizedBlocks": 37
+      "normalizedBlocks": 38
     }
   },
   {
@@ -781484,7 +781840,7 @@
       "blocks": 46,
       "zhBlocks": 46,
       "checkedBlocks": 46,
-      "normalizedBlocks": 26
+      "normalizedBlocks": 27
     }
   },
   {
@@ -781958,7 +782314,7 @@
       "blocks": 51,
       "zhBlocks": 51,
       "checkedBlocks": 51,
-      "normalizedBlocks": 30
+      "normalizedBlocks": 31
     }
   },
   {
@@ -782365,7 +782721,9 @@
   {
     "id": "iro.link.Talk_Like_a_Pirate_Day_Event_(2012/09/11)",
     "title": "Talk Like a Pirate Day Event (2012/09/11)",
-    "aliases": [],
+    "aliases": [
+      "2012 海盗节（9 月 11 日）"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -782651,6 +783009,7 @@
         }
       }
     },
+    "zhTitle": "2012 海盗节（9 月 11 日）",
     "iroUnavailable": true,
     "iroCoverage": "redirect",
     "reading": {
@@ -782659,7 +783018,7 @@
       "blocks": 62,
       "zhBlocks": 59,
       "checkedBlocks": 59,
-      "normalizedBlocks": 8
+      "normalizedBlocks": 9
     },
     "iroNote": "此入口与下方攻略共用同一修订版正文，年份和活动名称以正文为准。",
     "relatedRoute": "iro.link.2012_Talk_Like_a_Pirate_Event",
@@ -782668,7 +783027,9 @@
   {
     "id": "iro.link.Talk_Like_a_Pirate_Day_Event_(2013/9/18)",
     "title": "Talk Like a Pirate Day Event (2013/9/18)",
-    "aliases": [],
+    "aliases": [
+      "2013 海盗节（9 月 18 日）"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -783103,6 +783464,7 @@
         }
       }
     },
+    "zhTitle": "2013 海盗节（9 月 18 日）",
     "iroUnavailable": true,
     "iroCoverage": "redirect",
     "reading": {
@@ -783111,7 +783473,7 @@
       "blocks": 67,
       "zhBlocks": 66,
       "checkedBlocks": 67,
-      "normalizedBlocks": 38
+      "normalizedBlocks": 39
     },
     "iroNote": "此入口与下方攻略共用同一修订版正文，年份和活动名称以正文为准。",
     "relatedRoute": "iro.link.2013_Talk_Like_a_Pirate_Event",
@@ -784034,7 +784396,9 @@
   {
     "id": "iro.link.Teleport",
     "title": "Teleport",
-    "aliases": [],
+    "aliases": [
+      "瞬间移动"
+    ],
     "category": "副本相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -784113,8 +784477,9 @@
         }
       }
     },
+    "zhTitle": "瞬间移动",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "瞬间移动技能的效果、使用限制与可提供该技能的装备。记录目的地的传送之阵另见 Warp Portal。",
     "reading": {
       "path": "data/iro-reading/c6650edfc8b44b3e891851ad.html",
       "revision": 74676,
@@ -786200,7 +786565,7 @@
       "blocks": 64,
       "zhBlocks": 64,
       "checkedBlocks": 64,
-      "normalizedBlocks": 39
+      "normalizedBlocks": 41
     }
   },
   {
@@ -787671,9 +788036,9 @@
       "entities": {
         "monster": {
           "3627": "Heart Hunter Guards",
-          "362": "Upgraded Heart Hunter Guards",
-          "368": "Heart Hunter Ebel",
-          "3621": "MVP Cutie"
+          "3621": "MVP Cutie",
+          "3626": "Upgraded Heart Hunter Guards",
+          "3628": "Heart Hunter Ebel"
         },
         "item": {
           "25151": "Rachel's Revolver",
@@ -787684,7 +788049,23 @@
           "997": "Great Nature",
           "25161": "Delicious Handmade Cookie"
         }
-      }
+      },
+      "monsterCorrections": [
+        {
+          "sourceId": "362",
+          "sourceLabel": "Upgraded Heart Hunter Guards",
+          "id": "3626",
+          "name": "强化邪心猎人",
+          "note": "军事基地的强化守卫，普通保镖为 #3627。"
+        },
+        {
+          "sourceId": "368",
+          "sourceLabel": "Heart Hunter Ebel",
+          "id": "3628",
+          "name": "邪心猎人艾贝尔",
+          "note": "军事基地的艾贝尔。"
+        }
+      ]
     },
     "zhTitle": "EP16.2 荣耀之地",
     "alternatePages": [
@@ -787697,7 +788078,7 @@
       "blocks": 294,
       "zhBlocks": 254,
       "checkedBlocks": 258,
-      "normalizedBlocks": 13,
+      "normalizedBlocks": 14,
       "reviewedBlocks": 3
     },
     "walkthroughs": [
@@ -790003,7 +790384,7 @@
       "blocks": 310,
       "zhBlocks": 300,
       "checkedBlocks": 315,
-      "normalizedBlocks": 80,
+      "normalizedBlocks": 84,
       "reviewedBlocks": 2
     },
     "walkthroughs": [
@@ -792437,7 +792818,7 @@
       "blocks": 17,
       "zhBlocks": 17,
       "checkedBlocks": 17,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -793509,7 +793890,7 @@
       "blocks": 14,
       "zhBlocks": 14,
       "checkedBlocks": 14,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -796004,7 +796385,7 @@
       "blocks": 355,
       "zhBlocks": 352,
       "checkedBlocks": 354,
-      "normalizedBlocks": 60,
+      "normalizedBlocks": 61,
       "reviewedBlocks": 1
     },
     "walkthroughs": [
@@ -796876,7 +797257,9 @@
   {
     "id": "iro.link.The_Shadowed_Dream",
     "title": "The Shadowed Dream",
-    "aliases": [],
+    "aliases": [
+      "暗影之梦"
+    ],
     "category": "副本相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -797241,6 +797624,7 @@
         }
       }
     },
+    "zhTitle": "暗影之梦",
     "iroCoverage": "redirect",
     "reading": {
       "path": "data/iro-reading/afa7329331d5042211cd1d34.html",
@@ -797248,7 +797632,7 @@
       "blocks": 65,
       "zhBlocks": 63,
       "checkedBlocks": 62,
-      "normalizedBlocks": 19
+      "normalizedBlocks": 20
     },
     "iroNote": "此入口与下方攻略共用同一修订版正文，年份和活动名称以正文为准。",
     "relatedRoute": "iro.link.Nightmarish_Jitterbug",
@@ -797357,7 +797741,7 @@
       "blocks": 16,
       "zhBlocks": 16,
       "checkedBlocks": 16,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -797561,10 +797945,19 @@
           "1154": "Pasana",
           "1770": "Echio",
           "1769": "Agav",
-          "11157": "Pharaoh",
-          "1129": "Horong"
+          "1129": "Horong",
+          "1157": "Pharaoh"
         }
-      }
+      },
+      "monsterCorrections": [
+        {
+          "sourceId": "11157",
+          "sourceLabel": "Pharaoh",
+          "id": "1157",
+          "name": "法老王",
+          "note": "按法老王本体对照，未核实该任务是否召唤。"
+        }
+      ]
     },
     "zhTitle": "黑暗之王之书（未实装）",
     "iroUnavailable": true,
@@ -798246,7 +798639,7 @@
       "blocks": 110,
       "zhBlocks": 110,
       "checkedBlocks": 110,
-      "normalizedBlocks": 67
+      "normalizedBlocks": 69
     }
   },
   {
@@ -799572,7 +799965,7 @@
       "blocks": 184,
       "zhBlocks": 161,
       "checkedBlocks": 159,
-      "normalizedBlocks": 29
+      "normalizedBlocks": 30
     }
   },
   {
@@ -801370,7 +801763,7 @@
       "blocks": 50,
       "zhBlocks": 50,
       "checkedBlocks": 50,
-      "normalizedBlocks": 22
+      "normalizedBlocks": 24
     }
   },
   {
@@ -801646,7 +802039,7 @@
       "blocks": 54,
       "zhBlocks": 54,
       "checkedBlocks": 54,
-      "normalizedBlocks": 31
+      "normalizedBlocks": 33
     }
   },
   {
@@ -802763,7 +803156,7 @@
       "blocks": 35,
       "zhBlocks": 34,
       "checkedBlocks": 35,
-      "normalizedBlocks": 16
+      "normalizedBlocks": 17
     }
   },
   {
@@ -802870,7 +803263,7 @@
       "blocks": 25,
       "zhBlocks": 25,
       "checkedBlocks": 26,
-      "normalizedBlocks": 8
+      "normalizedBlocks": 9
     }
   },
   {
@@ -803413,7 +803806,7 @@
       "blocks": 47,
       "zhBlocks": 47,
       "checkedBlocks": 47,
-      "normalizedBlocks": 23
+      "normalizedBlocks": 24
     }
   },
   {
@@ -807270,7 +807663,7 @@
       "blocks": 31,
       "zhBlocks": 31,
       "checkedBlocks": 31,
-      "normalizedBlocks": 20
+      "normalizedBlocks": 21
     }
   },
   {
@@ -807893,7 +808286,7 @@
       "blocks": 32,
       "zhBlocks": 32,
       "checkedBlocks": 32,
-      "normalizedBlocks": 6
+      "normalizedBlocks": 7
     },
     "walkthroughs": [
       {
@@ -808035,7 +808428,7 @@
       "blocks": 46,
       "zhBlocks": 44,
       "checkedBlocks": 44,
-      "normalizedBlocks": 9
+      "normalizedBlocks": 10
     },
     "walkthroughs": [
       {
@@ -810344,7 +810737,9 @@
   {
     "id": "iro.link.Trick_or_Treat_Halloween_Celebration_2020",
     "title": "Trick or Treat Halloween Celebration 2020",
-    "aliases": [],
+    "aliases": [
+      "2020 万圣节不给糖就捣蛋"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -810776,6 +811171,7 @@
         }
       }
     },
+    "zhTitle": "2020 万圣节不给糖就捣蛋",
     "iroCoverage": "redirect",
     "reading": {
       "path": "data/iro-reading/516671baa983fc1ef78e96b7.html",
@@ -811723,7 +812119,7 @@
       "blocks": 43,
       "zhBlocks": 43,
       "checkedBlocks": 43,
-      "normalizedBlocks": 25
+      "normalizedBlocks": 26
     }
   },
   {
@@ -812108,7 +812504,7 @@
       "blocks": 57,
       "zhBlocks": 57,
       "checkedBlocks": 58,
-      "normalizedBlocks": 32
+      "normalizedBlocks": 33
     }
   },
   {
@@ -812811,7 +813207,7 @@
       "blocks": 58,
       "zhBlocks": 58,
       "checkedBlocks": 58,
-      "normalizedBlocks": 32
+      "normalizedBlocks": 33
     }
   },
   {
@@ -813630,7 +814026,7 @@
       "blocks": 177,
       "zhBlocks": 175,
       "checkedBlocks": 174,
-      "normalizedBlocks": 10
+      "normalizedBlocks": 11
     },
     "iroNote": "下方为相关任务，区域介绍和其他入口请查阅原文。",
     "relatedRoute": "iro.link.Turtle_Island_Entrance_Quest",
@@ -815199,7 +815595,7 @@
       "Two_Handed_Swords"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "双手剑按武器等级分组。单手剑资料另见 One Handed Sword。",
     "reading": {
       "path": "data/iro-reading/5a8d8a65ee6ad7d3575eacd8.html",
       "revision": 67426,
@@ -816541,7 +816937,7 @@
       "blocks": 104,
       "zhBlocks": 90,
       "checkedBlocks": 86,
-      "normalizedBlocks": 10,
+      "normalizedBlocks": 11,
       "reviewedBlocks": 4
     }
   },
@@ -819776,7 +820172,9 @@
   {
     "id": "iro.link.VIP",
     "title": "VIP",
-    "aliases": [],
+    "aliases": [
+      "贵宾服务（VIP）"
+    ],
     "category": "副本相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -820093,8 +820491,9 @@
         }
       }
     },
+    "zhTitle": "贵宾服务（VIP）",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "国际服会员服务说明，按普通账号、VIP、会员 NPC 和短期会员等内容分类。",
     "reading": {
       "path": "data/iro-reading/52dd597e012c4feab974f81c.html",
       "revision": 86399,
@@ -820263,7 +820662,7 @@
       "blocks": 44,
       "zhBlocks": 44,
       "checkedBlocks": 45,
-      "normalizedBlocks": 6
+      "normalizedBlocks": 7
     },
     "walkthroughs": [
       {
@@ -820382,7 +820781,7 @@
       "blocks": 15,
       "zhBlocks": 14,
       "checkedBlocks": 16,
-      "normalizedBlocks": 4
+      "normalizedBlocks": 5
     },
     "walkthroughs": [
       {
@@ -820495,7 +820894,7 @@
       "blocks": 26,
       "zhBlocks": 26,
       "checkedBlocks": 25,
-      "normalizedBlocks": 5
+      "normalizedBlocks": 6
     },
     "walkthroughs": [
       {
@@ -820763,7 +821162,7 @@
       "blocks": 47,
       "zhBlocks": 47,
       "checkedBlocks": 46,
-      "normalizedBlocks": 14
+      "normalizedBlocks": 15
     },
     "walkthroughs": [
       {
@@ -824867,7 +825266,7 @@
       "blocks": 62,
       "zhBlocks": 62,
       "checkedBlocks": 62,
-      "normalizedBlocks": 38
+      "normalizedBlocks": 40
     }
   },
   {
@@ -825009,6 +825408,7 @@
     "id": "iro.link.Verus_City",
     "title": "Verus City",
     "aliases": [
+      "维鲁斯城",
       "Verus",
       "iro.link.Verus"
     ],
@@ -825051,6 +825451,7 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "维鲁斯城",
     "alternatePages": [
       "Verus"
     ],
@@ -826130,7 +826531,7 @@
       "blocks": 208,
       "zhBlocks": 204,
       "checkedBlocks": 213,
-      "normalizedBlocks": 34
+      "normalizedBlocks": 37
     },
     "walkthroughs": [
       {
@@ -827619,7 +828020,7 @@
       "blocks": 45,
       "zhBlocks": 45,
       "checkedBlocks": 46,
-      "normalizedBlocks": 14
+      "normalizedBlocks": 15
     }
   },
   {
@@ -827852,7 +828253,7 @@
       "blocks": 28,
       "zhBlocks": 26,
       "checkedBlocks": 27,
-      "normalizedBlocks": 4
+      "normalizedBlocks": 5
     }
   },
   {
@@ -828324,7 +828725,7 @@
       "blocks": 46,
       "zhBlocks": 46,
       "checkedBlocks": 46,
-      "normalizedBlocks": 25
+      "normalizedBlocks": 26
     }
   },
   {
@@ -831728,7 +832129,7 @@
       "blocks": 352,
       "zhBlocks": 336,
       "checkedBlocks": 335,
-      "normalizedBlocks": 129,
+      "normalizedBlocks": 132,
       "reviewedBlocks": 1
     }
   },
@@ -832330,6 +832731,7 @@
     "id": "iro.link.War_of_Emperium",
     "title": "War of Emperium",
     "aliases": [
+      "公会战",
       "WoE",
       "iro.link.WoE",
       "PvP and WoE",
@@ -832442,12 +832844,13 @@
         }
       }
     },
+    "zhTitle": "公会战",
     "alternatePages": [
       "WoE",
       "PvP_and_WoE"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "公会战的城堡位置、参与要求和攻防机制。二代公会战与训练版分别有独立规则。",
     "reading": {
       "path": "data/iro-reading/c540e27dd2c598794b599d63.html",
       "revision": 85058,
@@ -832461,6 +832864,7 @@
     "id": "iro.link.War_of_Emperium_2",
     "title": "War of Emperium 2",
     "aliases": [
+      "公会战 2.0",
       "WoE 2",
       "iro.link.WoE_2"
     ],
@@ -832552,11 +832956,12 @@
         }
       }
     },
+    "zhTitle": "公会战 2.0",
     "alternatePages": [
       "WoE_2"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "二代公会战涉及城堡分布、守护石和防守机制。与初代城堡的攻防路径分开查阅。",
     "reading": {
       "path": "data/iro-reading/7b6894b151b044354a03a2dd.html",
       "revision": 84360,
@@ -832570,7 +832975,9 @@
   {
     "id": "iro.link.War_of_Emperium_Training_Edition",
     "title": "War of Emperium Training Edition",
-    "aliases": [],
+    "aliases": [
+      "公会战训练版（WoE TE）"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -833715,8 +834122,9 @@
         }
       }
     },
+    "zhTitle": "公会战训练版（WoE TE）",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "训练版公会战的参战限制、禁用技能和装备、租赁装备与城堡位置。公会币日常另有本服流程。",
     "reading": {
       "path": "data/iro-reading/2be96058559fc8cd2c7fc3df.html",
       "revision": 85504,
@@ -836989,7 +837397,7 @@
       "blocks": 272,
       "zhBlocks": 254,
       "checkedBlocks": 253,
-      "normalizedBlocks": 83
+      "normalizedBlocks": 86
     }
   },
   {
@@ -837170,7 +837578,9 @@
   {
     "id": "iro.link.Warp_Portal",
     "title": "Warp Portal",
-    "aliases": [],
+    "aliases": [
+      "传送之阵"
+    ],
     "category": "准入相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -837252,8 +837662,9 @@
         }
       }
     },
+    "zhTitle": "传送之阵",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "传送之阵的效果和使用场景。与瞬间移动的区别在于可为其他角色提供传送入口。",
     "reading": {
       "path": "data/iro-reading/8ea48d2668165413924f3fbb.html",
       "revision": 63074,
@@ -838313,7 +838724,7 @@
       "Weapons"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "武器类型与武器等级总览。按武器种类进入对应清单，再核对角色的装备条件。",
     "reading": {
       "path": "data/iro-reading/2ad05bac42db74ace6ad616c.html",
       "revision": 74863,
@@ -840601,7 +841012,7 @@
       "blocks": 24,
       "zhBlocks": 24,
       "checkedBlocks": 25,
-      "normalizedBlocks": 11
+      "normalizedBlocks": 12
     }
   },
   {
@@ -841328,7 +841739,7 @@
       "blocks": 101,
       "zhBlocks": 96,
       "checkedBlocks": 98,
-      "normalizedBlocks": 20
+      "normalizedBlocks": 21
     },
     "walkthroughs": [
       {
@@ -841987,7 +842398,7 @@
       "blocks": 41,
       "zhBlocks": 37,
       "checkedBlocks": 15,
-      "normalizedBlocks": 6,
+      "normalizedBlocks": 7,
       "reviewedBlocks": 23
     },
     "walkthroughs": [
@@ -842381,7 +842792,7 @@
     },
     "zhTitle": "鞭子",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "鞭类武器清单。查舞者系武器时可按名称定位，乐器单独列在 Instrument。",
     "reading": {
       "path": "data/iro-reading/cf0f60d79d05895994a1dbaf.html",
       "revision": 66401,
@@ -843066,7 +843477,7 @@
       "blocks": 93,
       "zhBlocks": 93,
       "checkedBlocks": 93,
-      "normalizedBlocks": 60
+      "normalizedBlocks": 61
     }
   },
   {
@@ -844448,6 +844859,7 @@
     "id": "iro.link.Wind_Hawk",
     "title": "Wind Hawk",
     "aliases": [
+      "风鹰",
       "风鹰狩猎者"
     ],
     "category": "职业相关",
@@ -849469,13 +849881,14 @@
         }
       }
     },
+    "zhTitle": "风鹰",
     "reading": {
       "path": "data/iro-reading/8f3242db6432ee5802aa5692.html",
       "revision": 86661,
       "blocks": 681,
       "zhBlocks": 648,
       "checkedBlocks": 652,
-      "normalizedBlocks": 105
+      "normalizedBlocks": 106
     }
   },
   {
@@ -854991,7 +855404,7 @@
       "blocks": 681,
       "zhBlocks": 648,
       "checkedBlocks": 652,
-      "normalizedBlocks": 105
+      "normalizedBlocks": 106
     }
   },
   {
@@ -855596,7 +856009,7 @@
       "blocks": 108,
       "zhBlocks": 103,
       "checkedBlocks": 102,
-      "normalizedBlocks": 37,
+      "normalizedBlocks": 39,
       "reviewedBlocks": 2
     }
   },
@@ -856366,7 +856779,7 @@
       "blocks": 47,
       "zhBlocks": 46,
       "checkedBlocks": 46,
-      "normalizedBlocks": 4
+      "normalizedBlocks": 5
     },
     "walkthroughs": [
       {
@@ -856493,15 +856906,15 @@
       },
       {
         "title": "国际服WoE 公会币日常",
-        "source": "iRO 社区数据库 · RagnaPlace 与历史玩家记录",
+        "source": "iRO 社区数据库 · RagnaPlace 与历史玩家记录、Divine Pride（iRO）",
         "file": "database/iro-text/2be96058559fc8cd2c7fc3df.json",
         "revision": 85504,
-        "requires": "WoE TE 的 Gloria 公会地下城。国际服社区数据库列出讨伐目标，接交 NPC、当前开放状态、重置时间与奖励未核实。",
+        "requires": "国际服社区库列出两项格洛丽亚地下城挑战。各有独立的等待任务，均提示一天后再来。具体重置时刻、现行奖励和开放状态未核实。",
         "steps": [
-          "按 iRO Wiki 的 WoE TE 城堡表，先到 prt_gld 120,153 的训练版城堡区域入口。按所在城堡找地下城入口，例如 Gloria 1 的讲台在 96,200。",
+          "从普隆德拉的巴基利领地前往格洛丽亚。在 te_prt_gld 112,150 找 Gloria Training Instructor 接取任务，完成后找同一位教官交付。进入所属城堡的公会地下城，例如 Gloria 1 的入口在 96,200。",
           "Gloria Challenge 1（#7541）在 teg_dun01 分别击杀 Knight Seyren #2415、Assassin Eremes #2416、Blacksmith Howard #2417，各 30 只。",
           "Gloria Challenge 2（#7542）在 teg_dun01 分别击杀 Hunter Cecil #2418、Wizard Kathryne #2419、Priest Margaretha #2420，各 30 只。",
-          "历史玩家记录提到每项可得 1 枚公会币，但分组与数据库不一致。请按游戏内任务编号核对目标及奖励。"
+          "等待任务 #7559 对应挑战一，#7560 对应挑战二。按任务窗口分别查看冷却。历史玩家记录提过每项 1 枚公会币，国际服数据库没有列出奖励，领取前请核对游戏内说明。"
         ],
         "community": "https://www.youtube.com/watch?v=GLm0f_7vMEY",
         "targets": {
@@ -856512,6 +856925,14 @@
           "2419": "https://ragnaplace.com/fr/ro/international/mob/2419/wizard-kathryne",
           "2420": "https://ragnaplace.com/es/ro/international/mob/2420/priest-margaretha"
         },
+        "evidence": {
+          "map/te_prt_gld": "https://www.divine-pride.net/database/map/te_prt_gld",
+          "npc/37476": "https://www.divine-pride.net/database/npc/37476",
+          "quest/7541": "https://www.divine-pride.net/database/quest/7541",
+          "quest/7542": "https://www.divine-pride.net/database/quest/7542",
+          "quest/7559": "https://www.divine-pride.net/database/quest/7559",
+          "quest/7560": "https://www.divine-pride.net/database/quest/7560"
+        },
         "origin": "iro.link.War_of_Emperium_Training_Edition"
       }
     ],
@@ -856521,8 +856942,9 @@
       "revision": 48723,
       "blocks": 6,
       "zhBlocks": 6,
-      "checkedBlocks": 6,
-      "normalizedBlocks": 1
+      "checkedBlocks": 0,
+      "normalizedBlocks": 1,
+      "reviewedBlocks": 6
     }
   },
   {
@@ -856663,7 +857085,7 @@
       "blocks": 104,
       "zhBlocks": 95,
       "checkedBlocks": 62,
-      "normalizedBlocks": 2,
+      "normalizedBlocks": 3,
       "reviewedBlocks": 34
     },
     "walkthroughs": [
@@ -857254,7 +857676,9 @@
   {
     "id": "iro.link.World_Map",
     "title": "World Map",
-    "aliases": [],
+    "aliases": [
+      "世界地图"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -857292,8 +857716,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "世界地图",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "介绍游戏内世界地图和地区地图。查本服地点时可在世界地图中按地图代码搜索。",
     "reading": {
       "path": "data/iro-reading/19d96206204bddc416a65283.html",
       "revision": 84240,
@@ -857870,7 +858295,7 @@
       "blocks": 16,
       "zhBlocks": 16,
       "checkedBlocks": 15,
-      "normalizedBlocks": 4
+      "normalizedBlocks": 5
     },
     "walkthroughs": [
       {
@@ -858185,9 +858610,18 @@
           "1196": "Skel Prisoners",
           "1403": "Antique Firelock",
           "1497": "Wooden Golems",
-          "7102": "Nightmare"
+          "1061": "Nightmare"
         }
-      }
+      },
+      "monsterCorrections": [
+        {
+          "sourceId": "7102",
+          "sourceLabel": "Nightmare",
+          "id": "1061",
+          "name": "梦魇",
+          "note": "按普通梦魇对照，未核实该任务是否召唤。"
+        }
+      ]
     },
     "iroCoverage": "guide",
     "reading": {
@@ -858515,7 +858949,9 @@
   {
     "id": "iro.link.AI",
     "title": "AI",
-    "aliases": [],
+    "aliases": [
+      "人工智能（AI）"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -858560,8 +858996,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "人工智能（AI）",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "生命体与佣兵的人工智能设置，区分默认行为与各自的控制方式。",
     "reading": {
       "path": "data/iro-reading/b549337d6267770b48b7c6d5.html",
       "revision": 68334,
@@ -858639,20 +859076,23 @@
       "AoE"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "范围效果（AoE）及范围技能分类入口。具体覆盖格数需查对应技能等级。",
     "reading": {
       "path": "data/iro-reading/aca47724be2354eba14a68b9.html",
       "revision": 3918,
       "blocks": 3,
       "zhBlocks": 2,
-      "checkedBlocks": 2,
-      "brief": true
+      "checkedBlocks": 0,
+      "brief": true,
+      "reviewedBlocks": 2
     }
   },
   {
     "id": "iro.link.BGM_Files",
     "title": "BGM Files",
-    "aliases": [],
+    "aliases": [
+      "背景音乐文件"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -858692,8 +859132,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "背景音乐文件",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "游戏背景音乐文件目录，包含混音版本和动画原声的条目。",
     "reading": {
       "path": "data/iro-reading/786e5d6b624f56d9fe4ac0e8.html",
       "revision": 68335,
@@ -858744,15 +859185,17 @@
       "revision": 24805,
       "blocks": 2,
       "zhBlocks": 2,
-      "checkedBlocks": 2,
+      "checkedBlocks": 0,
       "normalizedBlocks": 1,
-      "brief": true
+      "brief": true,
+      "reviewedBlocks": 2
     }
   },
   {
     "id": "iro.link.Base_EXP",
     "title": "Base EXP",
     "aliases": [
+      "基本经验",
       "Base Experience",
       "iro.link.Base_Experience"
     ],
@@ -858796,11 +859239,12 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "基本经验",
     "alternatePages": [
       "Base_Experience"
     ],
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "基础等级升级经验按等级区间列出，并附版本变动说明。职业经验另查 Job EXP。",
     "reading": {
       "path": "data/iro-reading/5534da2fc12b46796173da21.html",
       "revision": 87244,
@@ -858813,7 +859257,9 @@
   {
     "id": "iro.link.Basic_Game_Control",
     "title": "Basic Game Control",
-    "aliases": [],
+    "aliases": [
+      "基本操作"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -858912,8 +859358,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "基本操作",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "介绍键盘、鼠标与快捷操作。可按设备或操作名称查找按键说明。",
     "reading": {
       "path": "data/iro-reading/77d125e2a86ddf714e001b36.html",
       "revision": 87236,
@@ -858981,7 +859428,7 @@
     },
     "zhTitle": "合唱技能",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "合唱技能的说明和使用注意事项。与诗人、舞娘的合奏技分开列出。",
     "reading": {
       "path": "data/iro-reading/907900f2a70002723b2865bd.html",
       "revision": 35801,
@@ -858994,7 +859441,9 @@
   {
     "id": "iro.link.Clients_and_Patches",
     "title": "Clients and Patches",
-    "aliases": [],
+    "aliases": [
+      "客户端与补丁"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -859056,8 +859505,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "客户端与补丁",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "国际服客户端及补丁说明，按版本与工具区分。客户端兼容性取决于具体服务器。",
     "reading": {
       "path": "data/iro-reading/168398c9bed3f2b8df0889f7.html",
       "revision": 87358,
@@ -859231,7 +859681,9 @@
   {
     "id": "iro.link.Editing_Help",
     "title": "Editing Help",
-    "aliases": [],
+    "aliases": [
+      "编辑帮助"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -859354,8 +859806,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "编辑帮助",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "国际服社区百科编辑规范、页面组织方式与编辑建议。",
     "reading": {
       "path": "data/iro-reading/3ceba67af83cc4bff8792ede.html",
       "revision": 83776,
@@ -859425,7 +859878,7 @@
     },
     "zhTitle": "合奏技能",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "诗人和舞娘系的合奏技能列表，进阶职业技能单独分组。",
     "reading": {
       "path": "data/iro-reading/8894f74c1be030e1bc1f213e.html",
       "revision": 62980,
@@ -859618,7 +860071,9 @@
   {
     "id": "iro.link.Game_Art",
     "title": "Game Art",
-    "aliases": [],
+    "aliases": [
+      "游戏美术"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -859690,8 +860145,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "游戏美术",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "游戏美术资料按年份整理，可查历年的载入画面。",
     "reading": {
       "path": "data/iro-reading/e33e81e1d76e1d74d9a07b32.html",
       "revision": 68338,
@@ -859729,7 +860185,9 @@
   {
     "id": "iro.link.Grouping",
     "title": "Grouping",
-    "aliases": [],
+    "aliases": [
+      "组队"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -859784,8 +860242,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "组队",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "组队、公会、家族及好友列表的区别。查组队经验分配可转到 Experience。",
     "reading": {
       "path": "data/iro-reading/97780229b27365bf5fa4d2de.html",
       "revision": 87235,
@@ -859854,7 +860313,7 @@
       "blocks": 57,
       "zhBlocks": 43,
       "checkedBlocks": 43,
-      "normalizedBlocks": 1
+      "normalizedBlocks": 2
     },
     "walkthroughs": [
       {
@@ -859980,7 +860439,7 @@
       "blocks": 29,
       "zhBlocks": 29,
       "checkedBlocks": 29,
-      "normalizedBlocks": 1
+      "normalizedBlocks": 2
     },
     "walkthroughs": [
       {
@@ -860017,7 +860476,9 @@
   {
     "id": "iro.link.Human",
     "title": "Human",
-    "aliases": [],
+    "aliases": [
+      "人类"
+    ],
     "category": "职业相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -860066,6 +860527,7 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "人类",
     "reading": {
       "path": "data/iro-reading/cf39ef231728525bfb3416a8.html",
       "revision": 86122,
@@ -860077,7 +860539,9 @@
   {
     "id": "iro.link.Item_Mixing",
     "title": "Item Mixing",
-    "aliases": [],
+    "aliases": [
+      "道具调合"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -860124,8 +860588,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "道具调合",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "NPC 制作与调合的分类入口，分消耗品和装备。药水与头饰各有材料表。",
     "reading": {
       "path": "data/iro-reading/043ed566537fd1659ae4cef5.html",
       "revision": 50777,
@@ -860139,7 +860604,9 @@
   {
     "id": "iro.link.Items",
     "title": "Items",
-    "aliases": [],
+    "aliases": [
+      "道具"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -860233,8 +860700,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "道具",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "道具来源与分类，含掉落、装备、卡片、消耗品和调合。",
     "reading": {
       "path": "data/iro-reading/b8f05051f08413fe19f0605d.html",
       "revision": 83808,
@@ -860299,7 +860767,9 @@
   {
     "id": "iro.link.Links",
     "title": "Links",
-    "aliases": [],
+    "aliases": [
+      "相关链接"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -860357,8 +860827,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "相关链接",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "国际服相关站点、资料库和角色工具的外部链接目录。",
     "reading": {
       "path": "data/iro-reading/7889fc5add22e0defdfbbae3.html",
       "revision": 84044,
@@ -860458,13 +860929,16 @@
       "revision": 41030,
       "blocks": 4,
       "zhBlocks": 4,
-      "checkedBlocks": 4
+      "checkedBlocks": 0,
+      "reviewedBlocks": 4
     }
   },
   {
     "id": "iro.link.NPC",
     "title": "NPC",
-    "aliases": [],
+    "aliases": [
+      "非玩家角色（NPC）"
+    ],
     "category": "副本相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -860490,15 +860964,17 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "非玩家角色（NPC）",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "NPC 是非玩家角色的简称。查具体角色可用名称、地图代码或坐标定位。",
     "reading": {
       "path": "data/iro-reading/569960b86ea8f2fb548eff1e.html",
       "revision": 3161,
       "blocks": 1,
       "zhBlocks": 1,
-      "checkedBlocks": 1,
-      "brief": true
+      "checkedBlocks": 0,
+      "brief": true,
+      "reviewedBlocks": 1
     }
   },
   {
@@ -860538,8 +861014,9 @@
       "revision": 48183,
       "blocks": 1,
       "zhBlocks": 1,
-      "checkedBlocks": 1,
-      "brief": true
+      "checkedBlocks": 0,
+      "brief": true,
+      "reviewedBlocks": 1
     }
   },
   {
@@ -860771,7 +861248,8 @@
       "revision": 7985,
       "blocks": 5,
       "zhBlocks": 4,
-      "checkedBlocks": 4
+      "checkedBlocks": 0,
+      "reviewedBlocks": 4
     }
   },
   {
@@ -860861,8 +861339,9 @@
       "revision": 8020,
       "blocks": 4,
       "zhBlocks": 4,
-      "checkedBlocks": 4,
-      "normalizedBlocks": 1
+      "checkedBlocks": 0,
+      "normalizedBlocks": 1,
+      "reviewedBlocks": 4
     }
   },
   {
@@ -861274,7 +861753,8 @@
       "revision": 8024,
       "blocks": 4,
       "zhBlocks": 4,
-      "checkedBlocks": 4
+      "checkedBlocks": 0,
+      "reviewedBlocks": 4
     }
   },
   {
@@ -861459,7 +861939,7 @@
       "blocks": 14,
       "zhBlocks": 13,
       "checkedBlocks": 13,
-      "normalizedBlocks": 1
+      "normalizedBlocks": 2
     },
     "walkthroughs": [
       {
@@ -861545,7 +862025,7 @@
     "indexed": "2026-12-27",
     "zhTitle": "演奏技能索引",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "演奏与舞蹈类技能的标题索引，包含合唱与合奏相关技能。",
     "reading": {
       "path": "data/iro-reading/cce07e2ae5b6bbce0eaa7c66.html",
       "revision": 2929,
@@ -861557,7 +862037,9 @@
   {
     "id": "iro.link.Quest_Skills",
     "title": "Quest Skills",
-    "aliases": [],
+    "aliases": [
+      "任务技能"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -861581,15 +862063,17 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "任务技能",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "通过完成指定任务学习的技能。查学习条件时按职业和目标技能查对应攻略。",
     "reading": {
       "path": "data/iro-reading/ca2f9e7602795ac7479d0987.html",
       "revision": 24464,
       "blocks": 1,
       "zhBlocks": 1,
-      "checkedBlocks": 1,
-      "brief": true
+      "checkedBlocks": 0,
+      "brief": true,
+      "reviewedBlocks": 1
     }
   },
   {
@@ -861872,7 +862356,7 @@
     },
     "zhTitle": "技能类型",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "技能按物理攻击、魔法攻击等类型和目标方式分类。范围与作用目标需分开核对。",
     "reading": {
       "path": "data/iro-reading/eb43b982ba563a74c9012236.html",
       "revision": 56876,
@@ -861885,7 +862369,9 @@
   {
     "id": "iro.link.Sound_Effects",
     "title": "Sound Effects",
-    "aliases": [],
+    "aliases": [
+      "音效"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -861929,8 +862415,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "音效",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "音效资料按诗人、舞娘、服事等类别分组。",
     "reading": {
       "path": "data/iro-reading/ebd2d9ee69ce83c8b768d026.html",
       "revision": 68337,
@@ -861943,7 +862430,9 @@
   {
     "id": "iro.link.Spotlight",
     "title": "Spotlight",
-    "aliases": [],
+    "aliases": [
+      "焦点活动"
+    ],
     "category": "任务相关",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -861969,8 +862458,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "焦点活动",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "国际服地区焦点活动概览，旧活动时间与地区列表见 Spotlight/Archive。",
     "reading": {
       "path": "data/iro-reading/6bc8567eb3f03fc468657a79.html",
       "revision": 64782,
@@ -861978,6 +862468,41 @@
       "zhBlocks": 5,
       "checkedBlocks": 5,
       "normalizedBlocks": 1
+    }
+  },
+  {
+    "id": "iro.link.Support",
+    "title": "Support",
+    "aliases": [
+      "支持服务"
+    ],
+    "category": "任务技能",
+    "source": "iRO Wiki",
+    "region": "iRO",
+    "mode": "目录索引",
+    "refs": [
+      "Main_Page",
+      "Quests",
+      "Quest_Table",
+      "Classes",
+      "Access_Quests",
+      "Instances",
+      "Daily_Quest",
+      "Quest_Skills"
+    ],
+    "url": "https://irowiki.org/wiki/Support",
+    "indexed": "2026-12-25",
+    "zhTitle": "支持服务",
+    "iroCoverage": "reference",
+    "iroNote": "国际服社区百科问题反馈与求助渠道。",
+    "reading": {
+      "path": "data/iro-reading/241195b8f533f6e200c16727.html",
+      "revision": 83754,
+      "blocks": 3,
+      "zhBlocks": 2,
+      "checkedBlocks": 0,
+      "brief": true,
+      "reviewedBlocks": 2
     }
   },
   {
@@ -862027,7 +862552,7 @@
       "blocks": 46,
       "zhBlocks": 40,
       "checkedBlocks": 38,
-      "normalizedBlocks": 2
+      "normalizedBlocks": 3
     },
     "walkthroughs": [
       {
@@ -862079,7 +862604,9 @@
   {
     "id": "iro.link.Tools",
     "title": "Tools",
-    "aliases": [],
+    "aliases": [
+      "实用工具"
+    ],
     "category": "任务技能",
     "source": "iRO Wiki",
     "region": "iRO",
@@ -862110,8 +862637,9 @@
       "coordinates": [],
       "entities": {}
     },
+    "zhTitle": "实用工具",
     "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
+    "iroNote": "国际服社区提供的游戏工具目录。",
     "reading": {
       "path": "data/iro-reading/51afd1fe3c56feec57a47542.html",
       "revision": 80416,
@@ -862166,8 +862694,9 @@
       "revision": 37711,
       "blocks": 1,
       "zhBlocks": 1,
-      "checkedBlocks": 1,
-      "brief": true
+      "checkedBlocks": 0,
+      "brief": true,
+      "reviewedBlocks": 1
     }
   },
   {
@@ -862518,36 +863047,5 @@
         "summarySteps": 2
       }
     ]
-  },
-  {
-    "id": "iro.link.Support",
-    "title": "Support",
-    "aliases": [],
-    "category": "任务技能",
-    "source": "iRO Wiki",
-    "region": "iRO",
-    "mode": "结构数据",
-    "refs": [
-      "Main_Page",
-      "Quests",
-      "Quest_Table",
-      "Classes",
-      "Access_Quests",
-      "Instances",
-      "Daily_Quest",
-      "Quest_Skills"
-    ],
-    "url": "https://irowiki.org/wiki/Support",
-    "indexed": "2026-12-25",
-    "iroCoverage": "reference",
-    "iroNote": "资料或索引页，按原文查阅，不作为任务流程。",
-    "reading": {
-      "path": "data/iro-reading/241195b8f533f6e200c16727.html",
-      "revision": 83754,
-      "blocks": 3,
-      "zhBlocks": 2,
-      "checkedBlocks": 2,
-      "brief": true
-    }
   }
 ]

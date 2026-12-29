@@ -5,7 +5,7 @@ from wiki_index import ROOT, connect, closing, pack, read, source
 from casual_instances import GUIDES
 import json
 from item_details import export_items, item_fields
-from localize import NAMES, guide, export, prepare
+from localize import NAMES, guide, export, prepare, regional_name, reference_name
 
 GROUPS = {
     'jobs': ['职业相关', '转职', '一转', '二转', '三转', '四转', '扩展职业'],
@@ -15,8 +15,10 @@ GROUPS = {
 
 def build():
     rows = []
-    def add(group, src, title, key='', hint='', details=None, href='', english=None):
-        zh = NAMES.get(group,{}).get(str(key),title)
+    def add(group, src, title, key='', hint='', details=None, href='', english=None, *, reference=False):
+        zh=title
+        if key and not reference:
+            zh = regional_name(src,group,key,english or title) or NAMES.get(group,{}).get(str(key),title)
         rows.append([group, src, zh, str(key), hint, details or {}, href, english or title])
 
     guides=read('data/catalog.json')
@@ -40,7 +42,8 @@ def build():
             steps=[routes[0]['title'],routes[0]['requires'],'打开攻略查看完整步骤。']
         add(group, r['region'] if r['region'] in ('kRO','iRO') else r['source'], guide(r)[0], '',
             ' · '.join([r['category'],'离线流程' if routes else r['mode'],*r['aliases']]),
-            {'来源':routes[0]['source'] if routes else r['source'], '步骤':steps or r.get('steps'), '起点':None if routes else r.get('start')},
+            {'来源':routes[0]['source'] if routes else r['source'], '步骤':steps or r.get('steps'), '起点':None if routes else r.get('start'),
+             **({'资料说明':r['iroNote']} if r.get('iroCoverage')=='reference' else {})},
             'guides.html?id='+quote(r['id'],safe=''),guide(r)[1])
     from dlc_tools import feature_guides
     for r in feature_guides():
@@ -71,6 +74,11 @@ def build():
     world = defaultdict(list)
     shop_maps = defaultdict(list)
     links = defaultdict(lambda: defaultdict(list))
+    for key,mob in read('content/casualro/monster-encounters.json')['monsters'].items():
+        for spawn in mob.get('spawns',[]):
+            kind='本服地图刷新' if spawn['kind']=='map' else '本服脚本召唤'
+            links['monster',key][kind].append(spawn['area'])
+        if mob.get('note'):links['monster',key]['本服说明']=mob['note']
     with closing(connect()) as c:
         export_items(c)
         for src, m, mob, detail in c.execute('SELECT src,map,mob,detail FROM spawns ORDER BY src,map,mob'):
@@ -93,6 +101,20 @@ def build():
                 if k=='shops':
                     for loc in d.get('locations',[]):
                         shop_maps[loc[0]].append(id_)
+                if d.get('references'):
+                    detail={'资料类型':'国际服攻略引用','出处':[ref['title'] for ref in d['references']]}
+                    if local:=d.get('casualRO'):
+                        detail.update({k:v for k,v in links['monster',id_].items() if k.startswith('本服')})
+                        if local.get('database'):
+                            detail['本服模组']=f"{local['code']} · Lv. {local['level']} · HP {local['hp']:,}"
+                        if any(ref.get('sourceId') for ref in d['references']):
+                            detail['资料类型']='国际服攻略 · 按本服编号对照'
+                    if stats:=d.get('communityStats'):
+                        detail['Divine Pride · iRO']=f"{stats['name']} · Lv. {stats['level']} · HP {stats['hp']:,}"
+                    add('mobs','iRO',reference_name(id_,d) or title,id_,' · '.join([title,*aliases]),
+                        detail,
+                        'lookup.html#monsters='+id_,title,reference=True)
+                    continue
                 add({'items':'items','monsters':'mobs','shops':'shops'}[k], 'iRO',
                     (aliases or [title])[0], id_, ' · '.join(dict.fromkeys([title,*aliases])),
                     {'地图':[v[0] for v in d.get('maps',[])], '等级':d.get('level')},
@@ -114,10 +136,9 @@ def build():
             if k=='item':item_fields(d,detail)
             add({'item':'items','monster':'mobs','skill':'skills'}[k],'rAthena',
                 (aliases or [title])[0],id_,hint,detail,english=title)
-        for name,m,x,y,file,line,kind in c.execute("SELECT name,map,x,y,file,line,kind FROM npc WHERE map!='' AND x>0 AND y>0 AND name NOT LIKE '#%' ORDER BY map,name,x,y"):
-            zh=NAMES['npcs'].get(f'{m},{x},{y},{name}',name)
+        for name,m,x,y,file,line,kind,zh in c.execute("SELECT name,map,x,y,file,line,kind,name_zh FROM npc WHERE map!='' AND x>0 AND y>0 AND name NOT LIKE '#%' ORDER BY map,name,x,y"):
             typ = '传送点' if kind in ('warp','warp2') else '复制节点' if kind.startswith('duplicate(') else '脚本节点'
-            add('npcs','rAthena',zh,'',f'{m}  {x}  {y} · {typ}',{'地图':m,'坐标':[x,y],'类型':typ,'脚本':f'{file}  L{line}'},english=name)
+            add('npcs','rAthena',zh or name,'',f'{m}  {x}  {y} · {typ}',{'地图':m,'坐标':[x,y],'类型':typ,'脚本':f'{file}  L{line}'},english=name)
         counts=dict(c.execute("""SELECT map,count(*) FROM npc WHERE map!='' AND x>0 AND y>0
             AND name NOT LIKE '#%' GROUP BY map"""))
         for src,m,aliases in c.execute("""SELECT w.src,w.code,l.aliases FROM world_map w

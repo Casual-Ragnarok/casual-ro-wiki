@@ -2,6 +2,16 @@
 import re
 
 TERMS = dict(line.split('=',1) for line in """None=无
+Stat\\Amount=属性与数值
+To assist in recovering from this ailment=有助于解除此异常状态的方法
+This status ailment causes the following effects=此异常状态会产生以下效果
+This page has been marked as being in need of links (Item/Monster/Map) to a Database.=本页尚需补充道具、魔物或地图的数据库链接。
+Information in this article has not been verified and may not be reliable. You can help iRO Wiki by editing it .=原页提示资料未经核实，欢迎在 iRO Wiki 上补充或纠正。
+Note: Equips whose image show up broken (<some-id>.png), are not released in iRO yet and should be released in upcoming patches.=原页说明，图标缺失的装备在该版本的国际服尚未推出，可能随之后的补丁开放。
+ASPD Potions Usable 645.png Concentration ✔ 656.png Awakening ✔ 657.png Berserk ✔=可用攻速药水：集中药水、觉醒药水、菠色克药水。
+Increases damage by 20%. Increases damage by additional 10% per 3 refine rate. At +9 or higher : increases damage by additional 20%. At +11 or higher : increases damage by additional 20%.=伤害提高 20%。精炼等级每提高 3 级，伤害额外提高 10%。精炼达到 +9 和 +11 时，分别再提高 20%。
+Good source of damage and All Stats increase for VCT.=既能提升伤害，又能提高全属性，缩短可变咏唱时间。
+Please check the enchant descriptions page for the descriptions on each enchant.=各项附魔的效果见附魔说明页。
 When this set is assembled, the following effects are bestowed=集齐这套装备后获得以下效果
 This page has the previous version of this skill before the 2020 skill updates.=本页记录 2020 年技能调整前的旧版效果。
 This status ailment is caused by=以下情况会引发此异常状态
@@ -306,6 +316,27 @@ def cell(en,cn,terms,table):
     if table and key in ('ASPD','STR','AGI','VIT','INT','DEX','LUK','POW','STA','WIS','SPL','CON','CRT','NPC','SP','HP','AP','Zeny','MDEF','ATK','DEF','HIT','FLEE','MATK'):
         return key
     if key in terms:return terms[key]
+    if key in ('Def','MDef','Mdef','Atk','Matk'):return key.upper()
+    if key=='Cells':return '格数'
+    m=re.fullmatch(r'(\d+), fixed',key,re.I)
+    if m:return m[1]+'（等级固定）'
+    m=re.fullmatch(r'This quest or instance can be repeated\. This quest or instance has a (\d+) (?:hours?|hrs?) cooldown period\.',key)
+    if m:return '本任务或副本可重复进行，冷却时间为 '+m[1]+' 小时。'
+    m=re.fullmatch(r'For every (\d+) refine levels?( of weapon)?, increases damage by (\d+(?:\.\d+)?)%\.?',key)
+    if m:return ('武器' if m[2] else '')+'精炼等级每提高 '+m[1]+' 级，伤害提高 '+m[3]+'%。'
+    m=re.fullmatch(r'For every upgrade level, increases damage by an additional (\d+(?:\.\d+)?)%\.',key)
+    if m:return '精炼等级每提高一级，伤害额外提高 '+m[1]+'%。'
+    m=re.fullmatch(r"If (weapon is grade|refine level of weapon is|user's base level is) ([A-D]|\+?\d+) or higher, increases damage by (\d+(?:\.\d+)?)%\.?",key)
+    if m:
+        label={'weapon is grade':'武器评级','refine level of weapon is':'武器精炼等级',
+               "user's base level is":'角色基础等级'}[m[1]]
+        return label+'达到 '+m[2]+' 或以上时，伤害提高 '+m[3]+'%。'
+    m=re.fullmatch(r'If grade ([A-D]) or higher, increases damage by (\d+)% for every (\d+) refine levels\.',key)
+    if m:return '评级达到 '+m[1]+' 或以上时，精炼等级每提高 '+m[3]+' 级，伤害提高 '+m[2]+'%。'
+    m=re.fullmatch(r'Reduces damage taken from Demi-Human race enemies by (\d+)%\.',key)
+    if m:return '受到人形系敌人的伤害降低 '+m[1]+'%。'
+    m=re.fullmatch(r'The total damage is inflicted in one bundle of (\d+) hits\. This only affects the divisibility of the damage, which is rounded down\.',key)
+    if m:return '总伤害按 '+m[1]+' 段一次结算。分段仅影响伤害的整除取舍，余数舍去。'
     expression=formula(en)
     if expression:return expression
     if table and key in VALUES:return VALUES[key]
@@ -316,7 +347,7 @@ def cell(en,cn,terms,table):
     if m:return m[1]+'（等级可选）'
     m=re.fullmatch(r'(Increases|Decreases) damage by (\d+(?:\.\d+)?)%[.]',key)
     if m:return '伤害'+('提高' if m[1]=='Increases' else '降低')+m[2]+'%。'
-    m=re.fullmatch(r'If (refine level is \+\d+|combined refine level is \d+|grade [A-D]) or higher, increases damage by (\d+(?:\.\d+)?)%\.',key)
+    m=re.fullmatch(r'If (refine level is \+\d+|combined refine level is \d+|grade [A-D]) or higher, increases damage by (\d+(?:\.\d+)?)%\.?',key)
     if m:
         condition=m[1].replace('combined refine level is ','精炼等级合计达到 ').replace('refine level is ','精炼等级达到 ').replace('grade ','评级达到 ')
         return condition+' 或以上时，伤害提高 '+m[2]+'%。'

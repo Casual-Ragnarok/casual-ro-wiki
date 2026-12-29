@@ -547,7 +547,8 @@
   },
   "Access_Quests": {
     "revision": 71037,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按目标地图或地下城找准入任务。表里分列基础等级、组队人数、取得通行权的步骤和通行道具。组队人数包含本人。"
   },
   "Achievement_System": {
     "revision": 78124,
@@ -654,7 +655,8 @@
   },
   "Amatsu": {
     "revision": 72758,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "天津的城市介绍、任务入口与地下城资料。找地牢入口可查 Amatsu Dungeon，城市地图代码为 amatsu。"
   },
   "Amatsu_Blue_Harvest_Quest": {
     "revision": 60494,
@@ -672,7 +674,8 @@
   },
   "Ammunition": {
     "revision": 40436,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按弹药种类查询。箭矢分为无属性、属性和异常状态等类别，搭配武器时还需核对弹药类型。"
   },
   "April_2011_Kill_Quest_Event": {
     "revision": 31337,
@@ -702,7 +705,8 @@
   },
   "Arc_Quests": {
     "revision": 87147,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按故事线查系列任务。神器、The Sign、卢恩王国等各有独立章节，同一章节内可能包含分支。"
   },
   "Archer_Training_Quest": {
     "revision": 72005,
@@ -734,7 +738,8 @@
   },
   "Autocast": {
     "revision": 75111,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按武器、防具等部位查自动施放技能的装备。要判断能否触发，需同时查看攻击方式、触发条件和技能等级。"
   },
   "Avenging_Spotty": {
     "revision": 67698,
@@ -747,7 +752,8 @@
   },
   "Axe": {
     "revision": 85820,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "单手斧和双手斧分表列出。对比攻击力、武器等级和可装备职业时，先分清是否占用副手。"
   },
   "Ayothaya_Dungeon": {
     "revision": 18646,
@@ -800,11 +806,13 @@
   },
   "Base_EXP_Chart": {
     "revision": 87244,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "基础经验按 1～99 级和 99～260 级分表。升级所需经验与累计经验分列，职业经验另查 Job EXP Chart。"
   },
   "Base_Level": {
     "revision": 87154,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "Base 等级和 Job 等级各有经验进度。正文分别说明角色成长、职业成长与转生后的等级变化。"
   },
   "Battle_Arena_Entrance_Quest": {
     "revision": 8105,
@@ -894,7 +902,8 @@
   },
   "Book": {
     "revision": 68618,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "书本类武器清单。按英文名称查具体武器，对照装备等级、攻击力与可用职业。"
   },
   "Bounty_Board_Quests": {
     "revision": 85618,
@@ -911,7 +920,8 @@
   },
   "Bow": {
     "revision": 54750,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "弓按武器等级分组。武器等级和角色装备等级是两个条件，箭矢属性另查弹药表。"
   },
   "Bradium_Collection": {
     "revision": 60508,
@@ -974,7 +984,8 @@
   },
   "Card_Reference": {
     "revision": 83326,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按用途找卡片，例如铠甲属性转换、盾牌减伤。减伤部分再按攻击来源的种族等条件区分。"
   },
   "Card_System": {
     "revision": 55272,
@@ -1015,7 +1026,8 @@
   },
   "Castle_Treasure_Drops": {
     "revision": 66898,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "城堡宝箱掉落的资料入口。城堡宝箱与公会地下城的魔物掉落分开查询。"
   },
   "Cat_Hand_Services": {
     "revision": 87268,
@@ -1150,7 +1162,8 @@
   },
   "Classes": {
     "revision": 86994,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按职业发展路线查转职关系，另列跳过部分转职任务的国际服规则。本服流程见职业与转职目录。"
   },
   "Clean_the_Ship": {
     "revision": 59866,
@@ -1322,19 +1335,23 @@
   },
   "Dagger": {
     "revision": 67346,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "短剑按武器等级分组。先用英文名定位条目，再核对职业、等级与插槽。"
   },
   "Daily_Quest": {
     "revision": 87193,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按城市查日常任务，包含艾尔贝塔、巴西利斯、艾可拉珠等地区。跨地区比较可查 Daily Quests Table。"
   },
   "Daily_Quests": {
     "revision": 87193,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按任务所在城镇查接取地点。找特定任务可以用英文标题检索；各任务的重置规则见对应攻略。"
   },
   "Daily_Quests_Table": {
     "revision": 87196,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "日常任务对照表，资料来自 Daily Quest。按任务名查对应条目，具体选项与奖励以各篇攻略为准。"
   },
   "Dally_Quen": {
     "revision": 51467,
@@ -1426,7 +1443,8 @@
   },
   "Discussion": {
     "revision": 83780,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "国际服社区的讨论渠道，包含 Discord 入口信息。"
   },
   "Doctor_Quest": {
     "revision": 61304,
@@ -1439,7 +1457,8 @@
   },
   "Document_Quests": {
     "revision": 72761,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "研究地点按物品、位置和地图列成表。可用材料英文名或地图代码查找记录。"
   },
   "Doha's_Secret_Orders": {
     "revision": 78572,
@@ -1531,7 +1550,8 @@
   },
   "EXP": {
     "revision": 81182,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "经验机制包括等级差、队伍分配等影响因素。基础等级和职业等级的升级数值分别见两张经验表。"
   },
   "Easter_Event_(2010/04/01)_~_(2010/04/20)": {
     "revision": 73724,
@@ -1642,7 +1662,8 @@
   },
   "Element": {
     "revision": 87349,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "属性相克表按攻击属性和防御属性交叉查询。注意区分防御属性等级和技能等级。"
   },
   "Elemental_Change": {
     "revision": 47395,
@@ -1653,7 +1674,8 @@
   },
   "Enchantment": {
     "revision": 86371,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "附魔资料涵盖拆卡、开槽及各类附魔系统。查具体装备时，以该系统的材料和失败规则为准。"
   },
   "Encounter_in_a_Strange_Land": {
     "revision": 84879,
@@ -1691,11 +1713,13 @@
   },
   "Episode_Ragnarok": {
     "revision": 60585,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "原页以图片呈现章节关系。可打开配图查看章节顺序，原页没有可供翻译的任务正文。"
   },
   "Equipment": {
     "revision": 87087,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "装备概览可查装备部位与装备授予的技能。角色习得技能和穿戴装备后可用的技能分别记录。"
   },
   "Excruciating_Palm": {
     "revision": 78515,
@@ -1706,7 +1730,8 @@
   },
   "Experience": {
     "revision": 81182,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "查等级差、组队分配和经验修正。只想查某一级的经验需求，可直接看基础经验表或职业经验表。"
   },
   "Eye_of_Hellion_Quest": {
     "revision": 74951,
@@ -1873,7 +1898,8 @@
   },
   "Frequently_Asked_Questions": {
     "revision": 65299,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按一般问题、游戏操作、礼仪和规则分类。账号及服务规则适用于对应国际服版本。"
   },
   "Friday": {
     "revision": 86846,
@@ -1957,7 +1983,8 @@
   },
   "Glossary": {
     "revision": 78612,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按英文字母查游戏缩写和玩家用语。可用原文缩写定位条目，再对照中文解释。"
   },
   "God_Items_Quest": {
     "revision": 66034,
@@ -2040,7 +2067,8 @@
   },
   "Gun": {
     "revision": 68617,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按手枪、步枪、霰弹枪、格林机枪和榴弹发射器等类别查武器，弹药需与枪种匹配。"
   },
   "Gunslinger_Weapon_Quests": {
     "revision": 61154,
@@ -2161,7 +2189,8 @@
   },
   "Headgear_Ingredients": {
     "revision": 71027,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "头饰制作材料表。按成品查所需道具和制作地点，其他 NPC 制作见 Item Mixing。"
   },
   "Headgear_Quests": {
     "revision": 67717,
@@ -2174,7 +2203,8 @@
   },
   "Healing_Items": {
     "revision": 81287,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "常用恢复品按生命值、魔法值等用途分组。比较恢复效果时留意每件的重量和使用条件。"
   },
   "Heart_Fragment_Quest": {
     "revision": 53581,
@@ -2376,7 +2406,8 @@
   },
   "Huuma_Shuriken": {
     "revision": 43184,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "风魔手里剑分一般武器和战场武器。投掷用的手里剑另见 Shuriken。"
   },
   "IRO_10th_Anniversary_Event": {
     "revision": 50040,
@@ -2465,7 +2496,8 @@
   },
   "IRO_Servers_Comparison": {
     "revision": 86399,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "对照国际服普通账号与 VIP 服务，包含专属 NPC、服务内容和短期会员说明。"
   },
   "Ice_Dungeon_Leveling_Event_(2010/09/02)_~_(2010/09/16)": {
     "revision": 26265,
@@ -2651,19 +2683,23 @@
   },
   "Insect": {
     "revision": 64213,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "昆虫系相关的卡片、装备、套装和技能索引。查效果时需区分对昆虫系增伤与抵抗昆虫系伤害。"
   },
   "Instance": {
     "revision": 86779,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "副本按重置周期分组，包括按小时、每日、三日和每周等。进入等级和前置要求见各副本页。"
   },
   "Instrument": {
     "revision": 85923,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "乐器类武器表。可按英文名称核对武器属性和使用职业，舞者的鞭类武器另见 Whip。"
   },
   "Introduction_to_Ragnarok_Online": {
     "revision": 84316,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "介绍仙境传说的背景、基本玩法、游戏版本与账号。不同地区的服务器规则分别适用。"
   },
   "Jahbong's_Shop_&_Enchantments": {
     "revision": 69338,
@@ -2686,11 +2722,13 @@
   },
   "Job_EXP": {
     "revision": 87247,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按职业类型查职业经验，包括普通职业、超级初学者、跆拳和忍者等不同成长路线。"
   },
   "Job_EXP_Chart": {
     "revision": 87247,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "职业经验按职业阶段分表。同一 Job 等级在不同路线所需的经验可能不同。"
   },
   "Juno_Monster_Society": {
     "revision": 86494,
@@ -2736,7 +2774,8 @@
   },
   "Katar": {
     "revision": 69005,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "拳刃武器清单。按装备名称对照基础属性与使用条件，拳套另见 Knuckle。"
   },
   "Kiel_Hyre_Quest": {
     "revision": 83394,
@@ -2763,7 +2802,8 @@
   },
   "Knuckle": {
     "revision": 65716,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "拳套武器列表及版本记录。查刺客系拳刃可转到 Katar。"
   },
   "Koschei_the_Immortal": {
     "revision": 67387,
@@ -2827,11 +2867,13 @@
   },
   "Leveling_Spots": {
     "revision": 86745,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "练级地点按等级与任务来源整理，另有经验和收益的取舍、伊甸园练级任务说明。"
   },
   "Levels": {
     "revision": 87154,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "角色等级、职业等级和转生的关系。查具体升级经验时按 Base 或 Job 选择对应表格。"
   },
   "Light_&_Darkness": {
     "revision": 53196,
@@ -2941,11 +2983,13 @@
   },
   "MDEF": {
     "revision": 72522,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "魔法防御分不同来源计算。正文区分装备魔防、固定加成与倍率加成，比较数值时要确认加成类型。"
   },
   "Mace": {
     "revision": 85821,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "钝器武器清单。按名称查基础属性、武器等级与可用职业。"
   },
   "Mage_Training_Quest": {
     "revision": 66243,
@@ -2967,7 +3011,8 @@
   },
   "Main_Page": {
     "revision": 84969,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "国际服社区百科的总入口。包含站内搜索与各主题导航。"
   },
   "Maintain_the_Colored_Pipes": {
     "revision": 67673,
@@ -3123,7 +3168,8 @@
   },
   "Monster": {
     "revision": 64886,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "魔物特性概览，包含精英魔物与活动魔物。查询具体刷新点或掉落可用魔物编号。"
   },
   "Monster_Activity_Researcher_Event_(2009/08/11)_~_(2009/09/29)": {
     "revision": 19521,
@@ -3363,7 +3409,8 @@
   },
   "One_Handed_Sword": {
     "revision": 70406,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "单手剑按武器等级分组。双手剑单独列在 Two Handed Sword。"
   },
   "Open_Buying_Store": {
     "revision": 62528,
@@ -3539,7 +3586,8 @@
   },
   "Potion_Ingredients": {
     "revision": 49946,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "药水制作表按药水种类组织。按目标成品查原料与数量，其他合成见 Item Mixing。"
   },
   "President_Quest": {
     "revision": 73492,
@@ -3552,7 +3600,8 @@
   },
   "Prontera": {
     "revision": 85963,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "普隆德拉城市资料，涵盖城市背景、建筑和地点。检索地图代码 prontera 可查 NPC 与传送点。"
   },
   "Prontera_Culvert": {
     "revision": 85963,
@@ -3580,27 +3629,33 @@
   },
   "PvP": {
     "revision": 84356,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "玩家对战资料分竞技场、常用道具和职业搭配。公会攻城战另查 War of Emperium。"
   },
   "Quest": {
     "revision": 86965,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "说明任务窗口、移除任务记录和职业专属任务。查具体流程可按任务名检索。"
   },
   "Quest_Items": {
     "revision": 87336,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "任务物品按类别和英文名称首字母分组。物品出现在哪篇任务中，与该任务是否消耗它需要分别确认。"
   },
   "Quest_Table": {
     "revision": 44908,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "任务汇总表。原页提示内容需要更新，适合查英文任务名称，任务条件以对应版本攻略为准。"
   },
   "Quest_item_reward": {
     "revision": 61270,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按任务名对照道具奖励。原页提示需要更新，旧记录不保证仍可领取。"
   },
   "Quests": {
     "revision": 86965,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按职业、地区和任务类型浏览任务，也可查任务窗口的使用方式。系列任务另见 Arc Quests。"
   },
   "RODEX": {
     "revision": 87243,
@@ -3913,7 +3968,8 @@
   },
   "Seasonal_Item_Effect": {
     "revision": 70709,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "活动期间的道具效果按消耗品、装备及宠物区分，核对效果时应同时确认适用活动与时间。"
   },
   "Secret_in_the_Woods": {
     "revision": 86874,
@@ -3962,7 +4018,8 @@
   },
   "Shield": {
     "revision": 67437,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "盾牌和盾牌卡片资料。查减伤卡时需核对目标种族、属性等生效条件。"
   },
   "Shiny_Blade": {
     "revision": 49885,
@@ -3990,7 +4047,8 @@
   },
   "Shuriken": {
     "revision": 80159,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "投掷用手里剑清单。作为武器装备的风魔手里剑另见 Huuma Shuriken。"
   },
   "Sight_Blaster": {
     "revision": 64100,
@@ -4023,15 +4081,18 @@
   },
   "Skill_Equipment": {
     "revision": 81272,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按装备来源查可使用的技能。核对装备部位、技能等级以及是否需要满足额外条件。"
   },
   "Skills": {
     "revision": 87356,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "从技能发动、咏唱到延迟的机制说明。具体技能的范围、消耗与冷却见各技能页。"
   },
   "Skins": {
     "revision": 81577,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "界面皮肤按复兴版与经典版分类，另有皮肤工具和官方资源说明。"
   },
   "Sky_Fortress": {
     "revision": 85594,
@@ -4097,11 +4158,13 @@
   },
   "Spear": {
     "revision": 57449,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "单手矛与双手矛分表列出。需要同时装备盾牌时注意武器占用的部位。"
   },
   "Spirit_Sphere": {
     "revision": 87054,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "介绍气弹的来源与表现。查技能具体消耗时，以对应技能说明中的气弹数量为准。"
   },
   "Spiritual_Bestowment": {
     "revision": 55770,
@@ -4131,7 +4194,8 @@
   },
   "Spotlight/Archive": {
     "revision": 64781,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "按年份、地区查国际服历届焦点活动。历史加成仅适用于对应活动期。"
   },
   "Spotty,_No!": {
     "revision": 67702,
@@ -4203,11 +4267,13 @@
   },
   "Stats": {
     "revision": 87170,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "基础素质包括 STR、AGI、VIT、INT、DEX、LUK，特性素质另列。查单项效果可按缩写定位。"
   },
   "Status_Effects": {
     "revision": 86410,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "异常状态按英文名分节。可对照触发来源、效果与解除方式，留意不同版本的差异。"
   },
   "Stone_Fling": {
     "revision": 47237,
@@ -4357,7 +4423,8 @@
   },
   "Teleport": {
     "revision": 74676,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "瞬间移动技能的效果、使用限制与可提供该技能的装备。记录目的地的传送之阵另见 Warp Portal。"
   },
   "Temple_of_Demon_God": {
     "revision": 77325,
@@ -4678,7 +4745,8 @@
   },
   "Two_Handed_Sword": {
     "revision": 67426,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "双手剑按武器等级分组。单手剑资料另见 One Handed Sword。"
   },
   "Two_Tribes": {
     "revision": 87189,
@@ -4709,7 +4777,8 @@
   },
   "VIP": {
     "revision": 86399,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "国际服会员服务说明，按普通账号、VIP、会员 NPC 和短期会员等内容分类。"
   },
   "VIP_Summoner": {
     "revision": 70458,
@@ -4827,19 +4896,23 @@
   },
   "War_of_Emperium": {
     "revision": 85058,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "公会战的城堡位置、参与要求和攻防机制。二代公会战与训练版分别有独立规则。"
   },
   "War_of_Emperium_2": {
     "revision": 84360,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "二代公会战涉及城堡分布、守护石和防守机制。与初代城堡的攻防路径分开查阅。"
   },
   "War_of_Emperium_Training_Edition": {
     "revision": 85504,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "训练版公会战的参战限制、禁用技能和装备、租赁装备与城堡位置。公会币日常另有本服流程。"
   },
   "Warp_Portal": {
     "revision": 63074,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "传送之阵的效果和使用场景。与瞬间移动的区别在于可为其他角色提供传送入口。"
   },
   "Wave_Mode": {
     "revision": 70083,
@@ -4852,7 +4925,8 @@
   },
   "Weapon": {
     "revision": 74863,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "武器类型与武器等级总览。按武器种类进入对应清单，再核对角色的装备条件。"
   },
   "Weekend": {
     "revision": 74334,
@@ -4869,7 +4943,8 @@
   },
   "Whip": {
     "revision": 66401,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "鞭类武器清单。查舞者系武器时可按名称定位，乐器单独列在 Instrument。"
   },
   "WoE_2_Guild_Dungeon_Event": {
     "revision": 64559,
@@ -4897,7 +4972,8 @@
   },
   "World_Map": {
     "revision": 84240,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "介绍游戏内世界地图和地区地图。查本服地点时可在世界地图中按地图代码搜索。"
   },
   "Yggdrasil_Berry_Gathering": {
     "revision": 59227,
@@ -4919,47 +4995,58 @@
   },
   "AI": {
     "revision": 68334,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "生命体与佣兵的人工智能设置，区分默认行为与各自的控制方式。"
   },
   "Area_of_Effect": {
     "revision": 3918,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "范围效果（AoE）及范围技能分类入口。具体覆盖格数需查对应技能等级。"
   },
   "BGM_Files": {
     "revision": 68335,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "游戏背景音乐文件目录，包含混音版本和动画原声的条目。"
   },
   "Base_EXP": {
     "revision": 87244,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "基础等级升级经验按等级区间列出，并附版本变动说明。职业经验另查 Job EXP。"
   },
   "Basic_Game_Control": {
     "revision": 87236,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "介绍键盘、鼠标与快捷操作。可按设备或操作名称查找按键说明。"
   },
   "Chorus_Skill": {
     "revision": 35801,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "合唱技能的说明和使用注意事项。与诗人、舞娘的合奏技分开列出。"
   },
   "Clients_and_Patches": {
     "revision": 87358,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "国际服客户端及补丁说明，按版本与工具区分。客户端兼容性取决于具体服务器。"
   },
   "Editing_Help": {
     "revision": 83776,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "国际服社区百科编辑规范、页面组织方式与编辑建议。"
   },
   "Ensemble_Skill": {
     "revision": 62980,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "诗人和舞娘系的合奏技能列表，进阶职业技能单独分组。"
   },
   "Game_Art": {
     "revision": 68338,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "游戏美术资料按年份整理，可查历年的载入画面。"
   },
   "Grouping": {
     "revision": 87235,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "组队、公会、家族及好友列表的区别。查组队经验分配可转到 Experience。"
   },
   "Guild_Relay_Quest": {
     "revision": 43729,
@@ -4982,19 +5069,23 @@
   },
   "Item_Mixing": {
     "revision": 50777,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "NPC 制作与调合的分类入口，分消耗品和装备。药水与头饰各有材料表。"
   },
   "Items": {
     "revision": 83808,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "道具来源与分类，含掉落、装备、卡片、消耗品和调合。"
   },
   "Links": {
     "revision": 84044,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "国际服相关站点、资料库和角色工具的外部链接目录。"
   },
   "NPC": {
     "revision": 3161,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "NPC 是非玩家角色的简称。查具体角色可用名称、地图代码或坐标定位。"
   },
   "New_Beginnings_(2007/01/23)_~_(2007/01/30)": {
     "revision": 23598,
@@ -5008,23 +5099,28 @@
   },
   "Performance_Skills": {
     "revision": 2929,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "演奏与舞蹈类技能的标题索引，包含合唱与合奏相关技能。"
   },
   "Quest_Skills": {
     "revision": 24464,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "通过完成指定任务学习的技能。查学习条件时按职业和目标技能查对应攻略。"
   },
   "Skill_Types": {
     "revision": 56876,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "技能按物理攻击、魔法攻击等类型和目标方式分类。范围与作用目标需分开核对。"
   },
   "Sound_Effects": {
     "revision": 68337,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "音效资料按诗人、舞娘、服事等类别分组。"
   },
   "Spotlight": {
     "revision": 64782,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "国际服地区焦点活动概览，旧活动时间与地区列表见 Spotlight/Archive。"
   },
   "Talk_Like_a_Pirate_Day_Event_(2007/09/18)_~_(2007/09/25)": {
     "revision": 23631,
@@ -5038,7 +5134,8 @@
   },
   "Tools": {
     "revision": 80416,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "国际服社区提供的游戏工具目录。"
   },
   "Cat_Gamers": {
     "revision": 47911,
@@ -5051,7 +5148,8 @@
   },
   "Support": {
     "revision": 83754,
-    "kind": "reference"
+    "kind": "reference",
+    "note": "国际服社区百科问题反馈与求助渠道。"
   },
   "2018_Talk_Like_a_Pirate_Day:_The_Gilded_Galapagos": {
     "revision": 58584,

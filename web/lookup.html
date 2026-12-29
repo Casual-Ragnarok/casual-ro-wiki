@@ -28,13 +28,60 @@ function maps(p,r){
 function show(k,id){
  const r=db[k][id];panel.replaceChildren()
  if(!r){add(panel,'p','暂无匹配数据，可尝试英文名或编号。');return}
- globalThis.wikiPicture?.(panel,k==='monsters'?'mobs':k,id)
+ if(!r.references)globalThis.wikiPicture?.(panel,k==='monsters'?'mobs':k,id)
  add(panel,'h2',label(k,id))
  add(panel,'small',[r.name,...(r.aliases||[]).slice(1)].filter(Boolean).join(' / ')+'　')
  if(r.display_hint)add(panel,'small','名称取自页面链接文字，未核对正式名称。')
+ if(r.unidentified)add(panel,'p',locale.en?'The drop table lists only a numeric ID. The item name and actual drop are unverified.':'原始掉落表只有编号，名称及实际掉落均未核实。')
  if(r.url)link(panel,'国际服数据库 ↗',r.url)
+ if(r.nameSource)link(panel,'Divine Pride · iRO ↗',r.nameSource)
  if(r.fetched)add(panel,'small','　'+r.fetched.slice(0,10))
  if(k==='monsters'){
+  if(r.casualRO){
+   const m=r.casualRO,b=block('CasualRO · '+m.name+' #'+id)
+   add(b,'small',m.code+(m.database?' · Lv. '+m.level+' · HP '+m.hp.toLocaleString():''))
+   if(r.formerWikiIds)add(b,'p','iRO Wiki '+r.formerWikiIds.map(x=>'#'+x).join(', ')+' → #'+id)
+   if(m.note)add(b,'p',m.note)
+   for(const s of m.spawns||[]){
+    const kind=s.kind==='map'?(locale.en?'Map spawn':'地图刷新'):(locale.en?'Script summon':'脚本召唤')
+    add(b,'div',kind+' · '+s.area)
+    add(b,'small',s.file+' · L'+s.lines.join(', L'))
+   }
+   if(m.spawns)add(b,'p',locale.en?'Local script configuration. Availability depends on the server.':'据本服开发服脚本，实际开放情况以游戏内为准。')
+  }
+  if(r.references){
+   if(r.communityStats){
+    const s=r.communityStats,b=block('Divine Pride · iRO')
+    link(b,s.name+' · '+s.code+' ↗',s.url)
+    add(b,'p','Lv. '+s.level+' · HP '+s.hp.toLocaleString()+' · '+s.traits)
+    if(s.name!==r.name)add(b,'p',locale.en?'The guide and database use different names.':'攻略引文和数据库名称不一致，属性仅对应上方数据库记录。')
+   }else add(panel,'p',locale.en?'iRO stats, drops and spawns are unverified.':'国际服的等级、掉落及分布尚未核实。')
+   const refs=block(locale.en?'Source pages':'引用页面')
+   for(const ref of r.references){
+    const a=add(refs,'a',ref.title+' · '+ref.label)
+    a.href='guides.html?id='+encodeURIComponent(ref.guide)
+    add(refs,'small',' · rev. '+ref.revision)
+    if(ref.sourceId)add(refs,'small',' · iRO Wiki #'+ref.sourceId)
+    if(ref.correctedTo)jump(refs,'monsters',ref.correctedTo,'CasualRO #'+ref.correctedTo)
+    add(refs,'br','')
+   }
+   if(r.sameNameOtherIds){
+    const other=block(locale.en?'Same name, different IDs':'同名的其他编号')
+    add(other,'p',locale.en?'Check the encounter before using their drops.':'同名魔物可能出现在不同任务或地图，掉落表按编号分别记录。')
+    for(const key of r.sameNameOtherIds)jump(other,'monsters',key)
+   }
+   if(r.renewalComparison){
+    const name=r.renewalComparison.name
+    const note=locale.en?'rAthena uses this ID for ':'rAthena 同编号记录为 '
+    const b=block(locale.en?'Separate database':'跨服对照')
+    add(b,'p',note+name+(locale.en?'. Stats are server-specific.':'。请分别核对各服数据。'))
+    const ra=r.renewalComparison
+    if(ra.level&&ra.hp)add(b,'p','rAthena · '+ra.code+' · Lv. '+ra.level+' · HP '+ra.hp.toLocaleString())
+    const a=add(b,'a',locale.en?'View rAthena record':'查看 rAthena 记录')
+    a.href='index.html?group=mobs&source=rAthena&q='+id
+   }
+   return
+  }
   const m=block((locale.en?'Spawns · Lv. ':'地图分布 · Lv. ')+(r.level||'未知'));maps(m,r)
   const p=block('掉落表');for(const [i,n,rate] of r.drops)jump(p,'items',i,label('items',i)+' · '+rate)
   for(const [i,n,rate,section] of r.special||[])jump(p,'items',i,(section==='MVP Rewards'?'MVP 奖励':section)+' · '+label('items',i)+' · '+rate)
@@ -74,7 +121,11 @@ function show(k,id){
  }
  if(r.shops){
   const p=block('NPC 商店 · 原价 / 折扣价')
-  for(const [i,...prices] of r.shops){jump(p,'shops',i,label('shops',i)+' · '+prices.join(' / '));locations(p,db.shops[i])}
+  for(const [i,...prices] of r.shops){
+   const shop=db.shops[i]
+   const en=shop.zh&&!locale.en?' · '+shop.name:''
+   jump(p,'shops',i,label('shops',i)+en+' · '+prices.join(' / '));locations(p,shop)
+  }
  }
  for(const [key,title] of [['rewards','任务奖励 · 注意条件和任选项'],['required','任务所需 · 以整组要求为准']]){
   if(!r[key])continue
@@ -109,14 +160,15 @@ function render(){
  list.replaceChildren()
  const ids=Object.keys(db[k]).filter(id=>{
  const r=db[k][id]
- return [id,r.zh,r.name,r.display_hint,...(r.aliases||[]),...(r.maps||[]).flat(),...(r.locations||[]).flat()].some(s=>s&&s.toLowerCase().includes(t))
- }).sort((a,b)=>Number(b===t)-Number(a===t))
+ return r.formerWikiIds?.includes(t)||[id,r.zh,r.name,r.display_hint,...(r.aliases||[]),...(r.maps||[]).flat(),...(r.locations||[]).flat()].some(s=>s&&s.toLowerCase().includes(t))
+ }).sort((a,b)=>rank(b)-rank(a))
+ function rank(id){return id===t?2:db[k][id].formerWikiIds?.includes(t)?1:0}
  $('count').textContent=locale.en?ids.length+' results':'匹配 '+ids.length+' 条'
  let shown=0
  function more(){
   for(const id of ids.slice(shown,shown+30)){
    const n=add(list,'button',label(k,id))
-   globalThis.wikiPicture?.(n,k==='monsters'?'mobs':k,id,true)
+   if(!db[k][id].references)globalThis.wikiPicture?.(n,k==='monsters'?'mobs':k,id,true)
    n.onclick=()=>{show(k,id);for(const el of list.children)el.className='';n.className='chosen'}
   }
   shown+=30
@@ -126,7 +178,7 @@ function render(){
 }
 function openHash(){
  const [k,s]=location.hash.slice(1).split('=')
- if(['items','monsters','shops'].includes(k)&&s&&Object.hasOwn(db[k],s)){type.value=k;q.value=s}
+ if(['items','monsters','shops'].includes(k)&&s&&(Object.hasOwn(db[k],s)||k==='monsters'&&Object.values(db[k]).some(r=>r.formerWikiIds?.includes(s)))){type.value=k;q.value=s}
  else{type.value='items';q.value='929'}
  render()
 }

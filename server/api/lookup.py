@@ -13,7 +13,7 @@ def query(data,term):
         shops=[dict(id=k,name=r['name'],url=r['url'],location=loc) for k,r in data['shops'].items() for loc in r['locations'] if loc[0].casefold()==value]
         return dict(map=value,monsters=mobs,shops=shops)
     def keys(k,r):
-        return [s.casefold() for s in (k,r.get('name'),r.get('display_hint'),*r.get('aliases',[])) if s]
+        return [s.casefold() for s in (k,r.get('name'),r.get('display_hint'),*r.get('aliases',[]),*r.get('formerWikiIds',[])) if s]
     matches={k:v for k,v in data[kind].items() if k.casefold()==value}
     if not matches:matches={k:v for k,v in data[kind].items() if value in keys(k,v)}
     if len(matches)!=1:
@@ -22,7 +22,7 @@ def query(data,term):
     k,row=next(iter(matches.items()))
     if kind!='items':return dict(kind=kind,id=k,**row)
     out=dict(kind=kind,id=k,region='iRO',name=row.get('name'),aliases=row.get('aliases'),url=row.get('url'))
-    for key in ['recipe','used_in','guides_for','db_quests','drop_hints','special','display_hint']:
+    for key in ['recipe','used_in','guides_for','db_quests','drop_hints','special','display_hint','unidentified','nameSource']:
         if key in row:out[key]=row[key]
     if 'recipe' in row:
         t=row['recipe']

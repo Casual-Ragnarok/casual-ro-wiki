@@ -21,6 +21,10 @@ def ra(c,term):
         return dict(source='rAthena Renewal',map=key,map_zh=label[0] if label else '',npc_and_portal_count=count,spawns=[json.loads(s) for s, in c.execute("SELECT detail FROM spawns WHERE src='ra' AND map=?",(key,))])
     if kind not in ('item','monster','skill','recipe'):raise ValueError(kind)
     row=c.execute("SELECT body FROM records WHERE src='ra' AND kind=? AND id=?",(kind,key)).fetchone()
+    if not row and kind=='monster' and key.isdigit():
+        extra=encounter(c,key)
+        if extra:
+            return dict(source=extra['source'],casualRO=extra,matches=[])
     if not row:
         options=find(c,'ra',kind,key)
         if len(options)!=1:return dict(source='rAthena Renewal',matches=options)
@@ -76,8 +80,15 @@ def ra(c,term):
     if kind in ('item','monster'):
         conditional=quest_drops(c,kind,i)
         if conditional:out['quest_drops']=conditional
-    if kind=='monster':out['spawns']=[json.loads(v) for v, in c.execute("SELECT detail FROM spawns WHERE src='ra' AND mob=?",(i,))]
+    if kind=='monster':
+        out['spawns']=[json.loads(v) for v, in c.execute("SELECT detail FROM spawns WHERE src='ra' AND mob=?",(i,))]
+        if extra:=encounter(c,i):out['casualRO']=extra
     return out
+
+def encounter(c,key):
+    row=c.execute("SELECT body FROM records WHERE src='iro' AND kind='monsters' AND id=?",(str(key),)).fetchone()
+    if row:return json.loads(row[0]).get('casualRO')
+
 def quest_drops(c,kind,key,map_name=''):
     column={'item':'item','monster':'mob'}[kind]
     output=[]

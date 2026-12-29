@@ -71,7 +71,19 @@ def dlc_search(query:str='',view:str='packages',status:str='all',map_name:str=''
     with closing(sqlite3.connect(DB.as_uri()+'?mode=ro',uri=True)) as c:
         snapshot=c.execute('select snapshot from metadata').fetchone()[0]
         total=c.execute('select count(*) from dlc where '+where,args).fetchone()[0]
-        rows=[json.loads(x[0]) for x in c.execute('select body from dlc where '+where+' order by rowid limit ? offset ?',args+[size,start])]
+        order='rowid'
+        rank=[]
+        if view=='guides' and query.strip():
+            # Apply relevance before pagination so an incidental mention cannot
+            # hide the requested guide from a caller asking for one result.
+            c.create_function('fold',1,lambda value:(value or '').casefold())
+            order="""case
+                when fold(json_extract(body,'$.title'))=? then 0
+                when exists(select 1 from json_each(body,'$.aliases') a where fold(a.value)=?) then 1
+                when instr(fold(json_extract(body,'$.title')),?)>0 then 2
+                else 3 end, rowid"""
+            rank=[query.strip().casefold()]*3
+        rows=[json.loads(x[0]) for x in c.execute('select body from dlc where '+where+' order by '+order+' limit ? offset ?',args+rank+[size,start])]
     if view=='scripts':
         for r in rows:
             npcs=r.pop('npcs',[])

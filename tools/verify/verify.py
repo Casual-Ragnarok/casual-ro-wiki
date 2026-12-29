@@ -107,6 +107,8 @@ for row in rows:
         assert match['title']==row['relatedTitle'] and match['origin']==row['relatedRoute'],row['id']
     if kind in ('missing','reference'):
         assert row['iroNote'] and not row.get('walkthroughs'),row['id']
+        if kind=='reference':
+            assert row['iroNote']!='资料或索引页，按原文查阅，不作为任务流程。',row['id']
     if kind in ('guide','event'):
         w=row['walkthroughs'][0]
         assert w['source']=='iRO Wiki · 中文要点与英文原文分段'
@@ -125,6 +127,8 @@ for label in ('WoE_Coin_Daily_Quests','本服公会币日常','本服攻城公�
     assert not daily.get('partial') and all(f'#{mob}' in daily['steps'][1] for mob in range(2415,2421))
 woe=guide_search('国际服WoE 公会币日常',1)[0]['walkthrough']
 assert '未核实' in woe['requires'] and 'GLm0f_7vMEY' in woe['community']
+assert 'te_prt_gld 112,150' in woe['steps'][0] and woe['partial']
+assert all('quest/'+key in woe['evidence'] for key in ('7541','7542','7559','7560'))
 targets=next(w['targets'] for w in skill_pages['WoE_Coin_Daily_Quests']['walkthroughs'] if 'targets' in w)
 for mob in range(2415,2421):
     assert f'/international/mob/{mob}/' in targets[str(mob)]

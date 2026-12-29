@@ -508,7 +508,11 @@
       "国际服交易记录列出 Phracon #1010，价格 1,000 Zeny。该记录不能证明完整任务的做法。"
     ],
     "community": "https://ragnaplace.com/en/ro/international/item/1010",
-    "partial": true
+    "partial": true,
+    "evidence": [
+      "map/einbech",
+      "npc/32376"
+    ]
   },
   "Hunting_Board_Quests": {
     "title": "讨伐看板任务",
@@ -522,12 +526,12 @@
   "WoE_Coin_Daily_Quests": {
     "title": "WoE 公会币日常",
     "revision": 48723,
-    "requires": "WoE TE 的 Gloria 公会地下城。国际服社区数据库列出讨伐目标，接交 NPC、当前开放状态、重置时间与奖励未核实。",
+    "requires": "国际服社区库列出两项格洛丽亚地下城挑战。各有独立的等待任务，均提示一天后再来。具体重置时刻、现行奖励和开放状态未核实。",
     "steps": [
-      "按 iRO Wiki 的 WoE TE 城堡表，先到 prt_gld 120,153 的训练版城堡区域入口。按所在城堡找地下城入口，例如 Gloria 1 的讲台在 96,200。",
+      "从普隆德拉的巴基利领地前往格洛丽亚。在 te_prt_gld 112,150 找 Gloria Training Instructor 接取任务，完成后找同一位教官交付。进入所属城堡的公会地下城，例如 Gloria 1 的入口在 96,200。",
       "Gloria Challenge 1（#7541）在 teg_dun01 分别击杀 Knight Seyren #2415、Assassin Eremes #2416、Blacksmith Howard #2417，各 30 只。",
       "Gloria Challenge 2（#7542）在 teg_dun01 分别击杀 Hunter Cecil #2418、Wizard Kathryne #2419、Priest Margaretha #2420，各 30 只。",
-      "历史玩家记录提到每项可得 1 枚公会币，但分组与数据库不一致。请按游戏内任务编号核对目标及奖励。"
+      "等待任务 #7559 对应挑战一，#7560 对应挑战二。按任务窗口分别查看冷却。历史玩家记录提过每项 1 枚公会币，国际服数据库没有列出奖励，领取前请核对游戏内说明。"
     ],
     "community": "https://www.youtube.com/watch?v=GLm0f_7vMEY",
     "origin": "War_of_Emperium_Training_Edition",
@@ -540,6 +544,14 @@
       "2418": "https://ragnaplace.com/es/ro/international/mob/2418/hunter-cecil",
       "2419": "https://ragnaplace.com/fr/ro/international/mob/2419/wizard-kathryne",
       "2420": "https://ragnaplace.com/es/ro/international/mob/2420/priest-margaretha"
-    }
+    },
+    "evidence": [
+      "map/te_prt_gld",
+      "npc/37476",
+      "quest/7541",
+      "quest/7542",
+      "quest/7559",
+      "quest/7560"
+    ]
   }
 }

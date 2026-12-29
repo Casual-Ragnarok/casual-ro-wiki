@@ -134,7 +134,22 @@ def media(raw):
         elif src.startswith('https://irowiki.org/w/images/') and re.fullmatch(r'[\w .()@-]+\.(?:png|jpg|jpeg|gif|webp)',name,re.I):
             path='assets/manual/'+name
             if (ROOT/path).is_file():img['local']=path
-def build(rows,report):
+def correct_monsters(rows,encounters):
+    """Resolve only reviewed links. The same Wiki number can be valid on another page."""
+    pages={r['id']:r for r in rows}
+    for old,rule in encounters['corrections'].items():
+        key=rule['target']
+        mob=encounters['monsters'][key]
+        for slug,(revision,label) in rule['pages'].items():
+            facts=pages['iro.link.'+slug]['facts']
+            targets=facts['entities']['monster']
+            if (facts['revision'],targets.get(old))!=(revision,label) or targets.get(key,label)!=label:
+                raise ValueError(f'Review monster {old} on {slug}')
+            targets[key]=targets.pop(old)
+            facts.setdefault('monsterCorrections',[]).append(dict(
+                sourceId=old,sourceLabel=label,id=key,name=mob['name'],note=rule['note']))
+
+def build(rows,report,encounters):
     names=json.loads(read('sources/item-zh.json'))
     ids={n:k for k,ns in names.items() for n in ns}
     items={};shops={};mobs={};guides={}
@@ -194,9 +209,86 @@ def build(rows,report):
             key='rewards' if rel['group']=='Rewards' else 'required'
             for i,name in rel['items'].items():
                 item(i,name).setdefault(key,[]).append([r['id'],rel['table'],rel['key'],rel['condition']])
-    for v in items.values():
+    # These seven drop-table links have numeric captions only. Names were
+    # checked in the iRO region of Divine Pride. They do not prove a drop.
+    captions={'22699':'Test Reagent','23076':'Build Up Potion SS','23077':'Build Up Potion SC',
+              '23078':'Build Up Potion AC','25156':'Piece of Chimera',
+              '25157':'Fallen Leaves Branch','25158':'Core Jelly'}
+    for key,v in items.items():
+        if key in captions and not v.get('name'):
+            v.update(name=captions[key],nameSource='https://www.divine-pride.net/database/item/'+key)
         if not v.get('name') and v.get('mentions'):
             v['display_hint']=Counter(x[1] for x in v['mentions']).most_common(1)[0][0]
+        if not (v.get('name') or v.get('display_hint') or v.get('aliases')) and v.get('drop_hints'):
+            v['unidentified']=True
+            v['aliases']=['未具名掉落物（魔物 '+v['drop_hints'][0][0]+' 的掉落表）']
+    # A Wiki mention is searchable evidence, not an iRO database record. The same
+    # numeric ID can refer to an unrelated monster in the Renewal database.
+    from wiki_index import source
+    from localize import regional_name
+    renewal={str(v['Id']):v for v in source('mob_db')}
+    comparisons=json.loads(read('sources/iro-monster-stats.json'))
+    names_in_db={}
+    for mob,record in mobs.items():
+        names_in_db.setdefault(record['name'].casefold(),[]).append(mob)
+    references={}
+    for r in rows:
+        facts=r.get('facts',{})
+        revised={c['id']:c['sourceId'] for c in facts.get('monsterCorrections',[])}
+        for key,label in facts.get('entities',{}).get('monster',{}).items():
+            if key in mobs:continue
+            ref=dict(guide=r['id'],label=label,revision=facts['revision'],url=r['url'],
+                     title=r.get('zhTitle',r['title']))
+            if key in revised:ref['sourceId']=revised[key]
+            references.setdefault(key,[]).append(ref)
+        # Retain a real database record at a conflicting source ID, never redirect it.
+        for c in facts.get('monsterCorrections',[]):
+            old=c['sourceId']
+            if old in comparisons and old not in mobs:
+                references.setdefault(old,[]).append(dict(guide=r['id'],label=c['sourceLabel'],
+                    revision=facts['revision'],url=r['url'],title=r.get('zhTitle',r['title']),correctedTo=c['id']))
+    for key,refs in references.items():
+        labels=list(dict.fromkeys(p['label'] for p in refs if 'correctedTo' not in p and re.search('[a-zA-Z]',p['label'])))
+        stats=comparisons.get(key)
+        if not labels and stats:labels=[stats['name']]
+        entry=dict(referenceOnly=not stats,references=refs,aliases=labels[1:],
+                   name=labels[0] if labels else '#'+key,level=None,maps=[],drops=[])
+        if matches:=names_in_db.get(entry['name'].casefold()):
+            entry['sameNameOtherIds']=matches
+        if stats:
+            if stats['region']!='iRO' or stats['url']!='https://www.divine-pride.net/database/monster/'+key:
+                raise ValueError('Invalid iRO comparison '+key)
+            entry['communityStats']=stats
+            entry['aliases'].extend(n for n in (stats['name'],stats['code']) if n not in labels)
+            # A community article may link a different name to this numeric ID.
+            # Keep third-party stats qualified, never attach them to a conflicting name.
+            if labels and all(name.casefold()==stats['name'].casefold() for name in labels):
+                entry['level']=stats['level']
+        if key in renewal:
+            ra=renewal[key]
+            entry['renewalComparison']=dict(name=ra['Name'],code=ra['AegisName'],level=ra.get('Level'),
+                hp=ra.get('Hp'),query='ra:monster:'+key,
+                sameName=bool(labels) and all(name.casefold()==ra['Name'].casefold() for name in labels))
+        mobs[key]=entry
+    for key,mob in encounters['monsters'].items():
+        if key in renewal:
+            if renewal[key]['AegisName']!=mob['code']:raise ValueError('RA monster changed '+key)
+        elif not (mob.get('database') or mob.get('reserved')):
+            raise ValueError('Missing RA monster '+key)
+        entry=mobs[key]
+        entry['casualRO']=dict(mob,id=key,source='CasualRO 开发服配置',liveVerified=False)
+        if mob['name'] not in entry.get('aliases',[]):entry.setdefault('aliases',[]).append(mob['name'])
+    for old,rule in encounters['corrections'].items():
+        if old in mobs or old in renewal:continue
+        target=mobs[rule['target']]
+        target.setdefault('formerWikiIds',[]).append(old)
+        for _,label in rule['pages'].values():
+            if label!=target['name'] and label not in target['aliases']:target['aliases'].append(label)
+    for group,table in [('items',items),('mobs',mobs),('shops',shops)]:
+        for key,entry in table.items():
+            zh=regional_name('iRO',group,key,entry.get('name') or entry.get('display_hint') or key)
+            if zh and zh not in entry.get('aliases',[]):
+                entry.setdefault('aliases',[]).append(zh)
     data=dict(items=items,monsters=mobs,shops=shops,guides=guides)
     dump('data/acquisition.json',data)
     images=[i for r in rows for i in r.get('images',r.get('facts',{}).get('images',[]))]
@@ -231,7 +323,16 @@ def build(rows,report):
     report['lookup']['recipe_count_by_region']=dict(Counter(v['recipe']['region'] for v in items.values() if 'recipe' in v))
     report['lookup']['missing_seed_items']=sorted(set(names)-{k for k,v in items.items() if 'url' in v})
     report['lookup']['missing_shops']=sorted({x for _,v in records('item') for x in v['shops']}-shops.keys())
-    report['lookup']['missing_monsters']=sorted(({x for _,v in records('item') for x in v['monsters']}|{x for r in rows for x in r.get('facts',{}).get('entities',{}).get('monster',{})})-mobs.keys())
+    required={x for _,v in records('item') for x in v['monsters']} | set(references)
+    report['lookup']['missing_monsters']=sorted(required-mobs.keys())
+    unmatched=references.keys()-comparisons.keys()
+    verified={key for key in unmatched if mobs[key].get('casualRO',{}).get('spawns')}
+    report['lookup']['server_monsters']=sorted(verified,key=int)
+    report['lookup']['reference_only_monsters']=sorted(unmatched-verified,key=int)
+    report['lookup']['corrected_monster_links']=sum(len(r['pages']) for r in encounters['corrections'].values())
+    report['lookup']['community_monsters']=sorted(references.keys()&comparisons.keys(),key=int)
+    report['lookup']['unnamed_items']=sorted(k for k,v in items.items() if not (v.get('name') or v.get('display_hint') or names.get(k)))
+    report['lookup']['monsters_without_db_record']=sorted((required-mobs.keys())|references.keys(),key=int)
     template=ROOT/'web/lookup.html'
     if template.exists():
         from localize import lookup_rows

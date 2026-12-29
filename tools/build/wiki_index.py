@@ -53,7 +53,8 @@ def populate(c,guides=None):
     data=read('data/acquisition.json')
     for kind,group in data.items():
         for key,r in group.items():
-            add('iro',kind,key,r.get('name') or r.get('title') or r.get('display_hint') or key,r.get('aliases',[]),r)
+            add('iro',kind,key,r.get('name') or r.get('title') or r.get('display_hint') or key,
+                r.get('aliases',[])+r.get('formerWikiIds',[]),r)
             if kind=='items':
                 for typ in ('drops','special','drop_hints'):
                     for m,rate,*_ in r.get(typ,[]):c.execute('INSERT INTO drops VALUES(?,?,?,?,?)',('iro',key,m,rate,typ))
@@ -69,12 +70,15 @@ def populate(c,guides=None):
                 for loc in r['maps']:c.execute('INSERT INTO spawns VALUES(?,?,?,?)',('iro',loc[0],key,pack(loc)))
     c.execute('INSERT INTO metadata VALUES(?,?)',('rathena',pack(read(RA/'source.json'))))
     names=read('sources/item-zh.json')
+    from localize import regional_name
     ids={}
     mobs={}
     for table,kind in [('item_db_etc','item'),('item_db_equip','item'),('item_db_usable','item'),('mob_db','monster'),('skill_db','skill')]:
         for row in source(table):
             key=str(row['Id']);title=row.get('Description') or row.get('Name') or key
             aliases=[row.get('AegisName'),row.get('Name')]
+            zh=regional_name('rAthena',{'monster':'mobs','item':'items','skill':'skills'}[kind],key,title)
+            if zh:aliases.append(zh)
             if kind=='item':
                 ids[row['AegisName']]=key
                 aliases+=names.get(key,[])

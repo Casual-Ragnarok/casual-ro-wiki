@@ -221,6 +221,13 @@ def attach(c, rows):
                 if not mob.isdigit() or not re.fullmatch(r'https://ragnaplace\.com/[a-z]{2}/ro/international/mob/'+mob+'/[a-z-]+',url):
                     raise ValueError('Review target URL '+slug)
             route.update(source='iRO 社区数据库 · RagnaPlace 与历史玩家记录',targets=w['targets'])
+        if w.get('evidence'):
+            links={}
+            for path in w['evidence']:
+                if not re.fullmatch(r'(?:npc/\d+|quest/\d+|map/[a-z0-9_]+)',path):
+                    raise ValueError('Unexpected database path '+path)
+                links[path]='https://www.divine-pride.net/database/'+path
+            route.update(evidence=links,source=route['source']+'、Divine Pride（iRO）')
         if 'official' in w:
             if not w['official'].startswith('https://renewal.playragnarok.com/news/'):
                 raise ValueError('Review official URL '+slug)

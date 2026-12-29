@@ -61,10 +61,18 @@ def guide_url(key):
 def article(r, names):
     routes = r.get('walkthroughs', [])
     out = [link('完整条目与配图', guide_url(r['id']))+' · '+text(r['en'])]
+    if r.get('iroCoverage')=='reference':
+        out.extend(['**国际服社区资料** · iRO Wiki',text(r['iroNote'])])
+        sections=[text(s['title']) for s in r.get('facts',{}).get('sections',[])[:12]]
+        if sections:
+            out.extend(['## 原文目录节选',' · '.join(sections)])
     if r.get('iroUnavailable'):
         out.append('> iRO Wiki 标注国际服未开放。以下国际服记录仅供查阅。')
     if r.get('review'):
         out.append('> '+text(r['review']))
+    for c in r.get('facts',{}).get('monsterCorrections',[]):
+        target=link(c['name']+' #'+c['id'],SITE+'lookup.html#monsters='+c['id'])
+        out.append('本服对照 · '+target+' · '+text(c['note'])+'（iRO Wiki 原链接 #'+c['sourceId']+'）')
     if r['id']=='iro.link.Rebirth_Walkthrough':
         out.append('转生缺钱时先看 '+wiki(names['points'], '赚钱攻略 · 挣 P 点与兑换 Zeny')+'。')
     for w in sorted(routes, key=lambda w: not w['source'].startswith('本服流程')):
@@ -85,6 +93,7 @@ def article(r, names):
         if w.get('origin'):
             refs.append(link('流程出处', guide_url(w['origin'])))
         refs.extend(link('魔物 #'+k, url) for k, url in w.get('targets', {}).items())
+        refs.extend(link('Divine Pride · '+k, url) for k, url in w.get('evidence', {}).items())
         if refs:
             out.append(' · '.join(refs))
     if r.get('steps'):
@@ -163,7 +172,7 @@ def generate():
         if routes and (title==r['en'] or r.get('iroCoverage')=='partial'):
             title = (server or routes[0])['title'].removeprefix('国际服')
         titles[r['id']] = title
-        if routes or r.get('steps'):
+        if routes or r.get('steps') or r.get('iroCoverage')=='reference':
             reserve(r['id'], title)
     for r in rows:
         key, group = r['id'], r['category']

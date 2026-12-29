@@ -46,6 +46,45 @@ try:lookup('ra:map:吉芬旷野')
 except ValueError as e:assert 'gef_fild' in str(e)
 else:raise AssertionError('Ambiguous map resolved silently')
 d=read('data/acquisition.json')
+audit=read('sources/coverage.json')['lookup']
+assert not audit['missing_monsters']
+assert set(audit['monsters_without_db_record'])==set(audit['community_monsters'])|set(audit['server_monsters'])|set(audit['reference_only_monsters'])
+for key in audit['monsters_without_db_record']:
+    entry=lookup('monster:'+key)
+    assert entry['references'] and not entry['drops'] and not entry['maps']
+    if entry.get('communityStats'):
+        stats=entry['communityStats']
+        assert stats['region']=='iRO' and stats['hp']>0 and stats['level']>0
+        assert not entry['referenceOnly']
+    else:
+        assert entry['referenceOnly'] and entry['level'] is None
+assert lookup('monster:2040')['name']=='Tirfing R'
+assert lookup('monster:2040')['references'][0]['correctedTo']=='2240'
+assert lookup('monster:2040')['renewalComparison']['name']==lookup('ra:monster:2040')['record']['Name']
+assert lookup('monster:神秘昆虫')['id']=='2985'
+assert lookup('monster:20361')['name']=='Dolor'
+from npc_tools import guide_search
+corrections=read('content/casualro/monster-encounters.json')['corrections']
+guides={r['id']:r for r in read('data/catalog.json')}
+for old,rule in corrections.items():
+    key=rule['target']
+    for slug in rule['pages']:
+        targets=guides['iro.link.'+slug]['facts']['entities']['monster']
+        assert old not in targets and key in targets,(slug,old)
+    if old not in ('2040','20361'):
+        assert lookup('monster:'+old)==query(d,'monster:'+key),old
+assert {x['id'] for x in guide_search('Terra_Gloria',1)[0]['monsterCorrections']}=={'3626','3628'}
+for key in audit['server_monsters']:
+    mob=lookup('monster:'+key)['casualRO']
+    assert mob['spawns'] and not mob['liveVerified']
+    assert mob==lookup('ra:monster:'+key)['casualRO']
+assert {s['kind'] for s in lookup('monster:20521')['casualRO']['spawns']}=={'map'}
+assert {s['kind'] for s in lookup('monster:20536')['casualRO']['spawns']}=={'summon'}
+assert audit['reference_only_monsters']==['3453','3731','3971','21382']
+for key in audit['reference_only_monsters']:
+    assert lookup('monster:'+key)['casualRO']['reserved']
+assert lookup('item:3')['unidentified']
+assert '传送至' in find_npc('back_bgroomb01a','bat_room')['rows'][0]['name_zh']
 for i,v in d['items'].items():
     if 'recipe' in v:
         assert lookup('item:'+i)==query(d,'item:'+i),i
