@@ -164,6 +164,8 @@ def populate(c,guides=None):
         c.execute('INSERT INTO reward VALUES(?,?,?,?)',(n,r['kind'],r['key'],pack(r)))
         c.executemany('INSERT INTO reward_link VALUES(?,?,?)',
                       [(i,role,n) for role,ids in r['links'].items() for i in ids])
+    from item_details import index_items
+    index_items(c)
     openers={}
     prefixes={}
     candidates={}

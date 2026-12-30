@@ -196,10 +196,13 @@ globalThis.wikiLayers=(()=>{
       const variant=group==='mobs'?variantLabel(id):egg&&variantLabel(egg[0])
       if(variant)hint.unshift(variant)
       if(egg)hint.push(zh('全国','Dex')+' #'+String(egg[1]).padStart(4,'0'),zh('魔物','Mob')+' #'+egg[0])
+      if(r.card)hint.push(r.card.slot,zh('全国','Dex')+' #'+String(r.card.dex).padStart(4,'0'),r.card.theme)
       const english=group==='npcs'?({gate:'Dimension gate',guide:'Travel guide',supplies:'Supplies'})[id.split('-')[0]]:r.alias
       const row=[group,'CasualRO',r.name,id,hint.join(' · '),{pokemon:r},'',english]
       const maps=r.links.filter(l=>['栖息地','活动地点'].includes(l[0])).map(l=>l[2]+' '+wikiPokemon.maps[l[2]].name)
       const aliases=egg?['精灵蛋','egg',egg[2],wikiPokemon.mobs[egg[0]].name]:[]
+      if(r.card)aliases.push(r.name.replace(/[\[\]]/g,''),...r.card.effects)
+      if(r.description)aliases.push(...r.description)
       terms.set(row,[id,r.name,r.alias,r.types,english,...hint,...maps,...aliases].join(' ').toLowerCase())
       return row
     })
@@ -238,7 +241,22 @@ globalThis.wikiLayers=(()=>{
     add(head,'span',(r.world===0?modes.ro:modes.pokemon)+' · DLC 0307','tag')
     add(head,'h2',titles(row))
     add(head,'p',(group==='npcs'?'':'#'+id+' · ')+hint,'muted')
+    if(r.description){
+      const info=add(detail,'section','','pokeEffects')
+      const heading=add(info,'h3',zh('道具说明','Item description'))
+      if(r.properties.Weight!=null)add(heading,'small',zh('重量 ','Weight ')+r.properties.Weight/10)
+      for(const line of r.description)add(info,'p',line)
+      add(info,'small',zh('本服配置与客户端说明','Server data and Chinese client'))
+    }
     if(group==='items'&&r.kind==='卡片'){
+      if(r.card){
+        const info=add(detail,'section','','pokeEffects')
+        const heading=add(info,'h3',zh('卡片效果','Card effects'))
+        add(heading,'small',zh('重量 ','Weight ')+r.properties.Weight/10)
+        const effects=add(info,'ul','')
+        for(const line of r.card.effects)add(effects,'li',line)
+        add(info,'small',zh('本服装备效果 · 已核对客户端说明','Server effects · checked against the Chinese client'))
+      }
       const art=dexPicture(detail,'cards',id,false)
       art.querySelector('img').alt=titles(row)
     }

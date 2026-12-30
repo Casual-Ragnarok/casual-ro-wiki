@@ -141,7 +141,33 @@ def read_pool(f,seen):
         seen.add(key)
         yield key,offset,body,block
 
-def process(client,rows,apply):
+def direct_use(row,rows,labels):
+    """Describe complete, unconditional consumable scripts without evaluating them."""
+    if row['Type'] not in ('Usable','Healing','Cash','DelayConsume','Delayconsume'):
+        return ''
+    script=re.sub(r'/\*.*?\*/','',row.get('Script',''),flags=re.S).strip()
+    if not script:return ''
+    if fx:=effect(dict(row,Script=script)):return fx
+    if script=='item_reform();':return '使用后打开装备改造界面。'
+    if re.fullmatch(r'getgroupitem\(IG_\w+\);',script):
+        return '使用后按本服道具组配置发放奖励。'
+    awards=[]
+    for cmd in script.rstrip(';').split(';'):
+        m=re.fullmatch(r'(getitem|getitembound|rentitem)\s+(\d+),\s*(\d+)(,\s*Bound_Account)?',cmd.strip())
+        if not m or (m[1]=='getitembound')!=bool(m[4]):return ''
+        key=int(m[2])
+        if key not in rows:return ''
+        text=f"{labels.get(str(key)) or rows[key]['Name']} #{key}"
+        if m[1]=='rentitem':
+            seconds=int(m[3])
+            duration=f'{seconds//3600} 小时' if seconds%3600==0 else f'{seconds} 秒'
+            text+=f'（租用 {duration}）'
+        else:
+            text+=' ×'+m[3]+('（账号绑定）' if m[4] else '')
+        awards.append(text)
+    return '使用后获得'+'、'.join(awards)+'。'
+
+def process(client,rows,apply,wiki_only=False):
     seen=set();summary=collections.Counter();out={};edits=[];review=[];pending={}
     conflicts=[];complex_ids=[]
     labels=json.loads((ROOT/'sources/zh-CN/items.json').read_text('utf8'))
@@ -155,7 +181,8 @@ def process(client,rows,apply):
             row=rows[key]; string=list(QUOTED.finditer(body))
             name=re.search(r'\bidentifiedDisplayName\s*=\s*"([^"]*)"',block)
             label=name[1] if name else ''
-            if f.name.lower()!='iteminfo.lua' and label not in (labels.get(str(key)),row['Name']):
+            if f.name.lower()!='iteminfo.lua' and (not label or label.casefold() not in
+                    (labels.get(str(key),'').casefold(),row['Name'].casefold())):
                 conflicts.append([key,label,row['Name'],f.name])
                 continue
             fx=effect(row)
@@ -272,7 +299,8 @@ def process(client,rows,apply):
                             pos=offset+u.start(1)-before.start(1)
                             updates.append((pos+m.start(1),pos+m.end(1),lines[j]))
                     edits.append([key,label,m[1],lines[j]])
-            desc=[tidy(v) for v in extra+lines if tidy(v)]
+            visible=[m[1] for m in string] if wiki_only else extra+lines
+            desc=[tidy(v) for v in visible if tidy(v)]
             if changed:summary.update(changed);summary['changedItems']+=1
             if fx and not any(fx in v for v in desc):review.append([key,label,fx])
             out[str(key)]={'description':desc,'effect':fx}
@@ -293,22 +321,30 @@ def process(client,rows,apply):
     for name,records in [('changes',edits),('review',review)]:
         (logs/f'item-{name}.json').write_text(json.dumps(records,ensure_ascii=False,indent=1),'utf8')
     print('conflicts',len(conflicts),'complex',len(complex_ids))
-    if apply:
+    if apply or wiki_only:
         for key in set(rows)-seen:
             row=rows[key]
             if fx:=effect(row):out[str(key)]={'description':[],'effect':fx}
             elif stats:=fixed_bonus(row):out[str(key)]={'description':[],'bonus':stats}
+        for key,row in rows.items():
+            current=out.get(str(key))
+            if current and any(current.values()):continue
+            if fx:=direct_use(row,rows,labels):
+                out[str(key)]={'description':[],'effect':fx}
         report={'revision':REV,'poolFilesMissing':[x.name for x in pools(client) if not x.exists()],
                 'missingClientIds':sorted(set(rows)-seen),'checkIdentity':conflicts,'checkEffects':review,'manualScriptIds':sorted(complex_ids)}
         (ROOT/'sources/item-review.json').write_text(json.dumps(report,ensure_ascii=False,indent=1)+'\n','utf8',newline='\n')
-        for f,data in pending.items():
-            subprocess.run([str(client/'bin/lua/luac.exe'),'-p','-'],input=data,check=True)
-        for f,data in pending.items():f.write_bytes(data)
+        if apply:
+            for f,data in pending.items():
+                subprocess.run([str(client/'bin/lua/luac.exe'),'-p','-'],input=data,check=True)
+            for f,data in pending.items():f.write_bytes(data)
         (ROOT/'sources/item-descriptions.json').write_text(json.dumps(out,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n','utf8',newline='\n')
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('server',type=Path)
     parser.add_argument('client',type=Path)
-    parser.add_argument('--apply',action='store_true')
+    mode=parser.add_mutually_exclusive_group()
+    mode.add_argument('--apply',action='store_true')
+    mode.add_argument('--wiki-only',action='store_true',help='Refresh Wiki sources without changing client files')
     args=parser.parse_args()
-    process(args.client,database(args.server),args.apply)
+    process(args.client,database(args.server),args.apply,args.wiki_only)

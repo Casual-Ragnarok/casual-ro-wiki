@@ -85,6 +85,12 @@
 .pokeLinks .pokeHatch .thumb{width:68px;height:68px}
 .pokeCard{display:grid;margin:16px auto;width:min(300px,100%);aspect-ratio:3/4;overflow:hidden}
 .pokeCard img{display:block;width:100%;height:auto}
+.pokeEffects{background:#fcf5f8;border:1px solid #efdae4;border-radius:12px;padding:14px 16px;margin-top:16px}
+.pokeEffects h3{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0;font-size:16px}
+.pokeEffects small{color:#80586d;font-size:13px;font-weight:400}
+.pokeEffects ul{margin:8px 0;padding-left:1.2em;font-size:15px;line-height:1.8;font-variant-numeric:tabular-nums}
+.pokeEffects li::marker{color:#b74b78}
+.pokeEffects p{font-size:15px;line-height:1.65;margin:7px 0;overflow-wrap:anywhere}
 .profile:has(.portrait){display:flow-root}
 .pokeCode{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
 #mapLayers button[hidden]{display:none}

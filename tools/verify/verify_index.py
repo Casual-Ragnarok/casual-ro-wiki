@@ -14,6 +14,21 @@ with closing(connect()) as c:
     assert not c.execute("select distinct mob from spawns where src='ra' except select id from records where src='ra' and kind='monster'").fetchall()
     assert not c.execute("SELECT DISTINCT code FROM world_map EXCEPT SELECT code FROM map_label WHERE zh<>''").fetchall()
 from npc_tools import find_npc, transfers, item_sources
+from pokemon_tools import pokemon_search
+from pokemon_cards import describe
+cards=[]
+cursor=0
+while cursor is not None:
+    page=pokemon_search('卡片','items',limit=6,offset=cursor)
+    cards.extend(row for row in page['rows'] if row['kind']=='卡片')
+    cursor=page['next_offset']
+assert len(cards)==len({row['card']['dex'] for row in cards})==708
+for row in cards:
+    assert row['card']['effects']==describe(row['properties']['Script']),row['name']
+assert pokemon_search('皮卡丘卡片','items')['rows'][0]['card']['slot']=='鞋子'
+assert pokemon_search('卡片 移动速度','items')['total']==2
+assert '对风属性目标物理伤害 +12%' in pokemon_search('1530148','items')['rows'][0]['card']['effects']
+assert '受到治疗技能恢复量 +8%' in pokemon_search('1531350','items')['rows'][0]['card']['effects']
 assert lookup('ra:map:普隆德拉')==lookup('ra:map:Prontera.rsw')
 assert lookup('ra:map:普隆德拉')['npc_and_portal_count']>100
 assert lookup('map:普隆德拉')['shops']==lookup('map:prontera')['shops']

@@ -37,13 +37,15 @@ globalThis.wikiItems=(()=>{
    const note=(cn,eg)=>add(box,'small',en?eg:cn,'itemHint')
    const labels=desc.filter(s=>!/^((道具)?重量|要求等级|装备等级|攻击力?|防御力?|武器等级|防具等级)\s*[:：]\s*(无|[\d.]+)$/.test(s))
    const stats=Object.entries(item.bonus||{}).map(([key,value])=>key.replace('%','')+' '+(value>=0?'+':'')+value+(key.endsWith('%')?'%':''))
-   if(labels.length||effect||stats.length){
+   const server=item.server||[]
+   if(labels.length||effect||stats.length||server.length){
     title('道具介绍', 'Description · Chinese client')
     const first=add(box,'div','','itemText')
     if(stats.length)add(first,'strong',stats.join(' · '))
     const normalize=s=>s.toUpperCase().replace(/MHP/g,'MAXHP').replace(/MSP/g,'MAXSP').replace(/[.。\s]/g,'')
     const lines=labels.filter(line=>!line.split(/[,，]/).every(t=>stats.some(stat=>normalize(t)===normalize(stat)))).map(s=>effect?s.replace(effect,'').trim():s).filter(Boolean)
     if(effect)add(first,'strong',effect)
+    for(const text of server)add(first,'p',text)
     for(const text of lines.slice(0,3))add(first,'p',text)
     if(lines.length>3){
      const more=add(first,'details')
@@ -51,7 +53,9 @@ globalThis.wikiItems=(()=>{
      for(const text of lines.slice(3))add(more,'p',text)
     }
     if(stats.length)note('固定加成取自装备脚本，套装效果另计。','Fixed script bonuses only. Set effects are separate.')
-    if(state==='manual')note('客户端说明，复杂脚本效果待核对。','Client text. Script effects pending review.')
+    if(state==='manual'&&labels.length)note('客户端说明，复杂脚本效果待核对。','Client text. Script effects pending review.')
+    if(!labels.length)note('来源为 rAthena 复兴版配置。','Source: rAthena Renewal.')
+    if(state==='conflict')note('客户端同号道具名称不同，未引用其介绍。','Client item name differs. Client text omitted.')
    }else if(state==='conflict')note('客户端同号道具名称不同，暂不引用介绍。','Client item identity pending review.')
    else note('客户端暂无可用介绍。','No client description available.')
    if(item.cooldown>0)note('使用冷却 '+item.cooldown/1000+' 秒','Cooldown '+item.cooldown/1000+' s')

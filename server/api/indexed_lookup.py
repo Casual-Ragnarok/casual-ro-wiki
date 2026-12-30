@@ -40,6 +40,13 @@ def ra(c,term):
     if kind=='item':
         from equipment import preview
         out['use']=preview(c,record)
+        info=json.loads(c.execute('SELECT body FROM item_text WHERE id=?',(i,)).fetchone()[0])
+        if info['desc']:
+            out['client_description']=info['desc']
+            out['client_review']=info['state']
+        if info.get('server'):out['server_notes']=info['server']
+        if info['effect']:out['script_effect']=info['effect']
+        if info['bonus']:out['fixed_bonus']=info['bonus']
     if kind=='skill':
         if i==147:
             out['crafting']=dict(guide_search=arrow_recipes.TITLE,rule=arrow_recipes.RULE,file=arrow_recipes.FILE)

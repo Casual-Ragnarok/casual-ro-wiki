@@ -4,11 +4,65 @@ import re
 from pathlib import Path
 
 import yaml
+from pokemon_cards import card_details, POOL
+from item_descriptions import read_pool, QUOTED, tidy, effect
 
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def export_pokemon(dlc, data, monsters):
+def item_descriptions(dlc, client, rows, pets, monsters):
+    """Read the identified text, using the actual pet form and RA rules for each egg."""
+    by_id = {r['Id']:r for r in rows if r['Type']!='Card'}
+    items = {r['AegisName']:r for r in rows}
+    by_egg = {pet['EggItem']:pet for pet in pets.values()}
+    mob_ids = {r['AegisName']:r['Id'] for r in monsters.values()}
+    rules = (dlc.parents[2]/'src/map/pokemon_pet_data.hpp').read_text('utf8')
+    moves = {int(key):re.findall(r'(\d+), u8"([^"]+)"',body)
+             for key,body in re.findall(r'^\s*\{(\d+), \d+, \d+, \d+, \{\{(.+)$',rules,re.M)}
+    special = {(int(a),int(b)) for a,b in re.findall(r'\{(\d+), (\d+)\}',rules.split('pokemon_special_evolutions[] = {',1)[1])}
+    out = {}
+    for key,_,body,block in read_pool(client/POOL,set()):
+        if key not in by_id:
+            continue
+        row = by_id[key]
+        name = re.search(r'\bidentifiedDisplayName\s*=\s*"([^"]*)"',block)
+        lines = [tidy(s) for s in QUOTED.findall(body) if tidy(s)]
+        if not name or name[1]!=row['Name'] or not lines:
+            raise ValueError(('宝可梦道具说明不匹配',key))
+        if row['Type']=='Petegg':
+            pet = by_egg[row['AegisName']]
+            mob = mob_ids[pet['Mob']]
+            attacks = moves[mob]
+            if not attacks or '招式：'+'/'.join(s for n,s in attacks) not in lines or (
+                    '招式解锁亲密度：'+'/'.join(n for n,s in attacks) not in lines):
+                raise ValueError(('招式或解锁亲密度不一致',key))
+            if (pet.get('CaptureRate',0)>0)!=any(s.startswith(('可野外捕获','可在活动期间捕获')) for s in lines):
+                raise ValueError(('捕获条件不一致',key))
+            text = [s for s in lines if s.startswith('野外限定')]
+            text.append('招式（解锁亲密度）　'+'、'.join(f'{s}（{n}）' for n,s in attacks))
+            text.append('用洛托姆图鉴孵化，喂食'+items[pet['FoodItem']]['Name']+'。亲密度达到 600 后可助战。')
+            text.extend(s.split('；')[0].rstrip('。')+'。' for s in lines if s.startswith(('可野外捕获','可在活动期间捕获','无法野外捕获')))
+            if pet.get('Evolution'):
+                text.append('进化前请卸下宠物装备。')
+            for route in pet.get('Evolution',[]):
+                target = items[pets[route['Target']]['EggItem']]
+                cost = '、'.join(items[r['Item']]['Name']+' ×'+str(r['Amount']) for r in route['ItemRequirements'])
+                required = 1000 if (mob,mob_ids[route['Target']]) in special else 910
+                text.append(f"亲密度 {required} → {target['Name']} #{target['Id']}（{cost}）")
+            lines = text
+        else:
+            # The four costume entries print raw Weight (tenths) in the client.
+            lines = [re.sub(r'\s*重量\s*[:：]\s*\d+(?:\.\d+)?$','',s) for s in lines]
+            lines = [s for s in lines if s]
+            if fx:=effect(row):
+                lines = [fx,*lines]
+        out[str(key)] = lines
+    if len(out)!=len(by_id):
+        raise ValueError(('缺少宝可梦道具说明',set(map(str,by_id))-out.keys()))
+    return out
+
+
+def export_pokemon(dlc, data, monsters, patch):
     def text(name):
         return (dlc / name).read_text('utf-8-sig')
 
@@ -33,9 +87,13 @@ def export_pokemon(dlc, data, monsters):
 
     item_types = dict(Petegg='宠物蛋', Card='卡片', Usable='消耗品', Etc='材料', Armor='防具', Petarmor='宠物装备', Healing='恢复道具')
     items = {}
-    for i in db('item'):
+    item_rows = db('item')
+    cards = card_details(item_rows,patch,active=True)
+    for i in item_rows:
         props = {k:i[k] for k in ('Script','Trade','Weight','EquipLevelMin','Slots') if k in i}
         items[i['AegisName']] = add('items', i['Id'], i['Name'], item_types[i['Type']], alias=i['AegisName'], properties=props)
+        if i['Type']=='Card':
+            catalog['items'][str(i['Id'])]['card'] = cards[str(i['Id'])]
     drops = {d['Item'] for m in monsters.values() for d in m.get('Drops',[])}
     needed = drops-items.keys()
     labels = names('items')
@@ -47,6 +105,8 @@ def export_pokemon(dlc, data, monsters):
             if i['AegisName'] in needed:
                 items[i['AegisName']] = add('base', i['Id'], labels.get(str(i['Id']),i['Name']), '通用道具')
     pets = {p['Mob']:p for p in db('pet')}
+    for key,lines in item_descriptions(dlc,patch,item_rows,pets,monsters).items():
+        catalog['items'][key]['description']=lines
     forms = {m['AegisName']:add('mobs',key,alias=m['AegisName'],**data['species'][key],
             stats={k:m[k] for k in ('Level','Hp','Defense','MagicDefense','BaseExp','JobExp')}) for key,m in monsters.items()}
     maps = names('maps')

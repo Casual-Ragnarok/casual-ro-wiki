@@ -153,6 +153,29 @@ def pokemon_data(name):
 
 eggs=pokemon_data('pokemon_eggs.js')
 dex=pokemon_data('pokemon.js')
+from pokemon_cards import card_details
+cards=card_details(items.values(),db.parent/'client')
+if len(sys.argv)>2:
+    assert cards==card_details(items.values(),Path(sys.argv[2]),active=True)
+assert cards.keys()=={k for k,r in dex['items'].items() if r['kind']=='卡片'}
+for key,info in cards.items():
+    record=dex['items'][key]
+    original=items[record['alias']]
+    assert str(original['Id'])==key and original['Name']==record['name'],key
+    assert record['card']==info and record['properties']['Script']==original['Script'],key
+    assert record['properties']['Weight']==original['Weight'],key
+print(len(cards),'DLC cards,',sum(len(c['effects']) for c in cards.values()),'effects checked against RA and client')
+from import_pokemon import item_descriptions
+def descriptions(client):
+    return item_descriptions(db.parent,client,items.values(),{p['Mob']:p for p in pets},
+                             {m['Id']:m for m in mobs.values()})
+details=descriptions(db.parent/'client')
+if len(sys.argv)>2:
+    assert details==descriptions(Path(sys.argv[2]))
+assert set(details)|set(cards)==dex['items'].keys()
+for key,lines in details.items():
+    assert lines and dex['items'][key]['description']==lines,key
+print(len(details),'egg and item descriptions checked against DLC 0307')
 assert len(eggs)==len(pets)==len({p['EggItem'] for p in pets})
 for pet in pets:
     item=items[pet['EggItem']]

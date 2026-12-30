@@ -172,7 +172,7 @@ def build(dlc, patch, grf, client=None):
             world[code]['art']=code
     from import_pokemon import export_pokemon
     data = dict(custom=custom, pokemon=world, species=species)
-    export_pokemon(dlc, data, monsters)
+    export_pokemon(dlc, data, monsters, patch)
     (ROOT/'data/dimensions.js').write_text('globalThis.wikiDimensions='+json.dumps(
         data, ensure_ascii=False, separators=(',',':'))+';\n','utf8',newline='\n')
     print(len(custom),len(world),len(species),Counter(species[s[0]]['kind'] for r in world.values() for s in r['spawns']))

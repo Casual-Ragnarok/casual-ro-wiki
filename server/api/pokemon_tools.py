@@ -20,7 +20,10 @@ def index_pokemon(c):
     for group,rows in data.items():
         for key,record in rows.items():
             links = record.pop('links')
-            text = ' '.join([key]+[str(v) for k,v in record.items() if k not in ('stats','properties')])
+            text = ' '.join([key]+[str(v) for k,v in record.items() if k not in ('stats','properties','card')])
+            if card:=record.get('card'):
+                text += ' '+' '.join([record['name'].replace('[','').replace(']',''),card['slot'],
+                                      card['theme'],*card['effects']])
             for rel,target,ref,note in links:
                 if ref not in data[target]:
                     raise ValueError((group,key,rel,ref))
@@ -39,7 +42,7 @@ def index_pokemon(c):
 
 def pokemon_search(query:str='',group:str='all',map_name:str='',limit:int=3,offset:int=0,
                    relation:str='',link_offset:int=0):
-    """宝可梦世界按名称、编号查 mobs 形态、items 道具、eggs 精灵蛋（名称、全国编号、魔物编号或蛋编号）、npcs 服务、maps 地图或 base 通用掉落。map_name 填次元地图代码。relations 列出可查关系，relation 可指定栖息地、进化为、购买地点、掉落等。world=0 为原世界入口，1 为次元。"""
+    """宝可梦世界按名称、编号查 mobs 形态、items 道具、eggs 精灵蛋（名称、全国编号、魔物编号或蛋编号）、npcs 服务、maps 地图或 base 通用掉落。items 可查“皮卡丘卡片”或“卡片 移动速度”，card.slot 为镶嵌部位，card.effects 为按本服脚本核对的客户端效果。map_name 填次元地图代码。relations 列出可查关系，relation 可指定栖息地、进化为、购买地点、掉落等。world=0 为原世界入口，1 为次元。"""
     if group not in ('all','items','mobs','npcs','maps','base','eggs') or len(query)>80 or len(map_name)>40 or len(relation)>24:
         raise ValueError('无效的宝可梦查询')
     where,args = ['1'],[]
