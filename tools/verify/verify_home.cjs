@@ -97,7 +97,9 @@ async function test(lang){
   assert(run("matches[0][3]==='0206'&&matches[0][5].奖励.includes('129 P 点')"))
   dom.q.value='精灵蛋图鉴';await run('render()')
   assert(run("matches.length===1&&matches[0][6]==='eggs.html'&&matches[0][2]==='宝可梦世界 · 精灵蛋图鉴'"))
-  for(const dlc of ['0307','0308','0208']){
+  dom.q.value='鲸鲨';await run('render()')
+  assert(run("matches.some(r=>r[3]==='0215'&&r[5].步骤.some(s=>s.includes('北桥海湾区')&&s.includes('鲸鲨')))"))
+  for(const dlc of ['0307','0308','0208','0215']){
     dom.q.value=dlc;await run('render()')
     assert(run("matches.some(r=>r[0]==='local'&&r[3]===q.value&&r[5].步骤.length>=3)"))
   }

@@ -83,6 +83,21 @@ def publish_guides(rows, local_guides, write):
     for _, _, name, code, _, fields, link, _ in local_guides:
         if link=='eggs.html':
             groups['随缘仙境'].append(f'<li><a href="../eggs.html">{escape(name)}</a> <small>本服宠物库</small></li>')
+        if code=='0215':
+            sections = []
+            shortcuts = []
+            for i,step in enumerate(fields['步骤'],1):
+                heading,_,text = step.split('. ',1)[-1].partition('\n')
+                label = heading.split(' · ')[0]
+                if label in ('北桥渔夫','晶灵工作服务员','北桥鱼饵概率') or label.endswith('区'):
+                    shortcuts.append(f'<a href="#step-{i}">{escape(label)}</a>')
+                lines = escape(text).replace('\n','<br>')
+                sections.append(f'<section id="step-{i}"><h2>{escape(heading)}</h2><p>{lines}</p></section>')
+            body = (f'<small>随缘仙境 · {escape(fields["来源"])}</small>'
+                    f'<p>{escape(fields["条件"])}</p><p>{escape(fields["奖励"])}</p>'
+                    + '<nav aria-label="钓鱼攻略章节">' + '　'.join(shortcuts) + '</nav>'
+                    + ''.join(sections) + ''.join('<p>'+escape(tip)+'</p>' for tip in fields['提示']))
+            article('fishing.html','随缘仙境',name,'本服脚本配置',fields['奖励'],body)
         if code != '0206':
             continue
         steps = ''.join('<li>' + escape(step.split('. ', 1)[-1]).replace('\n', '<br>') + '</li>'

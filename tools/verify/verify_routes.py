@@ -42,6 +42,11 @@ for path, digest in points['reviewed'].items():
     script = (server/path).read_text('utf-8-sig')
     if hashlib.sha256(script.encode()).hexdigest() != digest:
         raise SystemExit('请重新核对转生筹款攻略和脚本 ' + path)
+fishing = json.loads((ROOT/'content/casualro/fishing.json').read_text('utf8'))
+for path, digest in fishing['reviewed'].items():
+    script = (server/path).read_text('utf-8-sig')
+    if hashlib.sha256(script.encode()).hexdigest() != digest:
+        raise SystemExit('请重新核对钓鱼攻略和渔获表 ' + path)
 rows = json.loads((ROOT/'data/catalog.json').read_text(encoding='utf8'))
 routes = [w for row in rows for w in row.get('walkthroughs',[])
           if w['source'].startswith(('本服流程','rAthena 复兴版'))]
