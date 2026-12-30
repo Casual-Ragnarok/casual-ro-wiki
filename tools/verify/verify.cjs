@@ -26,6 +26,10 @@ dom.q.value='item:523';dom.mode.value='结构数据';dom.q.oninput()
 assert(dom.results.children.some(el=>el.children[1].textContent==='十字军转职'))
 dom.mode.value='';dom.q.value='';dom.cat.value='四转';dom.cat.oninput();dom.more.onclick();assert.equal(dom.results.children.length,20)
 dom.cat.value='';dom.mode.value='外链';dom.mode.oninput();dom.more.onclick();assert.equal(dom.results.children.length,Math.min(36,JSON.parse(fs.readFileSync(__dirname+'/../../data/catalog.json','utf8')).filter(r=>r.mode==='外链').length))
+dom.mode.value='';dom.q.value='仙境传说章节图';dom.q.oninput()
+assert.equal(dom.results.children.length,1)
+assert.equal(dom.results.children[0].children[1].textContent,'章节总览')
+assert(dom.results.children[0].children.some(e=>e.href==='episodes.html'&&e.children[0]?.src.startsWith('assets/iro/')))
 console.log('Offline search smoke checks passed')
 
 dom.mode.value=dom.cat.value=dom.src.value=''

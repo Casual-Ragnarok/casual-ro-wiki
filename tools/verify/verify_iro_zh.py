@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'tools/build'))
 from iro_zh import ARTIFACT, HAN, TECHNICAL
 
-CELL = re.compile(r'<(td|p|h[1-6]|figcaption)>(.*?)</\1>', re.S)
+CELL = re.compile(r'<(td|p|h[1-6]|figcaption)(?: rowspan="\d+")?>(.*?)</\1>', re.S)
 ORIGINAL = re.compile(r'<small>.*?</small>', re.S)
 TAG = re.compile(r'<[^>]*>')
 CODE = re.compile(r'^(?:var|let|const) \w+ = ')

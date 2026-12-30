@@ -296,7 +296,8 @@ def build():
     write_catalog(ROOT/'data/catalog.json',raw)
     template=(ROOT/'web/template.html').read_text(encoding='utf-8')
     from localize import guide_rows
-    inline=json.dumps(guide_rows(rows,recipes),ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+    import episode_timeline
+    inline=json.dumps(episode_timeline.merge_guides(guide_rows(rows,recipes)),ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     write_catalog(ROOT/'guides.html',template.replace('/*RECORDS*/',inline))
     print(len(rows),'records,',sum(r['mode']=='摘要' for r in rows),'summaries,',sum(r['mode']=='结构数据' for r in rows),'structured',sum(r['mode']=='目录索引' for r in rows),'outlines')
     import portal

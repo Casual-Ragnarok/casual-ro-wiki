@@ -8,6 +8,26 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT/'content/casualro/episodes.json'
 
 
+OVERVIEW = 'iro.link.Episode'
+BANNER = 'iro.link.Episode_Ragnarok'
+
+
+def reference(by_id):
+    image, = by_id[BANNER]['facts']['images']
+    return dict(banner=image['local'], credit=image['link'], reading=by_id[OVERVIEW]['reading']['path'])
+
+
+def merge_guides(rows):
+    # Keep the two source IDs in the MCP catalogue, but publish one reading entry.
+    by_id = {r['id']:r for r in rows}
+    overview = by_id[OVERVIEW]
+    overview['episode'] = reference(by_id)
+    overview['category'] = 'EP 章节'
+    overview['aliases'] = list(dict.fromkeys([*overview['aliases'], '仙境传说章节图',
+                                              by_id[BANNER]['zh'], by_id[BANNER]['title']]))
+    return [r for r in rows if r['id'] != BANNER]
+
+
 def chronology():
     return json.loads(DATA.read_text('utf8'))
 
@@ -52,8 +72,10 @@ def portal_rows():
                ' · '.join(aliases(row)),details,'episodes.html#'+code,code+' · '+row['en']]
 
 
-def render():
+def render(ref=None):
     from pages_seo import metadata
+    if ref is None:
+        ref = reference({r['id']:r for r in json.loads((ROOT/'data/catalog.json').read_text('utf8'))})
     data = chronology()
     releases = sum(len(r['events']) for r in data['chapters'])
     parts, nav = [], []
@@ -82,6 +104,8 @@ def render():
 {more}<footer>本服收录 · {escape(row['package'])}<a href="#top">回到年表 ↑</a></footer></div>
 </article>""")
     template = (ROOT/'web/episodes.html').read_text('utf8')
+    for key, value in ref.items():
+        template = template.replace('<!--'+key.upper()+'-->', escape(value))
     head = metadata('episodes.html','EP 章节时间线 · 随缘仙境百科',
                     '从公测到世界树之歌，按韩服更新顺序查阅 EP00 至 EP21、CH01 和 CH02 的故事、本服任务入口和关联攻略。')
     return (template.replace('<!--META-->',head).replace('<!--NAV-->',''.join(nav))

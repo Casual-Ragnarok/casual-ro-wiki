@@ -27,6 +27,12 @@ input,select{border:0;background:white;min-width:0}input{flex:1;padding:8px}sele
 .bar{margin:26px 0 14px}.bar h2{font-size:19px}.bar span,.muted,.foot{font-size:13px;color:#8c798b}.bar button{margin-left:auto;color:#ab476d}
 .grid{display:grid;grid-template-columns:minmax(305px,1fr) minmax(300px,1.13fr);gap:20px;align-items:start}
 #browse[hidden],#overview[hidden]{display:none}
+#episodeIntro:not([hidden]){display:flex;align-items:center;gap:14px 24px;flex-wrap:wrap;padding:14px;margin-bottom:16px;background:white;border:1px solid #ede3e9;border-radius:18px}
+#episodeIntro img{display:block;width:100%;height:auto;border-radius:10px}
+#episodeIntro>a{flex:1 1 245px;max-width:360px}
+#episodeIntro div{flex:2 1 280px;font-size:14px}
+#episodeIntro b{display:block;font-size:18px}
+#episodeIntro div a{display:inline-block;margin:5px 14px 0 0;text-decoration:underline;text-underline-offset:3px}
 .stats,.directories{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .stats a{position:relative;overflow:hidden;border-radius:17px;padding:20px;background:var(--tint);color:var(--ink)}
 .stats b{display:block;font:700 clamp(26px,2.45vw,38px)/1.25 system-ui;letter-spacing:-1px;color:#44354a;margin-top:6px}
@@ -79,6 +85,7 @@ dd .chip{display:inline-block;background:#fff2f6;margin:3px 5px 3px 0;font-size:
 <div class="search"><input id="q" type="search" aria-label="全局搜索" placeholder="搜索道具、职业、地图、NPC 或编号"><select id="src" aria-label="资料来源"><option value="">全部来源</option><option>kRO</option><option>iRO</option><option>rAthena</option><option>CasualRO</option><option>RO321</option></select></div>
 <div class="links" id="quick"><span>常用查询</span></div></div>
 <div class="bar"><h2 id="heading"></h2><span id="count" role="status"></span><div id="mapLayers" hidden></div><div id="mapMode" hidden></div><button id="clear">清除筛选</button></div>
+<div id="episodeIntro" hidden></div>
 <div id="overview" hidden>
 <div class="stats" id="stats"></div>
 <div class="directories" id="directories"></div>
@@ -89,7 +96,7 @@ dd .chip{display:inline-block;background:#fff2f6;margin:3px 5px 3px 0;font-size:
 <script src="assets/wiki/index.js"></script>
 <script src="web/pictures.js"></script>
 <script src="web/lang.js"></script>
-<script>const catalogue={"files":{"episodes":["episodes-0.js"],"events":["events-0.js"],"instances":["instances-0.js"],"items":["items-0.js","items-1.js","items-2.js","items-3.js","items-4.js","items-5.js","items-6.js","items-7.js","items-8.js","items-9.js","items-10.js","items-11.js","items-12.js","items-13.js","items-14.js","items-15.js","items-16.js","items-17.js","items-18.js","items-19.js","items-20.js","items-21.js","items-22.js","items-23.js"],"jobs":["jobs-0.js"],"local":["local-0.js"],"maps":["maps-0.js"],"mobs":["mobs-0.js","mobs-1.js"],"npcs":["npcs-0.js","npcs-1.js","npcs-2.js","npcs-3.js","npcs-4.js","npcs-5.js","npcs-6.js","npcs-7.js","npcs-8.js","npcs-9.js"],"quests":["quests-0.js","quests-1.js","quests-2.js"],"recipes":["recipes-0.js"],"shops":["shops-0.js"],"skills":["skills-0.js","skills-1.js"],"start":["start-0.js"]},"total":61416,"counts":{"episodes":26,"jobs":219,"quests":5356,"recipes":356,"skills":3048,"events":151,"instances":73,"start":8,"local":16,"items":35948,"mobs":3593,"shops":65,"npcs":19095,"maps":1237},"totals":{"episodes":26,"jobs":219,"quests":5356,"recipes":356,"skills":3048,"events":151,"instances":73,"start":8,"local":16,"items":29435,"mobs":2716,"shops":65,"npcs":19095,"maps":852}};</script>
+<script>const catalogue={"files":{"episodes":["episodes-0.js"],"events":["events-0.js"],"instances":["instances-0.js"],"items":["items-0.js","items-1.js","items-2.js","items-3.js","items-4.js","items-5.js","items-6.js","items-7.js","items-8.js","items-9.js","items-10.js","items-11.js","items-12.js","items-13.js","items-14.js","items-15.js","items-16.js","items-17.js","items-18.js","items-19.js","items-20.js","items-21.js","items-22.js","items-23.js"],"jobs":["jobs-0.js"],"local":["local-0.js"],"maps":["maps-0.js"],"mobs":["mobs-0.js","mobs-1.js"],"npcs":["npcs-0.js","npcs-1.js","npcs-2.js","npcs-3.js","npcs-4.js","npcs-5.js","npcs-6.js","npcs-7.js","npcs-8.js","npcs-9.js"],"quests":["quests-0.js","quests-1.js","quests-2.js"],"recipes":["recipes-0.js"],"shops":["shops-0.js"],"skills":["skills-0.js","skills-1.js"],"start":["start-0.js"]},"total":61414,"counts":{"episodes":24,"jobs":219,"quests":5356,"recipes":356,"skills":3048,"events":151,"instances":73,"start":8,"local":16,"items":35948,"mobs":3593,"shops":65,"npcs":19095,"maps":1237},"totals":{"episodes":24,"jobs":219,"quests":5356,"recipes":356,"skills":3048,"events":151,"instances":73,"start":8,"local":16,"items":29435,"mobs":2716,"shops":65,"npcs":19095,"maps":852}};const episodeRef={"banner":"assets/iro/137025d202c63845a593f8b019c6be6e2b07e6404890142713477c2387b2eb48.png","credit":"https://irowiki.org/wiki/File:Episode_Ragnarok.png","reading":"data/iro-reading/4e9808a7c15cdd3ea4df3737.html"};</script>
 <script src="web/item-details.js"></script>
 <script src="data/world.js"></script>
 <script src="web/dimensions.js"></script>

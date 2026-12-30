@@ -27,6 +27,12 @@ input,select{border:0;background:white;min-width:0}input{flex:1;padding:8px}sele
 .bar{margin:26px 0 14px}.bar h2{font-size:19px}.bar span,.muted,.foot{font-size:13px;color:#8c798b}.bar button{margin-left:auto;color:#ab476d}
 .grid{display:grid;grid-template-columns:minmax(305px,1fr) minmax(300px,1.13fr);gap:20px;align-items:start}
 #browse[hidden],#overview[hidden]{display:none}
+#episodeIntro:not([hidden]){display:flex;align-items:center;gap:14px 24px;flex-wrap:wrap;padding:14px;margin-bottom:16px;background:white;border:1px solid #ede3e9;border-radius:18px}
+#episodeIntro img{display:block;width:100%;height:auto;border-radius:10px}
+#episodeIntro>a{flex:1 1 245px;max-width:360px}
+#episodeIntro div{flex:2 1 280px;font-size:14px}
+#episodeIntro b{display:block;font-size:18px}
+#episodeIntro div a{display:inline-block;margin:5px 14px 0 0;text-decoration:underline;text-underline-offset:3px}
 .stats,.directories{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .stats a{position:relative;overflow:hidden;border-radius:17px;padding:20px;background:var(--tint);color:var(--ink)}
 .stats b{display:block;font:700 clamp(26px,2.45vw,38px)/1.25 system-ui;letter-spacing:-1px;color:#44354a;margin-top:6px}
@@ -79,6 +85,7 @@ dd .chip{display:inline-block;background:#fff2f6;margin:3px 5px 3px 0;font-size:
 <div class="search"><input id="q" type="search" aria-label="全局搜索" placeholder="搜索道具、职业、地图、NPC 或编号"><select id="src" aria-label="资料来源"><option value="">全部来源</option><option>kRO</option><option>iRO</option><option>rAthena</option><option>CasualRO</option><option>RO321</option></select></div>
 <div class="links" id="quick"><span>常用查询</span></div></div>
 <div class="bar"><h2 id="heading"></h2><span id="count" role="status"></span><div id="mapLayers" hidden></div><div id="mapMode" hidden></div><button id="clear">清除筛选</button></div>
+<div id="episodeIntro" hidden></div>
 <div id="overview" hidden>
 <div class="stats" id="stats"></div>
 <div class="directories" id="directories"></div>
@@ -89,7 +96,7 @@ dd .chip{display:inline-block;background:#fff2f6;margin:3px 5px 3px 0;font-size:
 <script src="assets/wiki/index.js"></script>
 <script src="web/pictures.js"></script>
 <script src="web/lang.js"></script>
-<script>const catalogue=/*PORTAL*/;</script>
+<script>const catalogue=/*PORTAL*/;const episodeRef=/*EPISODE*/;</script>
 <script src="web/item-details.js"></script>
 <script src="data/world.js"></script>
 <script src="web/dimensions.js"></script>

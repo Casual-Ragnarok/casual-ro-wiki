@@ -11,7 +11,7 @@ details{border-top:1px solid #f0dfe4;padding:8px 0}summary{cursor:pointer;color:
 figure{margin:10px 0;padding:8px;background:#fcf7f8}figure img{display:block;max-width:100%;margin:auto}figcaption{font-size:14px}figure a{margin-right:12px}
 .documents{margin:12px 0;padding:10px 14px;border-radius:12px;background:#fcf5f7}.documents a{display:inline-block;padding:3px 0}
 .route{border-top:1px solid #ebdce3;margin-top:14px;padding-top:14px}.route h3{margin:4px 0}.route li{padding:5px 0 5px 6px}.route li::marker{color:#a23760;font-weight:bold}.route ol{padding-left:24px}.route p{margin:0;color:#655160}.route small{color:#9c365b}article.has-route{grid-column:1/-1}
-</style><link rel="stylesheet" href="web/pictures.css"><div style="float:right;position:relative;z-index:2;margin:12px"><select id="language" aria-label="语言 / Language" style="font-size:14px;color:#944366;background:white;border:1px solid #ebccda;border-radius:10px;padding:7px 12px"><option value="zh-CN">简体中文</option><option value="en">English</option></select></div>
+.ep-banner{display:block;width:100%;max-width:600px;height:auto;margin:12px 0;border-radius:12px}</style><link rel="stylesheet" href="web/pictures.css"><div style="float:right;position:relative;z-index:2;margin:12px"><select id="language" aria-label="语言 / Language" style="font-size:14px;color:#944366;background:white;border:1px solid #ebccda;border-radius:10px;padding:7px 12px"><option value="zh-CN">简体中文</option><option value="en">English</option></select></div>
 <header><main><b>✿　CASUAL RO　 /　冒险者资料馆</b><h1>攻略书</h1><a href="index.html">← 百科首页</a>　
 <a href="lookup.html">查询道具获取途径、魔物分布与 NPC 商店 →</a><div>按职业、地图或材料查找。不同地区的任务条件可能有差异，外链需要联网阅读。</div>
 <nav><input type="search" id="q" aria-label="关键词" placeholder="搜索名称、别名、材料、地图或坐标…"><select id="src" aria-label="来源"><option value="">全部来源</option></select><select id="cat" aria-label="分类"><option value="">全部分类</option></select><select id="mode" aria-label="收录方式"><option value="">全部收录方式</option><option value="离线流程">离线流程</option><option>摘要</option><option>结构数据</option><option>目录索引</option><option>外链</option></select></nav>
@@ -44,7 +44,7 @@ function card(r){
  const a=add(results,'article','')
  add(a,'small',[r.source,r.region,r.category,r.walkthroughs?.length?(locale.en?'Walkthrough':'离线流程'):r.mode].map(locale.t).join('　·　'))
  add(a,'h2',locale.en?r.en:r.zh);if(!locale.en&&r.zh!==r.title)add(a,'small',r.title)
- if(r.aliases.length)add(a,'small',r.aliases.join(' / '))
+ if(r.aliases.length&&!r.episode)add(a,'small',r.aliases.join(' / '))
  if(r.iroRoute){
    const link=add(a,'a',locale.en?'iRO walkthrough · regional rules':'查看国际服攻略（各服条件可能不同）')
    link.href='guides.html?id='+encodeURIComponent(r.iroRoute)
@@ -62,8 +62,14 @@ function card(r){
    const link=add(a,'a',(locale.en?'Offline text & tables':r.reading.brief?'离线短条目':r.reading.zhBlocks?'离线中英对照 · 机译参考':'离线英文正文与题表')+' · r'+r.reading.revision)
    link.href=r.reading.path
  }
- if(r.id==='iro.link.Episode_Ragnarok'){
-   add(a,'small',locale.en?'The source contains only an illustration.':'原页只有一张插图，展开下方配图查看。')
+ if(r.episode){
+   const cover=add(a,'a','')
+   cover.href='episodes.html'
+   const image=add(cover,'img','')
+   image.src=r.episode.banner;image.alt='EPISODE: RAGNAROK'
+   image.className='ep-banner'
+   add(a,'a',locale.en?'Chapter timeline':'完整章节时间线').href=cover.href
+   add(a,'a',locale.en?'Banner · iRO Wiki':'横幅出处 · iRO Wiki').href=r.episode.credit
  }else if(r.iroNote){
    const notes={related:'Related quest. See the original article for other entrances.',redirect:'Same revision as the linked guide. Check the original event date.',reference:'Reference or index, not a quest.',missing:'The source contains no verified quest instructions.'}
    add(a,'small',locale.en?notes[r.iroCoverage]:r.iroNote)
@@ -206,6 +212,7 @@ function card(r){
 }
 let limit=18, generation=0
 async function render(append=false,id=null){
+ if(id==='iro.link.Episode_Ragnarok')id='iro.link.Episode'
  const ticket=++generation
  if(append!==true)limit=18
  const term=q.value.trim().toLowerCase(),words=term.split(/\s+/)

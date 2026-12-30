@@ -299,6 +299,22 @@ function page(){
   $('page').textContent=(matches.length?offset/size+1:0)+' / '+Math.ceil(matches.length/size)
   $('prev').disabled=!offset;$('next').disabled=offset+size>=matches.length
 }
+function episodeIntro(visible){
+  const box=$('episodeIntro')
+  box.hidden=!visible
+  if(!visible||box.children.length)return
+  const cover=add(box,'a','')
+  cover.href='episodes.html'
+  const image=add(cover,'img','')
+  image.src=episodeRef.banner
+  image.width=600;image.height=200
+  image.alt=en?'Episode: Ragnarok · full timeline':'仙境传说 · 完整章节时间线'
+  const links=add(box,'div','')
+  add(links,'b',en?'From open beta to Song of the World Tree':'从公测到世界树之歌')
+  add(links,'a',en?'Full timeline':'完整时间线').href=cover.href
+  add(links,'a',en?'iRO overview & skip tickets':'iRO 章节总览与跳过券').href=episodeRef.reading
+  add(links,'a',en?'Banner · iRO Wiki':'横幅出处 · iRO Wiki').href=episodeRef.credit
+}
 async function render(){
   clearTimeout(timer)
   const term=q.value.trim().toLowerCase().replace(/^#/,'')
@@ -337,6 +353,9 @@ async function render(){
   }
   const layer=category==='maps'&&globalThis.wikiLayers?.data
   globalThis.wikiAtlas?.setLayer(layer)
+  const reference=(category==='episodes'||category==='all')&&/^(?:仙境传说)?(?:章节图|章节横幅|章节总览|episode[ _]ragnarok)$/.test(term)
+  const intro=reference||(category==='episodes'&&(!term||src.value==='iRO'))
+  episodeIntro(intro)
   $('overview').hidden=!home
   $('browse').hidden=$('clear').hidden=home
   if(home){
@@ -362,6 +381,11 @@ async function render(){
   if(pokemon&&category==='items')matches=wikiLayers.filterEggs(matches)
   $('heading').textContent=t(category==='all'?(term?'搜索结果':'全部资料'):groups[category][0])
   $('count').textContent=en?matches.length.toLocaleString('en')+' entries':'共 '+matches.length.toLocaleString('zh-CN')+' 条'
+  if(intro&&!matches.length){
+    $('browse').hidden=true
+    $('count').textContent='iRO Wiki'
+    return
+  }
   offset=0;page()
   globalThis.wikiAtlas?.sync(category==='maps',term)
 }

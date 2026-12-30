@@ -26,6 +26,7 @@ def render(row, article, path, zh):
     e = escape
     from localize import guide
     title = e(guide(row)[0])
+    episode = row['id']=='iro.link.Episode'
     arrows = row['id']==arrow_recipes.PAGE
     if arrows:title='制作箭 · 配方与技能'
     credit='国际服对照资料由 iRO Wiki 社区编写' if arrows else '原文由 iRO Wiki 社区编写'
@@ -39,6 +40,11 @@ def render(row, article, path, zh):
     if zh:
         options=('本服配方','国际服中英对照','iRO English') if arrows else ('简体中文','中英对照','English')
         note='本服按 rAthena 配方计算。国际服原表产量可能不同。' if arrows else '国际服资料 · 译文含机器翻译，游戏选项请对照原文。'
+        if episode:
+            out.append('<a href="../../episodes.html">← 返回完整章节时间线</a>'
+                       '<style>td{min-width:3em}table{width:100%}tr:first-child{font-weight:bold;background:#f5e7ed}'
+                       'section:last-of-type table{min-width:38em}</style>')
+            note='国际服跳过券仅供参考，本服开放情况以游戏内为准。'
         out.append(f"""<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
 <option value="chinese">{options[0]}</option><option value="both">{options[1]}</option><option value="english">{options[2]}</option></select>
 <span>{note}</span></nav>
@@ -65,7 +71,15 @@ def render(row, article, path, zh):
             cells=text.split(' | ')
             translated=cn.split(' | ')
             if len(cells)!=len(translated):translated=['']*len(cells)
-            out.append('<tr>' + ''.join('<td>'+pair(en,z)+'</td>' for en,z in zip(cells,translated))+'</tr>')
+            # The archived text omits cells spanned from the preceding EP and ticket rows.
+            spans = {}
+            if episode and article['revision']==86574:
+                if i in (4,7): spans={0:3}
+                if i in (10,12,14): spans={0:2}
+                if i==33: spans={0:2,2:2,4:2}
+            out.append('<tr>' + ''.join(
+                (f'<td rowspan="{spans[j]}">' if j in spans else '<td>')+pair(en,z)+'</td>'
+                for j,(en,z) in enumerate(zip(cells,translated)))+'</tr>')
             continue
         if table:
             out.append('</table></section>')

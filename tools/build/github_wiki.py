@@ -180,6 +180,7 @@ def generate():
                           '## '+text(chapter['focus']), text(chapter['local']),
                           '本服收录 · '+text(chapter['package'])+'，开放情况以本服公告为准。',
                           related,link('查看完整时间线',SITE+'episodes.html#'+code)])
+    episode = next(r['episode'] for r in rows if r['id']==episode_timeline.OVERVIEW)
     titles = {}
     for r in rows:
         routes = r.get('walkthroughs', [])
@@ -192,6 +193,8 @@ def generate():
             reserve(r['id'], title)
     for r in rows:
         key, group = r['id'], r['category']
+        if key == episode_timeline.OVERVIEW:
+            continue
         title = titles[key]
         if key in names:
             add(names[key], [nav(group), *article(r, names)])
@@ -228,8 +231,14 @@ def generate():
             label = '韩服首发日期' if group=='EP 章节' else '来源'
             table = ['| 条目 | '+label+' |','| --- | --- |']
             table.extend('| '+target+' | '+label+' |' for target,label in part)
+            intro = ''
+            if group=='EP 章节':
+                src = 'https://raw.githubusercontent.com/Casual-Ragnarok/casual-ro-wiki/main/'+episode['banner']
+                intro = (f'![EPISODE: RAGNAROK]({src})\n\n'+link('完整时间线', SITE+'episodes.html')
+                         +' · '+link('iRO 章节总览与跳过券', SITE+episode['reading'])
+                         +' · '+link('横幅出处 · iRO Wiki', episode['credit']))
             add(indexes[n], [wiki('Home','百科首页')+f'　/　{text(group)} · 共 {len(entries)} 条',
-                             pagination, '\n'.join(table), pagination])
+                             intro, pagination, '\n'.join(table), pagination])
     start = [wiki(names['points'],'赚钱与转生筹款'),wiki(names['iro.link.Rebirth_Walkthrough'],'转生流程'),
              wiki(names['iro.link.WoE_Coin_Daily_Quests'],'公会币日常'),wiki(names['eggs'],'精灵蛋图鉴')]
     tools = [link('在线百科', SITE),link('攻略搜索', SITE+'guides.html'),

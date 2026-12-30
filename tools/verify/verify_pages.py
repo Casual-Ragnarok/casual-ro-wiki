@@ -48,9 +48,17 @@ for row in rows:
         assert all((SITE / img['local']).is_file() for img in images if img.get('local'))
 
 urls = [node.text for node in ElementTree.parse(SITE / 'sitemap.xml').iterfind('.//{*}loc')]
-assert len(set(urls)) == len(urls) == guides['routes'] + 6
+fixed = ['', 'guides.html', 'lookup.html', 'guides/', 'eggs.html', 'episodes.html',
+         'guides/points.html', 'guides/fishing.html']
+assert len(set(urls)) == len(urls) == guides['routes'] + len(fixed)
 base = urls[0]
-assert base+'eggs.html' in urls
+assert all(base+path in urls for path in fixed)
+ref = embedded(SITE / 'index.html', 'episodeRef')
+assert (SITE / ref['banner']).is_file() and (SITE / ref['reading']).is_file()
+assert ref['banner'] in (SITE/'episodes.html').read_text('utf8')
+assert portal['counts']['episodes'] == 24
+assert next(r['episode'] for r in rows if r['id']=='iro.link.Episode') == ref
+assert not any(r['id']=='iro.link.Episode_Ragnarok' for r in rows)
 assert (SITE/'eggs.html').read_bytes()==(ROOT/'eggs.html').read_bytes()
 assert 'href="../eggs.html"' in (SITE/'guides/index.html').read_text('utf8')
 for url in urls:
@@ -59,7 +67,11 @@ for url in urls:
     html = (SITE / path).read_text('utf8')
     assert f'<link rel="canonical" href="{url}">' in html and '<meta name="description"' in html
     if path.startswith('guides/'):
-        assert '<h1>' in html and '<li>' in html
+        assert '<h1>' in html
+        if path == 'guides/fishing.html':
+            assert '<section id="step-1">' in html and '北桥渔夫' in html
+        else:
+            assert '<li>' in html
         for link in re.findall(r'<a href="([^"]+)"', html):
             target = urljoin(url, link)
             if target.startswith(base):
