@@ -1,25 +1,28 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hindsight · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自动念咒 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.Hindsight">返回离线攻略 / Guide</a><h1>Hindsight</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/Hindsight">Source</a> · Revision 67423 · <a href="https://irowiki.org/wiki/Hindsight?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<header><a href="../../guides.html?id=iro.link.Hindsight">返回攻略</a><h1><span class="zh">自动念咒</span><small>Hindsight</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/Hindsight">原文</a> · 修订号 67423 · <a href="https://irowiki.org/wiki/Hindsight?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
 <section><table>
 <tr><td><span class="zh" lang="zh-CN">自动念咒</span><small>Hindsight</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">类型</span><small>Type:</small></td><td><span class="zh" lang="zh-CN">主动技能</span><small>Active Skill</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">技能等级</span><small>Levels:</small></td><td>10</td></tr>
+<tr><td><span class="zh" lang="zh-CN">等级</span><small>Levels:</small></td><td>10</td></tr>
 <tr><td><span class="zh" lang="zh-CN">SP 消耗</span><small>SP Cost:</small></td><td>35</td></tr>
 <tr><td><span class="zh" lang="zh-CN">固定咏唱时间</span><small>Fixed Cast Time</small></td><td><span class="zh" lang="zh-CN">3 秒</span><small>3 seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">持续时间</span><small>Duration:</small></td><td><span class="zh" lang="zh-CN">[90+(技能等级×30)]秒</span><small>[90 + (Skill Level × 30)] seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">目标</span><small>Target:</small></td><td><span class="zh" lang="zh-CN">自身</span><small>Self</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">状态图标</span><small>Status Icon</small></td><td></td></tr>
 <tr><td><span class="zh" lang="zh-CN">前置条件</span><small>Prerequisites</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">(贤者)自由铸币局版4号.</span><small>( Sage ) Free Cast Lv. 4</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">(贤者)自由铸币局版4号。</span><small>( Sage ) Free Cast Lv. 4</small></td></tr>
 </table></section>
-<p><span class="zh" lang="zh-CN">Hindsight (Alt: Auto Spell) is a 2nd class active skill available as 贤者 and Scholar.</span><small>Hindsight (Alt: Auto Spell) is a 2nd class active skill available as Sage and Scholar.</small></p>
+<p><span class="zh" lang="zh-CN">自动念咒是贤者、智者可用的二转主动技能。</span><small>Hindsight (Alt: Auto Spell) is a 2nd class active skill available as Sage and Scholar.</small></p>
 <h2><span class="zh" lang="zh-CN">效果</span><small>Effect</small></h2>
-<p><span class="zh" lang="zh-CN">允许在物理攻击敌人时自动播放一个拼写. 这种技能引发的拼写只消耗其SP成本的2/3,但是如果还没有学过的话,它们不能通过这种技能来投放.</span><small>Allows to autocast a spell while physically attacking enemies temporarily. Spells triggered by this skill only consume 2/3 of their SP Cost, but they cannot be cast through this skill if they have not yet learned.</small></p>
+<p><span class="zh" lang="zh-CN">允许在物理攻击敌人时自动播放一个拼写。这种技能引发的拼写只消耗其SP成本的2/3,但是如果还没有学过的话，它们不能通过这种技能来投放。</span><small>Allows to autocast a spell while physically attacking enemies temporarily. Spells triggered by this skill only consume 2/3 of their SP Cost, but they cannot be cast through this skill if they have not yet learned.</small></p>
 <section><table>
 <tr><td><span class="zh" lang="zh-CN">等级</span><small>Level</small></td><td><span class="zh" lang="zh-CN">可用技能</span><small>Usable Skill</small></td><td><span class="zh" lang="zh-CN">自动播报的可能性</span><small>Chance of Autocast</small></td><td><span class="zh" lang="zh-CN">持续时间</span><small>Duration</small></td></tr>
 <tr><td>1</td><td><span class="zh" lang="zh-CN">火瓶冷瓶闪电瓶</span><small>Fire Bolt Cold Bolt Lightning Bolt</small></td><td>2%</td><td>120s</td></tr>
@@ -28,39 +31,39 @@
 <tr><td>4</td><td><span class="zh" lang="zh-CN">灵魂击出火球</span><small>Soul Strike Fire Ball</small></td><td>8%</td><td>210s</td></tr>
 <tr><td>5</td><td>10%</td><td>240s</td></tr>
 <tr><td>6</td><td>12%</td><td>270s</td></tr>
-<tr><td>7</td><td><span class="zh" lang="zh-CN">地球Spike霜冻潜水员</span><small>Earth Spike Frost Diver</small></td><td>14%</td><td>300s</td></tr>
+<tr><td>7</td><td><span class="zh" lang="zh-CN">地球之尖刺冰霜潜水者</span><small>Earth Spike Frost Diver</small></td><td>14%</td><td>300s</td></tr>
 <tr><td>8</td><td>16%</td><td>330s</td></tr>
 <tr><td>9</td><td>18%</td><td>360s</td></tr>
 <tr><td>10</td><td><span class="zh" lang="zh-CN">雷暴天驾</span><small>Thunderstorm Heaven&#x27;s Drive</small></td><td>20%</td><td>390s</td></tr>
 </table></section>
 <h3><span class="zh" lang="zh-CN">备注</span><small>Notes</small></h3>
-<p>• <span class="zh" lang="zh-CN">身体攻击不必击中目标才能使用选定的技能。</span><small>The physical attacks do not have to hit the target to engage the selected skill.</small></p>
-<p>• <span class="zh" lang="zh-CN">当执行此技能时, 将会出现一个窗口, 当自动播报时用户可以从中选择要使用哪种技能 。</span><small>When this skill is executed, a window will appear from which the user can select which skill to use when the autocast happens.</small></p>
-<p>• <span class="zh" lang="zh-CN">该技能是在激活该技能的物理攻击后投放的,并且独立于用户的条件. 例如,在用户被压制时,它仍然会激活.</span><small>The skill is cast after the physical attack that activates it and is independent of the user&#x27;s condition. For example, it will still activate while the user is silenced.</small></p>
-<p>• <span class="zh" lang="zh-CN">用户可以选择从当前等级可用的技能中获取的任何一种,也可以选择较低级别.</span><small>The user is able to select any of the skills obtained from the current level available and also those of lower levels.</small></p>
-<p>• <span class="zh" lang="zh-CN">自动播报的咒语的等级是Hindsight 等级的一半. 如果自动播报的咒语的等级比Hindsight级别低一半,则实际技能等级会被自动播报.</span><small>Levels of autocasted spells is the half of Hindsight level. If autocasted spells has lower level than half of Hindsight levels, actual skill level will be autocasted instead.</small></p>
-<p>• <span class="zh" lang="zh-CN">当用户与贤者精神链接时,博尔特人总是会以用户所学到的最大等级降级.</span><small>When the user is linked to the Sage Spirit, the Bolts will always come down at the maximum level learned by the user.</small></p>
-<p>• <span class="zh" lang="zh-CN">这种技能所触发的拼写没有任何铸造时间,但确实铸造了延迟. 然而,铸造延迟并不能阻止螺栓通过这种技能被触发. 因此,可以非常迅速地发射螺栓.</span><small>Spells triggered by this skill do not have any cast time, but do have cast delay. Cast delays, however, will not prevent bolts from being triggered via this skill. As a result, it is possible to fire off bolts very quickly.</small></p>
-<p>• <span class="zh" lang="zh-CN">技能号机将全部保留对目标的特殊效果; Frost Diver将冻结, Fire Ball将发生喷射损伤等.</span><small>The skills will all retain their special effects on their targets; Frost Diver will freeze, Fire Ball will have splash damage, etc.</small></p>
+<p>• <span class="zh" lang="zh-CN">物理攻击不必击中目标才能使用选定的技能。</span><small>The physical attacks do not have to hit the target to engage the selected skill.</small></p>
+<p>• <span class="zh" lang="zh-CN">当执行此技能时，将会出现一个窗口，当自动播报时用户可以从中选择要使用哪种技能。</span><small>When this skill is executed, a window will appear from which the user can select which skill to use when the autocast happens.</small></p>
+<p>• <span class="zh" lang="zh-CN">该技能是在激活该技能的物理攻击后投放的，并且独立于用户的条件。例如，在用户被压制时，它仍然会激活。</span><small>The skill is cast after the physical attack that activates it and is independent of the user&#x27;s condition. For example, it will still activate while the user is silenced.</small></p>
+<p>• <span class="zh" lang="zh-CN">用户可以选择从当前等级可用的技能中获取的任何一种，也可以选择较低级别。</span><small>The user is able to select any of the skills obtained from the current level available and also those of lower levels.</small></p>
+<p>• <span class="zh" lang="zh-CN">自动播报的咒语等级是自动念咒关卡的一半，如果自动播报的咒语等级低于自动念咒关卡的一半，则实际技能等级会被自动播报。</span><small>Levels of autocasted spells is the half of Hindsight level. If autocasted spells has lower level than half of Hindsight levels, actual skill level will be autocasted instead.</small></p>
+<p>• <span class="zh" lang="zh-CN">当用户与贤者精神链接时，博尔特人总是会以用户所学到的最大等级降级。</span><small>When the user is linked to the Sage Spirit, the Bolts will always come down at the maximum level learned by the user.</small></p>
+<p>• <span class="zh" lang="zh-CN">这种技能所触发的拼写没有任何咏唱时间，但确实咏唱了延迟。然而，咏唱延迟并不能阻止螺栓通过这种技能被触发。因此，可以非常迅速地发射螺栓。</span><small>Spells triggered by this skill do not have any cast time, but do have cast delay. Cast delays, however, will not prevent bolts from being triggered via this skill. As a result, it is possible to fire off bolts very quickly.</small></p>
+<p>• <span class="zh" lang="zh-CN">这些技能在针对目标时仍然会保留其特殊效果；冰霜穿刺会使目标冻结，火球术则会产生溅射伤害等效果。</span><small>The skills will all retain their special effects on their targets; Frost Diver will freeze, Fire Ball will have splash damage, etc.</small></p>
 <p>• <span class="zh" lang="zh-CN">想念任何在迷雾里的人</span><small>Misses anyone inside Blinding Mist.</small></p>
-<p>• <span class="zh" lang="zh-CN">也可以与其他自动播报设备结合,然而,与这种技能不同,大多数自动播报效果都要求用户不要错过攻击来触发攻击.</span><small>Can be combined with other autocast equipment. However, unlike this skill, most autocast effects require the user not to miss attacks to trigger them.</small></p>
+<p>• <span class="zh" lang="zh-CN">也可以与其他自动播报装备结合，然而，与这种技能不同，大多数自动播报效果都要求用户不要错过攻击来触发攻击。</span><small>Can be combined with other autocast equipment. However, unlike this skill, most autocast effects require the user not to miss attacks to trigger them.</small></p>
 <h2><span class="zh" lang="zh-CN">已知的臭虫</span><small>Known Bugs</small></h2>
-<p>• <span class="zh" lang="zh-CN">如果铸造者没有为目前这种技能的等级所学的任何技能(这种技能在等级 1只能使用Napalm Beat),则不会出现弹出菜单.</span><small>If the caster does not have any skill learned for the current level of this skill (This skill at level 1 can only use Napalm Beat), no popup menu will appear.</small></p>
-<p>• <span class="zh" lang="zh-CN">当投影者不从弹出菜单中选择任何技能(甚至按下取消)时,除非玩家更改地图或重写,否则技能就不能再执行.</span><small>When the caster does not select any skill from the popup menu (even pressing cancel), no skills can be executed anymore unless the player changes map or relogs.</small></p>
+<p>• <span class="zh" lang="zh-CN">如果施法者没有为目前这种技能的等级所学的任何技能(这种技能在等级 1只能使用心灵爆破),则不会出现弹出菜单。</span><small>If the caster does not have any skill learned for the current level of this skill (This skill at level 1 can only use Napalm Beat), no popup menu will appear.</small></p>
+<p>• <span class="zh" lang="zh-CN">当投影者不从弹出菜单中选择任何技能(甚至按下取消)时，除非玩家更改地图或重写，否则技能就不能再执行。</span><small>When the caster does not select any skill from the popup menu (even pressing cancel), no skills can be executed anymore unless the player changes map or relogs.</small></p>
 <h2><span class="zh" lang="zh-CN">历史</span><small>History</small></h2>
 <p><span class="zh" lang="zh-CN">本页记录 2020 年技能调整前的旧版效果。</span><small>This page has the previous version of this skill before the 2020 skill updates.</small></p>
 <h2><span class="zh" lang="zh-CN">更新记录</span><small>Changelog</small></h2>
-<p>• May 1st, 2020</p>
-<p>• <span class="zh" lang="zh-CN">自动播放 等级 已更改 。</span><small>Autocast level changed.</small></p>
-<p>• <span class="zh" lang="zh-CN">旧:Bolt 技能将在等级中从等级 1到3. 等级 1版本将发生50%的时间,等级 2 35%,等级 3 15%.</span><small>Old: The Bolt skills will vary in level from level 1 to 3. The level 1 version will occur 50% of the time, level 2 35%, and level 3 at 15%.</small></p>
-<p>• <span class="zh" lang="zh-CN">New:自动播音符的级别是Hindsight 等级的一半. 如果自动播报的咒语的等级比Hindsight级别低一半,则实际技能等级会被自动播报.</span><small>New: Levels of autocasted spells is the half of Hindsight level. If autocasted spells has lower level than half of Hindsight levels, actual skill level will be autocasted instead.</small></p>
+<p>• <span class="zh" lang="zh-CN">2020年5月1日</span><small>May 1st, 2020</small></p>
+<p>• <span class="zh" lang="zh-CN">自动播放等级已更改。</span><small>Autocast level changed.</small></p>
+<p>• <span class="zh" lang="zh-CN">旧:Bolt 技能将在等级中从等级 1到3. 等级 1版本将发生50%的时间，等级 2 35%,等级 3 15%.</span><small>Old: The Bolt skills will vary in level from level 1 to 3. The level 1 version will occur 50% of the time, level 2 35%, and level 3 at 15%.</small></p>
+<p>• <span class="zh" lang="zh-CN">新功能：自动施放法术的技能等级相当于“后见之明”等级的一半。如果自动施放法术的技能等级低于“后见之明”等级的一半，那么实际的技能等级将采用自动施放法术的技能等级作为基准。</span><small>New: Levels of autocasted spells is the half of Hindsight level. If autocasted spells has lower level than half of Hindsight levels, actual skill level will be autocasted instead.</small></p>
 <p>• <span class="zh" lang="zh-CN">自动播报的机会改变了。</span><small>Autocast chance changed.</small></p>
 <p>• <span class="zh" lang="zh-CN">旧:7%-25%</span><small>Old: 7% - 25%</small></p>
-<p>• <span class="zh" lang="zh-CN">新版 (Skill Level x 2)%</span><small>New: (Skill Level x 2)%</small></p>
-<p>• <span class="zh" lang="zh-CN">可使用的 技能 已更改 。</span><small>Usable skills changed.</small></p>
-<p>• <span class="zh" lang="zh-CN">旧:纳帕尔姆击球,火波尔特,冷波尔特,闪电波尔特,灵魂击球,火球,霜冻潜水器</span><small>Old: Napalm Beat, Fire Bolt, Cold Bolt, Lightning Bolt, Soul Strike, Fire Ball, Frost Diver</small></p>
-<p>• <span class="zh" lang="zh-CN">New:火波尔特,冷波尔特,闪电波尔特,灵魂击球,火球,地球斯派克,霜冻潜水员,雷暴,天堂之驱</span><small>New: Fire Bolt, Cold Bolt, Lightning Bolt, Soul Strike, Fire Ball, Earth Spike, Frost Diver, Thunderstorm, Heaven&#x27;s Drive</small></p>
-<h2>Illustrations</h2>
+<p>• <span class="zh" lang="zh-CN">New: (技能等级 x 2)%</span><small>New: (Skill Level x 2)%</small></p>
+<p>• <span class="zh" lang="zh-CN">可使用的技能已更改。</span><small>Usable skills changed.</small></p>
+<p>• <span class="zh" lang="zh-CN">旧:纳帕尔姆击球，火波尔特，冷波尔特，闪电波尔特，灵魂击球，火球，霜冻潜水器</span><small>Old: Napalm Beat, Fire Bolt, Cold Bolt, Lightning Bolt, Soul Strike, Fire Ball, Frost Diver</small></p>
+<p>• <span class="zh" lang="zh-CN">New:火波尔特，冷波尔特，闪电波尔特，灵魂击球，火球，地球斯派克，霜冻潜水员，雷暴，天堂之驱</span><small>New: Fire Bolt, Cold Bolt, Lightning Bolt, Soul Strike, Fire Ball, Earth Spike, Frost Diver, Thunderstorm, Heaven&#x27;s Drive</small></p>
+<h2><span class="zh" lang="zh-CN">配图</span><small>Illustrations</small></h2>
 <img loading="lazy" src="../../assets/iro/f32a0a00fb5cd00cbb54f1455fc03a771a65c9ae722e8cb7fbc18438a9519b44.png" alt="" title="">
 <img loading="lazy" src="../../assets/iro/2a2f29fff82a2b5bc1c2287c884a963ad86f218477d29cc7df7e60decb44fa60.gif" alt="" title="">
 <img loading="lazy" src="../../assets/iro/38a4244f3880b71ea73b47f29501a2720af43e44b52651862e7167815aa8c010.png" alt="" title="">

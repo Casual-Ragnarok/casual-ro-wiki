@@ -1,75 +1,78 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FLEE · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>回避率 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.FLEE">返回离线攻略 / Guide</a><h1>FLEE</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/FLEE">Source</a> · Revision 78478 · <a href="https://irowiki.org/wiki/FLEE?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
-<p><span class="zh" lang="zh-CN">这篇文章是关于Substat的。 武道家 技能请参见 Flee (Skill).</span><small>This article is about the Substat. For the Monk skill, see Flee (Skill).</small></p>
-<p><span class="zh" lang="zh-CN">逃逸(或Flee rate)是角色避免被常规攻击和大多数melee 技能击中的能力. 角色越是逃逸,他们就越不可能受到攻击。 一般认为是DEF/VIT的对应方. 逃跑不影响被一些魔法攻击和一些技能击中. 闪存是由Base 等级,AGI,LUK,一些技能和一些物品或卡片决定的.</span><small>Flee (or Flee rate) is a character&#x27;s ability to avoid being hit by regular attacks and most melee skills. The more Flee a character has, the less likely they will be hit by an attack. Generally considered to be the counterpart to DEF/VIT. Flee does not affect being hit with some magic attacks and some skills. Flee is determined by Base Level, AGI, LUK, some skills and some items or cards.</small></p>
-<p><span class="zh" lang="zh-CN">受到两个以上魔物攻击后,每增加魔物个时,每增加一个时,就减少10%的逃税。 在添加直接添加Flee(ie)的技能的Flee之前,计算这一减少. 盗贼的改进道奇). 这意味着如果一个角色受到4 魔物的攻击,而他的&quot;逃&quot;为250,那么他/她的实际&quot;逃&quot;为200,假设没有任何技能直接的&quot;逃&quot;. 这也意味着如果角色同时受到超过11魔物的攻击,无论角色的&quot;飞&quot;,他们总是会登陆每一次命中.</span><small>Being attacked by more than two monsters decreases Flee by 10% per every additional monster. This reduction is counted before adding Flee from Skills that directly add Flee (ie. Thief&#x27;s Improve Dodge). This means that if a character is attacked by 4 monsters and his/her Flee is 250, his/her Actual Flee would be 200 assuming that there is no Flee from any skills directly. This also means that if the character is attacked by more than 11 monsters at the same time, they will always land every hit regardless of the character&#x27;s Flee.</small></p>
+<header><a href="../../guides.html?id=iro.link.FLEE">返回攻略</a><h1><span class="zh">回避率</span><small>FLEE</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/FLEE">原文</a> · 修订号 78478 · <a href="https://irowiki.org/wiki/FLEE?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
+<p><span class="zh" lang="zh-CN">这篇文章是关于Substat的。武道家技能请参见回避率 (技能).</span><small>This article is about the Substat. For the Monk skill, see Flee (Skill).</small></p>
+<p><span class="zh" lang="zh-CN">“闪避能力”是指一个角色避免被普通攻击和大多数近战技能击中的能力。一个角色的闪避能力越强，他们被攻击的概率就越低。通常来说，闪避能力与“防御力/生命值”相对应。不过，闪避能力并不影响被某些魔法攻击或某些技能所伤害的情况。“逃跑”的能力取决于基础等级、AGI、LUK值，以及一些技能以及某些道具或卡片的影响。</span><small>Flee (or Flee rate) is a character&#x27;s ability to avoid being hit by regular attacks and most melee skills. The more Flee a character has, the less likely they will be hit by an attack. Generally considered to be the counterpart to DEF/VIT. Flee does not affect being hit with some magic attacks and some skills. Flee is determined by Base Level, AGI, LUK, some skills and some items or cards.</small></p>
+<p><span class="zh" lang="zh-CN">被超过两只魔物攻击时，每次多出一个魔物会导致“逃跑能力”降低10%。这种降低是在将技能带来的“逃跑能力”相加之前就计算在内的（例如：盗贼的躲避提升技能）。这意味着，如果某个角色受到4类魔物的攻击，而该角色的“逃跑能力”为250，那么，假设没有其他技能能够直接提供逃跑能力的话，那么该角色的实际逃跑能力就会是200。这意味着，如果该角色同时受到超过11个魔物的攻击，那么无论该角色是否选择逃跑，它每次受到伤害的情况都是一样的。</span><small>Being attacked by more than two monsters decreases Flee by 10% per every additional monster. This reduction is counted before adding Flee from Skills that directly add Flee (ie. Thief&#x27;s Improve Dodge). This means that if a character is attacked by 4 monsters and his/her Flee is 250, his/her Actual Flee would be 200 assuming that there is no Flee from any skills directly. This also means that if the character is attacked by more than 11 monsters at the same time, they will always land every hit regardless of the character&#x27;s Flee.</small></p>
 <h2><span class="zh" lang="zh-CN">闪存计算</span><small>Flee Calculation</small></h2>
 <p><span class="zh" lang="zh-CN">计算实际逃逸的公式是:</span><small>Full formula for calculating Actual Flee is:</small></p>
 <p><span class="zh" lang="zh-CN">实际逃逸</span><small>Actual Flee</small></p>
-<p>100 + SkillBonus + [BaseLv + AGI + LUK ÷ 5 + ItemBonus] × {1 - [(Mobs − 2) × 0.1]}</p>
-<p>• <span class="zh" lang="zh-CN">SkillBonus是技能直接发放的奖金.</span><small>SkillBonus is bonus directly granted from Skills.</small></p>
-<p>• <span class="zh" lang="zh-CN">博纳斯项目是从项目或卡片中发放的奖金.</span><small>ItemBonus is bonus granted from items or cards.</small></p>
-<p>• <span class="zh" lang="zh-CN">黑帮是攻击角色的敌人的数量.</span><small>Mobs is the amount of enemies that are attacking the character.</small></p>
+<p><span class="zh" lang="zh-CN">100 + 技能加成 + [基础等级 + AGI + LUK ÷ 5 + 道具加成] × {1 - [(魔物数 − 2) × 0.1]}</span><small>100 + SkillBonus + [BaseLv + AGI + LUK ÷ 5 + ItemBonus] × {1 - [(Mobs − 2) × 0.1]}</small></p>
+<p>• <span class="zh" lang="zh-CN">SkillBonus是从技能中直接获得的奖励。</span><small>SkillBonus is bonus directly granted from Skills.</small></p>
+<p>• <span class="zh" lang="zh-CN">博纳斯项目是从项目或卡片中发放的加成。</span><small>ItemBonus is bonus granted from items or cards.</small></p>
+<p>• <span class="zh" lang="zh-CN">黑帮是攻击角色的敌人的数量。</span><small>Mobs is the amount of enemies that are attacking the character.</small></p>
 <p><span class="zh" lang="zh-CN">通常从(较高)逃逸中得益最多的班级有:</span><small>Classes which usually benefit the most from (higher) Flee are:</small></p>
-<p>• <span class="zh" lang="zh-CN">超级初学者</span><small>Super Novice</small></p>
-<p>• <span class="zh" lang="zh-CN">十字军, 圣殿十字军 和 皇家禁卫队 数据</span><small>Crusader, Paladin and Royal Guard</small></p>
-<p>• <span class="zh" lang="zh-CN">流氓, 神行太保 和 魅影追踪者 数据</span><small>Rogue, Stalker and Shadow Chaser</small></p>
-<p>• <span class="zh" lang="zh-CN">刺客, 十字刺客 和 十字斩首者 数据</span><small>Assassin, Assassin Cross and Guillotine Cross</small></p>
-<p>• <span class="zh" lang="zh-CN">铁匠, 大师史密斯和机械工匠</span><small>Blacksmith, Mastersmith and Mechanic</small></p>
-<p>• <span class="zh" lang="zh-CN">猎人, 神射手 和 游侠 数据</span><small>Hunter, Sniper and Ranger</small></p>
-<p>• <span class="zh" lang="zh-CN">诗人, 宫廷乐师 和大师</span><small>Bard, Minstrel and Maestro</small></p>
-<p>• <span class="zh" lang="zh-CN">舞娘, 冷艳舞姬 和 冷艳舞者 数据</span><small>Dancer, Gypsy and Wanderer</small></p>
-<p>• <span class="zh" lang="zh-CN">跆拳少年/少女 小子和 跆拳少年/少女 大师</span><small>TaeKwon Kid and TaeKwon Master</small></p>
-<h3><span class="zh" lang="zh-CN">魔物 闪存计算</span><small>Monster Flee Calculation</small></h3>
+<p>• <span class="zh" lang="zh-CN">超级初心者</span><small>Super Novice</small></p>
+<p>• <span class="zh" lang="zh-CN">十字军，圣殿十字军和皇家禁卫队数据</span><small>Crusader, Paladin and Royal Guard</small></p>
+<p>• <span class="zh" lang="zh-CN">流氓，神行太保和魅影追踪者数据</span><small>Rogue, Stalker and Shadow Chaser</small></p>
+<p>• <span class="zh" lang="zh-CN">刺客，十字刺客和十字斩首者数据</span><small>Assassin, Assassin Cross and Guillotine Cross</small></p>
+<p>• <span class="zh" lang="zh-CN">铁匠，大师史密斯和机械工匠</span><small>Blacksmith, Mastersmith and Mechanic</small></p>
+<p>• <span class="zh" lang="zh-CN">猎人，神射手和游侠数据</span><small>Hunter, Sniper and Ranger</small></p>
+<p>• <span class="zh" lang="zh-CN">诗人，宫廷乐师和大师</span><small>Bard, Minstrel and Maestro</small></p>
+<p>• <span class="zh" lang="zh-CN">舞娘，冷艳舞姬和冷艳舞者数据</span><small>Dancer, Gypsy and Wanderer</small></p>
+<p>• <span class="zh" lang="zh-CN">跆拳少年/少女小子和跆拳少年/少女大师</span><small>TaeKwon Kid and TaeKwon Master</small></p>
+<h3><span class="zh" lang="zh-CN">魔物闪存计算</span><small>Monster Flee Calculation</small></h3>
 <p><span class="zh" lang="zh-CN">100+ BaseLv + AGI 单倍径</span><small>100 + BaseLv + AGI</small></p>
-<p>• <span class="zh" lang="zh-CN">NPC_AGI_UP 将 数量 倍数倍数</span><small>NPC_AGI_UP Doubles the amount</small></p>
+<p>• <span class="zh" lang="zh-CN">NPC_AGI_UP 将数量倍数倍数</span><small>NPC_AGI_UP Doubles the amount</small></p>
 <h2><span class="zh" lang="zh-CN">默认计算</span><small>Dodge Calculation</small></h2>
 <p><span class="zh" lang="zh-CN">道奇率(%)</span><small>Dodge Rate(%)</small></p>
-<p><span class="zh" lang="zh-CN">[100-(Attackhit-DefenderFlee)]% (韩语).</span><small>[100 − (AttackerHit − DefenderFlee)]%</small></p>
-<p>• <span class="zh" lang="zh-CN">攻击者Hit也适用于魔物作为(170+等级+DEX),然而,LUK对其Hit率没有影响.</span><small>AttackerHit also applies for monsters as (170 + Level + DEX). However, LUK has no effect on their Hit rate.</small></p>
+<p><span class="zh" lang="zh-CN">[100 − (攻击者伤害 − 防御者逃跑时间)]%</span><small>[100 − (AttackerHit − DefenderFlee)]%</small></p>
+<p>• <span class="zh" lang="zh-CN">攻击者命中也适用于魔物，如(170+关+DEX). 然而，LUK对其命中率没有影响。</span><small>AttackerHit also applies for monsters as (170 + Level + DEX). However, LUK has no effect on their Hit rate.</small></p>
 <p>• <span class="zh" lang="zh-CN">道奇率不能低于0%或高于95%(在恩佩里姆战争中除外)</span><small>Dodge Rate cannot be either lower than 0% or not higher than 95% (except in War of Emperium)</small></p>
 <h2><span class="zh" lang="zh-CN">闪存修改符列表</span><small>List of Flee Modifiers</small></h2>
 <h3><span class="zh" lang="zh-CN">卡片</span><small>Cards</small></h3>
 <section><table>
-<tr><td><span class="zh" lang="zh-CN">卡片</span><small>Card</small></td><td><span class="zh" lang="zh-CN">修改器</span><small>Modifier</small></td><td><span class="zh" lang="zh-CN">额外 备注</span><small>Additional notes</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">卡片</span><small>Card</small></td><td><span class="zh" lang="zh-CN">修改器</span><small>Modifier</small></td><td><span class="zh" lang="zh-CN">额外备注</span><small>Additional notes</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">爱丽瑟卡片 #4401</span><small>4401.png Alicel Card</small></td><td>+10</td><td><span class="zh" lang="zh-CN">装甲</span><small>Armor.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">巧克猴卡片 #4285</span><small>4285.png Choco Card</small></td><td>+10</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">苍蝇卡片 #4009</span><small>4009.png Chonchon Card</small></td><td>+2</td><td><span class="zh" lang="zh-CN">脚足.</span><small>Footgear.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">秃鹰卡片 #4015</span><small>4015.png Condor Card</small></td><td>+10</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">龙蝇卡片 #4179</span><small>4179.png Dragon Fly Card</small></td><td>+18</td><td><span class="zh" lang="zh-CN">衣钵. 与苍蝇卡片 #4009的Combo(英语:Combo).</span><small>Garment. Combo with Chonchon Card .</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">刺尾蜻蜓卡片 #4178</span><small>4178.png Dragon Tail Card</small></td><td>+10</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">猎蝇卡片 #4056</span><small>4056.png Dustiness Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">蓝疯兔卡片 #4266</span><small>4266.png Eclipse Card</small></td><td>+18</td><td><span class="zh" lang="zh-CN">衣钵. 与疯兔卡片 #4006的Combo(英语:Combo).</span><small>Garment. Combo with Lunatic Card .</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">浮勒盗虫卡片 #4026</span><small>4026.png Female Thiefbug Card</small></td><td>+1</td><td>Weapon.</td></tr>
+<tr><td><span class="zh" lang="zh-CN">巧克猴卡片 #4285</span><small>4285.png Choco Card</small></td><td>+10</td><td><span class="zh" lang="zh-CN">衣钵。</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">苍蝇卡片 #4009</span><small>4009.png Chonchon Card</small></td><td>+2</td><td><span class="zh" lang="zh-CN">脚足。</span><small>Footgear.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">秃鹰卡片 #4015</span><small>4015.png Condor Card</small></td><td>+10</td><td><span class="zh" lang="zh-CN">衣钵。</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">龙蝇卡片 #4179</span><small>4179.png Dragon Fly Card</small></td><td>+18</td><td><span class="zh" lang="zh-CN">服装。与苍蝇卡片搭配使用。</span><small>Garment. Combo with Chonchon Card .</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">刺尾蜻蜓卡片 #4178</span><small>4178.png Dragon Tail Card</small></td><td>+10</td><td><span class="zh" lang="zh-CN">衣钵。</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">猎蝇卡片 #4056</span><small>4056.png Dustiness Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵。</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">蓝疯兔卡片 #4266</span><small>4266.png Eclipse Card</small></td><td>+18</td><td><span class="zh" lang="zh-CN">服装。与疯兔卡片组合使用。</span><small>Garment. Combo with Lunatic Card .</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">浮勒盗虫卡片 #4026</span><small>4026.png Female Thiefbug Card</small></td><td>+1</td><td><span class="zh" lang="zh-CN">武器。</span><small>Weapon.</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">海豹宝宝卡片 #4312</span><small>4312.png Fur Seal Card</small></td><td>+3</td><td><span class="zh" lang="zh-CN">武器</span><small>Weapon</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">巨大白幽灵卡片 #4303</span><small>4303.png Giant Whisper Card</small></td><td>+10</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">狮鹫兽卡片 #4163</span><small>4163.png Gryphon Card</small></td><td>+2</td><td>Weapon.</td></tr>
-<tr><td><span class="zh" lang="zh-CN">蚯蚓卡片 #4081</span><small>4081.png Hode Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">蛇女伊丝卡片 #4116</span><small>4116.png Isis Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">南瓜先生卡片 #4109</span><small>4109.png Jakk Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">暗●弓箭手卡片 #4351</span><small>4351.png Kavach Icarus Card</small></td><td>+10</td><td><span class="zh" lang="zh-CN">衣钵. 如果精炼率是+0~4,则给予+20。</span><small>Garment. Gives +20 instead if refine rate is +0~4.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">傀儡娃娃卡片 #4113</span><small>4113.png Marionette Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">乌贼卡片 #4095</span><small>4095.png Marse Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">波利之王卡片 #4197</span><small>4197.png Mastering Card</small></td><td>+18</td><td><span class="zh" lang="zh-CN">衣钵. 与波利卡片 #4001的Combo(英语:Combo).</span><small>Garment. Combo with Poring Card .</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">麦斯特卡片 #4108</span><small>4108.png Myst Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">九尾狐卡片 #4159</span><small>4159.png Nine Tail Card</small></td><td>+20</td><td><span class="zh" lang="zh-CN">衣钵. 只有在精炼率+9或更高时.</span><small>Garment. Only if refine rate is +9 or higher.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">兽人婴儿卡片 #4375</span><small>4375.png Orc Baby Card</small></td><td>+10</td><td><span class="zh" lang="zh-CN">衣钵. 如果精炼率是+9或更高,则给予+15。</span><small>Garment. Gives +15 instead if refine rate is +9 or higher.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">兽人腐尸卡片 #4071</span><small>4071.png Orc Zombie Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">土狼卡片 #4422</span><small>4422.png Roween Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">蛙王卡片 #4306</span><small>4306.png Toad Card</small></td><td>+18</td><td><span class="zh" lang="zh-CN">衣钵. 与罗达蛙卡片 #4014的Combo(英语:Combo).</span><small>Garment. Combo with Roda Frog Card .</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">流浪之狼卡片 #4183</span><small>4183.png Vagabond Wolf Card</small></td><td>+18</td><td><span class="zh" lang="zh-CN">衣钵. 与狼卡片 #4029的Combo(英语:Combo).</span><small>Garment. Combo with Wolf Card .</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">蝗虫之王卡片 #4211</span><small>4211.png Vocal Card</small></td><td>+18</td><td><span class="zh" lang="zh-CN">衣钵. 与摇滚蝗虫卡片 #4021的Combo(英语:Combo).</span><small>Garment. Combo with Rocker Card .</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">邪骸浪人卡片 #4210</span><small>4210.png Wanderer Card</small></td><td>+20</td><td><span class="zh" lang="zh-CN">衣钵. 盗贼级的</span><small>Garment. Thief class only.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">白幽灵卡片 #4102</span><small>4102.png Whisper Card</small></td><td>+20</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">妖君卡片 #4328</span><small>4328.png Yao Jun Card</small></td><td>+15</td><td><span class="zh" lang="zh-CN">衣钵.</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">巨大白幽灵卡片 #4303</span><small>4303.png Giant Whisper Card</small></td><td>+10</td><td><span class="zh" lang="zh-CN">衣钵。</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">狮鹫兽卡片 #4163</span><small>4163.png Gryphon Card</small></td><td>+2</td><td><span class="zh" lang="zh-CN">武器。</span><small>Weapon.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">蚯蚓卡片 #4081</span><small>4081.png Hode Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵。</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">蛇女伊丝卡片 #4116</span><small>4116.png Isis Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵。</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">南瓜先生卡片 #4109</span><small>4109.png Jakk Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵。</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">暗●弓箭手卡片 #4351</span><small>4351.png Kavach Icarus Card</small></td><td>+10</td><td><span class="zh" lang="zh-CN">衣钵。如果精炼等级是+0~4,则给予+20。</span><small>Garment. Gives +20 instead if refine rate is +0~4.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">傀儡娃娃卡片 #4113</span><small>4113.png Marionette Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵。</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">乌贼卡片 #4095</span><small>4095.png Marse Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵。</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">波利之王卡片 #4197</span><small>4197.png Mastering Card</small></td><td>+18</td><td><span class="zh" lang="zh-CN">服装。与波利卡片搭配使用。</span><small>Garment. Combo with Poring Card .</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">麦斯特卡片 #4108</span><small>4108.png Myst Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵。</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">九尾狐卡片 #4159</span><small>4159.png Nine Tail Card</small></td><td>+20</td><td><span class="zh" lang="zh-CN">衣钵。只有在精炼等级+9或更高时。</span><small>Garment. Only if refine rate is +9 or higher.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">兽人婴儿卡片 #4375</span><small>4375.png Orc Baby Card</small></td><td>+10</td><td><span class="zh" lang="zh-CN">衣钵。如果精炼等级是+9或更高，则给予+15。</span><small>Garment. Gives +15 instead if refine rate is +9 or higher.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">兽人腐尸卡片 #4071</span><small>4071.png Orc Zombie Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵。</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">土狼卡片 #4422</span><small>4422.png Roween Card</small></td><td>+5</td><td><span class="zh" lang="zh-CN">衣钵。</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">蛙王卡片 #4306</span><small>4306.png Toad Card</small></td><td>+18</td><td><span class="zh" lang="zh-CN">服装。与罗达蛙卡片搭配使用。</span><small>Garment. Combo with Roda Frog Card .</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">流浪之狼卡片 #4183</span><small>4183.png Vagabond Wolf Card</small></td><td>+18</td><td><span class="zh" lang="zh-CN">服装。与狼卡片搭配使用。</span><small>Garment. Combo with Wolf Card .</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">蝗虫之王卡片 #4211</span><small>4211.png Vocal Card</small></td><td>+18</td><td><span class="zh" lang="zh-CN">服装。与摇滚蝗虫卡片搭配使用。</span><small>Garment. Combo with Rocker Card .</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">邪骸浪人卡片 #4210</span><small>4210.png Wanderer Card</small></td><td>+20</td><td><span class="zh" lang="zh-CN">衣钵。盗贼级的</span><small>Garment. Thief class only.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">白幽灵卡片 #4102</span><small>4102.png Whisper Card</small></td><td>+20</td><td><span class="zh" lang="zh-CN">衣钵。</span><small>Garment.</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">妖君卡片 #4328</span><small>4328.png Yao Jun Card</small></td><td>+15</td><td><span class="zh" lang="zh-CN">衣钵。</span><small>Garment.</small></td></tr>
 </table></section>
-<p><span class="zh" lang="zh-CN">影响AGI的卡片也会影响Flee,但由于有这么大的数量,所以它们不在此列.</span><small>Cards which affect AGI also affect Flee, but due to there being such a large amount, they aren&#x27;t included here.</small></p>
-<h2>Illustrations</h2>
+<p><span class="zh" lang="zh-CN">影响AGI的卡片也会影响Flee,但由于有这么大的数量，所以它们不在此列。</span><small>Cards which affect AGI also affect Flee, but due to there being such a large amount, they aren&#x27;t included here.</small></p>
+<h2><span class="zh" lang="zh-CN">配图</span><small>Illustrations</small></h2>
 <p>本地客户端同编号道具图标 #4401，原图未存档。</p>
 <span role="img" aria-label="#4401" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item38.webp) 11.11111111111111% 55.55555555555556% / 1000% 1000%"></span>
 <p>本地客户端同编号道具图标 #4285，原图未存档。</p>

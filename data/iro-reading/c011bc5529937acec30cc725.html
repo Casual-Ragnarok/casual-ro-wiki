@@ -1,187 +1,357 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arrow Crafting · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>制作箭 · 配方与技能 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.Arrow_Crafting">返回离线攻略 / Guide</a><h1>Arrow Crafting</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/Arrow_Crafting">Source</a> · Revision 76671 · <a href="https://irowiki.org/wiki/Arrow_Crafting?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<header><a href="../../guides.html?id=iro.link.Arrow_Crafting">返回攻略</a><h1><span class="zh">制作箭 · 配方与技能</span><small>Arrow Crafting</small></h1>
+<p>国际服对照资料由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/Arrow_Crafting">原文</a> · 修订号 76671 · <a href="https://irowiki.org/wiki/Arrow_Crafting?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">本服配方</option><option value="both">国际服中英对照</option><option value="english">iRO English</option></select>
+<span>本服按 rAthena 配方计算。国际服原表产量可能不同。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
+<style>body:not(.both):not(.english) .iro-arrows,.both .ra-arrows,.english .ra-arrows{display:none}.ra-arrows h3{scroll-margin-top:6em}</style>
+<article class="ra-arrows"><h2>本服制作箭配方</h2>
+<p>来源为 rAthena Renewal 的 <code>db/create_arrow_db.yml</code>。制作箭（技能 #147）每次消耗一种材料 1 件，同时获得该行全部箭矢。不同材料是独立配方，不用凑齐。超重时无法使用。</p>
+<p><a href="#by-product">按箭矢查材料</a> · <a href="#by-material">按材料查产出</a></p>
+<h3 id="by-product">按箭矢查材料</h3><section><table><tr><th>目标箭矢</th><th>任选一种材料（每件产量）</th></tr>
+<tr><td>锐利箭矢 #1764</td><td>神秘箱子 #603（50 支）、受损的钻石 #733（50 支）、螳螂臂 #1031（1 支）、锐利锥子 #1063（2 支）、整人面具 #2288（200 支）、黑狐颈炼 #2618（10 支）、断柄之刀 #7023（600 支）、血染之刀 #7024（600 支）、尖锐的叶子 #7100（30 支）、锐利的触角 #7163（20 支）、花豹指甲 #7172（10 支）、昆虫的长腿 #7316（10 支）、巴哈拉的花 #7510（600 支）</td></tr>
+<tr><td>睡眠箭矢 #1768</td><td>神秘箱子 #603（50 支）、黄色魔力矿石 #715（1 支）、诅咒红宝石 #724（10 支）、风灵原石 #996（5 支）、指针 #1095（5 支）、魔王之眼泪 #7025（800 支）、水晶碎片 #7321（30 支）、黄色宝珠 #7448（80 支）</td></tr>
+<tr><td>宁静箭矢 #1769</td><td>枯树枝 #604（40 支）、华丽金属 #714（600 支）、火灵原石 #994（5 支）、舞会面具 #2281（40 支）、小树枝 #7018（1000 支）、魔王之眼泪 #7025（400 支）、龙皮 #7123（50 支）、受诅咒的印 #7442（50 支）、冰鳞片 #7562（200 支）</td></tr>
+<tr><td>诅咒箭矢 #1761</td><td>返魂符 #609（40 支）、红色魔力矿石 #716（1 支）、诅咒红宝石 #724（50 支）、小恶魔角 #1038（2 支）、恶梦之石 #7020（1000 支）、血染之刀 #7024（200 支）、龙皮 #7123（50 支）、黑色水晶碎片 #7315（30 支）、黑暗的意志 #7340（30 支）、受诅咒的印 #7442（50 支）、红色黑暗的意志 #7566（200 支）、摇晃的骷髅 #7752（50 支）、断裂的农器具 #7753（20 支）</td></tr>
+<tr><td>铁箭矢 #1770</td><td>空瓶 #713（2 支）、加勒结晶 #910（12 支）、狼指甲 #920（15 支）、兽人犬齿 #922（30 支）、硬角 #947（35 支）、鳃刺 #956（80 支）、铁 #998（100 支）、铁矿石 #1002（50 支）、强化武器金属1级 #1010（50 支）、强化武器金属2级 #1011（200 支）、鼠指甲 #1018（50 支）、土人之角 #1021（40 支）、龙牙 #1035（50 支）、小恶魔角 #1038（50 支）、手提灯 #1041（80 支）、鞭绳 #1064（100 支）、木制铠甲 #2328（500 支）、木制铠甲 #2329（700 支）、脚炼 #2408（700 支）、断裂的农器具 #7753（10 支）</td></tr>
+<tr><td>无形箭矢 #1757</td><td>华丽金属 #714（600 支）、秘银之衣 #2333（10 支）、盾牌的碎片 #7108（300 支）、黄色宝珠 #7448（50 支）、骷髅铠甲的一角 #7450（500 支）、巴哈拉的花 #7510（600 支）</td></tr>
+<tr><td>神之金属箭矢 #1765</td><td>华丽金属 #714（600 支）、神之金属原石 #756（50 支）、兽人英雄之证 #968（1 支）、黄金 #969（50 支）、神之金属 #984（250 支）、龙牙 #1035（1 支）、老旧剑柄 #7022（1000 支）、钟塔之钥 #7026（50 支）、盾牌的碎片 #7108（100 支）、闪亮的枪锥 #7109（100 支）、骷髅铠甲的一角 #7450（100 支）</td></tr>
+<tr><td>地灵箭矢 #1756</td><td>黄色魔力矿石 #715（30 支）、兽人犬齿 #922（10 支）、地灵矿石 #993（150 支）、土灵原石 #997（450 支）、鼠指甲 #1018（60 支）、刺猬尖刺 #1027（30 支）、石头一角 #7067（50 支）、绿色宝珠 #7445（100 支）</td></tr>
+<tr><td>毒箭矢 #1763</td><td>红色魔力矿石 #716（1 支）、毒牙 #937（1 支）、腐烂鳞片 #959（1 支）、铁蝎尾巴 #7010（1 支）、牛蛙之皮 #7155（20 支）、昆虫的长腿 #7316（50 支）、黑暗的意志 #7340（30 支）、绿色宝珠 #7445（80 支）、红色黑暗的意志 #7566（200 支）</td></tr>
+<tr><td>铁锈箭矢 #1762</td><td>红色魔力矿石 #716（10 支）、蝎子尾巴 #904（3 支）、蜂针 #939（1 支）、亡者指甲 #957（1 支）、兹诺克之牙 #1044（5 支）、兽人之牙 #7002（5 支）、老旧的十字镐 #7318（100 支）、老旧的铁板 #7319（100 支）、断裂的农器具 #7753（50 支）</td></tr>
+<tr><td>水灵箭矢 #1754</td><td>蓝色魔力矿石 #717（30 支）、鳃刺 #956（150 支）、水灵矿石 #991（150 支）、水灵原石 #995（450 支）、人鱼之牙 #1053（300 支）、剑士头盔 #5014（600 支）、卡仑之牙 #7036（300 支）、冰块一角 #7066（100 支）、蓝色宝珠 #7446（50 支）、冰心脏 #7561（50 支）、冰鳞片 #7562（150 支）</td></tr>
+<tr><td>冰冻箭矢 #1759</td><td>蓝色魔力矿石 #717（1 支）、水灵原石 #995（5 支）、蓝色宝珠 #7446（80 支）、冰心脏 #7561（50 支）、冰鳞片 #7562（400 支）</td></tr>
+<tr><td>钢铁箭矢 #1753</td><td>铝原石 #757（200 支）、雪勒结晶 #911（8 支）、兽人犬齿 #922（5 支）、铝 #985（1000 支）、钢铁 #999（100 支）、兽人指甲 #1043（10 支）、人鱼之牙 #1053（20 支）、鞭绳 #1064（50 支）、手铐 #1098（50 支）、舞会面具 #2281（200 支）、整人面具 #2288（300 支）、钢铁面具 #2292（200 支）、脚炼 #2408（50 支）、黑狐颈炼 #2618（100 支）、剑士头盔 #5014（200 支）、兽人之牙 #7002（30 支）、铁蝎尾巴 #7010（250 支）、破裂的铠甲一角 #7069（150 支）、盾牌的碎片 #7108（100 支）、燃烧的马蹄铁 #7120（100 支）、龙皮 #7123（10 支）、纠缠铁链 #7221（50 支）、老旧的十字镐 #7318（50 支）、老旧的铁板 #7319（100 支）、变形水壶 #7323（50 支）</td></tr>
+<tr><td>昏迷箭矢 #1758</td><td>铝原石 #757（5 支）、恶魔角 #923（5 支）、兽人英雄之证 #968（5 支）、铝 #985（50 支）、钢铁面具 #2292（40 支）、钢硬之角 #7008（2 支）、魔王之眼泪 #7025（800 支）、石头一角 #7067（30 支）、石榴桃 #7164（30 支）、火龙的麟片 #7451（300 支）</td></tr>
+<tr><td>箭矢 #1750</td><td>树根 #902（7 支）、杰勒比结晶 #909（4 支）、仙人掌刺 #952（50 支）、玛哪树枝 #1019（40 支）、刺猬尖刺 #1027（70 支）、天地树枝 #1066（20 支）、智慧树枝 #1067（20 支）、世界树枝 #1068（20 支）、指针 #1095（100 支）、木制铠甲 #2328（700 支）、木制铠甲 #2329（1000 支）、竹筒 #7150（100 支）</td></tr>
+<tr><td>银箭矢 #1751</td><td>刹勒空结晶 #912（50 支）、强化武器金属2级 #1011（40 支）、锐利锥子 #1063（40 支）、兽角头饰 #2257（1000 支）、秘银之衣 #2332（700 支）、秘银之衣 #2333（1000 支）、金色手环 #7435（200 支）、黄色宝珠 #7448（50 支）</td></tr>
+<tr><td>影子箭矢 #1767</td><td>蝙蝠牙 #913（1 支）、恶魔角 #923（20 支）、亡者指甲 #957（1 支）、亡者牙齿 #958（5 支）、煤矿 #1003（8 支）、土人之角 #1021（2 支）、傲慢之像 #7019（1000 支）、断柄之刀 #7023（200 支）、钟塔钥匙 #7027（100 支）、无颅武士的铠甲一角 #7210（150 支）、纠缠铁链 #7221（50 支）、黑色水晶碎片 #7315（50 支）、黑暗的意志 #7340（50 支）、骷髅铠甲的一角 #7450（200 支）、黑暗的卢恩 #7511（300 支）、红色黑暗的意志 #7566（100 支）、摇晃的骷髅 #7752（50 支）</td></tr>
+<tr><td>光芒箭矢 #1760</td><td>恶魔角 #923（10 支）、黄金 #969（50 支）、土灵原石 #997（5 支）、星星的角 #1000（30 支）、星星的粉末 #1001（10 支）、秘衣 恶德 #2319（1000 支）、盲人之证 #7021（200 支）、水晶碎片 #7321（10 支）、红色宝珠 #7447（80 支）、黑暗的卢恩 #7511（150 支）</td></tr>
+<tr><td>火灵箭矢 #1752</td><td>火灵矿石 #990（600 支）、火灵原石 #994（1800 支）、火柴 #7035（3000 支）、燃烧一半的木材 #7068（250 支）、燃烧的心脏 #7097（150 支）、火种 #7098（100 支）、红色宝珠 #7447（100 支）、火龙的麟片 #7451（300 支）</td></tr>
+<tr><td>风灵箭矢 #1755</td><td>风灵矿石 #992（150 支）、风灵原石 #996（450 支）、黑狐颈炼 #2618（150 支）、猫眼石 #7263（200 支）、蓝色宝珠 #7446（50 支）</td></tr>
+<tr><td>神圣箭矢 #1772</td><td>金色手环 #7435（300 支）、巴哈拉的花 #7510（600 支）</td></tr>
+</table></section>
+<h3 id="by-material">按材料查产出</h3><section><table><tr><th>消耗材料 ×1</th><th>同时产出</th></tr>
+<tr><td>神秘箱子 #603</td><td>锐利箭矢 #1764 ×50、睡眠箭矢 #1768 ×50</td></tr>
+<tr><td>枯树枝 #604</td><td>宁静箭矢 #1769 ×40</td></tr>
+<tr><td>返魂符 #609</td><td>诅咒箭矢 #1761 ×40</td></tr>
+<tr><td>空瓶 #713</td><td>铁箭矢 #1770 ×2</td></tr>
+<tr><td>华丽金属 #714</td><td>无形箭矢 #1757 ×600、神之金属箭矢 #1765 ×600、宁静箭矢 #1769 ×600</td></tr>
+<tr><td>黄色魔力矿石 #715</td><td>睡眠箭矢 #1768 ×1、地灵箭矢 #1756 ×30</td></tr>
+<tr><td>红色魔力矿石 #716</td><td>诅咒箭矢 #1761 ×1、毒箭矢 #1763 ×1、铁锈箭矢 #1762 ×10</td></tr>
+<tr><td>蓝色魔力矿石 #717</td><td>水灵箭矢 #1754 ×30、冰冻箭矢 #1759 ×1</td></tr>
+<tr><td>诅咒红宝石 #724</td><td>诅咒箭矢 #1761 ×50、睡眠箭矢 #1768 ×10</td></tr>
+<tr><td>受损的钻石 #733</td><td>锐利箭矢 #1764 ×50</td></tr>
+<tr><td>神之金属原石 #756</td><td>神之金属箭矢 #1765 ×50</td></tr>
+<tr><td>铝原石 #757</td><td>钢铁箭矢 #1753 ×200、昏迷箭矢 #1758 ×5</td></tr>
+<tr><td>树根 #902</td><td>箭矢 #1750 ×7</td></tr>
+<tr><td>蝎子尾巴 #904</td><td>铁锈箭矢 #1762 ×3</td></tr>
+<tr><td>杰勒比结晶 #909</td><td>箭矢 #1750 ×4</td></tr>
+<tr><td>加勒结晶 #910</td><td>铁箭矢 #1770 ×12</td></tr>
+<tr><td>雪勒结晶 #911</td><td>钢铁箭矢 #1753 ×8</td></tr>
+<tr><td>刹勒空结晶 #912</td><td>银箭矢 #1751 ×50</td></tr>
+<tr><td>蝙蝠牙 #913</td><td>影子箭矢 #1767 ×1</td></tr>
+<tr><td>狼指甲 #920</td><td>铁箭矢 #1770 ×15</td></tr>
+<tr><td>兽人犬齿 #922</td><td>铁箭矢 #1770 ×30、钢铁箭矢 #1753 ×5、地灵箭矢 #1756 ×10</td></tr>
+<tr><td>恶魔角 #923</td><td>影子箭矢 #1767 ×20、光芒箭矢 #1760 ×10、昏迷箭矢 #1758 ×5</td></tr>
+<tr><td>毒牙 #937</td><td>毒箭矢 #1763 ×1</td></tr>
+<tr><td>蜂针 #939</td><td>铁锈箭矢 #1762 ×1</td></tr>
+<tr><td>硬角 #947</td><td>铁箭矢 #1770 ×35</td></tr>
+<tr><td>仙人掌刺 #952</td><td>箭矢 #1750 ×50</td></tr>
+<tr><td>鳃刺 #956</td><td>水灵箭矢 #1754 ×150、铁箭矢 #1770 ×80</td></tr>
+<tr><td>亡者指甲 #957</td><td>影子箭矢 #1767 ×1、铁锈箭矢 #1762 ×1</td></tr>
+<tr><td>亡者牙齿 #958</td><td>影子箭矢 #1767 ×5</td></tr>
+<tr><td>腐烂鳞片 #959</td><td>毒箭矢 #1763 ×1</td></tr>
+<tr><td>兽人英雄之证 #968</td><td>神之金属箭矢 #1765 ×1、昏迷箭矢 #1758 ×5</td></tr>
+<tr><td>黄金 #969</td><td>光芒箭矢 #1760 ×50、神之金属箭矢 #1765 ×50</td></tr>
+<tr><td>神之金属 #984</td><td>神之金属箭矢 #1765 ×250</td></tr>
+<tr><td>铝 #985</td><td>钢铁箭矢 #1753 ×1000、昏迷箭矢 #1758 ×50</td></tr>
+<tr><td>火灵矿石 #990</td><td>火灵箭矢 #1752 ×600</td></tr>
+<tr><td>水灵矿石 #991</td><td>水灵箭矢 #1754 ×150</td></tr>
+<tr><td>风灵矿石 #992</td><td>风灵箭矢 #1755 ×150</td></tr>
+<tr><td>地灵矿石 #993</td><td>地灵箭矢 #1756 ×150</td></tr>
+<tr><td>火灵原石 #994</td><td>火灵箭矢 #1752 ×1800、宁静箭矢 #1769 ×5</td></tr>
+<tr><td>水灵原石 #995</td><td>水灵箭矢 #1754 ×450、冰冻箭矢 #1759 ×5</td></tr>
+<tr><td>风灵原石 #996</td><td>风灵箭矢 #1755 ×450、睡眠箭矢 #1768 ×5</td></tr>
+<tr><td>土灵原石 #997</td><td>光芒箭矢 #1760 ×5、地灵箭矢 #1756 ×450</td></tr>
+<tr><td>铁 #998</td><td>铁箭矢 #1770 ×100</td></tr>
+<tr><td>钢铁 #999</td><td>钢铁箭矢 #1753 ×100</td></tr>
+<tr><td>星星的角 #1000</td><td>光芒箭矢 #1760 ×30</td></tr>
+<tr><td>星星的粉末 #1001</td><td>光芒箭矢 #1760 ×10</td></tr>
+<tr><td>铁矿石 #1002</td><td>铁箭矢 #1770 ×50</td></tr>
+<tr><td>煤矿 #1003</td><td>影子箭矢 #1767 ×8</td></tr>
+<tr><td>强化武器金属1级 #1010</td><td>铁箭矢 #1770 ×50</td></tr>
+<tr><td>强化武器金属2级 #1011</td><td>铁箭矢 #1770 ×200、银箭矢 #1751 ×40</td></tr>
+<tr><td>鼠指甲 #1018</td><td>铁箭矢 #1770 ×50、地灵箭矢 #1756 ×60</td></tr>
+<tr><td>玛哪树枝 #1019</td><td>箭矢 #1750 ×40</td></tr>
+<tr><td>土人之角 #1021</td><td>影子箭矢 #1767 ×2、铁箭矢 #1770 ×40</td></tr>
+<tr><td>刺猬尖刺 #1027</td><td>箭矢 #1750 ×70、地灵箭矢 #1756 ×30</td></tr>
+<tr><td>螳螂臂 #1031</td><td>锐利箭矢 #1764 ×1</td></tr>
+<tr><td>龙牙 #1035</td><td>铁箭矢 #1770 ×50、神之金属箭矢 #1765 ×1</td></tr>
+<tr><td>小恶魔角 #1038</td><td>诅咒箭矢 #1761 ×2、铁箭矢 #1770 ×50</td></tr>
+<tr><td>手提灯 #1041</td><td>铁箭矢 #1770 ×80</td></tr>
+<tr><td>兽人指甲 #1043</td><td>钢铁箭矢 #1753 ×10</td></tr>
+<tr><td>兹诺克之牙 #1044</td><td>铁锈箭矢 #1762 ×5</td></tr>
+<tr><td>人鱼之牙 #1053</td><td>水灵箭矢 #1754 ×300、钢铁箭矢 #1753 ×20</td></tr>
+<tr><td>锐利锥子 #1063</td><td>锐利箭矢 #1764 ×2、银箭矢 #1751 ×40</td></tr>
+<tr><td>鞭绳 #1064</td><td>铁箭矢 #1770 ×100、钢铁箭矢 #1753 ×50</td></tr>
+<tr><td>天地树枝 #1066</td><td>箭矢 #1750 ×20</td></tr>
+<tr><td>智慧树枝 #1067</td><td>箭矢 #1750 ×20</td></tr>
+<tr><td>世界树枝 #1068</td><td>箭矢 #1750 ×20</td></tr>
+<tr><td>指针 #1095</td><td>箭矢 #1750 ×100、睡眠箭矢 #1768 ×5</td></tr>
+<tr><td>手铐 #1098</td><td>钢铁箭矢 #1753 ×50</td></tr>
+<tr><td>兽角头饰 #2257</td><td>银箭矢 #1751 ×1000</td></tr>
+<tr><td>舞会面具 #2281</td><td>宁静箭矢 #1769 ×40、钢铁箭矢 #1753 ×200</td></tr>
+<tr><td>整人面具 #2288</td><td>锐利箭矢 #1764 ×200、钢铁箭矢 #1753 ×300</td></tr>
+<tr><td>钢铁面具 #2292</td><td>钢铁箭矢 #1753 ×200、昏迷箭矢 #1758 ×40</td></tr>
+<tr><td>秘衣 恶德 #2319</td><td>光芒箭矢 #1760 ×1000</td></tr>
+<tr><td>木制铠甲 #2328</td><td>箭矢 #1750 ×700、铁箭矢 #1770 ×500</td></tr>
+<tr><td>木制铠甲 #2329</td><td>箭矢 #1750 ×1000、铁箭矢 #1770 ×700</td></tr>
+<tr><td>秘银之衣 #2332</td><td>银箭矢 #1751 ×700</td></tr>
+<tr><td>秘银之衣 #2333</td><td>无形箭矢 #1757 ×10、银箭矢 #1751 ×1000</td></tr>
+<tr><td>脚炼 #2408</td><td>铁箭矢 #1770 ×700、钢铁箭矢 #1753 ×50</td></tr>
+<tr><td>黑狐颈炼 #2618</td><td>风灵箭矢 #1755 ×150、锐利箭矢 #1764 ×10、钢铁箭矢 #1753 ×100</td></tr>
+<tr><td>剑士头盔 #5014</td><td>水灵箭矢 #1754 ×600、钢铁箭矢 #1753 ×200</td></tr>
+<tr><td>兽人之牙 #7002</td><td>铁锈箭矢 #1762 ×5、钢铁箭矢 #1753 ×30</td></tr>
+<tr><td>钢硬之角 #7008</td><td>昏迷箭矢 #1758 ×2</td></tr>
+<tr><td>铁蝎尾巴 #7010</td><td>毒箭矢 #1763 ×1、钢铁箭矢 #1753 ×250</td></tr>
+<tr><td>小树枝 #7018</td><td>宁静箭矢 #1769 ×1000</td></tr>
+<tr><td>傲慢之像 #7019</td><td>影子箭矢 #1767 ×1000</td></tr>
+<tr><td>恶梦之石 #7020</td><td>诅咒箭矢 #1761 ×1000</td></tr>
+<tr><td>盲人之证 #7021</td><td>光芒箭矢 #1760 ×200</td></tr>
+<tr><td>老旧剑柄 #7022</td><td>神之金属箭矢 #1765 ×1000</td></tr>
+<tr><td>断柄之刀 #7023</td><td>影子箭矢 #1767 ×200、锐利箭矢 #1764 ×600</td></tr>
+<tr><td>血染之刀 #7024</td><td>诅咒箭矢 #1761 ×200、锐利箭矢 #1764 ×600</td></tr>
+<tr><td>魔王之眼泪 #7025</td><td>宁静箭矢 #1769 ×400、睡眠箭矢 #1768 ×800、昏迷箭矢 #1758 ×800</td></tr>
+<tr><td>钟塔之钥 #7026</td><td>神之金属箭矢 #1765 ×50</td></tr>
+<tr><td>钟塔钥匙 #7027</td><td>影子箭矢 #1767 ×100</td></tr>
+<tr><td>火柴 #7035</td><td>火灵箭矢 #1752 ×3000</td></tr>
+<tr><td>卡仑之牙 #7036</td><td>水灵箭矢 #1754 ×300</td></tr>
+<tr><td>冰块一角 #7066</td><td>水灵箭矢 #1754 ×100</td></tr>
+<tr><td>石头一角 #7067</td><td>地灵箭矢 #1756 ×50、昏迷箭矢 #1758 ×30</td></tr>
+<tr><td>燃烧一半的木材 #7068</td><td>火灵箭矢 #1752 ×250</td></tr>
+<tr><td>破裂的铠甲一角 #7069</td><td>钢铁箭矢 #1753 ×150</td></tr>
+<tr><td>燃烧的心脏 #7097</td><td>火灵箭矢 #1752 ×150</td></tr>
+<tr><td>火种 #7098</td><td>火灵箭矢 #1752 ×100</td></tr>
+<tr><td>尖锐的叶子 #7100</td><td>锐利箭矢 #1764 ×30</td></tr>
+<tr><td>盾牌的碎片 #7108</td><td>无形箭矢 #1757 ×300、神之金属箭矢 #1765 ×100、钢铁箭矢 #1753 ×100</td></tr>
+<tr><td>闪亮的枪锥 #7109</td><td>神之金属箭矢 #1765 ×100</td></tr>
+<tr><td>燃烧的马蹄铁 #7120</td><td>钢铁箭矢 #1753 ×100</td></tr>
+<tr><td>龙皮 #7123</td><td>诅咒箭矢 #1761 ×50、宁静箭矢 #1769 ×50、钢铁箭矢 #1753 ×10</td></tr>
+<tr><td>竹筒 #7150</td><td>箭矢 #1750 ×100</td></tr>
+<tr><td>牛蛙之皮 #7155</td><td>毒箭矢 #1763 ×20</td></tr>
+<tr><td>锐利的触角 #7163</td><td>锐利箭矢 #1764 ×20</td></tr>
+<tr><td>石榴桃 #7164</td><td>昏迷箭矢 #1758 ×30</td></tr>
+<tr><td>花豹指甲 #7172</td><td>锐利箭矢 #1764 ×10</td></tr>
+<tr><td>无颅武士的铠甲一角 #7210</td><td>影子箭矢 #1767 ×150</td></tr>
+<tr><td>纠缠铁链 #7221</td><td>影子箭矢 #1767 ×50、钢铁箭矢 #1753 ×50</td></tr>
+<tr><td>猫眼石 #7263</td><td>风灵箭矢 #1755 ×200</td></tr>
+<tr><td>黑色水晶碎片 #7315</td><td>影子箭矢 #1767 ×50、诅咒箭矢 #1761 ×30</td></tr>
+<tr><td>昆虫的长腿 #7316</td><td>锐利箭矢 #1764 ×10、毒箭矢 #1763 ×50</td></tr>
+<tr><td>老旧的十字镐 #7318</td><td>铁锈箭矢 #1762 ×100、钢铁箭矢 #1753 ×50</td></tr>
+<tr><td>老旧的铁板 #7319</td><td>铁锈箭矢 #1762 ×100、钢铁箭矢 #1753 ×100</td></tr>
+<tr><td>水晶碎片 #7321</td><td>光芒箭矢 #1760 ×10、睡眠箭矢 #1768 ×30</td></tr>
+<tr><td>变形水壶 #7323</td><td>钢铁箭矢 #1753 ×50</td></tr>
+<tr><td>黑暗的意志 #7340</td><td>影子箭矢 #1767 ×50、诅咒箭矢 #1761 ×30、毒箭矢 #1763 ×30</td></tr>
+<tr><td>金色手环 #7435</td><td>神圣箭矢 #1772 ×300、银箭矢 #1751 ×200</td></tr>
+<tr><td>受诅咒的印 #7442</td><td>诅咒箭矢 #1761 ×50、宁静箭矢 #1769 ×50</td></tr>
+<tr><td>绿色宝珠 #7445</td><td>毒箭矢 #1763 ×80、地灵箭矢 #1756 ×100</td></tr>
+<tr><td>蓝色宝珠 #7446</td><td>风灵箭矢 #1755 ×50、水灵箭矢 #1754 ×50、冰冻箭矢 #1759 ×80</td></tr>
+<tr><td>红色宝珠 #7447</td><td>火灵箭矢 #1752 ×100、光芒箭矢 #1760 ×80</td></tr>
+<tr><td>黄色宝珠 #7448</td><td>无形箭矢 #1757 ×50、银箭矢 #1751 ×50、睡眠箭矢 #1768 ×80</td></tr>
+<tr><td>骷髅铠甲的一角 #7450</td><td>影子箭矢 #1767 ×200、无形箭矢 #1757 ×500、神之金属箭矢 #1765 ×100</td></tr>
+<tr><td>火龙的麟片 #7451</td><td>火灵箭矢 #1752 ×300、昏迷箭矢 #1758 ×300</td></tr>
+<tr><td>巴哈拉的花 #7510</td><td>神圣箭矢 #1772 ×600、无形箭矢 #1757 ×600、锐利箭矢 #1764 ×600</td></tr>
+<tr><td>黑暗的卢恩 #7511</td><td>影子箭矢 #1767 ×300、光芒箭矢 #1760 ×150</td></tr>
+<tr><td>冰心脏 #7561</td><td>水灵箭矢 #1754 ×50、冰冻箭矢 #1759 ×50</td></tr>
+<tr><td>冰鳞片 #7562</td><td>水灵箭矢 #1754 ×150、冰冻箭矢 #1759 ×400、宁静箭矢 #1769 ×200</td></tr>
+<tr><td>红色黑暗的意志 #7566</td><td>影子箭矢 #1767 ×100、诅咒箭矢 #1761 ×200、毒箭矢 #1763 ×200</td></tr>
+<tr><td>摇晃的骷髅 #7752</td><td>影子箭矢 #1767 ×50、诅咒箭矢 #1761 ×50</td></tr>
+<tr><td>断裂的农器具 #7753</td><td>诅咒箭矢 #1761 ×20、铁箭矢 #1770 ×10、铁锈箭矢 #1762 ×50</td></tr>
+</table></section>
+</article>
+<article class="iro-arrows"><h2>iRO Wiki · 国际服社区资料</h2>
 <section><table>
-<tr><td><span class="zh" lang="zh-CN">箭矢 #1750 工艺</span><small>Arrow Crafting</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">制作箭</span><small>Arrow Crafting</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">类型</span><small>Type:</small></td><td><span class="zh" lang="zh-CN">主动技能</span><small>Active Skill</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">技能等级</span><small>Levels:</small></td><td>1</td></tr>
+<tr><td><span class="zh" lang="zh-CN">最高等级</span><small>Levels:</small></td><td>1</td></tr>
 <tr><td><span class="zh" lang="zh-CN">SP 消耗</span><small>SP Cost:</small></td><td>10</td></tr>
-<tr><td><span class="zh" lang="zh-CN">前置条件</span><small>Prerequisites</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">为了获得这种技能,玩家必须完成一个任务.</span><small>In order to gain this skill, the player has to complete a quest .</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">学习条件</span><small>Prerequisites</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">完成「制作箭」技能任务。</span><small>In order to gain this skill, the player has to complete a quest .</small></td></tr>
 </table></section>
-<p><span class="zh" lang="zh-CN">箭矢 #1750工艺(Alt: Making 箭矢 #1750)是作为弓箭手. 可用的一种1级主动技能,只能通过一定的任务学习.</span><small>Arrow Crafting (Alt: Making Arrow) is a 1st class active skill available as Archer. This skill can only be learned through a certain quest.</small></p>
-<h2><span class="zh" lang="zh-CN">效果</span><small>Effect</small></h2>
-<p><span class="zh" lang="zh-CN">手动从指定的 道具. 方向箭头。 如果用户为 50% 重量 或 以上, 此技能将无法使用 。</span><small>Crafts arrows from a specified item. This skill cannot be used if the user is at 50% weight or more.</small></p>
-<h2><span class="zh" lang="zh-CN">工艺</span><small>Crafting</small></h2>
-<p><span class="zh" lang="zh-CN">需要的材料列表。所有列表中,所有斜体项目都可以通过 NPC 购买。</span><small>Go here for a list of materials needed. For all lists, all items in italics are buyable through NPC.</small></p>
-<h3><span class="zh" lang="zh-CN">可用材料清单</span><small>List of usable materials</small></h3>
+<p><span class="zh" lang="zh-CN">「制作箭」是弓箭手的一转主动技能，须通过任务学习。</span><small>Arrow Crafting (Alt: Making Arrow) is a 1st class active skill available as Archer. This skill can only be learned through a certain quest.</small></p>
+<h2><span class="zh" lang="zh-CN">技能效果</span><small>Effect</small></h2>
+<p><span class="zh" lang="zh-CN">消耗指定材料制作箭矢。当前负重达到上限的 50% 或以上时无法使用。</span><small>Crafts arrows from a specified item. This skill cannot be used if the user is at 50% weight or more.</small></p>
+<h2><span class="zh" lang="zh-CN">如何查表</span><small>Crafting</small></h2>
+<p><span class="zh" lang="zh-CN">已知材料时查第一张表，想制作某种箭时查第二张表。原文用斜体标出可向 NPC 购买的材料，离线版未保留斜体。</span><small>Go here for a list of materials needed. For all lists, all items in italics are buyable through NPC.</small></p>
+<h3><span class="zh" lang="zh-CN">按材料查产出（国际服社区资料）</span><small>List of usable materials</small></h3>
 <section><table>
-<tr><td><span class="zh" lang="zh-CN">来源材料</span><small>Source Material</small></td><td><span class="zh" lang="zh-CN">结果</span><small>Result</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">返魂符 #609</span><small>609.png Amulet</small></td><td><span class="zh" lang="zh-CN">40 诅咒箭矢 #1761</span><small>40 Cursed Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">人鱼之牙 #1053</span><small>1053.png Ancient Tooth</small></td><td><span class="zh" lang="zh-CN">20 钢铁箭矢 #1753 , 300 水灵箭矢 #1754</span><small>20 Steel Arrow , 300 Crystal Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">无颅武士的铠甲一角 #7210</span><small>7210.png Armor Piece of Dullahan</small></td><td><span class="zh" lang="zh-CN">150 影子箭矢 #1767</span><small>150 Arrow of Shadow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">世界树枝 #1068</span><small>1068.png Barren Trunk</small></td><td><span class="zh" lang="zh-CN">20 箭矢 #1750</span><small>20 Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">变形水壶 #7323</span><small>7323.png Battered Kettle</small></td><td><span class="zh" lang="zh-CN">50 钢铁箭矢 #1753</span><small>50 Steel Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">蜂针 #939</span><small>939.png Bee Stinger</small></td><td><span class="zh" lang="zh-CN">1 铁锈箭矢 #1762</span><small>1 Rusty Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">断柄之刀 #7023</span><small>7023.png Blade Lost in Darkness</small></td><td><span class="zh" lang="zh-CN">600 锐利箭矢 #1764 , 200 影子箭矢 #1767</span><small>600 Sharp Arrow , 200 Arrow of Shadow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">血染之刀 #7024</span><small>7024.png Bloody Edge</small></td><td><span class="zh" lang="zh-CN">600 锐利箭矢 #1764 , 200 诅咒箭矢 #1761</span><small>600 Sharp Arrow , 200 Cursed Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">蓝色宝珠 #7446</span><small>7446.png Blue Bijou</small></td><td><span class="zh" lang="zh-CN">50 风灵箭矢 #1755 , 50 水灵箭矢 #1754 , 80 冰冻箭矢 #1759</span><small>50 Arrow of Wind , 50 Crystal Arrow , 80 Frozen Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">蓝色魔力矿石 #717</span><small>717.png Blue Gemstone</small></td><td><span class="zh" lang="zh-CN">30 水灵箭矢 #1754 , 1 冰冻箭矢 #1759</span><small>30 Crystal Arrow , 1 Frozen Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">断裂的农器具 #7753</span><small>7753.png Broken Farming Utensil</small></td><td><span class="zh" lang="zh-CN">50 铁锈箭矢 #1762 , 10 铁箭矢 #1770 , 20 诅咒箭矢 #1761</span><small>50 Rusty Arrow , 10 Iron Arrow , 20 Cursed Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">燃烧的心脏 #7097</span><small>7097.png Burning Heart</small></td><td><span class="zh" lang="zh-CN">150 火灵箭矢 #1752</span><small>150 Fire Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">燃烧的马蹄铁 #7120</span><small>7120.png Burning Horseshoe</small></td><td><span class="zh" lang="zh-CN">100 钢铁箭矢 #1753</span><small>100 Steel Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">燃烧一半的木材 #7068</span><small>7068.png Burnt Tree</small></td><td><span class="zh" lang="zh-CN">250 火灵箭矢 #1752</span><small>250 Fire Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">仙人掌刺 #952</span><small>952.png Cactus Needle</small></td><td><span class="zh" lang="zh-CN">50 箭矢 #1750</span><small>50 Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">猫眼石 #7263</span><small>7263.png Cat&#x27;s Eye</small></td><td><span class="zh" lang="zh-CN">200 风灵箭矢 #1755</span><small>200 Arrow of Wind</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">摇晃的骷髅 #7752</span><small>7752.png Clattering Skull</small></td><td><span class="zh" lang="zh-CN">50 影子箭矢 #1767 , 50 诅咒箭矢 #1761</span><small>50 Arrow of Shadow , 50 Cursed Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">煤矿 #1003</span><small>1003.png Coal</small></td><td><span class="zh" lang="zh-CN">8 影子箭矢 #1767</span><small>8 Arrow of Shadow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">水灵矿石 #991</span><small>991.png Crystal Blue</small></td><td><span class="zh" lang="zh-CN">150 水灵箭矢 #1754</span><small>150 Crystal Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">水晶碎片 #7321</span><small>7321.png Crystal Fragment</small></td><td><span class="zh" lang="zh-CN">10 光芒箭矢 #1760 , 30 睡眠箭矢 #1768</span><small>10 Flash Arrow , 30 Sleep Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">诅咒红宝石 #724</span><small>724.png Cursed Ruby</small></td><td><span class="zh" lang="zh-CN">50 诅咒箭矢 #1761 , 10 睡眠箭矢 #1768</span><small>50 Cursed Arrow , 10 Sleep Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">受诅咒的印 #7442</span><small>7442.png Cursed Seal</small></td><td><span class="zh" lang="zh-CN">50 诅咒箭矢 #1761 , 50 宁静箭矢 #1769</span><small>50 Cursed Arrow , 50 Mute Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">黑色水晶碎片 #7315</span><small>7315.png Dark Crystal Fragment</small></td><td><span class="zh" lang="zh-CN">30 诅咒箭矢 #1761 , 50 影子箭矢 #1767</span><small>30 Cursed Arrow , 50 Arrow of Shadow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">枯树枝 #604</span><small>604.png Dead Branch</small></td><td><span class="zh" lang="zh-CN">40 宁静箭矢 #1769</span><small>40 Mute Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">亡者指甲 #957</span><small>957.png Decayed Nail</small></td><td><span class="zh" lang="zh-CN">1 铁锈箭矢 #1762 , 1 影子箭矢 #1767</span><small>1 Rusty Arrow , 1 Arrow of Shadow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">破裂的铠甲一角 #7069</span><small>7069.png Destroyed Armor</small></td><td><span class="zh" lang="zh-CN">150 钢铁箭矢 #1753</span><small>150 Steel Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">土人之角 #1021</span><small>1021.png Dokebi Horn</small></td><td><span class="zh" lang="zh-CN">40 铁箭矢 #1770 , 2 影子箭矢 #1767</span><small>40 Iron Arrow , 2 Arrow of Shadow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">龙牙 #1035</span><small>1035.png Dragon Canine</small></td><td><span class="zh" lang="zh-CN">50 铁箭矢 #1770 , 1 神之金属箭矢 #1765</span><small>50 Iron Arrow , 1 Oridecon Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">龙皮 #7123</span><small>7123.png Dragon Skin</small></td><td><span class="zh" lang="zh-CN">10 钢铁箭矢 #1753 , 50 诅咒箭矢 #1761 , 50 宁静箭矢 #1769</span><small>10 Steel Arrow , 50 Cursed Arrow , 50 Mute Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">铝 #985</span><small>985.png Elunium</small></td><td><span class="zh" lang="zh-CN">1,000 钢铁箭矢 #1753 , 50 昏迷箭矢 #1758</span><small>1,000 Steel Arrow , 50 Stun Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">华丽金属 #714</span><small>714.png Emperium</small></td><td><span class="zh" lang="zh-CN">600 无形箭矢 #1757 , 600 宁静箭矢 #1769 , 600 神之金属箭矢 #1765</span><small>600 Immaterial Arrow , 600 Mute Arrow , 600 Oridecon Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">空瓶 #713</span><small>713.png Empty Bottle</small></td><td><span class="zh" lang="zh-CN">2 铁箭矢 #1770</span><small>2 Iron Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">强化武器金属2级 #1011</span><small>1011.png Emveretarcon</small></td><td><span class="zh" lang="zh-CN">40 银箭矢 #1751 , 200 铁箭矢 #1770</span><small>40 Silver Arrow , 200 Iron Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">恶魔角 #923</span><small>923.png Evil Horn</small></td><td><span class="zh" lang="zh-CN">20 影子箭矢 #1767 , 10 光芒箭矢 #1760 , 5 昏迷箭矢 #1758</span><small>20 Arrow of Shadow , 10 Flash Arrow , 5 Stun Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">锐利锥子 #1063</span><small>1063.png Fang</small></td><td><span class="zh" lang="zh-CN">40 银箭矢 #1751 , 2 锐利箭矢 #1764</span><small>40 Silver Arrow , 2 Sharp Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">卡仑之牙 #7036</span><small>7036.png Fang of Hatii</small></td><td><span class="zh" lang="zh-CN">100 水灵箭矢 #1754</span><small>100 Crystal Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">剑士头盔 #5014</span><small>5014.png Fin Helm</small></td><td><span class="zh" lang="zh-CN">200 水灵箭矢 #1754 , 200 钢铁箭矢 #1753</span><small>200 Crystal Arrow , 200 Steel Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">天地树枝 #1066</span><small>1066.png Fine-grained Trunk</small></td><td><span class="zh" lang="zh-CN">20 箭矢 #1750</span><small>20 Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">火龙的麟片 #7451</span><small>7451.png Fire Dragon Scale</small></td><td><span class="zh" lang="zh-CN">300 火灵箭矢 #1752 , 300 昏迷箭矢 #1758</span><small>300 Fire Arrow , 300 Stun Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">火灵原石 #994</span><small>994.png Flame Heart</small></td><td><span class="zh" lang="zh-CN">1,800 火灵箭矢 #1752 , 5 宁静箭矢 #1769</span><small>1,800 Fire Arrow , 5 Mute Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">盲人之证 #7021</span><small>7021.png Foolishness of Blind</small></td><td><span class="zh" lang="zh-CN">200 光芒箭矢 #1760</span><small>200 Flash Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">加勒结晶 #910</span><small>910.png Garlet</small></td><td><span class="zh" lang="zh-CN">12 铁箭矢 #1770</span><small>12 Iron Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">鳃刺 #956</span><small>956.png Gill</small></td><td><span class="zh" lang="zh-CN">80 铁箭矢 #1770 , 150 水灵箭矢 #1754</span><small>80 Iron Arrow , 150 Crystal Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">冰心脏 #7561</span><small>7561.png Glacial Heart</small></td><td><span class="zh" lang="zh-CN">50 水灵箭矢 #1754 , 50 冰冻箭矢 #1759</span><small>50 Crystal Arrow , 50 Frozen Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">秘衣 恶德 #2319</span><small>2319.png Glittering Jacket</small></td><td><span class="zh" lang="zh-CN">1,000 光芒箭矢 #1760</span><small>1,000 Flash Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">黄金 #969</span><small>969.png Gold</small></td><td><span class="zh" lang="zh-CN">50 神之金属箭矢 #1765 , 50 光芒箭矢 #1760</span><small>50 Oridecon Arrow , 50 Flash Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">金色手环 #7435</span><small>7435.png Golden Ornament</small></td><td><span class="zh" lang="zh-CN">200 银箭矢 #1751 , 300 神圣箭矢 #1772</span><small>200 Silver Arrow , 300 Holy Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">绿色宝珠 #7445</span><small>7445.png Green Bijou</small></td><td><span class="zh" lang="zh-CN">100 地灵箭矢 #1756 , 80 毒箭矢 #1763</span><small>100 Stone Arrow , 80 Poison Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">土灵原石 #997</span><small>997.png Great Nature</small></td><td><span class="zh" lang="zh-CN">450 地灵箭矢 #1756 , 5 光芒箭矢 #1760</span><small>450 Stone Arrow , 5 Flash Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">地灵矿石 #993</span><small>993.png Green Live</small></td><td><span class="zh" lang="zh-CN">150 地灵箭矢 #1756</span><small>150 Stone Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">锐利的触角 #7163</span><small>7163.png Hard Feeler</small></td><td><span class="zh" lang="zh-CN">20 锐利箭矢 #1764</span><small>20 Sharp Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">兽人英雄之证 #968</span><small>968.png Heroic Emblem</small></td><td><span class="zh" lang="zh-CN">5 昏迷箭矢 #1758 , 1 神之金属箭矢 #1765</span><small>5 Stun Arrow , 1 Oridecon Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">硬角 #947</span><small>947.png Horn</small></td><td><span class="zh" lang="zh-CN">35 铁箭矢 #1770</span><small>35 Iron Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">亡者牙齿 #958</span><small>958.png Horrendous Mouth</small></td><td><span class="zh" lang="zh-CN">5 阴影 箭矢 #1750</span><small>5 Shadow Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">冰块一角 #7066</span><small>7066.png Ice Cubic</small></td><td><span class="zh" lang="zh-CN">100 水灵箭矢 #1754</span><small>100 Crystal Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">冰鳞片 #7562</span><small>7562.png Ice Scale</small></td><td><span class="zh" lang="zh-CN">150 水灵箭矢 #1754 , 400 冰冻箭矢 #1759 , 200 宁静箭矢 #1769</span><small>150 Crystal Arrow , 400 Frozen Arrow , 200 Mute Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">昆虫的长腿 #7316</span><small>7316.png Insect Leg</small></td><td><span class="zh" lang="zh-CN">10 锐利箭矢 #1764 , 80 毒箭矢 #1763</span><small>10 Sharp Arrow , 80 Poison Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">铁 #998</span><small>998.png Iron</small></td><td><span class="zh" lang="zh-CN">100 铁箭矢 #1770</span><small>100 Iron Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">铁矿石 #1002</span><small>1002.png Iron Ore</small></td><td><span class="zh" lang="zh-CN">50 铁箭矢 #1770</span><small>50 Iron Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">杰勒比结晶 #909</span><small>909.png Jellopy</small></td><td><span class="zh" lang="zh-CN">4 箭矢 #1750</span><small>4 Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">钟塔之钥 #7026</span><small>7026.png Key of the Clock Tower</small></td><td><span class="zh" lang="zh-CN">50 神之金属箭矢 #1765</span><small>50 Oridecon Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">手提灯 #1041</span><small>1041.png Lantern</small></td><td><span class="zh" lang="zh-CN">80 铁箭矢 #1770</span><small>80 Iron Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">花豹指甲 #7172</span><small>7172.png Leopard Claw</small></td><td><span class="zh" lang="zh-CN">10 锐利箭矢 #1764</span><small>10 Sharp Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">小恶魔角 #1038</span><small>1038.png Little Evil Horn</small></td><td><span class="zh" lang="zh-CN">50 铁箭矢 #1770 , 2 诅咒箭矢 #1761</span><small>50 Iron Arrow , 2 Cursed Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">火种 #7098</span><small>7098.png Live Coal</small></td><td><span class="zh" lang="zh-CN">100 火灵箭矢 #1752</span><small>100 Fire Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">傲慢之像 #7019</span><small>7019.png Loki&#x27;s Whispers</small></td><td><span class="zh" lang="zh-CN">1,000 影子箭矢 #1767</span><small>1,000 Arrow of Shadow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">魔王之眼泪 #7025</span><small>7025.png Lucifer&#x27;s Lament</small></td><td><span class="zh" lang="zh-CN">800 昏迷箭矢 #1758 , 400 宁静箭矢 #1769 , 800 睡眠箭矢 #1768</span><small>800 Stun Arrow , 400 Mute Arrow , 800 Sleep Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">手铐 #1098</span><small>1098.png Manacles</small></td><td><span class="zh" lang="zh-CN">50 钢铁箭矢 #1753</span><small>50 Steel Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">螳螂臂 #1031</span><small>1031.png Mantis Scythe</small></td><td><span class="zh" lang="zh-CN">1 锐利箭矢 #1764</span><small>1 Sharp Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">火柴 #7035</span><small>7035.png Matchstick</small></td><td><span class="zh" lang="zh-CN">3,000 火灵箭矢 #1752</span><small>3,000 Fire Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">黑狐颈炼 #2618</span><small>2618.png Matyr&#x27;s Leash</small></td><td><span class="zh" lang="zh-CN">50 风灵箭矢 #1755 , 100 钢铁箭矢 #1753 , 10 锐利箭矢 #1764</span><small>50 Arrow of Wind , 100 Steel Arrow , 10 Sharp Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">鼠指甲 #1018</span><small>1018.png Mole Claw</small></td><td><span class="zh" lang="zh-CN">50 铁箭矢 #1770 , 60 地灵箭矢 #1756</span><small>50 Iron Arrow , 60 Stone Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">恶梦之石 #7020</span><small>7020.png Mother&#x27;s Nightmare</small></td><td><span class="zh" lang="zh-CN">1,000 诅咒箭矢 #1761</span><small>1,000 Cursed Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">先生,请问您是哪位? 尖叫声</span><small>2288.png Mr. Scream</small></td><td><span class="zh" lang="zh-CN">200 锐利箭矢 #1764 , 300 钢铁箭矢 #1753</span><small>200 Sharp Arrow , 300 Steel Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">水灵原石 #995</span><small>995.png Mystic Frozen</small></td><td><span class="zh" lang="zh-CN">450 水灵箭矢 #1754 , 5 冰冻箭矢 #1759</span><small>450 Crystal Arrow , 5 Frozen Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">指针 #1095</span><small>1095.png Needle of Alarm</small></td><td><span class="zh" lang="zh-CN">100 箭矢 #1750 , 5 睡眠箭矢 #1768</span><small>100 Arrow , 5 Sleep Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">兽人之牙 #7002</span><small>7002.png Ogre Tooth</small></td><td><span class="zh" lang="zh-CN">30 钢铁箭矢 #1753 , 5 铁锈箭矢 #1762</span><small>30 Steel Arrow , 5 Rusty Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">神秘箱子 #603</span><small>603.png Old Blue Box</small></td><td><span class="zh" lang="zh-CN">50 锐利箭矢 #1764 , 50 睡眠箭矢 #1768</span><small>50 Sharp Arrow , 50 Sleep Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">老旧剑柄 #7022</span><small>7022.png Old Hilt</small></td><td><span class="zh" lang="zh-CN">1,000 神之金属箭矢 #1765</span><small>1,000 Oridecon Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">老旧的十字镐 #7318</span><small>7318.png Old Pick</small></td><td><span class="zh" lang="zh-CN">100 铁锈箭矢 #1762 , 50 钢铁箭矢 #1753</span><small>100 Rusty Arrow , 50 Steel Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">兽人指甲 #1043</span><small>1043.png Orc Claw</small></td><td><span class="zh" lang="zh-CN">10 钢铁箭矢 #1753</span><small>10 Steel Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">兽人犬齿 #922</span><small>922.png Orc&#x27;s Fang</small></td><td><span class="zh" lang="zh-CN">30 铁箭矢 #1770 , 5 钢铁箭矢 #1753 , 10 地灵箭矢 #1756</span><small>30 Iron Arrow , 5 Steel Arrow , 10 Stone Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">神之金属 #984</span><small>984.png Oridecon</small></td><td><span class="zh" lang="zh-CN">250 神之金属箭矢 #1765</span><small>250 Oridecon Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">舞会面具 #2281</span><small>2281.png Opera Masque</small></td><td><span class="zh" lang="zh-CN">200 钢铁箭矢 #1753 , 40 宁静箭矢 #1769</span><small>200 Steel Arrow , 40 Mute Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">强化武器金属1级 #1010</span><small>1010.png Phracon</small></td><td><span class="zh" lang="zh-CN">50 铁箭矢 #1770</span><small>50 Iron Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">竹筒 #7150</span><small>7150.png Piece of Bamboo</small></td><td><span class="zh" lang="zh-CN">100 箭矢 #1750</span><small>100 Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">盾牌的碎片 #7108</span><small>7108.png Piece of Shield</small></td><td><span class="zh" lang="zh-CN">100 钢铁箭矢 #1753 , 100 神之金属箭矢 #1765 , 300 无形箭矢 #1757</span><small>100 Steel Arrow , 100 Oridecon Arrow , 300 Immaterial Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">牛蛙之皮 #7155</span><small>7155.png Poisonous Toad Skin</small></td><td><span class="zh" lang="zh-CN">20 毒箭矢 #1763</span><small>20 Poison Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">刺猬尖刺 #1027</span><small>1027.png Porcupine Quill</small></td><td><span class="zh" lang="zh-CN">70 箭矢 #1750 , 30 地灵箭矢 #1756</span><small>70 Arrow , 30 Stone Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">红色宝珠 #7447</span><small>7447.png Red Bijou</small></td><td><span class="zh" lang="zh-CN">100 火灵箭矢 #1752 , 80 光芒箭矢 #1760</span><small>100 Fire Arrow , 80 Flash Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">火灵矿石 #990</span><small>990.png Red Blood</small></td><td><span class="zh" lang="zh-CN">600 火灵箭矢 #1752</span><small>600 Fire Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">红色魔力矿石 #716</span><small>716.png Red Gemstone</small></td><td><span class="zh" lang="zh-CN">10 铁锈箭矢 #1762 , 1 毒箭矢 #1763 , 1 诅咒箭矢 #1761</span><small>10 Rusty Arrow , 1 Poison Arrow , 1 Cursed Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">鞭绳 #1064</span><small>1064.png Reins</small></td><td><span class="zh" lang="zh-CN">100 铁箭矢 #1770 , 50 钢铁箭矢 #1753</span><small>100 Iron Arrow , 50 Steel Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">铝原石 #757</span><small>757.png Rough Elunium</small></td><td><span class="zh" lang="zh-CN">200 钢铁箭矢 #1753 , 5 昏迷箭矢 #1758</span><small>200 Steel Arrow , 5 Stun Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">神之金属原石 #756</span><small>756.png Rough Oridecon</small></td><td><span class="zh" lang="zh-CN">50 神之金属箭矢 #1765</span><small>50 Oridecon Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">风灵原石 #996</span><small>996.png Rough Wind</small></td><td><span class="zh" lang="zh-CN">450 风灵箭矢 #1755 , 5 睡眠箭矢 #1768</span><small>450 Arrow of Wind , 5 Sleep Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">黑暗的卢恩 #7511</span><small>7511.png Rune of the Darkness</small></td><td><span class="zh" lang="zh-CN">300 影子箭矢 #1767 , 150 光芒箭矢 #1760</span><small>300 Arrow of Shadow , 150 Flash Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">雪勒结晶 #911</span><small>911.png Scell</small></td><td><span class="zh" lang="zh-CN">8 钢铁箭矢 #1753</span><small>8 Steel Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">蝎子尾巴 #904</span><small>904.png Scorpion Tail</small></td><td><span class="zh" lang="zh-CN">3 铁锈箭矢 #1762</span><small>3 Rusty Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">脚炼 #2408</span><small>2408.png Shackles</small></td><td><span class="zh" lang="zh-CN">700 铁箭矢 #1770 , 50 钢铁箭矢 #1753</span><small>700 Iron Arrow , 50 Steel Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">尖锐的叶子 #7100</span><small>7100.png Sharp Leaf</small></td><td><span class="zh" lang="zh-CN">30 锐利箭矢 #1764</span><small>30 Sharp Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">闪亮的枪锥 #7109</span><small>7109.png Shining Spear Blade</small></td><td><span class="zh" lang="zh-CN">100 神之金属箭矢 #1765</span><small>100 Oridecon Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">秘银之衣 #2332</span><small>2332.png Silver Robe</small></td><td><span class="zh" lang="zh-CN">700 银箭矢 #1751</span><small>700 Silver Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">秘银之衣 #2333</span><small>2333.png Silver Robe [1]</small></td><td><span class="zh" lang="zh-CN">1,000 银箭矢 #1751 , 10 无形箭矢 #1757</span><small>1,000 Silver Arrow , 10 Immaterial Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">骷髅铠甲的一角 #7450</span><small>7450.png Skeletal Armor Piece</small></td><td><span class="zh" lang="zh-CN">500 无形箭矢 #1757 , 200 影子箭矢 #1767 , 100 神之金属箭矢 #1765</span><small>500 Immaterial Arrow , 200 Arrow of Shadow , 100 Oridecon Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">石榴桃 #7164</span><small>7164.png Solid Peach</small></td><td><span class="zh" lang="zh-CN">30 昏迷箭矢 #1758</span><small>30 Stun Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">智慧树枝 #1067</span><small>1067.png Solid Trunk</small></td><td><span class="zh" lang="zh-CN">20 箭矢 #1750</span><small>20 Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">星星的角 #1000</span><small>1000.png Star Crumb</small></td><td><span class="zh" lang="zh-CN">30 光芒箭矢 #1760</span><small>30 Flash Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">星星的粉末 #1001</span><small>1001.png Star Dust</small></td><td><span class="zh" lang="zh-CN">10 光芒箭矢 #1760</span><small>10 Flash Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">钢铁 #999</span><small>999.png Steel</small></td><td><span class="zh" lang="zh-CN">100 钢铁箭矢 #1753</span><small>100 Steel Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">腐烂鳞片 #959</span><small>959.png Stinky Scale</small></td><td><span class="zh" lang="zh-CN">1 毒箭矢 #1763</span><small>1 Poison Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">石头一角 #7067</span><small>7067.png Stone Fragment</small></td><td><span class="zh" lang="zh-CN">50 地灵箭矢 #1756 , 30 昏迷箭矢 #1758</span><small>50 Stone Arrow , 30 Stun Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">蝙蝠牙 #913</span><small>913.png Tooth of Bat</small></td><td><span class="zh" lang="zh-CN">1 影子箭矢 #1767</span><small>1 Arrow of Shadow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">纠缠铁链 #7221</span><small>7221.png Tangled Chains</small></td><td><span class="zh" lang="zh-CN">50 钢铁箭矢 #1753 , 50 影子箭矢 #1767</span><small>50 Steel Arrow , 50 Arrow of Shadow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">树根 #902</span><small>902.png Tree Root</small></td><td><span class="zh" lang="zh-CN">7 箭矢 #1750</span><small>7 Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">玛哪树枝 #1019</span><small>1019.png Trunk</small></td><td><span class="zh" lang="zh-CN">40 箭矢 #1750</span><small>40 Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">钟塔钥匙 #7027</span><small>7027.png Key of Underground</small></td><td><span class="zh" lang="zh-CN">100 影子箭矢 #1767</span><small>100 Arrow of Shadow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">兽角头饰 #2257</span><small>2257.png Unicorn Horn</small></td><td><span class="zh" lang="zh-CN">1,000 银箭矢 #1751</span><small>1,000 Silver Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">老旧的铁板 #7319</span><small>7319.png Used Iron Plate</small></td><td><span class="zh" lang="zh-CN">100 钢铁箭矢 #1753 , 100 铁锈箭矢 #1762</span><small>100 Steel Arrow , 100 Rusty Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">巴哈拉的花 #7510</span><small>7510.png Valhala&#x27;s Flower</small></td><td><span class="zh" lang="zh-CN">600 无形箭矢 #1757 , 600 神圣箭矢 #1772 , 600 锐利箭矢 #1764</span><small>600 Immaterial Arrow , 600 Holy Arrow , 600 Sharp Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">毒牙 #937</span><small>937.png Venom Canine</small></td><td><span class="zh" lang="zh-CN">1 毒箭矢 #1763</span><small>1 Poison Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">钢铁面具 #2292</span><small>2292.png Welding Mask</small></td><td><span class="zh" lang="zh-CN">200 钢铁箭矢 #1753 , 40 昏迷箭矢 #1758</span><small>200 Steel Arrow , 40 Stun Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">黑暗的意志 #7340</span><small>7340.png Will of the Darkness</small></td><td><span class="zh" lang="zh-CN">30 诅咒箭矢 #1761 , 30 毒箭矢 #1763 , 50 影子箭矢 #1767</span><small>30 Cursed Arrow , 30 Poison Arrow , 50 Arrow of Shadow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">红色黑暗的意志 #7566</span><small>7566.png Will of the Red Darkness</small></td><td><span class="zh" lang="zh-CN">200 诅咒箭矢 #1761 , 200 毒箭矢 #1763 , 100 影子箭矢 #1767</span><small>200 Cursed Arrow , 200 Poison Arrow , 100 Arrow of Shadow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">风灵矿石 #992</span><small>992.png Wind of Verdure</small></td><td><span class="zh" lang="zh-CN">150 风灵箭矢 #1755</span><small>150 Arrow of Wind</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">狼指甲 #920</span><small>920.png Wolf Claw</small></td><td><span class="zh" lang="zh-CN">15 铁箭矢 #1770</span><small>15 Iron Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">木制铠甲 #2328</span><small>2328.png Wooden Mail</small></td><td><span class="zh" lang="zh-CN">700 箭矢 #1750 , 500 铁箭矢 #1770</span><small>700 Arrow , 500 Iron Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">木制铠甲 #2329</span><small>2329.png Wooden Mail [1]</small></td><td><span class="zh" lang="zh-CN">1,000 箭矢 #1750 , 700 铁箭矢 #1770</span><small>1,000 Arrow , 700 Iron Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">黄色宝珠 #7448</span><small>7448.png Yellow Bijou</small></td><td><span class="zh" lang="zh-CN">50 银箭矢 #1751 , 50 无形箭矢 #1757 , 80 睡眠箭矢 #1768</span><small>50 Silver Arrow , 50 Immaterial Arrow , 80 Sleep Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">黄色魔力矿石 #715</span><small>715.png Yellow Gemstone</small></td><td><span class="zh" lang="zh-CN">10 地灵箭矢 #1756 , 1 睡眠箭矢 #1768</span><small>10 Stone Arrow , 1 Sleep Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">小树枝 #7018</span><small>7018.png Young Twig</small></td><td><span class="zh" lang="zh-CN">1,000 宁静箭矢 #1769</span><small>1,000 Mute Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">刹勒空结晶 #912</span><small>912.png Zargon</small></td><td><span class="zh" lang="zh-CN">40 银箭矢 #1751</span><small>40 Silver Arrow</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">兹诺克之牙 #1044</span><small>1044.png Zenorc&#x27;s Fang</small></td><td><span class="zh" lang="zh-CN">5 铁锈箭矢 #1762</span><small>5 Rusty Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">消耗材料</span><small>Source Material</small></td><td><span class="zh" lang="zh-CN">产出箭矢及数量</span><small>Result</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">返魂符 #609</span><small>609.png Amulet</small></td><td><span class="zh" lang="zh-CN">诅咒箭矢 #1761 ×40</span><small>40 Cursed Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">人鱼之牙 #1053</span><small>1053.png Ancient Tooth</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×20、水灵箭矢 #1754 ×300</span><small>20 Steel Arrow , 300 Crystal Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">无颅武士的铠甲一角 #7210</span><small>7210.png Armor Piece of Dullahan</small></td><td><span class="zh" lang="zh-CN">影子箭矢 #1767 ×150</span><small>150 Arrow of Shadow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">世界树枝 #1068</span><small>1068.png Barren Trunk</small></td><td><span class="zh" lang="zh-CN">箭矢 #1750 ×20</span><small>20 Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">变形水壶 #7323</span><small>7323.png Battered Kettle</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×50</span><small>50 Steel Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">蜂针 #939</span><small>939.png Bee Stinger</small></td><td><span class="zh" lang="zh-CN">铁锈箭矢 #1762 ×1</span><small>1 Rusty Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">断柄之刀 #7023</span><small>7023.png Blade Lost in Darkness</small></td><td><span class="zh" lang="zh-CN">锐利箭矢 #1764 ×600、影子箭矢 #1767 ×200</span><small>600 Sharp Arrow , 200 Arrow of Shadow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">血染之刀 #7024</span><small>7024.png Bloody Edge</small></td><td><span class="zh" lang="zh-CN">锐利箭矢 #1764 ×600、诅咒箭矢 #1761 ×200</span><small>600 Sharp Arrow , 200 Cursed Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">蓝色宝珠 #7446</span><small>7446.png Blue Bijou</small></td><td><span class="zh" lang="zh-CN">风灵箭矢 #1755 ×50、水灵箭矢 #1754 ×50、冰冻箭矢 #1759 ×80</span><small>50 Arrow of Wind , 50 Crystal Arrow , 80 Frozen Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">蓝色魔力矿石 #717</span><small>717.png Blue Gemstone</small></td><td><span class="zh" lang="zh-CN">水灵箭矢 #1754 ×30、冰冻箭矢 #1759 ×1</span><small>30 Crystal Arrow , 1 Frozen Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">断裂的农器具 #7753</span><small>7753.png Broken Farming Utensil</small></td><td><span class="zh" lang="zh-CN">铁锈箭矢 #1762 ×50、铁箭矢 #1770 ×10、诅咒箭矢 #1761 ×20</span><small>50 Rusty Arrow , 10 Iron Arrow , 20 Cursed Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">燃烧的心脏 #7097</span><small>7097.png Burning Heart</small></td><td><span class="zh" lang="zh-CN">火灵箭矢 #1752 ×150</span><small>150 Fire Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">燃烧的马蹄铁 #7120</span><small>7120.png Burning Horseshoe</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×100</span><small>100 Steel Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">燃烧一半的木材 #7068</span><small>7068.png Burnt Tree</small></td><td><span class="zh" lang="zh-CN">火灵箭矢 #1752 ×250</span><small>250 Fire Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">仙人掌刺 #952</span><small>952.png Cactus Needle</small></td><td><span class="zh" lang="zh-CN">箭矢 #1750 ×50</span><small>50 Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">猫眼石 #7263</span><small>7263.png Cat&#x27;s Eye</small></td><td><span class="zh" lang="zh-CN">风灵箭矢 #1755 ×200</span><small>200 Arrow of Wind</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">摇晃的骷髅 #7752</span><small>7752.png Clattering Skull</small></td><td><span class="zh" lang="zh-CN">影子箭矢 #1767 ×50、诅咒箭矢 #1761 ×50</span><small>50 Arrow of Shadow , 50 Cursed Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">煤矿 #1003</span><small>1003.png Coal</small></td><td><span class="zh" lang="zh-CN">影子箭矢 #1767 ×8</span><small>8 Arrow of Shadow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">水灵矿石 #991</span><small>991.png Crystal Blue</small></td><td><span class="zh" lang="zh-CN">水灵箭矢 #1754 ×150</span><small>150 Crystal Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">水晶碎片 #7321</span><small>7321.png Crystal Fragment</small></td><td><span class="zh" lang="zh-CN">光芒箭矢 #1760 ×10、睡眠箭矢 #1768 ×30</span><small>10 Flash Arrow , 30 Sleep Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">诅咒红宝石 #724</span><small>724.png Cursed Ruby</small></td><td><span class="zh" lang="zh-CN">诅咒箭矢 #1761 ×50、睡眠箭矢 #1768 ×10</span><small>50 Cursed Arrow , 10 Sleep Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">受诅咒的印 #7442</span><small>7442.png Cursed Seal</small></td><td><span class="zh" lang="zh-CN">诅咒箭矢 #1761 ×50、宁静箭矢 #1769 ×50</span><small>50 Cursed Arrow , 50 Mute Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">黑色水晶碎片 #7315</span><small>7315.png Dark Crystal Fragment</small></td><td><span class="zh" lang="zh-CN">诅咒箭矢 #1761 ×30、影子箭矢 #1767 ×50</span><small>30 Cursed Arrow , 50 Arrow of Shadow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">枯树枝 #604</span><small>604.png Dead Branch</small></td><td><span class="zh" lang="zh-CN">宁静箭矢 #1769 ×40</span><small>40 Mute Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">亡者指甲 #957</span><small>957.png Decayed Nail</small></td><td><span class="zh" lang="zh-CN">铁锈箭矢 #1762 ×1、影子箭矢 #1767 ×1</span><small>1 Rusty Arrow , 1 Arrow of Shadow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">破裂的铠甲一角 #7069</span><small>7069.png Destroyed Armor</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×150</span><small>150 Steel Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">土人之角 #1021</span><small>1021.png Dokebi Horn</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×40、影子箭矢 #1767 ×2</span><small>40 Iron Arrow , 2 Arrow of Shadow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">龙牙 #1035</span><small>1035.png Dragon Canine</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×50、神之金属箭矢 #1765 ×1</span><small>50 Iron Arrow , 1 Oridecon Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">龙皮 #7123</span><small>7123.png Dragon Skin</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×10、诅咒箭矢 #1761 ×50、宁静箭矢 #1769 ×50</span><small>10 Steel Arrow , 50 Cursed Arrow , 50 Mute Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">铝 #985</span><small>985.png Elunium</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×1,000、昏迷箭矢 #1758 ×50</span><small>1,000 Steel Arrow , 50 Stun Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">华丽金属 #714</span><small>714.png Emperium</small></td><td><span class="zh" lang="zh-CN">无形箭矢 #1757 ×600、宁静箭矢 #1769 ×600、神之金属箭矢 #1765 ×600</span><small>600 Immaterial Arrow , 600 Mute Arrow , 600 Oridecon Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">空瓶 #713</span><small>713.png Empty Bottle</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×2</span><small>2 Iron Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">强化武器金属2级 #1011</span><small>1011.png Emveretarcon</small></td><td><span class="zh" lang="zh-CN">银箭矢 #1751 ×40、铁箭矢 #1770 ×200</span><small>40 Silver Arrow , 200 Iron Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">恶魔角 #923</span><small>923.png Evil Horn</small></td><td><span class="zh" lang="zh-CN">影子箭矢 #1767 ×20、光芒箭矢 #1760 ×10、昏迷箭矢 #1758 ×5</span><small>20 Arrow of Shadow , 10 Flash Arrow , 5 Stun Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">锐利锥子 #1063</span><small>1063.png Fang</small></td><td><span class="zh" lang="zh-CN">银箭矢 #1751 ×40、锐利箭矢 #1764 ×2</span><small>40 Silver Arrow , 2 Sharp Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">卡仑之牙 #7036</span><small>7036.png Fang of Hatii</small></td><td><span class="zh" lang="zh-CN">水灵箭矢 #1754 ×100</span><small>100 Crystal Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">剑士头盔 #5014</span><small>5014.png Fin Helm</small></td><td><span class="zh" lang="zh-CN">水灵箭矢 #1754 ×200、钢铁箭矢 #1753 ×200</span><small>200 Crystal Arrow , 200 Steel Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">天地树枝 #1066</span><small>1066.png Fine-grained Trunk</small></td><td><span class="zh" lang="zh-CN">箭矢 #1750 ×20</span><small>20 Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">火龙的麟片 #7451</span><small>7451.png Fire Dragon Scale</small></td><td><span class="zh" lang="zh-CN">火灵箭矢 #1752 ×300、昏迷箭矢 #1758 ×300</span><small>300 Fire Arrow , 300 Stun Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">火灵原石 #994</span><small>994.png Flame Heart</small></td><td><span class="zh" lang="zh-CN">火灵箭矢 #1752 ×1,800、宁静箭矢 #1769 ×5</span><small>1,800 Fire Arrow , 5 Mute Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">盲人之证 #7021</span><small>7021.png Foolishness of Blind</small></td><td><span class="zh" lang="zh-CN">光芒箭矢 #1760 ×200</span><small>200 Flash Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">加勒结晶 #910</span><small>910.png Garlet</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×12</span><small>12 Iron Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">鳃刺 #956</span><small>956.png Gill</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×80、水灵箭矢 #1754 ×150</span><small>80 Iron Arrow , 150 Crystal Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">冰心脏 #7561</span><small>7561.png Glacial Heart</small></td><td><span class="zh" lang="zh-CN">水灵箭矢 #1754 ×50、冰冻箭矢 #1759 ×50</span><small>50 Crystal Arrow , 50 Frozen Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">秘衣 恶德 #2319</span><small>2319.png Glittering Jacket</small></td><td><span class="zh" lang="zh-CN">光芒箭矢 #1760 ×1,000</span><small>1,000 Flash Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">黄金 #969</span><small>969.png Gold</small></td><td><span class="zh" lang="zh-CN">神之金属箭矢 #1765 ×50、光芒箭矢 #1760 ×50</span><small>50 Oridecon Arrow , 50 Flash Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">金色手环 #7435</span><small>7435.png Golden Ornament</small></td><td><span class="zh" lang="zh-CN">银箭矢 #1751 ×200、神圣箭矢 #1772 ×300</span><small>200 Silver Arrow , 300 Holy Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">绿色宝珠 #7445</span><small>7445.png Green Bijou</small></td><td><span class="zh" lang="zh-CN">地灵箭矢 #1756 ×100、毒箭矢 #1763 ×80</span><small>100 Stone Arrow , 80 Poison Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">土灵原石 #997</span><small>997.png Great Nature</small></td><td><span class="zh" lang="zh-CN">地灵箭矢 #1756 ×450、光芒箭矢 #1760 ×5</span><small>450 Stone Arrow , 5 Flash Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">地灵矿石 #993</span><small>993.png Green Live</small></td><td><span class="zh" lang="zh-CN">地灵箭矢 #1756 ×150</span><small>150 Stone Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">锐利的触角 #7163</span><small>7163.png Hard Feeler</small></td><td><span class="zh" lang="zh-CN">锐利箭矢 #1764 ×20</span><small>20 Sharp Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">兽人英雄之证 #968</span><small>968.png Heroic Emblem</small></td><td><span class="zh" lang="zh-CN">昏迷箭矢 #1758 ×5、神之金属箭矢 #1765 ×1</span><small>5 Stun Arrow , 1 Oridecon Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">硬角 #947</span><small>947.png Horn</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×35</span><small>35 Iron Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">亡者牙齿 #958</span><small>958.png Horrendous Mouth</small></td><td><span class="zh" lang="zh-CN">影子箭矢 #1767 ×5</span><small>5 Shadow Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">冰块一角 #7066</span><small>7066.png Ice Cubic</small></td><td><span class="zh" lang="zh-CN">水灵箭矢 #1754 ×100</span><small>100 Crystal Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">冰鳞片 #7562</span><small>7562.png Ice Scale</small></td><td><span class="zh" lang="zh-CN">水灵箭矢 #1754 ×150、冰冻箭矢 #1759 ×400、宁静箭矢 #1769 ×200</span><small>150 Crystal Arrow , 400 Frozen Arrow , 200 Mute Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">昆虫的长腿 #7316</span><small>7316.png Insect Leg</small></td><td><span class="zh" lang="zh-CN">锐利箭矢 #1764 ×10、毒箭矢 #1763 ×80</span><small>10 Sharp Arrow , 80 Poison Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">铁 #998</span><small>998.png Iron</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×100</span><small>100 Iron Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">铁矿石 #1002</span><small>1002.png Iron Ore</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×50</span><small>50 Iron Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">杰勒比结晶 #909</span><small>909.png Jellopy</small></td><td><span class="zh" lang="zh-CN">箭矢 #1750 ×4</span><small>4 Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">钟塔之钥 #7026</span><small>7026.png Key of the Clock Tower</small></td><td><span class="zh" lang="zh-CN">神之金属箭矢 #1765 ×50</span><small>50 Oridecon Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">手提灯 #1041</span><small>1041.png Lantern</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×80</span><small>80 Iron Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">花豹指甲 #7172</span><small>7172.png Leopard Claw</small></td><td><span class="zh" lang="zh-CN">锐利箭矢 #1764 ×10</span><small>10 Sharp Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">小恶魔角 #1038</span><small>1038.png Little Evil Horn</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×50、诅咒箭矢 #1761 ×2</span><small>50 Iron Arrow , 2 Cursed Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">火种 #7098</span><small>7098.png Live Coal</small></td><td><span class="zh" lang="zh-CN">火灵箭矢 #1752 ×100</span><small>100 Fire Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">傲慢之像 #7019</span><small>7019.png Loki&#x27;s Whispers</small></td><td><span class="zh" lang="zh-CN">影子箭矢 #1767 ×1,000</span><small>1,000 Arrow of Shadow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">魔王之眼泪 #7025</span><small>7025.png Lucifer&#x27;s Lament</small></td><td><span class="zh" lang="zh-CN">昏迷箭矢 #1758 ×800、宁静箭矢 #1769 ×400、睡眠箭矢 #1768 ×800</span><small>800 Stun Arrow , 400 Mute Arrow , 800 Sleep Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">手铐 #1098</span><small>1098.png Manacles</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×50</span><small>50 Steel Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">螳螂臂 #1031</span><small>1031.png Mantis Scythe</small></td><td><span class="zh" lang="zh-CN">锐利箭矢 #1764 ×1</span><small>1 Sharp Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">火柴 #7035</span><small>7035.png Matchstick</small></td><td><span class="zh" lang="zh-CN">火灵箭矢 #1752 ×3,000</span><small>3,000 Fire Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">黑狐颈炼 #2618</span><small>2618.png Matyr&#x27;s Leash</small></td><td><span class="zh" lang="zh-CN">风灵箭矢 #1755 ×50、钢铁箭矢 #1753 ×100、锐利箭矢 #1764 ×10</span><small>50 Arrow of Wind , 100 Steel Arrow , 10 Sharp Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">鼠指甲 #1018</span><small>1018.png Mole Claw</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×50、地灵箭矢 #1756 ×60</span><small>50 Iron Arrow , 60 Stone Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">恶梦之石 #7020</span><small>7020.png Mother&#x27;s Nightmare</small></td><td><span class="zh" lang="zh-CN">诅咒箭矢 #1761 ×1,000</span><small>1,000 Cursed Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">整人面具 #2288</span><small>2288.png Mr. Scream</small></td><td><span class="zh" lang="zh-CN">锐利箭矢 #1764 ×200、钢铁箭矢 #1753 ×300</span><small>200 Sharp Arrow , 300 Steel Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">水灵原石 #995</span><small>995.png Mystic Frozen</small></td><td><span class="zh" lang="zh-CN">水灵箭矢 #1754 ×450、冰冻箭矢 #1759 ×5</span><small>450 Crystal Arrow , 5 Frozen Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">指针 #1095</span><small>1095.png Needle of Alarm</small></td><td><span class="zh" lang="zh-CN">箭矢 #1750 ×100、睡眠箭矢 #1768 ×5</span><small>100 Arrow , 5 Sleep Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">兽人之牙 #7002</span><small>7002.png Ogre Tooth</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×30、铁锈箭矢 #1762 ×5</span><small>30 Steel Arrow , 5 Rusty Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">神秘箱子 #603</span><small>603.png Old Blue Box</small></td><td><span class="zh" lang="zh-CN">锐利箭矢 #1764 ×50、睡眠箭矢 #1768 ×50</span><small>50 Sharp Arrow , 50 Sleep Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">老旧剑柄 #7022</span><small>7022.png Old Hilt</small></td><td><span class="zh" lang="zh-CN">神之金属箭矢 #1765 ×1,000</span><small>1,000 Oridecon Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">老旧的十字镐 #7318</span><small>7318.png Old Pick</small></td><td><span class="zh" lang="zh-CN">铁锈箭矢 #1762 ×100、钢铁箭矢 #1753 ×50</span><small>100 Rusty Arrow , 50 Steel Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">兽人指甲 #1043</span><small>1043.png Orc Claw</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×10</span><small>10 Steel Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">兽人犬齿 #922</span><small>922.png Orc&#x27;s Fang</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×30、钢铁箭矢 #1753 ×5、地灵箭矢 #1756 ×10</span><small>30 Iron Arrow , 5 Steel Arrow , 10 Stone Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">神之金属 #984</span><small>984.png Oridecon</small></td><td><span class="zh" lang="zh-CN">神之金属箭矢 #1765 ×250</span><small>250 Oridecon Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">舞会面具 #2281</span><small>2281.png Opera Masque</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×200、宁静箭矢 #1769 ×40</span><small>200 Steel Arrow , 40 Mute Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">强化武器金属1级 #1010</span><small>1010.png Phracon</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×50</span><small>50 Iron Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">竹筒 #7150</span><small>7150.png Piece of Bamboo</small></td><td><span class="zh" lang="zh-CN">箭矢 #1750 ×100</span><small>100 Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">盾牌的碎片 #7108</span><small>7108.png Piece of Shield</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×100、神之金属箭矢 #1765 ×100、无形箭矢 #1757 ×300</span><small>100 Steel Arrow , 100 Oridecon Arrow , 300 Immaterial Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">牛蛙之皮 #7155</span><small>7155.png Poisonous Toad Skin</small></td><td><span class="zh" lang="zh-CN">毒箭矢 #1763 ×20</span><small>20 Poison Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">刺猬尖刺 #1027</span><small>1027.png Porcupine Quill</small></td><td><span class="zh" lang="zh-CN">箭矢 #1750 ×70、地灵箭矢 #1756 ×30</span><small>70 Arrow , 30 Stone Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">红色宝珠 #7447</span><small>7447.png Red Bijou</small></td><td><span class="zh" lang="zh-CN">火灵箭矢 #1752 ×100、光芒箭矢 #1760 ×80</span><small>100 Fire Arrow , 80 Flash Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">火灵矿石 #990</span><small>990.png Red Blood</small></td><td><span class="zh" lang="zh-CN">火灵箭矢 #1752 ×600</span><small>600 Fire Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">红色魔力矿石 #716</span><small>716.png Red Gemstone</small></td><td><span class="zh" lang="zh-CN">铁锈箭矢 #1762 ×10、毒箭矢 #1763 ×1、诅咒箭矢 #1761 ×1</span><small>10 Rusty Arrow , 1 Poison Arrow , 1 Cursed Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">鞭绳 #1064</span><small>1064.png Reins</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×100、钢铁箭矢 #1753 ×50</span><small>100 Iron Arrow , 50 Steel Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">铝原石 #757</span><small>757.png Rough Elunium</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×200、昏迷箭矢 #1758 ×5</span><small>200 Steel Arrow , 5 Stun Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">神之金属原石 #756</span><small>756.png Rough Oridecon</small></td><td><span class="zh" lang="zh-CN">神之金属箭矢 #1765 ×50</span><small>50 Oridecon Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">风灵原石 #996</span><small>996.png Rough Wind</small></td><td><span class="zh" lang="zh-CN">风灵箭矢 #1755 ×450、睡眠箭矢 #1768 ×5</span><small>450 Arrow of Wind , 5 Sleep Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">黑暗的卢恩 #7511</span><small>7511.png Rune of the Darkness</small></td><td><span class="zh" lang="zh-CN">影子箭矢 #1767 ×300、光芒箭矢 #1760 ×150</span><small>300 Arrow of Shadow , 150 Flash Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">雪勒结晶 #911</span><small>911.png Scell</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×8</span><small>8 Steel Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">蝎子尾巴 #904</span><small>904.png Scorpion Tail</small></td><td><span class="zh" lang="zh-CN">铁锈箭矢 #1762 ×3</span><small>3 Rusty Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">脚炼 #2408</span><small>2408.png Shackles</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×700、钢铁箭矢 #1753 ×50</span><small>700 Iron Arrow , 50 Steel Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">尖锐的叶子 #7100</span><small>7100.png Sharp Leaf</small></td><td><span class="zh" lang="zh-CN">锐利箭矢 #1764 ×30</span><small>30 Sharp Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">闪亮的枪锥 #7109</span><small>7109.png Shining Spear Blade</small></td><td><span class="zh" lang="zh-CN">神之金属箭矢 #1765 ×100</span><small>100 Oridecon Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">秘银之衣 #2332</span><small>2332.png Silver Robe</small></td><td><span class="zh" lang="zh-CN">银箭矢 #1751 ×700</span><small>700 Silver Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">秘银之衣 #2333 [1]</span><small>2333.png Silver Robe [1]</small></td><td><span class="zh" lang="zh-CN">银箭矢 #1751 ×1,000、无形箭矢 #1757 ×10</span><small>1,000 Silver Arrow , 10 Immaterial Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">骷髅铠甲的一角 #7450</span><small>7450.png Skeletal Armor Piece</small></td><td><span class="zh" lang="zh-CN">无形箭矢 #1757 ×500、影子箭矢 #1767 ×200、神之金属箭矢 #1765 ×100</span><small>500 Immaterial Arrow , 200 Arrow of Shadow , 100 Oridecon Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">石榴桃 #7164</span><small>7164.png Solid Peach</small></td><td><span class="zh" lang="zh-CN">昏迷箭矢 #1758 ×30</span><small>30 Stun Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">智慧树枝 #1067</span><small>1067.png Solid Trunk</small></td><td><span class="zh" lang="zh-CN">箭矢 #1750 ×20</span><small>20 Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">星星的角 #1000</span><small>1000.png Star Crumb</small></td><td><span class="zh" lang="zh-CN">光芒箭矢 #1760 ×30</span><small>30 Flash Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">星星的粉末 #1001</span><small>1001.png Star Dust</small></td><td><span class="zh" lang="zh-CN">光芒箭矢 #1760 ×10</span><small>10 Flash Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">钢铁 #999</span><small>999.png Steel</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×100</span><small>100 Steel Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">腐烂鳞片 #959</span><small>959.png Stinky Scale</small></td><td><span class="zh" lang="zh-CN">毒箭矢 #1763 ×1</span><small>1 Poison Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">石头一角 #7067</span><small>7067.png Stone Fragment</small></td><td><span class="zh" lang="zh-CN">地灵箭矢 #1756 ×50、昏迷箭矢 #1758 ×30</span><small>50 Stone Arrow , 30 Stun Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">蝙蝠牙 #913</span><small>913.png Tooth of Bat</small></td><td><span class="zh" lang="zh-CN">影子箭矢 #1767 ×1</span><small>1 Arrow of Shadow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">纠缠铁链 #7221</span><small>7221.png Tangled Chains</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×50、影子箭矢 #1767 ×50</span><small>50 Steel Arrow , 50 Arrow of Shadow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">树根 #902</span><small>902.png Tree Root</small></td><td><span class="zh" lang="zh-CN">箭矢 #1750 ×7</span><small>7 Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">玛哪树枝 #1019</span><small>1019.png Trunk</small></td><td><span class="zh" lang="zh-CN">箭矢 #1750 ×40</span><small>40 Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">钟塔钥匙 #7027</span><small>7027.png Key of Underground</small></td><td><span class="zh" lang="zh-CN">影子箭矢 #1767 ×100</span><small>100 Arrow of Shadow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">兽角头饰 #2257</span><small>2257.png Unicorn Horn</small></td><td><span class="zh" lang="zh-CN">银箭矢 #1751 ×1,000</span><small>1,000 Silver Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">老旧的铁板 #7319</span><small>7319.png Used Iron Plate</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×100、铁锈箭矢 #1762 ×100</span><small>100 Steel Arrow , 100 Rusty Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">巴哈拉的花 #7510</span><small>7510.png Valhala&#x27;s Flower</small></td><td><span class="zh" lang="zh-CN">无形箭矢 #1757 ×600、神圣箭矢 #1772 ×600、锐利箭矢 #1764 ×600</span><small>600 Immaterial Arrow , 600 Holy Arrow , 600 Sharp Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">毒牙 #937</span><small>937.png Venom Canine</small></td><td><span class="zh" lang="zh-CN">毒箭矢 #1763 ×1</span><small>1 Poison Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">钢铁面具 #2292</span><small>2292.png Welding Mask</small></td><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753 ×200、昏迷箭矢 #1758 ×40</span><small>200 Steel Arrow , 40 Stun Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">黑暗的意志 #7340</span><small>7340.png Will of the Darkness</small></td><td><span class="zh" lang="zh-CN">诅咒箭矢 #1761 ×30、毒箭矢 #1763 ×30、影子箭矢 #1767 ×50</span><small>30 Cursed Arrow , 30 Poison Arrow , 50 Arrow of Shadow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">红色黑暗的意志 #7566</span><small>7566.png Will of the Red Darkness</small></td><td><span class="zh" lang="zh-CN">诅咒箭矢 #1761 ×200、毒箭矢 #1763 ×200、影子箭矢 #1767 ×100</span><small>200 Cursed Arrow , 200 Poison Arrow , 100 Arrow of Shadow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">风灵矿石 #992</span><small>992.png Wind of Verdure</small></td><td><span class="zh" lang="zh-CN">风灵箭矢 #1755 ×150</span><small>150 Arrow of Wind</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">狼指甲 #920</span><small>920.png Wolf Claw</small></td><td><span class="zh" lang="zh-CN">铁箭矢 #1770 ×15</span><small>15 Iron Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">木制铠甲 #2328</span><small>2328.png Wooden Mail</small></td><td><span class="zh" lang="zh-CN">箭矢 #1750 ×700、铁箭矢 #1770 ×500</span><small>700 Arrow , 500 Iron Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">木制铠甲 #2329 [1]</span><small>2329.png Wooden Mail [1]</small></td><td><span class="zh" lang="zh-CN">箭矢 #1750 ×1,000、铁箭矢 #1770 ×700</span><small>1,000 Arrow , 700 Iron Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">黄色宝珠 #7448</span><small>7448.png Yellow Bijou</small></td><td><span class="zh" lang="zh-CN">银箭矢 #1751 ×50、无形箭矢 #1757 ×50、睡眠箭矢 #1768 ×80</span><small>50 Silver Arrow , 50 Immaterial Arrow , 80 Sleep Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">黄色魔力矿石 #715</span><small>715.png Yellow Gemstone</small></td><td><span class="zh" lang="zh-CN">地灵箭矢 #1756 ×10、睡眠箭矢 #1768 ×1</span><small>10 Stone Arrow , 1 Sleep Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">小树枝 #7018</span><small>7018.png Young Twig</small></td><td><span class="zh" lang="zh-CN">宁静箭矢 #1769 ×1,000</span><small>1,000 Mute Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">刹勒空结晶 #912</span><small>912.png Zargon</small></td><td><span class="zh" lang="zh-CN">银箭矢 #1751 ×40</span><small>40 Silver Arrow</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">兹诺克之牙 #1044</span><small>1044.png Zenorc&#x27;s Fang</small></td><td><span class="zh" lang="zh-CN">铁锈箭矢 #1762 ×5</span><small>5 Rusty Arrow</small></td></tr>
 </table></section>
-<h3><span class="zh" lang="zh-CN">已制作箭头列表</span><small>List of crafted arrows</small></h3>
-<p><span class="zh" lang="zh-CN">列出的每组物品是创建该特定类型箭矢 #1750所需的物品. 括号中的编号显示每个对应的道具所创建的箭头的数量. 斜体物品由NPC销售.</span><small>The items listed for each group is what is needed in order to create that particular type of arrow. The number in the brackets displays the amount of arrows created for each corresponding item. Items in italic is sold by NPC.</small></p>
+<h3><span class="zh" lang="zh-CN">按箭矢查材料（国际服社区资料）</span><small>List of crafted arrows</small></h3>
+<p><span class="zh" lang="zh-CN">括号内是每份材料能制成的箭矢数量。原文两张表有出入，例如返魂符制作诅咒箭矢，前表记为 40 支，本表记为 20 支。两表按原文分别保留。睡眠箭矢一行的原文括号错位，黄色宝珠和黄色魔力矿石的产量按前表整理。</span><small>The items listed for each group is what is needed in order to create that particular type of arrow. The number in the brackets displays the amount of arrows created for each corresponding item. Items in italic is sold by NPC.</small></p>
 <section><table>
-<tr><td><span class="zh" lang="zh-CN">手工 箭矢 #1750 车型</span><small>Crafted Arrow</small></td><td><span class="zh" lang="zh-CN">源材料(数量)</span><small>Source Material (Amount)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">箭矢 #1750</span><small>1750.png Arrow</small></td><td><span class="zh" lang="zh-CN">世界树枝 #1068 (20); 仙人掌刺 #952 (50); 天地树枝 #1066 (20); 杰勒比结晶 #909 (4); 指针 #1095 (100); 盾牌的碎片 #7108 (100); 刺猬尖刺 #1027 (70); 骷髅铠甲的一角 #7450 (100); 智慧树枝 #1067 (20); 闪亮的枪锥 #7109 (100); 树根 #902 (7); 玛哪树枝 #1019 (40); 木制铠甲 #2328 (700); 木制铠甲 #2328 [1 ] (1,000)</span><small>Barren Trunk (20); Cactus Needle (50); Fine-grained Trunk (20); Jellopy (4); Needle of Alarm (100); Piece of Shield (100); Porcupine Quill (70); Skeletal Armor Piece (100); Solid Trunk (20); Shining Spear Blade (100); Tree Root (7); Trunk (40); Wooden Mail (700); Wooden Mail [1 ] (1,000)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">影子箭矢 #1767</span><small>1767.png Arrow of Shadow</small></td><td><span class="zh" lang="zh-CN">无颅武士的铠甲一角 #7210 (150); 断柄之刀 #7023 (200); 煤矿 #1003(8); 摇晃的骷髅 #7752 (50); 黑色水晶碎片 #7315 (50); 亡者指甲 #957 (1); 土人之角 #1021(2); 恶魔角 #923(2); 亡者牙齿 #958(5); 钟塔钥匙 #7027 (100); Loki的低语(1000); 黑暗的卢恩 #7511 (300); 骷髅铠甲的一角 #7450 (200) 纠缠铁链 #7221 (50); 蝙蝠牙 #913(1); 黑暗的意志 #7340 (50); 红色黑暗的意志 #7566 (100)</span><small>Armor Piece of Dullahan (150); Blade Lost in Darkness (200); Coal (8); Clattering Skull (50); Dark Crystal Fragment (50); Decayed Nail (1); Dokebi Horn (2); Evil Horn (2); Horrendous Mouth (5); Key of Underground (100); Loki&#x27;s Whisper (1000); Rune of the Darkness (300); ; Skeletal Armor Piece (200) Tangled Chains (50); Tooth of Bat (1); Will of the Darkness (50); Will of the Red Darkness (100)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">风灵箭矢 #1755</span><small>1755.png Arrow of Wind</small></td><td><span class="zh" lang="zh-CN">蓝色宝珠 #7446 (50); 猫眼石 #7263 (200); Matyr Leash (50); 风灵原石 #996 (450); 风灵矿石 #992 (150)</span><small>Blue Bijou (50); Cat&#x27;s Eye (200); Matyr Leash (50); Rough Wind (450); Wind of Verdure (150)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">水灵箭矢 #1754</span><small>1754.png Crystal Arrow</small></td><td><span class="zh" lang="zh-CN">人鱼之牙 #1053 (300); 蓝色宝珠 #7446 (50); 蓝色魔力矿石 #717 (30); 水灵矿石 #991 (150); 卡仑之牙 #7036 (100); 剑士头盔 #5014 (200); 冰心脏 #7561 (50); 鳃刺 #956 (150); 冰块一角 #7066 (100); 冰鳞片 #7562 (150); 水灵原石 #995 (450)</span><small>Ancient Tooth (300); Blue Bijou (50); Blue Gemstone (30); Crystal Blue (150); Fang of Hatii (100); Fin Helm (200); Glacial Heart (50); Gill (150); Ice Cubic (100); Ice Scale (150); Mystic Frozen (450)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">诅咒箭矢 #1761</span><small>1761.png Cursed Arrow</small></td><td><span class="zh" lang="zh-CN">返魂符 #609 (20); 血染之刀 #7024 (200); 断裂的农器具 #7753 (20); 摇晃的骷髅 #7752 (50); 诅咒红宝石 #724 (50); 受诅咒的印 #7442 (50); 黑色水晶碎片 #7315 (30); 龙皮 #7123 (50); 小恶魔角 #1038 (2); 恶梦之石 #7020 (1,000); 红色魔力矿石 #716 (1); 黑暗的意志 #7340 (30); 红色黑暗的意志 #7566 (200)</span><small>Amulet (20); Bloody Edge (200); Broken Farming Utensil (20); Clattering Skull (50); Cursed Ruby (50); Cursed Seal (50); Dark Crystal Fragment (30); Dragon Skin (50); Little Evil Horn (2); Mother&#x27;s Nightmare (1,000); Red Gemstone (1); Will of the Darkness (30); Will of the Red Darkness (200)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">火灵箭矢 #1752</span><small>1752.png Fire Arrow</small></td><td><span class="zh" lang="zh-CN">燃烧的心脏 #7097 (150); 燃烧一半的木材 #7068 (250); 火龙的麟片 #7451 (300); 火灵原石 #994 (1,800); 火种 #7098 (100); 火柴 #7035 (3,000); 红色宝珠 #7447 (100); 火灵矿石 #990 (600)</span><small>Burning Heart (150); Burnt Tree (250); Fire Dragon Scale (300); Flame Heart (1,800); Live Coal (100); Matchstick (3,000); Red Bijou (100); Red Blood (600)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">光芒箭矢 #1760</span><small>1760.png Flash Arrow</small></td><td><span class="zh" lang="zh-CN">水晶碎片 #7321 (10); 恶魔角 #923 (5); 盲人之证 #7021 (200); 秘衣 恶德 #2319 [1 ] (1,000); 黄金 #969 (50); 土灵原石 #997 (5); 红色宝珠 #7447 (80); 黑暗的卢恩 #7511 (150); 星星的角 #1000 (30); 星星的粉末 #1001 (10)</span><small>Crystal Fragment (10); Evil Horn (5); Foolishness of Blind (200); Glittering Jacket [1 ] (1,000); Gold (50); Great Nature (5); Red Bijou (80); Rune of the Darkness (150); Star Crumb (30); Star Dust (10)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">冰冻箭矢 #1759</span><small>1759.png Frozen Arrow</small></td><td><span class="zh" lang="zh-CN">蓝色宝珠 #7446 (80); 蓝色魔力矿石 #717 (1); 冰心脏 #7561 (50); 冰鳞片 #7562 (400); 水灵原石 #995 (5)</span><small>Blue Bijou (80); Blue Gemstone (1); Glacial Heart (50); Ice Scale (400); Mystic Frozen (5)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">神圣箭矢 #1772</span><small>1772.png Holy Arrow</small></td><td><span class="zh" lang="zh-CN">金色手环 #7435 (300); 巴哈拉的花 #7510 (600)</span><small>Golden Ornament (300); Valhala&#x27;s Flower (600)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">无形箭矢 #1757</span><small>1757.png Immaterial Arrow</small></td><td><span class="zh" lang="zh-CN">华丽金属 #714 (600); 盾牌的碎片 #7108 (300); 秘银之衣 #2332 [1 ] (10); 骷髅铠甲的一角 #7450 (500); 巴哈拉的花 #7510 (600); 黄色宝珠 #7448 (50)</span><small>Emperium (600); Piece of Shield (300); Silver Robe [1 ] (10); Skeletal Armor Piece (500); Valhala&#x27;s Flower (600); Yellow Bijou (50)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">铁箭矢 #1770</span><small>1770.png Iron Arrow</small></td><td><span class="zh" lang="zh-CN">土人之角 #1021 (40); 龙牙 #1035 (50); 空瓶 #713 (2); 强化武器金属2级 #1011 (200); 加勒结晶 #910 (12); 鳃刺 #956 (80); 硬角 #947 (35); 铁 #998 (100); 铁矿石 #1002 (50); 手提灯 #1041 (80); 小恶魔角 #1038 (50); 鼠指甲 #1018 (50); 兽人犬齿 #922 (30); 强化武器金属1级 #1010 (50); 鞭绳 #1064 (100); 脚炼 #2408 (700); 狼指甲 #920 (15); 木制铠甲 #2328 (500); 木制铠甲 #2328 [1 ] (700)</span><small>Dokebi Horn (40); Dragon Canine (50); Empty Bottle (2); Emveretarcon (200); Garlet (12); Gill (80); Horn (35); Iron (100); Iron Ore (50); Lantern (80); Little Evil Horn (50); Mole Claw (50); Orc&#x27;s Fang (30); Phracon (50); Reins (100); Shackles (700); Wolf Claw (15); Wooden Mail (500); Wooden Mail [1 ] (700)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">宁静箭矢 #1769</span><small>1769.png Mute Arrow</small></td><td><span class="zh" lang="zh-CN">受诅咒的印 #7442 (50); 枯树枝 #604 (40); 龙皮 #7123 (50); 华丽金属 #714 (600); 火灵原石 #994 (5); 冰鳞片 #7562 (200); 魔王之眼泪 #7025 (400); 舞会面具 #2281 (40); 小树枝 #7018 (1,000)</span><small>Cursed Seal (50); Dead Branch (40); Dragon Skin (50); Emperium (600); Flame Heart (5); Ice Scale (200); Lucifer&#x27;s Lament (400); Opera Masque (40); Young Twig (1,000)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">神之金属箭矢 #1765</span><small>1765.png Oridecon Arrow</small></td><td><span class="zh" lang="zh-CN">龙牙 #1035 (1); 华丽金属 #714 (600); 黄金 #969 (50); 兽人英雄之证 #968 (1) 钟楼钥匙(50); 老旧剑柄 #7022 (1,000); 神之金属 #984 (250); 盾牌的碎片 #7108 (100); 神之金属原石 #756 (50); 闪亮的枪锥 #7109 (100); 骷髅铠甲的一角 #7450 (100)</span><small>Dragon Canine (1); Emperium (600); Gold (50); Heroic Emblem (1); Key of Clock Tower (50); Old Hilt (1,000); Oridecon (250); Piece of Shield (100); Rough Oridecon (50); Shining Spear Blade (100); Skeletal Armor Piece (100)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">毒箭矢 #1763</span><small>1763.png Poison Arrow</small></td><td><span class="zh" lang="zh-CN">绿色宝珠 #7445 (80); 昆虫的长腿 #7316 (80); 牛蛙之皮 #7155 (20); 红色魔力矿石 #716 (1); 腐烂鳞片 #959 (1); 毒牙 #937 (1); 黑暗的意志 #7340 (30); 红色黑暗的意志 #7566 (200)</span><small>Green Bijou (80); Insect Leg (80); Poisonous Toad Skin (20); Red Gemstone (1); Stinky Scale (1); Venom Canine (1); Will of the Darkness (30); Will of the Red Darkness (200)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">铁锈箭矢 #1762</span><small>1762.png Rusty Arrow</small></td><td><span class="zh" lang="zh-CN">蜂针 #939(1);断裂的农器具 #7753(50);亡者指甲 #957(1);老旧的十字镐 #7318(100);兽人之牙 #7002(5);红色魔力矿石 #716(10);蝎子尾巴 #904(3);老旧的铁板 #7319(100);泽诺克锐利锥子 #1063(5)</span><small>Bee Stinger (1); Broken Farming Utensil (50); Decayed Nail (1); Old Pick (100); Ogre Tooth (5); Red Gemstone (10); Scorpion Tail (3); Used Iron Plate (100); Zenorc Fang (5)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">锐利箭矢 #1764</span><small>1764.png Sharp Arrow</small></td><td><span class="zh" lang="zh-CN">断柄之刀 #7023(600);血染之刀 #7024(600);断裂的农器具 #7753(10);锐利锥子 #1063(2);锐利的触角 #7163(20);昆虫的长腿 #7316(10);花豹指甲 #7172(10);螳螂臂 #1031(1);黑狐颈炼 #2618(10);Scream先生(200);神秘箱子 #603(50);尖锐的叶子 #7100(30);巴哈拉的花 #7510(600)</span><small>Blade Lost in Darkness (600); Bloody Edge (600); Broken Farming Utensil (10); Fang (2); Hard Feeler (20); Insect Leg (10); Leopard Claw (10); Mantis Scythe (1); Matyr&#x27;s Leash (10); Mr.Scream (200); Old Blue Box (50); Sharp Leaf (30); Valhala&#x27;s Flower (600)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">银箭矢 #1751</span><small>1751.png Silver Arrow</small></td><td><span class="zh" lang="zh-CN">强化武器金属2级 #1011 (40); 锐利锥子 #1063 (40); 金色手环 #7435 (200); 秘银之衣 #2332 (700); 秘银之衣 #2332 [1 ] (1000); 兽角头饰 #2257 (1000); 黄色宝珠 #7448 (50); 刹勒空结晶 #912 (40)</span><small>Emveretarcon (40); Fang (40); Golden Ornament (200); Silver Robe (700); Silver Robe [1 ] (1000); Unicorn Horn (1000); Yellow Bijou (50); Zargon (40)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">睡眠箭矢 #1768</span><small>1768.png Sleep Arrow</small></td><td><span class="zh" lang="zh-CN">水晶碎片 #7321 (30); 诅咒红宝石 #724 (10); 魔王之眼泪 #7025 (800); 指针 #1095 (5); 神秘箱子 #603 (50); 风灵原石 #996 (5); 黄色宝珠 #7448 ; 黄色魔力矿石 #715 (1) (80)</span><small>Crystal Fragment (30); Cursed Ruby (10); Lucifer&#x27;s Lament (800); Needle of Alarm (5); Old Blue Box (50); Rough Wind (5); Yellow Bijou ; Yellow Gemstone (1) (80)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753</span><small>1753.png Steel Arrow</small></td><td><span class="zh" lang="zh-CN">人鱼之牙 #1053 (20); 变形水壶 #7323 (50); 燃烧的马蹄铁 #7120 (100); 破裂的铠甲一角 #7069 (150); 龙皮 #7123 (10); 铝 #985 (1,000); 剑士头盔 #5014 (200); 手铐 #1098 (50); 黑狐颈炼 #2618 (100); Mr. 尖叫(300);兽人之牙 #7002(30);老旧的十字镐 #7318(50);舞会面具 #2281(200);兽人指甲 #1043(10);兽人犬齿 #922(5);盾牌的碎片 #7108(100);鞭绳 #1064(50);铝原石 #757(200);雪勒结晶 #911(8);脚炼 #2408(50);钢铁 #999(100);纠缠铁链 #7221(50);老旧的铁板 #7319(100);钢铁面具 #2292(200)</span><small>Ancient Tooth (20); Battered Kettle (50); Burning Horseshoe (100); Destroyed Armor (150); Dragon Skin (10); Elunium (1,000); Fin Helm (200); Manacles (50); Matyr&#x27;s Leash (100); Mr. Scream (300); Ogre Tooth (30); Old Pick (50); Opera Masque (200); Orc Claw (10); Orc&#x27;s Fang (5); Piece of Shield (100); Reins (50); Rough Elunium (200); Scell (8); Shackles (50); Steel (100); Tangled Chains (50); Used Iron Plate (100); Welding Mask (200)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">地灵箭矢 #1756</span><small>1756.png Stone Arrow</small></td><td><span class="zh" lang="zh-CN">土灵原石 #997 (450); 绿色宝珠 #7445 (100); 地灵矿石 #993 (150); 鼠指甲 #1018 (60); 兽人犬齿 #922 (1); 刺猬尖刺 #1027 (30); 石头一角 #7067 (150); 黄色魔力矿石 #715 (10)</span><small>Great Nature (450); Green Bijou (100); Green Live (150); Mole Claw (60); Orc&#x27;s Fang (1); Porcupine Quill (30); Stone Fragment (150); Yellow Gemstone (10)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">昏迷箭矢 #1758</span><small>1758.png Stun Arrow</small></td><td><span class="zh" lang="zh-CN">铝 #985 (50); 恶魔角 #923 (5); 火龙的麟片 #7451 (300); 兽人英雄之证 #968 (5); 魔王之眼泪 #7025 (800); 铝原石 #757 (5); 石榴桃 #7164 (30); 钢铁面具 #2292 (40)</span><small>Elunium (50); Evil Horn (5); Fire Dragon Scale (300); Heroic Emblem (5); Lucifer&#x27;s Lament (800); Rough Elunium (5); Solid Peach (30); Welding Mask (40)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">箭矢种类</span><small>Crafted Arrow</small></td><td><span class="zh" lang="zh-CN">可用材料（产出数量）</span><small>Source Material (Amount)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">箭矢 #1750</span><small>1750.png Arrow</small></td><td><span class="zh" lang="zh-CN">世界树枝 #1068（20）、仙人掌刺 #952（50）、天地树枝 #1066（20）、杰勒比结晶 #909（4）、指针 #1095（100）、盾牌的碎片 #7108（100）、刺猬尖刺 #1027（70）、骷髅铠甲的一角 #7450（100）、智慧树枝 #1067（20）、闪亮的枪锥 #7109（100）、树根 #902（7）、玛哪树枝 #1019（40）、木制铠甲 #2328（700）、木制铠甲 #2329 [1]（1,000）</span><small>Barren Trunk (20); Cactus Needle (50); Fine-grained Trunk (20); Jellopy (4); Needle of Alarm (100); Piece of Shield (100); Porcupine Quill (70); Skeletal Armor Piece (100); Solid Trunk (20); Shining Spear Blade (100); Tree Root (7); Trunk (40); Wooden Mail (700); Wooden Mail [1 ] (1,000)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">影子箭矢 #1767</span><small>1767.png Arrow of Shadow</small></td><td><span class="zh" lang="zh-CN">无颅武士的铠甲一角 #7210（150）、断柄之刀 #7023（200）、煤矿 #1003（8）、摇晃的骷髅 #7752（50）、黑色水晶碎片 #7315（50）、亡者指甲 #957（1）、土人之角 #1021（2）、恶魔角 #923（2）、亡者牙齿 #958（5）、钟塔钥匙 #7027（100）、傲慢之像 #7019（1000）、黑暗的卢恩 #7511（300）、骷髅铠甲的一角 #7450（200）、纠缠铁链 #7221（50）、蝙蝠牙 #913（1）、黑暗的意志 #7340（50）、红色黑暗的意志 #7566（100）</span><small>Armor Piece of Dullahan (150); Blade Lost in Darkness (200); Coal (8); Clattering Skull (50); Dark Crystal Fragment (50); Decayed Nail (1); Dokebi Horn (2); Evil Horn (2); Horrendous Mouth (5); Key of Underground (100); Loki&#x27;s Whisper (1000); Rune of the Darkness (300); ; Skeletal Armor Piece (200) Tangled Chains (50); Tooth of Bat (1); Will of the Darkness (50); Will of the Red Darkness (100)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">风灵箭矢 #1755</span><small>1755.png Arrow of Wind</small></td><td><span class="zh" lang="zh-CN">蓝色宝珠 #7446（50）、猫眼石 #7263（200）、黑狐颈炼 #2618（50）、风灵原石 #996（450）、风灵矿石 #992（150）</span><small>Blue Bijou (50); Cat&#x27;s Eye (200); Matyr Leash (50); Rough Wind (450); Wind of Verdure (150)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">水灵箭矢 #1754</span><small>1754.png Crystal Arrow</small></td><td><span class="zh" lang="zh-CN">人鱼之牙 #1053（300）、蓝色宝珠 #7446（50）、蓝色魔力矿石 #717（30）、水灵矿石 #991（150）、卡仑之牙 #7036（100）、剑士头盔 #5014（200）、冰心脏 #7561（50）、鳃刺 #956（150）、冰块一角 #7066（100）、冰鳞片 #7562（150）、水灵原石 #995（450）</span><small>Ancient Tooth (300); Blue Bijou (50); Blue Gemstone (30); Crystal Blue (150); Fang of Hatii (100); Fin Helm (200); Glacial Heart (50); Gill (150); Ice Cubic (100); Ice Scale (150); Mystic Frozen (450)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">诅咒箭矢 #1761</span><small>1761.png Cursed Arrow</small></td><td><span class="zh" lang="zh-CN">返魂符 #609（20）、血染之刀 #7024（200）、断裂的农器具 #7753（20）、摇晃的骷髅 #7752（50）、诅咒红宝石 #724（50）、受诅咒的印 #7442（50）、黑色水晶碎片 #7315（30）、龙皮 #7123（50）、小恶魔角 #1038（2）、恶梦之石 #7020（1,000）、红色魔力矿石 #716（1）、黑暗的意志 #7340（30）、红色黑暗的意志 #7566（200）</span><small>Amulet (20); Bloody Edge (200); Broken Farming Utensil (20); Clattering Skull (50); Cursed Ruby (50); Cursed Seal (50); Dark Crystal Fragment (30); Dragon Skin (50); Little Evil Horn (2); Mother&#x27;s Nightmare (1,000); Red Gemstone (1); Will of the Darkness (30); Will of the Red Darkness (200)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">火灵箭矢 #1752</span><small>1752.png Fire Arrow</small></td><td><span class="zh" lang="zh-CN">燃烧的心脏 #7097（150）、燃烧一半的木材 #7068（250）、火龙的麟片 #7451（300）、火灵原石 #994（1,800）、火种 #7098（100）、火柴 #7035（3,000）、红色宝珠 #7447（100）、火灵矿石 #990（600）</span><small>Burning Heart (150); Burnt Tree (250); Fire Dragon Scale (300); Flame Heart (1,800); Live Coal (100); Matchstick (3,000); Red Bijou (100); Red Blood (600)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">光芒箭矢 #1760</span><small>1760.png Flash Arrow</small></td><td><span class="zh" lang="zh-CN">水晶碎片 #7321（10）、恶魔角 #923（5）、盲人之证 #7021（200）、秘衣 恶德 #2319 [1]（1,000）、黄金 #969（50）、土灵原石 #997（5）、红色宝珠 #7447（80）、黑暗的卢恩 #7511（150）、星星的角 #1000（30）、星星的粉末 #1001（10）</span><small>Crystal Fragment (10); Evil Horn (5); Foolishness of Blind (200); Glittering Jacket [1 ] (1,000); Gold (50); Great Nature (5); Red Bijou (80); Rune of the Darkness (150); Star Crumb (30); Star Dust (10)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">冰冻箭矢 #1759</span><small>1759.png Frozen Arrow</small></td><td><span class="zh" lang="zh-CN">蓝色宝珠 #7446（80）、蓝色魔力矿石 #717（1）、冰心脏 #7561（50）、冰鳞片 #7562（400）、水灵原石 #995（5）</span><small>Blue Bijou (80); Blue Gemstone (1); Glacial Heart (50); Ice Scale (400); Mystic Frozen (5)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">神圣箭矢 #1772</span><small>1772.png Holy Arrow</small></td><td><span class="zh" lang="zh-CN">金色手环 #7435（300）、巴哈拉的花 #7510（600）</span><small>Golden Ornament (300); Valhala&#x27;s Flower (600)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">无形箭矢 #1757</span><small>1757.png Immaterial Arrow</small></td><td><span class="zh" lang="zh-CN">华丽金属 #714（600）、盾牌的碎片 #7108（300）、秘银之衣 #2333 [1]（10）、骷髅铠甲的一角 #7450（500）、巴哈拉的花 #7510（600）、黄色宝珠 #7448（50）</span><small>Emperium (600); Piece of Shield (300); Silver Robe [1 ] (10); Skeletal Armor Piece (500); Valhala&#x27;s Flower (600); Yellow Bijou (50)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">铁箭矢 #1770</span><small>1770.png Iron Arrow</small></td><td><span class="zh" lang="zh-CN">土人之角 #1021（40）、龙牙 #1035（50）、空瓶 #713（2）、强化武器金属2级 #1011（200）、加勒结晶 #910（12）、鳃刺 #956（80）、硬角 #947（35）、铁 #998（100）、铁矿石 #1002（50）、手提灯 #1041（80）、小恶魔角 #1038（50）、鼠指甲 #1018（50）、兽人犬齿 #922（30）、强化武器金属1级 #1010（50）、鞭绳 #1064（100）、脚炼 #2408（700）、狼指甲 #920（15）、木制铠甲 #2328（500）、木制铠甲 #2329 [1]（700）</span><small>Dokebi Horn (40); Dragon Canine (50); Empty Bottle (2); Emveretarcon (200); Garlet (12); Gill (80); Horn (35); Iron (100); Iron Ore (50); Lantern (80); Little Evil Horn (50); Mole Claw (50); Orc&#x27;s Fang (30); Phracon (50); Reins (100); Shackles (700); Wolf Claw (15); Wooden Mail (500); Wooden Mail [1 ] (700)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">宁静箭矢 #1769</span><small>1769.png Mute Arrow</small></td><td><span class="zh" lang="zh-CN">受诅咒的印 #7442（50）、枯树枝 #604（40）、龙皮 #7123（50）、华丽金属 #714（600）、火灵原石 #994（5）、冰鳞片 #7562（200）、魔王之眼泪 #7025（400）、舞会面具 #2281（40）、小树枝 #7018（1,000）</span><small>Cursed Seal (50); Dead Branch (40); Dragon Skin (50); Emperium (600); Flame Heart (5); Ice Scale (200); Lucifer&#x27;s Lament (400); Opera Masque (40); Young Twig (1,000)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">神之金属箭矢 #1765</span><small>1765.png Oridecon Arrow</small></td><td><span class="zh" lang="zh-CN">龙牙 #1035（1）、华丽金属 #714（600）、黄金 #969（50）、兽人英雄之证 #968（1）、钟塔之钥 #7026（50）、老旧剑柄 #7022（1,000）、神之金属 #984（250）、盾牌的碎片 #7108（100）、神之金属原石 #756（50）、闪亮的枪锥 #7109（100）、骷髅铠甲的一角 #7450（100）</span><small>Dragon Canine (1); Emperium (600); Gold (50); Heroic Emblem (1); Key of Clock Tower (50); Old Hilt (1,000); Oridecon (250); Piece of Shield (100); Rough Oridecon (50); Shining Spear Blade (100); Skeletal Armor Piece (100)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">毒箭矢 #1763</span><small>1763.png Poison Arrow</small></td><td><span class="zh" lang="zh-CN">绿色宝珠 #7445（80）、昆虫的长腿 #7316（80）、牛蛙之皮 #7155（20）、红色魔力矿石 #716（1）、腐烂鳞片 #959（1）、毒牙 #937（1）、黑暗的意志 #7340（30）、红色黑暗的意志 #7566（200）</span><small>Green Bijou (80); Insect Leg (80); Poisonous Toad Skin (20); Red Gemstone (1); Stinky Scale (1); Venom Canine (1); Will of the Darkness (30); Will of the Red Darkness (200)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">铁锈箭矢 #1762</span><small>1762.png Rusty Arrow</small></td><td><span class="zh" lang="zh-CN">蜂针 #939（1）、断裂的农器具 #7753（50）、亡者指甲 #957（1）、老旧的十字镐 #7318（100）、兽人之牙 #7002（5）、红色魔力矿石 #716（10）、蝎子尾巴 #904（3）、老旧的铁板 #7319（100）、兹诺克之牙 #1044（5）</span><small>Bee Stinger (1); Broken Farming Utensil (50); Decayed Nail (1); Old Pick (100); Ogre Tooth (5); Red Gemstone (10); Scorpion Tail (3); Used Iron Plate (100); Zenorc Fang (5)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">锐利箭矢 #1764</span><small>1764.png Sharp Arrow</small></td><td><span class="zh" lang="zh-CN">断柄之刀 #7023（600）、血染之刀 #7024（600）、断裂的农器具 #7753（10）、锐利锥子 #1063（2）、锐利的触角 #7163（20）、昆虫的长腿 #7316（10）、花豹指甲 #7172（10）、螳螂臂 #1031（1）、黑狐颈炼 #2618（10）、整人面具 #2288（200）、神秘箱子 #603（50）、尖锐的叶子 #7100（30）、巴哈拉的花 #7510（600）</span><small>Blade Lost in Darkness (600); Bloody Edge (600); Broken Farming Utensil (10); Fang (2); Hard Feeler (20); Insect Leg (10); Leopard Claw (10); Mantis Scythe (1); Matyr&#x27;s Leash (10); Mr.Scream (200); Old Blue Box (50); Sharp Leaf (30); Valhala&#x27;s Flower (600)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">银箭矢 #1751</span><small>1751.png Silver Arrow</small></td><td><span class="zh" lang="zh-CN">强化武器金属2级 #1011（40）、锐利锥子 #1063（40）、金色手环 #7435（200）、秘银之衣 #2332（700）、秘银之衣 #2333 [1]（1000）、兽角头饰 #2257（1000）、黄色宝珠 #7448（50）、刹勒空结晶 #912（40）</span><small>Emveretarcon (40); Fang (40); Golden Ornament (200); Silver Robe (700); Silver Robe [1 ] (1000); Unicorn Horn (1000); Yellow Bijou (50); Zargon (40)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">睡眠箭矢 #1768</span><small>1768.png Sleep Arrow</small></td><td><span class="zh" lang="zh-CN">水晶碎片 #7321（30）、诅咒红宝石 #724（10）、魔王之眼泪 #7025（800）、指针 #1095（5）、神秘箱子 #603（50）、风灵原石 #996（5）、黄色宝珠 #7448（80）、黄色魔力矿石 #715（1）</span><small>Crystal Fragment (30); Cursed Ruby (10); Lucifer&#x27;s Lament (800); Needle of Alarm (5); Old Blue Box (50); Rough Wind (5); Yellow Bijou ; Yellow Gemstone (1) (80)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">钢铁箭矢 #1753</span><small>1753.png Steel Arrow</small></td><td><span class="zh" lang="zh-CN">人鱼之牙 #1053（20）、变形水壶 #7323（50）、燃烧的马蹄铁 #7120（100）、破裂的铠甲一角 #7069（150）、龙皮 #7123（10）、铝 #985（1,000）、剑士头盔 #5014（200）、手铐 #1098（50）、黑狐颈炼 #2618（100）、整人面具 #2288（300）、兽人之牙 #7002（30）、老旧的十字镐 #7318（50）、舞会面具 #2281（200）、兽人指甲 #1043（10）、兽人犬齿 #922（5）、盾牌的碎片 #7108（100）、鞭绳 #1064（50）、铝原石 #757（200）、雪勒结晶 #911（8）、脚炼 #2408（50）、钢铁 #999（100）、纠缠铁链 #7221（50）、老旧的铁板 #7319（100）、钢铁面具 #2292（200）</span><small>Ancient Tooth (20); Battered Kettle (50); Burning Horseshoe (100); Destroyed Armor (150); Dragon Skin (10); Elunium (1,000); Fin Helm (200); Manacles (50); Matyr&#x27;s Leash (100); Mr. Scream (300); Ogre Tooth (30); Old Pick (50); Opera Masque (200); Orc Claw (10); Orc&#x27;s Fang (5); Piece of Shield (100); Reins (50); Rough Elunium (200); Scell (8); Shackles (50); Steel (100); Tangled Chains (50); Used Iron Plate (100); Welding Mask (200)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">地灵箭矢 #1756</span><small>1756.png Stone Arrow</small></td><td><span class="zh" lang="zh-CN">土灵原石 #997（450）、绿色宝珠 #7445（100）、地灵矿石 #993（150）、鼠指甲 #1018（60）、兽人犬齿 #922（1）、刺猬尖刺 #1027（30）、石头一角 #7067（150）、黄色魔力矿石 #715（10）</span><small>Great Nature (450); Green Bijou (100); Green Live (150); Mole Claw (60); Orc&#x27;s Fang (1); Porcupine Quill (30); Stone Fragment (150); Yellow Gemstone (10)</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">昏迷箭矢 #1758</span><small>1758.png Stun Arrow</small></td><td><span class="zh" lang="zh-CN">铝 #985（50）、恶魔角 #923（5）、火龙的麟片 #7451（300）、兽人英雄之证 #968（5）、魔王之眼泪 #7025（800）、铝原石 #757（5）、石榴桃 #7164（30）、钢铁面具 #2292（40）</span><small>Elunium (50); Evil Horn (5); Fire Dragon Scale (300); Heroic Emblem (5); Lucifer&#x27;s Lament (800); Rough Elunium (5); Solid Peach (30); Welding Mask (40)</small></td></tr>
 </table></section>
-<h2>Illustrations</h2>
+<h2><span class="zh" lang="zh-CN">配图</span><small>Illustrations</small></h2>
 <img loading="lazy" src="../../assets/iro/1b288d8847c6bfaafcc23d6b4ee55b0ddcb27ff1f746f3262e9974c7bd631505.png" alt="" title="">
 <img loading="lazy" src="../../assets/iro/4533678c44ffe1e540769f48847576a30ff0f25cf0fc05a1080b576c31c514f2.gif" alt="" title="">
 <p>本地客户端同编号道具图标 #609，原图未存档。</p>
@@ -432,4 +602,5 @@
 <img loading="lazy" src="../../assets/iro/a53a2c2fb33a1220b2820bfe8cf7b85ee8470965f74627c650d00c26b2e34973.png" alt="1753.png" title="List of crafted arrows">
 <img loading="lazy" src="../../assets/iro/ecea02df7a4517371f1ce8130ad0aa61f07245a93ab7c6f241f9fefa25bc5776.png" alt="1756.png" title="List of crafted arrows">
 <img loading="lazy" src="../../assets/iro/db2da5077f3690bbc44eeaad57ea06d18649e1d9528eea6ad799b980779c0345.png" alt="1758.png" title="List of crafted arrows">
+</article>
 </html>

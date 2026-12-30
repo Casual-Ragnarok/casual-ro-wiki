@@ -1,5 +1,6 @@
 """Read only matching records. No catalogue deserialization or running daemon."""
 import json
+import arrow_recipes
 from wiki_index import connect,closing,find
 from map_names import resolve
 class Group:
@@ -21,6 +22,10 @@ def ra(c,term):
         return dict(source='rAthena Renewal',map=key,map_zh=label[0] if label else '',npc_and_portal_count=count,spawns=[json.loads(s) for s, in c.execute("SELECT detail FROM spawns WHERE src='ra' AND map=?",(key,))])
     if kind not in ('item','monster','skill','recipe'):raise ValueError(kind)
     row=c.execute("SELECT body FROM records WHERE src='ra' AND kind=? AND id=?",(kind,key)).fetchone()
+    if not row and kind=='item' and not key.isdigit():
+        exact=c.execute("""SELECT body FROM records JOIN aliases USING(src,kind,id)
+            WHERE src='ra' AND kind='item' AND name=? LIMIT 2""",(key.casefold(),)).fetchall()
+        if len(exact)==1:row=exact[0]
     if not row and kind=='monster' and key.isdigit():
         extra=encounter(c,key)
         if extra:
@@ -36,6 +41,8 @@ def ra(c,term):
         from equipment import preview
         out['use']=preview(c,record)
     if kind=='skill':
+        if i==147:
+            out['crafting']=dict(guide_search=arrow_recipes.TITLE,rule=arrow_recipes.RULE,file=arrow_recipes.FILE)
         guide=c.execute('SELECT body FROM skill_routes WHERE skill=?',(record['Name'],)).fetchone()
         if guide:
             route=json.loads(guide[0])
@@ -72,6 +79,8 @@ def ra(c,term):
                 out[field+suffix]=[json.loads(body) for body, in c.execute('''
                     SELECT e.body FROM exchange_items x JOIN exchanges e USING(kind,n)
                     WHERE x.item=? AND x.direction=? AND x.kind=? ORDER BY x.n''',(i,direction,exchange_kind))]
+        if out['arrow_crafting'] or out['arrow_crafting_uses']:
+            out['arrow_rule']=arrow_recipes.RULE
         out['drops']=[]
         for m,name,rate,category in c.execute("""SELECT d.mob,r.title,d.rate,d.category FROM drops d JOIN records r ON r.src=d.src AND r.id=d.mob AND r.kind='monster' WHERE d.src='ra' AND d.item=?""",(i,)):
             out['drops'].append(dict(mob=m,name=name,rate=int(rate),category=category,maps=[a for a, in c.execute("SELECT DISTINCT map FROM spawns WHERE src='ra' AND mob=?",(m,))]))

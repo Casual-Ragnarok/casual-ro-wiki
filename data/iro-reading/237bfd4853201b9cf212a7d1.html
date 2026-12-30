@@ -1,34 +1,37 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Party · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>组队与招募 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.Party">返回离线攻略 / Guide</a><h1>Party</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/Party">Source</a> · Revision 60408 · <a href="https://irowiki.org/wiki/Party?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<header><a href="../../guides.html?id=iro.link.Party">返回攻略</a><h1><span class="zh">组队与招募</span><small>Party</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/Party">原文</a> · 修订号 60408 · <a href="https://irowiki.org/wiki/Party?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
 <h2><span class="zh" lang="zh-CN">概述</span><small>Overview</small></h2>
-<p><span class="zh" lang="zh-CN">政党是最多由12名参与者组成的团体,目的是便于进行平级和陪伴。</span><small>Parties are groups of up to 12 players made for the purpose of easier leveling and companionship.</small></p>
-<p><span class="zh" lang="zh-CN">要创建队伍,类型/组织&quot;队伍的名称&quot;. 另一种方法是点击队伍窗口界面中的&quot;队伍形成&quot;按钮,并在&quot;队伍 名称注册&quot;框中输入队伍 名称. 您必须拥有 等级 7 基本技能来创建 队伍, 等级 5 基本技能来加入 队伍 。</span><small>To create a party, type /organize &quot;name of party&quot;. Another way would be to click the &quot;Party formed&quot; button in the party window interface and typing the party name in the &quot;Party Name Registration&quot; box. You must have level 7 Basic Skill to create a party, and level 5 Basic Skill to join a party.</small></p>
-<p><span class="zh" lang="zh-CN">创建队伍的玩家是领跑者. 领导者可以通过打入/邀请&quot;玩家的名称&quot;或点击队伍窗口界面中的&quot;队伍邀请&quot;,并打入要邀请的角色名称,远程邀请人们参加队伍.</span><small>The player who creates the party is the leader. The leader can remotely invite people to the party by typing /invite &quot;name of player&quot; or clicking the &quot;Party Invitation&quot; in the party window interface and typing the character name to be invited.</small></p>
-<p><span class="zh" lang="zh-CN">要改变 队伍 领导 :</span><small>To change the party leader:</small></p>
-<p>• <span class="zh" lang="zh-CN">打开 队伍 窗口( 用于快捷键的alt- Z) 。</span><small>Open the party window (alt-z for shortcut).</small></p>
-<p>• <span class="zh" lang="zh-CN">如果 队伍 窗口被锁定,请点击带有挂锁图标的按钮解锁.</span><small>If the party window is locked, unlock it by clicking the button with a padlock icon.</small></p>
-<p>• <span class="zh" lang="zh-CN">右键点击要让领队担任的玩家,然后从菜单中选择“ 队伍 代表代表团”。</span><small>Right-click on the player who you want to make the leader, then choose &#x27;party represent delegation&#x27; from the menu.</small></p>
-<p><span class="zh" lang="zh-CN">要离开 队伍,类型/离开或点击队伍窗口界面中的&quot;队伍已退出&quot;选项.</span><small>To leave the party, type /leave or click the &quot;Party withdrew&quot; option in the party window interface.</small></p>
+<p><span class="zh" lang="zh-CN">政党是最多由12名参与者组成的团体，目的是便于进行平级和陪伴。</span><small>Parties are groups of up to 12 players made for the purpose of easier leveling and companionship.</small></p>
+<p><span class="zh" lang="zh-CN">要创建队伍，类型/组织&quot;队伍的名称&quot;. 另一种方法是点击队伍窗口界面中的&quot;队伍形成&quot;按钮，并在&quot;队伍名称注册&quot;框中输入队伍名称。您必须拥有等级 7 基本技能来创建队伍，等级 5 基本技能来加入队伍。</span><small>To create a party, type /organize &quot;name of party&quot;. Another way would be to click the &quot;Party formed&quot; button in the party window interface and typing the party name in the &quot;Party Name Registration&quot; box. You must have level 7 Basic Skill to create a party, and level 5 Basic Skill to join a party.</small></p>
+<p><span class="zh" lang="zh-CN">创建队伍的玩家是领跑者。领导者可以通过打入/邀请&quot;玩家的名称&quot;或点击队伍窗口界面中的&quot;队伍邀请&quot;,并打入要邀请的角色名称，远程邀请人们参加队伍。</span><small>The player who creates the party is the leader. The leader can remotely invite people to the party by typing /invite &quot;name of player&quot; or clicking the &quot;Party Invitation&quot; in the party window interface and typing the character name to be invited.</small></p>
+<p><span class="zh" lang="zh-CN">要改变队伍领导 :</span><small>To change the party leader:</small></p>
+<p>• <span class="zh" lang="zh-CN">打开队伍窗口（按alt-z键可快速进入）。</span><small>Open the party window (alt-z for shortcut).</small></p>
+<p>• <span class="zh" lang="zh-CN">如果队伍窗口被锁定，请点击带有挂锁图标的按钮解锁。</span><small>If the party window is locked, unlock it by clicking the button with a padlock icon.</small></p>
+<p>• <span class="zh" lang="zh-CN">右键点击要让领队担任的玩家，然后从菜单中选择“ 队伍代表代表团”。</span><small>Right-click on the player who you want to make the leader, then choose &#x27;party represent delegation&#x27; from the menu.</small></p>
+<p><span class="zh" lang="zh-CN">要离开队伍，类型/离开或点击队伍窗口界面中的&quot;队伍已退出&quot;选项。</span><small>To leave the party, type /leave or click the &quot;Party withdrew&quot; option in the party window interface.</small></p>
 <h2><span class="zh" lang="zh-CN">设置选项</span><small>Setup Options</small></h2>
 <h3><span class="zh" lang="zh-CN">首相选项</span><small>PM Option</small></h3>
-<p><span class="zh" lang="zh-CN">队伍窗口底部的锁图标会切换使用技能的玩家名字的目标,而不打开PM窗口. 锁定时, 此选项已被启用 。 每个玩家可以自行改变这个特性.</span><small>The lock icon on the bottom of the party window will toggle targeting of player names using skills without opening a PM window. When locked, this option is enabled. Each player is able to change this feature for themselves.</small></p>
-<h3><span class="zh" lang="zh-CN">道具 设置</span><small>Item Setup</small></h3>
+<p><span class="zh" lang="zh-CN">队伍窗口底部的锁图标会切换使用技能的玩家名字的目标，而不打开PM窗口。锁定时，此选项已被启用。每个玩家可以自行改变这个特性。</span><small>The lock icon on the bottom of the party window will toggle targeting of player names using skills without opening a PM window. When locked, this option is enabled. Each player is able to change this feature for themselves.</small></p>
+<h3><span class="zh" lang="zh-CN">道具设置</span><small>Item Setup</small></h3>
 <p><span class="zh" lang="zh-CN">如何共享项目 :</span><small>How to share items:</small></p>
-<p>• <span class="zh" lang="zh-CN">每一条:根据降级优先级限制物品的购置。</span><small>Each take: The acquisition of items is restricted based on drop priority.</small></p>
-<p>• <span class="zh" lang="zh-CN">队伍 分享:任何队伍成员都可以立即获得物品,无论放弃优先级.</span><small>Party share: Any party member can immediately acquire items, regardless of drop priority.</small></p>
-<p><span class="zh" lang="zh-CN">道具 共享类型 :</span><small>Item sharing type:</small></p>
-<p>• <span class="zh" lang="zh-CN">个人:获得道具的玩家保留.</span><small>Individual: The player who acquires the item keeps it.</small></p>
-<p>• <span class="zh" lang="zh-CN">共享:获得的物品由队伍成员共享.</span><small>Shared: Acquired items are shared between party members.</small></p>
-<h3><span class="zh" lang="zh-CN">经验 设置</span><small>Experience Setup</small></h3>
+<p>• <span class="zh" lang="zh-CN">每一条:根据降级优先级限制道具的购置。</span><small>Each take: The acquisition of items is restricted based on drop priority.</small></p>
+<p>• <span class="zh" lang="zh-CN">队伍分享:任何队伍成员都可以立即获得道具，无论放弃优先级。</span><small>Party share: Any party member can immediately acquire items, regardless of drop priority.</small></p>
+<p><span class="zh" lang="zh-CN">道具共享类型 :</span><small>Item sharing type:</small></p>
+<p>• <span class="zh" lang="zh-CN">个人:获得道具的玩家保留。</span><small>Individual: The player who acquires the item keeps it.</small></p>
+<p>• <span class="zh" lang="zh-CN">共享:获得的道具由队伍成员共享。</span><small>Shared: Acquired items are shared between party members.</small></p>
+<h3><span class="zh" lang="zh-CN">经验设置</span><small>Experience Setup</small></h3>
 <p><span class="zh" lang="zh-CN">本任务或功能为国际服专属或经过当地调整，其他服务器的规则可能不同。</span><small>This quest/feature is only available or customized on iRO.Players on other servers should note that some of the following information may not be applicable to their server.</small></p>
-<p><span class="zh" lang="zh-CN">经验设置可以随时更改(只要队伍领导开始,所有在线成员都在15个基级之内).</span><small>Experience setup can be changed at any time (as long as the party leader is on and all online members are within 15 Base Levels).</small></p>
-<p>• <span class="zh" lang="zh-CN">每张图:队伍成员只获得EXP,他们确实伤害了魔物.</span><small>Each Take: Party members only gain EXP for monsters they do damage to.</small></p>
-<p>• <span class="zh" lang="zh-CN">even Share:EXP由队伍成员分拆. 例如,如果一个巫师与一个祭司和武道家共享,则所有三个杀死的魔物获得的经验将在三个人之间平等分配. 在超过2个字符的队伍中,每个角色超过2个,则有20%的EXP奖金. 只有15个基层内部的人才能分享.</span><small>Even Share: EXP is split between party members. For example, if a Wizard is sharing with a Priest and Monk, the experience gained by the monsters killed by all three will be equally distributed between the three of them. In a party of more than 2 characters, there is a 20% EXP bonus per character beyond 2. Only people within 15 Base Levels of each other can share.</small></p>
+<p><span class="zh" lang="zh-CN">经验设置可以随时更改(只要队伍领导开始，所有在线成员都在15个基级之内).</span><small>Experience setup can be changed at any time (as long as the party leader is on and all online members are within 15 Base Levels).</small></p>
+<p>• <span class="zh" lang="zh-CN">每张图:队伍成员只获得EXP,他们确实伤害了魔物。</span><small>Each Take: Party members only gain EXP for monsters they do damage to.</small></p>
+<p>• <span class="zh" lang="zh-CN">Even Share:EXP在队员之间进行分割。例如，如果一个巫师与一位牧师和僧侣分享，这三个人所杀的魔物所获得的经验将在他们三人之间平均分配。在一个超过2个字符的党内，每个角色在2个以上就有20%的EXP加成。只有彼此的基点数相差在15以内的人才能相互分享。</span><small>Even Share: EXP is split between party members. For example, if a Wizard is sharing with a Priest and Monk, the experience gained by the monsters killed by all three will be equally distributed between the three of them. In a party of more than 2 characters, there is a 20% EXP bonus per character beyond 2. Only people within 15 Base Levels of each other can share.</small></p>
 <section><table>
 <tr><td><span class="zh" lang="zh-CN">字符</span><small>Characters</small></td><td><span class="zh" lang="zh-CN">总计 EXP</span><small>Total EXP</small></td><td><span class="zh" lang="zh-CN">人均人数</span><small>Per Person</small></td></tr>
 <tr><td>2</td><td>120%</td><td>60%</td></tr>
@@ -45,15 +48,15 @@
 </table></section>
 <h2><span class="zh" lang="zh-CN">搜索系统</span><small>Search System</small></h2>
 <h3><span class="zh" lang="zh-CN">列入清单</span><small>Making a Listing</small></h3>
-<p>• <span class="zh" lang="zh-CN">使用&quot;/recruit&quot;命令来调用队伍预订创建窗口.</span><small>Use the &quot;/recruit&quot; command to bring up the party booking creation window.</small></p>
-<p>• <span class="zh" lang="zh-CN">选择理想的类, 等级, 平级区域和角色, 最多可以同时选择6个不同的类.</span><small>Choose desired classes, level, leveling area and roles. A maximum of 6 different classes can be selected at once.</small></p>
-<p>• <span class="zh" lang="zh-CN">点击“ 确定” 后, 将出现新的“ 显示” 窗口。 要修改您的列表, 请点击修改按钮 。</span><small>After hitting OK, a new &quot;Searching&quot; window will appear. To modify your listing, hit the modify button.</small></p>
-<p>• <span class="zh" lang="zh-CN">完成 队伍 的组合后, 按下取消键关闭列表 。</span><small>Once you are finished putting together your party, hit the cancel button to close the listing.</small></p>
-<h3><span class="zh" lang="zh-CN">查找 队伍 数据</span><small>Finding a Party</small></h3>
-<p>• <span class="zh" lang="zh-CN">点击字符信息箱下面的&quot;Booking&quot;按钮,或使用&quot;/booking&quot;命令.</span><small>Click on the &quot;Booking&quot; button underneath the character infobox or use the &quot;/booking&quot; command.</small></p>
-<p>• <span class="zh" lang="zh-CN">输入想要的参数并点击&quot;Search&quot;.</span><small>Input desired parameters and hit &quot;Search&quot;.</small></p>
-<p>• <span class="zh" lang="zh-CN">将出现一份可供使用的当事方名单,你可以与创建该名单的人联系。</span><small>A list of available parties will appear, and you can contact the person who created the listing.</small></p>
-<h2>Illustrations</h2>
+<p>• <span class="zh" lang="zh-CN">使用“/recruit”命令可以打开队伍预订创建窗口。</span><small>Use the &quot;/recruit&quot; command to bring up the party booking creation window.</small></p>
+<p>• <span class="zh" lang="zh-CN">选择理想的类，等级，平级区域和角色，最多可以同时选择6个不同的类。</span><small>Choose desired classes, level, leveling area and roles. A maximum of 6 different classes can be selected at once.</small></p>
+<p>• <span class="zh" lang="zh-CN">点击“ 确定” 后，将出现新的“ 显示” 窗口。要修改您的列表，请点击修改按钮。</span><small>After hitting OK, a new &quot;Searching&quot; window will appear. To modify your listing, hit the modify button.</small></p>
+<p>• <span class="zh" lang="zh-CN">完成队伍的组合后，按下取消键关闭列表。</span><small>Once you are finished putting together your party, hit the cancel button to close the listing.</small></p>
+<h3><span class="zh" lang="zh-CN">查找队伍数据</span><small>Finding a Party</small></h3>
+<p>• <span class="zh" lang="zh-CN">点击角色信息框下方的“预订”按钮，或者使用“/booking”命令。</span><small>Click on the &quot;Booking&quot; button underneath the character infobox or use the &quot;/booking&quot; command.</small></p>
+<p>• <span class="zh" lang="zh-CN">输入所需的参数，然后点击“搜索”按钮。</span><small>Input desired parameters and hit &quot;Search&quot;.</small></p>
+<p>• <span class="zh" lang="zh-CN">将出现一份可供使用的当事方名单，你可以与创建该名单的人联系。</span><small>A list of available parties will appear, and you can contact the person who created the listing.</small></p>
+<h2><span class="zh" lang="zh-CN">配图</span><small>Illustrations</small></h2>
 <img loading="lazy" src="../../assets/iro/f5866c8f908964213c888f79323d4ddcead60bcd323387f7249295f635c8a29f.png" alt="" title="Making a Listing">
 <img loading="lazy" src="../../assets/iro/a9a3f31309c9ce687261a8aade85675ca9b5fecfba9dc92160816a4864daf4b9.png" alt="" title="Making a Listing">
 <img loading="lazy" src="../../assets/iro/b96503fefdd6ec1b2c13b8c1c6faf6bcdb70d84eb62b50c2fa5fa21b3172d4ed.png" alt="" title="Finding a Party">

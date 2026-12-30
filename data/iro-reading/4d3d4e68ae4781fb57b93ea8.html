@@ -1,53 +1,56 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MATK · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魔法攻击力 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.MATK">返回离线攻略 / Guide</a><h1>MATK</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/MATK">Source</a> · Revision 75376 · <a href="https://irowiki.org/wiki/MATK?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
-<p><span class="zh" lang="zh-CN">MATK是技能. 算法前的总神奇破坏输出,它被分解为四个部分,即SultMATK,WorldMATK,ExtraMATK和BuffMATK.</span><small>MATK is the total magical damage output before factoring in Skills. It is broken into four parts, StatusMATK, WeaponMATK, ExtraMATK and BuffMATK.</small></p>
+<header><a href="../../guides.html?id=iro.link.MATK">返回攻略</a><h1><span class="zh">魔法攻击力</span><small>MATK</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/MATK">原文</a> · 修订号 75376 · <a href="https://irowiki.org/wiki/MATK?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
+<p><span class="zh" lang="zh-CN">MATK表示的是在考虑技能效果之前，角色所输出的总魔法伤害。这一数值可以分为四个部分：StatusMATK、WeaponMATK、ExtraMATK和BuffMATK。</span><small>MATK is the total magical damage output before factoring in Skills. It is broken into four parts, StatusMATK, WeaponMATK, ExtraMATK and BuffMATK.</small></p>
 <h2><span class="zh" lang="zh-CN">状态MATK</span><small>StatusMATK</small></h2>
-<p><span class="zh" lang="zh-CN">此从玩家的Base 等级,INT,DEX和LUK中衍生出来.</span><small>This is derived from the player&#x27;s Base Level, INT, DEX and LUK.</small></p>
+<p><span class="zh" lang="zh-CN">这一数值是根据玩家的基础等级、智力、灵巧和力量值来推算得出的。</span><small>This is derived from the player&#x27;s Base Level, INT, DEX and LUK.</small></p>
 <h3><span class="zh" lang="zh-CN">公式</span><small>Formula</small></h3>
-<p>StatusMATK = floor[floor[BaseLevel ÷ 4] + Int + floor[Int ÷ 2] + floor[Dex ÷ 5] + floor[Luk ÷ 3]]</p>
+<p><span class="zh" lang="zh-CN">StatusMATK = 层[层[BaseLevel ÷ 4] + INT + 层[INT ÷ 2] + 层[DEX ÷ 5] + 层[LUK ÷ 3]]</span><small>StatusMATK = floor[floor[BaseLevel ÷ 4] + Int + floor[Int ÷ 2] + floor[Dex ÷ 5] + floor[Luk ÷ 3]]</small></p>
 <h2><span class="zh" lang="zh-CN">武器地图</span><small>WeaponMATK</small></h2>
-<p><span class="zh" lang="zh-CN">这是从玩家装备的武器衍生出来的.</span><small>This is derived from a player&#x27;s equipped Weapon.</small></p>
+<p><span class="zh" lang="zh-CN">这是从玩家装备的武器衍生出来的。</span><small>This is derived from a player&#x27;s equipped Weapon.</small></p>
 <h3><span class="zh" lang="zh-CN">公式</span><small>Formula</small></h3>
-<p><span class="zh" lang="zh-CN">武器MATK = 基武器损坏+ 差异+ 精细度Bonus + 超级Bonus</span><small>WeaponMATK = BaseWeaponDamage + Variance + RefinementBonus + OverUpgradeBonus</small></p>
+<p><span class="zh" lang="zh-CN">武器伤害值 = 基础武器伤害 + 随机因素 + 精炼加成 + 升级加成</span><small>WeaponMATK = BaseWeaponDamage + Variance + RefinementBonus + OverUpgradeBonus</small></p>
 <p><span class="zh" lang="zh-CN">差额</span><small>Variance</small></p>
-<p><span class="zh" lang="zh-CN">差异=(±0.1×武器级别)×(基准武器损坏+精准Bonus)</span><small>Variance = (± 0.1 × WeaponLevel) × (BaseWeaponDamage + RefinementBonus)</small></p>
+<p><span class="zh" lang="zh-CN">方差 = (±0.1 × 武器等级) × (基础武器伤害 + 精炼加成)</span><small>Variance = (± 0.1 × WeaponLevel) × (BaseWeaponDamage + RefinementBonus)</small></p>
 <p><span class="zh" lang="zh-CN">精细线条</span><small>RefinementBonus</small></p>
 <p>• <span class="zh" lang="zh-CN">见&quot;精益效应&quot;.</span><small>See Refinement Effects.</small></p>
 <h2><span class="zh" lang="zh-CN">外加MATK 数据</span><small>ExtraMATK</small></h2>
-<p><span class="zh" lang="zh-CN">这是指EquipMATK, ConsupplemetMATK和PseudoBuffMATK的总和.</span><small>This refers to sum of EquipMATK, ConsumableMATK and PseudoBuffMATK.</small></p>
+<p><span class="zh" lang="zh-CN">这指的是EquipMATK、ConsumableMATK以及PseudoBuffMATK的总和。</span><small>This refers to sum of EquipMATK, ConsumableMATK and PseudoBuffMATK.</small></p>
 <h3><span class="zh" lang="zh-CN">公式</span><small>Formula</small></h3>
-<p>ExtraMATK = EquipMATK + ConsumableMATK + PseudoBuffMATK</p>
+<p><span class="zh" lang="zh-CN">额外魔法攻击力 = EquipMATK + ConsumableMATK + PseudoBuffMATK</span><small>ExtraMATK = EquipMATK + ConsumableMATK + PseudoBuffMATK</small></p>
 <h2><span class="zh" lang="zh-CN">巴夫马特克</span><small>BuffMATK</small></h2>
-<p><span class="zh" lang="zh-CN">这是另一种没有元素属性的MATK特殊类型,这MATK大多来自技能,如Chattering和Odin的Power.</span><small>This is another special kind of MATK that has no elemental properties. This MATK mostly comes from Skills such as Chattering and Odin&#x27;s Power.</small></p>
+<p><span class="zh" lang="zh-CN">这是一种特殊的MATK类型，它没有任何元素属性。这种MATK主要来源于“Chattering”和“Odin’s Power”这样的技能。</span><small>This is another special kind of MATK that has no elemental properties. This MATK mostly comes from Skills such as Chattering and Odin&#x27;s Power.</small></p>
 <h2>S.MATK</h2>
-<p><span class="zh" lang="zh-CN">这是最后乘数,适用于MATK总数。</span><small>This is a final multiplier applied to the total MATK.</small></p>
+<p><span class="zh" lang="zh-CN">这是最后乘数，适用于MATK总数。</span><small>This is a final multiplier applied to the total MATK.</small></p>
 <h2><span class="zh" lang="zh-CN">最后确定</span><small>Finalizing</small></h2>
-<p><span class="zh" lang="zh-CN">这是指将最后的触摸放在MATK计算上,以产生一个值准备为技能.</span><small>This refers to putting the final touches to the MATK calculation to produce a value ready for Skills.</small></p>
+<p><span class="zh" lang="zh-CN">这是指将最后的触摸放在MATK计算上，以产生一个值准备为技能。</span><small>This refers to putting the final touches to the MATK calculation to produce a value ready for Skills.</small></p>
 <h3><span class="zh" lang="zh-CN">公式</span><small>Formula</small></h3>
-<p>MATK = (StatusMATK + WeaponMATK + ExtraMATK + BuffMATK)</p>
-<p>Final MATK = MATK × (1 + MATK%) × (1 + SizeMultiplier%) × (1 + TargetPropertyMultiplier%) × (1 + SkillPropertyMultiplier%) × (1 + RaceMultiplier%) × (1 + ClassMultiplier%) × (1 + MonsterMultiplier%) × (1 + SMATK ÷ 100)</p>
-<p>• <span class="zh" lang="zh-CN">乘法的每一步都经过一个轮廓的顺序,值上纯乘法可能会用一些错误将你网起来.</span><small>Each step of multiplication undergoes a sequence of rounding and pure multiplication on the value may net you with some error.</small></p>
+<p><span class="zh" lang="zh-CN">MATK = (现状+武器MATK + ExtraMATK + BuffMATK).</span><small>MATK = (StatusMATK + WeaponMATK + ExtraMATK + BuffMATK)</small></p>
+<p><span class="zh" lang="zh-CN">最终魔法攻击力 = MATK × (1 + MATK%) × (1 + 体型倍率%) × (1 + TargetPropertyMultiplier%) × (1 + SkillPropertyMultiplier%) × (1 + RaceMultiplier%) × (1 + 类别倍率%) × (1 + MonsterMultiplier%) × (1 + SMATK ÷ 100)</span><small>Final MATK = MATK × (1 + MATK%) × (1 + SizeMultiplier%) × (1 + TargetPropertyMultiplier%) × (1 + SkillPropertyMultiplier%) × (1 + RaceMultiplier%) × (1 + ClassMultiplier%) × (1 + MonsterMultiplier%) × (1 + SMATK ÷ 100)</small></p>
+<p>• <span class="zh" lang="zh-CN">乘法的每一步都经过一个轮廓的顺序，值上纯乘法可能会用一些错误将你网起来。</span><small>Each step of multiplication undergoes a sequence of rounding and pure multiplication on the value may net you with some error.</small></p>
 <p>• <span class="zh" lang="zh-CN">缩小、减少财产、减少种族和降低等级按这一特定顺序适用。</span><small>SizeReduction, PropertyReduction, RaceReduction and ClassReduction are applied to this in that particular order.</small></p>
-<p>• <span class="zh" lang="zh-CN">彗星多倍式和技能多倍式在一切之后都应用.</span><small>CometAmpMultiplier and SkillMultiplier is applied after everything.</small></p>
+<p>• <span class="zh" lang="zh-CN">彗星多倍式和技能多倍式在一切之后都应用。</span><small>CometAmpMultiplier and SkillMultiplier is applied after everything.</small></p>
 <h2><span class="zh" lang="zh-CN">备注</span><small>Notes</small></h2>
-<p>• <span class="zh" lang="zh-CN">EquipMATK,见弱化的芬里厄卡片 #4557.</span><small>EquipMATK, See Fenrir Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">EquipMATK，参见弱化的芬里厄卡片。</span><small>EquipMATK, See Fenrir Card.</small></p>
 <p>• <span class="zh" lang="zh-CN">消费MATK,见炭烤章鱼 #12646。</span><small>ConsumableMATK, See Poring Pretzel.</small></p>
-<p>• <span class="zh" lang="zh-CN">PseudoBuffMATK,这还没有被测试为符合要求的技巧,还没有被列出.</span><small>PseudoBuffMATK, This hasn&#x27;t been tested as a skill that fits the requirement hasn&#x27;t been listed yet.</small></p>
-<p>• <span class="zh" lang="zh-CN">种族倍增器,见猪笼草卡片 #4470.</span><small>RaceMultiplier, See Nepenthes Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">大小乘法,见战乙女之泪(jRO) #28564.</span><small>SizeMultiplier, See Valkyrie Drop.</small></p>
-<p>• <span class="zh" lang="zh-CN">目标Property多倍机,见水果蓬蜘蛛卡.</span><small>TargetPropertyMultiplier, See Fruit Pom Spider Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">怪物多倍机,见犬妖首领卡片 #4291.</span><small>MonsterMultiplier, See Kobold Leader Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">MATK 倍数器,见 标示 #2644.</span><small>MATKMultiplier, See The Sign.</small></p>
-<p>• <span class="zh" lang="zh-CN">技能生产力倍增器,见埃维亚卡片 #4577.</span><small>SkillPropertyMultiplier, See Elvira Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">BossMATK 倍增机,见席琳的胸针 #28513.</span><small>BossMATKMultiplier, See Celine&#x27;s Brooch.</small></p>
-<p>• <span class="zh" lang="zh-CN">赛车减员,见达拉蛙卡片 #4058.</span><small>RaceReduction, See Thara Frog Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">减号,见兽牙怪卡片 #4254.</span><small>SizeReduction, See Ogretooth Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">财产减少,见幽灵剑士卡片 #4133。</span><small>PropertyReduction, See Raydric Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">目标生产力减少,见塔塔丘卡片 #4442。</span><small>TargetPropertyReduction, See Tatacho Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">彗星多倍机,见彗星.</span><small>CometAmpMultiplier, See Comet.</small></p>
+<p>• <span class="zh" lang="zh-CN">PseudoBuffMATK,这还没有被测试为符合要求的技巧，还没有被列出。</span><small>PseudoBuffMATK, This hasn&#x27;t been tested as a skill that fits the requirement hasn&#x27;t been listed yet.</small></p>
+<p>• <span class="zh" lang="zh-CN">种族倍增器，见猪笼草卡片 #4470.</span><small>RaceMultiplier, See Nepenthes Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">大小乘法，见战乙女之泪(jRO) #28564.</span><small>SizeMultiplier, See Valkyrie Drop.</small></p>
+<p>• <span class="zh" lang="zh-CN">目标Property多倍机，见水果蓬蜘蛛卡。</span><small>TargetPropertyMultiplier, See Fruit Pom Spider Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">怪物多倍机，见犬妖首领卡片 #4291.</span><small>MonsterMultiplier, See Kobold Leader Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">MATK 倍数器，见标示 #2644.</span><small>MATKMultiplier, See The Sign.</small></p>
+<p>• <span class="zh" lang="zh-CN">技能生产力倍增器，见埃维亚卡片 #4577.</span><small>SkillPropertyMultiplier, See Elvira Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">BossMATKMultiplier，参见席琳的胸针。</span><small>BossMATKMultiplier, See Celine&#x27;s Brooch.</small></p>
+<p>• <span class="zh" lang="zh-CN">赛车减员，见达拉蛙卡片 #4058.</span><small>RaceReduction, See Thara Frog Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">减号，见兽牙怪卡片 #4254.</span><small>SizeReduction, See Ogretooth Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">财产减少，见幽灵剑士卡片 #4133。</span><small>PropertyReduction, See Raydric Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">目标生产力减少，见塔塔丘卡片 #4442。</span><small>TargetPropertyReduction, See Tatacho Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">彗星多倍机，见彗星。</span><small>CometAmpMultiplier, See Comet.</small></p>
 </html>

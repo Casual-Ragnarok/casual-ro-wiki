@@ -70,9 +70,13 @@ def populate(c,guides=None):
                 for loc in r['maps']:c.execute('INSERT INTO spawns VALUES(?,?,?,?)',('iro',loc[0],key,pack(loc)))
     c.execute('INSERT INTO metadata VALUES(?,?)',('rathena',pack(read(RA/'source.json'))))
     names=read('sources/item-zh.json')
+    import arrow_recipes
+    arrows=arrow_recipes.load()
+    arrow_names={str(item['Id']):item['NameZh'] for row in arrows for item in [row,*row['Make']]}
     from localize import regional_name
     ids={}
     mobs={}
+    skill_costs={}
     for table,kind in [('item_db_etc','item'),('item_db_equip','item'),('item_db_usable','item'),('mob_db','monster'),('skill_db','skill')]:
         for row in source(table):
             key=str(row['Id']);title=row.get('Description') or row.get('Name') or key
@@ -82,11 +86,18 @@ def populate(c,guides=None):
             if kind=='item':
                 ids[row['AegisName']]=key
                 aliases+=names.get(key,[])
+                if key in arrow_names:aliases.append(arrow_names[key])
             if kind=='monster':
                 mobs[row['AegisName']]=key
                 for col in ['Drops','MvpDrops']:
                     for d in row.get(col,[]):
                         c.execute('INSERT INTO drops VALUES(?,?,?,?,?)',('ra',ids[d['Item']],key,str(d.get('Rate',0)),col))
+            if kind=='skill':
+                # Per-cast reagents live outside produce_db. A zero cost here can
+                # refer to a material already handled by the recipe itself.
+                costs=[dict(cost,Id=int(ids[cost['Item']])) for cost in row.get('Requires',{}).get('ItemCost',[])
+                       if cost['Amount']>0 and cost['Item'] in ids]
+                if costs:skill_costs[row['Id']]=costs
             add('ra',kind,key,title,aliases,row)
     c.execute('CREATE TABLE quest_drop(quest INTEGER, title TEXT, item TEXT, mob TEXT, rate INTEGER)')
     for q in source('quest_db'):
@@ -98,6 +109,7 @@ def populate(c,guides=None):
     for row in source('spawns'):
         c.execute('INSERT INTO spawns VALUES(?,?,?,?)',('ra',row['Map'],row['Monster'],pack(row)))
     for row in source('recipes'):
+        if row['Skill'] in skill_costs:row['SkillItemCost']=skill_costs[row['Skill']]
         add('ra','recipe',row['Id'],str(row['Item']),[],row)
         for material,n in row['Inputs']:
             if material:c.execute('INSERT INTO recipes VALUES(?,?,?,?,?)',('ra',row['Item'],material,n,row['Id']))
@@ -167,7 +179,7 @@ def populate(c,guides=None):
     c.execute("CREATE TABLE exchanges(kind TEXT, n INTEGER, body TEXT, PRIMARY KEY(kind,n))")
     c.execute("CREATE TABLE exchange_items(item INTEGER, direction TEXT, kind TEXT, n INTEGER)")
     for kind in ('barters','arrows'):
-        for n,row in enumerate(source(kind)):
+        for n,row in enumerate(arrows if kind=='arrows' else source(kind)):
             if kind=='barters':
                 shop=row['Shop']['Name']
                 row['Openers']=[]

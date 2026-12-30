@@ -95,6 +95,46 @@ assert any(x['mob']=='1032' and x['rate']==4500 for x in lookup('ra:item:不死�
 assert any(x['Monster']==1032 for x in lookup('ra:map:moc_pryd05')['spawns'])
 assert lookup('ra:skill:228')['record']['Id']==228
 assert [7129,0] in lookup('ra:item:7136')['recipes'][0]['Inputs']
+from npc_tools import recipe,item_lookup
+from wiki_index import source
+from collections import defaultdict
+normal=defaultdict(list)
+for r in source('recipes'):
+    normal[r['Item']].extend((str(r['Id']),str(i),qty,r['Skill'],r['Level']) for i,qty in r['Inputs'])
+for key,expected in normal.items():
+    found=recipe(key)
+    assert sorted(expected)==sorted((v['recipe'],v['ingredient'],v['amount'],v['skill'],v['skill_level'])
+                                    for v in found['rows']),key
+    if any(row[3]==228 for row in expected):
+        assert found['skill_item_costs']=={'228':[dict(Item='Medicine_Bowl',Id=7134,Amount=1)]}
+assert item_lookup('强酸瓶')['server_recipe']==recipe(7136)
+assert 'server_recipe' not in item_lookup('iro:item:7136')
+assert guide_search('强酸瓶',1)[0]['server_recipe']==recipe(7136)
+assert guide_search('本服盐酸瓶配方',1)[0]['server_recipe']==recipe(7136)
+assert guide_search('钢铁配方',1)[0]['server_recipe']==recipe(999)
+assert len(guide_search('制箭 钢铁'))==1
+assert '钢铁 #999 ×1' in guide_search('制箭 钢铁',1)[0]['walkthrough']['steps'][0]
+def yields(row):
+    return {p['Id']:p['Amount'] for p in row['Make']}
+outputs=defaultdict(dict)
+for row in source('arrows'):
+    key=row['Id']
+    for entry in [recipe(key),item_lookup('ra:item:'+str(key))]:
+        only,=entry['arrow_crafting_uses']
+        assert yields(only)==yields(row),key
+    for target,qty in yields(row).items():outputs[target][key]=qty
+for target,expected in outputs.items():
+    options=recipe(target)['rows']
+    assert {int(r['ingredient']):r['output_amount'] for r in options}==expected,target
+    assert all(r['amount']==1 and r['skill']==147 and r['skill_level']==1 for r in options)
+    for entry in [lookup('ra:item:'+str(target)),item_sources(target)]:
+        assert {r['Id']:yields(r)[target] for r in entry['arrow_crafting']}==expected,target
+assert outputs[1756][715]==30 and outputs[1768][715]==1
+assert outputs[1770][7753]==10 and 7753 not in outputs[1764]
+assert item_lookup('ra:item:箭矢')['record']['Id']==1750
+assert item_lookup('ra:skill:147')['crafting']['guide_search']=='制作箭配方'
+assert recipe(1750,2)['rows']==recipe(1750)['rows'][2:]
+print(len(normal),'products and',len(outputs),'arrow types verified through recipe lookup')
 print('Read-only index, guide search, recipe links and source separation passed',DB.stat().st_size)
 
 def verify_routes():

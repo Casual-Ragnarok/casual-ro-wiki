@@ -1,35 +1,38 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Card System · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>卡片镶嵌和拆除 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.Card_System">返回离线攻略 / Guide</a><h1>Card System</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/Card_System">Source</a> · Revision 55272 · <a href="https://irowiki.org/wiki/Card_System?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
-<p><span class="zh" lang="zh-CN">牌是安装在设备中,为玩家提供有益效果的物品. 带有槽的设备可以使用卡片安装. 武器上最多可提供4个插槽,而脚踏车、服装、配件、装甲、盾牌和头盔则可提供1个插槽。</span><small>Cards are items that are installed into equipment to provide beneficial effects to the player. Equipments with slots can be installed with a card. A maximum of 4 slots are available on weapons, and 1 slot for footgears, garments, accessories, armors, shields and headgears.</small></p>
+<header><a href="../../guides.html?id=iro.link.Card_System">返回攻略</a><h1><span class="zh">卡片镶嵌和拆除</span><small>Card System</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/Card_System">原文</a> · 修订号 55272 · <a href="https://irowiki.org/wiki/Card_System?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
+<p><span class="zh" lang="zh-CN">牌是安装在装备中，为玩家提供有益效果的道具。带有槽的装备可以使用卡片安装。武器上最多可提供4个插槽，而脚踏车、服装、配件、装甲、盾牌和头盔则可提供1个插槽。</span><small>Cards are items that are installed into equipment to provide beneficial effects to the player. Equipments with slots can be installed with a card. A maximum of 4 slots are available on weapons, and 1 slot for footgears, garments, accessories, armors, shields and headgears.</small></p>
 <h2><span class="zh" lang="zh-CN">购卡</span><small>Acquiring Cards</small></h2>
 <p><span class="zh" lang="zh-CN">以不同方式获得牌:</span><small>You can acquire cards in different ways:</small></p>
-<p>• <span class="zh" lang="zh-CN">大多数魔物在局的选手都有0.01%的机会放弃自己的卡.</span><small>Most monsters in-game have a 0.01% chance of dropping their own card.</small></p>
-<p>• <span class="zh" lang="zh-CN">一些可用物品会发出卡片:</span><small>Some usable items give cards:</small></p>
-<p>• <span class="zh" lang="zh-CN">老旧收集册 #616将创建随机非MVP卡.</span><small>Old Card Albums will create a random non-MVP card.</small></p>
-<p>• <span class="zh" lang="zh-CN">具有魔力的卡片册子 #12246随机给出&quot;小老板&quot;卡.</span><small>Mystical Card Albums give a random &quot;mini-boss&quot; card.</small></p>
-<p>• <span class="zh" lang="zh-CN">XM小恶魔套装箱 #13908从六类之一的卡片中随机给出一张.</span><small>Class Set Card Albums give a random card from one of the six class sets.</small></p>
+<p>• <span class="zh" lang="zh-CN">大多数魔物在局的选手都有0.01%的机会放弃自己的卡。</span><small>Most monsters in-game have a 0.01% chance of dropping their own card.</small></p>
+<p>• <span class="zh" lang="zh-CN">一些可用道具会发出卡片:</span><small>Some usable items give cards:</small></p>
+<p>• <span class="zh" lang="zh-CN">老旧收集册 #616将创建随机非MVP卡。</span><small>Old Card Albums will create a random non-MVP card.</small></p>
+<p>• <span class="zh" lang="zh-CN">具有魔力的卡片册子 #12246随机给出&quot;小老板&quot;卡。</span><small>Mystical Card Albums give a random &quot;mini-boss&quot; card.</small></p>
+<p>• <span class="zh" lang="zh-CN">XM小恶魔套装箱 #13908从六类之一的卡片中随机给出一张。</span><small>Class Set Card Albums give a random card from one of the six class sets.</small></p>
 <p>• <span class="zh" lang="zh-CN">买卖或从自动售货店买一个。</span><small>Trade for or buy one from a vending shop.</small></p>
 <p>• <span class="zh" lang="zh-CN">《俯视水的敦煌探险》的奖励</span><small>Reward from Overlook Water Dungeon Quests.</small></p>
 <h2><span class="zh" lang="zh-CN">安装卡片</span><small>Installing Cards</small></h2>
-<p><span class="zh" lang="zh-CN">通过双击卡片,可以将卡片混入你选择的设备. 牌在装入设备中后,才会从库存中消失.</span><small>By double-clicking the card, you can compound the card into a piece of equipment of your choice. The card does not disappear from your inventory until you install the card in a piece of equipment.</small></p>
-<p><span class="zh" lang="zh-CN">要安装,设备必须有一个槽可供卡片进入. 牌只安装到自己特定类型的设备类别中. 双击时,您会看到您目前持有的可以放入卡片的设备列表. 右键点击卡片,看它能产生什么效果,以及可以安装在哪里.</span><small>To install, the equipment must have a slot available for a card to go in. Cards only install into their own specific type of equipment category. When double-clicked, you are shown list of equipment you currently have that the card can be put in to. Right click the card to see what effect it gives, and where it can be installed.</small></p>
-<p><span class="zh" lang="zh-CN">看看你的装备是否有一个可以用来打卡的插槽, 只需在相关设备上鼠标即可。 如果有的话, 它会用后缀 [1] 到 [4] 出现 。 An example would be &quot;Guard [1]&quot;, which means it has 1 slot for inserting a card. 有些设备可以通过Socket Enchant来添加槽.</span><small>To see if your equipment has a slot available for a card, simply mouse over the equipment in question. if it does, it&#x27;ll appear with suffix [1] to [4]. An example would be &quot;Guard [1]&quot;, which means it has 1 slot for inserting a card. Some equipment can have slots added to them via Socket Enchant.</small></p>
-<p><span class="zh" lang="zh-CN">许多武器(主要是也可以从NPC商店购买的武器)有多个变体,槽数不同. 例如,&quot;Blade [3]&quot;是商店购买的,&quot;Blade [4]&quot;是魔物的投放. 如果某件设备因为试图升级时失败而被销毁,那么这些设备和所有安装的卡片都会被销毁. 如果一件设备在战斗中受损,不会伤害到卡片.</span><small>Many weapons (mainly weapons that can also be bought from NPC shops) have multiple variants with different numbers of slots. For example, &quot;Blade [3]&quot; is store-bought, and &quot;Blade [4]&quot; is dropped by monsters. If a piece of equipment is destroyed because you failed when you tried to upgrade it, the equipment and all of the installed cards will be destroyed. If a piece of equipment is damaged in battle, it will not harm the cards.</small></p>
+<p><span class="zh" lang="zh-CN">通过双击卡片，可以将卡片混入你选择的装备。牌在装入装备中后，才会从库存中消失。</span><small>By double-clicking the card, you can compound the card into a piece of equipment of your choice. The card does not disappear from your inventory until you install the card in a piece of equipment.</small></p>
+<p><span class="zh" lang="zh-CN">要安装，装备必须有一个槽可供卡片进入。牌只安装到自己特定类型的装备类别中。双击时，您会看到您目前持有的可以放入卡片的装备列表。右键点击卡片，看它能产生什么效果，以及可以安装在哪里。</span><small>To install, the equipment must have a slot available for a card to go in. Cards only install into their own specific type of equipment category. When double-clicked, you are shown list of equipment you currently have that the card can be put in to. Right click the card to see what effect it gives, and where it can be installed.</small></p>
+<p><span class="zh" lang="zh-CN">要查看你的装备上是否有可以用来放置卡片的插槽，只需将鼠标移到相关装备上即可。如果有的话，该装备旁边会显示带有后缀[1]到[4]的标识。例如，“Guard [1]”表示该装备有1个用于放置卡片的插槽。不过，有些装备可以通过“Socket Enchant”功能来添加更多的插槽。</span><small>To see if your equipment has a slot available for a card, simply mouse over the equipment in question. if it does, it&#x27;ll appear with suffix [1] to [4]. An example would be &quot;Guard [1]&quot;, which means it has 1 slot for inserting a card. Some equipment can have slots added to them via Socket Enchant.</small></p>
+<p><span class="zh" lang="zh-CN">许多武器(主要是也可以从NPC商店购买的武器)有多个变种，槽数不同，例如&quot;Blade [3]&quot;被商店购买，&quot;Blade [4]&quot;被魔物丢弃。如果某件装备因为试图升级时失败而被销毁，则装备和所有安装的卡片都会被销毁，如果某件装备在战斗中损坏，不会对卡片造成伤害。</span><small>Many weapons (mainly weapons that can also be bought from NPC shops) have multiple variants with different numbers of slots. For example, &quot;Blade [3]&quot; is store-bought, and &quot;Blade [4]&quot; is dropped by monsters. If a piece of equipment is destroyed because you failed when you tried to upgrade it, the equipment and all of the installed cards will be destroyed. If a piece of equipment is damaged in battle, it will not harm the cards.</small></p>
 <h3><span class="zh" lang="zh-CN">设定</span><small>Sets</small></h3>
 <p><span class="zh" lang="zh-CN">主要文章: 牌集</span><small>Main article: Card Sets</small></p>
-<p><span class="zh" lang="zh-CN">使用各种组合的牌同时发放一定的奖金. 套装中的卡片大多被插入到不同的设备中. 设定奖金,无论是从设备,卡片还是魔法中,即使玩家有多个实例,都只应用一次.</span><small>Certain bonuses are granted when using various combinations of cards at the same time. Most cards in sets are inserted into different pieces of equipment. Set bonus, whether from equipment, card or enchant are only applied once, even if the player have multiple instances of it.</small></p>
+<p><span class="zh" lang="zh-CN">使用各种组合的牌同时发放一定的加成。套装中的卡片大多被插入到不同的装备中。设定加成，无论是从装备，卡片还是魔法中，即使玩家有多个实例，都只应用一次。</span><small>Certain bonuses are granted when using various combinations of cards at the same time. Most cards in sets are inserted into different pieces of equipment. Set bonus, whether from equipment, card or enchant are only applied once, even if the player have multiple instances of it.</small></p>
 <h2><span class="zh" lang="zh-CN">删除卡</span><small>Removing Cards</small></h2>
 <p><span class="zh" lang="zh-CN">主要文章: 扑克牌</span><small>Main article: Card Desocketing</small></p>
-<p><span class="zh" lang="zh-CN">脱锁卡是玩家从设备中移除时间档卡的一种方式.</span><small>Card desocketing is a way for players to remove slotted cards from their equipment.</small></p>
-<h2><span class="zh" lang="zh-CN">技能 从卡片中获取</span><small>Skills Gained from Cards</small></h2>
-<p><span class="zh" lang="zh-CN">主要文章: 技能 由卡片授予</span><small>Main article: Skills bestowed from Cards</small></p>
-<p><span class="zh" lang="zh-CN">有些卡允许使用某类正常情况下无法提供的技能.</span><small>Some cards allow the use of skills not available normally to a certain class.</small></p>
-<h2><span class="zh" lang="zh-CN">以设备设置奖励</span><small>Set Bonus with Equipment</small></h2>
-<p><span class="zh" lang="zh-CN">主要文章: 设备</span><small>Main article: Equipment Sets</small></p>
-<p><span class="zh" lang="zh-CN">设备与某些牌一起配有时,可以获得设定的奖金.</span><small>An equipment can gain set bonus when equipped together with certain cards.</small></p>
+<p><span class="zh" lang="zh-CN">脱锁卡是玩家从装备中移除时间档卡的一种方式。</span><small>Card desocketing is a way for players to remove slotted cards from their equipment.</small></p>
+<h2><span class="zh" lang="zh-CN">技能从卡片中获取</span><small>Skills Gained from Cards</small></h2>
+<p><span class="zh" lang="zh-CN">主要文章: 技能由卡片授予</span><small>Main article: Skills bestowed from Cards</small></p>
+<p><span class="zh" lang="zh-CN">有些卡允许使用某类正常情况下无法提供的技能。</span><small>Some cards allow the use of skills not available normally to a certain class.</small></p>
+<h2><span class="zh" lang="zh-CN">以装备设置奖励</span><small>Set Bonus with Equipment</small></h2>
+<p><span class="zh" lang="zh-CN">主要文章: 装备</span><small>Main article: Equipment Sets</small></p>
+<p><span class="zh" lang="zh-CN">装备与某些牌一起配有时，可以获得设定的加成。</span><small>An equipment can gain set bonus when equipped together with certain cards.</small></p>
 </html>

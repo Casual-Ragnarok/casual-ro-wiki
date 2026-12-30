@@ -1,18 +1,21 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MRES · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魔法抗性 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.MRES">返回离线攻略 / Guide</a><h1>MRES</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/MRES">Source</a> · Revision 87172 · <a href="https://irowiki.org/wiki/MRES?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
-<p><span class="zh" lang="zh-CN">MRES是另一层防御,可以减少所摄入的神奇破坏. MRES的行为与Hard MDEF非常相似,但值稍低. 其仅常见于Lv.200+内容中.</span><small>MRES is another layer of defense that reduces magical damage taken. MRES behaves very similarly to Hard MDEF but the value is slightly less effective. It is only commonly seen in Lv.200+ content.</small></p>
-<p><span class="zh" lang="zh-CN">MRES主要从等级 2装甲和WIS stat获得.</span><small>MRES is primarily gained from Level 2 Armor and WIS stat.</small></p>
+<header><a href="../../guides.html?id=iro.link.MRES">返回攻略</a><h1><span class="zh">魔法抗性</span><small>MRES</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/MRES">原文</a> · 修订号 87172 · <a href="https://irowiki.org/wiki/MRES?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
+<p><span class="zh" lang="zh-CN">MRES是另一层防御，可以减少所摄入的神奇伤害. MRES的行为与Hard MDEF非常相似，但值稍低。其仅常见于Lv.200+内容中。</span><small>MRES is another layer of defense that reduces magical damage taken. MRES behaves very similarly to Hard MDEF but the value is slightly less effective. It is only commonly seen in Lv.200+ content.</small></p>
+<p><span class="zh" lang="zh-CN">MRES主要来自于等级2的护甲值和智慧值。</span><small>MRES is primarily gained from Level 2 Armor and WIS stat.</small></p>
 <h2><span class="zh" lang="zh-CN">公式</span><small>Formula</small></h2>
-<p><span class="zh" lang="zh-CN">与&quot;硬魔法&quot;防御类似,MRES以多种方式减少魔法破坏.</span><small>Similar to Hard magic defense, MRES reduce magical damage multiplicatively.</small></p>
-<p>• Damage after MRES = Damage × [(2000 + MRES) ÷ (2000 + MRES × 5)]</p>
+<p><span class="zh" lang="zh-CN">与&quot;硬魔法&quot;防御类似，MRES以多种方式减少魔法伤害。</span><small>Similar to Hard magic defense, MRES reduce magical damage multiplicatively.</small></p>
+<p>• <span class="zh" lang="zh-CN">伤害 之后 MRES = 伤害 × [(2000 + MRES) ÷ (2000 + MRES × 5)]</span><small>Damage after MRES = Damage × [(2000 + MRES) ÷ (2000 + MRES × 5)]</small></p>
 <h2><span class="zh" lang="zh-CN">绕过 MRES</span><small>Bypassing MRES</small></h2>
-<p>• <span class="zh" lang="zh-CN">数量绕过时,不能超过50%.</span><small>The amount bypassed cannot exceed 50%.</small></p>
-<p><span class="zh" lang="zh-CN">枢机主教的技巧Argutus Vita提供25%的绕行.</span><small>Cardinal&#x27;s skill Argutus Vita provides 25% bypass.</small></p>
+<p>• <span class="zh" lang="zh-CN">数量绕过时，不能超过50%.</span><small>The amount bypassed cannot exceed 50%.</small></p>
+<p><span class="zh" lang="zh-CN">红衣主教的技巧“Argutus Vita”能够带来25%的增益效果。</span><small>Cardinal&#x27;s skill Argutus Vita provides 25% bypass.</small></p>
 <h2><span class="zh" lang="zh-CN">另见</span><small>See Also</small></h2>
-<p>• <span class="zh" lang="zh-CN">RES 资源</span><small>RES</small></p>
+<p>• <span class="zh" lang="zh-CN">物理抗性</span><small>RES</small></p>
 </html>

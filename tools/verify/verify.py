@@ -29,6 +29,17 @@ for key,title in wiki.read('sources/zh-CN/iro-guides.json').items():
 # The offline page and Bot must use the same, complete sequence without the source website.
 from npc_tools import guide_search
 import json
+arrow_page=(wiki.ROOT/skill_pages['Arrow_Crafting']['reading']['path']).read_text(encoding='utf8')
+server_table,international_table=arrow_page.split('<article class="iro-arrows">')
+assert '<option value="chinese">本服配方</option>' in server_table
+assert '<td>返魂符 #609</td><td>诅咒箭矢 #1761 ×40</td>' in server_table
+assert '<td>卡仑之牙 #7036</td><td>水灵箭矢 #1754 ×300</td>' in server_table
+assert 'Amulet' in international_table and '返魂符' in international_table
+assert guide_search('制作箭',1)[0]['id']=='iro.link.Archer_Skill_Quest'
+assert guide_search('正文 返魂符',1)[0]['walkthrough']['steps']==['返魂符 #609 ×1 → 诅咒箭矢 #1761 ×40']
+assert guide_search('诅咒箭矢配方',1)[0]['walkthrough']['steps'][0].endswith('#1761 ×40')
+assert 'iRO Wiki' in guide_search('原文 Arrow_Crafting',1)[0]['walkthrough']['source']
+assert 'iRO Wiki' in guide_search('正文 国际服Arrow_Crafting',1)[0]['walkthrough']['source']
 performance=next(r for r in rows if r['id']=='iro.link.Performance_Skills')
 assert performance['reading']['blocks']==23 and performance['reading']['zhBlocks']==23
 assert (wiki.ROOT/performance['reading']['path']).read_text(encoding='utf8').count('href="../../guides.html?id=iro.link.')==23
@@ -153,6 +164,8 @@ assert all(r.get('documents') for r in rows if r['id'].startswith('kr.job.'))
 readings=[r['reading'] for r in rows if 'reading' in r]
 assert len(readings)==wiki.read('sources/coverage.json')['iro_text']['pages']
 assert all((root/m['path']).is_file() and m['blocks'] and m['zhBlocks'] for m in readings)
+from verify_iro_zh import verify as verify_chinese_view
+verify_chinese_view(rows)
 from iro_proofread import check
 from iro_terms import normalize, TERMS
 assert check('Price | 15 Zeny','价格 | 15 美元',{},TERMS)==('价格 | 15 Zeny',{'wording'})
@@ -164,6 +177,13 @@ formula='Damage (ATK) = [Base Damage × (BaseLv ÷ 100)]%'
 assert normalize('p',formula,'损坏',TERMS)[1]=='伤害 (ATK) = [Base Damage × (BaseLv ÷ 100)]%'
 audit=wiki.read('sources/iro-proofread.json')
 coverage=wiki.read('sources/coverage.json')['iro_text']
+assert coverage['reviewed_pages']==sum(bool(m.get('reviewedBlocks')) for m in readings)
+assert coverage['fully_reviewed_pages']==sum(bool(m.get('fullyReviewed')) for m in readings)
+assert coverage['fully_reviewed_pages']<=coverage['reviewed_pages']<=len(readings)
+for key in ('Rebirth','Rebirth_Walkthrough','High_Novice','High_First_Class','Transcendent','Classes'):
+    assert skill_pages[key]['reading'].get('fullyReviewed'),key
+rebirth=(root/skill_pages['Rebirth']['reading']['path']).read_text('utf8')
+assert '1,285,000 Zeny' in rebirth and '#6586' in rebirth and '免除捐款' in rebirth
 assert len(audit)==coverage['fallback_pages']
 assert coverage['fallback_blocks']==sum(len({i for ids in a['blocks'].values() for i in ids}) for a in audit.values())
 assert coverage['zh_summaries']==sum('summarySteps' in w for w in walks)

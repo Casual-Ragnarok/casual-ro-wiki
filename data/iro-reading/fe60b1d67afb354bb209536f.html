@@ -1,18 +1,21 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Heat Barrel · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>加速子弹 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.Heat_Barrel">返回离线攻略 / Guide</a><h1>Heat Barrel</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/Heat_Barrel">Source</a> · Revision 79118 · <a href="https://irowiki.org/wiki/Heat_Barrel?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<header><a href="../../guides.html?id=iro.link.Heat_Barrel">返回攻略</a><h1><span class="zh">加速子弹</span><small>Heat Barrel</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/Heat_Barrel">原文</a> · 修订号 79118 · <a href="https://irowiki.org/wiki/Heat_Barrel?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
 <section><table>
-<tr><td><span class="zh" lang="zh-CN">击打Barrel</span><small>Hit Barrel</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">击中目标</span><small>Hit Barrel</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">类型</span><small>Type:</small></td><td><span class="zh" lang="zh-CN">主动技能</span><small>Active Skill</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">技能等级</span><small>Levels:</small></td><td><span class="zh" lang="zh-CN">5（等级可选）</span><small>5, selectable</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">等级</span><small>Levels:</small></td><td><span class="zh" lang="zh-CN">5（等级可选）</span><small>5, selectable</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">SP 消耗</span><small>SP Cost:</small></td><td>30</td></tr>
 <tr><td><span class="zh" lang="zh-CN">可变咏唱时间</span><small>Variable Cast Time</small></td><td><span class="zh" lang="zh-CN">2 秒</span><small>2 seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">技能后延迟</span><small>Cast Delay</small></td><td><span class="zh" lang="zh-CN">1个二级</span><small>1 Second</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">冷却时间</span><small>Cooldown</small></td><td><span class="zh" lang="zh-CN">[105 — (技能等级×5)] 秒</span><small>[105 − (Skill Level × 5)] seconds</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">紧急制冷</span><small>Cooldown</small></td><td><span class="zh" lang="zh-CN">[105 — (技能等级×5)] 秒</span><small>[105 − (Skill Level × 5)] seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">持续时间</span><small>Duration:</small></td><td><span class="zh" lang="zh-CN">60 秒</span><small>60 seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">目标</span><small>Target:</small></td><td><span class="zh" lang="zh-CN">自身</span><small>Self</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">阴茎 :</span><small>Coins :</small></td><td><span class="zh" lang="zh-CN">全部</span><small>All</small></td></tr>
@@ -20,11 +23,11 @@
 <tr><td><span class="zh" lang="zh-CN">前置条件</span><small>Prerequisites</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">(造反派) 里奇的阴茎LV1</span><small>( Rebel ) Rich&#x27;s Coin Lv. 1</small></td></tr>
 </table></section>
-<p>Hit Barrel (Alt: Heat Barrel) is an Expanded 2nd class active skill available as Rebel.</p>
+<p><span class="zh" lang="zh-CN">加速子弹是反叛者可用的扩展二转主动技能。</span><small>Hit Barrel (Alt: Heat Barrel) is an Expanded 2nd class active skill available as Rebel.</small></p>
 <h2><span class="zh" lang="zh-CN">效果</span><small>Effect</small></h2>
-<p><span class="zh" lang="zh-CN">以Hit率成本临时增加攻击和攻击速度. 最后的站立和白金铝制不能与这种技能结合使用. 每个用途消耗所有硬币.</span><small>Increases attack and attack speed temporarily at cost of Hit rate. Last Stand and Platinum Altar cannot be used in conjunction with this skill. Each use consumes all coins.</small></p>
+<p><span class="zh" lang="zh-CN">以Hit率成本临时增加攻击和攻击速度。最后的站立和白金铝制不能与这种技能结合使用。每个用途消耗所有硬币。</span><small>Increases attack and attack speed temporarily at cost of Hit rate. Last Stand and Platinum Altar cannot be used in conjunction with this skill. Each use consumes all coins.</small></p>
 <section><table>
-<tr><td><span class="zh" lang="zh-CN">等级</span><small>Level</small></td><td><span class="zh" lang="zh-CN">ATK 脚</span><small>ATK Boost</small></td><td><span class="zh" lang="zh-CN">ASPD 脚</span><small>ASPD Boost</small></td><td><span class="zh" lang="zh-CN">放弃HIT</span><small>HIT Drop</small></td><td><span class="zh" lang="zh-CN">冷却时间</span><small>Cooldown</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">等级</span><small>Level</small></td><td><span class="zh" lang="zh-CN">ATK 脚</span><small>ATK Boost</small></td><td><span class="zh" lang="zh-CN">ASPD 脚</span><small>ASPD Boost</small></td><td><span class="zh" lang="zh-CN">放弃HIT</span><small>HIT Drop</small></td><td><span class="zh" lang="zh-CN">紧急制冷</span><small>Cooldown</small></td></tr>
 <tr><td>1</td><td><span class="zh" lang="zh-CN">8% x 币</span><small>8% x Coins</small></td><td>+1</td><td>30</td><td>100s</td></tr>
 <tr><td>2</td><td><span class="zh" lang="zh-CN">10% x 币</span><small>10% x Coins</small></td><td>+2</td><td>35</td><td>95s</td></tr>
 <tr><td>3</td><td><span class="zh" lang="zh-CN">12% x 币</span><small>12% x Coins</small></td><td>+3</td><td>40</td><td>90s</td></tr>
@@ -32,22 +35,22 @@
 <tr><td>5</td><td><span class="zh" lang="zh-CN">16% x 币</span><small>16% x Coins</small></td><td>+5</td><td>50</td><td>80s</td></tr>
 </table></section>
 <h3><span class="zh" lang="zh-CN">备注</span><small>Notes</small></h3>
-<p>• <span class="zh" lang="zh-CN">这种技能还使所有技能的固定铸币时间每支铸币所花的钱减少5%.</span><small>This skill also decreases the Fixed Cast Time of all skills by 5% for each coin spent.</small></p>
-<p>• <span class="zh" lang="zh-CN">如果用户在这项技能仍然有效时改变武器,效果会立即结束(在游戏描述中称设备但错误,仅在更换武器时才会进行布法除去).</span><small>If the user changes weapon when this skill is still active, the effect will end immediately. (In game description says equipment but it&#x27;s wrong, buff removal only happens when you change weapon)</small></p>
-<p>• <span class="zh" lang="zh-CN">伤害增加不计入技能伤害计算,在其他计算完成后,再计入技能伤害.</span><small>Damage increase is not factored into skill damage calculations, it is added to the skill damage after other calculations are complete.</small></p>
-<p>• <span class="zh" lang="zh-CN">游戏中描述表示等级 4的长度为55秒,等级 5的长度为50秒,但所有技能级别都持续60秒.</span><small>In-game description states duration of 55s for level 4 and 50s for level 5, but lasts 60s at all skill levels.</small></p>
+<p>• <span class="zh" lang="zh-CN">这种技能还使所有技能的固定咏唱时间每支咏唱所花的钱减少5%.</span><small>This skill also decreases the Fixed Cast Time of all skills by 5% for each coin spent.</small></p>
+<p>• <span class="zh" lang="zh-CN">如果用户在这项技能仍然有效时改变武器，效果会立即结束(在游戏描述中称装备但错误，仅在更换武器时才会进行布法除去).</span><small>If the user changes weapon when this skill is still active, the effect will end immediately. (In game description says equipment but it&#x27;s wrong, buff removal only happens when you change weapon)</small></p>
+<p>• <span class="zh" lang="zh-CN">伤害增加不计入技能伤害计算，在其他计算完成后，再计入技能伤害。</span><small>Damage increase is not factored into skill damage calculations, it is added to the skill damage after other calculations are complete.</small></p>
+<p>• <span class="zh" lang="zh-CN">游戏中描述表示等级 4的长度为55秒，等级 5的长度为50秒，但所有技能等级都持续60秒。</span><small>In-game description states duration of 55s for level 4 and 50s for level 5, but lasts 60s at all skill levels.</small></p>
 <h2><span class="zh" lang="zh-CN">外部链接</span><small>External</small></h2>
 <h3><span class="zh" lang="zh-CN">强化途径</span><small>Enhanced by</small></h3>
-<p>• <span class="zh" lang="zh-CN">叛乱者的围巾(jRO) #28484 - 将冷却时间减少4秒每等级分已知的抖音风暴.</span><small>Rebellion&#x27;s Scarf - Reduces cooldown by 4 seconds per level of Shattering Storm known.</small></p>
+<p>• <span class="zh" lang="zh-CN">叛乱者的围巾(jRO) #28484 - 将冷却时间减少4秒每等级分已知的抖音风暴。</span><small>Rebellion&#x27;s Scarf - Reduces cooldown by 4 seconds per level of Shattering Storm known.</small></p>
 <h2><span class="zh" lang="zh-CN">历史</span><small>History</small></h2>
-<p><span class="zh" lang="zh-CN">本页面在2017年&quot;起义觉醒&quot;更新前,拥有了之前版本的这一技能.</span><small>This page has the previous version of this skill before the 2017 Rebel Awakening updates.</small></p>
+<p><span class="zh" lang="zh-CN">本页面在2017年&quot;起义觉醒&quot;更新前，拥有了之前版本的这一技能。</span><small>This page has the previous version of this skill before the 2017 Rebel Awakening updates.</small></p>
 <h2><span class="zh" lang="zh-CN">更新记录</span><small>Changelog</small></h2>
-<p>• November 30th, 2017</p>
+<p>• <span class="zh" lang="zh-CN">2017年11月30日</span><small>November 30th, 2017</small></p>
 <p>• <span class="zh" lang="zh-CN">效果变了。</span><small>Effect changed.</small></p>
 <p>• <span class="zh" lang="zh-CN">旧:减少逃逸[75 - (技能等级 x 5)].</span><small>Old: Reduces Flee by [75 - (Skill Level x 5)].</small></p>
-<p>• <span class="zh" lang="zh-CN">New: 减少点击量 [25+(技能等级 x 5)].</span><small>New: Reduces Hit by [25 + (Skill Level x 5)].</small></p>
-<p>• <span class="zh" lang="zh-CN">无法攻击,使用技能或技能效果到期时使用物品的10秒效果被移除.</span><small>10 seconds effect of unable to attack, use skills, or use items upon skill effect expiration is removed.</small></p>
-<h2>Illustrations</h2>
+<p>• <span class="zh" lang="zh-CN">新版: 减少命中 　 [25 + (技能等级 x 5)].</span><small>New: Reduces Hit by [25 + (Skill Level x 5)].</small></p>
+<p>• <span class="zh" lang="zh-CN">无法攻击，使用技能或技能效果到期时使用道具的10秒效果被移除。</span><small>10 seconds effect of unable to attack, use skills, or use items upon skill effect expiration is removed.</small></p>
+<h2><span class="zh" lang="zh-CN">配图</span><small>Illustrations</small></h2>
 <img loading="lazy" src="../../assets/iro/977bd2bdaf59cd91a2f530b4e60d398dc213909a8d5e2073c4b2a0a530579c2d.png" alt="" title="">
 <img loading="lazy" src="../../assets/iro/371398d180477d34e9ae6eb48807952dd2e8c119f328ab25a9090454607e90ae.gif" alt="" title="">
 <img loading="lazy" src="../../assets/iro/124e63b9e2e0a2cf3357978b628a1737cebd240c705aa67e078b192b21cdbea7.png" alt="" title="">

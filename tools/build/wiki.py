@@ -201,6 +201,17 @@ def records():
                 facts['redirectFrom']=alt
         yield dict(id='iro.link.'+slug,title=title,aliases=tags,category=cat,source='iRO Wiki',region='iRO',
                    mode=('结构数据' if any(raw.get(k) for k in ('images','fields','coordinates','entities','grids','step_index')) else '目录索引') if facts else '外链',refs=refs,url=url,indexed=extra[slug]['indexed'] if slug in extra else '2026-12-26' if meta else '2026-12-25',**facts)
+def write_catalog(path, text):
+    # Replace the completed file so concurrent readers never see a truncated catalogue.
+    from tempfile import NamedTemporaryFile
+    with NamedTemporaryFile(dir=path.parent, prefix=path.name+'.', delete=False) as tmp:
+        pending=Path(tmp.name)
+    try:
+        pending.write_text(text,encoding='utf-8',newline='\n')
+        pending.replace(path)
+    finally:
+        pending.unlink(missing_ok=True)
+
 def build():
     rows=list(records())
     encounters=read('content/casualro/monster-encounters.json')
@@ -246,10 +257,14 @@ def build():
         'pages':len(articles),
         'blocks':sum(r['reading']['blocks'] for r in articles),
         'normalized_blocks':sum(r['reading'].get('normalizedBlocks',0) for r in articles),
+        'translated_cells':sum(r['reading']['translatedCells'] for r in articles),
+        'polished_cells':sum(r['reading']['polishedCells'] for r in articles),
+        'polished_pages':sum(bool(r['reading']['polishedCells']) for r in articles),
         'checked_blocks':sum(r['reading']['checkedBlocks'] for r in articles),
         'fallback_pages':sum('fallbackBlocks' in r['reading'] for r in articles),
         'fallback_blocks':sum(r['reading'].get('fallbackBlocks',0) for r in articles),
         'reviewed_pages':sum('reviewedBlocks' in r['reading'] for r in articles),
+        'fully_reviewed_pages':sum(bool(r['reading'].get('fullyReviewed')) for r in articles),
         'reviewed_blocks':sum(r['reading'].get('reviewedBlocks',0) for r in articles),
         'unique_revisions':len({r['reading']['revision'] for r in articles}),
         'bilingual':sum(bool(r['reading'].get('zhBlocks')) for r in articles),
@@ -278,11 +293,11 @@ def build():
     report['walkthroughs']['pending_by_category']=dict(Counter(r['category'] for r in missing))
     (ROOT/'sources/coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf8',newline='\n')
     raw=json.dumps(rows,ensure_ascii=False,indent=2)+'\n'
-    (ROOT/'data/catalog.json').write_text(raw,encoding='utf-8',newline='\n')
+    write_catalog(ROOT/'data/catalog.json',raw)
     template=(ROOT/'web/template.html').read_text(encoding='utf-8')
     from localize import guide_rows
     inline=json.dumps(guide_rows(rows,recipes),ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
-    (ROOT/'guides.html').write_text(template.replace('/*RECORDS*/',inline),encoding='utf-8',newline='\n')
+    write_catalog(ROOT/'guides.html',template.replace('/*RECORDS*/',inline))
     print(len(rows),'records,',sum(r['mode']=='摘要' for r in rows),'summaries,',sum(r['mode']=='结构数据' for r in rows),'structured',sum(r['mode']=='目录索引' for r in rows),'outlines')
     import portal
     portal.build()

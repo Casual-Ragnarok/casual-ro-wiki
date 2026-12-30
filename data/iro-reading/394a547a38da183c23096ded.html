@@ -1,34 +1,37 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spark Blaster · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>闪光冲击波 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.Spark_Blaster">返回离线攻略 / Guide</a><h1>Spark Blaster</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/Spark_Blaster">Source</a> · Revision 87323 · <a href="https://irowiki.org/wiki/Spark_Blaster?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<header><a href="../../guides.html?id=iro.link.Spark_Blaster">返回攻略</a><h1><span class="zh">闪光冲击波</span><small>Spark Blaster</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/Spark_Blaster">原文</a> · 修订号 87323 · <a href="https://irowiki.org/wiki/Spark_Blaster?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
 <section><table>
 <tr><td><span class="zh" lang="zh-CN">闪光冲击波</span><small>Spark Blaster</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">类型</span><small>Type:</small></td><td><span class="zh" lang="zh-CN">攻击技能</span><small>Offensive Skill</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">技能等级</span><small>Levels:</small></td><td><span class="zh" lang="zh-CN">10（等级可选）</span><small>10, selectable</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">等级</span><small>Levels:</small></td><td><span class="zh" lang="zh-CN">10（等级可选）</span><small>10, selectable</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">SP 消耗</span><small>SP Cost:</small></td><td><span class="zh" lang="zh-CN">44 + (技能等级 × 4)</span><small>44 + (Skill Level × 4)</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">固定咏唱时间</span><small>Fixed Cast Time</small></td><td><span class="zh" lang="zh-CN">0.5 秒</span><small>0.5 seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">可变咏唱时间</span><small>Variable Cast Time</small></td><td><span class="zh" lang="zh-CN">1.5 秒</span><small>1.5 seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">技能后延迟</span><small>Cast Delay</small></td><td><span class="zh" lang="zh-CN">0.25 秒</span><small>0.25 seconds</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">冷却时间</span><small>Cooldown</small></td><td><span class="zh" lang="zh-CN">0.5 秒</span><small>0.5 seconds</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">紧急制冷</span><small>Cooldown</small></td><td><span class="zh" lang="zh-CN">0.5 秒</span><small>0.5 seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">目标</span><small>Target:</small></td><td><span class="zh" lang="zh-CN">敌人</span><small>Enemy</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">射程</span><small>Range:</small></td><td><span class="zh" lang="zh-CN">9 格</span><small>9 cells</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">作用范围</span><small>Area of Effect</small></td><td>7x7~9x9</td></tr>
-<tr><td><span class="zh" lang="zh-CN">坐骑</span><small>Mount:</small></td><td><span class="zh" lang="zh-CN">玛多戈</span><small>Madogear</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">技能作用范围</span><small>Area of Effect</small></td><td>7x7~9x9</td></tr>
+<tr><td><span class="zh" lang="zh-CN">坐骑</span><small>Mount:</small></td><td><span class="zh" lang="zh-CN">魔导机甲</span><small>Madogear</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">获得的 AP</span><small>AP Generated:</small></td><td>2</td></tr>
 <tr><td><span class="zh" lang="zh-CN">前置条件</span><small>Prerequisites</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">机械工匠 Madogear License Lv. 5 机甲神匠 Manufacture Machine Lv. 1</span><small>Mechanic Madogear License Lv. 5 Meister Manufacture Machine Lv. 1</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">机械师·马多吉尔等级5 大师级制造机等级1</span><small>Mechanic Madogear License Lv. 5 Meister Manufacture Machine Lv. 1</small></td></tr>
 </table></section>
-<p><span class="zh" lang="zh-CN">Spark Blaster is a 4th class offensive skill available as 机甲神匠.</span><small>Spark Blaster is a 4th class offensive skill available as Meister.</small></p>
+<p><span class="zh" lang="zh-CN">闪光冲击波是机甲神匠可用的四转攻击技能。</span><small>Spark Blaster is a 4th class offensive skill available as Meister.</small></p>
 <h2><span class="zh" lang="zh-CN">效果</span><small>Effect</small></h2>
-<p><span class="zh" lang="zh-CN">自我爆炸对目标及周围敌人造成2次身体伤害。</span><small>Inflicts a self-explosion to inflict ranged physical damage to the target and surrounding enemies 2 times.</small></p>
-<p>• <span class="zh" lang="zh-CN">忽略目标物理防御.</span><small>Ignores the target&#x27;s physical defense.</small></p>
-<p>• <span class="zh" lang="zh-CN">破坏财产取决于武器要素。</span><small>Damage property depends on weapon element.</small></p>
+<p><span class="zh" lang="zh-CN">自我爆炸对目标及周围敌人造成2次物理伤害。</span><small>Inflicts a self-explosion to inflict ranged physical damage to the target and surrounding enemies 2 times.</small></p>
+<p>• <span class="zh" lang="zh-CN">忽略目标物理防御。</span><small>Ignores the target&#x27;s physical defense.</small></p>
+<p>• <span class="zh" lang="zh-CN">伤害属性取决于武器要素。</span><small>Damage property depends on weapon element.</small></p>
 <section><table>
-<tr><td><span class="zh" lang="zh-CN">等级</span><small>Level</small></td><td><span class="zh" lang="zh-CN">每击打的基数伤害( ATK)</span><small>Base Damage ( ATK ) per Hit</small></td><td><span class="zh" lang="zh-CN">作用范围</span><small>Area of Effect</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">等级</span><small>Level</small></td><td><span class="zh" lang="zh-CN">每击打的基数伤害( ATK)</span><small>Base Damage ( ATK ) per Hit</small></td><td><span class="zh" lang="zh-CN">技能作用范围</span><small>Area of Effect</small></td></tr>
 <tr><td>1</td><td>1,150%</td><td>7x7</td></tr>
 <tr><td>2</td><td>2,050%</td></tr>
 <tr><td>3</td><td>2,950%</td></tr>
@@ -49,8 +52,8 @@
 <p>• <span class="zh" lang="zh-CN">精炼等级每提高 3 级，伤害提高 4%。</span><small>For every 3 refine levels, increases damage by 4%.</small></p>
 <p>• <span class="zh" lang="zh-CN">机器人瓦基里发带 [1]</span><small>400661.png Robotic Valkyrie Hairband [1]</small></p>
 <p>• <span class="zh" lang="zh-CN">精炼等级每提高 3 级，伤害提高 7%。</span><small>For every 3 refine levels, increases damage by 7%.</small></p>
-<p>• <span class="zh" lang="zh-CN">炼成+12或以上时,伤害增加15%</span><small>When refined to +12 or up, increase damage by 15%</small></p>
-<p>• <span class="zh" lang="zh-CN">A级时,伤害增加40%</span><small>When Grade A, increase damage by 40%</small></p>
+<p>• <span class="zh" lang="zh-CN">炼成+12或以上时，伤害增加15%</span><small>When refined to +12 or up, increase damage by 15%</small></p>
+<p>• <span class="zh" lang="zh-CN">A级时，伤害增加40%</span><small>When Grade A, increase damage by 40%</small></p>
 <h4><span class="zh" lang="zh-CN">武器</span><small>Weapon</small></h4>
 <p>• <span class="zh" lang="zh-CN">怒火锤 [2]</span><small>590087.png Furious Hammer [2]</small></p>
 <p>• <span class="zh" lang="zh-CN">伤害提高10%。</span><small>Increases damage by 10%.</small></p>
@@ -58,20 +61,20 @@
 <p>• <span class="zh" lang="zh-CN">精炼等级达到 +11 或以上时，伤害提高 15%。</span><small>If refine level is +11 or higher, increases damage by 15%.</small></p>
 <p>• <span class="zh" lang="zh-CN">评级达到 C 或以上时，伤害提高 5%。</span><small>If grade C or higher, increases damage by 5%.</small></p>
 <p>• <span class="zh" lang="zh-CN">评级达到 B 或以上时，伤害提高 10%。</span><small>If grade B or higher, increases damage by 10%.</small></p>
-<p>• <span class="zh" lang="zh-CN">装备&quot;怒吼靴&quot;[1]时,将破坏率增加20%.</span><small>When equipped with 470265.png Furious Boots [1], increases damage by 20%.</small></p>
+<p>• <span class="zh" lang="zh-CN">装备&quot;怒吼靴&quot;[1]时，将伤害率增加20%.</span><small>When equipped with 470265.png Furious Boots [1], increases damage by 20%.</small></p>
 <h4><span class="zh" lang="zh-CN">铠甲</span><small>Armor</small></h4>
 <p>• <span class="zh" lang="zh-CN">全世界[1]</span><small>450419.png World All [1]</small></p>
-<p>• <span class="zh" lang="zh-CN">每10Base 等级次,伤害增加1%</span><small>For every 10 base level, increase damage by 1%</small></p>
+<p>• <span class="zh" lang="zh-CN">每提升10个基础等级，伤害增加1%</span><small>For every 10 base level, increase damage by 1%</small></p>
 <p>• <span class="zh" lang="zh-CN">机器人火花盾[1]</span><small>460175.png Robot Spark Shield [1]</small></p>
-<p>• <span class="zh" lang="zh-CN">如果精制等级是+9或更高,则将冷却时间减少0.1秒.</span><small>If refine level is +9 or higher, reduce cooldown by 0.1 seconds.</small></p>
+<p>• <span class="zh" lang="zh-CN">如果精炼等级是+9或更高，则将冷却时间减少0.1秒。</span><small>If refine level is +9 or higher, reduce cooldown by 0.1 seconds.</small></p>
 <p>• <span class="zh" lang="zh-CN">精炼等级达到 +12 或以上时，伤害提高 20%。</span><small>If refine level is +12 or higher, increases damage by 20%.</small></p>
 <h4><span class="zh" lang="zh-CN">鞋子</span><small>Shoes</small></h4>
 <p>• <span class="zh" lang="zh-CN">破烂重塑鞋-LT[1]</span><small>470283.png Scrap Remodel Shoes-LT [1]</small></p>
 <p>• <span class="zh" lang="zh-CN">评级达到 B 或以上时，伤害提高 40%。</span><small>If grade B or higher, increases damage by 40%.</small></p>
 <h4><span class="zh" lang="zh-CN">服饰附魔</span><small>Costume Enchants</small></h4>
-<p>• <span class="zh" lang="zh-CN">机甲神匠 石( 护卫)</span><small>312478.png Meister Stone (Garment)</small></p>
-<p>• <span class="zh" lang="zh-CN">装备机械工匠石(下层)时,伤害增加15%.</span><small>When equipped with 311432.png Mechanic Stone (Lower), increases damage by 15%.</small></p>
-<h2>Illustrations</h2>
+<p>• <span class="zh" lang="zh-CN">机甲神匠石( 护卫)</span><small>312478.png Meister Stone (Garment)</small></p>
+<p>• <span class="zh" lang="zh-CN">装备机械工匠石(下层)时，伤害增加15%.</span><small>When equipped with 311432.png Mechanic Stone (Lower), increases damage by 15%.</small></p>
+<h2><span class="zh" lang="zh-CN">配图</span><small>Illustrations</small></h2>
 <img loading="lazy" src="../../assets/iro/c7c017a06d2864562c6ee82e588581abafee30b6939c95e3f98510fc059a0c1d.png" alt="" title="">
 <img loading="lazy" src="../../assets/iro/371398d180477d34e9ae6eb48807952dd2e8c119f328ab25a9090454607e90ae.gif" alt="" title="">
 <img loading="lazy" src="../../assets/iro/aa022a92d747443741c1e570e4b242ed126a6a1cb7c1bb9ba010718aa92b4e74.png" alt="" title="">

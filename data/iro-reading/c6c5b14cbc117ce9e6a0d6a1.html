@@ -1,70 +1,73 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coluseo Heal · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>治愈之光 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.Coluseo_Heal">返回离线攻略 / Guide</a><h1>Coluseo Heal</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/Coluseo_Heal">Source</a> · Revision 64575 · <a href="https://irowiki.org/wiki/Coluseo_Heal?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<header><a href="../../guides.html?id=iro.link.Coluseo_Heal">返回攻略</a><h1><span class="zh">治愈之光</span><small>Coluseo Heal</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/Coluseo_Heal">原文</a> · 修订号 64575 · <a href="https://irowiki.org/wiki/Coluseo_Heal?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
 <section><table>
 <tr><td><span class="zh" lang="zh-CN">治愈之光</span><small>Coluseo Heal</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">类型</span><small>Type:</small></td><td><span class="zh" lang="zh-CN">辅助技能</span><small>Supportive Skill</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">技能等级</span><small>Levels:</small></td><td><span class="zh" lang="zh-CN">3（等级可选）</span><small>3, selectable</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">等级</span><small>Levels:</small></td><td><span class="zh" lang="zh-CN">3（等级可选）</span><small>3, selectable</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">SP 消耗</span><small>SP Cost:</small></td><td><span class="zh" lang="zh-CN">115 + (技能等级 × 15)</span><small>115 + (Skill Level × 15)</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">固定咏唱时间</span><small>Fixed Cast Time</small></td><td><span class="zh" lang="zh-CN">[1.5 - (技能等级×0.5)]秒</span><small>[1.5 − (Skill Level × 0.5)] seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">可变咏唱时间</span><small>Variable Cast Time</small></td><td><span class="zh" lang="zh-CN">3 秒</span><small>3 seconds</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">冷却时间</span><small>Cooldown</small></td><td><span class="zh" lang="zh-CN">2 秒</span><small>2 seconds</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">紧急制冷</span><small>Cooldown</small></td><td><span class="zh" lang="zh-CN">2 秒</span><small>2 seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">目标</span><small>Target:</small></td><td><span class="zh" lang="zh-CN">自身</span><small>Self</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">作用范围</span><small>Area of Effect</small></td><td>7x7 ~ 31x31</td></tr>
+<tr><td><span class="zh" lang="zh-CN">技能作用范围</span><small>Area of Effect</small></td><td>7x7 ~ 31x31</td></tr>
 <tr><td><span class="zh" lang="zh-CN">前置条件</span><small>Prerequisites</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">( 服侍 ) Heal Lv. 1</span><small>( Acolyte ) Heal Lv. 1</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">( 服事 ) 治愈术 Lv. 1</span><small>( Acolyte ) Heal Lv. 1</small></td></tr>
 </table></section>
-<p><span class="zh" lang="zh-CN">科卢塞奥治疗(英語:Coluceo Heal)是一门以大主教形式提供的3级辅助技能.</span><small>Coluseo Heal (Alt: Coluceo Heal) is a 3rd class supportive skill available as Arch Bishop.</small></p>
+<p><span class="zh" lang="zh-CN">治愈之光是大主教可用的三转辅助技能。</span><small>Coluseo Heal (Alt: Coluceo Heal) is a 3rd class supportive skill available as Arch Bishop.</small></p>
 <h2><span class="zh" lang="zh-CN">效果</span><small>Effect</small></h2>
-<p><span class="zh" lang="zh-CN">恢复用户的 HP 和用户周围设定区域中所有 队伍 成员.</span><small>Restores HP of the user and all party members in a set area around the user.</small></p>
+<p><span class="zh" lang="zh-CN">恢复用户的 HP 和用户周围设定区域中所有队伍成员。</span><small>Restores HP of the user and all party members in a set area around the user.</small></p>
 <section><table>
-<tr><td><span class="zh" lang="zh-CN">等级</span><small>Level</small></td><td><span class="zh" lang="zh-CN">作用范围</span><small>Area of Effect</small></td><td><span class="zh" lang="zh-CN">咏唱时间（固定＋可变）</span><small>Cast Time (Fix + Var)</small></td><td><span class="zh" lang="zh-CN">SP 消耗</span><small>SP Cost</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">等级</span><small>Level</small></td><td><span class="zh" lang="zh-CN">技能作用范围</span><small>Area of Effect</small></td><td><span class="zh" lang="zh-CN">咏唱时间（固定＋可变）</span><small>Cast Time (Fix + Var)</small></td><td><span class="zh" lang="zh-CN">SP 消耗</span><small>SP Cost</small></td></tr>
 <tr><td>1</td><td>7x7</td><td>(1.0 + 3)s</td><td>200</td></tr>
 <tr><td>2</td><td>15x15</td><td>(0.5 + 3)s</td><td>220</td></tr>
 <tr><td>3</td><td>31x31</td><td>(0.0 + 3)s</td><td>240</td></tr>
 </table></section>
 <p><span class="zh" lang="zh-CN">HP 恢复量加成 = (HP Restored ÷ 100) × (Party_Members × 5) ÷ 2</span><small>HP Restored Bonus = (HP Restored ÷ 100) × (Party_Members × 5) ÷ 2</small></p>
 <h3><span class="zh" lang="zh-CN">备注</span><small>Notes</small></h3>
-<p>• <span class="zh" lang="zh-CN">使用在&quot;治疗&quot;中学到的最高等级.</span><small>Uses the highest level learned of Heal.</small></p>
-<p>• <span class="zh" lang="zh-CN">如果有人无法治愈(Madogar 机械工匠或一个不死财产玩家;黄金虫卡片 #4128不重要),这种技能的效果将只交付给铸币局和队伍领队与队伍窗口中不死财产玩家/Madogar 机械工匠之间的人.</span><small>If there is someone who can&#x27;t be healed (Madogear Mechanic or an Undead property player; Golden Thiefbug Card doesn&#x27;t matter), the effect of this skill will only be delivered to the caster and whoever is between the party leader and the Undead property player / Madogear Mechanic in the Party Window.</small></p>
+<p>• <span class="zh" lang="zh-CN">使用在&quot;治疗&quot;中学到的最高等级。</span><small>Uses the highest level learned of Heal.</small></p>
+<p>• <span class="zh" lang="zh-CN">如果有人无法治愈(Madogar 机械工匠或一个不死属性玩家；黄金虫卡片 #4128不重要),这种技能的效果将只交付给铸币局和队伍领队与队伍窗口中不死属性玩家/Madogar 机械工匠之间的人。</span><small>If there is someone who can&#x27;t be healed (Madogear Mechanic or an Undead property player; Golden Thiefbug Card doesn&#x27;t matter), the effect of this skill will only be delivered to the caster and whoever is between the party leader and the Undead property player / Madogear Mechanic in the Party Window.</small></p>
 <h2><span class="zh" lang="zh-CN">外部链接</span><small>External</small></h2>
 <h3><span class="zh" lang="zh-CN">强化途径</span><small>Enhanced by</small></h3>
 <h4><span class="zh" lang="zh-CN">头饰</span><small>Headgear</small></h4>
 <p>• <span class="zh" lang="zh-CN">圣天使护士帽 #5968:</span><small>Clergy Nurse Cap [1]:</small></p>
 <p>• <span class="zh" lang="zh-CN">效率提高3%.</span><small>Increases efficiency by 3%.</small></p>
-<p>• <span class="zh" lang="zh-CN">如果升级 等级 是+5 ,则增加6% 。</span><small>Additional 6% if upgrade Level is +5.</small></p>
-<p>• <span class="zh" lang="zh-CN">如果升级 等级 是+7,则增加9%.</span><small>Additional 9% if upgrade Level is +7.</small></p>
-<p>• <span class="zh" lang="zh-CN">如果升级 等级 是+9,则额外增加12%.</span><small>Additional 12% if upgrade Level is +9.</small></p>
+<p>• <span class="zh" lang="zh-CN">如果精炼等级是+5 ,则增加6%。</span><small>Additional 6% if upgrade Level is +5.</small></p>
+<p>• <span class="zh" lang="zh-CN">如果精炼等级是+7,则增加9%.</span><small>Additional 9% if upgrade Level is +7.</small></p>
+<p>• <span class="zh" lang="zh-CN">如果精炼等级是+9,则额外增加12%.</span><small>Additional 12% if upgrade Level is +9.</small></p>
 <p>• <span class="zh" lang="zh-CN">克罗琪圣杖 #1647的等级每次升级增加4%[1].</span><small>Additional 4% per upgrade level of Croce Staff [1].</small></p>
 <p>• <span class="zh" lang="zh-CN">念珠十字架项链 #15166 - 效率提高了3%.</span><small>Rosary&#x27;s Necklace - Increases efficiency by 3%.</small></p>
-<p>• <span class="zh" lang="zh-CN">克勒吉护士Cap每升级等级次增加2%</span><small>Additional 2% per upgrade level of Clergy Nurse Cap</small></p>
+<p>• <span class="zh" lang="zh-CN">克勒吉护士Cap每精炼等级次增加2%</span><small>Additional 2% per upgrade level of Clergy Nurse Cap</small></p>
 <h4><span class="zh" lang="zh-CN">武器</span><small>Weapon</small></h4>
-<p>• <span class="zh" lang="zh-CN">治愈之杖 #1625 - 提高效率(1.5×升级等级)%</span><small>Healing Staff - Increases efficiency by (1.5 × Upgrade Level)%</small></p>
+<p>• <span class="zh" lang="zh-CN">治愈之杖 #1625 - 提高效率(1.5×精炼等级)%</span><small>Healing Staff - Increases efficiency by (1.5 × Upgrade Level)%</small></p>
 <p>• <span class="zh" lang="zh-CN">长老手杖 #26107:</span><small>Elder Staff [3]:</small></p>
 <p>• <span class="zh" lang="zh-CN">提高效率10%。</span><small>Increases efficiency by 10%.</small></p>
-<p>• <span class="zh" lang="zh-CN">如果升级等级为+7或更高,则增加5%</span><small>Additional 5% if Upgrade Level is +7 or higher</small></p>
-<p>• <span class="zh" lang="zh-CN">如果升级等级为+9或更高,则增加10%</span><small>Additional 10% if Upgrade Level is +9 or higher</small></p>
+<p>• <span class="zh" lang="zh-CN">如果精炼等级为+7或更高，则增加5%</span><small>Additional 5% if Upgrade Level is +7 or higher</small></p>
+<p>• <span class="zh" lang="zh-CN">如果精炼等级为+9或更高，则增加10%</span><small>Additional 10% if Upgrade Level is +9 or higher</small></p>
 <h4><span class="zh" lang="zh-CN">盾牌</span><small>Shield</small></h4>
 <p>• <span class="zh" lang="zh-CN">伊甸园玫瑰 #2192 - 效率提高10%.</span><small>Rose of Eden - Increases efficiency by 10%.</small></p>
 <p>• <span class="zh" lang="zh-CN">誓言之书二卷 #2162 - 效率提高5%.</span><small>Bible of Promise Vol 2. - Increases efficiency by 5%.</small></p>
 <h4><span class="zh" lang="zh-CN">饰品</span><small>Accessory</small></h4>
-<p>• <span class="zh" lang="zh-CN">天使之戒 #2743 - 使用此技能时, 效率可能会暂时提高20% 。</span><small>Angelic Ring - May increase efficiency by 20% temporarily when using this skill.</small></p>
+<p>• <span class="zh" lang="zh-CN">天使之戒 #2743 - 使用此技能时，效率可能会暂时提高20%。</span><small>Angelic Ring - May increase efficiency by 20% temporarily when using this skill.</small></p>
 <p>• <span class="zh" lang="zh-CN">大主教环 - 效率提高了15%.</span><small>Arch Bishop Ring - Increases efficiency by 15%.</small></p>
 <p>• <span class="zh" lang="zh-CN">治愈之戒 #2864 - 效率提高了2%.</span><small>Light of Cure - Increases efficiency by 2%.</small></p>
 <p>• <span class="zh" lang="zh-CN">大主教之戒 #2866 - 效率提高了2%.</span><small>Ring of Archbishop - Increases efficiency by 2%.</small></p>
 <p>• <span class="zh" lang="zh-CN">圣堂之戒 #2865 - 效率提高了2%.</span><small>Seal of Cathedral - Increases efficiency by 2%.</small></p>
-<h4><span class="zh" lang="zh-CN">调情</span><small>Enchantment</small></h4>
+<h4><span class="zh" lang="zh-CN">装备附魔</span><small>Enchantment</small></h4>
 <p>• <span class="zh" lang="zh-CN">圣堂Lv.1 #4804 - 将SP成本降低30.</span><small>Catholic Lv1 - Reduces SP cost by 30.</small></p>
-<h4><span class="zh" lang="zh-CN">套装</span><small>Equipment Sets</small></h4>
-<p>• <span class="zh" lang="zh-CN">大主教 环 &amp; 圣堂Lv.1 #4804 集 :</span><small>Arch Bishop Ring &amp; Catholic Lv1 Set:</small></p>
-<p>• <span class="zh" lang="zh-CN">将可变的铸造时间减少100%.</span><small>Reduces variable casting time by 100%.</small></p>
+<h4><span class="zh" lang="zh-CN">装备套装</span><small>Equipment Sets</small></h4>
+<p>• <span class="zh" lang="zh-CN">大主教环 &amp; 圣堂Lv.1 #4804 集 :</span><small>Arch Bishop Ring &amp; Catholic Lv1 Set:</small></p>
+<p>• <span class="zh" lang="zh-CN">将可变的咏唱时间减少100%.</span><small>Reduces variable casting time by 100%.</small></p>
 <p>• <span class="zh" lang="zh-CN">效率提高3%.</span><small>Increases efficiency by 3%.</small></p>
 <p>• <span class="zh" lang="zh-CN">将SP费用减少20.</span><small>Reduces the SP cost by 20.</small></p>
-<h2>Illustrations</h2>
+<h2><span class="zh" lang="zh-CN">配图</span><small>Illustrations</small></h2>
 <img loading="lazy" src="../../assets/iro/974c00fe88f6c972d4449e1ea31ddbb781f4a82a9ddb30e27ec569e978ed2958.png" alt="" title="">
 <img loading="lazy" src="../../assets/iro/56ceda9bbc0f63d845fa5888d66e7f3622186cf1a6cfcedabcbef0af045e298c.gif" alt="" title="">
 </html>

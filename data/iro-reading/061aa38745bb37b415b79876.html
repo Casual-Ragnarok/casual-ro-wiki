@@ -1,32 +1,35 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Warmer · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暖风 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.Warmer">返回离线攻略 / Guide</a><h1>Warmer</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/Warmer">Source</a> · Revision 68558 · <a href="https://irowiki.org/wiki/Warmer?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<header><a href="../../guides.html?id=iro.link.Warmer">返回攻略</a><h1><span class="zh">暖风</span><small>Warmer</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/Warmer">原文</a> · 修订号 68558 · <a href="https://irowiki.org/wiki/Warmer?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
 <section><table>
 <tr><td><span class="zh" lang="zh-CN">暖风</span><small>Warmer</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">类型</span><small>Type:</small></td><td><span class="zh" lang="zh-CN">辅助技能</span><small>Supportive Skill</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">技能等级</span><small>Levels:</small></td><td><span class="zh" lang="zh-CN">5（等级可选）</span><small>5, selectable</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">等级</span><small>Levels:</small></td><td><span class="zh" lang="zh-CN">5（等级可选）</span><small>5, selectable</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">SP 消耗</span><small>SP Cost:</small></td><td><span class="zh" lang="zh-CN">28 + (技能等级 × 12)</span><small>28 + (Skill Level × 12)</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">固定咏唱时间</span><small>Fixed Cast Time</small></td><td><span class="zh" lang="zh-CN">[2 — (技能 等级 × 0.2) 秒</span><small>[2 − (Skill Level × 0.2)] seconds</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">固定咏唱时间</span><small>Fixed Cast Time</small></td><td><span class="zh" lang="zh-CN">[2 — (技能等级 × 0.2) 秒</span><small>[2 − (Skill Level × 0.2)] seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">可变咏唱时间</span><small>Variable Cast Time</small></td><td><span class="zh" lang="zh-CN">[2+(技能等级×0.2)]秒</span><small>[2 + (Skill Level × 0.2)] seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">技能后延迟</span><small>Cast Delay</small></td><td><span class="zh" lang="zh-CN">1 秒</span><small>1 second</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">冷却时间</span><small>Cooldown</small></td><td><span class="zh" lang="zh-CN">[30+(技能等级×5)]秒</span><small>[30 + (Skill Level × 5)] seconds</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">紧急制冷</span><small>Cooldown</small></td><td><span class="zh" lang="zh-CN">[30+(技能等级×5)]秒</span><small>[30 + (Skill Level × 5)] seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">持续时间</span><small>Duration:</small></td><td><span class="zh" lang="zh-CN">[35+(技能等级×5)]秒</span><small>[35 + (Skill Level × 5)] seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">目标</span><small>Target:</small></td><td><span class="zh" lang="zh-CN">地面</span><small>Ground</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">射程</span><small>Range:</small></td><td><span class="zh" lang="zh-CN">9 格</span><small>9 cells</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">作用范围</span><small>Area of Effect</small></td><td>7x7</td></tr>
+<tr><td><span class="zh" lang="zh-CN">技能作用范围</span><small>Area of Effect</small></td><td>7x7</td></tr>
 <tr><td><span class="zh" lang="zh-CN">状态图标</span><small>Status Icon</small></td><td></td></tr>
 <tr><td><span class="zh" lang="zh-CN">前置条件</span><small>Prerequisites</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">( 贤者 ) Volcano Lv. 1, Whirlwind Lv. 1</span><small>( Sage ) Volcano Lv. 1, Whirlwind Lv. 1</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">（智者）火山等级1，旋风等级1</span><small>( Sage ) Volcano Lv. 1, Whirlwind Lv. 1</small></td></tr>
 </table></section>
-<p><span class="zh" lang="zh-CN">华默(英語:Warmer)是一门作为妖术师提供的3级辅助技能.</span><small>Warmer (Alt: Warmer) is a 3rd class supportive skill available as Sorcerer.</small></p>
+<p><span class="zh" lang="zh-CN">暖风是妖术师可用的三转辅助技能。</span><small>Warmer (Alt: Warmer) is a 3rd class supportive skill available as Sorcerer.</small></p>
 <h2><span class="zh" lang="zh-CN">效果</span><small>Effect</small></h2>
-<p><span class="zh" lang="zh-CN">将一股温暖的能量投射到目标位置上,在那里实体将被治愈并防止被冻,冻和结晶,每3秒重获HP.</span><small>Casts a swirl of warm energy on the targeted location, where entities will be cured and prevented of being frozen, freezing and crystallized, and will regain HP every 3 seconds.</small></p>
+<p><span class="zh" lang="zh-CN">将一股温暖的能量投射到目标位置上，在那里实体将被治愈并防止被冻，冻和结晶，每3秒重获HP.</span><small>Casts a swirl of warm energy on the targeted location, where entities will be cured and prevented of being frozen, freezing and crystallized, and will regain HP every 3 seconds.</small></p>
 <section><table>
-<tr><td><span class="zh" lang="zh-CN">等级</span><small>Level</small></td><td><span class="zh" lang="zh-CN">HP 恢复</span><small>HP Recovery</small></td><td><span class="zh" lang="zh-CN">咏唱时间（固定＋可变）</span><small>Cast Time (Fix + Var)</small></td><td><span class="zh" lang="zh-CN">冷却时间</span><small>Cooldown</small></td><td><span class="zh" lang="zh-CN">持续时间</span><small>Duration</small></td><td><span class="zh" lang="zh-CN">SP 消耗</span><small>SP Cost</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">等级</span><small>Level</small></td><td><span class="zh" lang="zh-CN">HP 自然恢复</span><small>HP Recovery</small></td><td><span class="zh" lang="zh-CN">咏唱时间（固定＋可变）</span><small>Cast Time (Fix + Var)</small></td><td><span class="zh" lang="zh-CN">紧急制冷</span><small>Cooldown</small></td><td><span class="zh" lang="zh-CN">持续时间</span><small>Duration</small></td><td><span class="zh" lang="zh-CN">SP 消耗</span><small>SP Cost</small></td></tr>
 <tr><td>1</td><td>1%</td><td>(1.8 + 2.2)s</td><td>35s</td><td>40s</td><td>40</td></tr>
 <tr><td>2</td><td>2%</td><td>(1.6 + 2.4)s</td><td>40s</td><td>45s</td><td>52</td></tr>
 <tr><td>3</td><td>3%</td><td>(1.4 + 2.6)s</td><td>45s</td><td>50s</td><td>64</td></tr>
@@ -34,23 +37,23 @@
 <tr><td>5</td><td>5%</td><td>(1.0 + 3.0)s</td><td>55s</td><td>60s</td><td>88</td></tr>
 </table></section>
 <h3><span class="zh" lang="zh-CN">备注</span><small>Notes</small></h3>
-<p>• <span class="zh" lang="zh-CN">没有视觉指标或效果显示这种技能的效果.</span><small>There is no visual indicator or effect that shows the effects of this skill.</small></p>
-<p>• <span class="zh" lang="zh-CN">即使这种技能被磁地球阻断,冷却时间仍然被应用.</span><small>Even if this skill is blocked by Magnetic Earth, the Cooldown is still applied.</small></p>
+<p>• <span class="zh" lang="zh-CN">没有视觉指标或效果显示这种技能的效果。</span><small>There is no visual indicator or effect that shows the effects of this skill.</small></p>
+<p>• <span class="zh" lang="zh-CN">即使这种技能被磁地球阻断，冷却时间仍然被应用。</span><small>Even if this skill is blocked by Magnetic Earth, the Cooldown is still applied.</small></p>
 <h2><span class="zh" lang="zh-CN">用途</span><small>Applications</small></h2>
-<p>• <span class="zh" lang="zh-CN">在队伍与巫师班使用暴风盖斯特,在魔物上使用这种技能将防止他们被冻死,从而可以造成最大伤害.</span><small>In a party with Wizard classes using Storm Gust, using this skill on monsters will prevent them from being frozen, allowing to inflict maximum damage.</small></p>
-<p>• <span class="zh" lang="zh-CN">MVP情景中,这种技能可用于协助三圣治疗.</span><small>In MVP scenarios, this skill can be used to assist Sanctuary for healing.</small></p>
-<p>• <span class="zh" lang="zh-CN">这种技能可以迅速治愈恩佩里姆战争中的路障.</span><small>This skill can rapidly heal barricades in War of Emperium.</small></p>
-<p>• <span class="zh" lang="zh-CN">这种技巧在正常治愈技能不会出现的情况下可以治愈一些角色,例如不死的财产玩家,狂热下的角色,以及穿着马多吉尔的机械师.</span><small>This skill heals some characters in situations where normal healing skills would not, such as Undead property players, characters under Frenzy, and Mechanics wearing their Madogear.</small></p>
+<p>• <span class="zh" lang="zh-CN">在队伍与巫师班使用暴风盖斯特，在魔物上使用这种技能将防止他们被冻死，从而可以造成最大伤害。</span><small>In a party with Wizard classes using Storm Gust, using this skill on monsters will prevent them from being frozen, allowing to inflict maximum damage.</small></p>
+<p>• <span class="zh" lang="zh-CN">MVP情景中，这种技能可用于协助三圣治疗。</span><small>In MVP scenarios, this skill can be used to assist Sanctuary for healing.</small></p>
+<p>• <span class="zh" lang="zh-CN">这种技能可以迅速治愈恩佩里姆战争中的路障。</span><small>This skill can rapidly heal barricades in War of Emperium.</small></p>
+<p>• <span class="zh" lang="zh-CN">这种技巧在正常治愈技能不会出现的情况下可以治愈一些角色，例如不死的属性玩家，狂热下的角色，以及穿着马多吉尔的机械师。</span><small>This skill heals some characters in situations where normal healing skills would not, such as Undead property players, characters under Frenzy, and Mechanics wearing their Madogear.</small></p>
 <h2><span class="zh" lang="zh-CN">外部链接</span><small>External</small></h2>
 <h3><span class="zh" lang="zh-CN">强化途径</span><small>Enhanced By</small></h3>
 <p>• <span class="zh" lang="zh-CN">精灵王的戒指 #28394 [1]:</span><small>Spirit King&#x27;s Ring [1]:</small></p>
-<p>• <span class="zh" lang="zh-CN">将可变的铸造时间减少50%.</span><small>Reduces variable casting time by 50%.</small></p>
-<p>• <span class="zh" lang="zh-CN">固定铸造时间减少50%.</span><small>Reduces fixed casting time by 50%.</small></p>
-<p>• <span class="zh" lang="zh-CN">将冷却时间减少15秒.</span><small>Reduces cooldown by 15 seconds.</small></p>
-<p>• <span class="zh" lang="zh-CN">等级 2 Agni 被动模式</span><small>Level 2 Agni on Passive Mode</small></p>
-<h4><span class="zh" lang="zh-CN">套装</span><small>Equipment Sets</small></h4>
-<p>• <span class="zh" lang="zh-CN">妖术师 石(Garment) &amp; 智者 石(Middle) - 将冷却时间减少15秒.</span><small>Sorcerer Stone (Garment) &amp; Professor Stone (Middle) - Reduces cooldown by 15 seconds.</small></p>
-<h2>Illustrations</h2>
+<p>• <span class="zh" lang="zh-CN">将可变的咏唱时间减少50%.</span><small>Reduces variable casting time by 50%.</small></p>
+<p>• <span class="zh" lang="zh-CN">固定咏唱时间减少50%.</span><small>Reduces fixed casting time by 50%.</small></p>
+<p>• <span class="zh" lang="zh-CN">将冷却时间减少15秒。</span><small>Reduces cooldown by 15 seconds.</small></p>
+<p>• <span class="zh" lang="zh-CN">2级阿格尼模式（被动模式）</span><small>Level 2 Agni on Passive Mode</small></p>
+<h4><span class="zh" lang="zh-CN">装备套装</span><small>Equipment Sets</small></h4>
+<p>• <span class="zh" lang="zh-CN">魔法石（服饰类物品）与斯通教授（中号物品）——可将冷却时间缩短15秒。</span><small>Sorcerer Stone (Garment) &amp; Professor Stone (Middle) - Reduces cooldown by 15 seconds.</small></p>
+<h2><span class="zh" lang="zh-CN">配图</span><small>Illustrations</small></h2>
 <img loading="lazy" src="../../assets/iro/7e06b07f07c2b0cb77502434b355047577616d681f9c941bc3499d2af21d0aa2.png" alt="" title="">
 <img loading="lazy" src="../../assets/iro/7b5d7c3d816c63c1cb6665001ac1c2678367380f7bb64fd9a518361ffda7bdb7.gif" alt="" title="">
 <img loading="lazy" src="../../assets/iro/e7b9e950f1fd97d256318326aa5453e2959a86205c14bfc6d979e67ee7bdc061.png" alt="" title="">

@@ -1,69 +1,72 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jack Frost · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>霜冻爆破 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.Jack_Frost">返回离线攻略 / Guide</a><h1>Jack Frost</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/Jack_Frost">Source</a> · Revision 81462 · <a href="https://irowiki.org/wiki/Jack_Frost?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<header><a href="../../guides.html?id=iro.link.Jack_Frost">返回攻略</a><h1><span class="zh">霜冻爆破</span><small>Jack Frost</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/Jack_Frost">原文</a> · 修订号 81462 · <a href="https://irowiki.org/wiki/Jack_Frost?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
 <section><table>
 <tr><td><span class="zh" lang="zh-CN">霜冻爆破</span><small>Jack Frost</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">类型</span><small>Type:</small></td><td><span class="zh" lang="zh-CN">攻击技能</span><small>Offensive Skill</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">技能等级</span><small>Levels:</small></td><td><span class="zh" lang="zh-CN">5（等级可选）</span><small>5, selectable</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">等级</span><small>Levels:</small></td><td><span class="zh" lang="zh-CN">5（等级可选）</span><small>5, selectable</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">SP 消耗</span><small>SP Cost:</small></td><td><span class="zh" lang="zh-CN">40 + (技能等级 × 10)</span><small>40 + (Skill Level × 10)</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">固定咏唱时间</span><small>Fixed Cast Time</small></td><td><span class="zh" lang="zh-CN">1 秒</span><small>1 second</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">可变咏唱时间</span><small>Variable Cast Time</small></td><td><span class="zh" lang="zh-CN">[1.5+(技能等级×0.5)]秒</span><small>[1.5 + (Skill Level × 0.5)] seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">技能后延迟</span><small>Cast Delay</small></td><td><span class="zh" lang="zh-CN">1 秒</span><small>1 second</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">冷却时间</span><small>Cooldown</small></td><td><span class="zh" lang="zh-CN">4 秒</span><small>4 seconds</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">紧急制冷</span><small>Cooldown</small></td><td><span class="zh" lang="zh-CN">4 秒</span><small>4 seconds</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">目标</span><small>Target:</small></td><td><span class="zh" lang="zh-CN">敌人</span><small>Enemy</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">作用范围</span><small>Area of Effect</small></td><td>7x7 ~ 11x11</td></tr>
+<tr><td><span class="zh" lang="zh-CN">技能作用范围</span><small>Area of Effect</small></td><td>7x7 ~ 11x11</td></tr>
 <tr><td><span class="zh" lang="zh-CN">属性</span><small>Property</small></td><td><span class="zh" lang="zh-CN">水属性</span><small>Water</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">拼写本 :</span><small>Spell Book:</small></td><td><span class="zh" lang="zh-CN">否</span><small>No</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">前置条件</span><small>Prerequisites</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">(咒术士) 霜雾Lv. 2</span><small>( Warlock ) Frost Misty Lv. 2</small></td></tr>
 </table></section>
-<p><span class="zh" lang="zh-CN">杰克·弗罗斯特(英語:Jack Frost)是一门作为咒术士提供的3级进攻技能.</span><small>Jack Frost (Alt: Jack Frost) is a 3rd class offensive skill available as Warlock.</small></p>
+<p><span class="zh" lang="zh-CN">霜冻爆破是咒术士可用的三转攻击技能。</span><small>Jack Frost (Alt: Jack Frost) is a 3rd class offensive skill available as Warlock.</small></p>
 <h2><span class="zh" lang="zh-CN">效果</span><small>Effect</small></h2>
-<p><span class="zh" lang="zh-CN">将水财产魔法伤害给铸造者周围的固定区域中的所有敌人。如果敌人在霜冻,这种技能会造成更大的破坏。</span><small>Inflicts Water property Magic Damage to all enemies in a set area around the caster. If the enemy is in Frost, this skill inflicts higher damage.</small></p>
+<p><span class="zh" lang="zh-CN">将水属性魔法伤害给施法者周围的固定区域中的所有敌人。如果敌人在霜冻，这种技能会造成更大的伤害。</span><small>Inflicts Water property Magic Damage to all enemies in a set area around the caster. If the enemy is in Frost, this skill inflicts higher damage.</small></p>
 <section><table>
-<tr><td><span class="zh" lang="zh-CN">等级</span><small>Level</small></td><td><span class="zh" lang="zh-CN">基础伤害（MATK）</span><small>Base Damage (MATK)</small></td><td><span class="zh" lang="zh-CN">作用范围</span><small>Area of Effect</small></td><td><span class="zh" lang="zh-CN">咏唱时间（固定＋可变）</span><small>Cast Time (Fix + Var)</small></td><td><span class="zh" lang="zh-CN">SP 消耗</span><small>SP Cost</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">没有霜</span><small>No Frost</small></td><td><span class="zh" lang="zh-CN">维. 霜冻</span><small>Vs. Frost</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">等级</span><small>Level</small></td><td><span class="zh" lang="zh-CN">基础伤害（MATK）</span><small>Base Damage (MATK)</small></td><td><span class="zh" lang="zh-CN">技能作用范围</span><small>Area of Effect</small></td><td><span class="zh" lang="zh-CN">咏唱时间（固定＋可变）</span><small>Cast Time (Fix + Var)</small></td><td><span class="zh" lang="zh-CN">SP 消耗</span><small>SP Cost</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">没有霜</span><small>No Frost</small></td><td><span class="zh" lang="zh-CN">维。霜冻</span><small>Vs. Frost</small></td></tr>
 <tr><td>1</td><td>1,300%</td><td>1,800%</td><td>7x7</td><td>(1.0 + 2.0)s</td><td>50</td></tr>
 <tr><td>2</td><td>1,600%</td><td>2,400%</td><td>(1.0 + 2.5)s</td><td>60</td></tr>
 <tr><td>3</td><td>1,900%</td><td>3,000%</td><td>9x9</td><td>(1.0 + 3.0)s</td><td>70</td></tr>
 <tr><td>4</td><td>2,200%</td><td>3,600%</td><td>(1.0 + 3.5)s</td><td>80</td></tr>
 <tr><td>5</td><td>2,500%</td><td>4,200%</td><td>11x11</td><td>(1.0 + 4.0)s</td><td>90</td></tr>
 </table></section>
-<p>No Frost Damage (MATK) = [Base_Damage × (BaseLv ÷ 100)]%</p>
-<p>Vs. Frost Damage (MATK) = [Base_Damage × (BaseLv ÷ 100)]%</p>
+<p><span class="zh" lang="zh-CN">否 Frost 伤害 (MATK) = [基础_伤害 × (BaseLv ÷ 100)]%</span><small>No Frost Damage (MATK) = [Base_Damage × (BaseLv ÷ 100)]%</small></p>
+<p><span class="zh" lang="zh-CN">Vs. Frost 伤害 (MATK) = [基础_伤害 × (BaseLv ÷ 100)]%</span><small>Vs. Frost Damage (MATK) = [Base_Damage × (BaseLv ÷ 100)]%</small></p>
 <h2><span class="zh" lang="zh-CN">外部链接</span><small>External</small></h2>
 <h3><span class="zh" lang="zh-CN">强化途径</span><small>Enhanced by</small></h3>
-<h4><span class="zh" lang="zh-CN">套装</span><small>Equipment Sets</small></h4>
-<p>• <span class="zh" lang="zh-CN">La&#x27;cryma Stick &amp; Geffenia 水书集</span><small>La&#x27;cryma Stick &amp; Geffenia Water Book Set</small></p>
-<p>• <span class="zh" lang="zh-CN">将可变的铸造时间缩短到( Geffenia 水书升级 等级 x 4)% 。</span><small>Reduces variable casting time by (Geffenia Water Book Upgrade level x 4)%.</small></p>
-<p>• <span class="zh" lang="zh-CN">普通黑色 魔法师 帽子</span><small>Ordinary Black Magician Hat</small></p>
+<h4><span class="zh" lang="zh-CN">装备套装</span><small>Equipment Sets</small></h4>
+<p>• <span class="zh" lang="zh-CN">拉克里玛·斯蒂克与格菲尼娅·沃特图书套装</span><small>La&#x27;cryma Stick &amp; Geffenia Water Book Set</small></p>
+<p>• <span class="zh" lang="zh-CN">将可变的咏唱时间缩短到( Geffenia 水书精炼等级 x 4)%。</span><small>Reduces variable casting time by (Geffenia Water Book Upgrade level x 4)%.</small></p>
+<p>• <span class="zh" lang="zh-CN">普通黑色魔法师帽子</span><small>Ordinary Black Magician Hat</small></p>
 <p>• <span class="zh" lang="zh-CN">精炼等级达到 +9 或以上时，伤害提高 10%。</span><small>If refine level is +9 or higher, increases damage by 10%.</small></p>
 <p>• <span class="zh" lang="zh-CN">幻耳或幻耳 [1]</span><small>410129.png Phantom Ears or 410130.png Phantom Ears [1]</small></p>
-<p>• <span class="zh" lang="zh-CN">如果加速度为等级 5. ,固定的铸造时间将减少100% (尽管道具描述,目前对iRO的影响是将可变的铸造时间减少100%)</span><small>Reduces fixed casting time by 100% if Intensification is level 5. (Despite the item description, the current effect on iRO is reducing variable casting time by 100%)</small></p>
+<p>• <span class="zh" lang="zh-CN">如果加速度为等级 5. ,固定的咏唱时间将减少100% (尽管道具描述，目前对iRO的影响是将可变的咏唱时间减少100%)</span><small>Reduces fixed casting time by 100% if Intensification is level 5. (Despite the item description, the current effect on iRO is reducing variable casting time by 100%)</small></p>
 <p>• <span class="zh" lang="zh-CN">冰晶圈 [1] + 圆点时间(咒术士) [1]</span><small>490603.png Ice Crystal Circle [1] + 19482.png Circlet of Time(Warlock) [1]</small></p>
 <p>• <span class="zh" lang="zh-CN">精炼等级每提高 2 级，伤害提高 10%。</span><small>For every 2 refine levels, increases damage by 10%.</small></p>
 <p>• <span class="zh" lang="zh-CN">如果精炼等级是+11或更高 -</span><small>If refine level is +11 or higher -</small></p>
-<p>• <span class="zh" lang="zh-CN">将冷却时间减少2.5秒.</span><small>Reduces cooldown by 2.5 seconds.</small></p>
-<p>• <span class="zh" lang="zh-CN">将可变的铸造时间减少30%。</span><small>Reduces variable casting time by 30%.</small></p>
-<p>• <span class="zh" lang="zh-CN">如果头盔被Temperal Jewel(Int)lv.3魔法所迷惑,每2个精制级的伤害增加10%。</span><small>If helmet is enchanted with 29683.png Temporal Jewel (Int) lv.3, increases damage by 10% for every 2 refine levels.</small></p>
+<p>• <span class="zh" lang="zh-CN">将冷却时间减少2.5秒。</span><small>Reduces cooldown by 2.5 seconds.</small></p>
+<p>• <span class="zh" lang="zh-CN">将可变的咏唱时间减少30%。</span><small>Reduces variable casting time by 30%.</small></p>
+<p>• <span class="zh" lang="zh-CN">如果头盔被施放了“时间宝石”效果（智力等级为3），那么每提升2级“精炼等级”，伤害就会增加10%。</span><small>If helmet is enchanted with 29683.png Temporal Jewel (Int) lv.3, increases damage by 10% for every 2 refine levels.</small></p>
 <h4><span class="zh" lang="zh-CN">武器</span><small>Weapon</small></h4>
 <p>• <span class="zh" lang="zh-CN">骄傲石 [2]</span><small>640005.png Pride Stone [2]</small></p>
 <p>• <span class="zh" lang="zh-CN">中性与水魔法伤害+15%</span><small>Neutral and Water Magic damage +15%</small></p>
-<p>• <span class="zh" lang="zh-CN">当被精炼到+7或更高时,彗星和杰克·弗罗斯特会伤害+10%.</span><small>When refined to +7 or higher, Comet and Jack Frost damage +10%.</small></p>
-<p>• <span class="zh" lang="zh-CN">当被精制到+9或更高时,彗星冷却时间 - 10秒,杰克霜冷却时间 - 1.5秒.</span><small>When refined to +9 or higher, Comet cooldown -10 sec., Jack Frost cooldown -1.5 sec.</small></p>
-<p>• <span class="zh" lang="zh-CN">当被精炼到+11或更高时,额外彗星和杰克·弗罗斯特会伤害+20%.</span><small>When refined to +11 or higher, Additional Comet and Jack Frost damage +20%.</small></p>
+<p>• <span class="zh" lang="zh-CN">当被精炼到+7或更高时，彗星和杰克·弗罗斯特会伤害+10%.</span><small>When refined to +7 or higher, Comet and Jack Frost damage +10%.</small></p>
+<p>• <span class="zh" lang="zh-CN">当被精制到+9或更高时，彗星冷却时间 - 10秒，杰克霜冷却时间 - 1.5秒。</span><small>When refined to +9 or higher, Comet cooldown -10 sec., Jack Frost cooldown -1.5 sec.</small></p>
+<p>• <span class="zh" lang="zh-CN">当被精炼到+11或更高时，额外彗星和杰克·弗罗斯特会伤害+20%.</span><small>When refined to +11 or higher, Additional Comet and Jack Frost damage +20%.</small></p>
 <h2><span class="zh" lang="zh-CN">更新记录</span><small>Changelog</small></h2>
-<p>• October 13th, 2022</p>
+<p>• <span class="zh" lang="zh-CN">2022年10月13日</span><small>October 13th, 2022</small></p>
 <p>• <span class="zh" lang="zh-CN">技能从自我中心重修到目标中心</span><small>Skill reworked from Self centered to Targetted.</small></p>
 <p>• <span class="zh" lang="zh-CN">低调的AoE。</span><small>Lowered AoE.</small></p>
 <p>• <span class="zh" lang="zh-CN">不再冻结目标。</span><small>No longer freezes target.</small></p>
-<p>• <span class="zh" lang="zh-CN">改善损伤.</span><small>Improved damage.</small></p>
-<p>• <span class="zh" lang="zh-CN">添加的 冷却时间 数据</span><small>Added cooldown</small></p>
-<h2>Illustrations</h2>
+<p>• <span class="zh" lang="zh-CN">改善伤害。</span><small>Improved damage.</small></p>
+<p>• <span class="zh" lang="zh-CN">添加的冷却时间数据</span><small>Added cooldown</small></p>
+<h2><span class="zh" lang="zh-CN">配图</span><small>Illustrations</small></h2>
 <img loading="lazy" src="../../assets/iro/8a29e51ba901dab98e5b73e5972f04b3ef472caaca77c843dec1fb3d9319265b.png" alt="" title="">
 <img loading="lazy" src="../../assets/iro/d80f73c578200265ba7010340f449f9ce85d2a04074f958b066fe47c70245a4c.gif" alt="" title="">
 <img loading="lazy" src="../../assets/iro/b7790649c63aec1ebc00604ea6d2860d74f9d5939af59584303520dc53fc37b5.png" alt="410129.png" title="Equipment Sets">

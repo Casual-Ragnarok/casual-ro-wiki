@@ -1,23 +1,26 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Renewal · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>复兴版本 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.Renewal">返回离线攻略 / Guide</a><h1>Renewal</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/Renewal">Source</a> · Revision 37656 · <a href="https://irowiki.org/wiki/Renewal?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<header><a href="../../guides.html?id=iro.link.Renewal">返回攻略</a><h1><span class="zh">复兴版本</span><small>Renewal</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/Renewal">原文</a> · 修订号 37656 · <a href="https://irowiki.org/wiki/Renewal?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
 <h2><span class="zh" lang="zh-CN">概述</span><small>Overview</small></h2>
-<p><span class="zh" lang="zh-CN">更新是全系统对《拉格纳罗克在线》的全面修改。 Stats,技能,EXP,等级限制,魔物放置等力学都经过修改. 三级工作也增加了,使得玩家能够突破游戏开始以来有效的Base 等级限制99.</span><small>Renewal is a comprehensive system-wide revamp of Ragnarok Online. Stats, Skills, EXP, Level limits, monster placement and other mechanics are all modified. Third Class jobs are also added, allowing players to break the Base Level limit of 99 in effect since the game&#x27;s inception.</small></p>
+<p><span class="zh" lang="zh-CN">更新是全系统对《拉格纳罗克在线》的全面修改。Stats,技能，EXP,等级限制，魔物放置等力学都经过修改。三级工作也增加了，使得玩家能够突破游戏开始以来有效的基础等级限制99.</span><small>Renewal is a comprehensive system-wide revamp of Ragnarok Online. Stats, Skills, EXP, Level limits, monster placement and other mechanics are all modified. Third Class jobs are also added, allowing players to break the Base Level limit of 99 in effect since the game&#x27;s inception.</small></p>
 <p><span class="zh" lang="zh-CN">更新目前可在多个服务器上播放 :</span><small>Renewal is currently playable on several servers:</small></p>
-<p>• <span class="zh" lang="zh-CN">jRO - Implemented on in July 6, 2010. 在jRO玩家的收视不佳后,更新被撤回,此后随着jRO的特定修改而重新执行.</span><small>jRO - Implemented on in July 6, 2010. After poor reception by jRO players, the update was withdrawn and has since been reimplemented with jRO-specific changes.</small></p>
-<p>• <span class="zh" lang="zh-CN">Unimplemented: 经验 Points / New 魔物 Spawns / 3rd class 转职 任务 / Eden group(in jRO,&quot;Adventurer&#x27;s Academy&quot;) / Over Enchant System and etc.</span><small>Unimplemented: Experience Points / New Monster Spawns / 3rd class job change quest / Eden group(in jRO,&quot;Adventurer&#x27;s Academy&quot;) / Over Enchant System and etc.</small></p>
-<p>• pRO - In early September 2010, renewal was added to Sakray, but was under closed testing until two weeks later. On October 13, 2010, renewal was officially opened on the commercial servers: Valkyrie, Valhalla, and New Chaos.</p>
-<p>• iRO - In early September 2010, iRO opened a new server Yggdrasil to test the renewal content. Yggdrasil opened as a premium server on October 7. Renewal was implemented on Ymir on October 14, and Valkyrie on October 21.</p>
-<p>• <span class="zh" lang="zh-CN">idRO - idRO网站宣布第13.3集:更新与埃尔迪卡斯特斯. Renewal will be implemented on all idRO servers on December 15, 2010 including El Dicastes.</span><small>idRO - idRO website has announced episode 13.3 : Renewal and El Dicastes. Renewal will be implemented on all idRO servers on December 15, 2010 including El Dicastes.</small></p>
-<p>• aRO - On September 21, 2011, aRO updated to renewal from episode 9.</p>
-<p>• bRO - On February 18, 2011, bRO announced the opening of the servers in the renewal system, after a delay of two days, reporting difficulties in implementing, announced in a statement on February 16.</p>
-<p>• ruRO - On September 1, 2011, ruRO started closed testing. On October 5, 2011 was opened renewal new server Phoenix. Server Chaos has no been updated.</p>
-<p>• fRO - On June 27, 2012, fRO implemented the Renewal Update on the main server.</p>
+<p>• <span class="zh" lang="zh-CN">jRO - Implemented on in July 6, 2010. 在jRO玩家的收视不佳后，更新被撤回，此后随着jRO的特定修改而重新执行。</span><small>jRO - Implemented on in July 6, 2010. After poor reception by jRO players, the update was withdrawn and has since been reimplemented with jRO-specific changes.</small></p>
+<p>• <span class="zh" lang="zh-CN">未实现的功能：经验值/新出现的魔物/3rd类职业转换任务/伊甸园团队（位于jRO中的“冒险者学院”）/过度魔法系统等等。</span><small>Unimplemented: Experience Points / New Monster Spawns / 3rd class job change quest / Eden group(in jRO,&quot;Adventurer&#x27;s Academy&quot;) / Over Enchant System and etc.</small></p>
+<p>• <span class="zh" lang="zh-CN">菲律宾服于 2010 年 9 月初在萨克雷测试服加入复兴版，先进行两周封闭测试。2010 年 10 月 13 日，瓦尔基里、瓦尔哈拉和新混沌三个正式服开放复兴版。</span><small>pRO - In early September 2010, renewal was added to Sakray, but was under closed testing until two weeks later. On October 13, 2010, renewal was officially opened on the commercial servers: Valkyrie, Valhalla, and New Chaos.</small></p>
+<p>• <span class="zh" lang="zh-CN">国际服于 2010 年 9 月初开设世界树服测试复兴版内容。世界树服于 10 月 7 日转为付费服。伊米尔服和瓦尔基里服分别于 10 月 14 日和 10 月 21 日实装复兴版。</span><small>iRO - In early September 2010, iRO opened a new server Yggdrasil to test the renewal content. Yggdrasil opened as a premium server on October 7. Renewal was implemented on Ymir on October 14, and Valkyrie on October 21.</small></p>
+<p>• <span class="zh" lang="zh-CN">印尼服官网宣布第 13.3 章将同步推出复兴版与艾尔迪卡斯特。所有印尼服服务器定于 2010 年 12 月 15 日更新。</span><small>idRO - idRO website has announced episode 13.3 : Renewal and El Dicastes. Renewal will be implemented on all idRO servers on December 15, 2010 including El Dicastes.</small></p>
+<p>• <span class="zh" lang="zh-CN">aRO 于 2011 年 9 月 21 日从第 9 章更新为复兴版。</span><small>aRO - On September 21, 2011, aRO updated to renewal from episode 9.</small></p>
+<p>• <span class="zh" lang="zh-CN">巴西服在 2011 年 2 月 16 日的公告中称实装遇到困难，推迟两天后，于 2011 年 2 月 18 日宣布开放复兴版服务器。</span><small>bRO - On February 18, 2011, bRO announced the opening of the servers in the renewal system, after a delay of two days, reporting difficulties in implementing, announced in a statement on February 16.</small></p>
+<p>• <span class="zh" lang="zh-CN">俄罗斯服于 2011 年 9 月 1 日开始封闭测试，2011 年 10 月 5 日开放复兴版新服凤凰。混沌服未更新。</span><small>ruRO - On September 1, 2011, ruRO started closed testing. On October 5, 2011 was opened renewal new server Phoenix. Server Chaos has no been updated.</small></p>
+<p>• <span class="zh" lang="zh-CN">法国服于 2012 年 6 月 27 日在正式服实装复兴版。</span><small>fRO - On June 27, 2012, fRO implemented the Renewal Update on the main server.</small></p>
 <h2><span class="zh" lang="zh-CN">外部链接</span><small>External Links</small></h2>
 <p>• <span class="zh" lang="zh-CN">更新更改列表</span><small>List of Renewal Changes</small></p>
-<p>• <span class="zh" lang="zh-CN">三级的 概览</span><small>Overview of Third Classes</small></p>
+<p>• <span class="zh" lang="zh-CN">三级的概览</span><small>Overview of Third Classes</small></p>
 </html>

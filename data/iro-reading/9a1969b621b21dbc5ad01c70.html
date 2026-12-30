@@ -1,96 +1,99 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ATK · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>物理攻击力 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.ATK">返回离线攻略 / Guide</a><h1>ATK</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/ATK">Source</a> · Revision 78910 · <a href="https://irowiki.org/wiki/ATK?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<header><a href="../../guides.html?id=iro.link.ATK">返回攻略</a><h1><span class="zh">物理攻击力</span><small>ATK</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/ATK">原文</a> · 修订号 78910 · <a href="https://irowiki.org/wiki/ATK?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
 <h2><span class="zh" lang="zh-CN">概述</span><small>Overview</small></h2>
-<p><span class="zh" lang="zh-CN">ATK是将实际损害的总输出量计入攻击或技能中. 它分为五个部分:StatusATK、WorldATK、ExtraATK、MasteryATK和BuffATK。</span><small>ATK is the total physical damage output before factoring in Attacks or Skills. It is broken into five parts: StatusATK, WeaponATK, ExtraATK, MasteryATK, and BuffATK. /</small></p>
-<p><span class="zh" lang="zh-CN">计算 注:游戏中实际不存在十进制,因此每一次计算立即四舍五入(底). 对于可读性,地板()不写在公式中. 查看示例, 请检查地板示例</span><small>Calculation Note: Decimals do not actually exist in the game, so every calculation is immediately rounded down (floored). For readability, floor() is not written in the formulas. To see an example, check the Flooring Example</small></p>
+<p><span class="zh" lang="zh-CN">ATK表示的是在考虑攻击或技能的影响之前，武器所造成的总物理伤害。这一数值可以分为五部分：状态伤害、武器伤害、额外伤害、熟练度伤害以及增益效果带来的伤害。/</span><small>ATK is the total physical damage output before factoring in Attacks or Skills. It is broken into five parts: StatusATK, WeaponATK, ExtraATK, MasteryATK, and BuffATK. /</small></p>
+<p><span class="zh" lang="zh-CN">计算注:游戏中实际不存在十进制，因此每一次计算立即四舍五入(底). 对于可读性，地板()不写在公式中。查看示例，请检查地板示例</span><small>Calculation Note: Decimals do not actually exist in the game, so every calculation is immediately rounded down (floored). For readability, floor() is not written in the formulas. To see an example, check the Flooring Example</small></p>
 <h2><span class="zh" lang="zh-CN">状态</span><small>StatusATK</small></h2>
-<p><span class="zh" lang="zh-CN">这来源于玩家的Base 等级,Str,Dex和Luk,除非玩家使用Mild Wind,否则这始终被认为是中立属性.</span><small>This is derived from the player&#x27;s Base Level, Str, Dex, and Luk. This is always considered as Neutral property unless the player uses Mild Wind.</small></p>
+<p><span class="zh" lang="zh-CN">这一属性是根据玩家的基础等级、力量、敏捷和运气来决定的。这一属性通常被视为中性属性，除非玩家使用了“轻微风”技能。</span><small>This is derived from the player&#x27;s Base Level, Str, Dex, and Luk. This is always considered as Neutral property unless the player uses Mild Wind.</small></p>
 <h3><span class="zh" lang="zh-CN">公式</span><small>Formula</small></h3>
-<p>StatusATK = (BaseLevel ÷ 4) + Str + (Dex ÷ 5) + (Luk ÷ 3)</p>
-<p><span class="zh" lang="zh-CN">当使用弓,枪,乐器或鞭子时.</span><small>When using a Bow, Gun, Instrument or Whip.</small></p>
-<p>StatusATK = (BaseLevel ÷ 4) + (Str ÷ 5) + Dex + (Luk ÷ 3)</p>
+<p><span class="zh" lang="zh-CN">素质攻击力 = (基础等级 ÷ 4) + Str + (Dex ÷ 5) + (Luk ÷ 3)</span><small>StatusATK = (BaseLevel ÷ 4) + Str + (Dex ÷ 5) + (Luk ÷ 3)</small></p>
+<p><span class="zh" lang="zh-CN">当使用弓，枪，乐器或鞭子时。</span><small>When using a Bow, Gun, Instrument or Whip.</small></p>
+<p><span class="zh" lang="zh-CN">StatusATK = (基础等级 ÷ 4) + (力量 ÷ 5) + 敏捷 + (幸运度 ÷ 3)</span><small>StatusATK = (BaseLevel ÷ 4) + (Str ÷ 5) + Dex + (Luk ÷ 3)</small></p>
 <h2><span class="zh" lang="zh-CN">武器</span><small>WeaponATK</small></h2>
-<p><span class="zh" lang="zh-CN">由玩家装备的武器和Str或Dex根据武器类型而衍生而来. 差异, StatBonus, 和超级Bonus 不显示在状态窗口中 。</span><small>This is derived from a player&#x27;s equiped Weapon and Str or Dex depending on your weapon type. Variance, StatBonus, and OverUpgradeBonus is not shown in the Status Window.</small></p>
+<p><span class="zh" lang="zh-CN">这一数值是根据玩家所携带的武器类型来确定的，具体数值取决于所使用的武器类型。在状态窗口中，并不显示“Variance”、“StatBonus”以及“OverUpgradeBonus”这些数值。</span><small>This is derived from a player&#x27;s equiped Weapon and Str or Dex depending on your weapon type. Variance, StatBonus, and OverUpgradeBonus is not shown in the Status Window.</small></p>
 <h3><span class="zh" lang="zh-CN">公式</span><small>Formula</small></h3>
-<p><span class="zh" lang="zh-CN">武器ATK=(Base武器损坏+差异+StatBonus+精细Bonus+超级Bonus)×大小Penalty.</span><small>WeaponATK = (BaseWeaponDamage + Variance + StatBonus + RefinementBonus + OverUpgradeBonus) × SizePenalty</small></p>
+<p><span class="zh" lang="zh-CN">武器ATK=(Base武器伤害+差异+StatBonus+精细Bonus+超级Bonus)×大小Penalty.</span><small>WeaponATK = (BaseWeaponDamage + Variance + StatBonus + RefinementBonus + OverUpgradeBonus) × SizePenalty</small></p>
 <p>• <span class="zh" lang="zh-CN">差额</span><small>Variance</small></p>
 <p><span class="zh" lang="zh-CN">差异=±0.05×武器级×基地武器</span><small>Variance = ± 0.05 × WeaponLevel × BaseWeaponDamage</small></p>
 <p><span class="zh" lang="zh-CN">示例: 等级 4 武器有0.05 * 4 = 20%的差值. 这意味着等级 4武器可以比其基础破坏值少20%或多20%. 对于100个基础伤害的武器,这相当于20%* 100=20个损伤差异。 所以对于每次命中,玩家实际上都会处理80到120之间的随机损伤. 最大功率将破坏差异设为最高,因此每一次命中将处理120个破坏.</span><small>Example: A level 4 weapon have a 0.05 * 4 = 20% variance. This means a level 4 weapon can do 20% less or 20% more than its base damage value. For a weapon with 100 base damage, this translate to 20% * 100 = 20 damage variance. So for each hit, the player will actually deal a random damage between 80 and 120. Power Maximize will set the damage variance to the highest, so each hit will deal 120 damage.</small></p>
 <p>• <span class="zh" lang="zh-CN">斯塔特博纳斯</span><small>StatBonus</small></p>
-<p><span class="zh" lang="zh-CN">属性加成 = BaseWeaponDamage × Str ÷ 200</span><small>StatBonus = BaseWeaponDamage × Str ÷ 200</small></p>
-<p><span class="zh" lang="zh-CN">奖金是伪元素的</span><small>This bonus is pseudo-elemental</small></p>
-<p>• <span class="zh" lang="zh-CN">使用弓形,枪形,仪表或鞭形时的StatBonus.</span><small>StatBonus when using a Bow, Gun, Instrument or Whip.</small></p>
-<p><span class="zh" lang="zh-CN">属性加成 = BaseWeaponDamage × Dex ÷ 200</span><small>StatBonus = BaseWeaponDamage × Dex ÷ 200</small></p>
-<p><span class="zh" lang="zh-CN">奖金是伪元素的</span><small>This bonus is pseudo-elemental</small></p>
-<p>• <span class="zh" lang="zh-CN">改进Bonus和超级Bonus</span><small>RefinementBonus and OverUpgradeBonus</small></p>
+<p><span class="zh" lang="zh-CN">StatBonus = 基础武器伤害 × 力量值 ÷ 200</span><small>StatBonus = BaseWeaponDamage × Str ÷ 200</small></p>
+<p><span class="zh" lang="zh-CN">加成是伪元素的</span><small>This bonus is pseudo-elemental</small></p>
+<p>• <span class="zh" lang="zh-CN">使用弓、枪、乐器或鞭子时可以获得奖励。</span><small>StatBonus when using a Bow, Gun, Instrument or Whip.</small></p>
+<p><span class="zh" lang="zh-CN">StatBonus = 基础武器伤害 × 敏捷值 ÷ 200</span><small>StatBonus = BaseWeaponDamage × Dex ÷ 200</small></p>
+<p><span class="zh" lang="zh-CN">加成是伪元素的</span><small>This bonus is pseudo-elemental</small></p>
+<p>• <span class="zh" lang="zh-CN">优化奖励和升级奖励</span><small>RefinementBonus and OverUpgradeBonus</small></p>
 <p>• <span class="zh" lang="zh-CN">见&quot;精益效应&quot;.</span><small>See Refinement Effects.</small></p>
 <p>• <span class="zh" lang="zh-CN">大小大小</span><small>SizePenalty</small></p>
 <p>• <span class="zh" lang="zh-CN">见大小表。</span><small>See Size Table.</small></p>
 <h2><span class="zh" lang="zh-CN">外加电源</span><small>ExtraATK</small></h2>
-<p><span class="zh" lang="zh-CN">这是指EquipATK、ConceplectatK、AmuncletatK和PseudoBuffatK的总和。 虽然炮弹被认为是弹药,但并没有被添加到弹药ATK.</span><small>This refers to sum of EquipATK, ConsumableATK, AmmunitionATK, and PseudoBuffATK. While Cannon Balls are considered Ammunition, they are not added to AmmunitionATK.</small></p>
+<p><span class="zh" lang="zh-CN">这是指EquipATK、ConceplectatK、AmuncletatK和PseudoBuffatK的总和。虽然炮弹被认为是弹药，但并没有被添加到弹药ATK.</span><small>This refers to sum of EquipATK, ConsumableATK, AmmunitionATK, and PseudoBuffATK. While Cannon Balls are considered Ammunition, they are not added to AmmunitionATK.</small></p>
 <h3><span class="zh" lang="zh-CN">公式</span><small>Formula</small></h3>
-<p><span class="zh" lang="zh-CN">ExtraATK = (设备+消耗性ATK + 弹药ATK + PseudoBuffATK)</span><small>ExtraATK = (EquipATK + ConsumableATK + AmmunitionATK + PseudoBuffATK)</small></p>
+<p><span class="zh" lang="zh-CN">ExtraATK = (装备攻击力 + 消耗性物品攻击力 + 弹药攻击力 + 伪增益效果攻击力)</span><small>ExtraATK = (EquipATK + ConsumableATK + AmmunitionATK + PseudoBuffATK)</small></p>
 <h2>P.ATK</h2>
-<p><span class="zh" lang="zh-CN">P.ATK是最后乘数,适用于上面所有ATK计算.</span><small>P.ATK is a final multiplier that applies to all the ATK calculation above.</small></p>
+<p><span class="zh" lang="zh-CN">P.ATK是最后乘数，适用于上面所有ATK计算。</span><small>P.ATK is a final multiplier that applies to all the ATK calculation above.</small></p>
 <h2><span class="zh" lang="zh-CN">掌握者</span><small>MasteryATK</small></h2>
-<p><span class="zh" lang="zh-CN">这是一种特殊的ATK,没有元素属性. 这款ATK主要来自被动技能,如野兽班恩,卡塔大师,马多加尔许可证,加特林热,以及武器研究;此外,任何用星星的角 #1000防御的武器也会提供额外的MasteryATK.</span><small>This is a special kind of ATK that has no elemental properties. This ATK mostly comes from Passive Skills such as Beast Bane, Katar Mastery, Madogear License, Gatling Fever, and Weaponry Research; also, any weapons Forged with Star Crumbs will also provide additional MasteryATK.</small></p>
+<p><span class="zh" lang="zh-CN">这是一种特殊的ATK,没有元素属性。这款ATK主要来自被动技能，如野兽班恩，卡塔大师，马多加尔许可证，加特林热，以及武器研究；此外，任何用星星的角 #1000防御的武器也会提供额外的MasteryATK.</span><small>This is a special kind of ATK that has no elemental properties. This ATK mostly comes from Passive Skills such as Beast Bane, Katar Mastery, Madogear License, Gatling Fever, and Weaponry Research; also, any weapons Forged with Star Crumbs will also provide additional MasteryATK.</small></p>
 <h2><span class="zh" lang="zh-CN">贝法特克</span><small>BuffATK</small></h2>
-<p><span class="zh" lang="zh-CN">这是一种特殊的ATK,没有元素属性. 这个ATK主要来自技能,如Camouflage. 注意,尽管一些布法如Impostio Manus,Odin的动力,和Shield Spell都是布法,但奇怪的表现却反而是ExtraATK.</span><small>This is a special kind of ATK that has no elemental properties. This ATK mostly comes from Skills such as Camouflage. Note that even though some buffs like Impositio Manus, Odin&#x27;s Power, and Shield Spell are buffs, they strangely behave as ExtraATK instead.</small></p>
+<p><span class="zh" lang="zh-CN">这是一种特殊的攻击力，它没有任何元素属性。这种攻击力主要来自于诸如“伪装”这样的技能。需要注意的是，虽然像“手之强化”、“奥丁的力量”以及“护盾法术”这样的增益效果确实具有增益作用，但它们实际上却表现为额外的攻击力。</span><small>This is a special kind of ATK that has no elemental properties. This ATK mostly comes from Skills such as Camouflage. Note that even though some buffs like Impositio Manus, Odin&#x27;s Power, and Shield Spell are buffs, they strangely behave as ExtraATK instead.</small></p>
 <h2><span class="zh" lang="zh-CN">乘数</span><small>Multipliers</small></h2>
-<p><span class="zh" lang="zh-CN">这些指特定术语的增减百分比。 附加的 ATK 已获得的值不显示在状态窗口中 。</span><small>These refer to increasing/decreasing specific terms by a percentage. Additional ATK gained is not shown in the Status Window.</small></p>
+<p><span class="zh" lang="zh-CN">这些指特定术语的增减百分比。附加的 ATK 已获得的值不显示在状态窗口中。</span><small>These refer to increasing/decreasing specific terms by a percentage. Additional ATK gained is not shown in the Status Window.</small></p>
 <h3><span class="zh" lang="zh-CN">A组</span><small>Group A</small></h3>
-<p><span class="zh" lang="zh-CN">此乘数没有元素属性, 该乘数仅适用于WorldATK和ExtraATK.</span><small>This multiplier has no elemental properties. This multiplier is applicable only to WeaponATK and ExtraATK.</small></p>
+<p><span class="zh" lang="zh-CN">此乘数没有元素属性。此乘数仅适用于武器ATK 和 ExtraATK。</span><small>This multiplier has no elemental properties. This multiplier is applicable only to WeaponATK and ExtraATK.</small></p>
 <p><span class="zh" lang="zh-CN">公式使用法 :</span><small>Formula Usage:</small></p>
 <p><span class="zh" lang="zh-CN">(武器+外接) × ATK 倍增机</span><small>(WeaponATK + ExtraATK) × ATKMultiplier</small></p>
-<p>• <span class="zh" lang="zh-CN">只有ATK 倍数器符合这个级别。 它在 道具 描述中和EP 15.2 之后的一些项目中写为 ATK% 。</span><small>Only ATKMultiplier fits this tier. It is written as ATK% in item descriptions and in some items after EP 15.2.</small></p>
-<p>• <span class="zh" lang="zh-CN">此维基语录将将其作为 ATK% 用于 道具 描述 。</span><small>This wiki will refer to it as ATK% for item descriptions.</small></p>
-<p>• <span class="zh" lang="zh-CN">这种乘数不与B组的乘数堆叠在一起.</span><small>This multiplier does not stack with multipliers in Group B.</small></p>
+<p>• <span class="zh" lang="zh-CN">只有ATK 倍数器符合这个级别。它在道具描述中和EP 15.2 之后的一些项目中写为 ATK%。</span><small>Only ATKMultiplier fits this tier. It is written as ATK% in item descriptions and in some items after EP 15.2.</small></p>
+<p>• <span class="zh" lang="zh-CN">此维基语录将将其作为 ATK% 用于道具描述。</span><small>This wiki will refer to it as ATK% for item descriptions.</small></p>
+<p>• <span class="zh" lang="zh-CN">这种乘数不与B组的乘数堆叠在一起。</span><small>This multiplier does not stack with multipliers in Group B.</small></p>
 <p>• <span class="zh" lang="zh-CN">请检查示例计算。</span><small>Check Example Calculations for an example.</small></p>
 <h3><span class="zh" lang="zh-CN">B组</span><small>Group B</small></h3>
 <p><span class="zh" lang="zh-CN">这些乘数仅适用于武器ATK和ExtraATK.</span><small>These multipliers are applicable only to WeaponATK and ExtraATK.</small></p>
 <p><span class="zh" lang="zh-CN">公式使用法 :</span><small>Formula Usage:</small></p>
-<p>(WeaponATK + ExtraATK) × (1 + RaceMultiplier) × (1 + SizeMultiplier) × (1 + TargetPropertyMultiplier) × (EDPMultiplier) × (1 + ClassMultiplier) × (1 + MonsterMultiplier)</p>
-<p>• <span class="zh" lang="zh-CN">减员,减员,减级,减员,减资财产,按此具体顺序执行.</span><small>SizeReduction, RaceReduction, ClassReduction, PropertyReduction are applied in this particular order.</small></p>
-<p>• <span class="zh" lang="zh-CN">注意:可悲的是iRO的道具描述,称ATK%不能澄清它是ATK多倍机还是类多倍机. 然而,它们被贴上适当的标签,在jRO,twRO,bRO,thRO和kRO中.</span><small>Note: Sadly iRO&#x27;s item descriptions that say ATK% do not clarify if it&#x27;s ATKMultiplier or ClassMultiplier. However, they are properly labeled in jRO, twRO, bRO, thRO and kRO.</small></p>
+<p><span class="zh" lang="zh-CN">（武器攻击力 + 额外攻击力）× （1 + 种族加成）× （1 + 体型加成）× （1 + 目标属性加成）× （EDPM加成）× （1 + 职业加成）× （1 + 怪物等级加成）</span><small>(WeaponATK + ExtraATK) × (1 + RaceMultiplier) × (1 + SizeMultiplier) × (1 + TargetPropertyMultiplier) × (EDPMultiplier) × (1 + ClassMultiplier) × (1 + MonsterMultiplier)</small></p>
+<p>• <span class="zh" lang="zh-CN">减员，减员，减级，减员，减资财产，按此具体顺序执行。</span><small>SizeReduction, RaceReduction, ClassReduction, PropertyReduction are applied in this particular order.</small></p>
+<p>• <span class="zh" lang="zh-CN">注意: 可悲的是，iRO 的项目描述称 ATK% 无法澄清它是 ATK 倍增机还是类倍增机。然而，它们被正确标记为 jRO、twRO、bRO、tRO 和 kRO。</span><small>Note: Sadly iRO&#x27;s item descriptions that say ATK% do not clarify if it&#x27;s ATKMultiplier or ClassMultiplier. However, they are properly labeled in jRO, twRO, bRO, thRO and kRO.</small></p>
 <h2><span class="zh" lang="zh-CN">最后确定</span><small>Finalizing</small></h2>
-<p><span class="zh" lang="zh-CN">这是指将最后的触摸放在ATK计算上,以产生一个值,准备用于攻击或技能. .</span><small>This refers to putting the final touches to the ATK calculation to produce a value ready for Attacks or Skills. /</small></p>
+<p><span class="zh" lang="zh-CN">这是指将最后的触摸放在ATK计算上，以产生一个值，准备用于攻击或技能. .</span><small>This refers to putting the final touches to the ATK calculation to produce a value ready for Attacks or Skills. /</small></p>
 <h3><span class="zh" lang="zh-CN">公式</span><small>Formula</small></h3>
 <p><span class="zh" lang="zh-CN">攻击力 ATK = {(StatusATK × 2) + [(GroupA) + (GroupB)] × (ElementalAdvantage) × (Elemental_Resist_Reduction_Bonus*)} × (1 + P.ATK ÷ 100) + MasteryATK + BuffATK</span><small>ATK = {(StatusATK × 2) + [(GroupA) + (GroupB)] × (ElementalAdvantage) × (Elemental_Resist_Reduction_Bonus*)} × (1 + P.ATK ÷ 100) + MasteryATK + BuffATK</small></p>
 <p><span class="zh" lang="zh-CN">温暖的风</span><small>Mild Wind</small></p>
 <p><span class="zh" lang="zh-CN">攻击力 ATK = {(StatusATK × ElementalAdvantage × 2) + [(GroupA) + (GroupB)] × (ElementalAdvantage) × (Elemental_Resist_Reduction_Bonus*)} × (1 + P.ATK ÷ 100) + MasteryATK + BuffATK</span><small>ATK = {(StatusATK × ElementalAdvantage × 2) + [(GroupA) + (GroupB)] × (ElementalAdvantage) × (Elemental_Resist_Reduction_Bonus*)} × (1 + P.ATK ÷ 100) + MasteryATK + BuffATK</small></p>
 <p>• <span class="zh" lang="zh-CN">* 风光印象、彗星等</span><small>*Venom Impression, Comet, etc</small></p>
 <h2><span class="zh" lang="zh-CN">备注</span><small>Notes</small></h2>
-<p>• <span class="zh" lang="zh-CN">EquipATK,见白蚁卡片 #4043或兽人战士宠物蛋 #9017.</span><small>EquipATK, See Andre Card or Orc Warrior Egg.</small></p>
-<p>• <span class="zh" lang="zh-CN">ConclemableATK,见炭烤章鱼 #12646.</span><small>ConsumableATK, See Poring Pretzel.</small></p>
+<p>• <span class="zh" lang="zh-CN">EquipATK，参见白蚁卡片或兽人战士宠物蛋。</span><small>EquipATK, See Andre Card or Orc Warrior Egg.</small></p>
+<p>• <span class="zh" lang="zh-CN">可消耗攻击力，参见“炭烤章鱼”。</span><small>ConsumableATK, See Poring Pretzel.</small></p>
 <p>• <span class="zh" lang="zh-CN">弹药ATK,见弹药。</span><small>AmmunitionATK, See Ammunition.</small></p>
-<p>• <span class="zh" lang="zh-CN">PseudoBuffATK,见 Striking 或 Occult 撞击效应项目,如 破甲短锥 #13017 和 魔剑士 达纳托斯的记忆卡片 #4399 。</span><small>PseudoBuffATK, See Striking or Occult Impaction effect items like Ice Pick and Memory of Thanatos Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">ATK 倍数器, 见 Mettle 游戏或恶性 Cookie 卡</span><small>ATKMultiplier, See Mettle Enchant or Vicious Cookie Card</small></p>
-<p>• <span class="zh" lang="zh-CN">种族倍增器,见海葵卡片 #4035.</span><small>RaceMultiplier, See Hydra Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">大小乘法,见邪骸矿工卡片 #4092.</span><small>SizeMultiplier, See Skeleton Worker Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">目标 Property 倍增机,见螃蟹卡片 #4049.</span><small>TargetPropertyMultiplier, See Vadon Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">怪物多倍机,见犬妖首领卡片 #4291.</span><small>MonsterMultiplier, See Kobold Leader Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">类多倍式,见标示 #2644或深渊骑士卡片 #4140.</span><small>ClassMultiplier, See The Sign or Abysmal Knight Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">财产倍增器,见财产.</span><small>PropertyMultiplier, See Property.</small></p>
-<p>• <span class="zh" lang="zh-CN">赛车减员,见达拉蛙卡片 #4058.</span><small>RaceReduction, See Thara Frog Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">减号,见兽牙怪卡片 #4254.</span><small>SizeReduction, See Ogretooth Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">财产减少,见幽灵剑士卡片 #4133。</span><small>PropertyReduction, See Raydric Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">目标生产力减少,见塔塔丘卡片 #4442。</span><small>TargetPropertyReduction, See Tatacho Card.</small></p>
-<p>• <span class="zh" lang="zh-CN">彗星多倍机,见彗星.</span><small>CometAmpMultiplier, See Comet.</small></p>
-<p><span class="zh" lang="zh-CN">/ 伤害计算方法的下一步是用技能,临界,敌方防御等各种伤害乘数计算ATK值. 查看ATK与这些互动情况,查看攻击页面.</span><small>/ The next step in damage calculation method is to calculate the ATK value with various Damage multipliers like skill, critical, enemy defense, etc. To see how ATK interacts with those, check out the Attacks page.</small></p>
+<p>• <span class="zh" lang="zh-CN">伪增益效果，参见“打击”或“隐秘冲击”效果的道具，比如破甲短锥和魔剑士达纳托斯的记忆卡片。</span><small>PseudoBuffATK, See Striking or Occult Impaction effect items like Ice Pick and Memory of Thanatos Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">ATK 倍数器，见 Mettle 游戏或恶性 Cookie 卡</span><small>ATKMultiplier, See Mettle Enchant or Vicious Cookie Card</small></p>
+<p>• <span class="zh" lang="zh-CN">种族倍增器，见海葵卡片 #4035.</span><small>RaceMultiplier, See Hydra Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">大小乘法，见邪骸矿工卡片 #4092.</span><small>SizeMultiplier, See Skeleton Worker Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">TargetPropertyMultiplier，参见螃蟹卡片。</span><small>TargetPropertyMultiplier, See Vadon Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">怪物多倍机，见犬妖首领卡片 #4291.</span><small>MonsterMultiplier, See Kobold Leader Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">类多倍式，见标示 #2644或深渊骑士卡片 #4140.</span><small>ClassMultiplier, See The Sign or Abysmal Knight Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">属性倍增器，见属性。</span><small>PropertyMultiplier, See Property.</small></p>
+<p>• <span class="zh" lang="zh-CN">赛车减员，见达拉蛙卡片 #4058.</span><small>RaceReduction, See Thara Frog Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">减号，见兽牙怪卡片 #4254.</span><small>SizeReduction, See Ogretooth Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">财产减少，见幽灵剑士卡片 #4133。</span><small>PropertyReduction, See Raydric Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">目标生产力减少，见塔塔丘卡片 #4442。</span><small>TargetPropertyReduction, See Tatacho Card.</small></p>
+<p>• <span class="zh" lang="zh-CN">彗星多倍机，见彗星。</span><small>CometAmpMultiplier, See Comet.</small></p>
+<p><span class="zh" lang="zh-CN">/ 伤害计算方法的下一步是用技能，临界，敌方防御等各种伤害乘数计算ATK值。查看ATK与这些互动情况，查看攻击页面。</span><small>/ The next step in damage calculation method is to calculate the ATK value with various Damage multipliers like skill, critical, enemy defense, etc. To see how ATK interacts with those, check out the Attacks page.</small></p>
 <h3><span class="zh" lang="zh-CN">计算非分类 ATK%</span><small>Calculating nonClass ATK%</small></h3>
-<p><span class="zh" lang="zh-CN">感谢@Mayo 提供步进向导。 步骤1计算出你的实际损失。 建议解装武器(因此没有伤害差异)和大多数装备(使计算更加容易). 确保你从某个地方得到一些 Equip 攻击(Crown Cinnamorl Backpack is good for this). b. 攻击假人。 确保所看到的伤害与计算时的准确性(考虑到普隆德拉中的哑弹具有50个软def)</span><small>Thank you @Mayo for giving Step by Step guide. Step 1 Calculate your Actual Damage Exactly a. Recommended unequipping your weapon (so no damage variance) and most equips (makes calculation easier). Make sure you have some Equip Attack from somewhere (Crown Cinnamoroll Backpack is good for this). b. Attack dummy. Make sure the damage you see is exactly as calculated (taking into account that dummies in Prontera have a soft def of 50)</small></p>
-<p><span class="zh" lang="zh-CN">步骤2 配备任何带有大小乘数器的设备(其他乘数器是好的,只要它不是类ATK%) a. 推荐的地球暴君/老卡莫夫拉格刀疤/任何只有%的大小的东西. 用乘数计算伤害,并确保假人显示与计算相同的伤害.</span><small>Step 2 Equip anything with Size Multiplier (Other Multipliers are fine, as long as its not classATK%) a. Recommended Tyrant of Earth/Old Camoflage Scarf/Anything with just size %. Calculate damage with the multiplier and make sure dummy shows the same damage as calculations.</small></p>
-<p><span class="zh" lang="zh-CN">3步,装备道具,你试图找出a。 根据装备的道具的统计数据计算新的伤害,使用类攻击%. 攻击哑巴,检查假人是否显示与伤害计算相同的数字. 如果有, 很好, 道具 是类攻击% 。 如果伤害更高,那么就发生了一些错误,根据道具统计数据重新计算伤害。 如果伤害程度较低,道具很可能为ATK% b. 双检. 使用 ATK% 重新计算伤害 。 检查数字是否与杜米的伤害相符. 如果有,运气不好,道具是ATK%,如果没有的话,计算是错误的,再来一次。 替代:做同样的事情,但新计算, 让新计算处理所有计算。 然后用打人的方式交叉参照</span><small>Step 3 Equip the item you&#x27;re trying to figure out a. Calculate new damage based on the equipped item&#x27;s stats, using Class Attack %. Attack Dummy and check if dummy shows the same number as damage calculations. If yes, good, item is Class Attack %. If damage is higher, something has gone wrong, recalculate damage based on item stats. If damage is lower, item is likely ATK% b. Double check. Recalculate damage using ATK%. Check if numbers match damage to Dummy. If yes, bad luck, item is ATK%, if not, calculation was wrong, Do it again. Alternative: Do the same thing but in newcalc, and let newcalc handle all the calculations for you. Then cross reference by smacking dummy.</small></p>
+<p><span class="zh" lang="zh-CN">感谢 @Mayo 提供分步指南。第 1 步，算出实际伤害。先卸下武器以消除伤害浮动，再卸下大部分装备以简化计算。保留一件能提供装备攻击力的道具，例如皇冠大耳狗背包。攻击训练假人，核对实际伤害是否与计算值完全一致。注意普隆德拉假人的素质防御力为 50。</span><small>Thank you @Mayo for giving Step by Step guide. Step 1 Calculate your Actual Damage Exactly a. Recommended unequipping your weapon (so no damage variance) and most equips (makes calculation easier). Make sure you have some Equip Attack from somewhere (Crown Cinnamoroll Backpack is good for this). b. Attack dummy. Make sure the damage you see is exactly as calculated (taking into account that dummies in Prontera have a soft def of 50)</small></p>
+<p><span class="zh" lang="zh-CN">步骤2 配备任何带有大小乘数器的装备(其他乘数器是好的，只要它不是类ATK%) a. 推荐的地球暴君/老卡莫夫拉格刀疤/任何只有%的大小的东西。用乘数计算伤害，并确保假人显示与计算相同的伤害。</span><small>Step 2 Equip anything with Size Multiplier (Other Multipliers are fine, as long as its not classATK%) a. Recommended Tyrant of Earth/Old Camoflage Scarf/Anything with just size %. Calculate damage with the multiplier and make sure dummy shows the same damage as calculations.</small></p>
+<p><span class="zh" lang="zh-CN">3步，装备道具，你试图找出a。根据装备的道具的统计数据计算新的伤害，使用类攻击%. 攻击哑巴，检查假人是否显示与伤害计算相同的数字。如果有，很好，道具是类攻击%。如果伤害更高，那么就发生了一些错误，根据道具统计数据重新计算伤害。如果伤害程度较低，道具很可能为ATK% b. 双检。使用 ATK% 重新计算伤害。检查数字是否与杜米的伤害相符。如果有，运气不好，道具是ATK%,如果没有的话，计算是错误的，再来一次。替代:做同样的事情，但新计算，让新计算处理所有计算。然后用打人的方式交叉参照</span><small>Step 3 Equip the item you&#x27;re trying to figure out a. Calculate new damage based on the equipped item&#x27;s stats, using Class Attack %. Attack Dummy and check if dummy shows the same number as damage calculations. If yes, good, item is Class Attack %. If damage is higher, something has gone wrong, recalculate damage based on item stats. If damage is lower, item is likely ATK% b. Double check. Recalculate damage using ATK%. Check if numbers match damage to Dummy. If yes, bad luck, item is ATK%, if not, calculation was wrong, Do it again. Alternative: Do the same thing but in newcalc, and let newcalc handle all the calculations for you. Then cross reference by smacking dummy.</small></p>
 <h2><span class="zh" lang="zh-CN">示例计算</span><small>Example Calculations</small></h2>
 <h3><span class="zh" lang="zh-CN">下限示例</span><small>Flooring Example</small></h3>
-<p>[(BaseLevel ÷ 4) + Str + (Dex ÷ 5)]</p>
+<p><span class="zh" lang="zh-CN">[(基础等级 ÷ 4) + STR + (DEX ÷ 5)]</span><small>[(BaseLevel ÷ 4) + Str + (Dex ÷ 5)]</small></p>
 <p><span class="zh" lang="zh-CN">实际计算为/</span><small>is actually calculated as /</small></p>
-<p>floor[floor(floor(BaseLevel ÷ 4) + Str) + floor(Dex ÷ 5)]</p>
+<p><span class="zh" lang="zh-CN">向下取整[向下取整(向下取整(基础等级 ÷ 4) + Str) + 向下取整(Dex ÷ 5)]</span><small>floor[floor(floor(BaseLevel ÷ 4) + Str) + floor(Dex ÷ 5)]</small></p>
 <h3><span class="zh" lang="zh-CN">乘数示例</span><small>Multipliers Example</small></h3>
 <p><span class="zh" lang="zh-CN">设置 :</span><small>Setup:</small></p>
 <p>• <span class="zh" lang="zh-CN">武器没有装备</span><small>No weapon equipped</small></p>
@@ -104,18 +107,18 @@
 <p><span class="zh" lang="zh-CN">混合型+(5*2)%</span><small>ClassMultiplier +(5*2)%</small></p>
 <p>• <span class="zh" lang="zh-CN">圣元素技能对不死4</span><small>Holy element skill vs Undead 4</small></p>
 <p><span class="zh" lang="zh-CN">倍数器+100%</span><small>PropertyMultiplier +100%</small></p>
-<p>• <span class="zh" lang="zh-CN">注:为简洁起见,本例中不包括地板().</span><small>Note: For the sake of simplicity, floor() is not included in this example.</small></p>
-<p>= [(WeaponATK + ExtraATK) x ATKMultiplier] + [(WeaponATK + ExtraATK) x (1 + SizeMultiplier) x (1 + ClassMultiplier) x (1 + PropertyMultiplier)] / = [(0 + 100 + 40) x 11%] + [(0 + 100 + 40) x (1 + 10%) x (1 + 10%) + (1 + 100%)] / = [140 x 11%] + [140 x 110% x 110% x 200%] / = [15.4] + [338.8] / = 354.2 ≈ 354</p>
+<p>• <span class="zh" lang="zh-CN">注:为简洁起见，本例中不包括地板().</span><small>Note: For the sake of simplicity, floor() is not included in this example.</small></p>
+<p><span class="zh" lang="zh-CN">= [(武器攻击力 + 额外攻击力) x 攻击倍率] + [(武器攻击力 + 额外攻击力) x (1 + 体型倍率) x (1 + 类别倍率) x (1 + 属性倍率)] / = [(0 + 100 + 40) x 11%] + [(0 + 100 + 40) x (1 + 10%) x (1 + 10%) + (1 + 100%)] / = [140 x 11%] + [140 x 110% x 110% x 200%] / = [15.4] + [338.8] / = 354.2 ≈ 354</span><small>= [(WeaponATK + ExtraATK) x ATKMultiplier] + [(WeaponATK + ExtraATK) x (1 + SizeMultiplier) x (1 + ClassMultiplier) x (1 + PropertyMultiplier)] / = [(0 + 100 + 40) x 11%] + [(0 + 100 + 40) x (1 + 10%) x (1 + 10%) + (1 + 100%)] / = [140 x 11%] + [140 x 110% x 110% x 200%] / = [15.4] + [338.8] / = 354.2 ≈ 354</small></p>
 <h3><span class="zh" lang="zh-CN">乘数例 2</span><small>Multipliers Example 2</small></h3>
-<p><span class="zh" lang="zh-CN">这是一个非常简化的例子,可以表明乘数是如何工作的. 注意地球驱动器伤害 QQ 是 (更好的) 伤害乘数而不是 ATK 乘数 。 / 设置 :</span><small>This is a very simplified example to show how multipliers work. Note that Earth Drive Damage +% is a (better) Damage Multiplier and not an ATK Multiplier. / Setup:</small></p>
+<p><span class="zh" lang="zh-CN">这是一个非常简化的例子，可以表明乘数是如何工作的。注意地球驱动器伤害 QQ 是 (更好的) 伤害乘数而不是 ATK 乘数。/ 设置 :</span><small>This is a very simplified example to show how multipliers work. Note that Earth Drive Damage +% is a (better) Damage Multiplier and not an ATK Multiplier. / Setup:</small></p>
 <p>• <span class="zh" lang="zh-CN">+10 格勒德里亚 [3]</span><small>1449.png +10 Gelerdria [3]</small></p>
 <p>• <span class="zh" lang="zh-CN">+12 幻影神圣使命 [1] - 地球驱动伤害+84%</span><small>28922.png +12 Illusion Sacred Mission [1] - Earth Drive Damage +84%</small></p>
-<p>• <span class="zh" lang="zh-CN">+10 皇家禁卫队 盾牌阴影 - 地球驱动伤害+70%</span><small>24060.png +10 Royal Guard Shield Shadow - Earth Drive Damage +70%</small></p>
+<p>• <span class="zh" lang="zh-CN">+10 皇家禁卫队盾牌阴影 - 地球驱动伤害+70%</span><small>24060.png +10 Royal Guard Shield Shadow - Earth Drive Damage +70%</small></p>
 <p><span class="zh" lang="zh-CN">只加 1 张武器卡片时，True Randel Lawrence Card（Earth Drive 伤害 +60%）和 Polluted Wander Man Card（体型伤害 +30%）哪张更强？前者为 (1 + 84% + 70% + 60%) = 314%，后者为 (1 + 84% + 70%) × (1 + 30%) ≈ 330%。在这个配置下，后者伤害更高。</span><small>/ If 1 weapon card is added to the setup, which is stronger: 4690.png True Randel Lawrence Card (Earth Drive Damage +60%) or 4001.png Polluted Wander Man Card (Size Damage +30%) ? / With True Randel Lawrence Card: (1 + 84% + 70% + 60%) = 314% / With Polluted Wander Man Card: (1 + 84% + 70%) x (1 + 30%) ≈ 330% / Therefore, adding 1 Polluted Wander Man Card would result in higher damage.</small></p>
 <h2><span class="zh" lang="zh-CN">历史</span><small>History</small></h2>
-<p>• <span class="zh" lang="zh-CN">本页有适用于ExtraATK的大小惩罚前的公式.</span><small>This page has the previous formula before Size Penalty applied to ExtraATK.</small></p>
-<p>• <span class="zh" lang="zh-CN">本页面有在 ATK 多倍计 器 被发现前的 公式 。</span><small>This page has the previous formula before ATKMultiplier was discovered.</small></p>
-<h2>Illustrations</h2>
+<p>• <span class="zh" lang="zh-CN">在这一页上，列出了在施加“额外攻击力惩罚”之前所使用的公式。</span><small>This page has the previous formula before Size Penalty applied to ExtraATK.</small></p>
+<p>• <span class="zh" lang="zh-CN">本页面有在 ATK 多倍计器被发现前的公式。</span><small>This page has the previous formula before ATKMultiplier was discovered.</small></p>
+<h2><span class="zh" lang="zh-CN">配图</span><small>Illustrations</small></h2>
 <img loading="lazy" src="../../assets/iro/d2721896e48a979aee2dd61ce71c4bdbc49b595d707b1337c0f52d2d56cd5a6c.png" alt="" title="Overview">
 <p>本地客户端同编号道具图标 #15376，原图未存档。</p>
 <span role="img" aria-label="#15376" style="display:inline-block;width:24px;height:24px;background:url(../../assets/wiki/item22.webp) 44.44444444444444% 77.77777777777777% / 1000% 1000%"></span>

@@ -1,38 +1,41 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marionette Control · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>傀儡师的把戏 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.Marionette_Control">返回离线攻略 / Guide</a><h1>Marionette Control</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/Marionette_Control">Source</a> · Revision 48448 · <a href="https://irowiki.org/wiki/Marionette_Control?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<header><a href="../../guides.html?id=iro.link.Marionette_Control">返回攻略</a><h1><span class="zh">傀儡师的把戏</span><small>Marionette Control</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/Marionette_Control">原文</a> · 修订号 48448 · <a href="https://irowiki.org/wiki/Marionette_Control?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
 <section><table>
 <tr><td><span class="zh" lang="zh-CN">傀儡师的把戏</span><small>Marionette Control</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">类型</span><small>Type:</small></td><td><span class="zh" lang="zh-CN">辅助技能</span><small>Supportive Skill</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">技能等级</span><small>Levels:</small></td><td>1</td></tr>
+<tr><td><span class="zh" lang="zh-CN">等级</span><small>Levels:</small></td><td>1</td></tr>
 <tr><td><span class="zh" lang="zh-CN">SP 消耗</span><small>SP Cost:</small></td><td>100</td></tr>
 <tr><td><span class="zh" lang="zh-CN">技能后延迟</span><small>Cast Delay</small></td><td><span class="zh" lang="zh-CN">1 秒</span><small>1 second</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">持续时间</span><small>Duration:</small></td><td><span class="zh" lang="zh-CN">直到重制为止</span><small>Until recast</small></td></tr>
-<tr><td><span class="zh" lang="zh-CN">目标</span><small>Target:</small></td><td><span class="zh" lang="zh-CN">队伍 成员</span><small>Party Member</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">目标</span><small>Target:</small></td><td><span class="zh" lang="zh-CN">队伍成员</span><small>Party Member</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">射程</span><small>Range:</small></td><td><span class="zh" lang="zh-CN">8 格</span><small>8 cells</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">状态图标</span><small>Status Icon</small></td><td></td></tr>
 <tr><td><span class="zh" lang="zh-CN">前置条件</span><small>Prerequisites</small></td></tr>
 <tr><td><span class="zh" lang="zh-CN">(弓箭手)提高集中度 Lv. 10,(诗人)音乐课 Lv. 5,(舞娘)舞蹈课 Lv. 5</span><small>( Archer ) Improve Concentration Lv. 10, ( Bard ) Music Lessons Lv. 5, ( Dancer ) Dance Lessons Lv. 5</small></td></tr>
 </table></section>
-<p><span class="zh" lang="zh-CN">Marionette Control (Alt: Marionette Control) is a Transcendent 2nd class supportive skill available as 宫廷乐师 and 冷艳舞姬.</span><small>Marionette Control (Alt: Marionette Control) is a Transcendent 2nd class supportive skill available as Minstrel and Gypsy.</small></p>
+<p><span class="zh" lang="zh-CN">傀儡师的把戏是宫廷乐师、冷艳舞姬可用的进阶二转辅助技能。</span><small>Marionette Control (Alt: Marionette Control) is a Transcendent 2nd class supportive skill available as Minstrel and Gypsy.</small></p>
 <h2><span class="zh" lang="zh-CN">效果</span><small>Effect</small></h2>
-<p><span class="zh" lang="zh-CN">控制一个目标的灵魂 并给它一半的用户基础数据。 然而,每个目标的数据统计不能超过99.</span><small>Takes control of the soul of a single target and bestows the half of the user&#x27;s base stats to it. However, each of the target&#x27;s stats cannot exceed 99.</small></p>
+<p><span class="zh" lang="zh-CN">控制一个目标的灵魂并给它一半的用户基础数据。然而，每个目标的数据统计不能超过99.</span><small>Takes control of the soul of a single target and bestows the half of the user&#x27;s base stats to it. However, each of the target&#x27;s stats cannot exceed 99.</small></p>
 <h3><span class="zh" lang="zh-CN">备注</span><small>Notes</small></h3>
-<p>• <span class="zh" lang="zh-CN">尽管名称技术可能意味着什么,但用户和目标都仍然能够移动.</span><small>Despite what the skill name may imply, both the user and the target are still able to move.</small></p>
-<p>• <span class="zh" lang="zh-CN">要取消技能,按住并握住Shift,在任意目标上使用此技能,技能将被取消.</span><small>To cancel the skill, press and hold Shift and use this skill on any target, and the skill will be canceled.</small></p>
-<p>• The user&#x27;s Max HP will be decreased by 1,000 until this skill is canceled.</p>
-<p>• <span class="zh" lang="zh-CN">用户和目标必须位于彼此的8个细胞内,否则这种技能会磨损.</span><small>Both the user and the target must be within 8 cells of each other, or this skill will wear off.</small></p>
-<p>• <span class="zh" lang="zh-CN">诗人和舞娘班不能被这种技能所瞄准.</span><small>Bard and Dancer classes cannot be targeted by this skill.</small></p>
-<p>• <span class="zh" lang="zh-CN">虽然这一技能是活跃的,但用户不能使用其他任何 技能.</span><small>While this skill is active, the user cannot use any other skills.</small></p>
-<p>• <span class="zh" lang="zh-CN">如果目标日志被删除,这种技能的效果会留在用户身上,但不会影响目标.</span><small>If the target logs out, the effects of this skill stay on the user, but does not affect the target.</small></p>
+<p>• <span class="zh" lang="zh-CN">尽管名称技术可能意味着什么，但用户和目标都仍然能够移动。</span><small>Despite what the skill name may imply, both the user and the target are still able to move.</small></p>
+<p>• <span class="zh" lang="zh-CN">要取消技能，按住并握住Shift,在任意目标上使用此技能，技能将被取消。</span><small>To cancel the skill, press and hold Shift and use this skill on any target, and the skill will be canceled.</small></p>
+<p>• <span class="zh" lang="zh-CN">在取消此技能之前，用户的生命值会减少1000点。</span><small>The user&#x27;s Max HP will be decreased by 1,000 until this skill is canceled.</small></p>
+<p>• <span class="zh" lang="zh-CN">用户和目标必须位于彼此的8格内，否则这种技能会磨损。</span><small>Both the user and the target must be within 8 cells of each other, or this skill will wear off.</small></p>
+<p>• <span class="zh" lang="zh-CN">诗人和舞娘班不能被这种技能所瞄准。</span><small>Bard and Dancer classes cannot be targeted by this skill.</small></p>
+<p>• <span class="zh" lang="zh-CN">虽然这一技能是活跃的，但用户不能使用其他任何技能。</span><small>While this skill is active, the user cannot use any other skills.</small></p>
+<p>• <span class="zh" lang="zh-CN">如果目标日志被删除，这种技能的效果会留在用户身上，但不会影响目标。</span><small>If the target logs out, the effects of this skill stay on the user, but does not affect the target.</small></p>
 <h2><span class="zh" lang="zh-CN">已知的臭虫和胶片</span><small>Known Bugs &amp; Glitches</small></h2>
-<p>• <span class="zh" lang="zh-CN">铸造此技能然后离开 队伍 的可能性。 效果会留在目标和使用者身上 。</span><small>Casting this skill and then leaving the party is possible. The effects will stay on both the target and the user.</small></p>
-<p>• <span class="zh" lang="zh-CN">任何支持技能或提升STAT的设备(Blessing,苹果头饰 #2285),如果在投放这种技能时磨损,则不会被计算在内. 然而,如果在投下这种技能后磨损,则会加入统计表.</span><small>Any supportive skills or equipment that boost stats (Blessing, Apple of Archer) will not be counted if worn while this skill is cast. However, if worn after this skill is casted, the stats are added in.</small></p>
-<h2>Illustrations</h2>
+<p>• <span class="zh" lang="zh-CN">铸造此技能然后离开队伍的可能性。效果会留在目标和使用者身上。</span><small>Casting this skill and then leaving the party is possible. The effects will stay on both the target and the user.</small></p>
+<p>• <span class="zh" lang="zh-CN">任何支持技能或提升STAT的装备(Blessing,苹果头饰 #2285),如果在投放这种技能时磨损，则不会被计算在内。然而，如果在投下这种技能后磨损，则会加入统计表。</span><small>Any supportive skills or equipment that boost stats (Blessing, Apple of Archer) will not be counted if worn while this skill is cast. However, if worn after this skill is casted, the stats are added in.</small></p>
+<h2><span class="zh" lang="zh-CN">配图</span><small>Illustrations</small></h2>
 <img loading="lazy" src="../../assets/iro/8de9ec8b02251352ac2d504b92907193b557492b5f439c3233277554d56e1264.png" alt="" title="">
 <img loading="lazy" src="../../assets/iro/34a1d9a0cce007e5510ca4fc360eec024fffa3cabb1ba9a6c4b8f5204735f69e.gif" alt="" title="">
 <img loading="lazy" src="../../assets/iro/769a01c2961f9430fc68fba133ff98b7b33e73a90664e2f4339b3cd4cd3866bd.png" alt="" title="">

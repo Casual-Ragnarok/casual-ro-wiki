@@ -1,26 +1,29 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Navigation · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>导航系统 · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.Navigation">返回离线攻略 / Guide</a><h1>Navigation</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/Navigation">Source</a> · Revision 73325 · <a href="https://irowiki.org/wiki/Navigation?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<header><a href="../../guides.html?id=iro.link.Navigation">返回攻略</a><h1><span class="zh">导航系统</span><small>Navigation</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/Navigation">原文</a> · 修订号 73325 · <a href="https://irowiki.org/wiki/Navigation?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
 <h2><span class="zh" lang="zh-CN">概述</span><small>Overview</small></h2>
-<p><span class="zh" lang="zh-CN">导航是一种帮助引导玩家到特定位置的工具,它是一个被低估的工具,即使大多数老兵也没有充分利用. /</span><small>Navigation is a tool that helps guide the player to a specific spot. It is an underrated tool that even majority veterans do not fully utilize. /</small></p>
+<p><span class="zh" lang="zh-CN">导航是一种帮助引导玩家到特定位置的工具，它是一个被低估的工具，即使大多数老兵也没有充分利用. /</span><small>Navigation is a tool that helps guide the player to a specific spot. It is an underrated tool that even majority veterans do not fully utilize. /</small></p>
 <h2><span class="zh" lang="zh-CN">问题</span><small>Issues</small></h2>
-<p>• <span class="zh" lang="zh-CN">并不总是给出最佳路径,它更优化 当接近目标地图。</span><small>Does not always give the best path, it&#x27;s more optimized when closer to the target map.</small></p>
-<p>• <span class="zh" lang="zh-CN">屋内坐标会弄乱,像prt_in一样</span><small>Coordinates inside houses and such tend to mess up. Like prt_in .</small></p>
-<p>• <span class="zh" lang="zh-CN">如果目标被击中,无法直接走过,Navi会失败.</span><small>If target is in spot that cannot be directly walked to, navi will fail.</small></p>
+<p>• <span class="zh" lang="zh-CN">并不总是给出最佳路径，它更优化当接近目标地图。</span><small>Does not always give the best path, it&#x27;s more optimized when closer to the target map.</small></p>
+<p>• <span class="zh" lang="zh-CN">位于房屋内部的坐标往往会出现错误。比如prt_in这个坐标就是如此。</span><small>Coordinates inside houses and such tend to mess up. Like prt_in .</small></p>
+<p>• <span class="zh" lang="zh-CN">如果目标地点无法直接步行到达，那么导航系统会失效。</span><small>If target is in spot that cannot be directly walked to, navi will fail.</small></p>
 <h2><span class="zh" lang="zh-CN">实例</span><small>Examples</small></h2>
-<p>• <span class="zh" lang="zh-CN">例1 与通过Odin 3 到 Odin 4 。</span><small>Example 1 with going through Odin 3 to Odin 4.</small></p>
+<p>• <span class="zh" lang="zh-CN">例1,通过Odin 3到Odin 4.</span><small>Example 1 with going through Odin 3 to Odin 4.</small></p>
 <p>• <span class="zh" lang="zh-CN">由于wiki的限制, 无法上传完整 gif。 这里有例视频: https://youtu.be/zJK_5vA94ps</span><small>Due to wiki restrictions, full gif cannot be uploaded. Here is example video instead: https://youtu.be/zJK_5vA94ps</small></p>
-<p>• <span class="zh" lang="zh-CN">例2为 恐怖玩具工厂 实例 :</span><small>Example 2 with Horror Toy Factory instance:</small></p>
-<p>• <span class="zh" lang="zh-CN">点击维基百科上的蓝色 navi 链接 。</span><small>Click the blue navi link on wiki.</small></p>
-<p>• <span class="zh" lang="zh-CN">粘贴在游戏聊天中, 按下输入 。</span><small>Paste in game chat and press enter.</small></p>
-<p>• <span class="zh" lang="zh-CN">打开导航窗口( 可以在选项中设置快捷键) 。</span><small>Open navigation window (can set shortcut for it in options).</small></p>
-<p>• <span class="zh" lang="zh-CN">绕到三角线,直到蓝线缩短</span><small>Teleport around until the blue line gets shorter.</small></p>
-<p>• <span class="zh" lang="zh-CN">跟着蓝线/箭头,直到到达目标位置。</span><small>Follow blue line/arrows until target spot reached.</small></p>
-<h2>Illustrations</h2>
+<p>• <span class="zh" lang="zh-CN">例2为恐怖玩具工厂副本 :</span><small>Example 2 with Horror Toy Factory instance:</small></p>
+<p>• <span class="zh" lang="zh-CN">点击维基页面上的蓝色导航链接。</span><small>Click the blue navi link on wiki.</small></p>
+<p>• <span class="zh" lang="zh-CN">粘贴在游戏聊天中，按下输入。</span><small>Paste in game chat and press enter.</small></p>
+<p>• <span class="zh" lang="zh-CN">打开导航窗口( 可以在选项中设置快捷键)。</span><small>Open navigation window (can set shortcut for it in options).</small></p>
+<p>• <span class="zh" lang="zh-CN">绕到三角线，直到蓝线缩短</span><small>Teleport around until the blue line gets shorter.</small></p>
+<p>• <span class="zh" lang="zh-CN">跟着蓝线/箭头，直到到达目标位置。</span><small>Follow blue line/arrows until target spot reached.</small></p>
+<h2><span class="zh" lang="zh-CN">配图</span><small>Illustrations</small></h2>
 <img loading="lazy" src="../../assets/iro/99205fd4fc5e4f563233664bd5b5819211b7bdc4e54f0d45a205168c8b74b008.png" alt="" title="Examples">
 <img loading="lazy" src="../../assets/iro/f7ef7b19e5b3054d41f63209dc21e399b873d24ed35c32501f4214a1d59271fe.png" alt="" title="Examples">
 <img loading="lazy" src="../../assets/iro/5a435330958dac7cf9f9e499bd4bc75ed6b55cd53f6516ece49bf510c4bc1d16.png" alt="" title="Examples">

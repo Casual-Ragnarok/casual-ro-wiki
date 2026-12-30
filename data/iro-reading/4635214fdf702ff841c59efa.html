@@ -1,13 +1,16 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Max SP · iRO Wiki</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最大SP · iRO Wiki</title>
 <style>body{background:#fbf8fa;color:#322d39;font:17px/1.7 system-ui;max-width:54em;margin:2rem auto;padding:0 1rem;overflow-wrap:anywhere}a{color:#95365a}header{border-bottom:1px solid #dbccd3}table{border-collapse:collapse;font-size:.92em}td{border:1px solid #dbccd3;padding:.4em}section{overflow:auto}img{max-width:100%;vertical-align:middle;margin:.4em}p{margin:.6em 0}</style>
-<header><a href="../../guides.html?id=iro.link.Max_SP">返回离线攻略 / Guide</a><h1>Max SP</h1>
-<p>iRO Wiki contributors · <a href="https://irowiki.org/wiki/Max_SP">Source</a> · Revision 48545 · <a href="https://irowiki.org/wiki/Max_SP?action=history">History &amp; authors</a> · <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 or later</a> unless otherwise noted.</p>
-<p>Casual RO offline text edition. Layout adapted for local reading. See the source for interactive elements and image credits.</p></header>
-<nav><button onclick="document.body.classList.toggle('english')">中文对照 / English only</button>　简体中文为机译参考，数字、选项与地区差异请对照英文。</nav><style>nav{position:sticky;top:0;background:#fbf8fa;padding:.75em 0}button{padding:.5em;color:#913354}small{display:block;font-weight:400;color:#736977}.english small{color:inherit;font-size:1em}.english .zh{display:none}</style>
+<header><a href="../../guides.html?id=iro.link.Max_SP">返回攻略</a><h1><span class="zh">最大SP</span><small>Max SP</small></h1>
+<p>原文由 iRO Wiki 社区编写 · <a href="https://irowiki.org/wiki/Max_SP">原文</a> · 修订号 48545 · <a href="https://irowiki.org/wiki/Max_SP?action=history">修订历史与作者</a> · 除另有说明外，遵循 <a href="../../content/community/iro/GFDL-1.3.txt">GFDL 1.3 或更高版本</a>。</p>
+<p>随缘仙境离线版调整了排版。交互功能和图片署名请参阅原文。</p></header>
+<nav><select aria-label="阅读语言" onchange="document.body.className=this.value">
+<option value="chinese">简体中文</option><option value="both">中英对照</option><option value="english">English</option></select>
+<span>国际服资料 · 译文含机器翻译，游戏选项请对照原文。</span></nav>
+<style>nav{position:sticky;top:0;background:#fbf8fa;padding:.65em 0;display:flex;align-items:center;gap:1em;font-size:.88em}select{font:inherit;padding:.45em;color:#913354;border:1px solid #d9b9c7;border-radius:.55em;background:white}small{display:block;font-weight:400;color:#736977}body:not(.english):not(.both) small,.english .zh{display:none}.english small{color:inherit;font:inherit}h1{line-height:1.35}td{vertical-align:top}.zh{white-space:pre-line}section{max-width:100%}</style>
 <h2><span class="zh" lang="zh-CN">常规</span><small>General</small></h2>
-<p><span class="zh" lang="zh-CN">SP是一个缩写,被称作&quot;拼写力量&quot;或&quot;拼音点&quot;,有时也被称为&quot;玛娜&quot;. 权力的本质让玩家的人物表演技能. Max SP主要来源于角色的类INT,以及任何可能影响SP的设备.</span><small>SP is an acronym and is known to stand for Spell Power or Spell Points, sometimes referred to as Mana as well. It is the essence of power that lets the player&#x27;s character perform skills. Max SP is mainly derived from the class of the character, INT, and any equipment that may affect SP.</small></p>
-<p><span class="zh" lang="zh-CN">Max SP影响SP恢复,增加SP恢复,以及精神的空穴.</span><small>Max SP affects SP Recovery, Increase SP Recovery, and Spiritual Cadence.</small></p>
+<p><span class="zh" lang="zh-CN">SP是一个缩写，被称作&quot;拼写力量&quot;或&quot;拼音点&quot;,有时也被称为&quot;玛娜&quot;. 权力的本质让玩家的人物表演技能. Max SP主要来源于角色的类INT,以及任何可能影响SP的装备。</span><small>SP is an acronym and is known to stand for Spell Power or Spell Points, sometimes referred to as Mana as well. It is the essence of power that lets the player&#x27;s character perform skills. Max SP is mainly derived from the class of the character, INT, and any equipment that may affect SP.</small></p>
+<p><span class="zh" lang="zh-CN">Max SP会影响SP的恢复速度、提升SP的恢复能力，以及促进心灵的和谐与平衡。</span><small>Max SP affects SP Recovery, Increase SP Recovery, and Spiritual Cadence.</small></p>
 <h3><span class="zh" lang="zh-CN">3等转SP表</span><small>3rd class trans SP table</small></h3>
 <h2><span class="zh" lang="zh-CN">计算</span><small>Calculation</small></h2>
 <p>var BASE_SP = 10; BASE_SP += BASE_LEVEL * SP_JOB; var MAX_SP = BASE_SP; MAX_SP = Math.floor( MAX_SP * (1 + INT * 0.01) ); MAX_SP = Math.floor( MAX_SP * TRANS_MOD ); MAX_SP += SP_MOD_A; MAX_SP = Math.floor( MAX_SP * (1 + SP_MOD_B * 0.01) );</p>
@@ -15,12 +18,12 @@
 <p><span class="zh" lang="zh-CN">SP_JOB: 参见任务修改表</span><small>SP_JOB: See the job modifier table</small></p>
 <p><span class="zh" lang="zh-CN">SP_MOD_A:添加剂修饰剂的合计数</span><small>SP_MOD_A: Sum of additive modifiers</small></p>
 <p><span class="zh" lang="zh-CN">SP_MOD_B: 多种修饰剂的总和</span><small>SP_MOD_B: Sum of multiplicative modifiers</small></p>
-<p><span class="zh" lang="zh-CN">TRANS_MOD: 1.25 超级, 1 其它</span><small>TRANS_MOD: 1.25 for transcendent classes, 1 otherwise</small></p>
+<p><span class="zh" lang="zh-CN">TRANS_MOD: 1.25 超级，1 其它</span><small>TRANS_MOD: 1.25 for transcendent classes, 1 otherwise</small></p>
 <p><span class="zh" lang="zh-CN">备注</span><small>Notes:</small></p>
-<p><span class="zh" lang="zh-CN">基座SP对所有具有相同工作和相同等级的字符都是相同的.</span><small>Base SP is the same for all characters with the same job and same level.</small></p>
-<p>Increase base SP by 1% per 1 INT. Then add +x SP modifiers. Finally add +x% SP modifiers.</p>
+<p><span class="zh" lang="zh-CN">基座SP对所有具有相同工作和相同等级的字符都是相同的。</span><small>Base SP is the same for all characters with the same job and same level.</small></p>
+<p><span class="zh" lang="zh-CN">每增加1点智力，基础SP值就会增加1%。然后再加上x的SP修正值。最后，再加上x%的SP修正值。</span><small>Increase base SP by 1% per 1 INT. Then add +x SP modifiers. Finally add +x% SP modifiers.</small></p>
 <h3><span class="zh" lang="zh-CN">添加的修改符</span><small>Additive modifiers</small></h3>
-<p>• <span class="zh" lang="zh-CN">设备奖金到 INT: 每点+1%</span><small>Equipment bonus to INT: +1% per point</small></p>
+<p>• <span class="zh" lang="zh-CN">装备加成到 INT: 每点+1%</span><small>Equipment bonus to INT: +1% per point</small></p>
 <p>• <span class="zh" lang="zh-CN">白蚁幼虫卡片 #4018: +10</span><small>Andre Larva Card: +10</small></p>
 <p>• <span class="zh" lang="zh-CN">卡拉特小丑卡片 #4288:+150(如果头盔为+9或以上)</span><small>Carat Card: +150 (if headgear is +9 or higher)</small></p>
 <p>• <span class="zh" lang="zh-CN">妖仙女卡片 #4258: +50</span><small>Evil Nymph Card: +50</small></p>
@@ -34,32 +37,32 @@
 <p>• <span class="zh" lang="zh-CN">魔法师帽 #5027: +150</span><small>Mage Hat: +150</small></p>
 <p>• <span class="zh" lang="zh-CN">魔术师帽 #5045: +50</span><small>Magician Hat: +50</small></p>
 <p>• <span class="zh" lang="zh-CN">魔法帽 #2252: +100</span><small>Wizard Hat: +100</small></p>
-<p>• <span class="zh" lang="zh-CN">巴基力的长靴 #2421: +(Job 等级*2)(仅剑侠,商人和盗贼类型)</span><small>Valkyrian Shoes: +(Job Level*2) (Swordman, Merchant and Thief types only)</small></p>
+<p>• <span class="zh" lang="zh-CN">巴基力的长靴 #2421: +(职业等级*2)(仅剑侠，商人和盗贼类型)</span><small>Valkyrian Shoes: +(Job Level*2) (Swordman, Merchant and Thief types only)</small></p>
 <h3><span class="zh" lang="zh-CN">乘法修饰</span><small>Multiplicative modifiers</small></h3>
 <p>• <span class="zh" lang="zh-CN">黑暗之王卡片 #4168 &amp; 迷幻之王卡片 #4169: +10% (-10% + 20%)</span><small>Dark Lord Card &amp; Dark Illusion Card: +10% (-10% + 20%)</small></p>
 <p>• <span class="zh" lang="zh-CN">武士火枪兵卡片 #4160:+10%(如果鞋子为+9或以上)</span><small>Firelock Soldier Card: +10% (if shoes are +9 or higher)</small></p>
 <p>• <span class="zh" lang="zh-CN">米雅毕卡片 #4208: +10%</span><small>Miyabi Doll Card: +10%</small></p>
 <p>• <span class="zh" lang="zh-CN">鬼女卡片 #4100: +15%</span><small>Sohee Card: +15%</small></p>
 <p>• <span class="zh" lang="zh-CN">木乃伊犬卡片 #4107: +8%</span><small>Verit Card: +8%</small></p>
-<p>• <span class="zh" lang="zh-CN">妖短剑 泣神怨 #1232: +15%</span><small>Assassin Dagger: +15%</small></p>
+<p>• <span class="zh" lang="zh-CN">妖短剑泣神怨 #1232: +15%</span><small>Assassin Dagger: +15%</small></p>
 <p>• <span class="zh" lang="zh-CN">月灵短剑 #1234: +10%</span><small>Moonlight Dagger: +10%</small></p>
 <p>• <span class="zh" lang="zh-CN">史雷普尼尔之靴 #2410: +20%</span><small>Sleipnir: +20%</small></p>
 <p>• <span class="zh" lang="zh-CN">变型鞋:+20%(1% 最大 HP 和每次升级的最大 SP)</span><small>Variant Shoes: +20% (-1% Maximum HP and Maximum SP per upgrade)</small></p>
-<p>• <span class="zh" lang="zh-CN">冷艳舞姬&#x27;s Kiss:参见技能描述</span><small>Gypsy&#x27;s Kiss: see skill description</small></p>
+<p>• <span class="zh" lang="zh-CN">吉普赛人的吻：查看技能描述</span><small>Gypsy&#x27;s Kiss: see skill description</small></p>
 <h2><span class="zh" lang="zh-CN">任务修改器</span><small>Job Modifiers</small></h2>
 <h3><span class="zh" lang="zh-CN">零号</span><small>Novices</small></h3>
 <section><table>
-<tr><td><span class="zh" lang="zh-CN">初心者</span><small>Novice</small></td><td><span class="zh" lang="zh-CN">超级初学者</span><small>Super Novice</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">初心者</span><small>Novice</small></td><td><span class="zh" lang="zh-CN">超级初心者</span><small>Super Novice</small></td></tr>
 <tr><td>1</td><td>1</td></tr>
 </table></section>
 <h3><span class="zh" lang="zh-CN">头等职务类</span><small>First Job Classes</small></h3>
 <section><table>
-<tr><td><span class="zh" lang="zh-CN">剑人</span><small>Swordman</small></td><td><span class="zh" lang="zh-CN">弓箭手</span><small>Archer</small></td><td><span class="zh" lang="zh-CN">盗贼</span><small>Thief</small></td><td><span class="zh" lang="zh-CN">服侍</span><small>Acolyte</small></td><td><span class="zh" lang="zh-CN">商人</span><small>Merchant</small></td><td><span class="zh" lang="zh-CN">大师</span><small>Mage</small></td><td><span class="zh" lang="zh-CN">跆拳少年/少女 小子( 双胞胎)</span><small>TaeKwon Kid</small></td><td><span class="zh" lang="zh-CN">忍者 //Ninja</span><small>Ninja</small></td><td><span class="zh" lang="zh-CN">枪手 //Gunslinger</span><small>Gunslinger</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">剑士</span><small>Swordman</small></td><td><span class="zh" lang="zh-CN">弓箭手</span><small>Archer</small></td><td><span class="zh" lang="zh-CN">盗贼</span><small>Thief</small></td><td><span class="zh" lang="zh-CN">服事</span><small>Acolyte</small></td><td><span class="zh" lang="zh-CN">商人</span><small>Merchant</small></td><td><span class="zh" lang="zh-CN">魔法师</span><small>Mage</small></td><td><span class="zh" lang="zh-CN">跆拳少年</span><small>TaeKwon Kid</small></td><td><span class="zh" lang="zh-CN">忍者</span><small>Ninja</small></td><td><span class="zh" lang="zh-CN">枪手</span><small>Gunslinger</small></td></tr>
 <tr><td>2</td><td>2</td><td>2</td><td>5</td><td>3</td><td>6</td><td>2</td><td>3</td><td>4</td></tr>
 </table></section>
 <h3><span class="zh" lang="zh-CN">2-1 类工作</span><small>2-1 Job Classes</small></h3>
 <section><table>
-<tr><td><span class="zh" lang="zh-CN">骑士</span><small>Knight</small></td><td><span class="zh" lang="zh-CN">猎人</span><small>Hunter</small></td><td><span class="zh" lang="zh-CN">刺客</span><small>Assassin</small></td><td><span class="zh" lang="zh-CN">祭司</span><small>Priest</small></td><td><span class="zh" lang="zh-CN">铁匠</span><small>Blacksmith</small></td><td><span class="zh" lang="zh-CN">巫师</span><small>Wizard</small></td><td><span class="zh" lang="zh-CN">跆拳少年/少女 大师</span><small>TaeKwon Master</small></td><td><span class="zh" lang="zh-CN">叛乱</span><small>Rebel</small></td><td><span class="zh" lang="zh-CN">日影忍者 / 月影忍者</span><small>Kagerou / Oboro</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">骑士</span><small>Knight</small></td><td><span class="zh" lang="zh-CN">猎人</span><small>Hunter</small></td><td><span class="zh" lang="zh-CN">刺客</span><small>Assassin</small></td><td><span class="zh" lang="zh-CN">祭司</span><small>Priest</small></td><td><span class="zh" lang="zh-CN">铁匠</span><small>Blacksmith</small></td><td><span class="zh" lang="zh-CN">巫师</span><small>Wizard</small></td><td><span class="zh" lang="zh-CN">拳圣</span><small>TaeKwon Master</small></td><td><span class="zh" lang="zh-CN">反叛者</span><small>Rebel</small></td><td><span class="zh" lang="zh-CN">日影忍者 / 月影忍者</span><small>Kagerou / Oboro</small></td></tr>
 <tr><td>3</td><td>4</td><td>4</td><td>8</td><td>4</td><td>9</td><td>4</td><td>?</td><td>?</td></tr>
 </table></section>
 <h3><span class="zh" lang="zh-CN">2-2 类工作</span><small>2-2 Job Classes</small></h3>
@@ -74,9 +77,9 @@
 </table></section>
 <h3><span class="zh" lang="zh-CN">3-2个工作类别</span><small>3-2 Job Classes</small></h3>
 <section><table>
-<tr><td><span class="zh" lang="zh-CN">皇家禁卫队</span><small>Royal Guard</small></td><td><span class="zh" lang="zh-CN">冷艳舞者 / 大师</span><small>Wanderer / Maestro</small></td><td><span class="zh" lang="zh-CN">魅影追踪者</span><small>Shadow Chaser</small></td><td><span class="zh" lang="zh-CN">修罗</span><small>Sura</small></td><td><span class="zh" lang="zh-CN">遗传学家</span><small>Geneticist</small></td><td><span class="zh" lang="zh-CN">妖术师</span><small>Sorcerer</small></td></tr>
+<tr><td><span class="zh" lang="zh-CN">皇家禁卫队</span><small>Royal Guard</small></td><td><span class="zh" lang="zh-CN">冷艳舞者 / 大师</span><small>Wanderer / Maestro</small></td><td><span class="zh" lang="zh-CN">魅影追踪者</span><small>Shadow Chaser</small></td><td><span class="zh" lang="zh-CN">修罗</span><small>Sura</small></td><td><span class="zh" lang="zh-CN">基因学者</span><small>Geneticist</small></td><td><span class="zh" lang="zh-CN">妖术师</span><small>Sorcerer</small></td></tr>
 <tr><td>4</td><td>4</td><td>4</td><td>4</td><td>9</td><td>9</td></tr>
 </table></section>
-<h2>Illustrations</h2>
+<h2><span class="zh" lang="zh-CN">配图</span><small>Illustrations</small></h2>
 <img loading="lazy" src="../../assets/iro/2265e750f77c3311e96bd4cfd5e66d7d992e637fe98558dad39ac1dcf33e092a.png" alt="Max SP" title="3rd class trans SP table">
 </html>

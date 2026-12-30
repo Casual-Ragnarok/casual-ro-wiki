@@ -2,6 +2,7 @@
 from pathlib import Path
 from contextlib import closing
 import json,sqlite3
+import arrow_recipes
 from wiki_index import connect,RA,read
 from map_names import map_code
 def index_npcs(c):
@@ -104,6 +105,11 @@ def item_sources(item_id:int,map_name:str='',limit:int=15,offset:int=0):
         AND c.value<>'2' AND n.map<>'' AND (?='' OR n.map=?) ORDER BY n.id""",(str(item_id),map_name,map_name),limit,offset)
     with closing(connect()) as db:
         from indexed_lookup import quest_drops
+        if offset==0:
+            arrows=arrow_recipes.matching(db,item_id,'output')
+            if arrows:
+                out['arrow_crafting']=arrows
+                out['arrow_rule']=arrow_recipes.RULE
         conditional=quest_drops(db,'item',item_id,map_name)
         if conditional:out['quest_drops']=conditional[max(0,offset):max(0,offset)+max(1,min(50,limit))]
         if offset==0:
@@ -144,12 +150,30 @@ def transfers(map_name:str,destination:str='',limit:int=20,offset:int=0):
     return out
 
 def recipe(item_id:int,offset:int=0):
-    """查询原版制作配方及技能。amount 为零时只需持有，不消耗。技能额外消耗可能另计。"""
-    return select("""SELECT r.recipe,r.ingredient,i.title,r.amount,json_extract(t.body,'$.Skill') skill,
-        json_extract(t.body,'$.Level') skill_level FROM recipes r
+    """按成品编号查本服 rAthena 配方。按 recipe 分组，任选一组。amount 为零只需持有。skill_item_costs 按技能编号列出每次施放的额外消耗。制作箭每行是一种方案，output_amount 为目标产量，outputs 为同时产出的所有箭矢。按材料编号查 arrow_crafting_uses。"""
+    out=select("""SELECT r.recipe,r.ingredient,i.title,r.amount,json_extract(t.body,'$.Skill') skill,
+        json_extract(t.body,'$.Level') skill_level,json_extract(t.body,'$.SkillItemCost') costs FROM recipes r
         JOIN records t ON t.src='ra' AND t.kind='recipe' AND t.id=r.recipe
         LEFT JOIN records i ON i.src='ra' AND i.kind='item' AND i.id=r.ingredient
         WHERE r.src='ra' AND r.item=? ORDER BY r.recipe,r.rowid""",(str(item_id),),40,offset)
+    for row in out['rows']:
+        if costs:=row.pop('costs'):
+            out.setdefault('skill_item_costs',{})[str(row['skill'])]=json.loads(costs)
+    with closing(connect()) as db:
+        outputs=arrow_recipes.matching(db,item_id,'output')
+        uses=arrow_recipes.matching(db,item_id,'input')
+    if uses and offset<=0:
+        out['arrow_crafting_uses']=uses
+        out['arrow_rule']=arrow_recipes.RULE
+    if outputs:
+        out['arrow_rule']=arrow_recipes.RULE
+        for entry in outputs[max(0,offset):max(0,offset)+40]:
+            product=next(p for p in entry['Make'] if p['Id']==item_id)
+            out['rows'].append(dict(recipe=f"arrow:{entry['Id']}",ingredient=str(entry['Id']),
+                title=entry['NameZh'],amount=1,skill=entry['Skill'],skill_level=1,
+                output_amount=product['Amount'],outputs=entry['Make'],file=entry['File']))
+        if len(outputs)>max(0,offset)+40:out['next_offset']=max(0,offset)+40
+    return out
 def pdf_search(c,term,limit,step):
     term=term.strip().removeprefix('pdf.')
     if not term:return []
@@ -174,7 +198,7 @@ def pdf_search(c,term,limit,step):
 
 
 def guide_search(keywords:str,limit:int=5,step:int=1):
-    """查攻略。walkthrough 为可离线查询的独立流程，step 从 1 开始，每页最多 3 步。按技能名或转职名精确查询。“本服”只查已核实的本服流程。在标题前加“国际服”查国际服流程或中文要点及英文分段（summarySteps 为要点条数），加“正文 ”读中文机译参考，加“原文 ”逐段读 iRO 英文正文及题表。加“图文 ”查 ro-docs 文件名、职业、关键词或文档编号。国际服和韩服规则可能不同。"""
+    """查攻略。walkthrough 按 step 从 1 开始，每页最多 3 步。“制作箭”查学习任务，“制作箭配方 返魂符”或“制箭 水灵箭矢”查本服 rAthena 配方。“盐酸瓶配方”等以 server_recipe 为准，按成品编号可直接调 recipe。“本服”只查本服流程。“国际服”查国际服流程或要点（summarySteps 为要点条数）。“正文 ”读中文参考，“原文 ”读 iRO 英文档案。加“图文 ”查 ro-docs 文件名、职业、关键词或文档编号。"""
     from wiki_index import find
     with closing(connect()) as c:
         keywords=keywords.strip()
@@ -186,7 +210,33 @@ def guide_search(keywords:str,limit:int=5,step:int=1):
         if server_only:keywords=keywords[2:].strip()
         if not keywords:return []
         international=keywords.startswith('国际服') or keywords.casefold().startswith('iro ')
-        rows=find(c,'wiki','guide',keywords,min(max(limit,1),10),guides=True,reading=text_mode,server_only=server_only)
+        if international:keywords=keywords.replace('Arrow_Crafting','Arrow Crafting')
+        limit=min(max(limit,1),10)
+        results=[]
+        rows=find(c,'wiki','guide',keywords,limit,guides=True,reading=text_mode,server_only=server_only)
+        if not (international or original):
+            # Keep the learning quest for 制作箭. Only explicit regional requests
+            # may read the community yield tables, even on a body search.
+            match=arrow_recipes.guide(c,keywords,step,article=text_mode,
+                related=server_only or not rows or any(r['id']==arrow_recipes.PAGE for r in rows))
+            # Iron and steel can be crafted themselves and also used to make arrows.
+            if server_only or keywords.endswith('配方') or keywords.startswith('配方 '):
+                name=keywords.removeprefix('配方 ').removesuffix('配方').strip().casefold()
+                ids=c.execute("""SELECT DISTINCT id FROM aliases
+                    WHERE src='ra' AND kind='item' AND name=? LIMIT 2""",(name,)).fetchall()
+                if len(ids)==1:
+                    key=ids[0][0]
+                    local=recipe(int(key))
+                    if any('output_amount' not in row for row in local['rows']):
+                        match=dict(id='ra:item:'+key,title=name+'配方',server_recipe=local)
+            if match and (server_only or '配方' in keywords or '制箭' in keywords or '制作箭' in keywords
+                          or keywords.casefold() in ('arrow crafting','arrow_crafting')):
+                return [match]
+            if text_mode or match or keywords=='制作箭':
+                rows=[r for r in rows if r['id']!=arrow_recipes.PAGE]
+            if match:
+                results.append(match)
+                rows=rows[:limit-1]
         for r in rows:
             if server_only:
                 r['walkthroughs']=[w for w in r['walkthroughs'] if w['source'].startswith('本服流程')]
@@ -199,10 +249,11 @@ def guide_search(keywords:str,limit:int=5,step:int=1):
                 if step==1 and text_mode and keywords.casefold() not in {s.casefold() for s in [r['title'],*r['aliases']]}:
                     r['_hit']=next((i for i,line in enumerate(r['_blocks'],1) if keywords.casefold() in line.casefold()),1)
     from instance_pages import INSTANCES
-    results=[]
     for r in rows:
         facts=r.get('facts',{})
         out={k:r[k] for k in ('id','title','source','region','requires','steps','start','url','mode') if k in r}
+        if r.get('inputs') and r.get('item_id') and not (international or original):
+            out['server_recipe']=recipe(int(r['item_id']))
         out['fields']=facts.get('fields',[])[:2]
         walks=r.get('walkthroughs',[])
         script,_,point=keywords.partition(' ')
@@ -284,12 +335,21 @@ def guide_search(keywords:str,limit:int=5,step:int=1):
         results.append(out)
     return results
 def item_lookup(query:str,offset:int=0,view:str="sources",refine:int=-1):
-    """按编号或别名查询资料，如 ra:map:普隆德拉、ra:item:929、ra:monster:1032、ra:skill:228、item:523。ra 为上游基础表，掉率万分比。casualRO 单列本地开发服资料，spawns 中 summon 为脚本召唤、map 为地图刷新，reserved 仅为预留编号。quest_drops 只在对应任务进行中生效，不能作为普通掉落。无前缀走国际服社区索引。ra:item:编号 可选 view=gear 查装备、卡片或附魔，refine 指定精炼值（卡片填宿主精炼），省略时 per 为每 N 级，refine 为生效条件。view=sets 查询完整套装编号和额外效果。unresolved 表示未知，禁止当作无加成。blocked 仅为原版道具限制，实际以本服为准。"""
+    """按编号或别名查询资料，如 ra:map:普隆德拉、ra:item:929、ra:monster:1032、ra:skill:228、item:523。ra 为上游基础表，掉率万分比。casualRO 单列本地开发服资料，spawns 中 summon 为脚本召唤、map 为地图刷新，reserved 仅为预留编号。quest_drops 只在对应任务进行中生效，不能作为普通掉落。无前缀走社区索引，制作以 server_recipe 或 recipe(成品编号) 为准，技能额外消耗单列。iro: 只查社区资料。ra:item:编号 可选 view=gear 查装备、卡片或附魔，refine 指定精炼值（卡片填宿主精炼），省略时 per 为每 N 级，refine 为生效条件。view=sets 查询完整套装编号和额外效果。unresolved 表示未知，禁止当作无加成。blocked 仅为原版道具限制，实际以本服为准。"""
     if view!='sources':
         from equipment import lookup_equipment
         return lookup_equipment(query,view,refine,offset)
     from indexed_lookup import lookup
     result=lookup(query)
+    if not query.startswith(('iro:','ra:')) and result.get('kind')=='items':
+        if result.get('id') and str(result['id']).isdigit():
+            local=recipe(int(result['id']))
+            if local['rows'] or local.get('arrow_crafting_uses'):
+                result['server_recipe']=local
+        elif not result.get('count'):
+            # Some Chinese names only exist in the server dictionary.
+            match=lookup('ra:item:'+query.removeprefix('item:'))
+            if match.get('arrow_rule') or match.get('recipes'):result=match
     start=max(0,offset)
     result['totals']={k:len(v) for k,v in result.items() if isinstance(v,list)}
     return {k:(v[start:start+10] if isinstance(v,list) else v) for k,v in result.items()}

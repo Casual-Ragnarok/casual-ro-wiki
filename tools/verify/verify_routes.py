@@ -5,6 +5,7 @@ import hashlib
 import re
 import sys
 import yaml
+from wiki_index import source
 
 ROOT = Path(__file__).resolve().parents[2]
 server = Path(sys.argv[1])
@@ -78,6 +79,52 @@ if errors:raise SystemExit(str(errors))
 # Match the two local alternatives to the loaded 0101 scripts, not the iRO stubs.
 def records(path):
     return yaml.load(path.read_text('utf-8-sig'),Loader=getattr(yaml,'CSafeLoader',yaml.SafeLoader))['Body']
+
+def verify_recipes(db):
+    # Use the server's own item IDs, including when two regions use different names.
+    ids = {r['AegisName']:r['Id'] for group in ('etc','usable','equip')
+           for r in records(db/'re'/f'item_db_{group}.yml')}
+    arrows = {}
+    for path in (db/'create_arrow_db.yml', db/'import/create_arrow_db.yml'):
+        doc = yaml.safe_load(path.read_text('utf-8-sig'))
+        for row in doc.get('Body') or []:
+            name = row['Source']
+            key = ids[name]
+            outputs = arrows.setdefault((key,name), {})
+            for output in row['Make']:
+                item = output['Item']
+                pair = ids[item],item
+                if output['Amount']:
+                    outputs[pair] = output['Amount']
+                else:
+                    outputs.pop(pair,None)
+    snapshot = {(r['Id'],r['Source']):{(p['Id'],p['Item']):p['Amount'] for p in r['Make']}
+                for r in source('arrows')}
+    assert arrows == snapshot, [(k,arrows.get(k),snapshot.get(k)) for k in arrows.keys()|snapshot.keys()
+                                if arrows.get(k)!=snapshot.get(k)]
+    recipes = {}
+    for folder in ('re','import'):
+        for line in (db/folder/'produce_db.txt').read_text('utf-8-sig').splitlines():
+            line = line.split('//',1)[0].strip().rstrip(',')
+            if not line:continue
+            key,item,tier,skill,level,*pairs = map(int,line.split(','))
+            if not item:
+                recipes.pop(key,None)
+                continue
+            assert len(pairs)%2==0,line
+            recipes[key] = dict(Id=key,Item=item,Tier=tier,Skill=skill,Level=level,
+                                Inputs=[pairs[i:i+2] for i in range(0,len(pairs),2)])
+    snapshot = {r['Id']:r for r in source('recipes')}
+    assert recipes == snapshot, [(k,recipes.get(k),snapshot.get(k)) for k in recipes.keys()|snapshot.keys()
+                                 if recipes.get(k)!=snapshot.get(k)]
+    skills = {r['Skill'] for r in recipes.values()} | {147}
+    def costs(rows):
+        return {r['Id']:r.get('Requires',{}).get('ItemCost',[]) for r in rows if r['Id'] in skills}
+    actual = costs(records(db/'re/skill_db.yml'))
+    assert actual == costs(source('skill_db')), '制作技能的道具消耗有变化'
+    print(len(recipes),'Renewal recipes,',len(arrows),'arrow recipes, IDs and skill costs verified')
+
+verify_recipes(server/'db')
 
 snapshot=json.loads((ROOT/'database/casualro-dlc.json').read_text('utf8'))
 scripts={r['source']:r for r in snapshot['scripts']}
