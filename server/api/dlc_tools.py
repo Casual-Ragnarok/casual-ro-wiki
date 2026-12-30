@@ -21,7 +21,9 @@ def feature_guides():
 
 def build_catalog():
     data=json.loads(SOURCE.read_text(encoding='utf8'))
+    import episode_timeline
     data['guides']=feature_guides()
+    data['guides'].extend(episode_timeline.guides())
     DB.parent.mkdir(exist_ok=True)
     temp=DB.with_suffix('.sqlite.building')
     temp.unlink(missing_ok=True)

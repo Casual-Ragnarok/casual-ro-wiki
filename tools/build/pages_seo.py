@@ -57,8 +57,9 @@ li{margin:.6rem 0}li::marker{color:#a23760;font-weight:bold}ol,ul{padding-left:1
 
 
 def publish_guides(rows, local_guides, write):
-    paths = ['', 'guides.html', 'lookup.html', 'guides/', 'eggs.html']
+    paths = ['', 'guides.html', 'lookup.html', 'guides/', 'eggs.html', 'episodes.html']
     groups = defaultdict(list)
+    groups['EP 章节'].append('<li><a href="../episodes.html">章节时间线 · EP00 至 CH02</a></li>')
     seen = set()
 
     def page(file, name, title, summary, body):

@@ -37,6 +37,27 @@ for key, mob in encounters['monsters'].items():
         else:
             assert re.search(r'\b(?:area)?monster\s.*,\s*'+key+',', lines[-1]),(key,lines)
 print(len(encounters['monsters']),'monster IDs checked against development databases and scripts')
+import episode_timeline
+timeline = episode_timeline.chronology()
+chapters = timeline['chapters']
+assert [r['code'] for r in chapters] == [f'EP{i:02}' for i in range(22)]+['CH01','CH02']
+episode_dir = dlc/'0201-episodes'
+overview = (episode_dir/'README.md').read_text('utf-8-sig')
+assert timeline['renewal']['date'] in overview and timeline['renewal']['url'] in overview
+for r in chapters:
+    code = r['code']
+    entry = next(line for line in overview.splitlines() if line.startswith('| ['+code+']'))
+    assert [v.strip() for v in entry.split('|')[2:6]] == [r['title'],r['events'][0]['date'],r['era'],r['package']],code
+    chapter = (episode_dir/'EPs'/code.lower()/'README.md').read_text('utf-8-sig')
+    releases = [line for line in chapter.splitlines() if re.match(r'^\| [^|]+\| \d{4}-',line)]
+    assert len(releases)==len(r['events']), code
+    for line,event in zip(releases,r['events']):
+        assert line.startswith(f"| {event['label']} | {event['date']} | {event['era']}"),line
+        assert all(f'[{label}]({url})' in chapter for label,url in event['sources']),line
+for path,digest in timeline['reviewed'].items():
+    assert hashlib.sha256((server/path).read_text('utf-8-sig').encode()).hexdigest()==digest, '章节脚本有变化 '+path
+assert (ROOT/'episodes.html').read_text('utf8')==episode_timeline.render()
+print(len(chapters),'chapters and',sum(len(r['events']) for r in chapters),'release entries checked')
 points = json.loads((ROOT/'content/casualro/points.json').read_text('utf8'))
 for path, digest in points['reviewed'].items():
     script = (server/path).read_text('utf-8-sig')

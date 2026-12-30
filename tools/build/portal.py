@@ -21,15 +21,21 @@ def build():
             zh = regional_name(src,group,key,english or title) or NAMES.get(group,{}).get(str(key),title)
         rows.append([group, src, zh, str(key), hint, details or {}, href, english or title])
 
+    import episode_timeline
+    rows.extend(episode_timeline.portal_rows())
     guides=read('data/catalog.json')
     prepare(guides)
     by_id={r['id']:r for r in guides}
+    for chapter in episode_timeline.chronology()['chapters']:
+        for _,key in chapter['guides']:
+            if key not in by_id:
+                raise ValueError('Unknown chapter guide '+key)
     for r in guides:
         group = next((k for k, cats in GROUPS.items() if r['category'] in cats), 'quests')
         title = r['title']
         if r['category']=='活动相关' or ('event' in title.lower() and r['id']!='iro.link.Cool_Event'):
             group = 'events'
-        elif 'episode' in title.lower():
+        elif r['id'] in ('iro.link.Episode','iro.link.Episode_Ragnarok'):
             group = 'episodes'
         elif any(x in title.lower() for x in ('novice training', 'eden group', 'beginner', 'newbie')):
             group = 'start'
@@ -40,6 +46,10 @@ def build():
         if r.get('iroCoverage') in ('guide','event','related','redirect') and routes:
             # Keep the home search lightweight. The linked guide contains every section.
             steps=[routes[0]['title'],routes[0]['requires'],'打开攻略查看完整步骤。']
+        if group=='episodes':
+            steps=['国际服社区资料，章节次序与韩服首发年表分开记录。',
+                   '打开攻略查看国际服章节关系图。' if r['id'].endswith('_Ragnarok') else
+                   '打开攻略查询国际服的章节推进与跳过券说明。道具和适用条件请以对应服务器为准。']
         add(group, r['region'] if r['region'] in ('kRO','iRO') else r['source'], guide(r)[0], '',
             ' · '.join([r['category'],'离线流程' if routes else r['mode'],*r['aliases']]),
             {'来源':routes[0]['source'] if routes else r['source'], '步骤':steps or r.get('steps'), '起点':None if routes else r.get('start'),
@@ -157,6 +167,7 @@ def build():
     (ROOT/'index.html').write_text(tpl.replace('/*PORTAL*/',export(rows)),encoding='utf8',newline='\n')
     import egg_guide
     (ROOT/'eggs.html').write_text(egg_guide.render(ROOT),encoding='utf8',newline='\n')
+    (ROOT/'episodes.html').write_text(episode_timeline.render(),encoding='utf8',newline='\n')
     print(len(rows),'portal records')
 
 

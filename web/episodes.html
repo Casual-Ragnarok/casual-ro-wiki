@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--META-->
+<style>
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body{margin:0;background:#fbf8f9;color:#3f3040;font:16px/1.85 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1080px;margin:auto;padding:32px 5% 90px}
+a{color:#963958;text-underline-offset:4px;text-decoration-thickness:1px}
+h1,h2{font-family:"Songti SC",SimSun,serif;line-height:1.35}
+h1{font-size:clamp(32px,5vw,52px);margin:12px 0}
+header{padding:27px 0 16px}
+header p{margin:6px 0;max-width:46em}
+.kicker,.stamp a{letter-spacing:.1em;font-weight:700;color:#a03d60}
+nav{display:grid;grid-template-columns:repeat(8,1fr);gap:7px;margin:10px 0 32px}
+nav a{font-size:14px;background:white;border:1px solid #ead7df;text-align:center;border-radius:10px;text-decoration:none;line-height:3}
+nav a:hover,nav a:focus{background:#983c5b;color:#fff}
+article{display:grid;grid-template-columns:104px minmax(0,1fr);padding-bottom:24px;position:relative}
+article:before{content:'';position:absolute;left:86px;top:0;bottom:0;border-left:1px solid #e0c5d1}
+.stamp{display:flex;flex-direction:column;padding-top:20px}
+.stamp a{text-decoration:none;font-size:18px}
+.stamp:before{content:'';position:absolute;top:31px;left:80px;width:13px;height:13px;border-radius:50%;background:#b85175;box-shadow:0 0 0 5px #fae5ec}
+.stamp time,footer{font-size:14px;color:#79596b}
+.story{border:1px solid #eedfe6;border-radius:18px;background:white;padding:24px 5%;overflow-wrap:anywhere}
+article:target .story{border-color:#b85175}
+h2{font-size:27px;margin:0}h3{font-size:18px;margin:17px 0 0}
+.story p{margin:7px 0 14px}
+ul{list-style:none;padding:0;margin:14px 0;background:#fcf5f7;border-radius:10px;overflow:hidden}
+li{padding:10px 14px;display:flex;align-items:baseline;flex-wrap:wrap;gap:0 15px;font-size:14px}
+li+li{border-top:1px solid #f1e0e6}
+li time{font-variant-numeric:tabular-nums}
+li span,li>a{margin-left:auto}
+.renewal{background:#e7f3ef;color:#165f55}
+.note{font-size:14px}
+.links,footer{display:flex;flex-wrap:wrap;gap:4px 16px}
+footer{margin-top:18px;padding-top:12px;border-top:1px solid #eee0e6;justify-content:space-between}
+@media(max-width:740px){
+nav{grid-template-columns:repeat(4,1fr)}
+article{display:block}article:before,.stamp:before{display:none}
+.stamp{padding:0 0 8px;flex-direction:row;gap:14px;align-items:baseline}
+li span,li>a{width:100%;margin:0}
+.story{padding:18px}h2{font-size:23px}
+}
+</style>
+</head>
+<body>
+<main id="top">
+<a href="index.html?group=episodes">← 随缘仙境百科 · EP 章节</a>
+<header>
+<div class="kicker">2001 — 2026　 /　<!--COUNT--></div>
+<h1>仙境传说章节时间线</h1>
+<p>从普隆德拉走到世界树边缘。选择章节，查看故事、更新日期和本服任务线索。</p>
+<p>日期取自本地 rAthena 章节年表，按韩服发布顺序排列。每个日期旁列出公告、报道或社区年表。本服 0101 为原版汉化，0201 为章节扩展，实际开放进度以本服公告为准。</p>
+</header>
+<nav aria-label="按章节跳转"><!--NAV--></nav>
+<!--STORIES-->
+<h2>国际服参考</h2>
+<p>iRO 版本进度与韩服不同。查国际服的章节顺序和跳过机制，可阅读 <a href="guides.html?id=iro.link.Episode">iRO 章节总览</a> 和 <a href="guides.html?id=iro.link.Episode_Ragnarok">章节关系图</a>。</p>
+</main>
+</body>
+</html>

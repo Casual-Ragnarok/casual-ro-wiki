@@ -92,6 +92,14 @@ async function test(lang){
     assert.equal(run("matches.filter(r=>r[3]==='512').length"),1)
     assert.equal(run("matches.find(r=>r[3]==='512')[1]"),source||'rAthena')
   }
+  await run('buttons.episodes.onclick()')
+  assert.equal(run('matches.length'),26)
+  assert.equal(run('matches[0][3]'),'EP00')
+  assert.equal(run('matches[23][3]'),'CH02')
+  for (const [query,id] of [['EP13.3','EP13'],['17.2','EP17'],['守护者艾尔','CH02'],['2004-01-30','EP07']]){
+    dom.q.value=query;await run('render()')
+    assert(run('matches').some(row=>row[3]===id&&row[6]==='episodes.html#'+id),query)
+  }
   await run('buttons.local.onclick()')
   await dom.quick.children.find(b=>b.textContent===(lang==='en'?'Rebirth costs':'转生筹款')).onclick()
   assert(run("matches[0][3]==='0206'&&matches[0][5].奖励.includes('129 P 点')"))
@@ -128,6 +136,6 @@ async function test(lang){
   await run('reset("impossible-empty-result-test")')
   assert.equal(run('matches.length'),0)
   assert(run('records.length===Object.values(catalogue.counts).reduce((a,b)=>a+b)'))
-  assert(run('records.every(r=>!r[6]||(r[0]==="local"&&r[6]==="eggs.html")||/^(guides|lookup)\\.html[?#]/.test(r[6]))'))
+  assert(run('records.every(r=>!r[6]||(r[0]==="episodes"&&r[6]==="episodes.html#"+r[3])||(r[0]==="local"&&r[6]==="eggs.html")||/^(guides|lookup)\\.html[?#]/.test(r[6]))'))
 }
 test('zh-CN').then(()=>test('en')).then(()=>console.log('Bilingual portal and lazy loading passed'))

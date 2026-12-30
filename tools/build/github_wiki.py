@@ -3,6 +3,7 @@ from collections import defaultdict
 from html import escape
 from pathlib import Path
 from urllib.parse import quote, urlsplit
+import episode_timeline
 import argparse
 import json
 import re
@@ -164,6 +165,21 @@ def generate():
         reserve(key, row[2])
         groups[FEATURES].append((wiki(names[key],row[2]), text(row[5]['来源'])))
         add(names[key], [nav(FEATURES), *feature(row)])
+    for chapter in episode_timeline.chronology()['chapters']:
+        code = chapter['code']
+        title = code+' · '+chapter['title']
+        reserve(code, title)
+        groups['EP 章节'].append((wiki(names[code],title), chapter['events'][0]['date']))
+        timeline = []
+        for event in chapter['events']:
+            refs = ' · '.join(link(label,url) for label,url in event['sources'])
+            timeline.append('- '+text(event['date']+' · '+event['label']+' · '+event['era'])+' · '+refs)
+        related = ' · '.join(link(label,guide_url(key)) for label,key in chapter['guides'])
+        add(names[code], [nav('EP 章节'), text(chapter['story']), '## 韩服更新时间',
+                          '\n'.join(timeline), text(chapter.get('note','')),
+                          '## '+text(chapter['focus']), text(chapter['local']),
+                          '本服收录 · '+text(chapter['package'])+'，开放情况以本服公告为准。',
+                          related,link('查看完整时间线',SITE+'episodes.html#'+code)])
     titles = {}
     for r in rows:
         routes = r.get('walkthroughs', [])
@@ -209,7 +225,8 @@ def generate():
         for n,part in enumerate(parts):
             pagination = ' · '.join(str(j+1) if n==j else wiki(name,str(j+1))
                                     for j,name in enumerate(indexes)) if len(parts)>1 else ''
-            table = ['| 条目 | 来源 |','| --- | --- |']
+            label = '韩服首发日期' if group=='EP 章节' else '来源'
+            table = ['| 条目 | '+label+' |','| --- | --- |']
             table.extend('| '+target+' | '+label+' |' for target,label in part)
             add(indexes[n], [wiki('Home','百科首页')+f'　/　{text(group)} · 共 {len(entries)} 条',
                              pagination, '\n'.join(table), pagination])

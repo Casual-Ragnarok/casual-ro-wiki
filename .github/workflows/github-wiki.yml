@@ -23,6 +23,8 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /guides.html
+            /content/casualro/episodes.json
+            /tools/build/episode_timeline.py
             /data/portal/local-*.js
             /tools/build/github_wiki.py
       - name: Update generated Wiki pages

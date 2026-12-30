@@ -25,6 +25,8 @@ async def run():
                 ('dlc_search',dict(query='精灵蛋图鉴',view='guides'),'eggs.html'),
                 ('dlc_search',dict(query='钓鱼',view='guides',map_name='prontera',limit=1),'北桥渔夫'),
                 ('dlc_search',dict(query='晶灵鱼群',view='guides',map_name='yuno_fild12'),'50 秒'),
+                ('dlc_search',dict(query='EP13.3',view='guides',limit=1),'2009-06-17'),
+                ('dlc_search',dict(query='CH02',view='guides',limit=1),'守护者艾尔'),
                 ('dlc_search',dict(query='金鳟',view='guides',status='configured'),'北桥溪流区'),
                 ('pokemon_search',dict(group='eggs',query='0001'),'9150'),
                 ('pokemon_search',dict(group='eggs',query='31124'),'9150'),

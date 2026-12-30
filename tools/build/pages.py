@@ -154,7 +154,7 @@ def optimize(names):
 
 
 def public(name):
-    return (name == LICENSE or name in ENTRY or name.startswith('assets/')
+    return (name in (LICENSE, 'episodes.html') or name in ENTRY or name.startswith('assets/')
             or name.startswith('data/') and name.endswith(('.js', '.html'))
             or name.startswith('web/') and name.endswith(('.js', '.css')))
 
@@ -177,7 +177,7 @@ def stage(name):
 
 def main():
     # Never publish untracked files, local indexes, original databases, or API sources.
-    tracked = subprocess.check_output(['git', 'ls-files', '-z', '--', *sorted(ENTRY),
+    tracked = subprocess.check_output(['git', 'ls-files', '-z', '--', *sorted(ENTRY), 'episodes.html',
                                        'assets', 'web', 'data', LICENSE], cwd=ROOT).decode().split('\0')
     names = {n for n in tracked if public(n)}
     if not ENTRY <= names or any((ROOT / n).is_symlink() for n in names):

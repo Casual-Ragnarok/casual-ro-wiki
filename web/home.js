@@ -30,7 +30,8 @@ function indexRows(rows){
   for(const r of rows){
     if(terms.has(r))continue
     const [k,s,title,id,hint,d,,english]=r
-    terms.set(r,[title,english,id,hint,d.mapAliases,d.地图,d.入口,d.坐标,d.材料,d.步骤,d.魔物编号,d.栖息地图,d.起点&&JSON.stringify(d.起点)].join(' ').toLowerCase())
+    const chronology=k==='episodes'?Object.values(d).join(' '):''
+    terms.set(r,[chronology,title,english,id,hint,d.mapAliases,d.地图,d.入口,d.坐标,d.材料,d.步骤,d.魔物编号,d.栖息地图,d.起点&&JSON.stringify(d.起点)].join(' ').toLowerCase())
     if(id||k==='maps')byKey.set([s,k,id||title].join('/'),r)
   }
 }
@@ -91,6 +92,7 @@ add($('quick'),'button',en?'Rebirth costs':'转生筹款','chip').onclick=()=>{
 }
 add($('quick'),'a',en?'Job changes':'转职流程','chip').href='guides.html?q=转职&mode=离线流程'
 add($('quick'),'a',en?'Item sources':'道具来源','chip').href='lookup.html'
+add($('quick'),'a',en?'Episode timeline':'EP 时间线','chip').href='episodes.html'
 function statLink(parent,key,icon){
   const link=add(parent,'a','')
   link.href='?group='+key
@@ -155,6 +157,7 @@ function itemList(rows,sort){
   return result
 }
 function subtitle(row){
+  if(row[5].韩服时间线)return row[5].韩服时间线[0].split(' · ')[0]+' · '+(en?'Korean release':'韩服首发')
   if(row[0]==='local'&&row[5].来源)return row[5].来源.replace(/^DLC [0-9]+ · /,'')
   if(row[5].layer)return wikiLayers.subtitle(row)
   if(row[0]==='maps'){
@@ -186,7 +189,12 @@ function show(row,button){
  if(group!=='maps')illustrate(head,row,false)
  add(head,'span',source+'　/　'+t(groups[group][0]),'tag')
  add(head,'h2',titles(row))
- add(head,'p',[group!=='maps'&&id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '),'muted')
+ add(head,'p',[group!=='maps'&&group!=='episodes'&&id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '),'muted')
+ if(group==='episodes'){
+   const nav=add(head,'div','','resources')
+   add(nav,'a',en?'Full timeline':'完整时间线','primary').href='episodes.html'
+   if(fields.韩服时间线)add(nav,'a',en?'Chapter and guides':'本章年表与攻略').href=url
+ }
  if(url==='eggs.html'){
    const preview=add(head,'a','','eggPreview')
    preview.href=url
@@ -216,6 +224,7 @@ function show(row,button){
  for(const [section,entries] of sets){
   add(detail,'h3',section,'sectionTitle')
   const dl=add(detail,'dl','','facts')
+  if(group==='episodes')dl.style.gridTemplateColumns='minmax(0,1fr)'
   for(const [key,val] of entries){
    const cell=add(dl,'div','')
    add(cell,'dt',key==='ingredients'?'Ingredients':key==='重量'&&en?'Weight':key)
@@ -226,7 +235,7 @@ function show(row,button){
      continue
    }
    const display=key==='类型'&&!en?({Healing:'恢复道具',Usable:'消耗品',Etc:'材料及其他',Armor:'防具',Weapon:'武器',Ammo:'弹药',Card:'卡片',PetEgg:'宠物蛋',PetArmor:'宠物装备',Delayconsume:'延迟消耗品',DelayConsume:'延迟消耗品',ShadowGear:'影子装备',Shadowgear:'影子装备',Petegg:'宠物蛋',Petarmor:'宠物装备',Cash:'商城道具'}[val]||val):val
-   add(cell,'dd',Array.isArray(val)?val.map(fmt).join(['步骤','材料','ingredients'].includes(key)?'\n':key==='坐标'?', ':' · '):fmt(display))
+   add(cell,'dd',Array.isArray(val)?val.map(fmt).join(['步骤','材料','ingredients','韩服时间线'].includes(key)?'\n':key==='坐标'?', ':' · '):fmt(display))
   }
  }
  if(group==='npcs')globalThis.wikiPicture?.(detail,'maps',fields.地图,false,fields.坐标)
@@ -260,7 +269,7 @@ function show(row,button){
       link.href='?'+new URLSearchParams({group:'maps',source:other,q:id})
     }
   }
-  if(url&&url!=='eggs.html')add(resources,'a',url.startsWith('guides')?'阅读攻略 →':'查看关联资料 →','primary').href=url
+  if(url&&url!=='eggs.html'&&!fields.韩服时间线)add(resources,'a',url.startsWith('guides')?'阅读攻略 →':'查看关联资料 →','primary').href=url
   if(source==='rAthena')add(detail,'p','上游静态资料，实际开放情况以服务器为准。','muted')
   if(group==='items'||group==='mobs'){
     const key=group==='items'?'items':'monsters'
@@ -278,7 +287,7 @@ function page(){
     const both=!row[5].pokemon&&!row[5].layer&&['items','mobs','maps'].includes(key)&&!src.value&&byKey.has('rAthena/'+row[0]+'/'+id)&&byKey.has('iRO/'+key+'/'+id)
     illustrate(b,row,true)
     add(b,'b',titles(row));add(b,'span',both?'rAthena · iRO':s,'tag')
-    add(b,'small',[t(groups[key][0]),key!=='maps'&&!(key==='npcs'&&row[5].pokemon)&&id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '))
+    add(b,'small',[t(groups[key][0]),key!=='maps'&&key!=='episodes'&&!(key==='npcs'&&row[5].pokemon)&&id&&'#'+id,subtitle(row)].filter(Boolean).join(' · '))
     b.onclick=()=>{show(row,b);if(matchMedia('(max-width:720px)').matches)detail.scrollIntoView({block:'start'})}
     if(list.children.length===1)show(row,b)
   }
@@ -297,8 +306,10 @@ async function render(){
   for(const [k,b] of Object.entries(buttons))b.className=k===category?'active':''
   const ticket=++generation
   const home=category==='all'&&!src.value&&!term
-  const localOnly=category==='local'||(category==='all'&&src.value==='CasualRO')
-  const keys=localOnly?['local','instances']:category==='all'?(catalogue.sources?.[src.value]||Object.keys(catalogue.files)):[category]
+  const keys=category==='local'?['local','instances']
+    :category!=='all'?[category]
+    :src.value==='CasualRO'?['local','instances','episodes']
+    :catalogue.sources?.[src.value]||Object.keys(catalogue.files)
   const required=new Set(keys)
   const usePokemon=globalThis.wikiLayers?.mode==='pokemon'&&['items','mobs','npcs'].includes(category)
   if(!home){
